@@ -45,4 +45,6 @@ rsync "${RSYNC_FLAGS[@]}" -e "$RSYNC_SSH" \
   --exclude='*.log' \
   "$ROOT/" "${REMOTE_HOST}:${REMOTE_DIR}/"
 
-[[ "$QUIET" == "0" ]] && echo "[sync_hub_to_b850] OK -> ${REMOTE_HOST}:${REMOTE_DIR}"
+if [[ "$QUIET" == "0" ]]; then
+  echo "[sync_hub_to_b850] OK -> ${REMOTE_HOST}:${REMOTE_DIR}"
+fi
