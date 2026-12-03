@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PATH="$HOME/.local/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:${PATH:-}"
+
+FORCE_LOCAL="${RICKY_FORCE_LOCAL:-0}"
+PASS_ARGS=()
+for arg in "$@"; do
+  if [[ "$arg" == "--local" ]]; then
+    FORCE_LOCAL="1"
+  else
+    PASS_ARGS+=("$arg")
+  fi
+done
+
+HOST_LC="$(hostname 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+IS_B850=0
+if [[ "$HOST_LC" == *b850* || "$HOST_LC" == *alan-eagle* || -d "/home/alan-eagle/garychen-gemini4-carbon" ]]; then
+  IS_B850=1
+fi
+
+if [[ "$IS_B850" == "1" || "$FORCE_LOCAL" == "1" ]]; then
+  if [[ -x "/home/alan-eagle/garychen-gemini4-carbon/.venv/bin/python" ]]; then
+    PY="/home/alan-eagle/garychen-gemini4-carbon/.venv/bin/python"
+  elif [[ -x "$ROOT/.venv/bin/python" ]]; then
+    PY="$ROOT/.venv/bin/python"
+  else
+    PY="$(command -v python3)"
+  fi
+  export PYTHONPATH="$ROOT/src:${PYTHONPATH:-}"
+  exec "$PY" -m rickyhuang_pipeline.cli "${PASS_ARGS[@]}"
+fi
+
+# Running on alan-hub (macOS): sync latest code to B850M and execute EVERYTHING on B850M Master!
+if [[ -x "$ROOT/scripts/sync_hub_to_b850.sh" ]]; then
+  "$ROOT/scripts/sync_hub_to_b850.sh" --quiet || true
+fi
+
+REMOTE_ARGS=""
+for a in "${PASS_ARGS[@]}"; do
+  REMOTE_ARGS+=" $(printf '%q' "$a")"
+done
+
+exec "$ROOT/bin/ssh-b850" "PATH=\$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin cd /home/alan-eagle/garychen-gemini4-carbon/repo && ./bin/rickyhuang-run${REMOTE_ARGS}"

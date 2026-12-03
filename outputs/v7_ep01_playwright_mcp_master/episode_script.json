@@ -1,0 +1,6115 @@
+{
+  "episode_id": "v7_ep01_playwright_mcp_master",
+  "title": "Playwright MCP 新手教學，讓 Claude Code 自己點網頁驗收",
+  "thumbnail_line1": "AI 自己操作瀏覽器",
+  "thumbnail_line2": "Playwright MCP",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "youtube_description_summary": "以前用 Claude Code 或 Codex 寫完網頁，還是得自己開瀏覽器點按鈕、截圖貼回去改。這集我實測微軟開源、在 GitHub 已經超過 40,340 顆星的 Playwright MCP，帶你從零看懂它怎麼靠網頁結構樹而不是截圖來操作瀏覽器，並用一個活動報名頁驗收案例走完安裝設定、四個基本功與自動化搭配，最後也會比較它跟網頁版 ChatGPT、Playwright Skill 在 Token 消耗與分工上的差別。",
+  "hashtags": [
+    "#PlaywrightMCP",
+    "#ClaudeCode",
+    "#Codex",
+    "#AIAgent",
+    "#VibeCoding",
+    "#AI教學"
+  ],
+  "chapters": [
+    "01 為什麼要接瀏覽器",
+    "02 底層原理白話拆解",
+    "03 報名頁實測上半場",
+    "04 駕馭它的四個基本功",
+    "05 進階自動化的組合技",
+    "06 工具定位與成本比較",
+    "07 新手最常踩的三個坑",
+    "08 五步上手與行動清單"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "hook",
+      "clauses": [
+        "我們團隊有個完全不寫程式的營運夥伴",
+        "前幾天用 AI 做了一個線下工作坊的活動報名頁",
+        "網頁看起來很漂亮",
+        "但每次微調完排版",
+        "他還是得自己打開瀏覽器點按鈕",
+        "截圖貼回給 AI 除錯",
+        "來回折騰了快 2 小時還是漏掉手機版跑版"
+      ],
+      "spoken_clauses": [
+        "我們團隊有個完全不寫程式的營運夥伴",
+        "前幾天用AI做了一個線下工作坊的活動報名頁",
+        "網頁看起來很漂亮",
+        "但每次微調完排版",
+        "他還是得自己打開瀏覽器點按鈕",
+        "截圖貼回給AI除錯",
+        "來回折騰了快兩小時還是漏掉手機版跑版"
+      ],
+      "visual_title": "手動測試報名頁的除錯惡夢",
+      "visual_subtitle": "不寫程式的營運夥伴花 2 小時仍漏掉手機跑版",
+      "badge_text": "實戰痛點：2 小時手動驗收",
+      "nodes": [
+        {
+          "label": "活動報名頁製作",
+          "sub": "營運夥伴用 AI 生成線下工作坊頁面",
+          "tag": "實戰場景",
+          "metric": "40,340 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "手動點擊測試",
+          "sub": "每次微調排版都要自己開瀏覽器重測",
+          "tag": "耗時步驟",
+          "metric": "2 小時",
+          "icon": "play",
+          "trend": "down"
+        },
+        {
+          "label": "截圖貼回除錯",
+          "sub": "反覆截圖傳給 AI 卻難以完整還原問題",
+          "tag": "斷裂流程",
+          "metric": "17 ★",
+          "icon": "chatgpt",
+          "trend": "down"
+        },
+        {
+          "label": "手機版跑版漏測",
+          "sub": "人工肉眼檢查最終還是遺漏響應式錯誤",
+          "tag": "上線風險",
+          "metric": "4 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "人工測試盲區",
+      "callout_body": "來回截圖貼給 AI 除錯，耗時費力仍容易漏掉細節",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "這其實也是大家平常在網頁版",
+        "ChatGPT 或一般對話視窗寫程式時",
+        "最容易卡住的盲點",
+        "AI 確實很會寫程式碼",
+        "但它根本看不到你的瀏覽器畫面",
+        "也碰不到網頁上的按鈕",
+        "你等於得自己當它的人肉眼睛跟人肉滑鼠"
+      ],
+      "spoken_clauses": [
+        "這其實也是大家平常在網頁版",
+        "ChatGPT或一般對話視窗寫程式時",
+        "最容易卡住的盲點",
+        "AI確實很會寫程式碼",
+        "但它根本看不到你的瀏覽器畫面",
+        "也碰不到網頁上的按鈕",
+        "你等於得自己當它的人肉眼睛跟人肉滑鼠"
+      ],
+      "visual_title": "網頁版 AI 寫程式的最大盲點",
+      "visual_subtitle": "AI 看不到瀏覽器畫面也點不到按鈕",
+      "badge_text": "核心瓶頸：人肉眼睛與滑鼠",
+      "nodes": [
+        {
+          "label": "網頁版 ChatGPT",
+          "sub": "停留在純文字對話框的開發輔助模式",
+          "tag": "常見工具",
+          "metric": "3,512 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "無法觀看畫面",
+          "sub": "AI 根本看不到你本地瀏覽器的真實呈現",
+          "tag": "盲點一",
+          "metric": "17 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "無法點擊按鈕",
+          "sub": "碰不到網頁元件也測不到表單互動結果",
+          "tag": "盲點二",
+          "metric": "4 Forks",
+          "icon": "play",
+          "trend": "down"
+        },
+        {
+          "label": "人肉眼睛與滑鼠",
+          "sub": "使用者被迫親自當 AI 的搬運工與測試",
+          "tag": "人力消耗",
+          "metric": "189 HN pts",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "視覺與操作斷裂",
+      "callout_body": "一般對話視窗只會寫碼，無法親自驗證網頁結果",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "hook",
+      "clauses": [
+        "問一句答一句的聊天模式",
+        "拿來查資料或寫小段文字沒問題",
+        "可是一旦進入真實的網頁開發與上線驗收",
+        "這種斷裂感就會非常消耗心神",
+        "你得不斷複製貼上錯誤訊息",
+        "只要少截了一張圖",
+        "AI 給出的修改建議就很容易猜錯方向"
+      ],
+      "spoken_clauses": [
+        "問一句答一句的聊天模式",
+        "拿來查資料或寫小段文字沒問題",
+        "可是一旦進入真實的網頁開發與上線驗收",
+        "這種斷裂感就會非常消耗心神",
+        "你得不斷複製貼上錯誤訊息",
+        "只要少截了一張圖",
+        "AI給出的修改建議就很容易猜錯方向"
+      ],
+      "visual_title": "問答模式在上線驗收的消耗",
+      "visual_subtitle": "少截一張圖就讓 AI 猜錯修改方向",
+      "badge_text": "工作流斷裂：複製貼上地獄",
+      "nodes": [
+        {
+          "label": "傳統問答聊天",
+          "sub": "查資料寫短文沒問題，做完整驗收就卡",
+          "tag": "適用邊界",
+          "metric": "17 ★",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "複製貼上報錯",
+          "sub": "得不斷在瀏覽器與對話框間來回搬運訊",
+          "tag": "低效操作",
+          "metric": "4 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "漏截圖致誤判",
+          "sub": "只要少提供一張畫面，AI 建議就容易偏",
+          "tag": "除錯風險",
+          "metric": "189 HN pts",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "上線驗收斷裂感",
+          "sub": "寫程式與測網頁完全脫節，拖慢整體進",
+          "tag": "核心痛點",
+          "metric": "5,240 ★",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "資訊傳遞失真",
+      "callout_body": "靠人工複製報錯與截圖，極易消耗心神並導致誤判",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "老實講，微軟剛推出 Playwright MCP 的時候",
+        "我一開始覺得它可能只是",
+        "工程師拿來跑測試的小工具",
+        "但這幾天我自己把最新的 v0.0.86 版本接進",
+        "Claude Code 實際跑了幾個專案後",
+        "發現這套工作流確實有點東西"
+      ],
+      "spoken_clauses": [
+        "老實講，微軟剛推出Playwright MCP的時候",
+        "我一開始覺得它可能只是",
+        "工程師拿來跑測試的小工具",
+        "但這幾天我自己把最新的零點零點八六版本接進",
+        "Claude Code實際跑了幾個專案後",
+        "發現這套工作流確實有點東西"
+      ],
+      "visual_title": "Playwright MCP 實測真實體驗",
+      "visual_subtitle": "把最新 v0.0.86 接進 Claude Code 實戰",
+      "badge_text": "最新版本：v0.0.86",
+      "nodes": [
+        {
+          "label": "Microsoft 官方",
+          "sub": "由微軟官方維護開源的瀏覽器自動化專",
+          "tag": "官方背書",
+          "metric": "4 Forks",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "Playwright MCP",
+          "sub": "將 Playwright 封裝為 AI 可呼叫的介",
+          "tag": "核心工具",
+          "metric": "189 HN pts",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "v0.0.86 最新版",
+          "sub": "2026-11-18 發布的最新正式穩定版本",
+          "tag": "實測版本",
+          "metric": "v0.0.86",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "接入 Claude Code",
+          "sub": "實際跑過數個專案驗證完整開發閉環",
+          "tag": "實戰搭配",
+          "metric": "432 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不只工程師測試",
+      "callout_body": "實測多個專案後，這套瀏覽器自動化工作流確實有料",
+      "code_lines": [
+        "npx @playwright/mcp@latest"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S1.png",
+      "live_video_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "explainer",
+      "clauses": [
+        "目前 Playwright MCP 在",
+        "GitHub 上已經累積超過 40,340 顆星",
+        "還有 3,512 個分岔專案",
+        "算是這波 AI Agent 生態裡討論度極高的工具",
+        "它最迷人的地方",
+        "是直接把瀏覽器的控制權安全地交到 AI 手上"
+      ],
+      "spoken_clauses": [
+        "目前Playwright MCP在",
+        "GitHub上已經累積超過四萬零三百四十顆星",
+        "還有三千五百一十二個分岔專案",
+        "算是這波AI Agent生態裡討論度極高的工具",
+        "它最迷人的地方",
+        "是直接把瀏覽器的控制權安全地交到AI手上"
+      ],
+      "visual_title": "GitHub 破四萬星的熱門工具",
+      "visual_subtitle": "安全將瀏覽器控制權直接交給 AI Agent",
+      "badge_text": "40,340 ★ / 3,512 F",
+      "nodes": [
+        {
+          "label": "40,340 顆星",
+          "sub": "GitHub 官方儲存庫累積超過四萬顆星",
+          "tag": "社群熱度",
+          "metric": "40,340 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "3,512 個分岔",
+          "sub": "開發者高度參與並延伸出大量生態專案",
+          "tag": "開源活躍",
+          "metric": "3,512 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "TypeScript 打造",
+          "sub": "輕量高效的 TypeScript 現代化開源架",
+          "tag": "主要語言",
+          "metric": "432 Forks",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器安全控制",
+          "sub": "把瀏覽器操作權限以可控方式交給 AI",
+          "tag": "核心價值",
+          "metric": "185 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "生態系高討論度",
+      "callout_body": "結合開源社群熱度與安全授權，讓 AI 直接接管測試",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "換句話說，以前是你自己盯著網頁測試",
+        "發現按鈕沒反應再回頭叫 AI 改",
+        "現在接上 Playwright MCP 之後",
+        "Claude Code 可以自己開瀏覽器",
+        "自己填表單、自己看主控台報錯",
+        "抓到問題直接動手修完再重測"
+      ],
+      "spoken_clauses": [
+        "換句話說，以前是你自己盯著網頁測試",
+        "發現按鈕沒反應再回頭叫AI改",
+        "現在接上Playwright MCP之後",
+        "Claude Code可以自己開瀏覽器",
+        "自己填表單、自己看主控台報錯",
+        "抓到問題直接動手修完再重測"
+      ],
+      "visual_title": "自動化前後工作流對比",
+      "visual_subtitle": "Claude Code 自開瀏覽器、抓錯、修復並重測",
+      "badge_text": "全自動除錯閉環",
+      "nodes": [
+        {
+          "label": "自動開啟瀏覽器",
+          "sub": "不需人工介入，AI 自行啟動乾淨測試視",
+          "tag": "步驟一",
+          "metric": "5,240 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "自動填寫表單",
+          "sub": "依照指令輸入測試資料並點擊互動按鈕",
+          "tag": "步驟二",
+          "metric": "432 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "讀取主控臺報錯",
+          "sub": "直接擷取底層 Console 錯誤日誌分析",
+          "tag": "步驟三",
+          "metric": "185 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "自動修復並重測",
+          "sub": "抓到問題立刻改程式碼並重新跑一次驗",
+          "tag": "步驟四",
+          "metric": "19 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別人工盯盤",
+      "callout_body": "從開網頁填表到看主控台修 Bug，一次自動跑完",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且這件事完全不限於資深工程師",
+        "就算你平常是用 Vibe Coding 幫團隊做活動頁",
+        "做內部表單的營運或行銷人員",
+        "只要花個 10 分鐘把這套環境搭起來",
+        "上線前那種提心吊膽怕漏測的",
+        "壓力就能瞬間少掉一大半"
+      ],
+      "spoken_clauses": [
+        "而且這件事完全不限於資深工程師",
+        "就算你平常是用Vibe Coding幫團隊做活動頁",
+        "做內部表單的營運或行銷人員",
+        "只要花個十分鐘把這套環境搭起來",
+        "上線前那種提心吊膽怕漏測的",
+        "壓力就能瞬間少掉一大半"
+      ],
+      "visual_title": "非工程師也能輕鬆上手",
+      "visual_subtitle": "10 分鐘搭好環境，大幅降低上線漏測焦慮",
+      "badge_text": "零門檻：10 分鐘完成部署",
+      "nodes": [
+        {
+          "label": "Vibe Coding 實戰",
+          "sub": "專為用自然語言做網頁的非技術人設計",
+          "tag": "適用情境",
+          "metric": "432 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "營運與行銷人員",
+          "sub": "做活動頁或內部表單都能自己跑自動驗",
+          "tag": "目標族群",
+          "metric": "185 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "10 分鐘搭環境",
+          "sub": "只需極短時間就能將工具接進工作流",
+          "tag": "部署成本",
+          "metric": "10 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "降低上線焦慮",
+          "sub": "系統化自動檢查，上線前漏測壓力減半",
+          "tag": "實質效益",
+          "metric": "40,340 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "Vibe Coding 必備",
+      "callout_body": "營運與行銷做活動頁或表單，上線前不再提心吊膽",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要接瀏覽器",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "explainer",
+      "clauses": [
+        "今天這支影片，我會先用白話拆解底層原理",
+        "再拿我們真實的工作坊報名頁帶你從零接上",
+        "Claude Code 實測",
+        "接著分享 4 個核心基本功",
+        "進階自動化與避坑指南",
+        "也會客觀對比不同工具的成本",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "今天這支影片，我會先用白話拆解底層原理",
+        "再拿我們真實的工作坊報名頁帶你從零接上",
+        "Claude Code實測",
+        "接著分享四個核心基本功",
+        "進階自動化與避坑指南",
+        "也會客觀對比不同工具的成本",
+        "那我們直接開始"
+      ],
+      "visual_title": "本支影片四大實戰路線",
+      "visual_subtitle": "從白話原理、報名頁實測到避坑與成本對比",
+      "badge_text": "完整學習地圖",
+      "nodes": [
+        {
+          "label": "底層原理白話拆解",
+          "sub": "在我們真的動手打指令之前，我先花",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "報名頁實測上半場",
+          "sub": "這次我拿來實測的案例，是我們團隊",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭它的四個基本",
+          "sub": "剛才那一輪體驗看起來很順對吧？但",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "進階自動化的組合",
+          "sub": "當你把前面四個基本功都跑順之後",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "那我們直接開始",
+      "callout_body": "循序漸進帶你從零搭建並掌握進階自動化技巧",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "在我們真的動手打指令之前",
+        "我先花 2 分鐘把背後的原理講清楚",
+        "因為懂了邏輯，你後面遇到卡關才知道怎麼調整",
+        "很多人聽到 MCP 這 3 個英文字母就覺得很硬核",
+        "其實你完全不需要去背什麼模型上下文協議的定義"
+      ],
+      "spoken_clauses": [
+        "在我們真的動手打指令之前",
+        "我先花兩分鐘把背後的原理講清楚",
+        "因為懂了邏輯，你後面遇到卡關才知道怎麼調整",
+        "很多人聽到MCP這三個英文字母就覺得很硬核",
+        "其實你完全不需要去背什麼模型上下文協議的定義"
+      ],
+      "visual_title": "2 分鐘聽懂 MCP 底層邏輯",
+      "visual_subtitle": "不用死背硬核名詞，懂原理卡關才會調整",
+      "badge_text": "原理篇：2 分鐘白話速成",
+      "nodes": [
+        {
+          "label": "MCP 核心概念",
+          "sub": "不用背誦生硬縮寫，先掌握它的實際用",
+          "tag": "破除迷思",
+          "metric": "2 分鐘",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "模型上下文協議",
+          "sub": "Model Context Protocol 統一 AI",
+          "tag": "官方標準",
+          "metric": "40,340 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "排除卡關邏輯",
+          "sub": "看懂底層溝通機制，實作卡住就能自己",
+          "tag": "實戰價值",
+          "metric": "3,512 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "白話理解架構",
+          "sub": "跳過複雜文件，直接用生活化方式吸收",
+          "tag": "學習方式",
+          "metric": "17 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂邏輯不卡關",
+      "callout_body": "理解運作脈絡後，遇到報錯就知道該怎麼對症下藥",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以把它簡單理解成 AI 世界的通用轉接頭",
+        "沒有 MCP 的 AI",
+        "就像只靠你傳截圖給建議的遠端顧問",
+        "再聰明也只能動口不動手",
+        "接上 Playwright MCP",
+        "就像幫大腦裝上滑鼠鍵盤跟網頁結構地圖"
+      ],
+      "spoken_clauses": [
+        "你可以把它簡單理解成AI世界的通用轉接頭",
+        "沒有MCP的AI",
+        "就像只靠你傳截圖給建議的遠端顧問",
+        "再聰明也只能動口不動手",
+        "接上Playwright MCP",
+        "就像幫大腦裝上滑鼠鍵盤跟網頁結構地圖"
+      ],
+      "visual_title": "MCP 就是 AI 通用轉接頭",
+      "visual_subtitle": "幫聰明的大腦裝上滑鼠鍵盤與網頁地圖",
+      "badge_text": "核心比喻：大腦配手腳",
+      "nodes": [
+        {
+          "label": "AI 通用轉接頭",
+          "sub": "讓 AI 模型能無縫對接外部軟體與工具",
+          "tag": "白話比喻",
+          "metric": "40,340 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "告別遠端顧問",
+          "sub": "沒有 MCP 時只能靠你傳截圖給口頭建議",
+          "tag": "過去限制",
+          "metric": "3,512 Forks",
+          "icon": "chatgpt",
+          "trend": "down"
+        },
+        {
+          "label": "裝上滑鼠鍵盤",
+          "sub": "賦予 AI 直接點擊、打字與操作網頁的",
+          "tag": "能力升級",
+          "metric": "17 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "讀取網頁結構圖",
+          "sub": "不只會點，還能精準看懂整個頁面佈局",
+          "tag": "精準導航",
+          "metric": "4 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從動口到動手",
+      "callout_body": "接上 Playwright MCP，AI 從遠端顧問變身實戰操作員",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "有了這套裝備",
+        "Claude Code 就不用再等你一張一張截圖餵給它",
+        "它可以自己看懂網頁畫面上有什麼元素",
+        "然後親自移動遊標去點擊、輸入文字、捲動頁面",
+        "甚至把瀏覽器底層的報錯記錄直接讀回來分析"
+      ],
+      "spoken_clauses": [
+        "有了這套裝備",
+        "Claude Code就不用再等你一張一張截圖餵給它",
+        "它可以自己看懂網頁畫面上有什麼元素",
+        "然後親自移動遊標去點擊、輸入文字、捲動頁面",
+        "甚至把瀏覽器底層的報錯記錄直接讀回來分析"
+      ],
+      "visual_title": "AI 親自操作網頁全流程",
+      "visual_subtitle": "免人工餵截圖，點擊輸入捲動與讀報錯全包",
+      "badge_text": "全功能瀏覽器接管",
+      "nodes": [
+        {
+          "label": "辨識畫面元素",
+          "sub": "自動掃描頁面結構，不再等人類傳截圖",
+          "tag": "視覺感知",
+          "metric": "3,512 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "移動遊標點擊",
+          "sub": "親自操作滑鼠去點擊指定按鈕與連結",
+          "tag": "互動操作",
+          "metric": "17 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "輸入文字與捲動",
+          "sub": "模擬真實用戶填寫表單並上下捲動檢查",
+          "tag": "表單模擬",
+          "metric": "4 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "讀取底層報錯",
+          "sub": "直接抓回瀏覽器 Console 錯誤訊息分",
+          "tag": "深度除錯",
+          "metric": "189 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "端到端自主操作",
+      "callout_body": "看懂元素、操作互動再讀回底層錯誤，一條龍完成",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過這裡有個非常關鍵的技術差異",
+        "決定了它為什麼比早期那",
+        "些自動操作工具穩這麼多",
+        "以前很多瀏覽器代理是靠拍下整個畫面的截圖",
+        "再用視覺模型去猜按鈕大概在座標哪裡",
+        "只要網頁字體放大或跑版就很容易點歪"
+      ],
+      "spoken_clauses": [
+        "不過這裡有個非常關鍵的技術差異",
+        "決定了它為什麼比早期那",
+        "些自動操作工具穩這麼多",
+        "以前很多瀏覽器代理是靠拍下整個畫面的截圖",
+        "再用視覺模型去猜按鈕大概在座標哪裡",
+        "只要網頁字體放大或跑版就很容易點歪"
+      ],
+      "visual_title": "早期截圖代理為何容易點歪",
+      "visual_subtitle": "靠視覺模型猜像素座標，遇跑版就失準",
+      "badge_text": "技術對比：傳統像素派痛點",
+      "nodes": [
+        {
+          "label": "全畫面像素截圖",
+          "sub": "早期工具每步都要拍整張網頁圖片傳給",
+          "tag": "舊式做法",
+          "metric": "17 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "視覺模型猜座標",
+          "sub": "靠模型估計按鈕大概落在哪個 X/Y 像素",
+          "tag": "不穩根源",
+          "metric": "4 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "字體放大易偏移",
+          "sub": "只要瀏覽器縮放比例改變，座標立刻失",
+          "tag": "環境幹擾",
+          "metric": "189 HN pts",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "跑版導致點歪",
+          "sub": "版面一變動就點錯位置，測試流程直接",
+          "tag": "失敗率高",
+          "metric": "5,240 ★",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "像素猜座標太脆",
+      "callout_body": "網頁字體放大或版面微調，傳統截圖點擊就容易失效",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "explainer",
+      "clauses": [
+        "而微軟官方設計 Playwright MCP 的做法聰明很多",
+        "它底層並不是靠看像素截圖來硬猜",
+        "而是直接讀取瀏覽器的 accessibility tree",
+        "也就是網頁的無障礙結構樹",
+        "這就像把一張風景照直接轉成清清楚楚的建築平面圖"
+      ],
+      "spoken_clauses": [
+        "而微軟官方設計Playwright MCP的做法聰明很多",
+        "它底層並不是靠看像素截圖來硬猜",
+        "而是直接讀取瀏覽器的accessibility tree",
+        "也就是網頁的無障礙結構樹",
+        "這就像把一張風景照直接轉成清清楚楚的建築平面圖"
+      ],
+      "visual_title": "無障礙結構樹的聰明解法",
+      "visual_subtitle": "不靠像素硬猜，把風景照轉成建築平面圖",
+      "badge_text": "底層核心：Accessibility",
+      "nodes": [
+        {
+          "label": "無障礙結構樹",
+          "sub": "直接讀取瀏覽器原生的 Accessibility",
+          "tag": "核心技術",
+          "metric": "4 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕像素硬猜",
+          "sub": "不依賴截圖視覺辨識，徹底避開座標偏",
+          "tag": "穩定關鍵",
+          "metric": "189 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "網頁建築平面圖",
+          "sub": "就像把模糊風景照轉為清晰的建築平面",
+          "tag": "白話比喻",
+          "metric": "5,240 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "微軟官方架構",
+          "sub": "快且輕量，專為程式開發代理打造的標",
+          "tag": "效能優勢",
+          "metric": "432 Forks",
+          "icon": "microsoft",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "結構化讀取更穩",
+      "callout_body": "直接讀取瀏覽器無障礙結構樹，精準度遠勝看圖猜點",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "在這張結構地圖裡",
+        "哪個區塊是姓名輸入框",
+        "哪個是送出報名的按鈕",
+        "目前是啟用還是鎖定狀態",
+        "全都是純文字標記",
+        "而且當 Playwright MCP 打開網頁時",
+        "它會自動替每個互動元件動態配發一個專屬的",
+        "ref_id 編號"
+      ],
+      "spoken_clauses": [
+        "在這張結構地圖裡",
+        "哪個區塊是姓名輸入框",
+        "哪個是送出報名的按鈕",
+        "目前是啟用還是鎖定狀態",
+        "全都是純文字標記",
+        "而且當Playwright MCP打開網頁時",
+        "它會自動替每個互動元件動態配發一個專屬的",
+        "ref ID編號"
+      ],
+      "visual_title": "純文字標記與動態 ref_id",
+      "visual_subtitle": "每個互動元件自動配發專屬編號與狀態",
+      "badge_text": "精準定位：專屬 ref_id",
+      "nodes": [
+        {
+          "label": "純文字元件標記",
+          "sub": "清楚標示姓名輸入框與報名按鈕等語意",
+          "tag": "結構資訊",
+          "metric": "189 HN pts",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "辨識啟用或鎖定",
+          "sub": "即時掌握每個按鈕目前是可點擊還是停",
+          "tag": "狀態感知",
+          "metric": "5,240 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "動態配發 ref_id",
+          "sub": "開啟網頁時自動替所有互動元件編號",
+          "tag": "定位機制",
+          "metric": "432 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "精準定位表單",
+          "sub": "結構地圖清楚明瞭，AI 不會找錯欄位",
+          "tag": "實戰優勢",
+          "metric": "185 ★",
+          "icon": "playwright",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "元件狀態一目瞭然",
+      "callout_body": "輸入框、按鈕與鎖定狀態全轉純文字並配發專屬編號",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以 Claude Code",
+        "根本不需要去猜複雜的網頁程式碼選擇器",
+        "它只要說點擊編號多少的按鈕",
+        "就能 100% 精準命中",
+        "比起傳統傳一大堆高解析度截圖給模型看",
+        "純文字結構不但速度快上好幾倍",
+        "也省下非常多 Token"
+      ],
+      "spoken_clauses": [
+        "所以Claude Code",
+        "根本不需要去猜複雜的網頁程式碼選擇器",
+        "它只要說點擊編號多少的按鈕",
+        "就能百分之一百精準命中",
+        "比起傳統傳一大堆高解析度截圖給模型看",
+        "純文字結構不但速度快上好幾倍",
+        "也省下非常多Token"
+      ],
+      "visual_title": "速度快數倍又省 Token",
+      "visual_subtitle": "免猜複雜選擇器，直接指定編號 100% 命中",
+      "badge_text": "效能雙贏：速度 × 成本",
+      "nodes": [
+        {
+          "label": "免猜網頁選擇器",
+          "sub": "不用寫複雜 CSS 或 XPath 選擇器來找",
+          "tag": "簡化開發",
+          "metric": "5,240 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "ref_id 精準命中",
+          "sub": "只要指定點擊幾號按鈕就能 100% 準確",
+          "tag": "高準確率",
+          "metric": "100% 命中",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "執行速度倍增",
+          "sub": "省去圖片編碼與視覺推論，反應快上好",
+          "tag": "速度優勢",
+          "metric": "185 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "大幅節省 Token",
+          "sub": "純文字結構遠比高解析度截圖節省運算",
+          "tag": "成本優勢",
+          "metric": "19 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別高價截圖傳輸",
+      "callout_body": "純文字結構搭配編號點擊，比傳高解析圖省下大量費用",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層原理白話拆解",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "理解了這個大腦配手腳加上",
+        "純文字地圖的運作方式後",
+        "你大概就能體會為什麼我說",
+        "它特別適合拿來做上線前驗收",
+        "接下來我們就直接進入真實專案",
+        "手把手帶你看怎麼用一行指令把這套工具接進",
+        "Claude Code"
+      ],
+      "spoken_clauses": [
+        "理解了這個大腦配手腳加上",
+        "純文字地圖的運作方式後",
+        "你大概就能體會為什麼我說",
+        "它特別適合拿來做上線前驗收",
+        "接下來我們就直接進入真實專案",
+        "手把手帶你看怎麼用一行指令把這套工具接進",
+        "Claude Code"
+      ],
+      "visual_title": "從原理無縫銜接真實專案",
+      "visual_subtitle": "大腦配手腳加純文字地圖，最適合上線驗收",
+      "badge_text": "準備動手：一行指令接入",
+      "nodes": [
+        {
+          "label": "大腦配手腳架構",
+          "sub": "AI 負責思考修碼，Playwright 負責動",
+          "tag": "核心分工",
+          "metric": "432 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "純文字結構地圖",
+          "sub": "穩定、輕量且低成本的網頁狀態讀取方",
+          "tag": "底層優勢",
+          "metric": "185 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "上線前自動驗收",
+          "sub": "特別適合拿來做網站發布前的全流程把",
+          "tag": "最佳場景",
+          "metric": "19 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "一行指令快速接入",
+          "sub": "馬上進入終端機實作，快速接進",
+          "tag": "下一步",
+          "metric": "40,340 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "進入實戰環節",
+      "callout_body": "接下來直接帶你用一行指令接進 Claude Code 實測",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing amber AI module against dark matte blocks on #222224 background, conceptual editorial metaphor for Playwright MCP, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "這次我拿來實測的案例",
+        "是我們團隊下個月要辦一場線下",
+        "AI 工作坊的活動報名頁",
+        "網頁已經在本地電腦跑起來了",
+        "但正式對外公佈前",
+        "我們得確認桌機版跟手機版都能順利填表",
+        "按鈕跳轉正常，而且背後沒有藏著報錯"
+      ],
+      "spoken_clauses": [
+        "這次我拿來實測的案例",
+        "是我們團隊下個月要辦一場線下",
+        "AI工作坊的活動報名頁",
+        "網頁已經在本地電腦跑起來了",
+        "但正式對外公佈前",
+        "我們得確認桌機版跟手機版都能順利填表",
+        "按鈕跳轉正常，而且背後沒有藏著報錯"
+      ],
+      "visual_title": "實測案例：線下工作坊報名頁",
+      "visual_subtitle": "驗證桌機與手機版填表、跳轉與隱藏報錯",
+      "badge_text": "真實案例：上線前總體檢",
+      "nodes": [
+        {
+          "label": "工作坊報名頁",
+          "sub": "團隊下個月線下 AI 活動的真實上線網",
+          "tag": "實測專案",
+          "metric": "185 ★",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "桌機與手機雙測",
+          "sub": "確保不同螢幕尺寸都能正常顯示不跑版",
+          "tag": "驗收專案",
+          "metric": "19 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "表單填寫與跳轉",
+          "sub": "確認輸入資料與按下按鈕後能順利跳轉",
+          "tag": "互動測試",
+          "metric": "40,340 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "排查隱藏報錯",
+          "sub": "檢查畫面背後有沒有藏著看不見的程式",
+          "tag": "安全把關",
+          "metric": "3,512 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙端完整驗收",
+      "callout_body": "本地伺服器跑起來後，交給 AI 檢查表單與底層錯誤",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步要先把 Playwright MCP 接進 Claude Code",
+        "流程比你想像中簡單非常多",
+        "你不需要手動下載一堆安裝包",
+        "只要在 Claude Code 的",
+        "設定檔 mcpServers 裡面",
+        "透過 npx 去呼叫微軟官方的套件即可"
+      ],
+      "spoken_clauses": [
+        "第一步要先把Playwright MCP接進Claude Code",
+        "流程比你想像中簡單非常多",
+        "你不需要手動下載一堆安裝包",
+        "只要在Claude Code的",
+        "設定檔MCP Servers裡面",
+        "透過NPX去呼叫微軟官方的套件即可"
+      ],
+      "visual_title": "免手動安裝包的極簡設定",
+      "visual_subtitle": "在 mcpServers 設定檔用 npx 呼叫官方套件",
+      "badge_text": "設定檔：mcpServers",
+      "nodes": [
+        {
+          "label": "免手動下載安裝",
+          "sub": "不需要自己到處找安裝包或處理複雜依",
+          "tag": "極簡門檻",
+          "metric": "19 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "mcpServers 設定",
+          "sub": "在 Claude Code 的標準設定區塊加入",
+          "tag": "設定位置",
+          "metric": "40,340 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "npx 快速呼叫",
+          "sub": "自動拉取並執行最新版本，省去環境維",
+          "tag": "執行方式",
+          "metric": "npx",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "微軟官方套件",
+          "sub": "直接呼叫 @playwright/mcp@latest",
+          "tag": "套件來源",
+          "metric": "17 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "比想像中更簡單",
+      "callout_body": "不用手動下載一堆檔案，透過 npx 直接呼叫官方套件",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "  \"playwright\": {",
+        "    \"command\": \"npx\",",
+        "    \"args\": [\"@playwright/mcp@latest\"]"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "或者在終端機直接一行指令",
+        "把 npx 與 @playwright/mcp@latest",
+        "加進 Claude Code",
+        "不到 30 秒就完成",
+        "重啟後檢查工具列表",
+        "只要看到瀏覽器相關指令出現",
+        "就代表連線成功了"
+      ],
+      "spoken_clauses": [
+        "或者在終端機直接一行指令",
+        "把NPX與Playwright MCP latest",
+        "加進Claude Code",
+        "不到三十秒就完成",
+        "重啟後檢查工具列表",
+        "只要看到瀏覽器相關指令出現",
+        "就代表連線成功了"
+      ],
+      "visual_title": "終端機一行指令 30 秒搞定",
+      "visual_subtitle": "加入 @playwright/mcp@latest 並重啟確認",
+      "badge_text": "極速安裝：不到 30 秒",
+      "nodes": [
+        {
+          "label": "終端機一行指令",
+          "sub": "連設定檔都不用手改，直接貼上指令註",
+          "tag": "最快做法",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "npx 套件接入",
+          "sub": "將 npx 與 @playwright/mcp@latest",
+          "tag": "套件參數",
+          "metric": "3,512 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "30 秒完成安裝",
+          "sub": "整個連線與初始化流程不到半分鐘就結",
+          "tag": "耗時實測",
+          "metric": "< 30 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "確認工具列表",
+          "sub": "重啟後看到瀏覽器控制指令即代表連線",
+          "tag": "驗收步驟",
+          "metric": "4 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "檢查工具列表",
+      "callout_body": "重啟後看到瀏覽器相關指令出現，就代表連線成功",
+      "code_lines": [
+        "claude mcp add playwright npx @playwright/mcp@latest"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "環境接通後，我就直接用平常講話的方式對",
+        "Claude Code 下任務",
+        "我給它本地開發伺服器位址跟一組測試名單",
+        "請它打開工作坊報名頁",
+        "依序填入測試姓名、電子信箱與手機號碼",
+        "然後按下立即報名按鈕觀察結果"
+      ],
+      "spoken_clauses": [
+        "環境接通後，我就直接用平常講話的方式對",
+        "Claude Code下任務",
+        "我給它本地開發伺服器位址跟一組測試名單",
+        "請它打開工作坊報名頁",
+        "依序填入測試姓名、電子信箱與手機號碼",
+        "然後按下立即報名按鈕觀察結果"
+      ],
+      "visual_title": "用白話對 Claude Code 下任務",
+      "visual_subtitle": "給本地伺服器位址與測試名單，請它填表送出",
+      "badge_text": "自然語言驅動測試",
+      "nodes": [
+        {
+          "label": "口語下達指令",
+          "sub": "用平常講話的方式交代任務，不需特殊",
+          "tag": "互動方式",
+          "metric": "3,512 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "本地開發伺服器",
+          "sub": "提供本機預覽網址讓 AI 直接連進去測",
+          "tag": "測試目標",
+          "metric": "17 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "輸入測試名單",
+          "sub": "請它依序填入測試姓名、信箱與手機號",
+          "tag": "表單資料",
+          "metric": "3 個欄位",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "點擊立即報名",
+          "sub": "按下送出按鈕並持續觀察頁面反應與結",
+          "tag": "驗證動作",
+          "metric": "189 HN pts",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "像交代同事一樣",
+      "callout_body": "直接用平常講話方式指定網址、欄位資料與觀察目標",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "這時候神奇的事情就發生了",
+        "畫面上真的自己彈出一個乾淨的瀏覽器視窗",
+        "你可以親眼看到它自動讀取網頁結構",
+        "精準找到每個欄位把測試資料填進去",
+        "完全不需要我事先寫任何一行傳統測試腳本",
+        "它就像真人一樣在幫我點網頁"
+      ],
+      "spoken_clauses": [
+        "這時候神奇的事情就發生了",
+        "畫面上真的自己彈出一個乾淨的瀏覽器視窗",
+        "你可以親眼看到它自動讀取網頁結構",
+        "精準找到每個欄位把測試資料填進去",
+        "完全不需要我事先寫任何一行傳統測試腳本",
+        "它就像真人一樣在幫我點網頁"
+      ],
+      "visual_title": "零測試腳本的真人級自動操作",
+      "visual_subtitle": "自動彈出乾淨瀏覽器，精準找欄位填寫資料",
+      "badge_text": "實測亮點：免寫任何測試碼",
+      "nodes": [
+        {
+          "label": "彈出乾淨瀏覽器",
+          "sub": "系統自動開啟獨立無幹擾的測試視窗",
+          "tag": "即時畫面",
+          "metric": "17 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "自動讀取結構",
+          "sub": "底層秒速解析無障礙樹，鎖定每個欄位",
+          "tag": "精準解析",
+          "metric": "4 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "精準填入欄位",
+          "sub": "把測試姓名、信箱與電話準確輸入對應",
+          "tag": "自動填表",
+          "metric": "189 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "免寫測試腳本",
+          "sub": "不需事先撰寫任何一行傳統自動化測試",
+          "tag": "效率革命",
+          "metric": "0 行腳本",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "像真人在點網頁",
+      "callout_body": "親眼見證 AI 自動讀取結構並填表，完全不需預寫腳本",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "explainer",
+      "clauses": [
+        "結果第一輪實測馬上就立功了",
+        "當它點下送出按鈕時",
+        "畫面看起來停在原地沒有跳轉",
+        "如果是平常肉眼看可能還以為是網路慢",
+        "但 Claude Code 同時讀了瀏覽器的主控台報錯",
+        "一眼就抓出手機號碼格式驗證的邏輯寫反了"
+      ],
+      "spoken_clauses": [
+        "結果第一輪實測馬上就立功了",
+        "當它點下送出按鈕時",
+        "畫面看起來停在原地沒有跳轉",
+        "如果是平常肉眼看可能還以為是網路慢",
+        "但Claude Code同時讀了瀏覽器的主控台報錯",
+        "一眼就抓出手機號碼格式驗證的邏輯寫反了"
+      ],
+      "visual_title": "首輪實測立刻抓出隱藏 Bug",
+      "visual_subtitle": "讀主控台報錯，一眼抓出手機驗證邏輯寫反",
+      "badge_text": "實戰戰果：秒抓驗證邏輯錯誤",
+      "nodes": [
+        {
+          "label": "送出按鈕無反應",
+          "sub": "點擊報名後畫面停在原地沒有任何跳轉",
+          "tag": "異常現象",
+          "metric": "4 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "讀取主控臺報錯",
+          "sub": "Claude Code 同步檢視底層 Console",
+          "tag": "關鍵能力",
+          "metric": "189 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "抓出驗證寫反",
+          "sub": "一眼定位是手機號碼格式驗證的條件寫",
+          "tag": "精準診斷",
+          "metric": "5,240 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "首輪實測立功",
+          "sub": "避免上線後真實用戶無法報名的嚴重災",
+          "tag": "實戰價值",
+          "metric": "432 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "肉眼看不出的錯",
+      "callout_body": "畫面停住以為是網路慢，AI 讀報錯直接揪出程式元兇",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "explainer",
+      "clauses": [
+        "緊接著我再請它把瀏覽器",
+        "視窗寬度切換成手機版尺寸",
+        "模擬學員用手機滑報名頁的情境",
+        "它切換完一檢查",
+        "馬上回報最底下的",
+        "浮動報名按鈕被頁尾文字遮住了一半",
+        "這就是剛剛我們團隊夥伴手動點了",
+        "半天完全沒注意到的死角"
+      ],
+      "spoken_clauses": [
+        "緊接著我再請它把瀏覽器",
+        "視窗寬度切換成手機版尺寸",
+        "模擬學員用手機滑報名頁的情境",
+        "它切換完一檢查",
+        "馬上回報最底下的",
+        "浮動報名按鈕被頁尾文字遮住了一半",
+        "這就是剛剛我們團隊夥伴手動點了",
+        "半天完全沒注意到的死角"
+      ],
+      "visual_title": "手機版寬度自動切換驗收",
+      "visual_subtitle": "模擬學員手機滑動，揪出浮動按鈕被遮蔽死角",
+      "badge_text": "實戰抓蟲｜響應式排版死角",
+      "nodes": [
+        {
+          "label": "切換手機寬度",
+          "sub": "將視窗縮放至手機版尺寸模擬瀏覽",
+          "tag": "步驟一",
+          "metric": "375px",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "偵測浮動按鈕",
+          "sub": "掃描底部報名按鈕的實際可視區域",
+          "tag": "步驟二",
+          "metric": "5,240 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "揪出文字遮蔽",
+          "sub": "回報頁尾文字擋住按鈕一半的破版",
+          "tag": "異常點",
+          "metric": "432 Forks",
+          "icon": "check",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "秒抓人工漏網",
+      "callout_body": "AI 自動縮放視窗檢查，立刻抓出底部報名鈕被頁尾文字擋住",
+      "code_lines": [
+        "browser_resize --width 375 --height 812",
+        "check_overlap --target .floating-cta --against footer"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "報名頁實測上半場",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "explainer",
+      "clauses": [
+        "最過癮的是最後這一步",
+        "我不用複製任何錯誤訊息",
+        "直接叫 Claude Code",
+        "針對剛抓到的兩個問題去修改程式碼",
+        "改完再自己重開報名頁重跑一次驗收",
+        "前後不到 3 分鐘",
+        "表單順利跳轉到感謝頁",
+        "主控台也完全零報錯"
+      ],
+      "spoken_clauses": [
+        "最過癮的是最後這一步",
+        "我不用複製任何錯誤訊息",
+        "直接叫Claude Code",
+        "針對剛抓到的兩個問題去修改程式碼",
+        "改完再自己重開報名頁重跑一次驗收",
+        "前後不到三分鐘",
+        "表單順利跳轉到感謝頁",
+        "主控台也完全零報錯"
+      ],
+      "visual_title": "免複製報錯直接修完重測",
+      "visual_subtitle": "Claude Code 自主改碼並重跑驗收，3 分鐘零報錯",
+      "badge_text": "實測耗時｜不到 3 分鐘閉環",
+      "nodes": [
+        {
+          "label": "Claude Code 改碼",
+          "sub": "直接針對剛抓到的兩個問題修程式",
+          "tag": "修復",
+          "metric": "5,240 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "重開頁面驗收",
+          "sub": "修改後自動重新載入報名頁實測",
+          "tag": "複驗",
+          "metric": "432 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "跳轉感謝頁",
+          "sub": "表單順利送出且主控臺完全零報錯",
+          "tag": "過關",
+          "metric": "< 3 分鐘",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "全自動修復閉環",
+      "callout_body": "不用手動貼上錯誤訊息，改完程式碼自己重開網頁驗證跳轉成功",
+      "code_lines": [
+        "claude fix --issues form-redirect,mobile-cta-overlap",
+        "playwright verify --expect-url /thank-you --console-errors 0"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Playwright MCP",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "剛才那一輪體驗看起來很順對吧",
+        "但老實講，如果沒有建立正確的使用習慣",
+        "你拿去跑稍微複雜一點的專案",
+        "很快就會覺得 AI 變笨、甚至越改越亂",
+        "接下來我延續這個報名頁案例",
+        "跟你分享我實測總結出的 4 個核心基本功"
+      ],
+      "spoken_clauses": [
+        "剛才那一輪體驗看起來很順對吧",
+        "但老實講，如果沒有建立正確的使用習慣",
+        "你拿去跑稍微複雜一點的專案",
+        "很快就會覺得AI變笨、甚至越改越亂",
+        "接下來我延續這個報名頁案例",
+        "跟你分享我實測總結出的四個核心基本功"
+      ],
+      "visual_title": "駕馭 MCP 的四個基本功",
+      "visual_subtitle": "避免複雜專案越改越亂，建立穩定實戰操作習慣",
+      "badge_text": "實戰心法｜4 大核心基本功",
+      "nodes": [
+        {
+          "label": "資料夾邊界",
+          "sub": "鎖定獨立專案目錄避免誤改他檔",
+          "tag": "基本功 1",
+          "metric": "432 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "精簡 Context",
+          "sub": "拆小任務定期清空對話維持記憶清晰",
+          "tag": "基本功 2",
+          "metric": "185 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "操作權限控管",
+          "sub": "區分本地自動放行與正式站人工簽核",
+          "tag": "基本功 3",
+          "metric": "19 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "寫入 CLAUDE.md",
+          "sub": "把團隊驗收清單變成 AI 標準手冊",
+          "tag": "基本功 4",
+          "metric": "40,340 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "習慣決定穩定度",
+      "callout_body": "沒有正確邊界與記憶管理，專案一變複雜 AI 很快就會變笨",
+      "code_lines": [
+        "# 四大基本功：資料夾邊界 / 精簡 Context / 權限控管 / CLAUDE.md"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一個基本功，是劃清工作資料夾的邊界",
+        "就像你請水電師傅來修浴室",
+        "你一定只會帶他進浴室",
+        "不會把整棟房子的鑰匙全交給他",
+        "啟動 Claude Code 跑網頁驗收時",
+        "務必在報名頁那個獨立專案資料夾裡面啟動"
+      ],
+      "spoken_clauses": [
+        "第一個基本功，是劃清工作資料夾的邊界",
+        "就像你請水電師傅來修浴室",
+        "你一定只會帶他進浴室",
+        "不會把整棟房子的鑰匙全交給他",
+        "啟動Claude Code跑網頁驗收時",
+        "務必在報名頁那個獨立專案資料夾裡面啟動"
+      ],
+      "visual_title": "基本功一：劃清資料夾邊界",
+      "visual_subtitle": "像修浴室只給浴室鑰匙，在獨立專案目錄啟動",
+      "badge_text": "基本功 1｜工作目錄隔離",
+      "nodes": [
+        {
+          "label": "獨立專案目錄",
+          "sub": "只讓 AI 看見報名頁相關程式碼檔案",
+          "tag": "範圍",
+          "metric": "185 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "水電師傅比喻",
+          "sub": "修浴室只帶進浴室不交整棟樓鑰匙",
+          "tag": "心法",
+          "metric": "19 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code 啟動",
+          "sub": "於指定資料夾內開啟網頁驗收流程",
+          "tag": "執行",
+          "metric": "40,340 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最小權限原則",
+      "callout_body": "務必切進報名頁獨立資料夾再啟動 Claude Code，別交出整臺電腦",
+      "code_lines": [
+        "cd ./workshop-signup-page",
+        "claude"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "這樣做的最大好處",
+        "是 AI 在修按鈕跑版或表單驗證時",
+        "視線只會鎖定在這個報名頁的檔案裡",
+        "完全不會誤改到你電腦裡其他活動頁或共用元件",
+        "同時我們也可以替每次驗收開一個乾淨的",
+        "測試分頁，避免跟舊資料互相干擾"
+      ],
+      "spoken_clauses": [
+        "這樣做的最大好處",
+        "是AI在修按鈕跑版或表單驗證時",
+        "視線只會鎖定在這個報名頁的檔案裡",
+        "完全不會誤改到你電腦裡其他活動頁或共用元件",
+        "同時我們也可以替每次驗收開一個乾淨的",
+        "測試分頁，避免跟舊資料互相干擾"
+      ],
+      "visual_title": "鎖定視線與乾淨測試分頁",
+      "visual_subtitle": "避免誤改共用元件，每次驗收都用獨立分頁隔離",
+      "badge_text": "實作好處｜零汙染測試環境",
+      "nodes": [
+        {
+          "label": "鎖定報名頁檔",
+          "sub": "修按鈕與表單時不碰其他活動頁",
+          "tag": "檔案面",
+          "metric": "19 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "保護共用元件",
+          "sub": "避免連帶改壞全站共用的介面模組",
+          "tag": "安全面",
+          "metric": "40,340 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨測試分頁",
+          "sub": "每次驗收開新分頁避開舊資料幹擾",
+          "tag": "瀏覽器",
+          "metric": "3,512 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙重隔離防幹擾",
+      "callout_body": "檔案只改報名頁、瀏覽器開乾淨分頁，徹底避開舊快取與共用檔風險",
+      "code_lines": [
+        "browser_new_tab --url http://localhost:3000/signup --clean-sessi"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二個基本功，是學會精簡 Context",
+        "也就是管理 AI 的短期記憶容量",
+        "雖然 Playwright MCP 已經改用純文字的網頁結構樹",
+        "但如果你讓它連續逛了 10 個不同頁面",
+        "回傳的結構資料還是會把對話視窗塞得很滿"
+      ],
+      "spoken_clauses": [
+        "第二個基本功，是學會精簡Context",
+        "也就是管理AI的短期記憶容量",
+        "雖然Playwright MCP已經改用純文字的網頁結構樹",
+        "但如果你讓它連續逛了十個不同頁面",
+        "回傳的結構資料還是會把對話視窗塞得很滿"
+      ],
+      "visual_title": "基本功二：管理短期記憶容量",
+      "visual_subtitle": "純文字結構樹雖輕量，連逛 10 頁仍會塞爆 Context",
+      "badge_text": "基本功 2｜Context 體積控制",
+      "nodes": [
+        {
+          "label": "純文字結構樹",
+          "sub": "Playwright MCP 改用文字樹取代截圖",
+          "tag": "機制",
+          "metric": "40,340 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "連逛十個頁面",
+          "sub": "連續回傳多頁結構會快速堆高字數",
+          "tag": "痛點",
+          "metric": "10 頁上限",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "精簡 Context",
+          "sub": "主動控管 AI 短期記憶避免判斷失準",
+          "tag": "對策",
+          "metric": "17 ★",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別把記憶塞到滿",
+      "callout_body": "即使改用無障礙結構樹，連續操作太多頁面還是會吃光對話視窗",
+      "code_lines": [
+        "# Accessibility Tree 回傳量會隨瀏覽頁數快速累積",
+        "/context"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "我的習慣是把驗收拆成小任務",
+        "例如先專心驗收報名表單與錯誤提示",
+        "修完確認沒問題後",
+        "就用內建的清空指令把對話整理乾淨",
+        "下一輪再來測手機版排版與感謝頁跳轉",
+        "保持短期記憶清爽",
+        "AI 的判斷準確度才會維持在巔峰"
+      ],
+      "spoken_clauses": [
+        "我的習慣是把驗收拆成小任務",
+        "例如先專心驗收報名表單與錯誤提示",
+        "修完確認沒問題後",
+        "就用內建的清空指令把對話整理乾淨",
+        "下一輪再來測手機版排版與感謝頁跳轉",
+        "保持短期記憶清爽",
+        "AI的判斷準確度才會維持在巔峰"
+      ],
+      "visual_title": "拆小任務搭配定期清空指令",
+      "visual_subtitle": "先測表單再清空記憶，下一輪專心驗手機版排版",
+      "badge_text": "實戰節奏｜分輪清空保精準",
+      "nodes": [
+        {
+          "label": "拆成小任務",
+          "sub": "第一輪只專心測報名錶單與錯誤提示",
+          "tag": "回合一",
+          "metric": "3,512 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "執行清空指令",
+          "sub": "修完確認過關就立刻把對話整理乾淨",
+          "tag": "重置",
+          "metric": "17 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "測手機與跳轉",
+          "sub": "下一輪用全新記憶驗收排版與感謝頁",
+          "tag": "回合二",
+          "metric": "4 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "清爽記憶最準確",
+      "callout_body": "每測完一個模組就用清空指令重置對話，AI 判斷力才能維持巔峰",
+      "code_lines": [
+        "# 第一輪：驗收報名表單與錯誤提示",
+        "/clear",
+        "# 第二輪：驗收手機版排版與感謝頁跳轉"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功，是做好瀏覽器操作的權限控管",
+        "你可以把權限想像成公司的財務簽核流程",
+        "平常讓 AI 在本地測試網址點按鈕",
+        "填寫我們準備好的假名單",
+        "這種安全無害的動作可以直接放行",
+        "整個驗收跑起來才夠流暢"
+      ],
+      "spoken_clauses": [
+        "第三個基本功，是做好瀏覽器操作的權限控管",
+        "你可以把權限想像成公司的財務簽核流程",
+        "平常讓AI在本地測試網址點按鈕",
+        "填寫我們準備好的假名單",
+        "這種安全無害的動作可以直接放行",
+        "整個驗收跑起來才夠流暢"
+      ],
+      "visual_title": "基本功三：瀏覽器權限控管",
+      "visual_subtitle": "像公司財務簽核，本地測試與假名單直接放行",
+      "badge_text": "基本功 3｜分級權限放行",
+      "nodes": [
+        {
+          "label": "財務簽核比喻",
+          "sub": "依操作風險高低決定自動或人工審核",
+          "tag": "心法",
+          "metric": "17 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "本地測試網址",
+          "sub": "於本機開發環境操作不影響線上學員",
+          "tag": "環境",
+          "metric": "4 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "自動放行假單",
+          "sub": "點擊按鈕與填寫測試假名單直接通過",
+          "tag": "效率",
+          "metric": "189 HN pts",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "低風險動作自動跑",
+      "callout_body": "在本地網址點按鈕、填假名單安全無害，直接放行流程才夠順暢",
+      "code_lines": [
+        "# Localhost 測試環境：允許自動點擊與填寫測試假資料",
+        "allow: browser_click, browser_type (scope: localhost)"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "explainer",
+      "clauses": [
+        "但只要牽涉到連線外部正式網址",
+        "登入真實會員帳號",
+        "或是點下會真的扣款與寄出通知信的送出按鈕",
+        "就一定要設成人工確認模式",
+        "讓 AI 停在最後一步問你是否執行",
+        "這樣既享受自動化效率",
+        "又把風險牢牢鎖在可控範圍內"
+      ],
+      "spoken_clauses": [
+        "但只要牽涉到連線外部正式網址",
+        "登入真實會員帳號",
+        "或是點下會真的扣款與寄出通知信的送出按鈕",
+        "就一定要設成人工確認模式",
+        "讓AI停在最後一步問你是否執行",
+        "這樣既享受自動化效率",
+        "又把風險牢牢鎖在可控範圍內"
+      ],
+      "visual_title": "正式環境必開人工確認模式",
+      "visual_subtitle": "涉及正式網址、真實帳號、扣款與寄信一律攔截",
+      "badge_text": "安全紅線｜最後一步人工簽核",
+      "nodes": [
+        {
+          "label": "外部正式網址",
+          "sub": "連線真實上線站點時強制進入警戒",
+          "tag": "紅線 1",
+          "metric": "4 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "登入真實帳號",
+          "sub": "避免 AI 誤動真實會員資料與設定",
+          "tag": "紅線 2",
+          "metric": "189 HN pts",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "扣款與通知信",
+          "sub": "點擊交易或寄信按鈕前強制暫停詢問",
+          "tag": "紅線 3",
+          "metric": "5,240 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "可控自動化",
+          "sub": "兼顧自動化測試速度與團隊營運安全",
+          "tag": "平衡",
+          "metric": "432 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "效率與風控兼得",
+      "callout_body": "讓 AI 停在送出前問你是否執行，把不可逆風險牢牢鎖在可控範圍",
+      "code_lines": [
+        "# Production 紅線：外部正式站 / 真實帳號 / 扣款與寄信",
+        "require_approval: submit_payment, send_email, prod_login"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭它的四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "第四個基本功，是把團隊的驗收清單寫進專案裡",
+        "的 CLAUDE.md 檔案",
+        "你可以把它當成新人報到時的標準作業手冊",
+        "裡面寫清楚每次都要測 375 像素的手機寬度",
+        "主控台不能有紅字報錯",
+        "之後只要說跑一次上線前驗收",
+        "AI 就會照表操課"
+      ],
+      "spoken_clauses": [
+        "第四個基本功，是把團隊的驗收清單寫進專案裡",
+        "的Claude點MD檔案",
+        "你可以把它當成新人報到時的標準作業手冊",
+        "裡面寫清楚每次都要測三百七十五像素的手機寬度",
+        "主控台不能有紅字報錯",
+        "之後只要說跑一次上線前驗收",
+        "AI就會照表操課"
+      ],
+      "visual_title": "基本功四：驗收清單寫入規則",
+      "visual_subtitle": "把 CLAUDE.md 當新人手冊，一句話自動照表操課",
+      "badge_text": "基本功 4｜標準化驗收 SOP",
+      "nodes": [
+        {
+          "label": "寫進 CLAUDE.md",
+          "sub": "將團隊驗收清單固化成專案說明檔",
+          "tag": "手冊",
+          "metric": "189 HN pts",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "必測手機寬度",
+          "sub": "明定每次上線前必查 375 像素排版",
+          "tag": "規則 1",
+          "metric": "375px",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "主控臺零紅字",
+          "sub": "要求瀏覽器 Console 不得出現任何報",
+          "tag": "規則 2",
+          "metric": "0 Errors",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次撰寫永久複用",
+      "callout_body": "把 375px 手機寬度與零紅字規範寫進 CLAUDE.md，之後免重複叮嚀",
+      "code_lines": [
+        "# CLAUDE.md 上線前驗收規範",
+        "- 必測 375px 手機版寬度排版無遮蔽",
+        "- 瀏覽器 Console 必須完全零紅字報錯"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "explainer",
+      "clauses": [
+        "當你把前面四個基本功都跑順之後",
+        "工作坊報名頁的基本驗收已經沒問題了",
+        "但我自己這幾天實際跑下來發現",
+        "如果只拿 Playwright MCP 來單點測試其實有點可惜",
+        "把它跟其他開源工具串起來",
+        "才是真正省時間的開始"
+      ],
+      "spoken_clauses": [
+        "當你把前面四個基本功都跑順之後",
+        "工作坊報名頁的基本驗收已經沒問題了",
+        "但我自己這幾天實際跑下來發現",
+        "如果只拿Playwright MCP來單點測試其實有點可惜",
+        "把它跟其他開源工具串起來",
+        "才是真正省時間的開始"
+      ],
+      "visual_title": "串聯開源生態的進階組合技",
+      "visual_subtitle": "不只單點測試，把 Playwright MCP 串成完整工作流",
+      "badge_text": "進階玩法｜開源工具組合拳",
+      "nodes": [
+        {
+          "label": "design-extract",
+          "sub": "抽取網站設計規範自動比對品牌色",
+          "tag": "組合 1",
+          "metric": "5,240 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "YAML 測試劇本",
+          "sub": "用純文字腳本讓非技術人也能讀懂",
+          "tag": "組合 2",
+          "metric": "185 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Docker 背景巡檢",
+          "sub": "打包進容器定時站崗並支援網頁監看",
+          "tag": "組合 3",
+          "metric": "185 ★",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "串聯才真正省時",
+      "callout_body": "單點驗收只是起點，結合設計規範、劇本與容器巡檢才能發揮威力",
+      "code_lines": [
+        "Playwright MCP + design-extract + YAML 劇本 + noVNC 容器"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一個我很推薦的組合技",
+        "是搭配 GitHub 上有 5,240",
+        "顆星的 design-extract",
+        "你可以把它簡單理解成網頁的配色與排版掃描儀",
+        "只要一行指令就能把參考網站的字體",
+        "間距跟色票整套抽出來變成標準設計規範"
+      ],
+      "spoken_clauses": [
+        "第一個我很推薦的組合技",
+        "是搭配GitHub上有五千兩百四十",
+        "顆星的design extract",
+        "你可以把它簡單理解成網頁的配色與排版掃描儀",
+        "只要一行指令就能把參考網站的字體",
+        "間距跟色票整套抽出來變成標準設計規範"
+      ],
+      "visual_title": "組合一：design-extract 抽規範",
+      "visual_subtitle": "網頁配色與排版掃描儀，一行指令抽出標準設計系統",
+      "badge_text": "GitHub 5,240 ★｜設計規",
+      "nodes": [
+        {
+          "label": "design-extract",
+          "sub": "GitHub 破 5,240 顆星的設計抽取工具",
+          "tag": "開源",
+          "metric": "5,240 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "掃描字體色票",
+          "sub": "自動整理網站字體、間距與完整色票",
+          "tag": "抽取",
+          "metric": "185 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "標準設計規範",
+          "sub": "輸出結構化設計檔供 AI 精準對照",
+          "tag": "產出",
+          "metric": "19 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一行掃出設計系統",
+      "callout_body": "自動提取字體、間距與色票成 DTCG 規範，直接供 Claude Code 讀取",
+      "code_lines": [
+        "# Manavarya09/design-extract (5,240 Stars)",
+        "npx design-extract https://your-brand-site.com"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "回到我們線下工作坊的報名頁",
+        "我們團隊不寫程式的",
+        "營運夥伴原本每次都要拿",
+        "截圖比對品牌色有沒有跑掉",
+        "現在接上 design-extract",
+        "搭配 Playwright MCP Claude Code",
+        "就能自己比對新版頁面跟官方規範差在哪裡",
+        "並直接修好"
+      ],
+      "spoken_clauses": [
+        "回到我們線下工作坊的報名頁",
+        "我們團隊不寫程式的",
+        "營運夥伴原本每次都要拿",
+        "截圖比對品牌色有沒有跑掉",
+        "現在接上design extract",
+        "搭配Playwright MCP Claude Code",
+        "就能自己比對新版頁面跟官方規範差在哪裡",
+        "並直接修好"
+      ],
+      "visual_title": "營運免肉眼截圖比對品牌色",
+      "visual_subtitle": "接上 design-extract 與 Playwright MCP 自動比對並",
+      "badge_text": "團隊實戰｜營運夥伴零負擔",
+      "nodes": [
+        {
+          "label": "告別肉眼截圖",
+          "sub": "省去營運夥伴手動比對品牌色的工時",
+          "tag": "痛點",
+          "metric": "185 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "雙 MCP 串聯",
+          "sub": "design-extract 搭配 Playwright",
+          "tag": "架構",
+          "metric": "19 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "差異直接修好",
+          "sub": "Claude Code 找出跑版與色差並立即修",
+          "tag": "結果",
+          "metric": "40,340 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "視覺差異自動修好",
+      "callout_body": "不用再拿截圖肉眼核對色差，Claude Code 自己比對規範直接改碼",
+      "code_lines": [
+        "claude compare --design-tokens ./tokens.json --url http://localh"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二個實戰組合",
+        "是把口語交代的驗收清單變成結構化的劇本",
+        "社群上有個 185 顆星的開源專案叫",
+        "claude-code-playwright-mcp-test",
+        "它把原本要寫程式的測試步驟改成用",
+        "YAML 文字檔來寫",
+        "非技術人員也看得懂"
+      ],
+      "spoken_clauses": [
+        "第二個實戰組合",
+        "是把口語交代的驗收清單變成結構化的劇本",
+        "社群上有個一百八十五顆星的開源專案叫",
+        "claude code playwright mcp test",
+        "它把原本要寫程式的測試步驟改成用",
+        "YAML文字檔來寫",
+        "非技術人員也看得懂"
+      ],
+      "visual_title": "組合二：口語清單變 YAML 劇本",
+      "visual_subtitle": "把測試步驟改寫成結構化文字檔，非技術人員也看得懂",
+      "badge_text": "社群開源 185 ★｜低門檻劇本",
+      "nodes": [
+        {
+          "label": "口語轉結構化",
+          "sub": "把原本口頭交代的清單固化成標準劇本",
+          "tag": "升級",
+          "metric": "19 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "YAML 純文字檔",
+          "sub": "不寫複雜程式碼，用純文字描述步驟",
+          "tag": "格式",
+          "metric": "185 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "非技術人友善",
+          "sub": "營運與企劃夥伴都能直接閱讀與維護",
+          "tag": "協作",
+          "metric": "3,512 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不懂程式也能看懂",
+      "callout_body": "透過 claude-code-playwright-mcp-test 把口語驗收變成可重",
+      "code_lines": [
+        "# claude-code-playwright-mcp-test (185 Stars)",
+        "steps:\n  - open: /signup\n  - fill: { field: email, value: test@d"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S2.png",
+      "live_video_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "它的聰明之處在於結合了 Playwright MCP",
+        "動態分配給每個按鈕的 ref_id",
+        "你可以把 ref_id 想像成飯店房間的門牌號碼",
+        "AI 不用自己瞎猜網頁原始碼的標籤",
+        "只要照著門牌號碼點",
+        "網頁版面微調也不容易整個報錯"
+      ],
+      "spoken_clauses": [
+        "它的聰明之處在於結合了Playwright MCP",
+        "動態分配給每個按鈕的ref ID",
+        "你可以把ref ID想像成飯店房間的門牌號碼",
+        "AI不用自己瞎猜網頁原始碼的標籤",
+        "只要照著門牌號碼點",
+        "網頁版面微調也不容易整個報錯"
+      ],
+      "visual_title": "動態 ref_id 門牌號碼定位法",
+      "visual_subtitle": "不用瞎猜網頁原始碼標籤，版面微調也不容易報錯",
+      "badge_text": "技術亮點｜動態元素精準定位",
+      "nodes": [
+        {
+          "label": "動態 ref_id",
+          "sub": "Playwright MCP 自動替每個按鈕編號",
+          "tag": "核心",
+          "metric": "40,340 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "飯店門牌比喻",
+          "sub": "AI 直接照房號點擊不用硬背原始碼",
+          "tag": "白話",
+          "metric": "3,512 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "版面微調抗震",
+          "sub": "前端樣式小幅改動也不容易整組報錯",
+          "tag": "優勢",
+          "metric": "17 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "照門牌點最穩健",
+      "callout_body": "Playwright MCP 動態配發 ref_id，就像飯店房號讓 AI 精準點擊不迷",
+      "code_lines": [
+        "browser_click --ref e42  # 對應「立即報名」按鈕門牌號"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "再來是第三個進階玩法",
+        "當報名頁正式上線後",
+        "你總不可能每天早上自己手動開",
+        "Claude Code 跑一次檢查吧",
+        "這時候就可以用到另一個叫",
+        "mcp-playwright-novnc 的開源工具",
+        "把整套瀏覽器打包進 Docker 容器裡在背景運作"
+      ],
+      "spoken_clauses": [
+        "再來是第三個進階玩法",
+        "當報名頁正式上線後",
+        "你總不可能每天早上自己手動開",
+        "Claude Code跑一次檢查吧",
+        "這時候就可以用到另一個叫",
+        "mcp playwright no VNC的開源工具",
+        "把整套瀏覽器打包進Docker容器裡在背景運作"
+      ],
+      "visual_title": "組合三：Docker 背景定時巡檢",
+      "visual_subtitle": "用 mcp-playwright-novnc 把整套瀏覽器打包進容器運作",
+      "badge_text": "上線後必備｜背景無人值守",
+      "nodes": [
+        {
+          "label": "上線後維運",
+          "sub": "解決報名頁正式發布後的日常檢查痛點",
+          "tag": "場景",
+          "metric": "3,512 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "novnc 開源工具",
+          "sub": "將微軟 Playwright MCP 與虛擬螢幕整",
+          "tag": "專案",
+          "metric": "17 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Docker 背景跑",
+          "sub": "打包進容器常駐背景不佔用桌面操作",
+          "tag": "部署",
+          "metric": "4 Forks",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別每天手動開測",
+      "callout_body": "報名頁上線後交給 Docker 容器在背景自動跑，不用每天人工盯場",
+      "code_lines": [
+        "# xtr-dev/mcp-playwright-novnc",
+        "docker compose up -d playwright-display"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "很多人聽到 Docker 跟",
+        "noVNC 可能會覺得很硬核",
+        "其實你可以把它理解成在電腦角落開一臺獨立的",
+        "迷你虛擬電視",
+        "這臺電視預設會開 1920 乘 1080 的畫面",
+        "平常默默幫你定時巡檢報名頁有沒有掛掉",
+        "想看的時候開網頁就能直播監看"
+      ],
+      "spoken_clauses": [
+        "很多人聽到Docker跟",
+        "no VNC可能會覺得很硬核",
+        "其實你可以把它理解成在電腦角落開一臺獨立的",
+        "迷你虛擬電視",
+        "這臺電視預設會開一千九百二十乘一千零八十的畫面",
+        "平常默默幫你定時巡檢報名頁有沒有掛掉",
+        "想看的時候開網頁就能直播監看"
+      ],
+      "visual_title": "迷你虛擬電視即時直播監看",
+      "visual_subtitle": "預設 1920x1080 畫面默默巡檢，開網頁就能隨時看直播",
+      "badge_text": "白話轉譯｜noVNC 虛擬螢幕",
+      "nodes": [
+        {
+          "label": "迷你虛擬電視",
+          "sub": "在電腦背景獨立運行的虛擬顯示畫面",
+          "tag": "比喻",
+          "metric": "17 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "高畫質預設值",
+          "sub": "預設開啟 1920 乘 1080 標準桌面解析",
+          "tag": "規格",
+          "metric": "1920x1080",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "網頁直播監看",
+          "sub": "平常默默巡檢，想確認時開網頁就能看",
+          "tag": "監控",
+          "metric": "189 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "透明可控不黑箱",
+      "callout_body": "把 Docker 加 noVNC 想成角落的迷你電視，平常自動巡檢、想看隨時連",
+      "code_lines": [
+        "SCREEN_WIDTH=1920",
+        "SCREEN_HEIGHT=1080",
+        "# 開啟瀏覽器即可透過 noVNC 觀看即時畫面"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化的組合技",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己實測把這套巡檢設成每天早上",
+        "九點自動跑一次",
+        "只要報名表單送出異常或是手機版跑版",
+        "系統就會把錯誤截圖跟主控台紀錄整理好回報",
+        "從原本手動截圖除錯",
+        "進化到半自動站崗守夜",
+        "這才是 Agent 工作流最有感的地方"
+      ],
+      "spoken_clauses": [
+        "我自己實測把這套巡檢設成每天早上",
+        "九點自動跑一次",
+        "只要報名表單送出異常或是手機版跑版",
+        "系統就會把錯誤截圖跟主控台紀錄整理好回報",
+        "從原本手動截圖除錯",
+        "進化到半自動站崗守夜",
+        "這才是Agent工作流最有感的地方"
+      ],
+      "visual_title": "每日九點自動站崗守夜",
+      "visual_subtitle": "表單異常或手機跑版自動截圖回報，真正 Agent 工作流",
+      "badge_text": "實測排程｜每天 09:00 自動巡檢",
+      "nodes": [
+        {
+          "label": "每日九點排程",
+          "sub": "固定時間自動觸發報名頁全流程檢查",
+          "tag": "定時",
+          "metric": "09:00",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "異常自動回報",
+          "sub": "表單故障或跑版時附上截圖與報錯紀錄",
+          "tag": "告警",
+          "metric": "截圖+Log",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "半自動站崗",
+          "sub": "從手動除錯升級成持續守夜工作流",
+          "tag": "進化",
+          "metric": "5,240 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從手動進化到守夜",
+      "callout_body": "有異常自動整理錯誤截圖與主控台紀錄回報，半自動守夜最有感",
+      "code_lines": [
+        "# 每日 09:00 定時執行報名頁全流程健康檢查",
+        "0 9 * * * run-playwright-healthcheck --report-on-fail"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "聊完這麼多實戰功能",
+        "我一定要先幫大家踩一下煞車",
+        "老實講剛推出時我也覺得 Playwright MCP",
+        "好像什麼場景都能無腦套",
+        "但實際燒了幾天 Token 下來",
+        "你一定要搞懂它跟其他工具的生態位差異",
+        "不然帳單真的會很有感"
+      ],
+      "spoken_clauses": [
+        "聊完這麼多實戰功能",
+        "我一定要先幫大家踩一下煞車",
+        "老實講剛推出時我也覺得Playwright MCP",
+        "好像什麼場景都能無腦套",
+        "但實際燒了幾天Token下來",
+        "你一定要搞懂它跟其他工具的生態位差異",
+        "不然帳單真的會很有感"
+      ],
+      "visual_title": "踩煞車：先看生態位與成本",
+      "visual_subtitle": "別無腦全套 Playwright MCP，搞懂差異才不會燒爆帳單",
+      "badge_text": "實測提醒｜Token 帳單預警",
+      "nodes": [
+        {
+          "label": "避免無腦套用",
+          "sub": "不是所有自動化場景都該直接接 MCP",
+          "tag": "反思",
+          "metric": "189 HN pts",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "Token 消耗有感",
+          "sub": "高頻率實測幾天後帳單成本相當明顯",
+          "tag": "成本",
+          "metric": "5,240 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "釐清生態定位",
+          "sub": "搞懂與 CLI 及 Skill 的分工最省錢",
+          "tag": "策略",
+          "metric": "432 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具要用在刀口上",
+      "callout_body": "實測燒了幾天 Token 後發現，不是每個場景都適合直接硬接 MCP",
+      "code_lines": [
+        "# 選型前必問：這個任務真的需要常駐載入完整 MCP 工具集嗎？"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "explainer",
+      "clauses": [
+        "其實連微軟官方自己在 Playwright MCP",
+        "破 40,340 顆星的說明文件裡都很誠實地提醒",
+        "如果你用的是寫程式的 Coding Agent",
+        "有時候直接改用 Playwright CLI 搭配 Skill",
+        "表現反而會比硬接 MCP 還要省事"
+      ],
+      "spoken_clauses": [
+        "其實連微軟官方自己在Playwright MCP",
+        "破四萬零三百四十顆星的說明文件裡都很誠實地提醒",
+        "如果你用的是寫程式的Coding Agent",
+        "有時候直接改用Playwright CLI搭配Skill",
+        "表現反而會比硬接MCP還要省事"
+      ],
+      "visual_title": "微軟官方提醒：CLI 加 Skill",
+      "visual_subtitle": "破 40,340 顆星文件坦言，Coding Agent 有時用 CLI 更省事",
+      "badge_text": "官方文件｜40,340 ★ 誠實建議",
+      "nodes": [
+        {
+          "label": "微軟官方文件",
+          "sub": "40,340 顆星專案主頁直接給出選型提",
+          "tag": "出處",
+          "metric": "40,340 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "Coding Agent",
+          "sub": "像 Claude Code 這類會寫指令的代理",
+          "tag": "對象",
+          "metric": "432 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "CLI 搭配 Skill",
+          "sub": "直接呼叫命令列搭配技能檔反而更省事",
+          "tag": "方案",
+          "metric": "185 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "官方點破替代路線",
+      "callout_body": "若使用寫程式的 Coding Agent，直接用 Playwright CLI 配 Sk",
+      "code_lines": [
+        "# microsoft/playwright-mcp README 官方說明",
+        "# Coding Agent 可評估改用 Playwright CLI + SKILLS"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Playwright MCP",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "explainer",
+      "clauses": [
+        "這件事在 Hacker News 上也引發過 189 分",
+        "45 則留言的熱烈討論",
+        "有個開發者就開源了 playwright-skill",
+        "核心痛點很單純：每次啟動 MCP",
+        "都會把一大堆瀏覽器操作說明塞進對話記憶裡",
+        "還沒開始幹活 Context 就先少了一大截"
+      ],
+      "spoken_clauses": [
+        "這件事在Hacker News上也引發過一百八十九分",
+        "四十五則留言的熱烈討論",
+        "有個開發者就開源了playwright skill",
+        "核心痛點很單純：每次啟動MCP",
+        "都會把一大堆瀏覽器操作說明塞進對話記憶裡",
+        "還沒開始幹活Context就先少了一大截"
+      ],
+      "visual_title": "HN 熱議：MCP 吃掉初始記憶",
+      "visual_subtitle": "開發者開源 playwright-skill，解決啟動先扣一大截 Context",
+      "badge_text": "Hacker News｜189 分 ",
+      "nodes": [
+        {
+          "label": "HN 社群熱議",
+          "sub": "累積 189 分與 45 則開發者實戰討論",
+          "tag": "焦點",
+          "metric": "189 分",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "playwright-skill",
+          "sub": "開源替代方案主打比 MCP 更省",
+          "tag": "開源",
+          "metric": "185 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "初始記憶損耗",
+          "sub": "啟動 MCP 會先灌入大量工具說明佔空間",
+          "tag": "痛點",
+          "metric": "吃 Context",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "還沒幹活先扣記憶",
+      "callout_body": "每次啟動 MCP 都會先塞進大量操作說明，讓對話記憶平白少了一大截",
+      "code_lines": [
+        "# Show HN: lackeyjb/playwright-skill (189 pts / 45 comments)",
+        "# Less context overhead than playwright-MCP"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "我們直接拿大家最常用的三個工具來橫向對比",
+        "第一個是一般網頁版 ChatGPT",
+        "每月 $20 美金，它最大的限制是沒辦法直接碰你的",
+        "本機檔案跟瀏覽器",
+        "只能靠你貼程式碼跟截圖一問一答",
+        "所以我只拿它來發想工作坊文案跟大綱"
+      ],
+      "spoken_clauses": [
+        "我們直接拿大家最常用的三個工具來橫向對比",
+        "第一個是一般網頁版ChatGPT",
+        "每月二十美金，它最大的限制是沒辦法直接碰你的",
+        "本機檔案跟瀏覽器",
+        "只能靠你貼程式碼跟截圖一問一答",
+        "所以我只拿它來發想工作坊文案跟大綱"
+      ],
+      "visual_title": "三大 AI 工具橫向定位",
+      "visual_subtitle": "網頁版 ChatGPT 適合前期發想文案大綱",
+      "badge_text": "月費 $20 / 對話型",
+      "nodes": [
+        {
+          "label": "網頁版 ChatGPT",
+          "sub": "每月 $20 訂閱，純瀏覽器一問一答",
+          "tag": "發想層",
+          "metric": "$20/月",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "無法讀本機檔案",
+          "sub": "需手動複製貼上程式碼與畫面截圖",
+          "tag": "主要限制",
+          "metric": "19 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "工作坊文案發想",
+          "sub": "專注產出活動大綱、結構與初版文案",
+          "tag": "最佳用途",
+          "metric": "40,340 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "適用邊界清楚",
+      "callout_body": "無法直接操作本機檔案與瀏覽器，適合發想文案與企劃",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二個是 Claude Code 搭配 Playwright MCP",
+        "這是目前互動式除錯體驗最順手的組合",
+        "當你的報名頁出現奇怪的按鈕無反應",
+        "需要 AI 邊看畫面結構",
+        "邊改程式碼、邊即時重跑確認",
+        "這時候用 MCP 就能省下你大量來回貼圖的時間"
+      ],
+      "spoken_clauses": [
+        "第二個是Claude Code搭配Playwright MCP",
+        "這是目前互動式除錯體驗最順手的組合",
+        "當你的報名頁出現奇怪的按鈕無反應",
+        "需要AI邊看畫面結構",
+        "邊改程式碼、邊即時重跑確認",
+        "這時候用MCP就能省下你大量來回貼圖的時間"
+      ],
+      "visual_title": "互動除錯首選組合",
+      "visual_subtitle": "Claude Code 搭配 Playwright MCP 即時抓蟲",
+      "badge_text": "40,340 ★ 官方 MCP",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "直接讀寫專案程式碼並即時執行修正",
+          "tag": "核心引擎",
+          "metric": "19 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Playwright MCP",
+          "sub": "透過無障礙結構樹即時檢視頁面狀態",
+          "tag": "官方介面",
+          "metric": "v0.0.86",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "邊看邊改即時測",
+          "sub": "按鈕無反應時自動重跑驗證，免貼截圖",
+          "tag": "互動除錯",
+          "metric": "3,512 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省去反覆截圖",
+      "callout_body": "邊看網頁結構樹邊改碼重跑，按鈕失靈一次定位排除",
+      "code_lines": [
+        "npx @playwright/mcp@latest"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個是 Codex",
+        "或是 Claude Code 改搭",
+        "Playwright CLI 與開源 Skill",
+        "你可以把 MCP 想像成請設計師坐在旁邊邊看邊調",
+        "而 CLI 加 Skill，就像交給工程師一份標準作業手冊",
+        "適合拿來跑固定腳本跟每天重複的回歸驗收"
+      ],
+      "spoken_clauses": [
+        "第三個是Codex",
+        "或是Claude Code改搭",
+        "Playwright CLI與開源Skill",
+        "你可以把MCP想像成請設計師坐在旁邊邊看邊調",
+        "而CLI加Skill，就像交給工程師一份標準作業手冊",
+        "適合拿來跑固定腳本跟每天重複的回歸驗收"
+      ],
+      "visual_title": "固定腳本與回歸驗收",
+      "visual_subtitle": "Codex 或 Claude Code 搭配 CLI 與 Skill",
+      "badge_text": "CLI + Skill 更省 Con",
+      "nodes": [
+        {
+          "label": "Codex 代理執行",
+          "sub": "適合接手明確規格並批次跑完驗收腳本",
+          "tag": "執行主力",
+          "metric": "40,340 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Playwright CLI",
+          "sub": "無需常駐 MCP 脈絡，執行速度快且省額",
+          "tag": "輕量工具",
+          "metric": "3,512 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "開源 Skill 手冊",
+          "sub": "把標準作業流程封裝，每日重複回歸驗",
+          "tag": "社群方案",
+          "metric": "189 HN pts",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "比喻秒懂差異",
+      "callout_body": "MCP 像設計師旁看微調，CLI 加 Skill 像工程師照表操課",
+      "code_lines": [
+        "npx playwright test"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己目前的日常省錢分工非常明確",
+        "前期發想活動頁架構先用免費或",
+        "$20 美金的網頁版聊天工具搞定",
+        "進入開發期需要邊測邊修的疑難雜症",
+        "才開 Claude Code 掛上",
+        "Playwright MCP 精準排除問題",
+        "抓完蟲就把這個 MCP 關掉"
+      ],
+      "spoken_clauses": [
+        "我自己目前的日常省錢分工非常明確",
+        "前期發想活動頁架構先用免費或",
+        "二十美金的網頁版聊天工具搞定",
+        "進入開發期需要邊測邊修的疑難雜症",
+        "才開Claude Code掛上",
+        "Playwright MCP精準排除問題",
+        "抓完蟲就把這個MCP關掉"
+      ],
+      "visual_title": "日常省錢三段分工",
+      "visual_subtitle": "依開發階段切換工具，抓完蟲就關掉 MCP",
+      "badge_text": "實戰省額度策略",
+      "nodes": [
+        {
+          "label": "前期架構發想",
+          "sub": "用免費或 $20 網頁版聊天工具搞定企劃",
+          "tag": "階段一",
+          "metric": "$0-$20",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "開發期掛載 MCP",
+          "sub": "遇到難解畫面 Bug 才開 Claude Code",
+          "tag": "階段二",
+          "metric": "17 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "抓完蟲立刻關閉",
+          "sub": "避免每次對話持續載入瀏覽器工具佔脈",
+          "tag": "省錢關鍵",
+          "metric": "4 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按需開啟最省錢",
+      "callout_body": "發想用網頁版，疑難雜症開 MCP 排錯，修完立刻關閉",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具定位與成本比較",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "等到報名頁邏輯都穩定了",
+        "我會請 Codex 或 Claude Code",
+        "把剛剛測過的步驟寫成固定腳本",
+        "之後改小文案都直接跑 Playwright CLI 驗證",
+        "這樣混搭下來，既能享受互動除錯的爽度",
+        "又不會把每個月的",
+        "訂閱額度浪費在重複讀取網頁上"
+      ],
+      "spoken_clauses": [
+        "等到報名頁邏輯都穩定了",
+        "我會請Codex或Claude Code",
+        "把剛剛測過的步驟寫成固定腳本",
+        "之後改小文案都直接跑Playwright CLI驗證",
+        "這樣混搭下來，既能享受互動除錯的爽度",
+        "又不會把每個月的",
+        "訂閱額度浪費在重複讀取網頁上"
+      ],
+      "visual_title": "穩定後轉固定腳本",
+      "visual_subtitle": "把互動測過的步驟固化為 Playwright CLI",
+      "badge_text": "混搭最省訂閱額度",
+      "nodes": [
+        {
+          "label": "報名頁邏輯穩定",
+          "sub": "確認互動流程與版面不再大幅更動後固",
+          "tag": "轉換時機",
+          "metric": "17 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "轉寫固定腳本",
+          "sub": "請 Codex 或 Claude Code 將剛測步驟",
+          "tag": "自動化",
+          "metric": "4 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "改文案跑 CLI",
+          "sub": "不再重複消耗 AI 額度讀取整個網頁結",
+          "tag": "零浪費",
+          "metric": "189 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兼顧爽度與成本",
+      "callout_body": "互動抓蟲完即轉固定腳本，改小文案直接跑 CLI 驗證",
+      "code_lines": [
+        "npx playwright test signup.spec.ts"
+      ],
+      "pipeline_steps": [
+        "底層原理白話拆解",
+        "報名頁實測上半場",
+        "駕馭它的四個基本功",
+        "進階自動化的組合技",
+        "工具定位與成本比較"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing amber AI module against dark matte blocks on #222224 background, conceptual editorial metaphor for Playwright MCP, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "看別人示範自動化好像都很絲滑",
+        "但我自己剛上手的時候也踩過不少雷",
+        "接下來這三個坑是新手接上",
+        "Playwright MCP 最常遇到的狀況",
+        "建議你明天真的",
+        "動手跑工作坊頁面或公司專案之前",
+        "先把這三道防線設好"
+      ],
+      "spoken_clauses": [
+        "看別人示範自動化好像都很絲滑",
+        "但我自己剛上手的時候也踩過不少雷",
+        "接下來這三個坑是新手接上",
+        "Playwright MCP最常遇到的狀況",
+        "建議你明天真的",
+        "動手跑工作坊頁面或公司專案之前",
+        "先把這三道防線設好"
+      ],
+      "visual_title": "新手必避三大踩坑",
+      "visual_subtitle": "動手跑工作坊或公司專案前先設好三道防線",
+      "badge_text": "實戰血淚防呆清單",
+      "nodes": [
+        {
+          "label": "第一道脈絡防線",
+          "sub": "限制分頁數量與步驟數，防止 Context",
+          "tag": "防降智",
+          "metric": "1-2 頁面",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "第二道環境隔離",
+          "sub": "鎖定測試網域與乾淨設定檔，絕不連正",
+          "tag": "防誤刪",
+          "metric": "189 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "第三道人工確認",
+          "sub": "寄信、扣款與送出前強制暫停等本人確",
+          "tag": "防暴衝",
+          "metric": "5,240 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先設防線再上路",
+      "callout_body": "自動化看似絲滑，上線前務必先控管脈絡、網域與確認點",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一個最常見的坑",
+        "就是一次讓 AI 開太多分頁",
+        "或是連續操作十幾個步驟都不清空對話",
+        "前面提過 Playwright MCP",
+        "雖然靠網頁結構樹比截圖省流量",
+        "但電商或活動頁的結構其實還是很長",
+        "來回讀個五六次 Context 就會被雜訊塞爆"
+      ],
+      "spoken_clauses": [
+        "第一個最常見的坑",
+        "就是一次讓AI開太多分頁",
+        "或是連續操作十幾個步驟都不清空對話",
+        "前面提過Playwright MCP",
+        "雖然靠網頁結構樹比截圖省流量",
+        "但電商或活動頁的結構其實還是很長",
+        "來回讀個五六次Context就會被雜訊塞爆"
+      ],
+      "visual_title": "踩坑一：脈絡被塞爆",
+      "visual_subtitle": "開太多分頁或連跑十幾步讓雜訊佔滿視窗",
+      "badge_text": "Context 過載風險",
+      "nodes": [
+        {
+          "label": "一次開太多分頁",
+          "sub": "同時掛載多個複雜網頁導致脈絡急速膨",
+          "tag": "常見誤區",
+          "metric": "189 HN pts",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "連續十幾個步驟",
+          "sub": "全程不清空對話，舊網頁狀態全堆在紀",
+          "tag": "雜訊堆積",
+          "metric": "10+ 步驟",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "來回讀取五六次",
+          "sub": "即使結構樹比截圖省流量，仍很快塞爆",
+          "tag": "效能瓶頸",
+          "metric": "5-6 輪",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "結構樹仍會累積",
+      "callout_body": "電商與活動頁結構龐大，來回讀五六次脈絡就會被塞爆",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "一旦 Context 塞爆",
+        "AI 就會開始出現明顯的降智現象",
+        "像是忘記你寫在 CLAUDE.md 的驗收標準",
+        "甚至在同一個無效按鈕上鬼打牆重複亂點",
+        "解法其實很簡單",
+        "每次任務只聚焦 1 到 2 個頁面",
+        "抓完一個 bug 就開新對話重來"
+      ],
+      "spoken_clauses": [
+        "一旦Context塞爆",
+        "AI就會開始出現明顯的降智現象",
+        "像是忘記你寫在Claude點MD的驗收標準",
+        "甚至在同一個無效按鈕上鬼打牆重複亂點",
+        "解法其實很簡單",
+        "每次任務只聚焦一到兩個頁面",
+        "抓完一個bug就開新對話重來"
+      ],
+      "visual_title": "脈絡塞爆與極簡解法",
+      "visual_subtitle": "抓完單一 Bug 就開新對話，避免 AI 降智",
+      "badge_text": "小步快跑最穩",
+      "nodes": [
+        {
+          "label": "忘記驗收標準",
+          "sub": "脈絡過長導致 AI 忽略 CLAUDE.md 裡的",
+          "tag": "降智症狀",
+          "metric": "5,240 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "無效按鈕鬼打牆",
+          "sub": "卡在同一個失靈元素上反覆亂點浪費額",
+          "tag": "降智症狀",
+          "metric": "432 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "聚焦 1 到 2",
+          "sub": "單次任務縮小範圍，抓完蟲立刻開新對",
+          "tag": "標準解法",
+          "metric": "185 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "聚焦 1 到 2 頁面",
+      "callout_body": "脈絡滿載會忘記 CLAUDE.md 規則，修完一題就開新對話",
+      "code_lines": [
+        "/clear"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/v7_ep01_playwright_mcp_master/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二個坑嚴重很多",
+        "就是沒限制瀏覽器的操作網域跟登入狀態",
+        "很多新手貪方便",
+        "直接把 AI 連到自己平常已經登入各種後台的瀏覽器",
+        "萬一你指令寫得不夠精準",
+        "AI 一個手滑點進正式站點把真實客戶的",
+        "報名資料刪掉就真的欲哭無淚"
+      ],
+      "spoken_clauses": [
+        "第二個坑嚴重很多",
+        "就是沒限制瀏覽器的操作網域跟登入狀態",
+        "很多新手貪方便",
+        "直接把AI連到自己平常已經登入各種後台的瀏覽器",
+        "萬一你指令寫得不夠精準",
+        "AI一個手滑點進正式站點把真實客戶的",
+        "報名資料刪掉就真的欲哭無淚"
+      ],
+      "visual_title": "踩坑二：直連正式環境",
+      "visual_subtitle": "未限制網域與登入狀態，誤刪資料欲哭無淚",
+      "badge_text": "高風險操作警告",
+      "nodes": [
+        {
+          "label": "已登入正式後台",
+          "sub": "貪方便直連平常工作瀏覽器，權限完全",
+          "tag": "危險習慣",
+          "metric": "432 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "指令不夠精準",
+          "sub": "AI 誤判按鈕位置或測試範圍，誤闖正式",
+          "tag": "觸發條件",
+          "metric": "185 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪客戶資料",
+          "sub": "真實報名紀錄被清空，造成無法挽回的",
+          "tag": "嚴重後果",
+          "metric": "19 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別連個人常用瀏覽器",
+      "callout_body": "指令稍有偏差就可能點進正式後台，誤刪真實客戶資料",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以在我們團隊裡有一條鐵律",
+        "只要讓 AI 接管瀏覽器",
+        "一律只能跑在本地開發網址或是獨立的測試環境",
+        "而且一定開啟全新乾淨的瀏覽器設定檔",
+        "裡面絕對不存正式後台的密碼或 Cookie",
+        "把爆炸半徑徹底鎖在測試沙盒裡"
+      ],
+      "spoken_clauses": [
+        "所以在我們團隊裡有一條鐵律",
+        "只要讓AI接管瀏覽器",
+        "一律只能跑在本地開發網址或是獨立的測試環境",
+        "而且一定開啟全新乾淨的瀏覽器設定檔",
+        "裡面絕對不存正式後台的密碼或Cookie",
+        "把爆炸半徑徹底鎖在測試沙盒裡"
+      ],
+      "visual_title": "團隊鐵律：測試沙盒隔離",
+      "visual_subtitle": "只跑本地或測試網址，啟用全新乾淨設定檔",
+      "badge_text": "鎖死爆炸半徑",
+      "nodes": [
+        {
+          "label": "本地與測試環境",
+          "sub": "限制瀏覽器只能存取 localhost 或獨",
+          "tag": "網域鎖定",
+          "metric": "185 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "全新乾淨設定檔",
+          "sub": "每次啟動獨立 Profile，不共用個人登",
+          "tag": "狀態隔離",
+          "metric": "19 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死爆炸半徑",
+          "sub": "就算 AI 跑偏也隻影響測試資料，完全",
+          "tag": "安全底線",
+          "metric": "100% 隔離",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零密碼零 Cookie",
+      "callout_body": "一律在本地開發網址與乾淨設定檔執行，徹底隔離正式站",
+      "code_lines": [
+        "http://localhost:3000"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個新手常踩的雷",
+        "是關鍵的送出動作沒有加上人工確認",
+        "舉個實際例子，我們在測線下工作坊報名頁時",
+        "表單最後有串接自動寄送確認信跟金流跳轉",
+        "如果讓 AI 一路自動填完直接按下送出",
+        "很可能會狂寄測試信把信箱額度打爆"
+      ],
+      "spoken_clauses": [
+        "第三個新手常踩的雷",
+        "是關鍵的送出動作沒有加上人工確認",
+        "舉個實際例子，我們在測線下工作坊報名頁時",
+        "表單最後有串接自動寄送確認信跟金流跳轉",
+        "如果讓AI一路自動填完直接按下送出",
+        "很可能會狂寄測試信把信箱額度打爆"
+      ],
+      "visual_title": "踩坑三：關鍵送出沒煞車",
+      "visual_subtitle": "表單串接自動寄信與金流，全自動會打爆額度",
+      "badge_text": "外部副作用風險",
+      "nodes": [
+        {
+          "label": "自動寄送確認信",
+          "sub": "表單送出觸發外部信件 API，反覆測試",
+          "tag": "副作用一",
+          "metric": "19 Forks",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "金流跳轉扣款",
+          "sub": "串接真實付款流程，誤觸將產生異常交",
+          "tag": "副作用二",
+          "metric": "40,340 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "缺少人工確認",
+          "sub": "AI 一路填完直接送出，沒有留給人類把",
+          "tag": "核心問題",
+          "metric": "3,512 Forks",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別讓 AI 自行按下送出",
+      "callout_body": "測試報名頁若未設暫停點，狂寄確認信會直接打爆額度",
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S6"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "explainer",
+      "clauses": [
+        "遇到這種涉及寫入資料庫",
+        "寄信、刪檔或金流扣款的動作",
+        "你一定要在 CLAUDE.md 裡面用白話明文規定",
+        "AI 可以自動填好欄位",
+        "檢查格式並停在送出按鈕前面",
+        "但最後按下送出前必須先暫停",
+        "等我本人看過畫面按確認才能繼續"
+      ],
+      "spoken_clauses": [
+        "遇到這種涉及寫入資料庫",
+        "寄信、刪檔或金流扣款的動作",
+        "你一定要在Claude點MD裡面用白話明文規定",
+        "AI可以自動填好欄位",
+        "檢查格式並停在送出按鈕前面",
+        "但最後按下送出前必須先暫停",
+        "等我本人看過畫面按確認才能繼續"
+      ],
+      "visual_title": "白話寫死人工確認點",
+      "visual_subtitle": "在 CLAUDE.md 明文規定送出前必須暫停",
+      "badge_text": "CLAUDE.md 安全規範",
+      "nodes": [
+        {
+          "label": "寫入與刪檔動作",
+          "sub": "凡涉及資料庫寫入、刪檔、寄信與扣款",
+          "tag": "高危清單",
+          "metric": "40,340 ★",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "自動填表查格式",
+          "sub": "讓 AI 完成所有前置輸入與欄位驗證並",
+          "tag": "AI 負責",
+          "metric": "3,512 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "本人看過按確認",
+          "sub": "最後一步交由人類檢視畫面後才放行繼",
+          "tag": "人工把關",
+          "metric": "17 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "停在送出按鈕前",
+      "callout_body": "AI 負責填表與查格式，寫入、寄信與扣款前一律等本人按確認",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 送出表單、寄信、刪檔或金流操作前，必須暫停等待人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "其實駕馭所有 AI Agent 的底層心法都一樣",
+        "不要把自動化當成完全放手不管",
+        "而是把它當成一個手腳很",
+        "快但缺乏社會經驗的實習生",
+        "你把工作邊界、權限隔離跟最後確認的煞車設好",
+        "它就能安穩幫你扛掉八成的重複苦工"
+      ],
+      "spoken_clauses": [
+        "其實駕馭所有AI Agent的底層心法都一樣",
+        "不要把自動化當成完全放手不管",
+        "而是把它當成一個手腳很",
+        "快但缺乏社會經驗的實習生",
+        "你把工作邊界、權限隔離跟最後確認的煞車設好",
+        "它就能安穩幫你扛掉八成的重複苦工"
+      ],
+      "visual_title": "駕馭 Agent 的底層心法",
+      "visual_subtitle": "把它當成手腳快但缺經驗的實習生來帶",
+      "badge_text": "扛掉 80% 重複苦工",
+      "nodes": [
+        {
+          "label": "手腳快的實習生",
+          "sub": "執行速度極快但缺乏社會經驗，需要明",
+          "tag": "正確心態",
+          "metric": "3,512 Forks",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "邊界與權限隔離",
+          "sub": "劃清可存取的環境與檔案範圍，避免越",
+          "tag": "安全護欄",
+          "metric": "17 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "扛掉八成重複工",
+          "sub": "把繁瑣點擊與畫面比對交給 AI，人專注",
+          "tag": "最終效益",
+          "metric": "省 80% 工時",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "設好邊界就能放手",
+      "callout_body": "不是完全放生不管，設好權限隔離與煞車就能穩穩省下八成力氣",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "講了這麼多觀念跟踩坑紀錄",
+        "最後我幫大家整理了一份明天早上",
+        "就能直接照著走的五步上手清單",
+        "不管你平常寫不寫程式",
+        "照這個節奏練習",
+        "都能把 AI 從只會聊天給建議的助理",
+        "慢慢升級成能自己動手驗收的隨身夥伴"
+      ],
+      "spoken_clauses": [
+        "講了這麼多觀念跟踩坑紀錄",
+        "最後我幫大家整理了一份明天早上",
+        "就能直接照著走的五步上手清單",
+        "不管你平常寫不寫程式",
+        "照這個節奏練習",
+        "都能把AI從只會聊天給建議的助理",
+        "慢慢升級成能自己動手驗收的隨身夥伴"
+      ],
+      "visual_title": "明天就能走的五步清單",
+      "visual_subtitle": "不管寫不寫程式，照節奏升級你的 AI 夥伴",
+      "badge_text": "非技術人也能上手",
+      "nodes": [
+        {
+          "label": "接通管線建立手感",
+          "sub": "先裝 Claude Code 與 Playwright MCP",
+          "tag": "步驟 1-2",
+          "metric": "17 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "沉澱標準與當家教",
+          "sub": "把檢查習慣寫進 CLAUDE.md，遇錯多問",
+          "tag": "步驟 3-4",
+          "metric": "4 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "固化腳本省下時間",
+          "sub": "重複流程轉 CLI 腳本，把時間留給企劃",
+          "tag": "步驟 5",
+          "metric": "189 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從聊天助理到實戰夥伴",
+      "callout_body": "五個循序漸進的實作步驟，把 AI 變成能自己動手驗收的夥伴",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先裝好 Claude Code",
+        "用官方那行 npx 指令把",
+        "Playwright MCP 接上去",
+        "花 5 分鐘確認它能成功打開一個空白瀏覽器就好",
+        "千萬不要第一天就想把整個公司的系統全自動化",
+        "先把管線接通建立手感最重要"
+      ],
+      "spoken_clauses": [
+        "第一步，先裝好Claude Code",
+        "用官方那行NPX指令把",
+        "Playwright MCP接上去",
+        "花五分鐘確認它能成功打開一個空白瀏覽器就好",
+        "千萬不要第一天就想把整個公司的系統全自動化",
+        "先把管線接通建立手感最重要"
+      ],
+      "visual_title": "第一步：5 分鐘接通管線",
+      "visual_subtitle": "裝好 Claude Code 並掛上官方 Playwright MCP",
+      "badge_text": "Step 1 / 5 分鐘完成",
+      "nodes": [
+        {
+          "label": "安裝 Claude Code",
+          "sub": "在終端機準備好主力開發與執行代理環",
+          "tag": "前置準備",
+          "metric": "Step 1A",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "官方 npx 指令",
+          "sub": "一行指令快速掛載微軟官方",
+          "tag": "極簡串接",
+          "metric": "Step 1B",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "打開空白瀏覽器",
+          "sub": "花 5 分鐘確認管線暢通，別第一天就想",
+          "tag": "驗收目標",
+          "metric": "5 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先求跑通不求一步到位",
+      "callout_body": "能成功打開空白瀏覽器就算過關，先建立手感最重要",
+      "code_lines": [
+        "npx @playwright/mcp@latest"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Playwright MCP",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，挑一個你手邊最常看的網頁",
+        "比如公司官網、活動報名頁或是部落格文章",
+        "先讓 AI 做純讀取的體檢",
+        "請它幫你切換成手機版寬度",
+        "檢查有沒有破圖跟連結失效",
+        "讓自己親眼看一次不用截圖除錯有多順暢"
+      ],
+      "spoken_clauses": [
+        "第二步，挑一個你手邊最常看的網頁",
+        "比如公司官網、活動報名頁或是部落格文章",
+        "先讓AI做純讀取的體檢",
+        "請它幫你切換成手機版寬度",
+        "檢查有沒有破圖跟連結失效",
+        "讓自己親眼看一次不用截圖除錯有多順暢"
+      ],
+      "visual_title": "第二步：純讀取網頁體檢",
+      "visual_subtitle": "挑手邊最常看的網頁，親眼體驗免截圖除錯",
+      "badge_text": "Step 2 / 零風險實測",
+      "nodes": [
+        {
+          "label": "挑選常看網頁",
+          "sub": "拿公司官網、活動報名頁或部落格當第",
+          "tag": "實測對象",
+          "metric": "189 HN pts",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "切換手機版寬度",
+          "sub": "自動調整視窗尺寸，檢查行動裝置排版",
+          "tag": "響應式檢查",
+          "metric": "5,240 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "查破圖與死鏈",
+          "sub": "自動掃描圖片載入失敗與無效連結，免",
+          "tag": "自動體檢",
+          "metric": "432 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從純讀取開始最安心",
+      "callout_body": "測手機版寬度、查破圖與死鏈，感受 AI 直接看畫面的順暢度",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，把你平常肉眼檢查網頁的習慣",
+        "用白話一條一條寫進資料夾裡的 CLAUDE.md",
+        "像字體不能太小、表單必填欄位沒填要跳紅字",
+        "這些驗收標準只要寫下來一次",
+        "以後每次改版 AI 就能照表操課不會漏東漏西"
+      ],
+      "spoken_clauses": [
+        "第三步，把你平常肉眼檢查網頁的習慣",
+        "用白話一條一條寫進資料夾裡的Claude點MD",
+        "像字體不能太小、表單必填欄位沒填要跳紅字",
+        "這些驗收標準只要寫下來一次",
+        "以後每次改版AI就能照表操課不會漏東漏西"
+      ],
+      "visual_title": "第三步：寫進 CLAUDE.md",
+      "visual_subtitle": "把肉眼檢查習慣變成 AI 每次必守的標準",
+      "badge_text": "Step 3 / 一次寫完長期用",
+      "nodes": [
+        {
+          "label": "整理檢查習慣",
+          "sub": "把平常靠肉眼盯的排版與表單細節逐條",
+          "tag": "經驗顯性化",
+          "metric": "5,240 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "寫進 CLAUDE.md",
+          "sub": "存在專案資料夾內，每次開啟任務自動",
+          "tag": "核心檔案",
+          "metric": "432 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "每次改版照表查",
+          "sub": "確保上線前驗收品質一致，不再靠記憶",
+          "tag": "穩定輸出",
+          "metric": "185 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白話寫下驗收標準",
+      "callout_body": "字體大小、必填紅字提示寫一次，以後改版照表操課不漏檢",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 內文字體不得小於 14px",
+        "- 必填欄位空白送出必須顯示紅字提示"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，是我自己覺得收穫最大的一步",
+        "也就是把 AI 從執行助理變成你的隨身家教",
+        "當它抓出主控台報錯或版面跑掉時",
+        "不要只叫它修好",
+        "多問一句為什麼會這樣、下次我該怎麼避免",
+        "跑個三次你對網頁運作的",
+        "理解會直接拉昇一個檔次"
+      ],
+      "spoken_clauses": [
+        "第四步，是我自己覺得收穫最大的一步",
+        "也就是把AI從執行助理變成你的隨身家教",
+        "當它抓出主控台報錯或版面跑掉時",
+        "不要只叫它修好",
+        "多問一句為什麼會這樣、下次我該怎麼避免",
+        "跑個三次你對網頁運作的",
+        "理解會直接拉昇一個檔次"
+      ],
+      "visual_title": "第四步：把 AI 變隨身家教",
+      "visual_subtitle": "抓出報錯時多問一句為什麼，技術理解大躍進",
+      "badge_text": "Step 4 / 最高回報習慣",
+      "nodes": [
+        {
+          "label": "抓出主控臺報錯",
+          "sub": "不只看畫面跑版，連同底層 Console",
+          "tag": "問題現場",
+          "metric": "432 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "多問一句為什麼",
+          "sub": "請 AI 用白話解釋成因與下次開發如何",
+          "tag": "關鍵提問",
+          "metric": "185 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "理解拉昇一檔次",
+          "sub": "實戰跑個三次，對網頁運作邏輯的掌握",
+          "tag": "個人複利",
+          "metric": "3 次有感",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別只叫它修好就結束",
+      "callout_body": "多問為什麼報錯與下次怎麼避開，跑三次網頁理解直接升一檔",
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S6"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "第五步，當你確認某個驗收流程每週都要重複跑",
+        "就照第六章講的成本思維",
+        "把固定步驟轉成 Playwright CLI 腳本或背景巡檢",
+        "省下 Token 同時把時間真正留給企劃跟決策",
+        "工具迭代很快",
+        "但把工作拆解成標準流程的能力永遠帶得走"
+      ],
+      "spoken_clauses": [
+        "第五步，當你確認某個驗收流程每週都要重複跑",
+        "就照第六章講的成本思維",
+        "把固定步驟轉成Playwright CLI腳本或背景巡檢",
+        "省下Token同時把時間真正留給企劃跟決策",
+        "工具迭代很快",
+        "但把工作拆解成標準流程的能力永遠帶得走"
+      ],
+      "visual_title": "第五步：轉成 CLI 背景巡檢",
+      "visual_subtitle": "每週重複跑的驗收轉固定腳本，省 Token 又省時",
+      "badge_text": "Step 5 / 帶得走的核心能力",
+      "nodes": [
+        {
+          "label": "識別每週重複項",
+          "sub": "盤點每次更新都要重跑的固定驗收與巡",
+          "tag": "流程盤點",
+          "metric": "185 ★",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "轉成 CLI 腳本",
+          "sub": "改跑標準腳本或背景巡檢，大幅省下每",
+          "tag": "成本最佳化",
+          "metric": "19 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "專注企劃與決策",
+          "sub": "工具迭代很快，把工作拆成標準流程的",
+          "tag": "長期護城河",
+          "metric": "40,340 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆解流程的能力帶得走",
+      "callout_body": "重複驗收轉 Playwright CLI 腳本，把時間留給企劃與決策",
+      "code_lines": [
+        "npx playwright test --reporter=list"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "warm",
+      "clauses": [
+        "那在影片結束前",
+        "我也想問問看到這裡的你",
+        "你目前平常在工作上用 AI",
+        "是還停留在網頁聊天視窗一問一答",
+        "還是已經開始用 Claude Code 或",
+        "Codex 跑 Agent 自動化工作流了呢",
+        "歡迎在下方留言跟我分享你最想讓",
+        "AI 幫你自動驗收哪個網頁，我每則都會看"
+      ],
+      "spoken_clauses": [
+        "那在影片結束前",
+        "我也想問問看到這裡的你",
+        "你目前平常在工作上用AI",
+        "是還停留在網頁聊天視窗一問一答",
+        "還是已經開始用Claude Code或",
+        "Codex跑Agent自動化工作流了呢",
+        "歡迎在下方留言跟我分享你最想讓",
+        "AI幫你自動驗收哪個網頁，我每則都會看"
+      ],
+      "visual_title": "留言分享你的 AI 現況",
+      "visual_subtitle": "你目前停留在聊天視窗，還是已開始跑 Agent？",
+      "badge_text": "每則留言我都會看",
+      "nodes": [
+        {
+          "label": "網頁聊天一問一答",
+          "sub": "平常還在瀏覽器視窗貼文字跟截圖跟 AI",
+          "tag": "選項 A",
+          "metric": "19 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "已跑 Agent 工作流",
+          "sub": "已經開始用 Claude Code 或 Codex",
+          "tag": "選項 B",
+          "metric": "40,340 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "留言最想驗收頁",
+          "sub": "在下方分享你想自動化的網頁，每則留",
+          "tag": "互動邀請",
+          "metric": "3,512 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "歡迎留言聊聊你的場景",
+      "callout_body": "分享你最想讓 AI 幫你自動驗收哪個網頁，一起交流實戰解法",
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting warm amber compute cores on #222224 studio stage, conceptual editorial metaphor for Playwright MCP, strictly no text or letters",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "最後，如果這陣子鋪天蓋地的 AI",
+        "新工具資訊讓你覺得有點 overwhelming",
+        "我的目標就是成為你最省時間的 AI 資訊來源",
+        "想看更多我們團隊實測整理好的",
+        "工作流模板與討論",
+        "也歡迎來 Skool 的 AI 實戰營社群逛逛",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "最後，如果這陣子鋪天蓋地的AI",
+        "新工具資訊讓你覺得有點overwhelming",
+        "我的目標就是成為你最省時間的AI資訊來源",
+        "想看更多我們團隊實測整理好的",
+        "工作流模板與討論",
+        "也歡迎來Skool的AI實戰營社群逛逛",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "visual_title": "最省時間的 AI 資訊來源",
+      "visual_subtitle": "實測模板都在 Skool AI 實戰營，我們下次見",
+      "badge_text": "按讚、訂閱加分享",
+      "nodes": [
+        {
+          "label": "過濾資訊焦慮",
+          "sub": "幫你實測篩選真正能落地的工具，省下",
+          "tag": "頻道定位",
+          "metric": "40,340 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool AI 實戰營",
+          "sub": "收錄團隊整理好的工作流模板與社群深",
+          "tag": "實戰社群",
+          "metric": "3,512 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱加分享",
+          "sub": "支援頻道持續實測與創作的最大動力",
+          "tag": "支援創作",
+          "metric": "17 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕資訊焦慮一起實戰",
+      "callout_body": "團隊實測模板都在 Skool AI 實戰營，記得按讚訂閱加分享",
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "別再手動截圖除錯了！讓 Claude Code 自己點網頁驗收 #Shorts",
+  "short_hook_banner": "AI自動驗收",
+  "short_cta_target_title": "Playwright MCP 新手教學，讓 Claude Code 自己點網頁驗收",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "hook",
+      "clauses": [
+        "做完活動頁還在一直手動截圖",
+        "丟給 ChatGPT 問哪裡壞掉嗎"
+      ],
+      "spoken_clauses": [
+        "做完活動頁還在一直手動截圖",
+        "丟給ChatGPT問哪裡壞掉嗎"
+      ],
+      "headline": "別再手動截圖除錯",
+      "sub_caption": "一問一答貼圖除錯其實超浪費時間",
+      "highlight_badge": "常見痛點",
+      "nodes": [
+        {
+          "label": "活動報名頁製作",
+          "sub": "營運夥伴用 AI 生成線下工作坊頁面",
+          "tag": "實戰場景",
+          "metric": "40,340 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "手動點擊測試",
+          "sub": "每次微調排版都要自己開瀏覽器重測",
+          "tag": "耗時步驟",
+          "metric": "2 小時",
+          "icon": "play",
+          "trend": "down"
+        },
+        {
+          "label": "截圖貼回除錯",
+          "sub": "反覆截圖傳給 AI 卻難以完整還原問題",
+          "tag": "斷裂流程",
+          "metric": "17 ★",
+          "icon": "chatgpt",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "微軟開源的 Playwright MCP",
+        "在 GitHub 已經衝破 40,340 顆星"
+      ],
+      "spoken_clauses": [
+        "微軟開源的Playwright MCP",
+        "在GitHub已經衝破四萬零三百四十顆星"
+      ],
+      "headline": "微軟開源破4萬星",
+      "sub_caption": "Playwright MCP 讓 AI 接管瀏覽",
+      "highlight_badge": "40,340 ★",
+      "nodes": [
+        {
+          "label": "底層原理白話拆解",
+          "sub": "在我們真的動手打指令之前，我先花",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "報名頁實測上半場",
+          "sub": "這次我拿來實測的案例，是我們團隊",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭它的四個基本",
+          "sub": "剛才那一輪體驗看起來很順對吧？但",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "explainer",
+      "clauses": [
+        "它就像幫 Claude Code 裝上滑鼠鍵盤",
+        "還附帶一張網頁結構地圖"
+      ],
+      "spoken_clauses": [
+        "它就像幫Claude Code裝上滑鼠鍵盤",
+        "還附帶一張網頁結構地圖"
+      ],
+      "headline": "幫大腦裝上雙手",
+      "sub_caption": "讀取結構樹比看像素截圖更快更穩",
+      "highlight_badge": "白話原理",
+      "nodes": [
+        {
+          "label": "免猜網頁選擇器",
+          "sub": "不用寫複雜 CSS 或 XPath 選擇器來找",
+          "tag": "簡化開發",
+          "metric": "5,240 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "ref_id 精準命中",
+          "sub": "只要指定點擊幾號按鈕就能 100% 準確",
+          "tag": "高準確率",
+          "metric": "100% 命中",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "執行速度倍增",
+          "sub": "省去圖片編碼與視覺推論，反應快上好",
+          "tag": "速度優勢",
+          "metric": "185 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "\"@playwright/mcp@latest\"",
+        "**Amp CLI Setup:**",
+        "Add via the `amp mcp add` command below"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "explainer",
+      "clauses": [
+        "我們拿線下 AI 工作坊報名頁實測",
+        "一行 npx 指令就能接進 Claude Code"
+      ],
+      "spoken_clauses": [
+        "我們拿線下AI工作坊報名頁實測",
+        "一行NPX指令就能接進Claude Code"
+      ],
+      "headline": "一行指令快速接上",
+      "sub_caption": "實測活動報名頁上線前總驗收",
+      "highlight_badge": "快速安裝",
+      "nodes": [
+        {
+          "label": "送出按鈕無反應",
+          "sub": "點擊報名後畫面停在原地沒有任何跳轉",
+          "tag": "異常現象",
+          "metric": "4 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "讀取主控臺報錯",
+          "sub": "Claude Code 同步檢視底層 Console",
+          "tag": "關鍵能力",
+          "metric": "189 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "抓出驗證寫反",
+          "sub": "一眼定位是手機號碼格式驗證的條件寫",
+          "tag": "精準診斷",
+          "metric": "5,240 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "explainer",
+      "clauses": [
+        "它會自己開網頁",
+        "填測試名單、切手機版寬度",
+        "連主控台報錯都幫你抓出來"
+      ],
+      "spoken_clauses": [
+        "它會自己開網頁",
+        "填測試名單、切手機版寬度",
+        "連主控台報錯都幫你抓出來"
+      ],
+      "headline": "自動填表切手機版",
+      "sub_caption": "抓出按鈕異常後直接改程式重測",
+      "highlight_badge": "全自動",
+      "nodes": [
+        {
+          "label": "拆成小任務",
+          "sub": "第一輪只專心測報名錶單與錯誤提示",
+          "tag": "回合一",
+          "metric": "3,512 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "執行清空指令",
+          "sub": "修完確認過關就立刻把對話整理乾淨",
+          "tag": "重置",
+          "metric": "17 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "測手機與跳轉",
+          "sub": "下一輪用全新記憶驗收排版與感謝頁",
+          "tag": "回合二",
+          "metric": "4 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 第一輪：驗收報名表單與錯誤提示",
+        "/clear",
+        "# 第二輪：驗收手機版排版與感謝頁跳轉"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "explainer",
+      "clauses": [
+        "想更進階還能搭",
+        "design-extract 核對色票",
+        "或用 noVNC 在背景定時巡檢"
+      ],
+      "spoken_clauses": [
+        "想更進階還能搭",
+        "design extract核對色票",
+        "或用no VNC在背景定時巡檢"
+      ],
+      "headline": "開源生態進階組合",
+      "sub_caption": "自動對設計規範還能背景排程檢查",
+      "highlight_badge": "組合技",
+      "nodes": [
+        {
+          "label": "design-extract",
+          "sub": "一鍵抽取網站設計規範比對版面",
+          "tag": "5,240 ★",
+          "metric": "5,240 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "noVNC 容器",
+          "sub": "背景定時巡檢還能隨時開畫面看",
+          "tag": "排程",
+          "metric": "5,240 ★",
+          "icon": "docker",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# claude-code-playwright-mcp-test (185 Stars)",
+        "steps:\n  - open: /signup\n  - fill: { field: email, value: test@d"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "explainer",
+      "clauses": [
+        "但別什麼都硬接 MCP",
+        "固定重複的測試改用 Playwright CLI",
+        "加 Skill 更省 Token"
+      ],
+      "spoken_clauses": [
+        "但別什麼都硬接MCP",
+        "固定重複的測試改用Playwright CLI",
+        "加Skill更省Token"
+      ],
+      "headline": "MCP 與 CLI 省錢分工",
+      "sub_caption": "互動除錯用 MCP 固定測試用 CLI",
+      "highlight_badge": "省Token",
+      "nodes": [
+        {
+          "label": "互動除錯",
+          "sub": "Claude Code 搭 MCP 邊看邊修",
+          "tag": "靈活",
+          "metric": "432 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "固定腳本",
+          "sub": "Codex 或 CLI 加 Skill 省下記憶",
+          "tag": "省錢",
+          "metric": "432 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Show HN: lackeyjb/playwright-skill (189 pts / 45 comments)",
+        "# Less context overhead than playwright-MCP"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "explainer",
+      "clauses": [
+        "實測最常踩的雷是一次開太多頁塞爆",
+        "Context，結果 AI 降智開始亂點"
+      ],
+      "spoken_clauses": [
+        "實測最常踩的雷是一次開太多頁塞爆",
+        "Context，結果AI降智開始亂點"
+      ],
+      "headline": "避開塞爆記憶的坑",
+      "sub_caption": "每次聚焦 1 到 2 頁跑完就重開對話",
+      "highlight_badge": "避坑指南",
+      "nodes": [
+        {
+          "label": "一次開太多分頁",
+          "sub": "同時掛載多個複雜網頁導致脈絡急速膨",
+          "tag": "常見誤區",
+          "metric": "189 HN pts",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "連續十幾個步驟",
+          "sub": "全程不清空對話，舊網頁狀態全堆在紀",
+          "tag": "雜訊堆積",
+          "metric": "10+ 步驟",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "來回讀取五六次",
+          "sub": "即使結構樹比截圖省流量，仍很快塞爆",
+          "tag": "效能瓶頸",
+          "metric": "5-6 輪",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "\"command\": \"npx\",",
+        "\"args\": [",
+        "\"@playwright/mcp@latest\""
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "explainer",
+      "clauses": [
+        "記得隔離測試環境",
+        "寄信跟付款前在 CLAUDE.md",
+        "規定一定要人工確認"
+      ],
+      "spoken_clauses": [
+        "記得隔離測試環境",
+        "寄信跟付款前在Claude點MD",
+        "規定一定要人工確認"
+      ],
+      "headline": "權限隔離與人工確認",
+      "sub_caption": "別讓 AI 直接碰到正式後台與金流",
+      "highlight_badge": "安全防線",
+      "nodes": [
+        {
+          "label": "接通管線建立手感",
+          "sub": "先裝 Claude Code 與 Playwright MCP",
+          "tag": "步驟 1-2",
+          "metric": "17 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "沉澱標準與當家教",
+          "sub": "把檢查習慣寫進 CLAUDE.md，遇錯多問",
+          "tag": "步驟 3-4",
+          "metric": "4 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "固化腳本省下時間",
+          "sub": "重複流程轉 CLI 腳本，把時間留給企劃",
+          "tag": "步驟 5",
+          "metric": "189 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "\"mcpServers\": {",
+        "\"playwright\": {",
+        "\"command\": \"npx\","
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "點擊左下角關聯影片",
+        "看我用 15 分鐘帶你從零跑通整套",
+        "Playwright MCP 實戰"
+      ],
+      "spoken_clauses": [
+        "點擊左下角關聯影片",
+        "看我用十五分鐘帶你從零跑通整套",
+        "Playwright MCP實戰"
+      ],
+      "headline": "點擊左下角看完整版",
+      "sub_caption": "15 分鐘完整拆解安裝避坑與省錢分工",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "過濾資訊焦慮",
+          "sub": "幫你實測篩選真正能落地的工具，省下",
+          "tag": "頻道定位",
+          "metric": "40,340 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool AI 實戰營",
+          "sub": "收錄團隊整理好的工作流模板與社群深",
+          "tag": "實戰社群",
+          "metric": "3,512 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱加分享",
+          "sub": "支援頻道持續實測與創作的最大動力",
+          "tag": "支援創作",
+          "metric": "17 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Add via the `amp mcp add` command below",
+        "</details>",
+        "\"mcpServers\": {"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Playwright",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

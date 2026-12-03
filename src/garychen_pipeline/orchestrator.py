@@ -7,14 +7,14 @@ from pathlib import Path
 
 from rich.console import Console
 
-from .config import CrawledSource, EpisodeScript, OUTPUTS_DIR, TopicCandidate
+from .config import CrawledSource, EpisodeScript, OUTPUTS_DIR, TopicCandidate, load_channel_brand
 from .crawler import PublicInfoCrawler
-from .image_gen import GarychenImageGenerator
-from .renderer_long import GarychenLongRenderer
-from .renderer_short import GarychenShortsRenderer
-from .scriptwriter import GarychenScriptwriter
+from .image_gen import RickyHuangImageGenerator
+from .renderer_long import RickyHuangLongRenderer
+from .renderer_short import RickyHuangShortsRenderer
+from .scriptwriter import RickyHuangScriptwriter
 from .topic_scout import UnattendedTopicScout
-from .voice_cloner import GarychenVoiceCloner
+from .voice_cloner import RickyHuangVoiceCloner
 
 console = Console()
 
@@ -43,12 +43,12 @@ def write_webvtt(cues: list[dict], out_vtt: Path):
     out_vtt.write_text("\n".join(lines), encoding="utf-8")
 
 
-class GarychenUnattendedPipeline:
+class RickyHuangUnattendedPipeline:
     """
-    V4 Studio Unattended Orchestrator:
+    V4 Studio Unattended Orchestrator (Ricky Huang @rickyhuang):
       1. Unattended Topic Scout
       2. Multi-Year SEC 10-K XBRL Time-Series + Live CNBC Market + GitHub Repo/PRs + Multi-View 1600x1000 Dark Captures
-      3. Two-Stage Verbatim Gary Chen Prose + Anti-Slop Critic + 28-Beat Remotion Choreographer + 10-Beat Pure-Remotion Short
+      3. Two-Stage Verbatim Ricky Huang Prose + Anti-Slop Critic + 28-Beat Remotion Choreographer + 10-Beat Pure-Remotion Short
       4. Qwen3-TTS-12Hz-1.7B-Base Native Taiwanese Voice Cloning + Studio Ambient Bed & Motivated Foley (-20.5 LUFS)
       5. PyTorch Dark-Matte Editorial Scene Generation
       6. High-Density 60fps Remotion Long Video (Camera Zoom/Cursor, Live Typing, Curve Wipes, Spring Reveals) + Portrait Thumbnail
@@ -58,11 +58,11 @@ class GarychenUnattendedPipeline:
     def __init__(self, outputs_root: Path | None = None):
         self.outputs_root = outputs_root or OUTPUTS_DIR
         self.scout = UnattendedTopicScout()
-        self.scriptwriter = GarychenScriptwriter()
-        self.voice_cloner = GarychenVoiceCloner()
-        self.image_gen = GarychenImageGenerator()
-        self.long_renderer = GarychenLongRenderer()
-        self.short_renderer = GarychenShortsRenderer()
+        self.scriptwriter = RickyHuangScriptwriter()
+        self.voice_cloner = RickyHuangVoiceCloner()
+        self.image_gen = RickyHuangImageGenerator()
+        self.long_renderer = RickyHuangLongRenderer()
+        self.short_renderer = RickyHuangShortsRenderer()
 
     def run(
         self,
@@ -127,21 +127,24 @@ class GarychenUnattendedPipeline:
         console.print(f"[green]✓ Long Script:[/green] {script.title} ({len(script.beats)} Remotion beats / {len(script.chapters)} chapters)")
         console.print(f"[green]✓ Funnel Short:[/green] {script.short_title} ({len(script.short_beats)} Pure-Remotion vertical beats)")
 
-        console.rule("[bold orange3]Stage 4/7 · Qwen3-TTS 台灣原聲克隆 + 錄音室環境底噪與擬真 Foley 混音")
+        console.rule("[bold orange3]Stage 4/7 · CosyVoice 3 台灣原聲高起伏配音 + 錄音室環境底噪與擬真 Foley 混音")
         long_beat_reqs = [
             {
                 "id": b.beat_id,
                 "clauses": b.clauses,
                 "spoken_clauses": b.spoken_clauses,
+                "spoken_paragraph": b.spoken_paragraph,
+                "chapter_index": b.chapter_index,
+                "layout_type": b.layout_type,
                 "voice_style": b.voice_style,
                 "sfx_cue": b.sfx_cue,
             }
             for b in script.beats
         ]
-        long_synth, tts_backend = self.voice_cloner.synthesize_beats(long_beat_reqs, ep_dir / "audio_long")
+        long_synth, tts_backend = self.voice_cloner.synthesize_beats(long_beat_reqs, ep_dir / "audio_long", is_short=False)
         long_master_wav = ep_dir / "long_master.wav"
         long_dur, long_cues = self.voice_cloner.build_master_timeline(
-            long_synth, long_master_wav, inter_beat_pause=0.20, chapter_pause=0.36, category=script.category
+            long_synth, long_master_wav, inter_beat_pause=0.22, chapter_pause=0.52, category=script.category
         )
         write_webvtt(long_cues, ep_dir / "long_subtitles.vtt")
         console.print(f"[green]✓ Long Voiceover Mastered:[/green] {long_dur:.1f}s ({len(long_cues)} cues, -20.5 LUFS) via [cyan]{tts_backend}[/cyan]")
@@ -151,15 +154,17 @@ class GarychenUnattendedPipeline:
                 "id": sb.beat_id,
                 "clauses": sb.clauses,
                 "spoken_clauses": sb.spoken_clauses,
+                "spoken_paragraph": sb.spoken_paragraph,
+                "layout_type": sb.layout_type,
                 "voice_style": sb.voice_style,
                 "sfx_cue": sb.sfx_cue,
             }
             for sb in script.short_beats
         ]
-        short_synth, tts_backend_s = self.voice_cloner.synthesize_beats(short_beat_reqs, ep_dir / "audio_short")
+        short_synth, tts_backend_s = self.voice_cloner.synthesize_beats(short_beat_reqs, ep_dir / "audio_short", is_short=True)
         short_master_wav = ep_dir / "short_master.wav"
         short_dur, short_cues = self.voice_cloner.build_master_timeline(
-            short_synth, short_master_wav, inter_beat_pause=0.12, chapter_pause=0.18, category=script.category
+            short_synth, short_master_wav, inter_beat_pause=0.11, chapter_pause=0.16, category=script.category
         )
         write_webvtt(short_cues, ep_dir / "short_subtitles.vtt")
         console.print(f"[green]✓ Shorts Voiceover Mastered:[/green] {short_dur:.1f}s ({len(short_cues)} cues, -20.5 LUFS) via [cyan]{tts_backend_s}[/cyan]")
@@ -173,7 +178,7 @@ class GarychenUnattendedPipeline:
         console.print(f"[green]✓ Generated {len(img_map)} Editorial Dark-Matte Illustrations[/green] via [cyan]{img_backend}[/cyan]")
 
         console.rule("[bold orange3]Stage 6/7 · V4 60fps 高密度 Remotion 動態引擎 (運鏡/打字/成長曲線/彈簧) + 封面圖")
-        long_mp4 = ep_dir / "garychen_long.mp4"
+        long_mp4 = ep_dir / "rickyhuang_long.mp4"
         thumb_png = ep_dir / "thumbnail.png"
         self.long_renderer.encode_video(
             script=script,
@@ -188,7 +193,7 @@ class GarychenUnattendedPipeline:
         console.print(f"[green]✓ Rendered V4 Long Video:[/green] {long_mp4} ({long_mp4.stat().st_size / (1024*1024):.2f} MB)")
 
         console.rule("[bold orange3]Stage 7/7 · V4 純 Remotion 1080x1920 @ 60fps 對應推流 Shorts 合成")
-        short_mp4 = ep_dir / "garychen_short_funnel.mp4"
+        short_mp4 = ep_dir / "rickyhuang_short_funnel.mp4"
         self.short_renderer.encode_short(
             script=script,
             line_cues=short_cues,
@@ -255,26 +260,27 @@ class GarychenUnattendedPipeline:
         chap_lines = [f"{_fmt_yt_chap_ts(0.0 if idx == 1 else csec)} {ctitle}" for idx, (ctitle, csec) in sorted(chap_starts.items())]
         src_lines = [f"- [{s.source_id}] {s.title} ({s.domain})：{s.url}" for s in sources]
 
+        brand = load_channel_brand()
         is_stocks = (script.category == "us_stocks")
         top_block = (
             [script.youtube_description_summary]
             if is_stocks
             else [
-                "加入我的 Skool，查看完整文章還有提示詞模板：https://www.skool.com/gary-chen",
+                f"加入我的 Skool，查看完整文章還有提示詞模板：{brand.skool_cta}",
                 "--",
                 script.youtube_description_summary,
             ]
         )
         footer_block = (
             [
-                "📢 追蹤 Gary 聊美股",
+                f"📢 追蹤 {brand.first_name} 聊美股",
                 "👍 覺得有幫助請按讚、訂閱、開小鈴鐺！",
                 "",
                 "⚠️ 免責聲明：本頻道內容僅供參考，不構成投資建議。投資有風險，請自行判斷。",
             ]
             if is_stocks
             else [
-                "📢 追蹤我的頻道",
+                f"📢 追蹤 {brand.name} 頻道 ({brand.handle})",
                 "👍 覺得有幫助請按讚、訂閱、開小鈴鐺！",
             ]
         )
@@ -305,3 +311,6 @@ class GarychenUnattendedPipeline:
         out_p = ep_dir / "youtube_publish_pack.md"
         out_p.write_text("\n".join(md), encoding="utf-8")
         return out_p
+
+
+GarychenUnattendedPipeline = RickyHuangUnattendedPipeline

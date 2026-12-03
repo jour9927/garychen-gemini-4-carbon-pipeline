@@ -21,27 +21,49 @@ export TMPDIR="$ROOT/tmp"
 export PIP_CACHE_DIR="$ROOT/pip_cache"
 export HF_HOME="$ROOT/hf_cache"
 export TORCH_HOME="$ROOT/torch_cache"
+export MPLBACKEND="Agg"
 
 curl -fsSL "$REPO_RAW/src/garychen_pipeline/remote/colab_rtx6000_worker.py" -o "$ROOT/garychen_worker_19743.py"
 chmod +x "$ROOT/garychen_worker_19743.py"
 
-for f in gary_hook.wav gary_explainer.wav gary_warm.wav voice_manifest.json; do
-  curl -fsSL "$REPO_RAW/assets/voice_refs/$f" -o "$ROOT/refs/$f"
+for f in ricky_hook.wav ricky_question.wav ricky_warning.wav ricky_excited.wav ricky_explainer.wav ricky_warm.wav ricky_stocks.wav ricky_cosy3_fused_spk_emb.json voice_manifest.json; do
+  curl -fsSL "$REPO_RAW/assets/voice_refs/$f" -o "$ROOT/refs/$f" || true
 done
 
 pkill -9 -f "[g]arychen_worker_19743.py" || true
 pkill -9 -f "[g]arychen_cf_19743" || true
 sleep 0.5
 
-if [ ! -f "$ROOT/.deps_ready_v3" ]; then
+UV_BIN=$(command -v uv || echo "/root/.local/bin/uv")
+if [ ! -x "$UV_BIN" ]; then
+  curl -LsSf https://astral.sh/uv/install.sh | sh
+  UV_BIN="/root/.local/bin/uv"
+fi
+if [ ! -x "$ROOT/.venv/bin/python" ]; then
+  "$UV_BIN" venv --system-site-packages "$ROOT/.venv"
+fi
+VPY="$ROOT/.venv/bin/python"
+
+if [ ! -f "$ROOT/.deps_ready_cosy3_v2" ]; then
   cat <<INST > "$ROOT/install_deps.sh"
 #!/usr/bin/env bash
 set -euo pipefail
 export TMPDIR="$ROOT/tmp"
 export PIP_CACHE_DIR="$ROOT/pip_cache"
-export PIP_DISABLE_PIP_VERSION_CHECK=1
-python3 -m pip install -q --no-cache-dir soundfile opencc-python-reimplemented faster-whisper f5-tts
-touch "$ROOT/.deps_ready_v3"
+"$UV_BIN" pip install --python "$VPY" \
+  "setuptools<80" "conformer==0.3.2" "diffusers==0.29.0" "HyperPyYAML==1.2.3" \
+  "hydra-core==1.3.2" "omegaconf==2.3.0" "lightning" "inflect==7.3.1" \
+  "openai-whisper" "wget==3.2" "x-transformers==2.11.24" \
+  "onnxruntime-gpu" "opencc-python-reimplemented" "faster-whisper" \
+  "soundfile" "transformers==4.51.3" "huggingface-hub<1.0" "modelscope" \
+  "librosa" "einops" "rich" "gdown" "Unidecode" "matplotlib" "pyarrow" "scipy"
+if [ ! -d "$ROOT/CosyVoice/cosyvoice" ]; then
+  git clone --depth 1 --recursive https://github.com/FunAudioLLM/CosyVoice.git "$ROOT/CosyVoice"
+fi
+if [ ! -f "$ROOT/Fun-CosyVoice3-0.5B-2512/cosyvoice3.yaml" ]; then
+  "$VPY" -c "from huggingface_hub import snapshot_download; snapshot_download('FunAudioLLM/Fun-CosyVoice3-0.5B-2512', local_dir='$ROOT/Fun-CosyVoice3-0.5B-2512')"
+fi
+touch "$ROOT/.deps_ready_cosy3_v2"
 INST
   chmod +x "$ROOT/install_deps.sh"
   nohup bash "$ROOT/install_deps.sh" > "$ROOT/logs/install.log" 2>&1 < /dev/null &
@@ -60,7 +82,7 @@ fi
 NVIDIA_LIBS=$(python3 -c "import glob, site; sp=site.getsitepackages()[0]; print(':'.join(glob.glob(sp+'/nvidia/*/lib') + glob.glob(sp+'/torch/lib')))" 2>/dev/null || true)
 export LD_LIBRARY_PATH="${NVIDIA_LIBS}:/usr/local/nvidia/lib64:/usr/local/cuda/lib64:${LD_LIBRARY_PATH:-}"
 
-nohup python3 -u "$ROOT/garychen_worker_19743.py" \
+nohup "$VPY" -u "$ROOT/garychen_worker_19743.py" \
   --work-dir "$ROOT" --port "$PORT" --token "$TOKEN" \
   > "$ROOT/logs/worker.log" 2>&1 < /dev/null &
 

@@ -1,0 +1,82 @@
+{
+  "id": "greyson",
+  "creator_name": "AI with Greyson",
+  "handle": "@AIwithGreyson",
+  "channel_url": "https://www.youtube.com/@AIwithGreyson",
+  "video_id": "SIHiu2WcZeQ",
+  "video_url": "https://www.youtube.com/watch?v=SIHiu2WcZeQ",
+  "video_title": "【Claude 教學 2026】零基礎完整課，從聊天到自動化、做出自己的工具一次學會",
+  "subscribers": "720+",
+  "voice_profile": "沉穩渾厚男低音（~118Hz，慢條斯理教學語氣，獨立新銳創作者極易洽談授權）",
+  "contact_email": "ai@greysonzhang.com",
+  "contact_links": [
+    {
+      "label": "合作信箱",
+      "value": "ai@greysonzhang.com",
+      "url": "mailto:ai@greysonzhang.com"
+    },
+    {
+      "label": "YouTube 頻道",
+      "value": "@AIwithGreyson",
+      "url": "https://www.youtube.com/@AIwithGreyson"
+    }
+  ],
+  "samples": [
+    {
+      "name": "ricky_hook.wav",
+      "src": "https://www.youtube.com/watch?v=SIHiu2WcZeQ&t=324s",
+      "creator": "AI with Greyson",
+      "handle": "@AIwithGreyson",
+      "start": 324.48,
+      "duration": 7.22,
+      "ref_text": "如果說你是打開的話呢，你就是可以讓Claude知道，你的一些地點的信息。",
+      "style": "hook",
+      "actual_duration": 7.22,
+      "sample_rate": 24000,
+      "med_f0_hz": 119.1,
+      "snr_db": 29.6
+    },
+    {
+      "name": "ricky_explainer.wav",
+      "src": "https://www.youtube.com/watch?v=SIHiu2WcZeQ&t=139s",
+      "creator": "AI with Greyson",
+      "handle": "@AIwithGreyson",
+      "start": 139.09,
+      "duration": 8.48,
+      "ref_text": "那下面呢，有一些按鈕，像是write learn code lifestyle cross choice，這個呢就是一個快速的分類。",
+      "style": "explainer",
+      "actual_duration": 8.48,
+      "sample_rate": 24000,
+      "med_f0_hz": 116.5,
+      "snr_db": 28.9
+    },
+    {
+      "name": "ricky_warm.wav",
+      "src": "https://www.youtube.com/watch?v=SIHiu2WcZeQ&t=17s",
+      "creator": "AI with Greyson",
+      "handle": "@AIwithGreyson",
+      "start": 17.54,
+      "duration": 6.34,
+      "ref_text": "一路教到讓 Claude 幫你做設計，處理檔案，甚至做出你自己的小工具。",
+      "style": "warm",
+      "actual_duration": 6.34,
+      "sample_rate": 24000,
+      "med_f0_hz": 112.4,
+      "snr_db": 28.1
+    },
+    {
+      "name": "ricky_stocks.wav",
+      "src": "https://www.youtube.com/watch?v=SIHiu2WcZeQ&t=297s",
+      "creator": "AI with Greyson",
+      "handle": "@AIwithGreyson",
+      "start": 297.45,
+      "duration": 7.23,
+      "ref_text": "Claude 創作者那邊去得到的，那如果說你是一開始的新手呢，你其實不需要特別地。",
+      "style": "stocks",
+      "actual_duration": 7.23,
+      "sample_rate": 24000,
+      "med_f0_hz": 109.1,
+      "snr_db": 27.9
+    }
+  ]
+}

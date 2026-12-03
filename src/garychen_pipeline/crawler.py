@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import datetime as dt
 import html
+import os
 import re
+import shutil
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote_plus, urlparse
@@ -19,7 +21,7 @@ HEADERS = {
 }
 
 SEC_HEADERS = {
-    "User-Agent": "GaryChenResearchPipeline/4.0 (contact@garychenai.com)",
+    "User-Agent": "RickyHuangResearchPipeline/4.0 (contact@rickyhuang.ai)",
     "Accept": "application/json",
 }
 
@@ -37,14 +39,41 @@ SEC_CIK_MAP = {
 
 CHROME_APP_BIN = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
+
+def resolve_chromium_executable() -> str | None:
+    """Resolve Chrome/Chromium binary across Linux B850M (Playwright cache / system) and macOS."""
+    env_bin = os.environ.get("PLAYWRIGHT_CHROMIUM_EXECUTABLE", "").strip()
+    if env_bin and Path(env_bin).exists():
+        return env_bin
+    if Path(CHROME_APP_BIN).exists():
+        return CHROME_APP_BIN
+    for name in ("google-chrome", "google-chrome-stable", "chromium", "chromium-browser"):
+        found = shutil.which(name)
+        if found and Path(found).exists():
+            return found
+    for cache_root in (
+        Path.home() / ".cache/ms-playwright",
+        Path.home() / "programmer-wang-gemini4carbon/.pw-browsers",
+        Path.home() / "whales-review-opus5.5/.tools/ms-playwright",
+    ):
+        if cache_root.exists():
+            cands = sorted(cache_root.glob("chromium-*/chrome-linux*/chrome"), reverse=True)
+            for c in cands:
+                if c.is_file():
+                    return str(c)
+    return None
+
 BLOCKED_NOISE_PATTERNS = (
     "animate-css",
     "torproject.org",
     "why-do-all-browsers-user-agents",
     "awesome-list",
+    "awesome-",
     "free-programming-books",
     "audio2face",
     "facial animation",
+    "leetcode",
+    "interview-questions",
 )
 
 
@@ -641,8 +670,9 @@ class PublicInfoCrawler:
         try:
             from playwright.sync_api import sync_playwright
             launch_kwargs = {"headless": True}
-            if Path(CHROME_APP_BIN).exists():
-                launch_kwargs["executable_path"] = CHROME_APP_BIN
+            chrome_bin = resolve_chromium_executable()
+            if chrome_bin:
+                launch_kwargs["executable_path"] = chrome_bin
             with sync_playwright() as p:
                 browser = p.chromium.launch(**launch_kwargs)
                 ctx = browser.new_context(
@@ -672,18 +702,18 @@ class PublicInfoCrawler:
                                 f'<span style="color:#4ADE80;font-family:monospace;font-weight:700;">10-K XBRL ✓</span></div>'
                                 for f in src.key_facts[:5]
                             )
-                            sec_html = f"""<!DOCTYPE html><html><body style="margin:0;width:1600px;height:1000px;background:#141418;color:#F4F4F5;font-family:-apple-system,sans-serif;padding:56px 72px;box-sizing:border-box;">
-                              <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #EB8B1B;padding-bottom:24px;margin-bottom:36px;">
+                            sec_html = f"""<!DOCTYPE html><html><body style="margin:0;width:1600px;height:1000px;background:#090E1A;color:#F4F4F5;font-family:-apple-system,sans-serif;padding:56px 72px;box-sizing:border-box;">
+                              <div style="display:flex;align-items:center;justify-content:space-between;border-bottom:2px solid #06B6D4;padding-bottom:24px;margin-bottom:36px;">
                                 <div>
-                                  <div style="font-size:17px;color:#EB8B1B;font-weight:700;letter-spacing:1.2px;">U.S. SECURITIES AND EXCHANGE COMMISSION · EDGAR XBRL API</div>
+                                  <div style="font-size:17px;color:#06B6D4;font-weight:700;letter-spacing:1.2px;">U.S. SECURITIES AND EXCHANGE COMMISSION · EDGAR XBRL API</div>
                                   <div style="font-size:38px;font-weight:700;margin-top:8px;">{html.escape(src.title)}</div>
                                 </div>
                                 <div style="background:#1F2937;border:1px solid #374151;padding:12px 22px;border-radius:10px;font-family:monospace;font-size:19px;color:#93C5FD;">FORM 10-K · {html.escape(src.published_date)}</div>
                               </div>
                               <div style="display:flex;gap:24px;margin-bottom:36px;">
-                                {''.join(f'<div style="flex:1;background:#1E1E24;border:1px solid #32323C;border-radius:16px;padding:24px;"><div style="font-size:16px;color:#9CA3AF;">US-GAAP VERIFIED</div><div style="font-size:36px;font-weight:700;color:#4ADE80;margin-top:8px;">{html.escape(m)}</div></div>' for m in src.metrics[:4])}
+                                {''.join(f'<div style="flex:1;background:#131E33;border:1px solid #263552;border-radius:16px;padding:24px;"><div style="font-size:16px;color:#9CA3AF;">US-GAAP VERIFIED</div><div style="font-size:36px;font-weight:700;color:#4ADE80;margin-top:8px;">{html.escape(m)}</div></div>' for m in src.metrics[:4])}
                               </div>
-                              <div style="background:#1A1A20;border:1px solid #2E2E38;border-radius:18px;overflow:hidden;">{rows_html}</div>
+                              <div style="background:#0F1829;border:1px solid #1E2D47;border-radius:18px;overflow:hidden;">{rows_html}</div>
                               <div style="margin-top:24px;font-family:monospace;font-size:16px;color:#71717A;">Endpoint: {html.escape(src.url)} · Retrieved {html.escape(src.retrieved_at)}</div>
                             </body></html>"""
                             page.set_content(sec_html, wait_until="load")
@@ -824,13 +854,17 @@ class PublicInfoCrawler:
             if sc:
                 _add([sc])
 
+        wants_papers = any(
+            kw in f"{primary_entity} {' '.join(queries)} {' '.join(seed_urls or [])}".lower()
+            for kw in ("arxiv", "論文", "paper", "stanford", "research")
+        )
+
         for q in queries[:3]:
             if category != "us_stocks":
                 _add(self.search_github_repos(q, req_tokens, category, limit=2))
-            _add(self.search_hackernews(q, req_tokens, category, limit=2))
-            _add(self.search_arxiv(q, req_tokens, category, limit=2))
-            if category == "us_stocks" and len(sources) < 6:
-                _add(self.search_github_repos(q, req_tokens, category, limit=1))
+            _add(self.search_hackernews(q, req_tokens, category, limit=3))
+            if wants_papers:
+                _add(self.search_arxiv(q, req_tokens, category, limit=1))
 
         sources.sort(key=lambda s: s.relevance_score, reverse=True)
         sources = sources[:8]

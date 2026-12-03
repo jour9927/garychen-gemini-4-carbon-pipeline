@@ -1,40 +1,49 @@
 channel:
-  name: "Gary Chen"
-  handle: "@garychenai"
-  url: "https://www.youtube.com/@garychenai"
+  name: "Ricky Huang"
+  first_name: "Ricky"
+  slug: "rickyhuang"
+  handle: "@rickyhuang"
+  youtube_channel_id: "UC8mEStROskuQskzXVhCWDqA"
+  youtube_custom_url: "@rickyhuang-g9l"
+  url: "https://www.youtube.com/@rickyhuang-g9l"
   language: "zh-TW"
-  skool_cta: "https://www.skool.com/gary-chen"
+  skool_cta: "https://www.skool.com/ricky-huang"
+  hashtag: "#RickyHuang"
 
 design_tokens:
-  bg_tutorial_hex: "#262626"
-  bg_stock_hex: "#1E1E1E"
-  accent_orange_hex: "#EB8B1B"
-  subtitle_pill_hex: "#090909"
-  top_bar_track_hex: "#333534"
+  bg_tutorial_hex: "#0D1321"
+  bg_stock_hex: "#090E1A"
+  accent_orange_hex: "#06B6D4"
+  subtitle_pill_hex: "#060A12"
+  top_bar_track_hex: "#182338"
   long_resolution: [1920, 1080]
   short_resolution: [1080, 1920]
   fps: 60
-  target_lufs: -21.0
+  target_lufs: -20.5
 
 compute_cluster:
   master_node:
-    name: "alan-hub"
-    role: "Master orchestrator, crawler, scriptwriter, local asset vault, 60fps VideoToolbox compositor"
-  heavy_gpu_primary:
-    name: "colab_rtx_pro_6000"
-    gpu: "NVIDIA RTX PRO 6000 Blackwell Server Edition (96GB)"
-    port: 19743
-    role: "Primary PyTorch F5-TTS voice cloning & PyTorch Diffusers SDXL-Turbo AI image generation"
-  persistent_tailscale_node:
     name: "b850"
     tailscale_ip: "100.100.230.119"
     tailscale_hostname: "b850-ubuntu"
     ssh_user: "alan-eagle"
     ssh_wrapper: "./bin/ssh-b850"
+    repo_dir: "/home/alan-eagle/garychen-gemini4-carbon/repo"
     worker_port: 18793
-    role: "Persistent Tailscale SSH reachable mirror & failover worker"
+    gpu: "NVIDIA GeForce RTX 5070 Ti (16GB)"
+    role: "Primary Master Controller — ALL heavy & light work (Topic Scout, Crawler, native agy CLI Gemini 4 scriptwriting, CosyVoice3 CUDA TTS, SDXL image gen, 60fps rendering, QA, YouTube upload & Telegram delivery)"
+  secondary_gpu_failover:
+    name: "colab_rtx_pro_6000"
+    gpu: "NVIDIA RTX PRO 6000 Blackwell Server Edition (96GB)"
+    port: 19743
+    role: "Optional secondary failover GPU worker (only used if B850M GPU worker is unavailable)"
+  git_sync_hub:
+    name: "alan-hub"
+    repo_dir: "/Users/alan_dingchaoliao/Downloads/garychen"
+    role: "Lightweight mirror & GitHub git-push hub only (continuous sync with B850M; no heavy/light production compute)"
 
 unattended_defaults:
-  chapters: 6
+  chapters: 8
   min_crawled_sources: 5
   generate_funnel_short: true
+  default_upload_privacy: "private"

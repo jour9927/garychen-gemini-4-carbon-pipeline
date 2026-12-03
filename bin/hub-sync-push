@@ -1,0 +1,130 @@
+#!/usr/bin/env bash
+# Runs on alan-hub ONLY: lightweight bidirectional mirror with B850M + GitHub `git push` hub.
+# Strictly excludes all credentials/tokens so secrets stay safely on B850M and never enter Git.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:${PATH:-}"
+
+AUTO_MODE=0
+COMMIT_MSG=""
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --auto) AUTO_MODE=1; shift ;;
+    -m|--message) COMMIT_MSG="${2:-}"; shift 2 ;;
+    *) COMMIT_MSG="$1"; shift ;;
+  esac
+done
+
+LOCK_DIR="/tmp/rickyhuang_hub_git_sync.lock"
+if ! mkdir "$LOCK_DIR" 2>/dev/null; then
+  # Clear stale lock older than 10 minutes
+  if [[ -n "$(find "$LOCK_DIR" -maxdepth 0 -mmin +10 2>/dev/null || true)" ]]; then
+    rmdir "$LOCK_DIR" 2>/dev/null || true
+    mkdir "$LOCK_DIR" 2>/dev/null || exit 0
+  else
+    exit 0
+  fi
+fi
+trap 'rmdir "$LOCK_DIR" 2>/dev/null || true' EXIT
+
+SSH_CFG="$ROOT/configs/ssh_b850_config"
+REMOTE_DIR="/home/alan-eagle/garychen-gemini4-carbon/repo"
+RSYNC_SSH="ssh -F $SSH_CFG -o BatchMode=yes -o ConnectTimeout=6"
+
+# 1. Bidirectional non-secret sync with B850M (skip gracefully if B850M unreachable)
+if ssh -F "$SSH_CFG" -o BatchMode=yes -o ConnectTimeout=5 b850 "test -d '$REMOTE_DIR'" 2>/dev/null; then
+  # Pull newer tracked files & episode metadata from B850M -> alan-hub
+  rsync -az --update -e "$RSYNC_SSH" \
+    --exclude='.git/' \
+    --exclude='.venv/' \
+    --exclude='.worker_mps/' \
+    --exclude='.runtime/' \
+    --exclude='__pycache__/' \
+    --exclude='*.pyc' \
+    --exclude='.DS_Store' \
+    --exclude='outputs/' \
+    --exclude='reference_channel/videos/' \
+    --exclude='reference_channel/frames_*/' \
+    --exclude='configs/youtube_token*.json' \
+    --exclude='configs/*client_secret*.json' \
+    --exclude='configs/*secret*' \
+    --exclude='configs/telegram.json' \
+    --exclude='configs/gemini.json' \
+    --exclude='configs/colab_token.txt' \
+    --exclude='configs/colab_endpoint.json' \
+    --exclude='configs/b850_endpoint.json' \
+    --exclude='.env' \
+    --exclude='*.log' \
+    "b850:${REMOTE_DIR}/" "$ROOT/"
+
+  rsync -az --update -e "$RSYNC_SSH" \
+    --exclude='frames_tmp/' \
+    --exclude='short_frames_tmp/' \
+    --exclude='qa_frames/' \
+    --exclude='audio_long/' \
+    --exclude='audio_short/' \
+    --exclude='images/' \
+    --exclude='source_screenshots/' \
+    --exclude='live_screenshots/' \
+    --exclude='_backup_*/' \
+    --exclude='*.mp4' \
+    --exclude='*.wav' \
+    --exclude='*.mp3' \
+    --exclude='*.ffmpeg.log' \
+    --exclude='_tg_stream_tmp.mp4' \
+    --exclude='_short_58s_tmp.mp4' \
+    --exclude='_render_stage_*.html' \
+    --exclude='_thumb_stage.html' \
+    --exclude='.DS_Store' \
+    "b850:${REMOTE_DIR}/outputs/" "$ROOT/outputs/" 2>/dev/null || true
+
+  # Push newer local alan-hub code/asset edits -> B850M
+  "$ROOT/scripts/sync_hub_to_b850.sh" --quiet || true
+fi
+
+cd "$ROOT"
+
+# 2. Safety check: ensure no secrets are ever tracked or staged
+check_no_secrets() {
+  local bad
+  bad="$(git diff --cached --name-only | grep -iE 'youtube_token|client_secret|telegram\.json|colab_token|colab_endpoint|gemini\.json|\.env$' || true)"
+  if [[ -n "$bad" ]]; then
+    echo "[hub-sync-push] ABORT: secret file staged: $bad" >&2
+    git reset -q HEAD -- $bad || true
+    return 1
+  fi
+}
+
+if [[ "$AUTO_MODE" == "1" ]]; then
+  # In automatic background mode: commit ONLY synced B850M episode metadata artifacts, never half-edited user code
+  if [[ -d "$ROOT/outputs" ]]; then
+    git add -A -- 'outputs/*/run_summary.json' 'outputs/*/topic.json' 'outputs/*/crawled_sources.json' \
+      'outputs/*/episode_script.json' 'outputs/*/youtube_publish_pack.md' 'outputs/*/youtube_upload_report.json' \
+      'outputs/*/long_subtitles.vtt' 'outputs/*/short_subtitles.vtt' 'outputs/*/thumbnail.png' 2>/dev/null || true
+    check_no_secrets
+    if ! git diff --cached --quiet; then
+      git commit -m "chore(b850-sync): mirror episode metadata & reports $(date '+%Y-%m-%d %H:%M')" >/dev/null
+    fi
+  fi
+  AHEAD="$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)"
+  if [[ "${AHEAD:-0}" -gt 0 ]]; then
+    git push origin main
+    echo "[hub-sync-push] Auto-pushed ${AHEAD} commit(s) to origin/main."
+  fi
+else
+  # Manual one-command sync + commit + push
+  if [[ -n "$COMMIT_MSG" ]]; then
+    git add -A
+    check_no_secrets
+    if ! git diff --cached --quiet; then
+      git commit -m "$COMMIT_MSG"
+    fi
+  fi
+  AHEAD="$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)"
+  if [[ "${AHEAD:-0}" -gt 0 ]]; then
+    git push origin main
+    echo "[hub-sync-push] Pushed ${AHEAD} commit(s) to origin/main."
+  else
+    echo "[hub-sync-push] Working tree synced with B850M; origin/main already up to date."
+  fi
+fi

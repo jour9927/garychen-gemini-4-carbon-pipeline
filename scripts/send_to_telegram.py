@@ -1,33 +1,100 @@
 #!/usr/bin/env python3
 """
-Send Garychen Gemini 4 Carbon V2 Long + Funnel Shorts + Publish Pack directly to Telegram.
-Automatically resolves Chat ID from argument, GC_TG_CHAT_ID env var, or latest bot getUpdates.
+Send Ricky Huang (@rickyhuang) Long + Funnel Shorts + Publish Pack directly to Telegram from B850M.
+Automatically loads migrated Bot Token & Chat ID from configs/telegram.json or ~/.config/rickyhuang/telegram.json.
+Auto-transcodes >48MB long MP4 to a Telegram-safe <45MB temporary H.264 file and cleans it up after delivery.
 """
 from __future__ import annotations
 
 import argparse
 import json
 import os
+import subprocess
 import sys
 from pathlib import Path
 
 import httpx
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+USER_TG_CFG = Path.home() / ".config/rickyhuang/telegram.json"
+REPO_TG_CFG = PROJECT_ROOT / "configs/telegram.json"
+
+
+def load_telegram_credentials(
+    explicit_token: str | None = None,
+    explicit_chat_id: str | None = None,
+) -> tuple[str, str]:
+    token = (
+        explicit_token
+        or os.environ.get("GC_TG_BOT_TOKEN")
+        or os.environ.get("FIVERR_TG_BOT_TOKEN")
+        or os.environ.get("TELEGRAM_BOT_TOKEN")
+        or ""
+    ).strip()
+    chat_id = (
+        explicit_chat_id
+        or os.environ.get("GC_TG_CHAT_ID")
+        or os.environ.get("TELEGRAM_CHAT_ID")
+        or os.environ.get("TG_CHAT_ID")
+        or ""
+    ).strip()
+
+    for cfg_path in (REPO_TG_CFG, USER_TG_CFG):
+        if cfg_path.is_file():
+            try:
+                d = json.loads(cfg_path.read_text(encoding="utf-8"))
+                token = token or str(d.get("bot_token") or d.get("token") or "").strip()
+                chat_id = chat_id or str(d.get("chat_id") or "").strip()
+            except Exception:
+                pass
+
+    if not token or not chat_id:
+        oc_cfg = Path.home() / ".openclaw-realtime/openclaw.json"
+        if oc_cfg.is_file():
+            try:
+                oc = json.loads(oc_cfg.read_text(encoding="utf-8"))
+                tg = (oc.get("channels") or {}).get("telegram") or {}
+                if not token:
+                    if tg.get("botToken"):
+                        token = str(tg["botToken"]).strip()
+                    elif tg.get("tokenFile"):
+                        tf = Path(str(tg["tokenFile"])).expanduser()
+                        if tf.is_file():
+                            token = tf.read_text(encoding="utf-8").strip()
+                if not chat_id:
+                    allow = tg.get("allowFrom") or []
+                    if allow:
+                        chat_id = str(allow[0]).strip()
+            except Exception:
+                pass
+
+    return token, chat_id
+
+
+def verify_telegram_auth(explicit_token: str | None = None, explicit_chat_id: str | None = None) -> dict:
+    token, chat_id = load_telegram_credentials(explicit_token, explicit_chat_id)
+    if not token:
+        return {"ok": False, "error": "Missing Telegram bot_token in configs/telegram.json or ~/.config/rickyhuang/telegram.json"}
+    try:
+        r = httpx.get(f"https://api.telegram.org/bot{token}/getMe", timeout=10.0)
+        r.raise_for_status()
+        res = r.json()
+        bot = res.get("result") or {}
+        return {
+            "ok": bool(res.get("ok")),
+            "bot_username": bot.get("username", ""),
+            "bot_id": bot.get("id"),
+            "chat_id": chat_id,
+            "config_source": str(REPO_TG_CFG if REPO_TG_CFG.is_file() else USER_TG_CFG),
+        }
+    except Exception as exc:
+        return {"ok": False, "chat_id": chat_id, "error": str(exc)}
 
 
 def resolve_chat_id(token: str, explicit_chat_id: str | None = None) -> str:
-    if explicit_chat_id:
-        return str(explicit_chat_id).strip()
-    env_cid = os.environ.get("GC_TG_CHAT_ID") or os.environ.get("TELEGRAM_CHAT_ID") or os.environ.get("TG_CHAT_ID")
-    if env_cid:
-        return env_cid.strip()
-    cfg_file = PROJECT_ROOT / "configs/telegram.json"
-    if cfg_file.exists():
-        d = json.loads(cfg_file.read_text(encoding="utf-8"))
-        if d.get("chat_id"):
-            return str(d["chat_id"]).strip()
-
+    _, cfg_cid = load_telegram_credentials(token, explicit_chat_id)
+    if cfg_cid:
+        return cfg_cid
     r = httpx.get(f"https://api.telegram.org/bot{token}/getUpdates?limit=20", timeout=15.0)
     r.raise_for_status()
     updates = r.json().get("result", [])
@@ -35,22 +102,61 @@ def resolve_chat_id(token: str, explicit_chat_id: str | None = None) -> str:
         msg = upd.get("message") or upd.get("channel_post") or {}
         chat = msg.get("chat") or {}
         if chat.get("id"):
-            cid = str(chat["id"])
-            cfg_file.parent.mkdir(parents=True, exist_ok=True)
-            cfg_file.write_text(json.dumps({"chat_id": cid}, indent=2), encoding="utf-8")
-            return cid
-    raise RuntimeError("No chat_id found. Pass --chat-id or send a message to the bot first.")
+            return str(chat["id"])
+    raise RuntimeError("No chat_id found. Configure configs/telegram.json or pass --chat-id.")
+
+
+def _ensure_telegram_sized_video(orig_mp4: Path, duration_sec: float) -> tuple[Path, bool]:
+    """Returns (path_to_send, should_cleanup). Transcodes cleanly to <44MB if over Telegram 50MB Bot API cap."""
+    max_bytes = 47 * 1024 * 1024
+    if orig_mp4.stat().st_size <= max_bytes:
+        return orig_mp4, False
+    tmp_mp4 = orig_mp4.parent / "_tg_stream_tmp.mp4"
+    dur = max(30.0, float(duration_sec or 600.0))
+    # Reserve 96k audio + container overhead, aim for ~41 MB total
+    total_kbps = int((41.0 * 8.0 * 1024.0) / dur)
+    v_kbps = max(240, min(1400, total_kbps - 110))
+    scale = "1280:720" if v_kbps < 520 else "1920:1080"
+    subprocess.run(
+        [
+            "ffmpeg", "-nostdin", "-y", "-v", "error", "-i", str(orig_mp4),
+            "-vf", f"scale={scale},fps=30",
+            "-c:v", "libx264", "-preset", "veryfast", "-b:v", f"{v_kbps}k", "-maxrate", f"{int(v_kbps * 1.15)}k",
+            "-bufsize", f"{v_kbps * 2}k", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "96k", "-ar", "44100",
+            "-movflags", "+faststart", str(tmp_mp4),
+        ],
+        stdin=subprocess.DEVNULL,
+        check=True,
+    )
+    return tmp_mp4, True
 
 
 def send_episode(client: httpx.Client, token: str, chat_id: str, ep_dir: Path):
     summary = json.loads((ep_dir / "run_summary.json").read_text(encoding="utf-8"))
-    long_mp4 = ep_dir / "garychen_long_tg.mp4"
-    if not long_mp4.exists() or long_mp4.stat().st_size > 49 * 1024 * 1024:
-        orig = ep_dir / "garychen_long.mp4"
-        long_mp4 = orig
+    orig_long = ep_dir / "rickyhuang_long.mp4"
+    if not orig_long.exists():
+        orig_long = ep_dir / "garychen_long.mp4"
 
-    short_mp4 = ep_dir / "garychen_short_funnel.mp4"
+    short_mp4 = ep_dir / "rickyhuang_short_funnel.mp4"
+    if not short_mp4.exists():
+        short_mp4 = ep_dir / "garychen_short_funnel.mp4"
     pub_md = ep_dir / "youtube_publish_pack.md"
+    thumb_png = ep_dir / "thumbnail.png"
+    yt_rep_p = ep_dir / "youtube_upload_report.json"
+
+    yt_lines = ""
+    if yt_rep_p.is_file():
+        try:
+            yr = json.loads(yt_rep_p.read_text(encoding="utf-8"))
+            long_u = (yr.get("long") or {}).get("url", "")
+            short_u = (yr.get("short") or {}).get("url", "")
+            if long_u:
+                yt_lines += f"\n• YouTube 長片：{long_u}"
+            if short_u:
+                yt_lines += f"\n• YouTube Shorts：{short_u}"
+        except Exception:
+            pass
 
     header = (
         f"🎬 *{summary['long_title']}*\n"
@@ -58,43 +164,62 @@ def send_episode(client: httpx.Client, token: str, chat_id: str, ep_dir: Path):
         f"• 長片規格：`1920x1080 @ 60fps`（{summary['long_duration_sec']:.1f}s / {summary['beats_count']} 幕漸進動畫）\n"
         f"• 推流 Shorts：`1080x1920 @ 60fps`（{summary['short_duration_sec']:.1f}s）\n"
         f"• 查證公開來源：{summary['sources_count']} 組（含 {summary['live_screenshots_count']} 張實時網頁截圖）"
+        f"{yt_lines}"
     )
     client.post(
         f"https://api.telegram.org/bot{token}/sendMessage",
         data={"chat_id": chat_id, "text": header, "parse_mode": "Markdown"},
     ).raise_for_status()
 
-    with open(long_mp4, "rb") as vf, open(ep_dir / "thumbnail.png", "rb") as tf:
-        r_long = client.post(
-            f"https://api.telegram.org/bot{token}/sendVideo",
-            data={
-                "chat_id": chat_id,
-                "caption": f"📺 16:9 完整長片｜{summary['long_title']} (1080p60)",
-                "width": 1920,
-                "height": 1080,
-                "supports_streaming": "true",
-            },
-            files={"video": (long_mp4.name, vf, "video/mp4"), "thumbnail": ("thumb.png", tf, "image/png")},
-        )
-        r_long.raise_for_status()
-        print(f"[TG] Sent Long video: {long_mp4.name} ({long_mp4.stat().st_size / (1024*1024):.1f} MB)")
+    if thumb_png.is_file():
+        with open(thumb_png, "rb") as tf:
+            client.post(
+                f"https://api.telegram.org/bot{token}/sendPhoto",
+                data={"chat_id": chat_id, "caption": f"🖼 16:9 封面圖｜{summary['long_title']}"},
+                files={"photo": (thumb_png.name, tf, "image/png")},
+            ).raise_for_status()
 
-    with open(short_mp4, "rb") as sf:
-        r_short = client.post(
-            f"https://api.telegram.org/bot{token}/sendVideo",
-            data={
-                "chat_id": chat_id,
-                "caption": f"📱 9:16 對應推流 Shorts｜{summary['short_title']} (1080x1920 @ 60fps)",
-                "width": 1080,
-                "height": 1920,
-                "supports_streaming": "true",
-            },
-            files={"video": (short_mp4.name, sf, "video/mp4")},
-        )
-        r_short.raise_for_status()
-        print(f"[TG] Sent Funnel Short: {short_mp4.name} ({short_mp4.stat().st_size / (1024*1024):.1f} MB)")
+    send_long, cleanup_long = _ensure_telegram_sized_video(orig_long, float(summary.get("long_duration_sec", 600.0)))
+    try:
+        files_long: dict = {"video": (send_long.name, open(send_long, "rb"), "video/mp4")}
+        if thumb_png.is_file():
+            files_long["thumbnail"] = ("thumb.png", open(thumb_png, "rb"), "image/png")
+        try:
+            r_long = client.post(
+                f"https://api.telegram.org/bot{token}/sendVideo",
+                data={
+                    "chat_id": chat_id,
+                    "caption": f"📺 16:9 完整長片｜{summary['long_title']}",
+                    "supports_streaming": "true",
+                },
+                files=files_long,
+            )
+            r_long.raise_for_status()
+            print(f"[TG] Sent Long video: {send_long.name} ({send_long.stat().st_size / (1024*1024):.1f} MB)")
+        finally:
+            for _, fh, _ in files_long.values():
+                fh.close()
+    finally:
+        if cleanup_long:
+            send_long.unlink(missing_ok=True)
 
-    if pub_md.exists():
+    if short_mp4.is_file():
+        with open(short_mp4, "rb") as sf:
+            r_short = client.post(
+                f"https://api.telegram.org/bot{token}/sendVideo",
+                data={
+                    "chat_id": chat_id,
+                    "caption": f"📱 9:16 對應推流 Shorts｜{summary['short_title']} (1080x1920 @ 60fps)",
+                    "width": 1080,
+                    "height": 1920,
+                    "supports_streaming": "true",
+                },
+                files={"video": (short_mp4.name, sf, "video/mp4")},
+            )
+            r_short.raise_for_status()
+            print(f"[TG] Sent Funnel Short: {short_mp4.name} ({short_mp4.stat().st_size / (1024*1024):.1f} MB)")
+
+    if pub_md.is_file():
         with open(pub_md, "rb") as df:
             client.post(
                 f"https://api.telegram.org/bot{token}/sendDocument",
@@ -103,72 +228,32 @@ def send_episode(client: httpx.Client, token: str, chat_id: str, ep_dir: Path):
             ).raise_for_status()
 
 
-def send_episode_saved_messages(ep_dir: Path):
-    import subprocess
-    import time
-
-    summary = json.loads((ep_dir / "run_summary.json").read_text(encoding="utf-8"))
-    long_mp4 = ep_dir / "garychen_long_tg.mp4"
-    if not long_mp4.exists():
-        long_mp4 = ep_dir / "garychen_long.mp4"
-    short_mp4 = ep_dir / "garychen_short_funnel.mp4"
-    pub_md = ep_dir / "youtube_publish_pack.md"
-
-    def _osa(sc: str):
-        subprocess.run(["osascript", "-e", sc], check=True)
-
-    def _send_one(fp: Path, cap: str):
-        _osa('tell application "Telegram" to activate\ndelay 0.35\ntell application "System Events" to key code 29 using command down\ndelay 0.45')
-        subprocess.run(
-            ["swift", "-e", f'import AppKit; let pb = NSPasteboard.general; pb.clearContents(); pb.writeObjects([NSURL(fileURLWithPath: "{fp}")])'],
-            check=True,
-        )
-        _osa('tell application "Telegram" to activate\ndelay 0.3\ntell application "System Events" to key code 9 using command down')
-        time.sleep(1.7)
-        subprocess.run(["pbcopy"], input=cap.encode("utf-8"), check=True)
-        _osa('tell application "Telegram" to activate\ndelay 0.25\ntell application "System Events"\nkey code 9 using command down\ndelay 0.45\nkey code 36\nend tell')
-        time.sleep(2.0)
-
-    mins = summary["long_duration_sec"] / 60.0
-    thumb_png = ep_dir / "thumbnail.png"
-    if thumb_png.exists():
-        _send_one(thumb_png, f"🖼 V6 (本人真照多表情封面)｜{summary['long_title']}")
-    _send_one(
-        long_mp4,
-        f"📺 V6 (Gemini 4 · {mins:.1f} 分鐘 / {summary['beats_count']} 幕 / {summary['cues_count']} 句 1080p60)｜{summary['long_title']}",
-    )
-    _send_one(
-        short_mp4,
-        f"📱 V6 9:16 對應推流 Shorts ({summary['short_duration_sec']:.1f}s @ 60fps)｜{summary['short_title']}",
-    )
-    if pub_md.exists():
-        _send_one(pub_md, f"📄 V6 YouTube 上架資訊包（8 章節時間戳＋公開查證來源）｜{summary['episode_id']}")
-
-
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--saved-messages", action="store_true", help="Send directly to macOS Telegram Desktop Saved Messages")
-    ap.add_argument("--token", default=os.environ.get("GC_TG_BOT_TOKEN") or os.environ.get("FIVERR_TG_BOT_TOKEN", ""))
+    ap = argparse.ArgumentParser(description="Send Ricky Huang episode via Telegram Bot API (B850M native)")
+    ap.add_argument("--verify-auth", action="store_true", help="Read-only check of Telegram Bot API credentials (getMe)")
+    ap.add_argument("--token", default=None)
     ap.add_argument("--chat-id", default=None)
-    ap.add_argument("--episodes", nargs="*", default=["v6_ep01_agent_master", "v6_ep02_nvda_master"])
+    ap.add_argument("--episodes", nargs="*", default=[])
     args = ap.parse_args()
-    if args.saved_messages:
-        for ep in args.episodes:
-            ep_dir = PROJECT_ROOT / "outputs" / ep
-            if ep_dir.exists():
-                send_episode_saved_messages(ep_dir)
-        print("[TG] SAVED_MESSAGES_SENT_OK")
-        return
-    if not args.token:
-        sys.exit("Missing Telegram bot token (--token or GC_TG_BOT_TOKEN / FIVERR_TG_BOT_TOKEN).")
 
-    chat_id = resolve_chat_id(args.token, args.chat_id)
+    if args.verify_auth:
+        info = verify_telegram_auth(args.token, args.chat_id)
+        print(json.dumps(info, ensure_ascii=False, indent=2))
+        sys.exit(0 if info.get("ok") else 1)
+
+    token, _ = load_telegram_credentials(args.token, args.chat_id)
+    if not token:
+        sys.exit("Missing Telegram bot token (configure configs/telegram.json, ~/.config/rickyhuang/telegram.json, or --token).")
+
+    chat_id = resolve_chat_id(token, args.chat_id)
     print(f"[TG] Target chat_id={chat_id}")
-    with httpx.Client(timeout=180.0) as client:
+    with httpx.Client(timeout=240.0) as client:
         for ep in args.episodes:
-            ep_dir = PROJECT_ROOT / "outputs" / ep
-            if ep_dir.exists():
-                send_episode(client, args.token, chat_id, ep_dir)
+            ep_dir = Path(ep)
+            if not ep_dir.is_dir():
+                ep_dir = PROJECT_ROOT / "outputs" / ep
+            if ep_dir.is_dir():
+                send_episode(client, token, chat_id, ep_dir)
     print("[TG] ALL_EPISODES_SENT_OK")
 
 

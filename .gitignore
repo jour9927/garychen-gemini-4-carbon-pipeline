@@ -3,6 +3,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .worker_mps/
+.runtime/
 *.egg-info/
 dist/
 build/
@@ -12,19 +13,32 @@ reference_channel/videos/
 reference_channel/frames_*/
 configs/colab_token.txt
 configs/colab_endpoint.json
+configs/b850_endpoint.json
 configs/telegram.json
 configs/gemini.json
+configs/youtube_token*.json
+configs/*client_secret*.json
+configs/*secret*
 .env
+*.log
+.DS_Store
 
 # Scratch / intermediate temp frames & heavy rendered media (JSON/MD/VTT/Thumbnails ARE tracked)
+assets/*/_backup_*/
+outputs/voice_ab_preview/
 outputs/*/frames_tmp/
 outputs/*/short_frames_tmp/
 outputs/*/qa_frames/
+outputs/*/_backup_*/
+outputs/**/*.mp4
+outputs/**/*.wav
+outputs/**/*.mp3
 outputs/*/*.mp4
 outputs/*/*.wav
+outputs/*/*.mp3
+outputs/*/*.ffmpeg.log
 outputs/*/audio_long/
 outputs/*/audio_short/
 outputs/*/images/
 outputs/*/live_screenshots/
-
 outputs/*/source_screenshots/

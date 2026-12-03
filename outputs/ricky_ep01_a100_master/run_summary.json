@@ -1,0 +1,18 @@
+{
+  "episode_id": "ricky_ep01_a100_master",
+  "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master",
+  "long_title": "Playwright MCP 新手教學，讓 AI 自己操作瀏覽器與驗收網頁",
+  "short_title": "別再截圖問AI了！讓Claude Code自己開瀏覽器驗收網頁 #Shorts",
+  "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/rickyhuang_long.mp4",
+  "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/rickyhuang_short_funnel.mp4",
+  "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/thumbnail.png",
+  "publish_pack_md": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/youtube_publish_pack.md",
+  "long_duration_sec": 897.5,
+  "short_duration_sec": 42.243,
+  "beats_count": 64,
+  "cues_count": 390,
+  "sources_count": 6,
+  "live_screenshots_count": 16,
+  "tts_backend": "b850_tailscale:cuda:cosyvoice3_0.5b_zero_shot",
+  "image_backend": "local_disk_cache"
+}

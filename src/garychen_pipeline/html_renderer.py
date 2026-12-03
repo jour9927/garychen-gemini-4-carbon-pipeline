@@ -68,14 +68,14 @@ def svg_icon(name: str, size: int = 30, color: str | None = None) -> str:
     key = _resolve_icon_key(name)
     if key in BRAND_LIB:
         entry = BRAND_LIB[key]
-        fg = color or entry.get("fg", "#EB8B1B")
+        fg = color or entry.get("fg", "#06B6D4")
         if "custom_svg" in entry:
             return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" style="display:block;flex-shrink:0;">{entry["custom_svg"]}</svg>'
         return (
             f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="{fg}" stroke="none" '
             f'style="display:block;flex-shrink:0;"><path d="{entry["path"]}"/></svg>'
         )
-    fg = color or "#EB8B1B"
+    fg = color or "#06B6D4"
     body = STROKE_ICON_SVGS.get(key, STROKE_ICON_SVGS["sparkles"])
     return (
         f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{fg}" '
@@ -89,9 +89,9 @@ def app_squircle(icon_name: str, size: int = 92, glow: bool = False) -> str:
         bg = BRAND_LIB[key].get("bg", "#2A2A2E")
         fg = BRAND_LIB[key].get("fg", "#FFFFFF")
     else:
-        bg, fg = "#2B2B30", "#EB8B1B"
-    border = "2.2px solid #EB8B1B" if glow else "1.4px solid rgba(255,255,255,0.14)"
-    sh = "0 0 38px rgba(235,139,27,0.40), 0 14px 30px rgba(0,0,0,0.48)" if glow else "0 14px 28px rgba(0,0,0,0.40)"
+        bg, fg = "#182338", "#06B6D4"
+    border = "2.2px solid #06B6D4" if glow else "1.4px solid rgba(255,255,255,0.14)"
+    sh = "0 0 38px rgba(6,182,212,0.40), 0 14px 30px rgba(0,0,0,0.48)" if glow else "0 14px 28px rgba(0,0,0,0.40)"
     rad = int(round(size * 0.25))
     icon_color = None if key in BRAND_LIB else fg
     return (
@@ -120,9 +120,9 @@ def _human_silhouette_svg(filled: bool = False, height: int = 195) -> str:
     w = int(round(height * 0.44))
     if filled:
         return (
-            f'<svg width="{w}" height="{height}" viewBox="0 0 84 190" style="filter:drop-shadow(0 0 24px rgba(235,139,27,0.55));display:block;">'
-            f'<circle cx="42" cy="28" r="19" fill="#EB8B1B"/>'
-            f'<path d="M18 68 C18 54 66 54 66 68 L72 122 C72 128 63 128 61 121 L57 86 L54 180 C54 186 44 186 44 180 L42 132 L40 180 C40 186 30 186 30 180 L27 86 L23 121 C21 128 12 128 12 122 Z" fill="#EB8B1B"/>'
+            f'<svg width="{w}" height="{height}" viewBox="0 0 84 190" style="filter:drop-shadow(0 0 24px rgba(6,182,212,0.55));display:block;">'
+            f'<circle cx="42" cy="28" r="19" fill="#06B6D4"/>'
+            f'<path d="M18 68 C18 54 66 54 66 68 L72 122 C72 128 63 128 61 121 L57 86 L54 180 C54 186 44 186 44 180 L42 132 L40 180 C40 186 30 186 30 180 L27 86 L23 121 C21 128 12 128 12 122 Z" fill="#06B6D4"/>'
             f'</svg>'
         )
     return (
@@ -155,10 +155,10 @@ def _pipeline_bar_html(steps: list[str], active_idx: int) -> str:
     for i, lbl in enumerate(steps[:5]):
         is_act = (i == active_idx)
         is_done = (i < active_idx)
-        dot_bg = "#EB8B1B" if is_act else ("#22C55E" if is_done else "#323236")
+        dot_bg = "#06B6D4" if is_act else ("#22C55E" if is_done else "#323236")
         dot_fg = "#121214" if (is_act or is_done) else "#A1A1AA"
         pill_style = (
-            "background:rgba(235,139,27,0.16);border:1.5px solid #EB8B1B;color:#FFFFFF;box-shadow:0 0 22px rgba(235,139,27,0.25);"
+            "background:rgba(6,182,212,0.16);border:1.5px solid #06B6D4;color:#FFFFFF;box-shadow:0 0 22px rgba(6,182,212,0.25);"
             if is_act
             else ("background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.09);color:#A1A1AA;" if not is_done else "background:rgba(34,197,94,0.08);border:1px solid rgba(34,197,94,0.30);color:#D4D4D8;")
         )
@@ -168,7 +168,7 @@ def _pipeline_bar_html(steps: list[str], active_idx: int) -> str:
             f'<span>{esc(lbl[:8])}</span></div>'
         )
         if i < len(steps[:5]) - 1:
-            line_col = "#EB8B1B" if i < active_idx else "rgba(255,255,255,0.12)"
+            line_col = "#06B6D4" if i < active_idx else "rgba(255,255,255,0.12)"
             items.append(f'<div style="width:28px;height:2px;background:{line_col};"></div>')
     return (
         f'<div class="base-only" style="position:absolute;top:24px;left:0;right:0;display:flex;justify-content:center;align-items:center;z-index:14;">'
@@ -178,26 +178,26 @@ def _pipeline_bar_html(steps: list[str], active_idx: int) -> str:
 
 def base_css(bg_hex: str, width: int, height: int) -> str:
     return f"""
-    @font-face {{ font-family: 'GarySans'; src: url('file://{FONT_MED}') format('opentype'); font-weight: 500; }}
-    @font-face {{ font-family: 'GarySans'; src: url('file://{FONT_BOLD}') format('opentype'); font-weight: 700; }}
-    @font-face {{ font-family: 'GaryMono'; src: url('file://{FONT_MONO}') format('truetype'); font-weight: 700; }}
+    @font-face {{ font-family: 'RickySans'; src: url('file://{FONT_MED}') format('opentype'); font-weight: 500; }}
+    @font-face {{ font-family: 'RickySans'; src: url('file://{FONT_BOLD}') format('opentype'); font-weight: 700; }}
+    @font-face {{ font-family: 'RickyMono'; src: url('file://{FONT_MONO}') format('truetype'); font-weight: 700; }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     body {{
       width: {width}px; height: {height}px; overflow: hidden;
       background: {bg_hex};
       color: #FFFFFF;
-      font-family: 'GarySans', -apple-system, sans-serif;
+      font-family: 'RickySans', -apple-system, sans-serif;
       -webkit-font-smoothing: antialiased;
       position: relative;
     }}
     body.transparent-pass {{ background: transparent !important; }}
     body.transparent-pass .base-only {{ opacity: 0 !important; }}
-    .mono {{ font-family: 'GaryMono', 'GarySans', monospace; }}
+    .mono {{ font-family: 'RickyMono', 'RickySans', monospace; }}
     .chap-crumb {{
       position: absolute; top: 20px; left: 28px;
       display: flex; align-items: baseline; gap: 10px; font-size: 16px; z-index: 15;
     }}
-    .chap-crumb .num {{ color: #EB8B1B; font-weight: 700; letter-spacing: 0.4px; }}
+    .chap-crumb .num {{ color: #06B6D4; font-weight: 700; letter-spacing: 0.4px; }}
     .chap-crumb .lbl {{ color: #8A8A93; font-weight: 500; }}
     .stage {{
       position: absolute; top: 72px; left: 56px; right: 56px; bottom: 146px;
@@ -219,35 +219,35 @@ def base_css(bg_hex: str, width: int, height: int) -> str:
     .slot-wrap {{ position: relative; }}
     .slot-wrap > .ghost {{ position: absolute; inset: 0; pointer-events: none; }}
     .glass-card {{
-      background: linear-gradient(180deg, rgba(48,48,52,0.97) 0%, rgba(36,36,40,0.97) 100%);
-      border: 1.2px solid rgba(255,255,255,0.10);
+      background: linear-gradient(180deg, rgba(24,35,56,0.97) 0%, rgba(15,23,40,0.97) 100%);
+      border: 1.2px solid rgba(148,163,184,0.16);
       border-radius: 22px;
-      box-shadow: 0 18px 42px rgba(0,0,0,0.44);
+      box-shadow: 0 18px 42px rgba(0,0,0,0.50);
     }}
     .glass-card.orange-glow {{
-      border: 2px solid #EB8B1B;
-      box-shadow: 0 0 34px rgba(235,139,27,0.24), 0 18px 42px rgba(0,0,0,0.46);
+      border: 2px solid #06B6D4;
+      box-shadow: 0 0 34px rgba(6,182,212,0.28), 0 18px 42px rgba(0,0,0,0.52);
     }}
     .pill {{
       display: inline-flex; align-items: center; gap: 6px;
       padding: 4px 14px; border-radius: 999px; font-size: 16px; font-weight: 700;
     }}
-    .pill-orange {{ background: rgba(235,139,27,0.16); color: #F59E0B; border: 1.4px solid rgba(235,139,27,0.65); }}
-    .pill-orange-solid {{ background: #EB8B1B; color: #141414; }}
+    .pill-orange {{ background: rgba(6,182,212,0.16); color: #22D3EE; border: 1.4px solid rgba(6,182,212,0.65); }}
+    .pill-orange-solid {{ background: #06B6D4; color: #061018; }}
     .pill-green {{ background: rgba(34,197,94,0.14); color: #4ADE80; border: 1.2px solid rgba(34,197,94,0.52); }}
     .pill-red {{ background: rgba(239,68,68,0.15); color: #F87171; border: 1.2px solid rgba(239,68,68,0.52); }}
-    .pill-muted {{ background: rgba(255,255,255,0.07); color: #A1A1AA; border: 1px solid rgba(255,255,255,0.11); }}
+    .pill-muted {{ background: rgba(255,255,255,0.07); color: #94A3B8; border: 1px solid rgba(255,255,255,0.11); }}
     .cite-badge {{
       display: inline-flex; align-items: center; gap: 8px;
       padding: 6px 16px; border-radius: 999px;
-      background: rgba(20,20,23,0.90); border: 1px solid rgba(255,255,255,0.11);
-      font-size: 15px; color: #A1A1AA; margin-top: 18px;
+      background: rgba(10,16,28,0.92); border: 1px solid rgba(148,163,184,0.16);
+      font-size: 15px; color: #94A3B8; margin-top: 18px;
     }}
-    .cite-dot {{ width: 7px; height: 7px; border-radius: 50%; background: #EB8B1B; }}
+    .cite-dot {{ width: 7px; height: 7px; border-radius: 50%; background: #06B6D4; }}
     .bar-title {{
       display: flex; align-items: center; gap: 16px; align-self: flex-start; margin-bottom: 30px;
     }}
-    .bar-line {{ width: 5px; height: 38px; background: #EB8B1B; border-radius: 3px; }}
+    .bar-line {{ width: 5px; height: 38px; background: #06B6D4; border-radius: 3px; }}
     .feathered-3d {{
       -webkit-mask-image: radial-gradient(ellipse 80% 78% at 50% 50%, #000 52%, transparent 98%);
       mask-image: radial-gradient(ellipse 80% 78% at 50% 50%, #000 52%, transparent 98%);
@@ -312,8 +312,8 @@ def _build_chart_svg(
         )
         if dual_label:
             sec_svg += (
-                f'<rect x="{pad_x + 12}" y="{pad_top - 4}" width="166" height="34" rx="17" fill="rgba(235,139,27,0.18)" stroke="#EB8B1B" stroke-width="1.4"/>'
-                f'<text x="{pad_x + 95}" y="{pad_top + 19}" fill="#F59E0B" font-size="18" font-weight="700" text-anchor="middle">{esc(dual_label)}</text>'
+                f'<rect x="{pad_x + 12}" y="{pad_top - 4}" width="166" height="34" rx="17" fill="rgba(6,182,212,0.18)" stroke="#06B6D4" stroke-width="1.4"/>'
+                f'<text x="{pad_x + 95}" y="{pad_top + 19}" fill="#22D3EE" font-size="18" font-weight="700" text-anchor="middle">{esc(dual_label)}</text>'
             )
 
     dots_and_labels = []
@@ -326,7 +326,7 @@ def _build_chart_svg(
             f'<text x="{cx:.1f}" y="{height - 18}" fill="#9CA3AF" font-size="18" font-weight="700" text-anchor="middle">{esc(xlbl)}</text>'
         )
         if is_start or is_end or idx == len(points) - 2:
-            col = "#EB8B1B" if is_end else "#E4E4E7"
+            col = "#06B6D4" if is_end else "#E4E4E7"
             r = 8 if is_end else 5.5
             dots_and_labels.append(
                 f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r}" fill="{col}"/>'
@@ -338,17 +338,17 @@ def _build_chart_svg(
     <svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" style="overflow:visible;">
       <defs>
         <radialGradient id="amberFlare" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stop-color="#FFB84D" stop-opacity="0.55"/>
-          <stop offset="45%" stop-color="#EB8B1B" stop-opacity="0.18"/>
-          <stop offset="100%" stop-color="#EB8B1B" stop-opacity="0"/>
+          <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.55"/>
+          <stop offset="45%" stop-color="#06B6D4" stop-opacity="0.18"/>
+          <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
         </radialGradient>
       </defs>
       <line class="base-only" x1="{pad_x - 20}" y1="{height - pad_bot}" x2="{width - pad_x + 20}" y2="{height - pad_bot}" stroke="rgba(255,255,255,0.18)" stroke-width="1.8"/>
       <line class="base-only" x1="{pad_x - 20}" y1="{pad_top - 10}" x2="{pad_x - 20}" y2="{height - pad_bot}" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
       <g data-wipe="1">
         <circle cx="{mid_x:.1f}" cy="{mid_y:.1f}" r="95" fill="url(#amberFlare)"/>
-        <path d="{main_d}" fill="none" stroke="rgba(235,139,27,0.28)" stroke-width="14" stroke-linecap="round"/>
-        <path d="{main_d}" fill="none" stroke="#EB8B1B" stroke-width="5" stroke-linecap="round"/>
+        <path d="{main_d}" fill="none" stroke="rgba(6,182,212,0.28)" stroke-width="14" stroke-linecap="round"/>
+        <path d="{main_d}" fill="none" stroke="#06B6D4" stroke-width="5" stroke-linecap="round"/>
         {sec_svg}
         {''.join(dots_and_labels)}
       </g>
@@ -405,11 +405,11 @@ def build_long_beat_html(
             rows.append(
                 f'<div {typing_attr} style="display:flex;flex-direction:column;gap:8px;">'
                 f'<div style="display:flex;align-items:center;gap:12px;font-size:23px;font-weight:700;">'
-                f'<span style="width:10px;height:10px;border-radius:50%;background:#EB8B1B;flex-shrink:0;"></span>'
+                f'<span style="width:10px;height:10px;border-radius:50%;background:#06B6D4;flex-shrink:0;"></span>'
                 f'<span class="mono">{esc(line_main[:46])}</span></div>'
                 f'<div style="color:#A1A1AA;font-size:19px;padding-left:22px;">└ {esc(nd.sub or nd.label)}</div>'
                 + (
-                    f'<div style="margin-left:22px;margin-top:4px;background:#1D1D20;border:1px solid rgba(235,139,27,0.35);border-radius:10px;padding:9px 16px;font-size:18px;color:#F4F4F5;" class="mono">&gt; {esc(nd.tag)}</div>'
+                    f'<div style="margin-left:22px;margin-top:4px;background:#1D1D20;border:1px solid rgba(6,182,212,0.35);border-radius:10px;padding:9px 16px;font-size:18px;color:#F4F4F5;" class="mono">&gt; {esc(nd.tag)}</div>'
                     if nd.tag
                     else ""
                 )
@@ -442,7 +442,7 @@ def build_long_beat_html(
           <span class="pill pill-orange" style="font-size:24px;padding:9px 28px;" class="mono">{esc(slash_cmd)}</span>
         </div>
         <div style="display:flex;align-items:center;gap:24px;position:relative;">
-          <div class="base-only" style="width:68px;height:68px;border-radius:50%;border:2px solid rgba(255,255,255,0.28);background:#2B2B30;display:flex;align-items:center;justify-content:center;">
+          <div class="base-only" style="width:68px;height:68px;border-radius:50%;border:2px solid rgba(255,255,255,0.28);background:#182338;display:flex;align-items:center;justify-content:center;">
             {svg_icon("users", 32, "#E4E4E7")}
           </div>
           <div class="glass-card base-only" style="width:820px;height:88px;"></div>
@@ -451,7 +451,7 @@ def build_long_beat_html(
             <span data-step="{step_of(0)}" class="pill pill-red" style="position:absolute;top:-16px;right:22px;font-size:15px;">{esc(nodes[0].tag or "原本痛點")}</span>
           </div>
         </div>
-        <div data-wipe="1" style="margin:22px 0;color:#EB8B1B;font-size:28px;font-weight:700;">↓ AI Agent 結構化拆解</div>
+        <div data-wipe="1" style="margin:22px 0;color:#06B6D4;font-size:28px;font-weight:700;">↓ AI Agent 結構化拆解</div>
         <div style="display:flex;gap:24px;">
           {''.join(
               f'<div class="slot-wrap" style="width:430px;height:122px;"><div class="ghost base-only"></div>'
@@ -473,11 +473,11 @@ def build_long_beat_html(
         code_html = "".join(
             f'<div style="display:flex;gap:16px;font-size:19px;line-height:1.75;" class="mono">'
             f'<span style="color:#52525B;user-select:none;">{idx+1}</span>'
-            f'<span style="color:{"#F59E0B" if idx==0 else ("#93C5FD" if idx==1 else "#E4E4E7")};">{esc(ln[:46])}</span></div>'
+            f'<span style="color:{"#22D3EE" if idx==0 else ("#93C5FD" if idx==1 else "#E4E4E7")};">{esc(ln[:46])}</span></div>'
             for idx, ln in enumerate(code_lns)
         )
         right_rows = "".join(
-            f'<div data-step="{step_of(i+1)}" style="display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#232327;border-radius:12px;border:1px solid rgba(255,255,255,0.08);">'
+            f'<div data-step="{step_of(i+1)}" style="display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:#141F35;border-radius:12px;border:1px solid rgba(255,255,255,0.08);">'
             f'<span style="font-size:19px;font-weight:700;">{esc(nd.label)}</span>'
             f'<span class="pill pill-green" style="font-size:15px;">✓ {esc(nd.tag or nd.metric or "通過")}</span></div>'
             for i, nd in enumerate(nodes[:3])
@@ -488,8 +488,8 @@ def build_long_beat_html(
         </div>
         <div style="display:flex;align-items:center;gap:28px;">
           <div style="position:relative;width:620px;height:340px;">
-            <div class="glass-card base-only" style="position:absolute;inset:0;background:#1B1B1F;"></div>
-            <div class="base-only" style="position:relative;height:44px;background:#242429;border-radius:22px 22px 0 0;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;padding:0 20px;gap:10px;">
+            <div class="glass-card base-only" style="position:absolute;inset:0;background:#0E1628;"></div>
+            <div class="base-only" style="position:relative;height:44px;background:#131E33;border-radius:22px 22px 0 0;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;padding:0 20px;gap:10px;">
               {svg_icon("python", 20)}
               <span class="mono" style="font-size:16px;color:#D4D4D8;">agent_workflow.py</span>
             </div>
@@ -498,7 +498,7 @@ def build_long_beat_html(
 
           <div style="display:flex;flex-direction:column;align-items:center;gap:10px;">
             <div data-step="{step_of(0)}">{app_squircle("robot", 82, True)}</div>
-            <svg width="90" height="28" viewBox="0 0 90 28"><g data-wipe="1"><line x1="4" y1="14" x2="76" y2="14" stroke="#EB8B1B" stroke-width="3.5"/><polygon points="74,6 88,14 74,22" fill="#EB8B1B"/></g></svg>
+            <svg width="90" height="28" viewBox="0 0 90 28"><g data-wipe="1"><line x1="4" y1="14" x2="76" y2="14" stroke="#06B6D4" stroke-width="3.5"/><polygon points="74,6 88,14 74,22" fill="#06B6D4"/></g></svg>
           </div>
 
           <div class="slot-wrap" style="width:500px;height:340px;">
@@ -566,16 +566,16 @@ def build_long_beat_html(
         <div style="position:relative;width:1000px;min-height:475px;display:flex;flex-direction:column;align-items:center;">
           <div data-step="{step_of(0)}" style="z-index:5;display:flex;flex-direction:column;align-items:center;">
             {app_squircle(hero_nd.icon, 110, True)}
-            <span style="font-size:22px;font-weight:700;margin-top:10px;color:#EB8B1B;">{esc(hero_nd.label)}</span>
+            <span style="font-size:22px;font-weight:700;margin-top:10px;color:#06B6D4;">{esc(hero_nd.label)}</span>
           </div>
           <svg width="860" height="106" viewBox="0 0 860 106" style="margin-top:4px;overflow:visible;">
             <line class="base-only" x1="430" y1="0" x2="145" y2="98" stroke="rgba(255,255,255,0.10)" stroke-width="2" stroke-dasharray="6 6"/>
             <line class="base-only" x1="430" y1="0" x2="430" y2="98" stroke="rgba(255,255,255,0.10)" stroke-width="2" stroke-dasharray="6 6"/>
             <line class="base-only" x1="430" y1="0" x2="715" y2="98" stroke="rgba(255,255,255,0.10)" stroke-width="2" stroke-dasharray="6 6"/>
             <g data-wipe="1">
-              <line x1="430" y1="0" x2="145" y2="98" stroke="#EB8B1B" stroke-width="3.2"/>
-              <line x1="430" y1="0" x2="430" y2="98" stroke="#EB8B1B" stroke-width="3.2"/>
-              <line x1="430" y1="0" x2="715" y2="98" stroke="#EB8B1B" stroke-width="3.2"/>
+              <line x1="430" y1="0" x2="145" y2="98" stroke="#06B6D4" stroke-width="3.2"/>
+              <line x1="430" y1="0" x2="430" y2="98" stroke="#06B6D4" stroke-width="3.2"/>
+              <line x1="430" y1="0" x2="715" y2="98" stroke="#06B6D4" stroke-width="3.2"/>
             </g>
           </svg>
           <div style="display:flex;justify-content:space-between;width:860px;margin-top:4px;">
@@ -584,7 +584,7 @@ def build_long_beat_html(
         </div>
         <div data-step="{step_of(2)}">{_cite_pill(s0)}</div>"""
 
-    # 6. PROTAGONIST GARY APP FLOW WITH 60FPS GROWING ARROWS (aCvEYcz t=48s)
+    # 6. PROTAGONIST RICKY APP FLOW WITH 60FPS GROWING ARROWS (aCvEYcz t=48s)
     elif lt == "protagonist_app_flow":
         flow_nodes = nodes[:3]
         stage_inner = f"""
@@ -594,10 +594,10 @@ def build_long_beat_html(
         <div style="display:flex;align-items:center;gap:24px;">
           <div data-step="{step_of(0)}" style="display:flex;align-items:center;gap:18px;">
             <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
-              <div style="width:76px;height:76px;border-radius:50%;border:2.5px solid #EB8B1B;display:flex;align-items:center;justify-content:center;background:rgba(235,139,27,0.12);">
+              <div style="width:76px;height:76px;border-radius:50%;border:2.5px solid #06B6D4;display:flex;align-items:center;justify-content:center;background:rgba(6,182,212,0.12);">
                 {svg_icon("users", 34, "#FFFFFF")}
               </div>
-              <span style="font-size:17px;font-weight:700;">Gary</span>
+              <span style="font-size:17px;font-weight:700;">Ricky</span>
             </div>
             <div class="glass-card" style="width:240px;padding:22px 20px;border-radius:24px;position:relative;">
               <span class="pill pill-orange" style="position:absolute;top:-13px;right:14px;font-size:13px;">v1.0</span>
@@ -605,11 +605,11 @@ def build_long_beat_html(
               <div style="font-size:15px;color:#A1A1AA;line-height:1.65;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:10px;">
                 {esc(flow_nodes[0].sub)}
               </div>
-              <div style="font-size:16px;font-weight:700;color:#EB8B1B;margin-top:10px;">{esc(flow_nodes[0].tag or "自動觸發")}</div>
+              <div style="font-size:16px;font-weight:700;color:#06B6D4;margin-top:10px;">{esc(flow_nodes[0].tag or "自動觸發")}</div>
             </div>
           </div>
 
-          <svg width="56" height="24" viewBox="0 0 56 24"><g data-wipe="1"><line x1="2" y1="12" x2="44" y2="12" stroke="#EB8B1B" stroke-width="3.2"/><polygon points="42,5 54,12 42,19" fill="#EB8B1B"/></g></svg>
+          <svg width="56" height="24" viewBox="0 0 56 24"><g data-wipe="1"><line x1="2" y1="12" x2="44" y2="12" stroke="#06B6D4" stroke-width="3.2"/><polygon points="42,5 54,12 42,19" fill="#06B6D4"/></g></svg>
           <div class="slot-wrap" style="width:118px;height:126px;">
             <div class="ghost base-only" style="border-radius:26px;"></div>
             <div data-step="{step_of(1)}" style="display:flex;flex-direction:column;align-items:center;gap:10px;">
@@ -618,7 +618,7 @@ def build_long_beat_html(
             </div>
           </div>
 
-          <svg width="56" height="24" viewBox="0 0 56 24"><g data-wipe="1"><line x1="2" y1="12" x2="44" y2="12" stroke="#EB8B1B" stroke-width="3.2"/><polygon points="42,5 54,12 42,19" fill="#EB8B1B"/></g></svg>
+          <svg width="56" height="24" viewBox="0 0 56 24"><g data-wipe="1"><line x1="2" y1="12" x2="44" y2="12" stroke="#06B6D4" stroke-width="3.2"/><polygon points="42,5 54,12 42,19" fill="#06B6D4"/></g></svg>
           <div class="slot-wrap" style="width:118px;height:126px;">
             <div class="ghost base-only" style="border-radius:26px;"></div>
             <div data-step="{step_of(2)}" style="display:flex;flex-direction:column;align-items:center;gap:10px;">
@@ -646,13 +646,13 @@ def build_long_beat_html(
                 f'<div class="slot-wrap" style="width:236px;height:164px;">'
                 f'<div class="ghost base-only"></div>'
                 f'<div data-step="{st}" class="glass-card {"orange-glow" if i == 0 else ""}" style="width:236px;height:164px;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;">'
-                f'<span style="align-self:flex-start;font-size:15px;color:#EB8B1B;font-weight:700;">STEP 0{i+1}</span>'
-                f'{svg_icon(nd.icon, 36, "#EB8B1B")}'
+                f'<span style="align-self:flex-start;font-size:15px;color:#06B6D4;font-weight:700;">STEP 0{i+1}</span>'
+                f'{svg_icon(nd.icon, 36, "#06B6D4")}'
                 f'<span style="font-size:21px;font-weight:700;">{esc(nd.label[:9])}</span>'
                 f'</div></div>'
             )
             if i < 3:
-                boxes.append('<span data-wipe="1" style="font-size:26px;color:#EB8B1B;font-weight:700;">→</span>')
+                boxes.append('<span data-wipe="1" style="font-size:26px;color:#06B6D4;font-weight:700;">→</span>')
         stage_inner = f"""
         <div class="base-only" style="margin-bottom:32px;"><span class="pill pill-orange" style="font-size:18px;">◎ 今天這集實戰路線</span></div>
         <div style="display:flex;align-items:center;gap:18px;">{''.join(boxes)}</div>"""
@@ -665,7 +665,7 @@ def build_long_beat_html(
         pr_html = []
         for idx_p, pr_txt in enumerate(pr_rows_src[:5]):
             hl = (idx_p in (0, 2))
-            border_c = "#EB8B1B" if hl else "rgba(34,197,94,0.35)"
+            border_c = "#06B6D4" if hl else "rgba(34,197,94,0.35)"
             pr_html.append(
                 f'<div data-step="{step_of(min(idx_p, 2))}" style="display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-radius:10px;background:#222226;border:1.4px solid {border_c};">'
                 f'<div style="display:flex;align-items:center;gap:10px;font-size:16px;" class="mono">'
@@ -689,8 +689,8 @@ def build_long_beat_html(
 
           <svg width="120" height="220" viewBox="0 0 120 220" style="overflow:visible;">
             <g data-wipe="1">
-              <line x1="0" y1="60" x2="120" y2="110" stroke="#EB8B1B" stroke-width="2.4" opacity="0.85"/>
-              <line x1="0" y1="150" x2="120" y2="110" stroke="#EB8B1B" stroke-width="2.4" opacity="0.85"/>
+              <line x1="0" y1="60" x2="120" y2="110" stroke="#06B6D4" stroke-width="2.4" opacity="0.85"/>
+              <line x1="0" y1="150" x2="120" y2="110" stroke="#06B6D4" stroke-width="2.4" opacity="0.85"/>
             </g>
           </svg>
 
@@ -726,7 +726,7 @@ def build_long_beat_html(
             <span class="pill pill-green">{esc(nodes[0].tag or "主控調度")}</span>
           </div>
 
-          <svg width="74" height="28" viewBox="0 0 74 28"><g data-wipe="1"><line x1="2" y1="14" x2="60" y2="14" stroke="#EB8B1B" stroke-width="3.5"/><polygon points="58,6 72,14 58,22" fill="#EB8B1B"/></g></svg>
+          <svg width="74" height="28" viewBox="0 0 74 28"><g data-wipe="1"><line x1="2" y1="14" x2="60" y2="14" stroke="#06B6D4" stroke-width="3.5"/><polygon points="58,6 72,14 58,22" fill="#06B6D4"/></g></svg>
 
           <div style="position:relative;width:620px;height:310px;">
             <div class="glass-card base-only" style="position:absolute;inset:0;"></div>
@@ -748,7 +748,7 @@ def build_long_beat_html(
                 f'<div class="slot-wrap" style="width:580px;height:132px;">'
                 f'<div class="ghost base-only"></div>'
                 f'<div data-step="{st}" class="glass-card {"orange-glow" if i == 0 else ""}" style="width:580px;height:132px;padding:22px 26px;display:flex;align-items:center;gap:20px;">'
-                f'<span style="width:44px;height:44px;border-radius:50%;background:#EB8B1B;color:#141414;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">{i+1}</span>'
+                f'<span style="width:44px;height:44px;border-radius:50%;background:#06B6D4;color:#141414;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">{i+1}</span>'
                 f'<div><div style="font-size:26px;font-weight:700;">{esc(nd.label)}</div>'
                 f'<div style="font-size:19px;color:#A1A1AA;margin-top:6px;">{esc(nd.sub[:26])}</div></div></div></div>'
             )
@@ -759,7 +759,7 @@ def build_long_beat_html(
           <span style="width:11px;height:11px;border-radius:50%;background:#22C55E;"></span>
           <span class="mono" style="margin-left:14px;font-size:16px;color:#9CA3AF;">{esc(s0.url[:68] if s0 else beat.visual_title)}</span>
         </div>
-        <div class="base-only" style="position:fixed;left:{vx}px;top:{vy}px;width:{vw}px;height:{vh}px;border:1.5px solid rgba(255,255,255,0.16);border-radius:0 0 18px 18px;box-shadow:0 28px 70px rgba(0,0,0,0.65);background:#141418;"></div>
+        <div class="base-only" style="position:fixed;left:{vx}px;top:{vy}px;width:{vw}px;height:{vh}px;border:1.5px solid rgba(255,255,255,0.16);border-radius:0 0 18px 18px;box-shadow:0 28px 70px rgba(0,0,0,0.65);background:#0A101D;"></div>
         <div style="position:fixed;left:{vx + vw + 42}px;top:{vy + 14}px;width:590px;display:flex;flex-direction:column;gap:22px;">
           <div class="base-only" style="font-size:36px;font-weight:700;margin-bottom:6px;">{esc(beat.visual_title)}</div>
           {''.join(callouts)}
@@ -780,7 +780,7 @@ def build_long_beat_html(
               {esc(l_nd.tag or "手動繁瑣")}
             </div>
           </div>
-          <svg width="64" height="28" viewBox="0 0 64 28"><g data-wipe="1"><line x1="2" y1="14" x2="50" y2="14" stroke="#EB8B1B" stroke-width="3.6"/><polygon points="48,6 62,14 48,22" fill="#EB8B1B"/></g></svg>
+          <svg width="64" height="28" viewBox="0 0 64 28"><g data-wipe="1"><line x1="2" y1="14" x2="50" y2="14" stroke="#06B6D4" stroke-width="3.6"/><polygon points="48,6 62,14 48,22" fill="#06B6D4"/></g></svg>
           <div class="slot-wrap" style="width:460px;height:390px;">
             <div class="ghost base-only"></div>
             <div data-step="{step_of(1)}" class="glass-card orange-glow" style="width:460px;height:390px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;">
@@ -813,7 +813,7 @@ def build_long_beat_html(
                 f'<span class="pill {p_cls}" style="padding:5px 12px;">{sym}</span>'
                 f'<div><div style="font-size:22px;font-weight:700;">{esc(nd.label)}</div>'
                 f'<div style="font-size:16px;color:#A1A1AA;margin-top:3px;">{esc(nd.sub[:26])}</div></div></div>'
-                + (f'<span class="mono" style="font-size:18px;color:#EB8B1B;">{esc(nd.tag)}</span>' if nd.tag else "")
+                + (f'<span class="mono" style="font-size:18px;color:#06B6D4;">{esc(nd.tag)}</span>' if nd.tag else "")
                 + '</div></div>'
             )
         art_block = (
@@ -879,7 +879,7 @@ def build_long_beat_html(
           </div>
 
           <div data-step="{step_of(1)}" class="glass-card orange-glow" style="width:380px;padding:24px;">
-            <div style="font-size:17px;color:#EB8B1B;font-weight:700;">第二層底層邏輯</div>
+            <div style="font-size:17px;color:#06B6D4;font-weight:700;">第二層底層邏輯</div>
             <div style="font-size:23px;font-weight:700;margin-top:8px;">{esc(nodes[1].label)}</div>
             <div style="font-size:17px;color:#E4E4E7;margin-top:6px;line-height:1.5;">{esc(nodes[1].sub)}</div>
           </div>
@@ -902,15 +902,15 @@ def build_long_beat_html(
         <div style="display:flex;align-items:center;gap:42px;">
           <div style="display:flex;flex-direction:column;gap:24px;">{moat_cards[0]}{moat_cards[1]}</div>
           <div data-step="{step_of(0)}" style="position:relative;width:230px;height:260px;display:flex;align-items:center;justify-content:center;">
-            <svg width="220" height="250" viewBox="0 0 220 250" style="filter:drop-shadow(0 0 36px rgba(235,139,27,0.45));">
-              <path d="M110 14 L196 52 V124 C196 182 156 220 110 238 C64 220 24 182 24 124 V52 Z" fill="#232327" stroke="#EB8B1B" stroke-width="5"/>
-              <path d="M110 34 L176 64 V122 C176 168 144 198 110 214 V34 Z" fill="rgba(235,139,27,0.22)"/>
+            <svg width="220" height="250" viewBox="0 0 220 250" style="filter:drop-shadow(0 0 36px rgba(6,182,212,0.45));">
+              <path d="M110 14 L196 52 V124 C196 182 156 220 110 238 C64 220 24 182 24 124 V52 Z" fill="#141F35" stroke="#06B6D4" stroke-width="5"/>
+              <path d="M110 34 L176 64 V122 C176 168 144 198 110 214 V34 Z" fill="rgba(6,182,212,0.22)"/>
             </svg>
             <div style="position:absolute;font-size:22px;font-weight:700;color:#FFFFFF;text-align:center;">{esc(beat.badge_text)}</div>
           </div>
           <div style="display:flex;flex-direction:column;gap:24px;">{moat_cards[2]}{moat_cards[3]}</div>
         </div>
-        <div data-step="{step_of(2)}" style="margin-top:22px;color:#F59E0B;font-size:20px;font-weight:700;">↓ {esc(beat.callout_body)}</div>
+        <div data-step="{step_of(2)}" style="margin-top:22px;color:#22D3EE;font-size:20px;font-weight:700;">↓ {esc(beat.callout_body)}</div>
         <div data-step="{step_of(2)}">{_cite_pill(s0)}</div>"""
 
     # 17. US STOCKS: NEGATIVE-SPACE BIG STATEMENT WITH CONTEXT PILLS (never empty!)
@@ -920,13 +920,13 @@ def build_long_beat_html(
             f'<div data-step="{step_of(min(n_clauses - 1, i + 1))}" class="glass-card {"orange-glow" if i == 0 else ""}" style="padding:20px 28px;min-width:340px;display:flex;align-items:center;gap:18px;">'
             f'{app_squircle(nd.icon, 64, i == 0)}'
             f'<div><div style="font-size:22px;font-weight:700;">{esc(nd.label)}</div>'
-            f'<div style="font-size:18px;color:#EB8B1B;font-weight:700;margin-top:4px;">{esc(nd.metric or nd.tag or nd.sub[:14])}</div></div></div>'
+            f'<div style="font-size:18px;color:#06B6D4;font-weight:700;margin-top:4px;">{esc(nd.metric or nd.tag or nd.sub[:14])}</div></div></div>'
             for i, nd in enumerate(nodes[:3])
         )
         stage_inner = f"""
         <div style="display:flex;flex-direction:column;gap:42px;max-width:1360px;">
           <div data-step="{step_of(0)}" style="display:flex;align-items:center;gap:28px;">
-            <div style="width:8px;height:96px;background:#EB8B1B;border-radius:4px;flex-shrink:0;"></div>
+            <div style="width:8px;height:96px;background:#06B6D4;border-radius:4px;flex-shrink:0;"></div>
             <div>
               <div style="font-size:68px;font-weight:700;letter-spacing:-0.8px;line-height:1.15;">{esc(headline)}</div>
               <div data-step="{step_of(1)}" style="font-size:28px;color:#D4D4D8;margin-top:14px;">{esc(beat.callout_body or beat.visual_subtitle)}</div>
@@ -976,7 +976,7 @@ def build_long_beat_html(
                 f'<div data-step="{st}" style="flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px;">'
                 f'{app_squircle(nd.icon, 68, i == 0)}'
                 f'<div style="font-size:24px;font-weight:700;margin-top:18px;">{esc(nd.label)}</div>'
-                + (f'<div style="font-size:18px;color:#EB8B1B;font-weight:700;margin-top:6px;">{esc(nd.tag or nd.metric)}</div>' if (nd.tag or nd.metric) else "")
+                + (f'<div style="font-size:18px;color:#06B6D4;font-weight:700;margin-top:6px;">{esc(nd.tag or nd.metric)}</div>' if (nd.tag or nd.metric) else "")
                 + f'<div style="font-size:17px;color:#9CA3AF;margin-top:8px;line-height:1.5;">{esc(nd.sub[:28])}</div>'
                 f'</div>'
             )
@@ -1058,7 +1058,7 @@ def build_short_beat_html(
         </div>
         <div data-step="{step_of(1)}" class="glass-card" style="width:920px;padding:30px;margin-top:28px;text-align:center;">
           <div style="font-size:28px;font-weight:700;color:#E4E4E7;">《{esc(script.short_cta_target_title[:24])}》</div>
-          <div style="margin-top:22px;background:#EB8B1B;color:#141414;font-size:34px;font-weight:700;padding:18px 30px;border-radius:999px;">
+          <div style="margin-top:22px;background:#06B6D4;color:#141414;font-size:34px;font-weight:700;padding:18px 30px;border-radius:999px;">
             ↙ 點擊左下角「關聯影片」看完整版
           </div>
         </div>"""
@@ -1084,7 +1084,7 @@ def build_short_beat_html(
     elif slt in ("short_live_typing_card", "short_code_or_steps"):
         lns = sbeat.code_lines[:3] if sbeat.code_lines else [f"{nd.label}: {nd.sub[:18]}" for nd in nodes]
         code_h = "".join(
-            f'<div class="mono" style="font-size:25px;line-height:1.8;color:{"#EB8B1B" if i==0 else "#F4F4F5"};">&gt; {esc(ln[:34])}</div>'
+            f'<div class="mono" style="font-size:25px;line-height:1.8;color:{"#06B6D4" if i==0 else "#F4F4F5"};">&gt; {esc(ln[:34])}</div>'
             for i, ln in enumerate(lns)
         )
         body_inner = f"""
@@ -1092,8 +1092,8 @@ def build_short_beat_html(
           <div style="font-size:54px;font-weight:700;line-height:1.2;">{esc(sbeat.headline)}</div>
         </div>
         <div style="position:relative;width:920px;min-height:390px;">
-          <div class="glass-card base-only" style="position:absolute;inset:0;background:#1B1B1F;"></div>
-          <div class="base-only" style="position:relative;height:52px;background:#25252A;border-radius:22px 22px 0 0;display:flex;align-items:center;padding:0 24px;gap:10px;">
+          <div class="glass-card base-only" style="position:absolute;inset:0;background:#0E1628;"></div>
+          <div class="base-only" style="position:relative;height:52px;background:#131E33;border-radius:22px 22px 0 0;display:flex;align-items:center;padding:0 24px;gap:10px;">
             <span style="width:12px;height:12px;border-radius:50%;background:#EF4444;"></span>
             <span style="width:12px;height:12px;border-radius:50%;background:#F59E0B;"></span>
             <span style="width:12px;height:12px;border-radius:50%;background:#22C55E;"></span>
@@ -1117,7 +1117,7 @@ def build_short_beat_html(
         <div class="base-only" style="text-align:center;">
           <div style="font-size:52px;font-weight:700;line-height:1.18;">{esc(sbeat.headline)}</div>
         </div>
-        <div class="base-only" style="position:fixed;left:{vx}px;top:{vy}px;width:{vw}px;height:{vh}px;border:2px solid rgba(235,139,27,0.55);border-radius:22px;background:#141418;box-shadow:0 24px 60px rgba(0,0,0,0.65);"></div>
+        <div class="base-only" style="position:fixed;left:{vx}px;top:{vy}px;width:{vw}px;height:{vh}px;border:2px solid rgba(6,182,212,0.55);border-radius:22px;background:#0A101D;box-shadow:0 24px 60px rgba(0,0,0,0.65);"></div>
         <div style="margin-top:{vh + 115}px;display:flex;flex-direction:column;gap:18px;width:920px;">
           {''.join(
               f'<div data-step="{step_of(i)}" class="glass-card {"orange-glow" if i==0 else ""}" style="padding:22px 28px;display:flex;align-items:center;justify-content:space-between;">'
@@ -1161,7 +1161,7 @@ def build_short_beat_html(
           <div style="font-size:25px;color:#D4D4D8;margin-top:6px;">{esc(nodes[0].sub[:24])}</div>
         </div>
         <div data-step="{step_of(1)}" class="glass-card orange-glow" style="width:900px;padding:24px 30px;">
-          <div style="font-size:22px;color:#EB8B1B;font-weight:700;">✓ 第二層真相：{esc(nodes[1].label)}</div>
+          <div style="font-size:22px;color:#06B6D4;font-weight:700;">✓ 第二層真相：{esc(nodes[1].label)}</div>
           <div style="font-size:25px;color:#FFFFFF;margin-top:6px;">{esc(nodes[1].sub[:24])}</div>
         </div>"""
 
@@ -1175,7 +1175,7 @@ def build_short_beat_html(
           <div style="font-size:26px;color:#D4D4D8;margin-top:12px;">{esc(nodes[0].sub[:28])}</div>
           <span style="position:absolute;top:28px;right:30px;transform:rotate(-8deg);border:3px solid #EF4444;color:#F87171;padding:4px 18px;border-radius:8px;font-size:24px;font-weight:700;">痛點</span>
         </div>
-        <div data-wipe="1" style="font-size:44px;color:#EB8B1B;font-weight:700;margin:18px 0;">↓</div>
+        <div data-wipe="1" style="font-size:44px;color:#06B6D4;font-weight:700;margin:18px 0;">↓</div>
         <div data-step="{step_of(1)}" class="glass-card orange-glow" style="width:900px;padding:34px;display:flex;align-items:center;justify-content:space-between;">
           <div>
             <div style="font-size:34px;font-weight:700;color:#4ADE80;">現在：{esc(nodes[1].label)}</div>
@@ -1210,8 +1210,8 @@ def build_short_beat_html(
     doc = f"""<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"/><style>{base_css(bg_hex, tokens.short_width, tokens.short_height)}</style></head>
     <body>
       <div class="base-only" style="position:absolute;top:68px;left:70px;right:70px;display:flex;justify-content:center;">
-        <div class="cite-badge" style="margin:0;padding:9px 26px;font-size:23px;border-color:rgba(235,139,27,0.60);color:#FFFFFF;">
-          <span class="cite-dot"></span><span style="font-weight:700;">GARY CHEN｜{esc(script.short_hook_banner)}</span>
+        <div class="cite-badge" style="margin:0;padding:9px 26px;font-size:23px;border-color:rgba(6,182,212,0.60);color:#FFFFFF;">
+          <span class="cite-dot"></span><span style="font-weight:700;">RICKY HUANG｜{esc(script.short_hook_banner)}</span>
         </div>
       </div>
       <div style="position:absolute;top:168px;left:70px;right:70px;bottom:480px;display:flex;flex-direction:column;align-items:center;">

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "ricky_hook.wav",
+    "src": "https://www.youtube.com/watch?v=xo7dE80ktu4&t=188s",
+    "creator": "侯智薰 雷蒙（雷蒙三十）",
+    "handle": "@yuiraymond",
+    "start": 188.12,
+    "duration": 6.92,
+    "ref_text": "實際上我們不是做這件事，所以我的助理會直接去我的電腦，爬我的工作與對話紀錄。",
+    "style": "hook",
+    "actual_duration": 6.92,
+    "sample_rate": 24000,
+    "med_f0_hz": 122.4,
+    "snr_db": 33.5
+  },
+  {
+    "name": "ricky_explainer.wav",
+    "src": "https://www.youtube.com/watch?v=xo7dE80ktu4&t=286s",
+    "creator": "侯智薰 雷蒙（雷蒙三十）",
+    "handle": "@yuiraymond",
+    "start": 286.36,
+    "duration": 8.08,
+    "ref_text": "不會被時間淘汰的基本觀念 你要懂，讓我先用快速的 30 秒。",
+    "style": "explainer",
+    "actual_duration": 8.08,
+    "sample_rate": 24000,
+    "med_f0_hz": 119.4,
+    "snr_db": 32.1
+  },
+  {
+    "name": "ricky_warm.wav",
+    "src": "https://www.youtube.com/watch?v=xo7dE80ktu4&t=398s",
+    "creator": "侯智薰 雷蒙（雷蒙三十）",
+    "handle": "@yuiraymond",
+    "start": 398.61,
+    "duration": 6.17,
+    "ref_text": "現在不用了，現在是你把所有的外掛工具，還有所有的 Skill。",
+    "style": "warm",
+    "actual_duration": 6.17,
+    "sample_rate": 24000,
+    "med_f0_hz": 132.6,
+    "snr_db": 30.7
+  },
+  {
+    "name": "ricky_stocks.wav",
+    "src": "https://www.youtube.com/watch?v=xo7dE80ktu4&t=24s",
+    "creator": "侯智薰 雷蒙（雷蒙三十）",
+    "handle": "@yuiraymond",
+    "start": 24.26,
+    "duration": 6.08,
+    "ref_text": "今天這一集終於要來了，我要跟大家分享，怎麼樣 零基礎新手入門。",
+    "style": "stocks",
+    "actual_duration": 6.08,
+    "sample_rate": 24000,
+    "med_f0_hz": 123.1,
+    "snr_db": 28.2
+  }
+]

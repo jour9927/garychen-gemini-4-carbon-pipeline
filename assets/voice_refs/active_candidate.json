@@ -1,0 +1,22 @@
+{
+  "active_candidate_id": "raymond_jay_5050",
+  "creator_name": "Ricky Huang 專屬融合男聲（50% 雷蒙 × 50% 傑少 JAY）",
+  "handle": "@rickyhuang",
+  "channel_url": "https://www.youtube.com/@rickyhuang",
+  "contact_email": "authorized_50_50@rickyhuang.ai",
+  "authorization_status": "authorized_dual_blend_50_50",
+  "blend_sources": [
+    {
+      "id": "raymond",
+      "weight": 0.5,
+      "creator": "侯智薰 雷蒙 (@yuiraymond)",
+      "cos_similarity": 0.99425
+    },
+    {
+      "id": "jay",
+      "weight": 0.5,
+      "creator": "傑少 JAY (@Jay.newmedia)",
+      "cos_similarity": 0.99425
+    }
+  ]
+}

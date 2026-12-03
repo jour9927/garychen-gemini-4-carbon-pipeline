@@ -1,0 +1,20 @@
+{
+  "topic_id": "playwright_mcp_agent_guide",
+  "title": "Playwright MCP 新手教學，讓 Claude Code 與 Codex 直接幫你操作瀏覽器與驗收網頁！",
+  "primary_entity": "Playwright MCP",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "以前請 Claude Code 或 Codex 寫完網頁或處理線上表單，最後還是得自己打開瀏覽器一步一步點、截圖貼回去給它改；接上微軟官方開源的 Playwright MCP 之後，你的 AI Agent 直接長出眼睛跟雙手，自己開網頁、看結構、點按鈕、抓錯誤一次搞定。",
+  "why_now": "微軟官方開源 Playwright MCP 成為 Claude Code 與 Codex 串接真實瀏覽器最穩定的標準外掛",
+  "score": 95.8,
+  "seed_queries": [
+    "microsoft/playwright-mcp",
+    "playwright mcp claude code",
+    "modelcontextprotocol servers"
+  ],
+  "seed_urls": [
+    "https://github.com/microsoft/playwright-mcp",
+    "https://modelcontextprotocol.io"
+  ],
+  "tickers": []
+}

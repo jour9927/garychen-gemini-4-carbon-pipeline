@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PATH="$HOME/.local/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:${PATH:-}"
+
+HOST_LC="$(hostname 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+if [[ "$HOST_LC" == *b850* || "$HOST_LC" == *alan-eagle* || -d "/home/alan-eagle/garychen-gemini4-carbon" ]]; then
+  PY="/home/alan-eagle/garychen-gemini4-carbon/.venv/bin/python"
+  [[ -x "$PY" ]] || PY="$ROOT/.venv/bin/python"
+  export PYTHONPATH="$ROOT/src:${PYTHONPATH:-}"
+  exec "$PY" "$ROOT/scripts/send_to_telegram.py" "$@"
+fi
+
+REMOTE_ARGS=""
+for a in "$@"; do
+  REMOTE_ARGS+=" $(printf '%q' "$a")"
+done
+exec "$ROOT/bin/ssh-b850" "PATH=\$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin cd /home/alan-eagle/garychen-gemini4-carbon/repo && ./bin/rickyhuang-telegram${REMOTE_ARGS}"

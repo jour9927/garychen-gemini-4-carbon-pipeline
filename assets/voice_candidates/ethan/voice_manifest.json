@@ -1,0 +1,58 @@
+[
+  {
+    "name": "ricky_hook.wav",
+    "src": "https://www.youtube.com/watch?v=Lq-wedAiffo&t=380s",
+    "creator": "學長 Ethan",
+    "handle": "@TikTokEthan",
+    "start": 380.64,
+    "duration": 6.2,
+    "ref_text": "才值得開，那在選擇模型的時候，這裡也可以注意，Claude還提供了一個小的開關，Adaptive thinking。",
+    "style": "hook",
+    "actual_duration": 6.2,
+    "sample_rate": 24000,
+    "med_f0_hz": 153.8,
+    "snr_db": 24.1
+  },
+  {
+    "name": "ricky_explainer.wav",
+    "src": "https://www.youtube.com/watch?v=Lq-wedAiffo&t=307s",
+    "creator": "學長 Ethan",
+    "handle": "@TikTokEthan",
+    "start": 307.59,
+    "duration": 8.27,
+    "ref_text": "不是告訴它你應該這樣做，而是它直接替你做完，我把內存草稿在本地寫好，Claude Code可以直接幫我上去調樣式、發文。",
+    "style": "explainer",
+    "actual_duration": 8.27,
+    "sample_rate": 24000,
+    "med_f0_hz": 158.9,
+    "snr_db": 22.8
+  },
+  {
+    "name": "ricky_warm.wav",
+    "src": "https://www.youtube.com/watch?v=Lq-wedAiffo&t=84s",
+    "creator": "學長 Ethan",
+    "handle": "@TikTokEthan",
+    "start": 84.38,
+    "duration": 6.84,
+    "ref_text": "輕鬆掌握Claude的實用技巧，那麼廢話不多說，直接進入正題，那我們正式使用Claude的方法一般分為三種。",
+    "style": "warm",
+    "actual_duration": 6.84,
+    "sample_rate": 24000,
+    "med_f0_hz": 145.5,
+    "snr_db": 22.4
+  },
+  {
+    "name": "ricky_stocks.wav",
+    "src": "https://www.youtube.com/watch?v=Lq-wedAiffo&t=194s",
+    "creator": "學長 Ethan",
+    "handle": "@TikTokEthan",
+    "start": 194.74,
+    "duration": 7.55,
+    "ref_text": "看你的谷歌日曆，整理你的Excel，就像一個外包的整理師，它幫你整理現有的所有東西。",
+    "style": "stocks",
+    "actual_duration": 7.55,
+    "sample_rate": 24000,
+    "med_f0_hz": 153.8,
+    "snr_db": 22.2
+  }
+]

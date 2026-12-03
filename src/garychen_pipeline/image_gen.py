@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from .config import load_cluster_endpoints
 
 
-class GarychenImageGenerator:
+class RickyHuangImageGenerator:
     """
     Dispatches PyTorch AI image generation (SDXL-Turbo / Diffusers) to RTX PRO 6000 Colab (:19688) first,
     immediately saving all generated PNG assets onto local disk (本機).
@@ -31,8 +31,8 @@ class GarychenImageGenerator:
             return cached, "local_disk_cache"
 
         eps = load_cluster_endpoints()
-        # Prefer >=9.5GB free CUDA (Colab RTX PRO 6000) first, then 36GB M3 Pro MPS (SDXL Base 1.0), then b850
-        eps_img = sorted(eps, key=lambda e: (0 if "colab" in e.name else (1 if "mps" in e.name else 2)))
+        # B850M-first priority: B850M (self-manages CUDA/CPU SDXL eviction) -> Colab secondary failover -> procedural fallback
+        eps_img = sorted(eps, key=lambda e: (0 if "b850" in e.name else (1 if "colab" in e.name else 2)))
         for ep in eps_img:
             try:
                 hr = httpx.get(f"{ep.url}/health", timeout=6.0, trust_env=False)
@@ -40,7 +40,16 @@ class GarychenImageGenerator:
                     continue
                 hj = hr.json()
                 gpu = hj.get("gpu") or {}
-                if gpu.get("cuda_available") and int(gpu.get("free_mb", 0)) < 8500 and "sdxl_pipe" not in (hj.get("loaded_models") or []):
+                loaded = hj.get("loaded_models") or []
+                is_b850 = "b850" in ep.name
+                # On B850M, worker_v6 automatically frees its own loaded models or runs SDXL-Turbo cleanly;
+                # only skip non-B850 CUDA nodes if they have insufficient VRAM and aren't holding SDXL.
+                if (
+                    not is_b850
+                    and gpu.get("cuda_available")
+                    and int(gpu.get("free_mb", 0)) < 8500
+                    and "sdxl_pipe" not in loaded
+                ):
                     print(f"[image_gen] Skipping busy CUDA node {ep.name} (free_mb={gpu.get('free_mb')})", flush=True)
                     continue
                 print(f"[image_gen] Dispatching {len(items)} AI images to {ep.name} ({ep.url})", flush=True)
@@ -84,14 +93,17 @@ class GarychenImageGenerator:
 
     @staticmethod
     def _render_studio_fallback(out_path: Path, w: int, h: int, seed: int):
-        img = Image.new("RGB", (w, h), (32, 32, 34))
+        img = Image.new("RGB", (w, h), (13, 19, 33))
         glow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         gd = ImageDraw.Draw(glow)
         cx, cy = w // 2, h // 2
-        gd.ellipse((cx - 160, cy - 160, cx + 160, cy + 160), fill=(235, 139, 27, 75))
+        gd.ellipse((cx - 160, cy - 160, cx + 160, cy + 160), fill=(6, 182, 212, 75))
         glow = glow.filter(ImageFilter.GaussianBlur(42))
         img = Image.alpha_composite(img.convert("RGBA"), glow).convert("RGB")
         d = ImageDraw.Draw(img)
         for r in (60, 105, 150):
-            d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), radius=24, outline=(235, 139, 27), width=3)
+            d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), radius=24, outline=(6, 182, 212), width=3)
         img.save(str(out_path))
+
+
+GarychenImageGenerator = RickyHuangImageGenerator

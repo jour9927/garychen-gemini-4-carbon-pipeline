@@ -1,8 +1,11 @@
 from __future__ import annotations
 
 import json
+import os
+import socket
 from pathlib import Path
 from typing import Any, Literal
+import yaml
 from pydantic import BaseModel, Field
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
@@ -10,21 +13,64 @@ ASSETS_DIR = PROJECT_ROOT / "assets"
 CONFIGS_DIR = PROJECT_ROOT / "configs"
 OUTPUTS_DIR = PROJECT_ROOT / "outputs"
 REF_CHANNEL_DIR = PROJECT_ROOT / "reference_channel"
+USER_CRED_DIR = Path.home() / ".config/rickyhuang"
+
+B850_TAILSCALE_IP = "100.100.230.119"
+B850_WORKER_PORT = 18793
+B850_REPO_DIR = "/home/alan-eagle/garychen-gemini4-carbon/repo"
+ALAN_HUB_REPO_DIR = "/Users/alan_dingchaoliao/Downloads/garychen"
+
+
+def is_running_on_b850() -> bool:
+    forced = os.environ.get("GC_MASTER_HOST", "").strip().lower()
+    if forced in ("b850", "b850m", "alan-eagle"):
+        return True
+    if forced in ("alan-hub", "macos", "hub"):
+        return False
+    hn = socket.gethostname().lower()
+    return ("b850" in hn) or ("alan-eagle" in hn) or Path("/home/alan-eagle/garychen-gemini4-carbon").exists()
+
+
+class ChannelBrand(BaseModel):
+    """Channel identity configuration for Ricky Huang (@rickyhuang)."""
+    name: str = "Ricky Huang"
+    first_name: str = "Ricky"
+    slug: str = "rickyhuang"
+    handle: str = "@rickyhuang"
+    youtube_channel_id: str = "UC8mEStROskuQskzXVhCWDqA"
+    youtube_custom_url: str = "@rickyhuang-g9l"
+    url: str = "https://www.youtube.com/@rickyhuang-g9l"
+    language: str = "zh-TW"
+    skool_cta: str = "https://www.skool.com/ricky-huang"
+    hashtag: str = "#RickyHuang"
+
+
+def load_channel_brand() -> ChannelBrand:
+    cfg_path = CONFIGS_DIR / "default_pipeline.yaml"
+    if cfg_path.exists():
+        try:
+            raw = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) or {}
+            ch = raw.get("channel") or {}
+            if isinstance(ch, dict) and ch:
+                return ChannelBrand(**{k: v for k, v in ch.items() if k in ChannelBrand.model_fields})
+        except Exception:
+            pass
+    return ChannelBrand()
 
 
 class DesignTokens(BaseModel):
-    """Exact pixel, motion & acoustic tokens reverse-engineered from @garychenai Remotion 1080p60 masters."""
-    bg_tutorial_hex: str = "#242424"
-    bg_stock_hex: str = "#1E1E1E"
-    card_bg_hex: str = "#2E2E32"
-    card_border_hex: str = "#424246"
-    accent_orange_hex: str = "#EB8B1B"
-    accent_gold_thumb_hex: str = "#FFC700"
+    """Exact pixel, motion & acoustic tokens for Ricky Huang (@rickyhuang) Remotion 1080p60 masters."""
+    bg_tutorial_hex: str = "#0D1321"
+    bg_stock_hex: str = "#090E1A"
+    card_bg_hex: str = "#162033"
+    card_border_hex: str = "#263552"
+    accent_orange_hex: str = "#06B6D4"
+    accent_gold_thumb_hex: str = "#38BDF8"
     accent_green_hex: str = "#22C55E"
     accent_red_hex: str = "#EF4444"
     text_primary_hex: str = "#FFFFFF"
-    text_secondary_hex: str = "#A1A1AA"
-    subtitle_pill_hex: str = "#090909"
+    text_secondary_hex: str = "#94A3B8"
+    subtitle_pill_hex: str = "#060A12"
     fps: int = 60
     long_width: int = 1920
     long_height: int = 1080
@@ -58,6 +104,7 @@ class TopicCandidate(BaseModel):
     title: str
     primary_entity: str = ""
     category: Literal["ai_agent", "vibe_coding", "ai_fundamentals", "us_stocks"] = "ai_agent"
+    archetype: Literal["agent_guide", "skill_workflow", "vibe_fundamentals", "official_playbook"] = "agent_guide"
     hook_angle: str
     why_now: str
     score: float = 0.0
@@ -101,6 +148,9 @@ class VisualNode(BaseModel):
     trend: Literal["up", "down", "neutral"] = "neutral"
 
 
+VoiceStyleType = Literal["hook", "question", "warning", "excited", "explainer", "warm", "stocks"]
+
+
 class VisualBeat(BaseModel):
     """
     V4 High-Density 60fps Remotion Beat:
@@ -115,9 +165,10 @@ class VisualBeat(BaseModel):
     total_chapters: int = 7
     chapter_title: str
     layout_type: BeatLayoutType
-    voice_style: Literal["hook", "explainer", "warm", "stocks"] = "explainer"
+    voice_style: VoiceStyleType = "explainer"
     clauses: list[str]
     spoken_clauses: list[str] = Field(default_factory=list)
+    spoken_paragraph: str = ""
     visual_title: str = ""
     visual_subtitle: str = ""
     badge_text: str = ""
@@ -157,9 +208,10 @@ ShortBeatLayoutType = Literal[
 class ShortBeatSpec(BaseModel):
     beat_id: str
     layout_type: ShortBeatLayoutType = "short_kpi_stack"
-    voice_style: Literal["hook", "explainer", "warm", "stocks"] = "hook"
+    voice_style: VoiceStyleType = "hook"
     clauses: list[str]
     spoken_clauses: list[str] = Field(default_factory=list)
+    spoken_paragraph: str = ""
     headline: str
     sub_caption: str = ""
     highlight_badge: str = ""
@@ -198,9 +250,39 @@ class RemoteNodeEndpoint(BaseModel):
 
 
 def load_cluster_endpoints() -> list[RemoteNodeEndpoint]:
+    """
+    B850M-first compute cluster priority:
+      - Priority 1: B850M (`127.0.0.1:18793` when running on B850M, or `100.100.230.119:18793` via Tailscale)
+      - Priority 2: Optional Colab RTX PRO 6000 failover (if `configs/colab_endpoint.json` is configured)
+      - Alan-Hub MPS is disabled by default so Alan-Hub stays strictly a lightweight git-push & sync hub.
+    """
     nodes: list[RemoteNodeEndpoint] = []
+    on_b850 = is_running_on_b850()
+
+    b850_cfg = CONFIGS_DIR / "b850_endpoint.json"
+    b850_url = f"http://127.0.0.1:{B850_WORKER_PORT}" if on_b850 else f"http://{B850_TAILSCALE_IP}:{B850_WORKER_PORT}"
+    b850_token = os.environ.get("GC_B850_TOKEN", "gc_b850_carbon_2026")
+    if b850_cfg.exists():
+        try:
+            d = json.loads(b850_cfg.read_text(encoding="utf-8"))
+            if d.get("url") and not on_b850:
+                b850_url = str(d["url"]).rstrip("/")
+            if d.get("token"):
+                b850_token = str(d["token"])
+        except Exception:
+            pass
+    nodes.append(
+        RemoteNodeEndpoint(
+            name="b850_local" if on_b850 else "b850_tailscale",
+            url=b850_url,
+            token=b850_token,
+            ssh_alias="b850",
+            priority=1,
+        )
+    )
+
     colab_cfg = CONFIGS_DIR / "colab_endpoint.json"
-    if colab_cfg.exists():
+    if colab_cfg.exists() and os.environ.get("GC_DISABLE_COLAB_FAILOVER", "0") != "1":
         try:
             d = json.loads(colab_cfg.read_text(encoding="utf-8"))
             if d.get("url"):
@@ -209,43 +291,19 @@ def load_cluster_endpoints() -> list[RemoteNodeEndpoint]:
                         name="colab_rtx_pro_6000",
                         url=d["url"].rstrip("/"),
                         token=d.get("token", "gc_rtx6000_carbon_2026"),
-                        priority=1,
-                    )
-                )
-        except Exception:
-            pass
-    b850_cfg = CONFIGS_DIR / "b850_endpoint.json"
-    if b850_cfg.exists():
-        try:
-            d = json.loads(b850_cfg.read_text(encoding="utf-8"))
-            if d.get("url"):
-                nodes.append(
-                    RemoteNodeEndpoint(
-                        name="b850_tailscale",
-                        url=d["url"].rstrip("/"),
-                        token=d.get("token", "gc_b850_carbon_2026"),
-                        ssh_alias="b850",
                         priority=2,
                     )
                 )
         except Exception:
             pass
-    else:
+
+    if os.environ.get("GC_ALLOW_LOCAL_MPS", "0") == "1" and not on_b850:
         nodes.append(
             RemoteNodeEndpoint(
-                name="b850_tailscale",
-                url="http://100.100.230.119:18793",
-                token="gc_b850_carbon_2026",
-                ssh_alias="b850",
-                priority=2,
+                name="alan_hub_m3_pro_mps",
+                url="http://127.0.0.1:19744",
+                token="gc_mps_carbon_2026",
+                priority=3,
             )
         )
-    nodes.append(
-        RemoteNodeEndpoint(
-            name="alan_hub_m3_pro_mps",
-            url="http://127.0.0.1:19744",
-            token="gc_mps_carbon_2026",
-            priority=3,
-        )
-    )
     return sorted(nodes, key=lambda x: x.priority)

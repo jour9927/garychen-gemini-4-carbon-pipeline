@@ -1,0 +1,87 @@
+{
+  "id": "jay",
+  "creator_name": "傑少 JAY",
+  "handle": "@Jay.newmedia",
+  "channel_url": "https://www.youtube.com/@Jay.newmedia",
+  "video_id": "f10jf_PQU2E",
+  "video_url": "https://www.youtube.com/watch?v=f10jf_PQU2E",
+  "video_title": "Claude Code 完整教學：新手必學的 15 個核心觀念",
+  "subscribers": "2.2 萬",
+  "voice_profile": "清晰俐落台灣科技男聲（中音 ~136Hz，錄音室極靜底噪 -54dB，零背景音樂）",
+  "contact_email": "contact@eglobal.com.tw",
+  "contact_links": [
+    {
+      "label": "商務信箱",
+      "value": "contact@eglobal.com.tw",
+      "url": "mailto:contact@eglobal.com.tw"
+    },
+    {
+      "label": "Instagram",
+      "value": "@jay.newmedia",
+      "url": "https://www.instagram.com/jay.newmedia/"
+    },
+    {
+      "label": "Skool 社群",
+      "value": "AIGC 社群",
+      "url": "https://www.skool.com/aigc-2663/about"
+    }
+  ],
+  "samples": [
+    {
+      "name": "ricky_hook.wav",
+      "src": "https://www.youtube.com/watch?v=f10jf_PQU2E&t=258s",
+      "creator": "傑少 JAY",
+      "handle": "@Jay.newmedia",
+      "start": 258.3,
+      "duration": 6.02,
+      "ref_text": "最新的模型，可能是Fable 5，或者是ChatGPT的5.6。",
+      "style": "hook",
+      "actual_duration": 6.02,
+      "sample_rate": 24000,
+      "med_f0_hz": 126.3,
+      "snr_db": 33.9
+    },
+    {
+      "name": "ricky_explainer.wav",
+      "src": "https://www.youtube.com/watch?v=f10jf_PQU2E&t=355s",
+      "creator": "傑少 JAY",
+      "handle": "@Jay.newmedia",
+      "start": 355.29,
+      "duration": 6.18,
+      "ref_text": "包含Claude Code，Claude cowork包含Claude，包含你ChatGPT或ChatGPT的Codex。",
+      "style": "explainer",
+      "actual_duration": 6.18,
+      "sample_rate": 24000,
+      "med_f0_hz": 146.3,
+      "snr_db": 33.4
+    },
+    {
+      "name": "ricky_warm.wav",
+      "src": "https://www.youtube.com/watch?v=f10jf_PQU2E&t=167s",
+      "creator": "傑少 JAY",
+      "handle": "@Jay.newmedia",
+      "start": 167.36,
+      "duration": 5.81,
+      "ref_text": "然後這家公司，能夠自己像真人一樣，開發產品，解決人的問題，解決客服。",
+      "style": "warm",
+      "actual_duration": 5.81,
+      "sample_rate": 24000,
+      "med_f0_hz": 137.5,
+      "snr_db": 32.3
+    },
+    {
+      "name": "ricky_stocks.wav",
+      "src": "https://www.youtube.com/watch?v=f10jf_PQU2E&t=381s",
+      "creator": "傑少 JAY",
+      "handle": "@Jay.newmedia",
+      "start": 381.82,
+      "duration": 5.9,
+      "ref_text": "它到底是越快還是越慢，還是它可以走捷徑，還是它可以就是更安全。",
+      "style": "stocks",
+      "actual_duration": 5.9,
+      "sample_rate": 24000,
+      "med_f0_hz": 130.4,
+      "snr_db": 31.3
+    }
+  ]
+}

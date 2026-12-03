@@ -11,11 +11,11 @@ import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
 from .config import ASSETS_DIR, CrawledSource, DesignTokens, EpisodeScript, VisualBeat
-from .crawler import CHROME_APP_BIN
+from .crawler import CHROME_APP_BIN, resolve_chromium_executable
 from .html_renderer import CAM_VIEWPORT_LONG, FONT_BOLD, build_long_beat_html
 from .thumbnail_gen import render_studio_thumbnail
 
-AVATAR_PNG = ASSETS_DIR / "avatar/garychen_avatar.png"
+AVATAR_PNG = ASSETS_DIR / "avatar/rickyhuang_avatar.png"
 
 
 def _font(path: Path, size: int) -> ImageFont.FreeTypeFont:
@@ -163,13 +163,13 @@ def composite_typing_reveal(
         if local_p < 1.0:
             break
 
-    # Draw crisp #EB8B1B block cursor (solid while typing, 2Hz blink after typing finishes)
+    # Draw crisp #06B6D4 block cursor (solid while typing, 2Hz blink after typing finishes)
     show_cursor = (p < 0.995) or (int(beat_sec * 2.2) % 2 == 0)
     if show_cursor and cursor_xy is not None:
         cx, cy, ch = cursor_xy
         H, W, _ = canvas.shape
         if 0 <= cx < W - 12 and 0 <= cy < H - ch:
-            canvas[cy : cy + ch, cx : cx + 11] = (235, 139, 27)
+            canvas[cy : cy + ch, cx : cx + 11] = (6, 182, 212)
 
 
 def _make_macos_cursor_rgba() -> tuple[np.ndarray, np.ndarray]:
@@ -281,7 +281,7 @@ def render_camera_viewport_60fps(
         alpha = int(235 * (1.0 - rp))
         ov = Image.new("RGBA", (rad * 2 + 8, rad * 2 + 8), (0, 0, 0, 0))
         od = ImageDraw.Draw(ov)
-        od.ellipse((3, 3, rad * 2 + 5, rad * 2 + 5), outline=(235, 139, 27, alpha), width=3)
+        od.ellipse((3, 3, rad * 2 + 5, rad * 2 + 5), outline=(6, 182, 212, alpha), width=3)
         r_arr = np.array(ov, dtype=np.float32)
         composite_roi(
             canvas,
@@ -298,14 +298,14 @@ def render_camera_viewport_60fps(
     composite_roi(canvas, (cur_py, cur_py + 44, cur_px, cur_px + 36, CURSOR_RGB, CURSOR_A))
 
 
-class GarychenLongRenderer:
+class RickyHuangLongRenderer:
     """
     V4 High-Density 60fps Remotion Compositor (1920x1080 @ 60fps):
       - Independent RGBA step spring physics (`+28px -> -2px -> 0px`)
       - 60fps progressive SVG curve/arrow wipes (`data-wipe="1"`)
       - 60fps live character-by-character typing + blinking #EB8B1B cursor (`data-typing="1"`)
       - 60fps smooth browser camera zoom & pan + macOS cursor glide & click ripple
-      - Voice-reactive #EB8B1B studio ring around Gary's portrait in `avatar_mode`
+      - Voice-reactive #EB8B1B studio ring around Ricky's portrait in `avatar_mode`
     """
 
     def __init__(self, tokens: DesignTokens | None = None):
@@ -326,7 +326,7 @@ class GarychenLongRenderer:
         tw, th = tb[2] - tb[0], tb[3] - tb[1]
         pw = min(1740, max(300, tw + 74))
         px = (W - pw) // 2
-        d.rounded_rectangle((px, 6, px + pw, 96), radius=14, fill=(9, 9, 9, 242))
+        d.rounded_rectangle((px, 6, px + pw, 96), radius=14, fill=(6, 10, 18, 244))
         d.text((W // 2 - tw // 2, 6 + (90 - th) // 2 - 4), text, font=font, fill=(255, 255, 255, 255))
         arr = np.array(ov, dtype=np.float32)
         return arr[:, :, :3], arr[:, :, 3:4] / 255.0
@@ -362,6 +362,7 @@ class GarychenLongRenderer:
                 seg = ay[fi * hop : (fi + 1) * hop]
                 if len(seg):
                     audio_rms_per_f[fi] = min(1.0, float(np.sqrt(np.mean(seg * seg))) * 8.5)
+            del ay
         except Exception:
             pass
 
@@ -373,35 +374,33 @@ class GarychenLongRenderer:
             avatar_roi = (820, 820 + 216, 1658, 1658 + 216, av_arr[:, :, :3], av_arr[:, :, 3:4] / 255.0)
             ring_im = Image.new("RGBA", (236, 236), (0, 0, 0, 0))
             rd = ImageDraw.Draw(ring_im)
-            rd.ellipse((4, 4, 231, 231), outline=(235, 139, 27, 220), width=4)
+            rd.ellipse((4, 4, 231, 231), outline=(6, 182, 212, 220), width=4)
             r_arr = np.array(ring_im, dtype=np.float32)
             avatar_ring_roi = (810, 810 + 236, 1648, 1648 + 236, r_arr[:, :, :3], r_arr[:, :, 3:4] / 255.0)
 
         render_studio_thumbnail(script, thumbnail_png)
 
-        base_frames: dict[str, np.ndarray] = {}
-        step_rois: dict[tuple[str, int], tuple[int, int, int, int, np.ndarray, np.ndarray] | None] = {}
-        wipe_rois: dict[str, tuple[int, int, int, int, np.ndarray, np.ndarray] | None] = {}
-        typing_rois: dict[str, tuple[int, int, int, int, np.ndarray, np.ndarray] | None] = {}
-        cam_sources: dict[str, np.ndarray] = {}
-        cam_live_videos: dict[str, np.ndarray] = {}
+        # Store lightweight compressed PNG bytes (~12 MB total for 64 beats instead of ~2.9 GB float32 arrays!)
+        # and decode only the active beat on-the-fly during 60fps streaming!
+        base_pngs: dict[str, bytes] = {}
+        step_pngs: dict[tuple[str, int], bytes] = {}
+        wipe_pngs: dict[str, bytes] = {}
+        typing_pngs: dict[str, bytes] = {}
+        beat_step_counts: dict[str, int] = {}
+        cam_source_paths: dict[str, str] = {}
 
         out_mp4.parent.mkdir(parents=True, exist_ok=True)
         tmp_html_file = out_mp4.parent / "_render_stage_long_v4.html"
         launch_kwargs = {"headless": True}
-        if Path(CHROME_APP_BIN).exists():
-            launch_kwargs["executable_path"] = CHROME_APP_BIN
+        chrome_bin = resolve_chromium_executable()
+        if chrome_bin:
+            launch_kwargs["executable_path"] = chrome_bin
 
         with sync_playwright() as p:
             browser = p.chromium.launch(**launch_kwargs, args=["--allow-file-access-from-files"])
             page = browser.new_page(viewport={"width": W, "height": H, "device_scale_factor": 1})
             for beat in script.beats:
-                # Preload live `.webm` browser recording or high-res screenshot for `browser_ui_live_tour`
                 if beat.layout_type == "browser_ui_live_tour":
-                    if beat.live_video_override and Path(beat.live_video_override).exists():
-                        vf_arr = load_live_video_frames(Path(beat.live_video_override), CAM_VIEWPORT_LONG[2], CAM_VIEWPORT_LONG[3])
-                        if vf_arr is not None:
-                            cam_live_videos[beat.beat_id] = vf_arr
                     cand_p = beat.screenshot_override
                     if not cand_p:
                         for sid in beat.source_ids:
@@ -412,7 +411,7 @@ class GarychenLongRenderer:
                     if not cand_p:
                         cand_p = image_map.get(beat.beat_id, "")
                     if cand_p and Path(cand_p).exists():
-                        cam_sources[beat.beat_id] = np.array(Image.open(cand_p).convert("RGB"), dtype=np.uint8)
+                        cam_source_paths[beat.beat_id] = str(cand_p)
 
                 html_doc, n_steps = build_long_beat_html(
                     script=script,
@@ -421,11 +420,11 @@ class GarychenLongRenderer:
                     sources_by_id=sources_by_id,
                     tokens=self.t,
                 )
+                beat_step_counts[beat.beat_id] = n_steps
                 tmp_html_file.write_text(html_doc, encoding="utf-8")
                 page.goto(tmp_html_file.resolve().as_uri(), wait_until="load")
                 page.evaluate("() => document.fonts.ready")
 
-                # 1. Opaque base frame (hide all data-step, data-wipe, data-typing)
                 has_flags = page.evaluate(
                     """() => {
                         document.body.classList.remove('transparent-pass');
@@ -436,10 +435,8 @@ class GarychenLongRenderer:
                         };
                     }"""
                 )
-                b_arr = np.array(Image.open(io.BytesIO(page.screenshot(type="png"))).convert("RGB"), dtype=np.uint8)
-                base_frames[beat.beat_id] = b_arr
+                base_pngs[beat.beat_id] = page.screenshot(type="png")
 
-                # 2. Independent step layers
                 for s_i in range(n_steps):
                     page.evaluate(
                         """(targetStep) => {
@@ -451,9 +448,8 @@ class GarychenLongRenderer:
                         }""",
                         s_i,
                     )
-                    step_rois[(beat.beat_id, s_i)] = extract_rgba_roi(page.screenshot(type="png", omit_background=True))
+                    step_pngs[(beat.beat_id, s_i)] = page.screenshot(type="png", omit_background=True)
 
-                # 3. Dedicated 60fps wipe layer (`data-wipe`)
                 if has_flags.get("wipe"):
                     page.evaluate(
                         """() => {
@@ -462,9 +458,8 @@ class GarychenLongRenderer:
                             document.querySelectorAll('[data-wipe]').forEach(el => { el.style.opacity = '1'; });
                         }"""
                     )
-                    wipe_rois[beat.beat_id] = extract_rgba_roi(page.screenshot(type="png", omit_background=True))
+                    wipe_pngs[beat.beat_id] = page.screenshot(type="png", omit_background=True)
 
-                # 4. Dedicated 60fps live-typing layer (`data-typing`)
                 if has_flags.get("typing"):
                     page.evaluate(
                         """() => {
@@ -473,12 +468,11 @@ class GarychenLongRenderer:
                             document.querySelectorAll('[data-typing]').forEach(el => { el.style.opacity = '1'; });
                         }"""
                     )
-                    typing_rois[beat.beat_id] = extract_rgba_roi(page.screenshot(type="png", omit_background=True))
+                    typing_pngs[beat.beat_id] = page.screenshot(type="png", omit_background=True)
 
             browser.close()
         tmp_html_file.unlink(missing_ok=True)
 
-        # Precompute beat start/end times for smooth intra-beat 60fps progression
         beat_spans: dict[str, tuple[float, float]] = {}
         for c in line_cues:
             bid = c["beat_id"]
@@ -487,27 +481,48 @@ class GarychenLongRenderer:
             else:
                 beat_spans[bid] = (beat_spans[bid][0], max(beat_spans[bid][1], c["end"]))
 
-        sub_cache: dict[str, tuple[np.ndarray, np.ndarray]] = {}
-        for c in line_cues:
-            txt = c["text"]
-            if txt and txt not in sub_cache:
-                sub_cache[txt] = self._render_subtitle_band(txt)
-
-        vcodec = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "2400k", "-bufsize", "4800k", "-profile:v", "high"]
+        if platform.system() == "Darwin":
+            vcodec = ["-c:v", "h264_videotoolbox", "-b:v", "2200k", "-maxrate", "2800k", "-bufsize", "5600k", "-profile:v", "high", "-allow_sw", "1"]
+        else:
+            vcodec = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "2400k", "-bufsize", "4800k", "-profile:v", "high"]
+        tmp_mp4 = out_mp4.with_suffix(".encoding.mp4")
         cmd = [
-            "ffmpeg", "-y", "-loglevel", "error",
+            "ffmpeg", "-nostdin", "-y", "-loglevel", "error",
             "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
             "-i", str(master_audio_wav),
             *vcodec,
             "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
             "-shortest", "-movflags", "+faststart",
-            str(out_mp4),
+            str(tmp_mp4),
         ]
+
+        def _load_active_beat(target_bid: str):
+            b_obj = beats_by_id[target_bid]
+            b_frame = np.array(Image.open(io.BytesIO(base_pngs[target_bid])).convert("RGB"), dtype=np.uint8)
+            s_rois = {
+                si: extract_rgba_roi(step_pngs[(target_bid, si)])
+                for si in range(beat_step_counts.get(target_bid, 0))
+                if (target_bid, si) in step_pngs
+            }
+            w_roi = extract_rgba_roi(wipe_pngs[target_bid]) if target_bid in wipe_pngs else None
+            t_roi = extract_rgba_roi(typing_pngs[target_bid]) if target_bid in typing_pngs else None
+            c_live = None
+            c_src = None
+            if b_obj.layout_type == "browser_ui_live_tour":
+                if b_obj.live_video_override and Path(b_obj.live_video_override).exists():
+                    c_live = load_live_video_frames(Path(b_obj.live_video_override), CAM_VIEWPORT_LONG[2], CAM_VIEWPORT_LONG[3])
+                if target_bid in cam_source_paths:
+                    c_src = np.array(Image.open(cam_source_paths[target_bid]).convert("RGB"), dtype=np.uint8)
+            return b_frame, s_rois, w_roi, t_roi, c_live, c_src
 
         cue_idx = 0
         n_cues = len(line_cues)
         cur_key = (line_cues[0]["beat_id"], int(line_cues[0].get("step_idx", 0)))
+        active_bid = cur_key[0]
+        cur_base, cur_steps, cur_wipe, cur_typing, cur_live_vid, cur_cam_src = _load_active_beat(active_bid)
+        last_sub_txt = ""
+        last_sub_band: tuple[np.ndarray, np.ndarray] | None = None
         step_enter_f = 0
         beat_enter_f = 0
         solid_bg = np.empty((H, W, 3), dtype=np.uint8)
@@ -527,6 +542,8 @@ class GarychenLongRenderer:
                     if next_key != cur_key:
                         if next_key[0] != cur_key[0]:
                             beat_enter_f = f_idx
+                            active_bid = next_key[0]
+                            cur_base, cur_steps, cur_wipe, cur_typing, cur_live_vid, cur_cam_src = _load_active_beat(active_bid)
                         cur_key = next_key
                         step_enter_f = f_idx
 
@@ -538,72 +555,81 @@ class GarychenLongRenderer:
                     b_s, b_e = beat_spans.get(b_id, (0.0, 6.0))
                     beat_dur = max(2.5, b_e - b_s)
 
-                    frame = base_frames[b_id].copy()
+                    frame = cur_base.copy()
 
-                    # A. 60fps Live WebM Browser Action Video OR Camera Pan & Zoom + macOS Cursor
-                    if b_id in cam_live_videos:
-                        render_live_video_viewport_60fps(frame, cam_live_videos[b_id], CAM_VIEWPORT_LONG, beat_sec)
-                    elif b_id in cam_sources:
+                    if cur_live_vid is not None:
+                        render_live_video_viewport_60fps(frame, cur_live_vid, CAM_VIEWPORT_LONG, beat_sec)
+                    elif cur_cam_src is not None:
                         render_camera_viewport_60fps(
                             frame,
-                            cam_sources[b_id],
+                            cur_cam_src,
                             CAM_VIEWPORT_LONG,
                             beat_obj.camera_focus,
                             beat_sec,
                             beat_dur,
                         )
 
-                    # B. 60fps Progressive SVG Curve / Arrow / Scan-Beam Wipe (`data-wipe`)
-                    if b_id in wipe_rois:
+                    if cur_wipe is not None:
                         w_dur = 2.2 if beat_obj.layout_type in ("animated_growth_curve", "operating_leverage_chart") else 1.35
                         w_prog = _ease_in_out_cubic(min(1.0, max(0.0, (beat_sec - 0.12) / w_dur)))
-                        composite_horizontal_wipe(frame, wipe_rois[b_id], w_prog)
+                        composite_horizontal_wipe(frame, cur_wipe, w_prog)
 
-                    # C. 60fps Live Character-by-Character Typing + Blinking #EB8B1B Cursor (`data-typing`)
-                    if b_id in typing_rois:
+                    if cur_typing is not None:
                         t_prog = min(1.0, max(0.0, (beat_sec - 0.08) / 1.95))
-                        composite_typing_reveal(frame, typing_rois[b_id], t_prog, beat_sec)
+                        composite_typing_reveal(frame, cur_typing, t_prog, beat_sec)
 
-                    # D. Already-settled previous step layers + 22-frame Spring Entrance on active step `s_i`
                     float_dy = int(round(4.0 * math.sin(beat_sec * 1.6))) if beat_obj.layout_type == "concept_hero_split_3d" else 0
                     for prev_s in range(s_i):
                         dy_prev = float_dy if prev_s == 0 else 0
-                        composite_roi(frame, step_rois.get((b_id, prev_s)), dy=dy_prev, alpha_mul=1.0)
+                        composite_roi(frame, cur_steps.get(prev_s), dy=dy_prev, alpha_mul=1.0)
 
                     if 0 <= step_age < 22:
                         u = step_age / 22.0
                         spring = 1.0 - math.exp(-6.5 * u) * math.cos(3.4 * u)
                         dy = int(round(28.0 * (1.0 - spring))) + (float_dy if s_i == 0 else 0)
                         a_mul = min(1.0, u / 0.20)
-                        composite_roi(frame, step_rois.get((b_id, s_i)), dy=dy, alpha_mul=a_mul)
+                        composite_roi(frame, cur_steps.get(s_i), dy=dy, alpha_mul=a_mul)
                     else:
-                        composite_roi(frame, step_rois.get((b_id, s_i)), dy=(float_dy if s_i == 0 else 0), alpha_mul=1.0)
+                        composite_roi(frame, cur_steps.get(s_i), dy=(float_dy if s_i == 0 else 0), alpha_mul=1.0)
 
-                    # E. US Stocks Avatar + Voice-Reactive #EB8B1B Studio Ring
                     if avatar_roi is not None:
                         if avatar_ring_roi is not None:
                             ring_a = 0.28 + 0.65 * float(audio_rms_per_f[f_idx])
                             composite_roi(frame, avatar_ring_roi, alpha_mul=ring_a)
                         composite_roi(frame, avatar_roi, alpha_mul=1.0)
 
-                    # F. Crisp 7-frame stage entrance on beat boundary
                     if 0 <= beat_age < 7:
                         ba = (beat_age + 1) / 7.0
                         frame = (solid_bg * (1.0 - ba) + frame * ba).astype(np.uint8)
 
-                    # G. Bottom Pill Subtitle
-                    if (cue["start"] - 0.03) <= t_sec <= (cue["end"] + 0.14) and cue["text"] in sub_cache:
-                        s_rgb, s_a = sub_cache[cue["text"]]
+                    if (cue["start"] - 0.03) <= t_sec <= (cue["end"] + 0.14) and cue["text"]:
+                        if cue["text"] != last_sub_txt or last_sub_band is None:
+                            last_sub_txt = cue["text"]
+                            last_sub_band = self._render_subtitle_band(last_sub_txt)
+                        s_rgb, s_a = last_sub_band
                         roi = frame[924:1028]
                         frame[924:1028] = (roi * (1.0 - s_a) + s_rgb * s_a).astype(np.uint8)
 
                     prog_w = max(3, int((f_idx + 1) / total_frames * W))
                     frame[0:3, 0:prog_w] = orange_np
-                    proc.stdin.write(frame.tobytes())
+                    try:
+                        proc.stdin.write(frame.tobytes())
+                    except BrokenPipeError:
+                        if f_idx >= total_frames - 12:
+                            break
+                        raise
             finally:
-                proc.stdin.close()
+                try:
+                    proc.stdin.close()
+                except Exception:
+                    pass
                 rc = proc.wait()
         if rc != 0:
+            tmp_mp4.unlink(missing_ok=True)
             stderr_out = err_log_path.read_text(encoding="utf-8", errors="ignore")
             raise RuntimeError(f"FFmpeg long V4 encode failed (rc={rc}): {stderr_out[-400:]}")
+        tmp_mp4.replace(out_mp4)
         err_log_path.unlink(missing_ok=True)
+
+
+GarychenLongRenderer = RickyHuangLongRenderer

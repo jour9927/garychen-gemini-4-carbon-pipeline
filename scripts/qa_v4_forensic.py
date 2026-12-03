@@ -56,8 +56,12 @@ def measure_audio_floor(wav_path: Path) -> dict:
 def make_contact_sheets(ep_dir: Path, artifact_dir: Path):
     ep_id = ep_dir.name
     summary = json.loads((ep_dir / "run_summary.json").read_text(encoding="utf-8"))
-    long_mp4 = ep_dir / "garychen_long.mp4"
-    short_mp4 = ep_dir / "garychen_short_funnel.mp4"
+    long_mp4 = ep_dir / "rickyhuang_long.mp4"
+    if not long_mp4.exists():
+        long_mp4 = ep_dir / "garychen_long.mp4"
+    short_mp4 = ep_dir / "rickyhuang_short_funnel.mp4"
+    if not short_mp4.exists():
+        short_mp4 = ep_dir / "garychen_short_funnel.mp4"
     long_dur = float(summary["long_duration_sec"])
     short_dur = float(summary["short_duration_sec"])
 
@@ -116,6 +120,38 @@ def make_contact_sheets(ep_dir: Path, artifact_dir: Path):
         tg_mp4.write_bytes(long_mp4.read_bytes())
 
 
+def measure_speaking_rate(ep_dir: Path, summary: dict) -> dict:
+    import re
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+    from garychen_pipeline.tts_normalizer import count_spoken_syllable_units, to_spoken_tts_text
+
+    out = {}
+    for label, vtt_name, dur_key, ref_target in (
+        ("long", "long_subtitles.vtt", "long_duration_sec", 5.95),
+        ("short", "short_subtitles.vtt", "short_duration_sec", 6.45),
+    ):
+        vtt_p = ep_dir / vtt_name
+        if not vtt_p.exists():
+            continue
+        cues = []
+        for ln in vtt_p.read_text(encoding="utf-8", errors="ignore").splitlines():
+            s = ln.strip()
+            if s and "-->" not in s and not s.startswith(("WEBVTT", "Kind:", "Language:", "NOTE")):
+                cues.append(s)
+        full_txt = " ".join(cues)
+        cjk = len(re.findall(r"[\u4e00-\u9fff]", full_txt))
+        spok_u = count_spoken_syllable_units(to_spoken_tts_text(full_txt))
+        dur = max(1.0, float(summary.get(dur_key, 1.0)))
+        u_per_s = round(spok_u / dur, 2)
+        out[label] = {
+            "cjk_per_sec": round(cjk / dur, 2),
+            "spoken_units_per_sec": u_per_s,
+            "ref_target_units_per_sec": ref_target,
+            "alignment_pct": round((u_per_s / ref_target) * 100.0, 1),
+        }
+    return out
+
+
 def main():
     proj = Path(__file__).resolve().parents[1]
     art_dir = Path(sys.argv[1])
@@ -127,9 +163,17 @@ def main():
         if not (ep_dir / "run_summary.json").exists():
             print(f"[SKIP] {ep} not ready")
             continue
-        act_pct, ev_min = measure_motion_density(ep_dir / "garychen_long.mp4")
-        s_act_pct, s_ev_min = measure_motion_density(ep_dir / "garychen_short_funnel.mp4", sample_sec=55)
+        summary = json.loads((ep_dir / "run_summary.json").read_text(encoding="utf-8"))
+        long_mp4 = ep_dir / "rickyhuang_long.mp4"
+        if not long_mp4.exists():
+            long_mp4 = ep_dir / "garychen_long.mp4"
+        short_mp4 = ep_dir / "rickyhuang_short_funnel.mp4"
+        if not short_mp4.exists():
+            short_mp4 = ep_dir / "garychen_short_funnel.mp4"
+        act_pct, ev_min = measure_motion_density(long_mp4)
+        s_act_pct, s_ev_min = measure_motion_density(short_mp4, sample_sec=55)
         aud = measure_audio_floor(ep_dir / "long_master.wav")
+        pace = measure_speaking_rate(ep_dir, summary)
         make_contact_sheets(ep_dir, art_dir)
         print(
             json.dumps(
@@ -139,6 +183,7 @@ def main():
                     "long_visual_events_per_min": ev_min,
                     "short_active_frames_pct": s_act_pct,
                     "short_visual_events_per_min": s_ev_min,
+                    "speaking_rate": pace,
                     "audio": aud,
                 },
                 ensure_ascii=False,

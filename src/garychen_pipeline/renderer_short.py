@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from .config import CrawledSource, DesignTokens, EpisodeScript, ShortBeatSpec
-from .crawler import CHROME_APP_BIN
+from .crawler import CHROME_APP_BIN, resolve_chromium_executable
 from .html_renderer import CAM_VIEWPORT_SHORT, FONT_BOLD, build_short_beat_html
 from .renderer_long import (
     _ease_in_out_cubic,
@@ -24,7 +24,7 @@ from .renderer_long import (
 )
 
 
-class GarychenShortsRenderer:
+class RickyHuangShortsRenderer:
     """
     V4 Pure-Remotion 1080x1920 @ 60fps Traffic-Funnel Shorts Compositor:
       - 10 rapid vertical Remotion motion-graphics scenes (zero generic AI picture boxes!)
@@ -50,7 +50,7 @@ class GarychenShortsRenderer:
         tw, th = tb[2] - tb[0], tb[3] - tb[1]
         pw = min(996, max(310, tw + 74))
         px = (W - pw) // 2
-        d.rounded_rectangle((px, 6, px + pw, 110), radius=16, fill=(9, 9, 9, 244))
+        d.rounded_rectangle((px, 6, px + pw, 110), radius=16, fill=(6, 10, 18, 244))
         d.text((W // 2 - tw // 2, 6 + (104 - th) // 2 - 4), text, font=font, fill=(255, 255, 255, 255))
         arr = np.array(ov, dtype=np.float32)
         return arr[:, :, :3], arr[:, :, 3:4] / 255.0
@@ -84,8 +84,9 @@ class GarychenShortsRenderer:
         out_mp4.parent.mkdir(parents=True, exist_ok=True)
         tmp_html_file = out_mp4.parent / "_render_stage_short_v4.html"
         launch_kwargs = {"headless": True}
-        if Path(CHROME_APP_BIN).exists():
-            launch_kwargs["executable_path"] = CHROME_APP_BIN
+        chrome_bin = resolve_chromium_executable()
+        if chrome_bin:
+            launch_kwargs["executable_path"] = chrome_bin
 
         with sync_playwright() as p:
             browser = p.chromium.launch(**launch_kwargs, args=["--allow-file-access-from-files"])
@@ -164,16 +165,20 @@ class GarychenShortsRenderer:
             if txt and txt not in sub_cache:
                 sub_cache[txt] = self._render_subtitle_band(txt)
 
-        vcodec = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "3200k", "-bufsize", "6400k", "-profile:v", "high"]
+        if platform.system() == "Darwin":
+            vcodec = ["-c:v", "h264_videotoolbox", "-b:v", "3000k", "-maxrate", "3800k", "-bufsize", "7600k", "-profile:v", "high", "-allow_sw", "1"]
+        else:
+            vcodec = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "3200k", "-bufsize", "6400k", "-profile:v", "high"]
+        tmp_mp4 = out_mp4.with_suffix(".encoding.mp4")
         cmd = [
-            "ffmpeg", "-y", "-loglevel", "error",
+            "ffmpeg", "-nostdin", "-y", "-loglevel", "error",
             "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
             "-i", str(master_audio_wav),
             *vcodec,
             "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
             "-shortest", "-movflags", "+faststart",
-            str(out_mp4),
+            str(tmp_mp4),
         ]
 
         cue_idx = 0
@@ -242,11 +247,24 @@ class GarychenShortsRenderer:
 
                     prog_w = max(4, int((f_idx + 1) / total_frames * W))
                     frame[0:5, 0:prog_w] = orange_np
-                    proc.stdin.write(frame.tobytes())
+                    try:
+                        proc.stdin.write(frame.tobytes())
+                    except BrokenPipeError:
+                        if f_idx >= total_frames - 12:
+                            break
+                        raise
             finally:
-                proc.stdin.close()
+                try:
+                    proc.stdin.close()
+                except Exception:
+                    pass
                 rc = proc.wait()
         if rc != 0:
+            tmp_mp4.unlink(missing_ok=True)
             stderr_out = err_log_path.read_text(encoding="utf-8", errors="ignore")
             raise RuntimeError(f"FFmpeg short V4 encode failed (rc={rc}): {stderr_out[-400:]}")
+        tmp_mp4.replace(out_mp4)
         err_log_path.unlink(missing_ok=True)
+
+
+GarychenShortsRenderer = RickyHuangShortsRenderer

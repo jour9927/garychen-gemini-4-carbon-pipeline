@@ -1,0 +1,114 @@
+{
+  "id": "raymond_jay_5050",
+  "creator_name": "Ricky Huang 專屬融合男聲（50% 雷蒙 × 50% 傑少 JAY）",
+  "handle": "@rickyhuang",
+  "channel_url": "https://www.youtube.com/@rickyhuang",
+  "video_id": "fused_50_50",
+  "video_url": "https://www.youtube.com/@rickyhuang",
+  "video_title": "Qwen3-TTS 50/50 雙授權聲紋球面融合母帶",
+  "subscribers": "雙授權專屬音色",
+  "voice_profile": "融合雷蒙 50% 溫潤磁性低頻與傑少 JAY 50% 俐落科技口條（保留 50/50 融合聲紋 × 7 段真人高起伏原聲 ICL 語氣庫）",
+  "contact_email": "authorized_50_50@rickyhuang.ai",
+  "authorization_status": "authorized_dual_blend_50_50",
+  "blend_sources": [
+    {
+      "id": "raymond",
+      "weight": 0.5,
+      "creator": "侯智薰 雷蒙 (@yuiraymond)",
+      "cos_similarity": 0.99425
+    },
+    {
+      "id": "jay",
+      "weight": 0.5,
+      "creator": "傑少 JAY (@Jay.newmedia)",
+      "cos_similarity": 0.99425
+    }
+  ],
+  "contact_links": [],
+  "samples": [
+    {
+      "name": "ricky_hook.wav",
+      "src": "real_human_icl::raymond(@yuiraymond:xo7dE80ktu4@24.26s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 6.24,
+      "ref_text": "今天這一集終於要來了！我要跟大家分享，怎麼樣零基礎新手入門。",
+      "style": "hook",
+      "actual_duration": 6.24,
+      "sample_rate": 24000
+    },
+    {
+      "name": "ricky_question.wav",
+      "src": "real_human_icl::jay(@Jay.newmedia:f10jf_PQU2E@381.82s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 6.06,
+      "ref_text": "它到底是越快還是越慢？還是它可以走捷徑？還是它可以就是更安全？",
+      "style": "question",
+      "actual_duration": 6.06,
+      "sample_rate": 24000
+    },
+    {
+      "name": "ricky_warning.wav",
+      "src": "real_human_icl::raymond(@yuiraymond:xo7dE80ktu4@188.12s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 7.08,
+      "ref_text": "實際上我們不是做這件事！所以我的助理會直接去我的電腦，爬我的工作與對話紀錄。",
+      "style": "warning",
+      "actual_duration": 7.08,
+      "sample_rate": 24000
+    },
+    {
+      "name": "ricky_excited.wav",
+      "src": "real_human_icl::raymond(@yuiraymond:xo7dE80ktu4@398.61s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 6.33,
+      "ref_text": "現在不用了！現在是你把所有的外掛工具，還有所有的 Skill。",
+      "style": "excited",
+      "actual_duration": 6.33,
+      "sample_rate": 24000
+    },
+    {
+      "name": "ricky_explainer.wav",
+      "src": "real_human_icl::jay(@Jay.newmedia:f10jf_PQU2E@167.36s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 5.97,
+      "ref_text": "然後這家公司，能夠自己像真人一樣，開發產品、解決人的問題、解決客服！",
+      "style": "explainer",
+      "actual_duration": 5.97,
+      "sample_rate": 24000
+    },
+    {
+      "name": "ricky_warm.wav",
+      "src": "real_human_icl::raymond(@yuiraymond:xo7dE80ktu4@286.36s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 8.24,
+      "ref_text": "不會被時間淘汰的基本觀念，你要懂！讓我先用快速的三十秒。",
+      "style": "warm",
+      "actual_duration": 8.24,
+      "sample_rate": 24000
+    },
+    {
+      "name": "ricky_stocks.wav",
+      "src": "real_human_icl::jay(@Jay.newmedia:f10jf_PQU2E@258.30s)+fused_50_50_spk",
+      "creator": "Ricky Huang (50% 雷蒙 + 50% 傑少 JAY 授權融合聲紋 × 真人高起伏原聲 ICL)",
+      "handle": "@rickyhuang",
+      "start": 0.0,
+      "duration": 6.11,
+      "ref_text": "最新的模型，可能是 Fable 5，或者是 ChatGPT 的 5.6。",
+      "style": "stocks",
+      "actual_duration": 6.11,
+      "sample_rate": 24000
+    }
+  ]
+}
