@@ -1,0 +1,35 @@
+{
+  "episode_id": "ricky_ep06_api_webhook",
+  "uploaded_at": "2026-12-05T09:37:56.242032+00:00",
+  "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+  "channel_title": "Ricky Huang",
+  "channel_custom_url": "@rickyhuang-g9l",
+  "long": {
+    "video_id": "e_I11aF6Z4s",
+    "url": "https://www.youtube.com/watch?v=e_I11aF6Z4s",
+    "title": "API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功",
+    "privacy_status": "private",
+    "publish_at": "",
+    "thumbnail_applied": true,
+    "thumbnail_status": "applied",
+    "caption": {
+      "status": "pending"
+    },
+    "sha256": "6dcc737c0c24aa201a5d62c808ba114c7c41c6276caf6d6cbdc83deab7905049",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_long.mp4"
+  },
+  "short": {
+    "video_id": "kpJ0f7kVUL8",
+    "url": "https://www.youtube.com/watch?v=kpJ0f7kVUL8",
+    "title": "客人刷卡卻沒發貨？60秒搞懂API與Webhook #Shorts",
+    "privacy_status": "private",
+    "publish_at": "",
+    "thumbnail_applied": false,
+    "thumbnail_status": "none",
+    "caption": {
+      "status": "pending"
+    },
+    "sha256": "fd7b478cff78532807a8ee84235247fa900c18aed442f17e94cad6bdacfd0826",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_short_funnel.mp4"
+  }
+}

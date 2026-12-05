@@ -18,5 +18,40 @@
   "image_backend": "colab_rtx_pro_6000_local:cuda:sdxl_base",
   "compute_node": "colab_rtx_pro_6000_blackwell_96gb",
   "hook_style": "live_demo_first",
-  "nvenc_enabled": true
+  "nvenc_enabled": true,
+  "youtube_upload": {
+    "episode_id": "ricky_ep07_next_ai_drawio",
+    "uploaded_at": "2026-12-05T09:40:09.054932+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "6EixD8Tq5TE",
+      "url": "https://www.youtube.com/watch?v=6EixD8Tq5TE",
+      "title": "Next AI Draw.io 新手教學：用對話畫架構圖",
+      "privacy_status": "private",
+      "publish_at": "",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "pending"
+      },
+      "sha256": "f1219b4c76c928dc792b2a92450894bf6efa3bab59d28fc2cea22c6e379004ac",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_long.mp4"
+    },
+    "short": {
+      "video_id": "5mFq5nF1pog",
+      "url": "https://www.youtube.com/watch?v=5mFq5nF1pog",
+      "title": "30 秒對話直出可編輯架構圖！Next AI Draw.io 實測 #Shorts",
+      "privacy_status": "private",
+      "publish_at": "",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "pending"
+      },
+      "sha256": "69cdb4ec430cb5f1cee96ee09207cd1c29a240b2280de9474b748ee6b59d5e62",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_short_funnel.mp4"
+    }
+  }
 }
