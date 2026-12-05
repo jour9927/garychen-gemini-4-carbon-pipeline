@@ -1,0 +1,20 @@
+{
+  "topic_id": "mcp_practical_starter",
+  "title": "MCP 實戰教學，非技術人員也能讓 AI Agent 安全串接 Notion、GitHub 與本地檔案！",
+  "primary_entity": "MCP",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "為什麼別人的 Claude Code 跟 Codex 可以直接讀 Notion 筆記、查資料庫、自動發訊息，你的卻只能困在單一資料夾裡？關鍵就在於 MCP 這個像 USB-C 轉接頭一樣的標準協定，學會這套設定，你不用寫半行串接程式碼就能打通所有日常工具。",
+  "why_now": "Anthropic、OpenAI 與 Google 全面支援 Model Context Protocol（官方 Servers 突破 9.2 萬星），成為個人 AI 工作流必備基礎設施",
+  "score": 94.2,
+  "seed_queries": [
+    "modelcontextprotocol/servers",
+    "model context protocol tutorial",
+    "mcp claude code"
+  ],
+  "seed_urls": [
+    "https://github.com/modelcontextprotocol/servers",
+    "https://modelcontextprotocol.io/introduction"
+  ],
+  "tickers": []
+}

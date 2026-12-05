@@ -1,0 +1,22 @@
+{
+  "topic_id": "gh_next_ai_draw_io",
+  "title": "Next AI Draw.io 新手教學，讓 Claude Code 用對話幫你畫出專業架構圖與流程圖！",
+  "primary_entity": "Next AI Draw.io",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "做簡報、寫企劃或跟工程師討論系統架構時，光是用滑鼠拉方塊、對齊箭頭就能耗掉一整個下午；GitHub 突破 3.7 萬顆星的開源專案 Next AI Draw.io 讓你直接用講話生成可編輯的 draw.io 專業圖表，還內建 MCP Server 可以直接接進 Claude Code 與 Codex。",
+  "why_now": "GitHub 突破 37,348 Stars（2026-12-04 更新），支援網頁版、桌面版與 Claude Code MCP Server，對話即可產出與修改 draw.io 架構圖",
+  "score": 93.8,
+  "seed_queries": [
+    "DayuanJiang/next-ai-draw-io",
+    "jgraph/drawio",
+    "modelcontextprotocol/servers"
+  ],
+  "seed_urls": [
+    "https://github.com/DayuanJiang/next-ai-draw-io",
+    "https://next-ai-drawio.jiang.jp",
+    "https://github.com/jgraph/drawio",
+    "https://modelcontextprotocol.io/introduction"
+  ],
+  "tickers": []
+}

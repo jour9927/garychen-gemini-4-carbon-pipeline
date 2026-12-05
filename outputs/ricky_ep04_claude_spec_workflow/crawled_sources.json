@@ -1,0 +1,222 @@
+[
+  {
+    "source_id": "S1",
+    "title": "Pimzino/claude-code-spec-workflow (3,849 ★)",
+    "url": "https://github.com/Pimzino/claude-code-spec-workflow",
+    "domain": "github.com",
+    "published_date": "2025-09-07",
+    "retrieved_at": "2026-12-03T17:54:20Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 Pimzino/claude-code-spec-workflow：3,849 Stars、276 Forks（主要語言 TypeScript）",
+      "官方定位：Automated workflows for Claude Code. Features spec-driven development for new features (Requirements → Design → Tasks → Implementation) and streamline",
+      "🚀 View the new Spec Workflow MCP →",
+      "This Claude Code-specific version remains available for existing users but will receive limited updates.",
+      "Automated workflows for Claude Code with intelligent task execution.",
+      "1. Install the workflow globally"
+    ],
+    "metrics": [
+      "3,849 ★",
+      "276 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "npm i -g @pimzino/claude-code-spec-workflow",
+      "claude-code-spec-workflow",
+      "/spec-create feature-name \"Description\"",
+      "/spec-execute 1 feature-name",
+      "/feature-name-task-1        # Auto-generated",
+      "/bug-create issue-name \"Description\"  # Document the bug",
+      "/bug-analyze                          # Find root cause",
+      "/bug-fix                             # Implement solution"
+    ],
+    "pr_or_issue_items": [
+      "#52 fix: remove incorrect backticks in i",
+      "#48 Final sync with upstream - Project t",
+      "#47 Critical Fix: Dashboard build failur",
+      "#46 Dashboard Tunnel Feature & Bug Fixes",
+      "#45 feat: add emoji approval markers to ",
+      "#44 fix: WebSocket real-time updates for"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 Pimzino/claude-code-spec-workflow：3,849 Stars、276 Forks（主要語言 TypeScript） | 官方定位：Automated workflows for Claude Code. Features spec-driven development for new features (Requirements → Design → Tasks → Implementation) and streamline | 🚀 View the new Spec Workflow MCP → | This Claude Code-specific version remains available for existing users but will receive limited updates."
+  },
+  {
+    "source_id": "S2",
+    "title": "Overview - Claude Code Docs",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "domain": "docs.anthropic.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:20Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S2_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Overview - Claude Code Docs",
+      "Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your termin",
+      "Fetch the complete documentation index at: /docs/llms.txt",
+      "Use this file to discover all available pages before exploring further."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Claude Code is an agentic coding tool that reads your codebase, edits files, runs commands, and integrates with your development tools. Available in your terminal, IDE, desktop app, and browser. On Ubuntu or Debian, where the app is in beta, install it with apt by following the Linux install instructions Automate the w"
+  },
+  {
+    "source_id": "S3",
+    "title": "sana3419/spec-workflow-mcp (2 ★)",
+    "url": "https://github.com/sana3419/spec-workflow-mcp",
+    "domain": "github.com",
+    "published_date": "2026-08-21",
+    "retrieved_at": "2026-12-03T17:54:21Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S3_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 sana3419/spec-workflow-mcp（2 Stars / 0 Forks）",
+      "Claude-led collaborative development framework: Claude Code plans, implements, reviews, and verifies; OpenAI Codex is an optional engine for",
+      "Spec Workflow MCP — Claude-Led Collaborative Development Framework",
+      "Note: Files in docs/ describe upstream Pimzino behavior. For fork-specific usage, see the project CLAUDE.md generated by init.sh."
+    ],
+    "metrics": [
+      "2 ★",
+      "0 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "/plugin marketplace add /absolute/path/to/spec-workflow-mcp",
+      "/plugin install spec-workflow@spec-workflow",
+      "2) Postgres (crystaldba) [mcp]   Schema, safe SQL, EXPLAIN… licence: MIT",
+      "add (numbers / 2-6 / all), Enter to search again: 1 2 5-7",
+      "search [5 in basket]> done",
+      "The codex MCP server exposes two tools:",
+      "**Codex knobs** come from `.spec-workflow/config.toml` `[engine.codex]`:",
+      "| Key | Values | Default |"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 sana3419/spec-workflow-mcp（2 Stars / 0 Forks） | Claude-led collaborative development framework: Claude Code plans, implements, reviews, and verifies; OpenAI Codex is an optional engine for | Spec Workflow MCP — Claude-Led Collaborative Development Framework | Note: Files in docs/ describe upstream Pimzino behavior. For fork-specific usage, see the project CLAUDE.md generated by init.sh."
+  },
+  {
+    "source_id": "S4",
+    "title": "gsd-build/get-shit-done (64,093 ★)",
+    "url": "https://github.com/gsd-build/get-shit-done",
+    "domain": "github.com",
+    "published_date": "2026-05-31",
+    "retrieved_at": "2026-12-03T17:54:23Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S4_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 gsd-build/get-shit-done（64,093 Stars / 5,444 Forks）",
+      "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+      "This repository is no longer the active home for GSD development.",
+      "The project now continues as GSD Core in the Open GSD repository:"
+    ],
+    "metrics": [
+      "64,093 ★",
+      "5,444 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 gsd-build/get-shit-done（64,093 Stars / 5,444 Forks） | A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES. | This repository is no longer the active home for GSD development. | The project now continues as GSD Core in the Open GSD repository:"
+  },
+  {
+    "source_id": "S5",
+    "title": "anthropics/claude-code (157,988 ★)",
+    "url": "https://github.com/anthropics/claude-code",
+    "domain": "github.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:24Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S5_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 anthropics/claude-code（157,988 Stars / 25,161 Forks）",
+      "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine",
+      "npm: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square",
+      "Learn more in the official documentation."
+    ],
+    "metrics": [
+      "157,988 ★",
+      "25,161 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "curl -fsSL https://claude.ai/install.sh | bash",
+      "brew install --cask claude-code",
+      "**WinGet (Windows):**",
+      "**NPM (Deprecated):**"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 anthropics/claude-code（157,988 Stars / 25,161 Forks） | Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine | npm: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square | Learn more in the official documentation."
+  },
+  {
+    "source_id": "S6",
+    "title": "ruvnet/ruflo (82,818 ★)",
+    "url": "https://github.com/ruvnet/ruflo",
+    "domain": "github.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:25Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S6.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S6_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep04_claude_spec_workflow/source_screenshots/S6_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 ruvnet/ruflo（82,818 Stars / 9,761 Forks）",
+      "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. ",
+      "An agent meta-harness for Claude Code and Codex.",
+      "Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp"
+    ],
+    "metrics": [
+      "82,818 ★",
+      "9,761 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "npx ruflo@latest init",
+      "<a id=\"install-options\"></a>",
+      "<details>",
+      "<summary>Other ways to install</summary>",
+      "| | **Claude Code Plugin** | **CLI install (`npx ruflo init`)** |",
+      "|---|---|---|",
+      "| Hooks installed | No | Yes |",
+      "**macOS / Linux / WSL / Git-Bash:**"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 ruvnet/ruflo（82,818 Stars / 9,761 Forks） | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems.  | An agent meta-harness for Claude Code and Codex. | Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp"
+  }
+]

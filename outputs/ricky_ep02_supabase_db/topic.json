@@ -1,0 +1,20 @@
+{
+  "topic_id": "vibe_coding_supabase_db",
+  "title": "給非技術人員的資料庫教學，Vibe Coding 做出真實產品必學的基本功",
+  "primary_entity": "Supabase",
+  "category": "ai_fundamentals",
+  "archetype": "vibe_fundamentals",
+  "hook_angle": "很多人用 AI 寫出漂亮的前端網頁，結果網頁一重新整理，填好的會員資料跟訂單全部消失；想從玩具 Demo 跨到真正能上線收費的產品，你不需要去背厚厚的 SQL 教科書，只要先搞懂資料庫這塊最關鍵的拼圖。",
+  "why_now": "繼 GitHub、部署、資安與 CI/CD 之後，非技術人 Vibe Coding 最常卡關的最後一哩路就是資料儲存與權限隔離（Supabase GitHub 突破 11.5 萬星）",
+  "score": 94.6,
+  "seed_queries": [
+    "supabase/supabase",
+    "supabase mcp claude code",
+    "postgres row level security"
+  ],
+  "seed_urls": [
+    "https://github.com/supabase/supabase",
+    "https://supabase.com/docs"
+  ],
+  "tickers": []
+}

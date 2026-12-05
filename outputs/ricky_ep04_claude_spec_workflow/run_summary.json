@@ -1,0 +1,19 @@
+{
+  "episode_id": "ricky_ep04_claude_spec_workflow",
+  "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep04_claude_spec_workflow",
+  "long_title": "Claude Code 規格工作流拆解！讓 AI 一次做對",
+  "short_title": "AI 寫程式一直改壞？這套 Claude Code 規格流直接救命！ #Shorts",
+  "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep04_claude_spec_workflow/rickyhuang_long.mp4",
+  "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep04_claude_spec_workflow/rickyhuang_short_funnel.mp4",
+  "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep04_claude_spec_workflow/thumbnail.png",
+  "publish_pack_md": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep04_claude_spec_workflow/youtube_publish_pack.md",
+  "long_duration_sec": 905.111,
+  "short_duration_sec": 36.161,
+  "beats_count": 64,
+  "cues_count": 403,
+  "sources_count": 6,
+  "live_screenshots_count": 17,
+  "tts_backend": "b850_tailscale:cuda:cosyvoice3_0.5b_zero_shot",
+  "image_backend": "b850_tailscale:cuda:sdxl_base",
+  "compute_node": "colab_rtx_pro_6000_blackwell_96gb"
+}

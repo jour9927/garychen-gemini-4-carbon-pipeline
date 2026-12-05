@@ -1,0 +1,206 @@
+[
+  {
+    "source_id": "S1",
+    "title": "headroomlabs-ai/headroom (81,466 ★)",
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "domain": "github.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:36Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_scroll2.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 headroomlabs-ai/headroom：81,466 Stars、6,426 Forks（主要語言 Python）",
+      "官方定位：Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same a",
+      "最新正式版本 v0.45.0（發布於 2026-11-22）",
+      "Headroom (headroom-ai on PyPI and npm) compresses everything your AI agent",
+      "reads — tool outputs, logs, RAG chunks, files, and conversation history — before",
+      "it reaches the LLM. Same answers, fewer input tokens. Measured: 21–57% fewer",
+      "input tokens on four agent scenarios, 90%+ on repeated JSON arrays and log"
+    ],
+    "metrics": [
+      "81,466 ★",
+      "6,426 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "pip install headroom-ai",
+      "from headroom import compress",
+      "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)",
+      "uv tool install --python 3.13 \"headroom-ai[all]\"",
+      "headroom wrap claude",
+      "Your agent / app",
+      "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)",
+      "│   prompts · tool outputs · logs · RAG results · files"
+    ],
+    "pr_or_issue_items": [
+      "#5188 feat(kompress): pause Kompress while",
+      "#5187 fix(ccr): stop re-injecting proactiv",
+      "#5186 fix(init): warn that routing disable",
+      "#5185 fix(proxy): compress against the mod",
+      "#5184 fix(proxy): pass the user query to O",
+      "#5183 fix(proxy): feed list-shaped Respons"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 headroomlabs-ai/headroom：81,466 Stars、6,426 Forks（主要語言 Python） | 官方定位：Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same a | 最新正式版本 v0.45.0（發布於 2026-11-22） | Headroom (headroom-ai on PyPI and npm) compresses everything your AI agent"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Introduction | Headroom",
+    "url": "https://docs.headroomlabs.ai/docs",
+    "domain": "docs.headroomlabs.ai",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:36Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Introduction | Headroom",
+      "Headroom (headroom-ai) compresses tool outputs, logs, JSON, RAG results and chat history before each LLM call, to reduce input tokens and token cost and fit a c",
+      "What gets compressed Copy Anchor Link",
+      "Savings depend heavily on how repetitive the content is -- see Benchmarks and the reproducible scenario table below for measured numbers on real workloads."
+    ],
+    "metrics": [
+      "90%",
+      "-90%"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "What gets compressed Copy Anchor Link Savings depend heavily on how repetitive the content is -- see Benchmarks and the reproducible scenario table below for measured numbers on real workloads. Where Headroom fits Copy Anchor Link Real-world results Copy Anchor Link See Benchmarks for the wider suite. Compresses aggressively, stores originals, gives the LLM a tool to retrieve full details. Nothing is thrown away. Auto-detects JSON, code, logs, te"
+  },
+  {
+    "source_id": "S3",
+    "title": "Introduction | Headroom",
+    "url": "https://docs.headroomlabs.ai",
+    "domain": "docs.headroomlabs.ai",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:36Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S3_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Introduction | Headroom",
+      "Headroom (headroom-ai) compresses tool outputs, logs, JSON, RAG results and chat history before each LLM call, to reduce input tokens and token cost and fit a c",
+      "What gets compressed Copy Anchor Link",
+      "Savings depend heavily on how repetitive the content is -- see Benchmarks and the reproducible scenario table below for measured numbers on real workloads."
+    ],
+    "metrics": [
+      "90%",
+      "-90%"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "What gets compressed Copy Anchor Link Savings depend heavily on how repetitive the content is -- see Benchmarks and the reproducible scenario table below for measured numbers on real workloads. Where Headroom fits Copy Anchor Link Real-world results Copy Anchor Link See Benchmarks for the wider suite. Compresses aggressively, stores originals, gives the LLM a tool to retrieve full details. Nothing is thrown away. Auto-detects JSON, code, logs, te"
+  },
+  {
+    "source_id": "S4",
+    "title": "Manage costs effectively - Claude Code Docs",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/costs",
+    "domain": "docs.anthropic.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:36Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S4_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Manage costs effectively - Claude Code Docs",
+      "Track token usage, set team spend limits, and reduce Claude Code costs with context management, model selection, extended thinking settings, and preprocessing h",
+      "Fetch the complete documentation index at: /docs/llms.txt",
+      "Use this file to discover all available pages before exploring further."
+    ],
+    "metrics": [
+      "100%"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Track token usage, set team spend limits, and reduce Claude Code costs with context management, model selection, extended thinking settings, and preprocessing hooks. How to read the share : it tells you how much of your usage the row applies to, not how much the change saves. One request can count toward several rows, "
+  },
+  {
+    "source_id": "S5",
+    "title": "Effective context engineering for AI agents \\ Anthropic",
+    "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "domain": "anthropic.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:37Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S5_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Effective context engineering for AI agents \\ Anthropic",
+      "In this post, we explore strategies for effectively curating and managing their context.",
+      "01 Context engineering vs. prompt engineering",
+      "Engineering Nov 4, 2025 Code execution with MCP: Building more efficient agents"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "01 Context engineering vs. prompt engineering Engineering Nov 4, 2025 Code execution with MCP: Building more efficient agents In this post, we’ll explore the emerging art of context engineering and offer a refined mental model for building steerable, effective agents. Context engineering vs. prompt engineering Why context engineering is important to building capable agents These realities mean that thoughtful context engineering is essential for "
+  },
+  {
+    "source_id": "S6",
+    "title": "igorhvr/token-saver-wrappers (5 ★)",
+    "url": "https://github.com/igorhvr/token-saver-wrappers",
+    "domain": "github.com",
+    "published_date": "2026-07-07",
+    "retrieved_at": "2026-12-04T05:28:37Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 igorhvr/token-saver-wrappers（5 Stars / 1 Forks）",
+      "Wrappers around harness that make them work using https://github.com/headroomlabs-ai/headroom",
+      "Token-saving wrappers for AI coding harnesses. pi-token-saver,",
+      "hermes-token-saver, claude-token-saver, codex-token-saver, and"
+    ],
+    "metrics": [
+      "5 ★",
+      "1 Forks",
+      "Shell"
+    ],
+    "code_or_commands": [
+      "./build-and-install",
+      "pod \"token-saver\"",
+      "├── headroom   127.0.0.1:8787  (built from vendor/headroom-src.tar.gz)",
+      "└── mitm       127.0.0.1:8790  (mitmproxy sidecar)",
+      "pi-token-saver       [any pi args...]",
+      "hermes-token-saver   [any hermes args...]",
+      "claude-token-saver   [any claude args...]",
+      "codex-token-saver    [any codex args...]"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 igorhvr/token-saver-wrappers（5 Stars / 1 Forks） | Wrappers around harness that make them work using https://github.com/headroomlabs-ai/headroom | Token-saving wrappers for AI coding harnesses. pi-token-saver, | hermes-token-saver, claude-token-saver, codex-token-saver, and"
+  }
+]

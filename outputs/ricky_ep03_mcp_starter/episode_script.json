@@ -1,0 +1,6166 @@
+{
+  "episode_id": "ricky_ep03_mcp_starter",
+  "title": "MCP 新手教學，非技術人員也能上手的 AI 串接實戰",
+  "thumbnail_line1": "一次搞懂MCP",
+  "thumbnail_line2": "打通日常工具",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "youtube_description_summary": "為什麼別人的 AI 可以直接讀筆記、查專案進度跟整理本地檔案，你的卻只能困在單一資料夾裡手動複製貼上？關鍵就在 MCP 這個標準協定。這支影片我會用最白話的方式，帶非技術人從零搞懂底層原理、完成安全權限設定，實際跑通跨工具整理客戶訪談週報的流程，最後客觀比較它跟 Claude Code、Codex 及 ChatGPT 的分工搭配。",
+  "hashtags": [
+    "#MCP",
+    "#AIAgent",
+    "#ClaudeCode",
+    "#Codex",
+    "#VibeCoding",
+    "#AI教學"
+  ],
+  "chapters": [
+    "01 為什麼學 MCP",
+    "02 底層運作原理",
+    "03 從零設定與實測",
+    "04 四個基本功",
+    "05 第5章 進階自動化排程",
+    "06 第6章 工具比較與費用",
+    "07 第7章 三個誤區與防線",
+    "08 第8章 五步行動清單"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "question",
+      "clauses": [
+        "我們團隊有個完全不寫程式的",
+        "營運夥伴前幾天問我",
+        "為什麼 GitHub 上有個叫",
+        "MCP 的專案衝到 92,489 顆星",
+        "他平常只用網頁版 ChatGPT",
+        "每次整理週報都要複製貼上到懷疑人生",
+        "這問題真的問到重點"
+      ],
+      "spoken_clauses": [
+        "我們團隊有個完全不寫程式的",
+        "營運夥伴前幾天問我",
+        "為什麼GitHub上有個叫",
+        "MCP的專案衝到九萬兩千四百八十九顆星",
+        "他平常只用網頁版ChatGPT",
+        "每次整理週報都要複製貼上到懷疑人生",
+        "這問題真的問到重點"
+      ],
+      "spoken_paragraph": "我們團隊有個完全不寫程式的營運夥伴前幾天問我，為什麼GitHub上有個叫MCP的專案衝到九萬兩千四百八十九顆星？他平常只用網頁版ChatGPT，每次整理週報都要複製貼上到懷疑人生，這問題真的問到重點！",
+      "visual_title": "MCP 為何衝上 92,489",
+      "visual_subtitle": "不寫程式的營運夥伴也受夠每天複製貼上",
+      "badge_text": "GitHub 92,489 ★",
+      "nodes": [
+        {
+          "label": "網頁 ChatGPT",
+          "sub": "停留在對話框無法主動讀寫外部檔",
+          "tag": "現況",
+          "metric": "92,489 ★",
+          "icon": "chatgpt",
+          "trend": "down"
+        },
+        {
+          "label": "每週營運週報",
+          "sub": "跨軟體整理資料耗時又容易遺漏",
+          "tag": "痛點",
+          "metric": "12,018 Forks",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "MCP 專案爆紅",
+          "sub": "官方參考伺服器庫突破九萬顆星",
+          "tag": "趨勢",
+          "metric": "92,489 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "不寫程式夥伴",
+          "sub": "非技術人員也迫切需要自動協作",
+          "tag": "需求",
+          "metric": "63 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直擊真實痛點",
+      "callout_body": "只用網頁版寫週報，每天都在當無止盡的搬運工",
+      "code_lines": [
+        "repo: modelcontextprotocol/servers",
+        "Stars: 92,489 | Forks: 12,018"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "老實講，MCP 剛推出時我覺得還好",
+        "畢竟工程師本來就會寫腳本串 API",
+        "但這幾天我拿官方剛更新的 v2.6.0 實測完",
+        "加上社群已經累積 12,018 個 Fork",
+        "我才發現整個風向真的變了"
+      ],
+      "spoken_clauses": [
+        "老實講，MCP剛推出時我覺得還好",
+        "畢竟工程師本來就會寫腳本串API",
+        "但這幾天我拿官方剛更新的兩點六點零版實測完",
+        "加上社群已經累積一萬兩千零十八個Fork",
+        "我才發現整個風向真的變了"
+      ],
+      "spoken_paragraph": "老實講，MCP剛推出時我覺得還好，畢竟工程師本來就會寫腳本串API。但這幾天我拿官方剛更新的兩點六點零版實測完，加上社群已經累積一萬兩千零十八個Fork，我才發現整個風向真的變了！",
+      "visual_title": "實測 v2.6.0 風向徹底變了",
+      "visual_subtitle": "官方更新加上破萬開源分支讓生態快速成熟",
+      "badge_text": "官方最新版 v2.6.0",
+      "nodes": [
+        {
+          "label": "過去手寫腳本",
+          "sub": "早期靠工程師各自撰寫 API 串接",
+          "tag": "早期",
+          "metric": "12,018 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "官方 v2.6.0",
+          "sub": "最新版參考伺服器穩定度大幅提升",
+          "tag": "更新",
+          "metric": "v2.6.0",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "社群破萬 Fork",
+          "sub": "龐大開源社群持續擴充現成工具",
+          "tag": "生態",
+          "metric": "12,018 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從觀望到真香",
+      "callout_body": "不再只是工程師腳本替代品，開源標準已全面成形",
+      "code_lines": [
+        "Release: v2.6.0 (2026-11-27)",
+        "Forks: 12,018 | Primary: TypeScript"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "你有沒有遇過這種崩潰瞬間",
+        "打開網頁版 ChatGPT 想整理每週工作資料",
+        "結果本地檔案要自己上傳",
+        "Notion 需求表要手動貼過去",
+        "寫完還得自己貼回來",
+        "你明明付錢買了超強 AI",
+        "卻還是在當人肉搬運工"
+      ],
+      "spoken_clauses": [
+        "你有沒有遇過這種崩潰瞬間",
+        "打開網頁版ChatGPT想整理每週工作資料",
+        "結果本地檔案要自己上傳",
+        "Notion需求表要手動貼過去",
+        "寫完還得自己貼回來",
+        "你明明付錢買了超強AI",
+        "卻還是在當人肉搬運工"
+      ],
+      "spoken_paragraph": "你有沒有遇過這種崩潰瞬間？打開網頁版ChatGPT想整理每週工作資料，結果本地檔案要自己上傳、Notion需求表要手動貼過去，寫完還得自己貼回來。你明明付錢買了超強AI，卻還是在當人肉搬運工！",
+      "visual_title": "別再當 AI 的人肉搬運工",
+      "visual_subtitle": "付費買了最強模型卻還是自己來回複製貼上",
+      "badge_text": "上班族崩潰現場",
+      "nodes": [
+        {
+          "label": "手動上傳檔案",
+          "sub": "本地訪談檔每次都要重新拖曳上傳",
+          "tag": "痛點 1",
+          "metric": "506 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "複製 Notion",
+          "sub": "手動拷貝需求表欄位貼給網頁模型",
+          "tag": "痛點 2",
+          "metric": "63 Forks",
+          "icon": "notion",
+          "trend": "down"
+        },
+        {
+          "label": "網頁版對話框",
+          "sub": "只能讀取當下貼進來的零碎文字",
+          "tag": "瓶頸",
+          "metric": "1,251 ★",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "手動回填週報",
+          "sub": "產出結果還要自己貼回團隊頁面",
+          "tag": "痛點 3",
+          "metric": "710 Forks",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "斷裂式工作流",
+      "callout_body": "資料散落各個軟體，人類被迫卡在中間來回搬運",
+      "code_lines": [
+        "Local Files -> Manual Upload -> ChatGPT",
+        "Notion Table -> Copy & Paste -> Copy Back"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "說真的以前我們把 Claude Code",
+        "或 Codex 當成單純的聊天視窗來用",
+        "就像買了一臺特斯拉卻只拿來聽廣播一樣可惜",
+        "而 MCP 出現後，非技術人員終於也能讓 AI",
+        "直接跨系統幫你動手工作了"
+      ],
+      "spoken_clauses": [
+        "說真的以前我們把Claude Code",
+        "或Codex當成單純的聊天視窗來用",
+        "就像買了一臺特斯拉卻只拿來聽廣播一樣可惜",
+        "而MCP出現後，非技術人員終於也能讓AI",
+        "直接跨系統幫你動手工作了"
+      ],
+      "spoken_paragraph": "說真的，以前我們把Claude Code或Codex當成單純的聊天視窗來用，就像買了一臺特斯拉卻只拿來聽廣播一樣可惜。而MCP出現後，非技術人員終於也能讓AI直接跨系統幫你動手工作了！",
+      "visual_title": "別把特斯拉只拿來聽廣播",
+      "visual_subtitle": "別把 Agent 當純聊天框，讓 AI 跨系統動手",
+      "badge_text": "從對話升級行動",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "不只是聊天更能直接操作本地專案",
+          "tag": "Agent",
+          "metric": "63 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 工具",
+          "sub": "具備自動化執行能力的開發好幫手",
+          "tag": "Agent",
+          "metric": "1,251 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 跨系統",
+          "sub": "打通軟體邊界讓一般人也能自動做",
+          "tag": "突破",
+          "metric": "710 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非技術也能用",
+      "callout_body": "接上 MCP 後，不寫程式也能讓 AI 跨軟體執行任務",
+      "code_lines": [
+        "Claude Code + MCP -> Autonomous Actions",
+        "Codex + MCP -> Cross-System Workflow"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "你可能會問，這跟我日常上班有什麼關係",
+        "我拿我們團隊真實案例來講好了",
+        "每週五我們都要整理產品營運週報",
+        "得把本地 5 份客戶訪談逐字稿",
+        "Notion 需求表跟",
+        "GitHub 修復紀錄全部交叉比對"
+      ],
+      "spoken_clauses": [
+        "你可能會問，這跟我日常上班有什麼關係",
+        "我拿我們團隊真實案例來講好了",
+        "每週五我們都要整理產品營運週報",
+        "得把本地五份客戶訪談逐字稿",
+        "Notion需求表跟",
+        "GitHub修復紀錄全部交叉比對"
+      ],
+      "spoken_paragraph": "你可能會問，這跟我日常上班有什麼關係？我拿我們團隊真實案例來講好了。每週五我們都要整理產品營運週報，得把本地五份客戶訪談逐字稿、Notion需求表跟GitHub修復紀錄全部交叉比對！",
+      "visual_title": "週五產品營運週報真實案例",
+      "visual_subtitle": "三大異質來源每週必須精準交叉比對",
+      "badge_text": "貫穿全片實戰案例",
+      "nodes": [
+        {
+          "label": "5 份訪談稿",
+          "sub": "存放在本地資料夾的客戶真實回饋",
+          "tag": "來源 1",
+          "metric": "5 份檔案",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "Notion 需求表",
+          "sub": "記錄所有產品功能排程與優先順序",
+          "tag": "來源 2",
+          "metric": "710 Forks",
+          "icon": "notion",
+          "trend": "neutral"
+        },
+        {
+          "label": "GitHub 修復",
+          "sub": "核對工程團隊本週已完成的除錯單",
+          "tag": "來源 3",
+          "metric": "285 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三源資料核對",
+      "callout_body": "把客戶訪談、需求表與修復紀錄全部對齊才是考驗",
+      "code_lines": [
+        "Input A: ./interviews/ (5 transcripts)",
+        "Input B & C: Notion Roadmap + GitHub Fixes"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "以前這件事做下來至少耗掉 3 個小時",
+        "還要一直私訊追著工程師問修復進度",
+        "但接上 MCP 之後",
+        "AI 自己去讀本地資料夾跟開發紀錄",
+        "比對完用戶痛點直接把週報寫進團隊頁面",
+        "結果一跑通，效率真的差太多"
+      ],
+      "spoken_clauses": [
+        "以前這件事做下來至少耗掉三個小時",
+        "還要一直私訊追著工程師問修復進度",
+        "但接上MCP之後",
+        "AI自己去讀本地資料夾跟開發紀錄",
+        "比對完用戶痛點直接把週報寫進團隊頁面",
+        "結果一跑通，效率真的差太多"
+      ],
+      "spoken_paragraph": "以前這件事做下來至少耗掉三個小時，還要一直私訊追著工程師問修復進度。但接上MCP之後，AI自己去讀本地資料夾跟開發紀錄，比對完用戶痛點直接把週報寫進團隊頁面。結果一跑通，效率真的差太多！",
+      "visual_title": "從耗時 3 小時到一鍵完稿",
+      "visual_subtitle": "不用再私訊追問工程師，AI 自己讀寫彙整",
+      "badge_text": "實測效率大躍進",
+      "nodes": [
+        {
+          "label": "人工耗 3 小時",
+          "sub": "每週五固定花大量時間逐筆比對",
+          "tag": "Before",
+          "metric": "3 小時",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "私訊追工程師",
+          "sub": "反覆確認修復狀態打斷彼此工作",
+          "tag": "Before",
+          "metric": "285 ★",
+          "icon": "slack",
+          "trend": "down"
+        },
+        {
+          "label": "MCP 自動讀取",
+          "sub": "自己掃描本地資料夾與開發紀錄",
+          "tag": "After",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "自動寫入頁面",
+          "sub": "整理完用戶痛點直接更新團隊週報",
+          "tag": "After",
+          "metric": "37 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一跑通差太多",
+      "callout_body": "AI 自動比對痛點並寫入頁面，徹底省下溝通內耗",
+      "code_lines": [
+        "Before: 3 hrs manual checking + engineer DMs",
+        "After: MCP auto-read -> auto-write team page"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "當然，我不希望你看完這支教學只學會複製指令",
+        "卻不知道背後邏輯",
+        "接下來 8",
+        "個章節我會用這個貫穿全片的真實週報案例",
+        "帶你從底層原理、從零設定",
+        "一路講到 $20 省錢分工、避坑防線跟自動排程"
+      ],
+      "spoken_clauses": [
+        "當然，我不希望你看完這支教學只學會複製指令",
+        "卻不知道背後邏輯",
+        "接下來八",
+        "個章節我會用這個貫穿全片的真實週報案例",
+        "帶你從底層原理、從零設定",
+        "一路講到二十美金省錢分工、避坑防線跟自動排程"
+      ],
+      "spoken_paragraph": "當然，我不希望你看完這支教學只學會複製指令，卻不知道背後邏輯。接下來八個章節我會用這個貫穿全片的真實週報案例，帶你從底層原理、從零設定，一路講到二十美金省錢分工、避坑防線跟自動排程。",
+      "visual_title": "8 章實戰地圖一案貫穿到底",
+      "visual_subtitle": "不只帶你複製指令，更讓你吃透背後運作邏輯",
+      "badge_text": "全片 8 章路線",
+      "nodes": [
+        {
+          "label": "底層運作原理",
+          "sub": "用生活化比喻看懂協定與閉環結構",
+          "tag": "原理篇",
+          "metric": "285 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "從零設定實測",
+          "sub": "兩行官方指令快速把工具接上線",
+          "tag": "實作篇",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "$20 省錢分工",
+          "sub": "依照工具生態位拆工最省 Token",
+          "tag": "成本篇",
+          "metric": "$20 方案",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "避坑與排程",
+          "sub": "守住安全權限防線再接自動排程",
+          "tag": "進階篇",
+          "metric": "92,005 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂邏輯才靈活",
+      "callout_body": "從原理設定到 $20 省錢分工與防線，一次全學會",
+      "code_lines": [
+        "Core Case: Weekly Product Ops Report",
+        "Topics: Theory -> Setup -> $20 Split -> Cron"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼學 MCP",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "就算你完全沒寫過一行程式",
+        "只要跟著這 8 章的節奏一步步實作",
+        "最後一定能帶走一套幫你每週省下",
+        "好幾個小時的實戰工作流",
+        "準備好把只會聊天的 AI",
+        "升級成真的能動手做事的隊友了嗎",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "就算你完全沒寫過一行程式",
+        "只要跟著這八章的節奏一步步實作",
+        "最後一定能帶走一套幫你每週省下",
+        "好幾個小時的實戰工作流",
+        "準備好把只會聊天的AI",
+        "升級成真的能動手做事的隊友了嗎",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "就算你完全沒寫過一行程式，只要跟著這八章的節奏一步步實作，最後一定能帶走一套幫你每週省下好幾個小時的實戰工作流。準備好把只會聊天的AI升級成真的能動手做事的隊友了嗎？那我們直接開始！",
+      "visual_title": "零程式基礎升級行動派隊友",
+      "visual_subtitle": "跟著 8 章節奏帶走每週省數小時的實戰流程",
+      "badge_text": "零程式門檻實戰",
+      "nodes": [
+        {
+          "label": "底層運作原理",
+          "sub": "好，到底什麼是 MCP？全名叫",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "從零設定與實測",
+          "sub": "理解原理後，我們直接進入本週產品",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "四個基本功",
+          "sub": "要把剛整理好的週報寫回團隊",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "第5章 進階自動化",
+          "sub": "前兩章我們已經用手動指令，把本地",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "那我們直接開始",
+      "callout_body": "準備好把只會聊天的 AI 升級成會動手做事的隊友",
+      "code_lines": [
+        "Target: Zero coding experience required",
+        "Outcome: Save hours every week automatically"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "好，到底什麼是 MCP",
+        "全名叫 Model Context Protocol",
+        "但我們完全不用硬背英文縮寫",
+        "你可以把它簡單理解成",
+        "如果 AI 模型是聰明的大腦",
+        "MCP 就是幫大腦裝上雙手雙腳的標準接頭"
+      ],
+      "spoken_clauses": [
+        "好，到底什麼是MCP",
+        "全名叫Model Context Protocol",
+        "但我們完全不用硬背英文縮寫",
+        "你可以把它簡單理解成",
+        "如果AI模型是聰明的大腦",
+        "MCP就是幫大腦裝上雙手雙腳的標準接頭"
+      ],
+      "spoken_paragraph": "好，到底什麼是MCP？全名叫Model Context Protocol。但我們完全不用硬背英文縮寫。你可以把它簡單理解成：如果AI模型是聰明的大腦，MCP就是幫大腦裝上雙手雙腳的標準接頭！",
+      "visual_title": "MCP 就是大腦的標準接頭",
+      "visual_subtitle": "免背英文縮寫，幫聰明大腦裝上雙手雙腳",
+      "badge_text": "Model Context Prot",
+      "nodes": [
+        {
+          "label": "AI 推理大腦",
+          "sub": "擅長理解語意、邏輯分析與寫作",
+          "tag": "思考端",
+          "metric": "37 HN pts",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 標準接頭",
+          "sub": "統一規格負責安全對接各種工具",
+          "tag": "連接層",
+          "metric": "92,005 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "外部雙手雙腳",
+          "sub": "幫你讀取檔案、查進度與改寫內容",
+          "tag": "執行端",
+          "metric": "14,440 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "幫大腦裝雙手",
+      "callout_body": "AI 模型負責思考判斷，MCP 負責連接真實工具做事",
+      "code_lines": [
+        "AI Model (Brain) + MCP (Hands & Feet)",
+        "Docs Index: modelcontextprotocol.io/llms.txt"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "講得更生活化一點",
+        "如果 AI 模型是聰明的大腦",
+        "MCP 就像統一規格的 USB-C 轉接頭",
+        "插上去就能讓大腦長出雙手讀寫外部工具",
+        "以前每接一個軟體就要工程師重寫串接",
+        "現在統一一條線就全搞定"
+      ],
+      "spoken_clauses": [
+        "講得更生活化一點",
+        "如果AI模型是聰明的大腦",
+        "MCP就像統一規格的USB-C轉接頭",
+        "插上去就能讓大腦長出雙手讀寫外部工具",
+        "以前每接一個軟體就要工程師重寫串接",
+        "現在統一一條線就全搞定"
+      ],
+      "spoken_paragraph": "講得更生活化一點，如果AI模型是聰明的大腦，MCP就像統一規格的USB-C轉接頭，插上去就能讓大腦長出雙手讀寫外部工具。以前每接一個軟體就要工程師重寫串接，現在統一一條線就全搞定！",
+      "visual_title": "AI 世界的統一 USB-C 介面",
+      "visual_subtitle": "插上一條標準線就能無痛讀寫各種外部工具",
+      "badge_text": "USB-C 核心比喻",
+      "nodes": [
+        {
+          "label": "過去客製串接",
+          "sub": "每連一個新工具就得重新開發接口",
+          "tag": "舊做法",
+          "metric": "92,005 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "USB-C 轉接頭",
+          "sub": "所有軟體與模型都遵循同一套規格",
+          "tag": "MCP",
+          "metric": "14,440 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "讀寫外部工具",
+          "sub": "插上後立刻具備查詢與修改能力",
+          "tag": "效果",
+          "metric": "92,489 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一條線全搞定",
+      "callout_body": "告別每接一個軟體就重寫串接的時代，統一規格最省力",
+      "code_lines": [
+        "Analogy: MCP = Universal USB-C Adapter",
+        "1 Protocol -> Read & Write Any External Tool"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "但問題來了，過去為什麼不這麼做",
+        "因為在沒有 MCP 之前",
+        "你要讓 Claude 讀 Notion",
+        "工程師得寫一套客製 API",
+        "換成要連 GitHub 或 Slack",
+        "又得全部重寫一次，維護成本超高"
+      ],
+      "spoken_clauses": [
+        "但問題來了，過去為什麼不這麼做",
+        "因為在沒有MCP之前",
+        "你要讓Claude讀Notion",
+        "工程師得寫一套客製API",
+        "換成要連GitHub或Slack",
+        "又得全部重寫一次，維護成本超高"
+      ],
+      "spoken_paragraph": "但問題來了，過去為什麼不這麼做？因為在沒有MCP之前，你要讓Claude讀Notion，工程師得寫一套客製API。換成要連GitHub或Slack，又得全部重寫一次，維護成本超高！",
+      "visual_title": "沒有 MCP 前的高昂維護成本",
+      "visual_subtitle": "每串一個外部軟體都得重寫一套客製化 API",
+      "badge_text": "過去為何難普及",
+      "nodes": [
+        {
+          "label": "Claude 模型",
+          "sub": "沒有標準協定時只能靠客製外掛",
+          "tag": "模型端",
+          "metric": "14,440 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Notion 串接",
+          "sub": "得請工程師單獨寫一套文件讀寫碼",
+          "tag": "客製 1",
+          "metric": "92,489 ★",
+          "icon": "notion",
+          "trend": "down"
+        },
+        {
+          "label": "GitHub 串接",
+          "sub": "想查修復紀錄又得從頭重寫腳本",
+          "tag": "客製 2",
+          "metric": "12,018 Forks",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "Slack 串接",
+          "sub": "每多接一個通訊軟體維護量就倍增",
+          "tag": "客製 3",
+          "metric": "506 ★",
+          "icon": "slack",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "客製 API 難維護",
+      "callout_body": "換個軟體就要從頭重寫一次，工程維護成本極高",
+      "code_lines": [
+        "Claude -> Custom API 1 -> Notion",
+        "Claude -> Custom API 2 & 3 -> GitHub / Slack"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "你想想看喔，現在只要 Notion、GitHub",
+        "或本地資料夾各自做好一個符合",
+        "MCP 規格的小插座",
+        "不管是 Claude Code",
+        "還是 Codex 都能直接插上去用",
+        "這就是標準化帶來的真正威力"
+      ],
+      "spoken_clauses": [
+        "你想想看喔，現在只要Notion、GitHub",
+        "或本地資料夾各自做好一個符合",
+        "MCP規格的小插座",
+        "不管是Claude Code",
+        "還是Codex都能直接插上去用",
+        "這就是標準化帶來的真正威力"
+      ],
+      "spoken_paragraph": "你想想看喔，現在只要Notion、GitHub或本地資料夾各自做好一個符合MCP規格的小插座，不管是Claude Code還是Codex都能直接插上去用，這就是標準化帶來的真正威力！",
+      "visual_title": "標準化插座跨客戶端隨插即用",
+      "visual_subtitle": "工具端做好標準插座，各大 AI 工具都能共用",
+      "badge_text": "標準化真正威力",
+      "nodes": [
+        {
+          "label": "Notion 插座",
+          "sub": "遵循標準規格提供頁面與表格能力",
+          "tag": "工具端",
+          "metric": "92,489 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 插座",
+          "sub": "統一開放儲存庫與修復紀錄查詢",
+          "tag": "工具端",
+          "metric": "12,018 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "直接掛載標準插座展開自動化任務",
+          "tag": "客戶端",
+          "metric": "506 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 客戶端",
+          "sub": "沿用同一批工具設定無痛跨工具用",
+          "tag": "客戶端",
+          "metric": "63 Forks",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次建置全面通用",
+      "callout_body": "不管是 Claude Code 或 Codex，插上插座馬上就能用",
+      "code_lines": [
+        "Tools: Notion / GitHub / Local -> MCP Socket",
+        "Clients: Claude Code & Codex -> Plug & Play"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那插上去之後，AI 到底是怎麼動起來的",
+        "其實背後只有 3 個重複動作",
+        "拆開來看就超清楚",
+        "第 1 步叫讀取",
+        "也就是 AI 先盤點你接了哪些 Tools",
+        "再主動把資料夾或網頁裡的最新資訊拉進來看"
+      ],
+      "spoken_clauses": [
+        "那插上去之後，AI到底是怎麼動起來的",
+        "其實背後只有三個重複動作",
+        "拆開來看就超清楚",
+        "第一步叫讀取",
+        "也就是AI先盤點你接了哪些Tools",
+        "再主動把資料夾或網頁裡的最新資訊拉進來看"
+      ],
+      "spoken_paragraph": "那插上去之後，AI到底是怎麼動起來的？其實背後只有三個重複動作，拆開來看就超清楚。第一步叫讀取，也就是AI先盤點你接了哪些Tools，再主動把資料夾或網頁裡的最新資訊拉進來看！",
+      "visual_title": "運作三步驟：第 1 步主動讀取",
+      "visual_subtitle": "AI 先盤點有哪些 Tools，再主動拉取最新資料",
+      "badge_text": "運作循環 1 / 3",
+      "nodes": [
+        {
+          "label": "盤點可用工具",
+          "sub": "啟動時先確認目前接上哪些 Tools",
+          "tag": "動作 1",
+          "metric": "12,018 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "讀取本地檔案",
+          "sub": "主動打開資料夾把最新逐字稿拉來",
+          "tag": "動作 2",
+          "metric": "506 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "拉取網頁資訊",
+          "sub": "同步取得雲端頁面與專案即時狀態",
+          "tag": "動作 3",
+          "metric": "63 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先盤點再拉資料",
+      "callout_body": "不用人類手動餵資料，AI 會自己挑選工具讀取情報",
+      "code_lines": [
+        "Step 1a: Discover connected MCP Tools",
+        "Step 1b: Pull latest local files & web updates"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "第 2 步叫動手改內容",
+        "這才是幫大腦裝雙手最關鍵的地方",
+        "以前聊天機器人只能給你文字建議",
+        "現在它能透過 MCP 送出寫入指令",
+        "直接幫你建立新頁面",
+        "修改欄位內容或更新團隊專案進度，對吧"
+      ],
+      "spoken_clauses": [
+        "第兩步叫動手改內容",
+        "這才是幫大腦裝雙手最關鍵的地方",
+        "以前聊天機器人只能給你文字建議",
+        "現在它能透過MCP送出寫入指令",
+        "直接幫你建立新頁面",
+        "修改欄位內容或更新團隊專案進度，對吧"
+      ],
+      "spoken_paragraph": "第兩步叫動手改內容，這才是幫大腦裝雙手最關鍵的地方。以前聊天機器人只能給你文字建議，現在它能透過MCP送出寫入指令，直接幫你建立新頁面、修改欄位內容或更新團隊專案進度，對吧？",
+      "visual_title": "運作三步驟：第 2 步動手修改",
+      "visual_subtitle": "不只是給文字建議，而是透過指令直接寫入內容",
+      "badge_text": "運作循環 2 / 3",
+      "nodes": [
+        {
+          "label": "建立全新頁面",
+          "sub": "直接幫團隊開好結構完整的週報頁",
+          "tag": "寫入 1",
+          "metric": "506 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "修改表格欄位",
+          "sub": "依照最新訪談結果精準調整欄位值",
+          "tag": "寫入 2",
+          "metric": "63 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "更新專案進度",
+          "sub": "把工程修復狀況直接同步給全團隊",
+          "tag": "寫入 3",
+          "metric": "1,251 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真正動手幫你做",
+      "callout_body": "能送出寫入指令改動外部軟體，才是裝上雙手的關鍵",
+      "code_lines": [
+        "Step 2: Send write command via MCP",
+        "Actions: Create page / Edit fields / Update status"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "第 3 步才是最核心的突破",
+        "叫做看結果自我修正",
+        "AI 送出動作後",
+        "MCP 會把回傳結果或錯誤訊息交給模型",
+        "只要發現欄位漏填或格式寫錯",
+        "AI 會自己看懂報錯並修正重試一次",
+        "完全不用你全程盯場"
+      ],
+      "spoken_clauses": [
+        "第三步才是最核心的突破",
+        "叫做看結果自我修正",
+        "AI送出動作後",
+        "MCP會把回傳結果或錯誤訊息交給模型",
+        "只要發現欄位漏填或格式寫錯",
+        "AI會自己看懂報錯並修正重試一次",
+        "完全不用你全程盯場"
+      ],
+      "spoken_paragraph": "第三步才是最核心的突破，叫做看結果自我修正！AI送出動作後，MCP會把回傳結果或錯誤訊息交給模型。只要發現欄位漏填或格式寫錯，AI會自己看懂報錯並修正重試一次，完全不用你全程盯場！",
+      "visual_title": "運作三步驟：第 3 步自我修正",
+      "visual_subtitle": "MCP 回傳報錯訊息，讓 AI 看懂問題並自行重試",
+      "badge_text": "運作循環 3 / 3",
+      "nodes": [
+        {
+          "label": "回傳執行結果",
+          "sub": "工具端即時把成功或報錯傳回模型",
+          "tag": "回報",
+          "metric": "63 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "看懂報錯訊息",
+          "sub": "模型自行判斷欄位缺漏或格式錯誤",
+          "tag": "診斷",
+          "metric": "1,251 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "自動修正重試",
+          "sub": "調整好參數再重新送出直到成功",
+          "tag": "修正",
+          "metric": "710 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "免人全程盯場",
+          "sub": "大幅降低中途失敗的人工介入頻率",
+          "tag": "價值",
+          "metric": "285 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不用全程盯場",
+      "callout_body": "漏填欄位或格式寫錯時，AI 會看懂報錯並修正重跑",
+      "code_lines": [
+        "Step 3: Receive MCP result or error message",
+        "Auto-Heal: Parse error -> Fix payload -> Retry"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "說白了，MCP 把原本死板的單向問答",
+        "變成了讀取、執行、修正的閉環",
+        "在架構上，你操作的 AI 介面叫 Client",
+        "外面接的每個工具叫 Server",
+        "兩邊透過標準傳輸線隨時對話，就這麼簡單"
+      ],
+      "spoken_clauses": [
+        "說白了，MCP把原本死板的單向問答",
+        "變成了讀取、執行、修正的閉環",
+        "在架構上，你操作的AI介面叫Client",
+        "外面接的每個工具叫Server",
+        "兩邊透過標準傳輸線隨時對話，就這麼簡單"
+      ],
+      "spoken_paragraph": "說白了，MCP把原本死板的單向問答，變成了讀取、執行、修正的閉環。在架構上，你操作的AI介面叫Client，外面接的每個工具叫Server，兩邊透過標準傳輸線隨時對話，就這麼簡單！",
+      "visual_title": "單向問答進化成雙端閉環",
+      "visual_subtitle": "Client 操作端與 Server 工具端透過標準傳輸線對話",
+      "badge_text": "底層核心架構",
+      "nodes": [
+        {
+          "label": "MCP Client",
+          "sub": "你日常操作的 AI 軟體與 Agent 介面",
+          "tag": "操作端",
+          "metric": "1,251 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "標準傳輸通道",
+          "sub": "透過標準協定讓兩邊隨時雙向對話",
+          "tag": "橋樑",
+          "metric": "710 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "MCP Server",
+          "sub": "外面接上的每個資料夾與軟體模組",
+          "tag": "工具端",
+          "metric": "285 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "架構就這麼簡單",
+      "callout_body": "讀取、執行、修正形成閉環，由兩端即時雙向溝通",
+      "code_lines": [
+        "MCP Client (AI UI) <== Transport ==> MCP Server",
+        "Closed Loop: Read -> Execute -> Self-Correct"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for MCP, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "理解原理後",
+        "我們直接進入本週產品營運週報的實戰上半場",
+        "先別被設定嚇到",
+        "等一下我帶你用 2 行指令把工具接起來",
+        "讓 AI 自己讀本地 5 份訪談逐字稿",
+        "再比對 GitHub 本週的修復進度"
+      ],
+      "spoken_clauses": [
+        "理解原理後",
+        "我們直接進入本週產品營運週報的實戰上半場",
+        "先別被設定嚇到",
+        "等一下我帶你用兩行指令把工具接起來",
+        "讓AI自己讀本地五份訪談逐字稿",
+        "再比對GitHub本週的修復進度"
+      ],
+      "spoken_paragraph": "理解原理後，我們直接進入本週產品營運週報的實戰上半場！先別被設定嚇到，等一下我帶你用兩行指令把工具接起來，讓AI自己讀本地五份訪談逐字稿，再比對GitHub本週的修復進度！",
+      "visual_title": "2 行指令展開週報實戰上半場",
+      "visual_subtitle": "快速接通工具，讓 AI 跨界讀訪談與開發紀錄",
+      "badge_text": "實戰上半場啟動",
+      "nodes": [
+        {
+          "label": "2 行設定指令",
+          "sub": "不用寫複雜程式即可掛載官方模組",
+          "tag": "設定",
+          "metric": "2 行搞定",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "讀 5 份訪談稿",
+          "sub": "讓 AI 直接掃描本地資料夾客戶回饋",
+          "tag": "讀取",
+          "metric": "5 份逐字稿",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "比對 GitHub",
+          "sub": "同步交叉核對本週最新修復進度",
+          "tag": "核對",
+          "metric": "0 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別被設定嚇到",
+      "callout_body": "只要兩行指令，就能讓 AI 比對本地訪談與 GitHub",
+      "code_lines": [
+        "uvx mcp-server-git",
+        "npx -y @modelcontextprotocol/server-memory"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "很多非技術夥伴一聽到要架伺服器就頭大",
+        "但其實你根本不用懂部署",
+        "你可以把 npx 跟 uvx",
+        "想像成免安裝的即開即用啟動器",
+        "官方早就幫你打包好了",
+        "只要貼進設定檔就能在自己的電腦上直接跑起來"
+      ],
+      "spoken_clauses": [
+        "很多非技術夥伴一聽到要架伺服器就頭大",
+        "但其實你根本不用懂部署",
+        "你可以把NPX跟uvx",
+        "想像成免安裝的即開即用啟動器",
+        "官方早就幫你打包好了",
+        "只要貼進設定檔就能在自己的電腦上直接跑起來"
+      ],
+      "spoken_paragraph": "很多非技術夥伴一聽到要架伺服器就頭大，但其實你根本不用懂部署！你可以把NPX跟uvx想像成免安裝的即開即用啟動器，官方早就幫你打包好了，只要貼進設定檔就能在自己的電腦上直接跑起來！",
+      "visual_title": "免懂架站：npx 與 uvx 啟動器",
+      "visual_subtitle": "官方早就打包好了，貼進設定檔就能在本機直跑",
+      "badge_text": "即開即用啟動器",
+      "nodes": [
+        {
+          "label": "npx 啟動器",
+          "sub": "免手動安裝專案直接喚起 JS 工具",
+          "tag": "TypeScript",
+          "metric": "285 ★",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "uvx 啟動器",
+          "sub": "自動處理環境直接跑 Python 模組",
+          "tag": "Python",
+          "metric": "0 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "本機免部署",
+          "sub": "不必租雲端主機貼入設定就開跑",
+          "tag": "門檻",
+          "metric": "37 HN pts",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不用自己架伺服器",
+      "callout_body": "把啟動器當作免安裝捷徑，自己電腦打開就能運作",
+      "code_lines": [
+        "Node.js launcher: npx -y <package>",
+        "Python launcher: uvx <package>"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "具體怎麼寫，以官方 Git 工具為例",
+        "在設定檔填入 uvx mcp-server-git",
+        "要接記憶模組就填 npx -y",
+        "@modelcontextprotocol/server-memory",
+        "不用手動下載原始碼"
+      ],
+      "spoken_clauses": [
+        "具體怎麼寫，以官方Git工具為例",
+        "在設定檔填入uvx mcp server git",
+        "要接記憶模組就填NPX -y",
+        "modelcontextprotocol、server memory",
+        "不用手動下載原始碼"
+      ],
+      "spoken_paragraph": "具體怎麼寫？以官方Git工具為例，在設定檔填入uvx mcp server git。要接記憶模組就填終端機安裝指令。",
+      "visual_title": "官方兩大必備模組直接貼上",
+      "visual_subtitle": "填入 Git 與記憶模組指令，完全免手動抓原始碼",
+      "badge_text": "官方 Reference Serve",
+      "nodes": [
+        {
+          "label": "官方 Git 工具",
+          "sub": "查詢分支、提交紀錄與修復狀態",
+          "tag": "uvx 指令",
+          "metric": "0 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "官方記憶模組",
+          "sub": "跨場次記住專案背景與重要脈絡",
+          "tag": "npx 指令",
+          "metric": "37 HN pts",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "免下載原始碼",
+          "sub": "啟動器自動拉取官方打包好的版本",
+          "tag": "省事",
+          "metric": "92,005 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免抓原始碼直跑",
+      "callout_body": "照抄官方兩行指令，直接掛載 Git 查詢與記憶能力",
+      "code_lines": [
+        "uvx mcp-server-git",
+        "npx -y @modelcontextprotocol/server-memory"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "這裡有個 Windows 用戶最常踩的坑",
+        "我一定要先提醒你",
+        "如果你用 Windows 跑 npx",
+        "記得在前面加上 cmd /c 包起來",
+        "不然系統常會找不到路徑直接報錯",
+        "這點我實測時卡過好幾次"
+      ],
+      "spoken_clauses": [
+        "這裡有個Windows用戶最常踩的坑",
+        "我一定要先提醒你",
+        "如果你用Windows跑NPX",
+        "記得在前面加上cmd、c包起來",
+        "不然系統常會找不到路徑直接報錯",
+        "這點我實測時卡過好幾次"
+      ],
+      "spoken_paragraph": "這裡有個Windows用戶最常踩的坑，我一定要先提醒你！如果你用Windows跑NPX，記得在前面加上cmd、c包起來，不然系統常會找不到路徑直接報錯，這點我實測時卡過好幾次！",
+      "visual_title": "Windows 避坑必加 cmd /c",
+      "visual_subtitle": "直接跑 npx 常找不到路徑報錯，這點實測卡過多次",
+      "badge_text": "Windows 實測避坑",
+      "nodes": [
+        {
+          "label": "直接跑 npx",
+          "sub": "Windows 環境容易找不到執行路徑",
+          "tag": "踩坑",
+          "metric": "37 HN pts",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "加上 cmd /c",
+          "sub": "用系統命令殼層包起來就能正常喚起",
+          "tag": "解方",
+          "metric": "92,005 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "穩定連線啟動",
+          "sub": "徹底排除路徑錯誤讓工具順利上線",
+          "tag": "驗證",
+          "metric": "14,440 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一定要用 cmd /c",
+      "callout_body": "在 Windows 啟動 npx 前加上 cmd /c 就能避開報錯",
+      "code_lines": [
+        "cmd /c npx -y @modelcontextprotocol/server-memory",
+        "Tip: On Windows, always wrap npx with cmd /c"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "不管你習慣用 Claude Code",
+        "Codex 還是 Claude Desktop",
+        "設定邏輯都一樣",
+        "像桌面版就是把設定寫進",
+        "claude_desktop_config.json 存檔重開",
+        "就能看到工具清單"
+      ],
+      "spoken_clauses": [
+        "不管你習慣用Claude Code",
+        "Codex還是Claude Desktop",
+        "設定邏輯都一樣",
+        "像桌面版就是把設定寫進",
+        "claude desktop config.json存檔重開",
+        "就能看到工具清單"
+      ],
+      "spoken_paragraph": "不管你習慣用Claude Code、Codex還是Claude Desktop，設定邏輯都一樣。像桌面版就是把設定寫進claude desktop config.json存檔重開，就能看到工具清單！",
+      "visual_title": "一套設定邏輯通吃三大工具",
+      "visual_subtitle": "寫進 JSON 設定檔存檔重開，工具清單立刻現身",
+      "badge_text": "跨客戶端通用",
+      "nodes": [
+        {
+          "label": "Claude 桌面版",
+          "sub": "寫入 claude_desktop_config.json",
+          "tag": "Desktop",
+          "metric": "92,005 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "沿用相同啟動指令參數無痛掛載",
+          "tag": "CLI",
+          "metric": "14,440 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 設定",
+          "sub": "同樣照標準格式接入同一批伺服器",
+          "tag": "跨模型",
+          "metric": "92,489 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "檢視工具清單",
+          "sub": "重開後確認清單出現即代表設定成功",
+          "tag": "驗收",
+          "metric": "12,018 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "存檔重開就生效",
+      "callout_body": "學會寫一次設定檔，桌面版與終端機工具全都相通",
+      "code_lines": [
+        "%APPDATA%/Claude/claude_desktop_config.json",
+        "Edit config -> Save -> Restart -> Check Tools"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "工具接好後我們立刻跑實測",
+        "我讓 AI 主動讀完本地資料夾裡",
+        "這週收到的 5 份客戶訪談逐字稿",
+        "並把超過 3 位客戶反覆抱怨的",
+        "操作卡頓與匯出失敗整理成痛點清單",
+        "不到 10 秒鐘就幫你跑出初稿"
+      ],
+      "spoken_clauses": [
+        "工具接好後我們立刻跑實測",
+        "我讓AI主動讀完本地資料夾裡",
+        "這週收到的五份客戶訪談逐字稿",
+        "並把超過三位客戶反覆抱怨的",
+        "操作卡頓與匯出失敗整理成痛點清單",
+        "不到十秒鐘就幫你跑出初稿"
+      ],
+      "spoken_paragraph": "工具接好後我們立刻跑實測！我讓AI主動讀完本地資料夾裡這週收到的五份客戶訪談逐字稿，並把超過三位客戶反覆抱怨的操作卡頓與匯出失敗整理成痛點清單，不到十秒鐘就幫你跑出初稿！",
+      "visual_title": "實測不到 10 秒跑出痛點初稿",
+      "visual_subtitle": "AI 自動掃完 5 份訪談並歸納高頻抱怨專案",
+      "badge_text": "實測耗時 < 10 秒",
+      "nodes": [
+        {
+          "label": "讀 5 份逐字稿",
+          "sub": "AI 主動開啟資料夾一次掃完本週訪談",
+          "tag": "讀取",
+          "metric": "5 份檔案",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "抓高頻抱怨",
+          "sub": "自動篩選超過三位客戶反映的痛點",
+          "tag": "分析",
+          "metric": ">= 3 位客戶",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "卡頓匯出失敗",
+          "sub": "精準抓出兩大最影響體驗的產品問題",
+          "tag": "發現",
+          "metric": "2 大痛點",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "10 秒出初稿",
+          "sub": "極速產出結構化清單準備寫進週報",
+          "tag": "速度",
+          "metric": "< 10 秒",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "秒速完成交叉歸納",
+      "callout_body": "自動揪出 3 位以上客戶點名的卡頓與匯出失敗問題",
+      "code_lines": [
+        "Scan: 5 local customer interview transcripts",
+        "Filter: Pain points mentioned by >= 3 users (<10s)"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "更關鍵的來了，以前整理完痛點還得私訊工程師問進度",
+        "現在 AI 直接呼叫剛接好的",
+        "Git 工具去查本週修復紀錄",
+        "也就是工程師提交的 PR 進度",
+        "自動交叉比對出哪些問題已經修完，哪些還在排隊"
+      ],
+      "spoken_clauses": [
+        "更關鍵的來了，以前整理完痛點還得私訊工程師問進度",
+        "現在AI直接呼叫剛接好的",
+        "Git工具去查本週修復紀錄",
+        "也就是工程師提交的PR進度",
+        "自動交叉比對出哪些問題已經修完，哪些還在排隊"
+      ],
+      "spoken_paragraph": "更關鍵的來了！以前整理完痛點還得私訊工程師問進度，現在AI直接呼叫剛接好的Git工具去查本週修復紀錄，也就是工程師提交的PR進度，自動交叉比對出哪些問題已經修完、哪些還在排隊！",
+      "visual_title": "Git MCP 自動對齊 PR 進度",
+      "visual_subtitle": "免私訊工程師，自動比對痛點修復狀態",
+      "badge_text": "Git MCP 實測 | 92,48",
+      "nodes": [
+        {
+          "label": "讀取訪談痛點",
+          "sub": "抓取本週已整理的用戶痛點清單",
+          "tag": "輸入",
+          "metric": "Step 1",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "呼叫 Git 工具",
+          "sub": "透過 MCP 直接查詢團隊程式庫紀錄",
+          "tag": "查詢",
+          "metric": "12,018 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "核對 PR 進度",
+          "sub": "檢視工程師本週提交的修復專案",
+          "tag": "比對",
+          "metric": "PR #5727",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "標記修復狀態",
+          "sub": "自動區分已解決與待排隊的需求",
+          "tag": "產出",
+          "metric": "63 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨工具自動對帳",
+      "callout_body": "AI 直接查閱 PR 紀錄，秒分已修復與待排程痛點。",
+      "code_lines": [
+        "uvx mcp-server-git --repository ./product-repo",
+        "/compare-pr --since 7d --with ./interviews"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "從零設定與實測",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "看到這邊你應該有感了",
+        "AI 已經把 5 份訪談跟開發進度全部對齊完畢",
+        "但現在報告還停在對話框裡",
+        "接下來下半場我們要把它直接寫回團隊的",
+        "Notion 需求表，這就必須掌握 4 個核心基本功"
+      ],
+      "spoken_clauses": [
+        "看到這邊你應該有感了",
+        "AI已經把五份訪談跟開發進度全部對齊完畢",
+        "但現在報告還停在對話框裡",
+        "接下來下半場我們要把它直接寫回團隊的",
+        "Notion需求表，這就必須掌握四個核心基本功"
+      ],
+      "spoken_paragraph": "看到這邊你應該有感了，AI已經把五份訪談跟開發進度全部對齊完畢！但現在報告還停在對話框裡，接下來下半場我們要把它直接寫回團隊的Notion需求表，這就必須掌握四個核心基本功！",
+      "visual_title": "從對話框寫回團隊 Notion",
+      "visual_subtitle": "5 份訪談與進度已對齊，進入寫入實戰",
+      "badge_text": "下半場重點 | 4 大基本功",
+      "nodes": [
+        {
+          "label": "彙整 5 份訪談",
+          "sub": "完成本週客戶回饋重點萃取與分類",
+          "tag": "已完成",
+          "metric": "5 份檔案",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "對齊開發進度",
+          "sub": "交叉比對 Git 紀錄確認修復狀態",
+          "tag": "已完成",
+          "metric": "100% 對齊",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "跳出對話框",
+          "sub": "不再手動複製貼上到團隊文件頁面",
+          "tag": "關鍵轉折",
+          "metric": "63 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "寫回 Notion",
+          "sub": "掌握 4 個基本功穩定同步需求表",
+          "tag": "下一步",
+          "metric": "4 個基本功",
+          "icon": "notion",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "突破對話框限制",
+      "callout_body": "報告別只留在視窗，先學 4 個基本功再自動寫回。",
+      "code_lines": [
+        "# 上半場已完成：5 份訪談 x Git PR 進度對齊",
+        "# 下半場目標：安全寫回團隊 Notion 需求表"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "MCP",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "要把剛整理好的週報寫回團隊 Notion 需求表",
+        "很多人第 1 次跑就翻車",
+        "不是寫錯頁面就是格式全亂",
+        "老實講，把 MCP 接上線只是起點",
+        "想讓 AI 每週都穩穩產出",
+        "你一定要先搞懂這 4 個基本功"
+      ],
+      "spoken_clauses": [
+        "要把剛整理好的週報寫回團隊Notion需求表",
+        "很多人第一次跑就翻車",
+        "不是寫錯頁面就是格式全亂",
+        "老實講，把MCP接上線只是起點",
+        "想讓AI每週都穩穩產出",
+        "你一定要先搞懂這四個基本功"
+      ],
+      "spoken_paragraph": "要把剛整理好的週報寫回團隊Notion需求表，很多人第一次跑就翻車，不是寫錯頁面就是格式全亂！老實講，把MCP接上線只是起點，想讓AI每週都穩穩產出，你一定要先搞懂這四個基本功！",
+      "visual_title": "避免寫入翻車的 4 個基本功",
+      "visual_subtitle": "接上 MCP 只是起點，穩定產出靠規範",
+      "badge_text": "避坑實戰 | 告別格式錯亂",
+      "nodes": [
+        {
+          "label": "資料夾邊界",
+          "sub": "限制存取範圍避免誤抓舊檔案資料",
+          "tag": "基本功 1",
+          "metric": "506 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "上下文餵法",
+          "sub": "精準控制輸入量維持輸出品質穩定",
+          "tag": "基本功 2",
+          "metric": "63 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "讀寫權限控管",
+          "sub": "查詢與寫入分層把關杜絕誤改頁面",
+          "tag": "基本功 3",
+          "metric": "1,251 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "SOP 規則檔",
+          "sub": "固定欄位順序讓格式每週維持一致",
+          "tag": "基本功 4",
+          "metric": "710 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "穩定運作核心",
+      "callout_body": "新手常寫錯頁或跑版，建立 4 道防線才能每週穩跑。",
+      "code_lines": [
+        "# 寫入前必備檢查清單",
+        "1. 資料夾邊界  2. 上下文餵法  3. 讀寫權限  4. CLAUDE.md"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "第 1 個基本功叫工作資料夾邊界",
+        "這就像發給新人的公司門禁卡",
+        "只准它進出這個專案的資料夾",
+        "千萬不要把整臺電腦硬碟都打開",
+        "像週報案例我只授權本週訪談目錄",
+        "AI 就絕不會抓錯上個月的舊檔案"
+      ],
+      "spoken_clauses": [
+        "第一個基本功叫工作資料夾邊界",
+        "這就像發給新人的公司門禁卡",
+        "只准它進出這個專案的資料夾",
+        "千萬不要把整臺電腦硬碟都打開",
+        "像週報案例我只授權本週訪談目錄",
+        "AI就絕不會抓錯上個月的舊檔案"
+      ],
+      "spoken_paragraph": "第一個基本功叫工作資料夾邊界。這就像發給新人的公司門禁卡，只准它進出這個專案的資料夾，千萬不要把整臺電腦硬碟都打開！像週報案例我只授權本週訪談目錄，AI就絕不會抓錯上個月的舊檔案！",
+      "visual_title": "基本功 1：工作資料夾邊界",
+      "visual_subtitle": "像公司門禁卡，只開放單一專案目錄",
+      "badge_text": "基本功 1/4 | 最小權限原則",
+      "nodes": [
+        {
+          "label": "公司門禁比喻",
+          "sub": "只給新人開專案門，絕不開整棟樓",
+          "tag": "白話理解",
+          "metric": "63 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定本週目錄",
+          "sub": "僅授權本週 5 份訪談稿所在路徑",
+          "tag": "正確做法",
+          "metric": "1,251 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "阻擋舊檔幹擾",
+          "sub": "禁止讀取上個月檔案避免資料混亂",
+          "tag": "避坑關鍵",
+          "metric": "710 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "絕不開放整顆硬碟",
+      "callout_body": "只授權本週訪談資料夾，徹底杜絕誤讀上月舊檔。",
+      "code_lines": [
+        "# claude_desktop_config.json",
+        "allowed_dirs: ./weekly-report/this-week",
+        "blocked_dirs: /Users, ./last-month-archive"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 2 個基本功是上下文餵法",
+        "技術上叫 Context",
+        "你可以比喻成 AI 的辦公桌面",
+        "桌面就這麼大，東西全堆上去一定亂",
+        "別把半年的訪談全塞進去",
+        "只餵這週 5 份加上 Notion 需求表就夠了"
+      ],
+      "spoken_clauses": [
+        "第兩個基本功是上下文餵法",
+        "技術上叫Context",
+        "你可以比喻成AI的辦公桌面",
+        "桌面就這麼大，東西全堆上去一定亂",
+        "別把半年的訪談全塞進去",
+        "只餵這週五份加上Notion需求表就夠了"
+      ],
+      "spoken_paragraph": "第兩個基本功是上下文餵法。技術上叫Context，你可以比喻成AI的辦公桌面，桌面就這麼大，東西全堆上去一定亂！別把半年的訪談全塞進去，只餵這週五份加上Notion需求表就夠了！",
+      "visual_title": "基本功 2：精準上下文餵法",
+      "visual_subtitle": "Context 就像辦公桌面，堆滿一定會亂",
+      "badge_text": "基本功 2/4 | 精簡 Conte",
+      "nodes": [
+        {
+          "label": "辦公桌面比喻",
+          "sub": "桌面空間有限，雜物越多越容易亂",
+          "tag": "Context",
+          "metric": "1,251 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "精選本週 5",
+          "sub": "只放進當週訪談稿維持高度聚焦",
+          "tag": "精準餵法",
+          "metric": "5 份訪談",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "搭配需求表",
+          "sub": "僅附上團隊 Notion 需求表當作對照",
+          "tag": "目標對齊",
+          "metric": "285 ★",
+          "icon": "notion",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只放必要的資料",
+      "callout_body": "別塞半年舊紀錄，只餵本週 5 份訪談加需求表最準。",
+      "code_lines": [
+        "@file ./interviews/week-current/*.md",
+        "@notion product-backlog-table",
+        "# 排除半年歷史紀錄，保持桌面乾淨"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S3.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "第 3 個基本功就是權限控管",
+        "簡單講就是讀跟寫要分開管",
+        "就像銀行的查詢權限跟轉帳權限絕不能混為一談",
+        "讀取 GitHub 紀錄可以自動放行",
+        "但寫回 Notion 團隊頁面一定要確認後才執行"
+      ],
+      "spoken_clauses": [
+        "第三個基本功就是權限控管",
+        "簡單講就是讀跟寫要分開管",
+        "就像銀行的查詢權限跟轉帳權限絕不能混為一談",
+        "讀取GitHub紀錄可以自動放行",
+        "但寫回Notion團隊頁面一定要確認後才執行"
+      ],
+      "spoken_paragraph": "第三個基本功就是權限控管。簡單講就是讀跟寫要分開管，就像銀行的查詢權限跟轉帳權限絕不能混為一談！讀取GitHub紀錄可以自動放行，但寫回Notion團隊頁面一定要確認後才執行！",
+      "visual_title": "基本功 3：讀寫權限分層控管",
+      "visual_subtitle": "像銀行查詢與轉帳，讀取寫入絕不混用",
+      "badge_text": "基本功 3/4 | 安全護欄",
+      "nodes": [
+        {
+          "label": "銀行權限比喻",
+          "sub": "查餘額跟轉帳分開，避免誤動資料",
+          "tag": "核心觀念",
+          "metric": "710 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "讀取自動放行",
+          "sub": "查詢 GitHub 修復紀錄直接免確認",
+          "tag": "唯讀權限",
+          "metric": "285 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "寫入強制確認",
+          "sub": "更新 Notion 團隊頁前必跳出詢問",
+          "tag": "寫入把關",
+          "metric": "0 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "防呆零意外",
+          "sub": "保有自動化速度同時守住資料安全",
+          "tag": "實戰效果",
+          "metric": "37 HN pts",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "寫入前必經確認",
+      "callout_body": "讀 GitHub 可自動放行，寫回團隊 Notion 務必人工同意。",
+      "code_lines": [
+        "allow_auto: [git_log, github_list_prs]",
+        "require_approval: [notion_update_page, notion_append]"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 4 個基本功是 CLAUDE.md 規則檔",
+        "你可以把它想成寫給新人的 SOP 工作手冊",
+        "只要在資料夾裡放進這份純文字規則",
+        "寫清楚欄位順序跟語氣",
+        "AI 每次開工都會先讀它",
+        "不用再重複交代"
+      ],
+      "spoken_clauses": [
+        "第四個基本功是Claude點MD規則檔",
+        "你可以把它想成寫給新人的SOP工作手冊",
+        "只要在資料夾裡放進這份純文字規則",
+        "寫清楚欄位順序跟語氣",
+        "AI每次開工都會先讀它",
+        "不用再重複交代"
+      ],
+      "spoken_paragraph": "第四個基本功是Claude點MD規則檔。你可以把它想成寫給新人的SOP工作手冊，只要在資料夾裡放進這份純文字規則，寫清楚欄位順序跟語氣，AI每次開工都會先讀它，不用再重複交代！",
+      "visual_title": "基本功 4：CLAUDE.md 規則檔",
+      "visual_subtitle": "放進資料夾的 SOP 手冊，開工自動遵守",
+      "badge_text": "基本功 4/4 | 持久規則",
+      "nodes": [
+        {
+          "label": "新人 SOP 手冊",
+          "sub": "用純文字定好標準流程與輸出規範",
+          "tag": "白話比喻",
+          "metric": "285 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "固定欄位順序",
+          "sub": "明確規定標題層級與表格欄位格式",
+          "tag": "防跑版",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "統一文字語氣",
+          "sub": "事先約定團隊習慣的彙報口吻風格",
+          "tag": "一致性",
+          "metric": "37 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "開工自動載入",
+          "sub": "放進專案資料夾每次執行優先讀取",
+          "tag": "省力關鍵",
+          "metric": "92,005 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "寫一次重複生效",
+      "callout_body": "把欄位順序與語氣寫進純文字檔，不用每次重新交代。",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 固定欄位：用戶痛點 | 開發進度 | 待辦狀態",
+        "- 語氣：客觀簡明、每條附來源編號"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "把這 4 個基本功套進週報案例",
+        "效果立刻出來，我在 CLAUDE.md 規定好用戶痛點",
+        "開發進度與待辦狀態 3 個固定欄位",
+        "AI 讀完 Notion 需求表並交叉比對後",
+        "直接產出格式完全達標的結構化週報"
+      ],
+      "spoken_clauses": [
+        "把這四個基本功套進週報案例",
+        "效果立刻出來，我在Claude點MD規定好用戶痛點",
+        "開發進度與待辦狀態三個固定欄位",
+        "AI讀完Notion需求表並交叉比對後",
+        "直接產出格式完全達標的結構化週報"
+      ],
+      "spoken_paragraph": "把這四個基本功套進週報案例，效果立刻出來！我在Claude點MD規定好用戶痛點、開發進度與待辦狀態三個固定欄位，AI讀完Notion需求表並交叉比對後，直接產出格式完全達標的結構化週報！",
+      "visual_title": "套用 4 大基本功實測產出",
+      "visual_subtitle": "鎖定 3 個固定欄位，自動對齊結構化週報",
+      "badge_text": "實戰驗證 | 3 欄位全達標",
+      "nodes": [
+        {
+          "label": "用戶痛點欄位",
+          "sub": "從 5 份訪談提煉出核心客戶回饋",
+          "tag": "欄位 1",
+          "metric": "0 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "開發進度欄位",
+          "sub": "對應本週 Git 提交與 PR 修復狀態",
+          "tag": "欄位 2",
+          "metric": "37 HN pts",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "待辦狀態欄位",
+          "sub": "自動比對 Notion 需求表標註現況",
+          "tag": "欄位 3",
+          "metric": "92,005 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "達標結構週報",
+          "sub": "嚴格遵守 CLAUDE.md 規範一次成形",
+          "tag": "實測成果",
+          "metric": "14,440 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "結構一次到位",
+      "callout_body": "先讀規則再比對 Notion 需求表，產出格式零偏差。",
+      "code_lines": [
+        "| 用戶痛點 | 開發進度 | 待辦狀態 |",
+        "| 登入逾時 | PR #5726 已合併 | 已完成 |",
+        "| 匯出報表慢 | 排程中 | 待處理 |"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "接著系統跳出寫入確認",
+        "我按下同意後",
+        "MCP 就自動把週報寫回團隊 Notion 頁面",
+        "我們那位不寫程式的營運夥伴打開網頁一看",
+        "排版跟重點全到位",
+        "他第 1 次真實感受到 AI 在替他省時間"
+      ],
+      "spoken_clauses": [
+        "接著系統跳出寫入確認",
+        "我按下同意後",
+        "MCP就自動把週報寫回團隊Notion頁面",
+        "我們那位不寫程式的營運夥伴打開網頁一看",
+        "排版跟重點全到位",
+        "他第一次真實感受到AI在替他省時間"
+      ],
+      "spoken_paragraph": "接著系統跳出寫入確認，我按下同意後，MCP就自動把週報寫回團隊Notion頁面！我們那位不寫程式的營運夥伴打開網頁一看，排版跟重點全到位，他第一次真實感受到AI在替他省時間！",
+      "visual_title": "一鍵確認寫回團隊 Notion",
+      "visual_subtitle": "人工同意後自動同步，非技術夥伴秒上手",
+      "badge_text": "真實實測 | 營運夥伴有感",
+      "nodes": [
+        {
+          "label": "跳出寫入確認",
+          "sub": "執行寫入前暫停等待人工點擊核准",
+          "tag": "安全關卡",
+          "metric": "Step 1",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 自動寫入",
+          "sub": "核准後立刻將結構化資料送進頁面",
+          "tag": "工具執行",
+          "metric": "Step 2",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "同步 Notion",
+          "sub": "團隊需求表排版與重點完整呈現",
+          "tag": "無縫同步",
+          "metric": "Step 3",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "營運夥伴省時",
+          "sub": "不寫程式也能直接享用整理好成果",
+          "tag": "團隊價值",
+          "metric": "92,489 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "安全又省時的落地",
+      "callout_body": "確認後寫回 Notion，排版重點全到位且零技術門檻。",
+      "code_lines": [
+        "[MCP Approval] notion.append_blocks -> 團隊週報需求表",
+        "> User confirmed: YES (寫入成功：3 筆更新)"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "不過做到這裡你一定會想",
+        "每週五還要我手動打開電腦下指令嗎",
+        "當然不用",
+        "下一章我們就把這套週報流程封裝成固定 Skill",
+        "搭配記憶模組與定時排程在背景自動跑完",
+        "徹底省去重複下指令"
+      ],
+      "spoken_clauses": [
+        "不過做到這裡你一定會想",
+        "每週五還要我手動打開電腦下指令嗎",
+        "當然不用",
+        "下一章我們就把這套週報流程封裝成固定Skill",
+        "搭配記憶模組與定時排程在背景自動跑完",
+        "徹底省去重複下指令"
+      ],
+      "spoken_paragraph": "不過做到這裡你一定會想：每週五還要我手動打開電腦下指令嗎？當然不用！下一章我們就把這套週報流程封裝成固定Skill，搭配記憶模組與定時排程在背景自動跑完，徹底省去重複下指令！",
+      "visual_title": "從手動指令升級背景自動化",
+      "visual_subtitle": "封裝成 Skill 搭配記憶與排程自動執行",
+      "badge_text": "下章預告 | 進階自動化",
+      "nodes": [
+        {
+          "label": "封裝固定 Skill",
+          "sub": "把多步驟週報指令存成標準技能包",
+          "tag": "模組化",
+          "metric": "92,005 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "掛載記憶模組",
+          "sub": "延續上週未結案痛點跨週接續追蹤",
+          "tag": "長期記憶",
+          "metric": "14,440 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "設定定時排程",
+          "sub": "每週五自動在背景觸發免手動操作",
+          "tag": "排程執行",
+          "metric": "92,489 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "省去重複指令",
+          "sub": "徹底擺脫每週重打長提示詞的疲勞",
+          "tag": "效率躍升",
+          "metric": "12,018 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別週五重複打字",
+      "callout_body": "整合 Skill、記憶模組與排程，讓週報流程背景自跑。",
+      "code_lines": [
+        "# 手動模式 -> 背景自動化升級",
+        "Skill 封裝 + server-memory 記憶 + 週五定時排程"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前兩章我們已經用手動指令",
+        "把本地 5 份訪談稿",
+        "GitHub 修復紀錄跟 Notion 週報全部串起來了",
+        "但老實講",
+        "如果每個禮拜五都要重新打一次這麼長的提示詞",
+        "跑個幾週一定會覺得超煩，對吧"
+      ],
+      "spoken_clauses": [
+        "前兩章我們已經用手動指令",
+        "把本地五份訪談稿",
+        "GitHub修復紀錄跟Notion週報全部串起來了",
+        "但老實講",
+        "如果每個禮拜五都要重新打一次這麼長的提示詞",
+        "跑個幾週一定會覺得超煩，對吧"
+      ],
+      "spoken_paragraph": "前兩章我們已經用手動指令，把本地五份訪談稿、GitHub修復紀錄跟Notion週報全部串起來了。但老實講，如果每個禮拜五都要重新打一次這麼長的提示詞，跑個幾週一定會覺得超煩，對吧？",
+      "visual_title": "手動串接的最後一道痛點",
+      "visual_subtitle": "跨系統都打通了，但每週重打指令太累",
+      "badge_text": "第 5 章 | 告別重複輸入",
+      "nodes": [
+        {
+          "label": "本地 5 份訪談",
+          "sub": "每週固定讀取並彙整客戶回饋紀錄",
+          "tag": "資料源 1",
+          "metric": "5 份檔案",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 修復",
+          "sub": "查詢工程團隊本週合併的 PR 清單",
+          "tag": "資料源 2",
+          "metric": "92,489 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Notion 週報",
+          "sub": "依照規範欄位將成果寫回需求表",
+          "tag": "目標端",
+          "metric": "12,018 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "重打指令疲勞",
+          "sub": "每週五手動重貼長提示詞難以持久",
+          "tag": "待解痛點",
+          "metric": "506 ★",
+          "icon": "calendar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "流程跑通更要省力",
+      "callout_body": "三大系統已全部串連，下一步把長提示詞變自動流程。",
+      "code_lines": [
+        "# 痛點：每週五都要重複貼上長提示詞",
+        "# 目標：本地訪談 + GitHub + Notion 一鍵自動跑"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "這時候我們可以把週報流程",
+        "直接封裝成一個固定的 Skill 技能包",
+        "你可以把 Skill",
+        "簡單理解成寫好的標準作業手冊",
+        "以後不用重頭解釋規則",
+        "只要打一個斜線指令",
+        "AI 就會照著劇本自己叫出 MCP 來幹活"
+      ],
+      "spoken_clauses": [
+        "這時候我們可以把週報流程",
+        "直接封裝成一個固定的Skill技能包",
+        "你可以把Skill",
+        "簡單理解成寫好的標準作業手冊",
+        "以後不用重頭解釋規則",
+        "只要打一個斜線指令",
+        "AI就會照著劇本自己叫出MCP來幹活"
+      ],
+      "spoken_paragraph": "這時候我們可以把週報流程，直接封裝成一個固定的Skill技能包。你可以把Skill簡單理解成寫好的標準作業手冊，以後不用重頭解釋規則，只要打一個斜線指令，AI就會照著劇本自己叫出MCP來幹活。",
+      "visual_title": "把週報封裝成固定 Skill",
+      "visual_subtitle": "像寫好的作業劇本，斜線指令自動叫 MCP",
+      "badge_text": "Skill 技能包 | 標準化劇本",
+      "nodes": [
+        {
+          "label": "Skill 技能包",
+          "sub": "將完整週報規則封裝成標準作業手冊",
+          "tag": "核心概念",
+          "metric": "92,489 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "單一斜線指令",
+          "sub": "輸入短指令即可觸發整套長流程",
+          "tag": "極速啟動",
+          "metric": "12,018 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "依劇本執行",
+          "sub": "不再遺漏步驟也不必重複交代格式",
+          "tag": "穩定一致",
+          "metric": "506 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動呼叫 MCP",
+          "sub": "AI 自己按順序串接各外部系統幹活",
+          "tag": "工具連動",
+          "metric": "63 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "斜線指令啟動全流程",
+      "callout_body": "不用重頭解釋規則，輸入指令就自動依序呼叫 MCP。",
+      "code_lines": [
+        "/weekly-report --week current",
+        "# Skill 自動呼叫：Local Files -> Git MCP -> Notion MCP"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "而且光是照表操課還不夠聰明",
+        "你還記得官方儲存庫裡的",
+        "server-memory 記憶模組嗎",
+        "我實測發現把它掛上去之後",
+        "AI 就像多了一本隨身筆記本",
+        "會記住上週哪些客戶痛點還沒修完",
+        "這週自動接續追蹤",
+        "不會每次都像金魚腦失憶"
+      ],
+      "spoken_clauses": [
+        "而且光是照表操課還不夠聰明",
+        "你還記得官方儲存庫裡的",
+        "server memory記憶模組嗎",
+        "我實測發現把它掛上去之後",
+        "AI就像多了一本隨身筆記本",
+        "會記住上週哪些客戶痛點還沒修完",
+        "這週自動接續追蹤",
+        "不會每次都像金魚腦失憶"
+      ],
+      "spoken_paragraph": "而且光是照表操課還不夠聰明，你還記得官方儲存庫裡的server memory記憶模組嗎？我實測發現把它掛上去之後，AI就像多了一本隨身筆記本，會記住上週哪些客戶痛點還沒修完，這週自動接續追蹤，不會每次都像金魚腦失憶。",
+      "visual_title": "掛載 server-memory 告別失憶",
+      "visual_subtitle": "給 AI 一本隨身筆記本，跨週接續追蹤痛點",
+      "badge_text": "官方記憶模組 | 92,489 ★",
+      "nodes": [
+        {
+          "label": "官方記憶模組",
+          "sub": "直接安裝官方開源 server-memory",
+          "tag": "官方套件",
+          "metric": "v2.6.0",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "隨身筆記比喻",
+          "sub": "跨對話保留歷史脈絡不再每次失憶",
+          "tag": "白話理解",
+          "metric": "506 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "記錄未修痛點",
+          "sub": "自動存下上週還在排隊的客戶問題",
+          "tag": "狀態留存",
+          "metric": "63 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "自動接續追蹤",
+          "sub": "本週生成週報時主動核對最新進展",
+          "tag": "實測有感",
+          "metric": "1,251 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不再像金魚腦重來",
+      "callout_body": "記住上週未結案客訴，這週自動延續追蹤不中斷。",
+      "code_lines": [
+        "npx -y @modelcontextprotocol/server-memory",
+        "# 官方 v2.6.0 參考伺服器：自動記錄跨週追蹤狀態"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著更爽的地方來了",
+        "當週報步驟變多",
+        "我們可以把任務拆成並行處理",
+        "就像叫兩位助手分頭進行",
+        "一位專門讀取本地 5 份訪談稿",
+        "另一位同步去 GitHub 抓本週修復清單",
+        "兩邊同時跑完再彙整",
+        "速度真的快超多"
+      ],
+      "spoken_clauses": [
+        "接著更爽的地方來了",
+        "當週報步驟變多",
+        "我們可以把任務拆成並行處理",
+        "就像叫兩位助手分頭進行",
+        "一位專門讀取本地五份訪談稿",
+        "另一位同步去GitHub抓本週修復清單",
+        "兩邊同時跑完再彙整",
+        "速度真的快超多"
+      ],
+      "spoken_paragraph": "接著更爽的地方來了！當週報步驟變多，我們可以把任務拆成並行處理，就像叫兩位助手分頭進行。一位專門讀取本地五份訪談稿，另一位同步去GitHub抓本週修復清單，兩邊同時跑完再彙整，速度真的快超多！",
+      "visual_title": "多工並行處理大幅提速",
+      "visual_subtitle": "拆成兩位助手分頭執行，跑完同步彙整",
+      "badge_text": "並行架構 | 效率翻倍",
+      "nodes": [
+        {
+          "label": "拆成並行任務",
+          "sub": "像派兩位助手同時開工不必排隊等",
+          "tag": "並行分工",
+          "metric": "2x 並行",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "助手讀訪談稿",
+          "sub": "專責解析本地 5 份訪談提取重點",
+          "tag": "分支 A",
+          "metric": "5 份檔案",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "助手抓修復單",
+          "sub": "同步連上 GitHub 撈取本週 PR 紀錄",
+          "tag": "分支 B",
+          "metric": "1,251 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "雙路即時彙整",
+          "sub": "兩邊一完成立刻合併輸出大幅省時",
+          "tag": "加速成果",
+          "metric": "710 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分頭進行不再乾等",
+      "callout_body": "訪談讀取與 GitHub 查詢同步開跑，彙整速度大提升。",
+      "code_lines": [
+        "[Worker A] 讀取本地 5 份訪談稿 -> 提煉痛點",
+        "[Worker B] 呼叫 Git MCP 抓取本週 PR -> 產出清單",
+        "[Merge] 兩路完成後自動交叉比對彙整"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S3_scroll1.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "那你可能會問，這樣每週五我還要記得自己按執行嗎",
+        "完全不用，現在把 Skill 搭配定時排程",
+        "你可以設定每週五早上 9 點在背景自動觸發",
+        "等你泡好咖啡打開電腦",
+        "週報草稿早就乖乖躺在資料夾裡等你了"
+      ],
+      "spoken_clauses": [
+        "那你可能會問，這樣每週五我還要記得自己按執行嗎",
+        "完全不用，現在把Skill搭配定時排程",
+        "你可以設定每週五早上九點在背景自動觸發",
+        "等你泡好咖啡打開電腦",
+        "週報草稿早就乖乖躺在資料夾裡等你了"
+      ],
+      "spoken_paragraph": "那你可能會問，這樣每週五我還要記得自己按執行嗎？完全不用！現在把Skill搭配定時排程，你可以設定每週五早上九點在背景自動觸發，等你泡好咖啡打開電腦，週報草稿早就乖乖躺在資料夾裡等你了。",
+      "visual_title": "週五早 9 點定時自動跑完",
+      "visual_subtitle": "Skill 結合排程背景觸發，泡完咖啡看草稿",
+      "badge_text": "定時排程 | 每週五 09:00",
+      "nodes": [
+        {
+          "label": "結合定時排程",
+          "sub": "將 Skill 掛載到每週固定排程任務",
+          "tag": "排程設定",
+          "metric": "63 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "週五早 9 觸發",
+          "sub": "上班前在背景悄悄啟動不打擾工作",
+          "tag": "自動執行",
+          "metric": "週五 09:00",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "背景靜默運作",
+          "sub": "全程自動抓取訪談與 Git 進度整理",
+          "tag": "零介入",
+          "metric": "710 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "草稿躺資料夾",
+          "sub": "泡好咖啡打開電腦直接檢視成果",
+          "tag": "落地體驗",
+          "metric": "285 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開機就有現成草稿",
+      "callout_body": "完全不必手動按執行，每週五固定時間背景自動產出。",
+      "code_lines": [
+        "schedule: 0 9 * * 5  # 每週五早上 09:00 自動觸發",
+        "run: /weekly-report --mode draft --output ./drafts/"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過我必須先講清楚",
+        "自動化絕對不是放手不管",
+        "最後的人工驗收才是最關鍵的一步",
+        "我自己的習慣是讓排程只產出草稿",
+        "絕對不讓它半夜自己發出去",
+        "萬一 AI 把某個客訴的嚴重程度寫錯",
+        "直接發給全公司就尷尬了"
+      ],
+      "spoken_clauses": [
+        "不過我必須先講清楚",
+        "自動化絕對不是放手不管",
+        "最後的人工驗收才是最關鍵的一步",
+        "我自己的習慣是讓排程只產出草稿",
+        "絕對不讓它半夜自己發出去",
+        "萬一AI把某個客訴的嚴重程度寫錯",
+        "直接發給全公司就尷尬了"
+      ],
+      "spoken_paragraph": "不過我必須先講清楚，自動化絕對不是放手不管，最後的人工驗收才是最關鍵的一步！我自己的習慣是讓排程只產出草稿，絕對不讓它半夜自己發出去，萬一AI把某個客訴的嚴重程度寫錯，直接發給全公司就尷尬了！",
+      "visual_title": "自動化鐵律：只產草稿不直發",
+      "visual_subtitle": "守住最後人工驗收關卡，避免誤發全公司",
+      "badge_text": "避坑紅線 | 人工最後把關",
+      "nodes": [
+        {
+          "label": "僅產出草稿",
+          "sub": "定時排程只負責整理並存檔待審",
+          "tag": "安全策略",
+          "metric": "1,251 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "禁半夜直發",
+          "sub": "不讓 AI 未經確認就廣發給全公司",
+          "tag": "避坑紅線",
+          "metric": "710 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "防誤判客訴",
+          "sub": "人工核對嚴重程度避免尷尬烏龍",
+          "tag": "關鍵把關",
+          "metric": "285 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "絕不放手不管",
+      "callout_body": "排程一律只出草稿，防範客訴等級誤判造成團隊危機。",
+      "code_lines": [
+        "policy: draft_only",
+        "auto_publish: false  # 嚴禁半夜自動發送給全公司",
+        "require_human_review: true"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "question",
+      "clauses": [
+        "驗收的時候怎麼看最快",
+        "你不用從頭逐字校對",
+        "只要叫 AI 附上一份來源對照表",
+        "標出這條痛點出自第 3 份訪談哪一段",
+        "對應到哪個 GitHub 編號",
+        "我們只要花 3 分鐘抽查關鍵結論",
+        "確認沒問題再放行就行"
+      ],
+      "spoken_clauses": [
+        "驗收的時候怎麼看最快",
+        "你不用從頭逐字校對",
+        "只要叫AI附上一份來源對照表",
+        "標出這條痛點出自第三份訪談哪一段",
+        "對應到哪個GitHub編號",
+        "我們只要花三分鐘抽查關鍵結論",
+        "確認沒問題再放行就行"
+      ],
+      "spoken_paragraph": "驗收的時候怎麼看最快？你不用從頭逐字校對，只要叫AI附上一份來源對照表，標出這條痛點出自第三份訪談哪一段、對應到哪個GitHub編號。我們只要花三分鐘抽查關鍵結論，確認沒問題再放行就行。",
+      "visual_title": "來源對照表：3 分鐘極速驗收",
+      "visual_subtitle": "免逐字校對，直接抽查訪談段落與 PR 編號",
+      "badge_text": "高效驗收 | 只要 3 分鐘",
+      "nodes": [
+        {
+          "label": "附來源對照表",
+          "sub": "要求 AI 每條結論都標明證據出處",
+          "tag": "驗收秘訣",
+          "metric": "710 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "標註訪談段落",
+          "sub": "精準指向第 3 份訪談的原始引文",
+          "tag": "訪談溯源",
+          "metric": "訪談 #3",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "對應 PR 編號",
+          "sub": "直接連回 GitHub 修復單方便秒查",
+          "tag": "開發溯源",
+          "metric": "PR #5727",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "3 分鐘抽查",
+          "sub": "免逐字重讀只看關鍵結論即可放行",
+          "tag": "極速審核",
+          "metric": "3 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "可追溯才敢放行",
+      "callout_body": "附上訪談段落與 GitHub 編號，抽查關鍵結論即可定案。",
+      "code_lines": [
+        "# 來源對照表範例",
+        "痛點 #2 -> 訪談_03.md (第 4 段) <-> GitHub PR #5727",
+        "抽查耗時：3 分鐘 -> 確認無誤後一鍵放行"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "第5章 進階自動化排程",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "我們團隊那位不寫程式的營運夥伴",
+        "就是靠這套週五自動草稿加 3 分鐘驗收",
+        "把原本每週要耗掉整個下午的跨部門對帳",
+        "縮短到喝杯咖啡的時間就全部搞定",
+        "這才是真正能落地的自動化",
+        "既省力又不會失控，對吧"
+      ],
+      "spoken_clauses": [
+        "我們團隊那位不寫程式的營運夥伴",
+        "就是靠這套週五自動草稿加三分鐘驗收",
+        "把原本每週要耗掉整個下午的跨部門對帳",
+        "縮短到喝杯咖啡的時間就全部搞定",
+        "這才是真正能落地的自動化",
+        "既省力又不會失控，對吧"
+      ],
+      "spoken_paragraph": "我們團隊那位不寫程式的營運夥伴，就是靠這套週五自動草稿加三分鐘驗收，把原本每週要耗掉整個下午的跨部門對帳，縮短到喝杯咖啡的時間就全部搞定。這才是真正能落地的自動化，既省力又不會失控，對吧？",
+      "visual_title": "從整個下午縮到喝杯咖啡時間",
+      "visual_subtitle": "自動草稿加 3 分鐘驗收，省力又絕不失控",
+      "badge_text": "團隊實戰成果 | 省下整個下午",
+      "nodes": [
+        {
+          "label": "營運夥伴實戰",
+          "sub": "零程式背景也能每週穩定執行流程",
+          "tag": "真實案例",
+          "metric": "285 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "週五自動草稿",
+          "sub": "排程提前備妥跨部門對帳重點報告",
+          "tag": "省力引擎",
+          "metric": "0 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "3 分鐘驗收",
+          "sub": "靠來源對照表抽查確認絕不失控",
+          "tag": "可控護欄",
+          "metric": "3 分鐘",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "省下整個下午",
+          "sub": "原本數小時工作縮短到喝杯咖啡",
+          "tag": "時間紅利",
+          "metric": "92,005 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真正能落地的自動化",
+      "callout_body": "非技術營運夥伴也能穩用，跨部門對帳效率大幅翻轉。",
+      "code_lines": [
+        "Before: 整個下午手動爬訪談 + 問工程師 + 貼 Notion",
+        "After : 週五 09:00 自動草稿 + 3 分鐘抽查驗收"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "講到這裡，很多人一定會困惑",
+        "MCP 跟平常在用的網頁版 ChatGPT",
+        "Claude Code 還有 Codex 到底差在哪",
+        "是不是學了 MCP 就不用管其他工具",
+        "先講結論，它們不是競爭關係",
+        "而是完全不同的分工位置"
+      ],
+      "spoken_clauses": [
+        "講到這裡，很多人一定會困惑",
+        "MCP跟平常在用的網頁版ChatGPT",
+        "Claude Code還有Codex到底差在哪",
+        "是不是學了MCP就不用管其他工具",
+        "先講結論，它們不是競爭關係",
+        "而是完全不同的分工位置"
+      ],
+      "spoken_paragraph": "講到這裡，很多人一定會困惑，MCP跟平常在用的網頁版ChatGPT、Claude Code還有Codex到底差在哪？是不是學了MCP就不用管其他工具？先講結論，它們不是競爭關係，而是完全不同的分工位置。",
+      "visual_title": "MCP 與各 AI 工具的關係定位",
+      "visual_subtitle": "不是互相取代的競爭者，而是各自的分工位",
+      "badge_text": "第 6 章 | 生態位總整理",
+      "nodes": [
+        {
+          "label": "網頁 ChatGPT",
+          "sub": "大眾最熟悉的純聊天視窗互動介面",
+          "tag": "對話工具",
+          "metric": "0 Forks",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "深度整合終端與工具的 Agent 引擎",
+          "tag": "執行引擎",
+          "metric": "37 HN pts",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 引擎",
+          "sub": "OpenAI 推出的程式與任務執行引擎",
+          "tag": "執行引擎",
+          "metric": "92,005 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 標準協定",
+          "sub": "串連外部系統的通用介面而非競爭品",
+          "tag": "連接協定",
+          "metric": "14,440 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職不衝突",
+      "callout_body": "搞懂四者分工角色，才知道每段工作該交給誰最划算。",
+      "code_lines": [
+        "# 不是四選一，而是分層協作",
+        "網頁版 ChatGPT | Claude Code | Codex | MCP 協定"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "你可以這樣區分它們的生態位",
+        "一般網頁版聊天工具像是坐在辦公室的顧問",
+        "最適合純問答跟腦力激盪",
+        "而 Claude Code 跟",
+        "Codex 是捲起袖子幹活的執行引擎",
+        "至於 MCP 則是它們身上",
+        "用來連接外部系統的標準插座"
+      ],
+      "spoken_clauses": [
+        "你可以這樣區分它們的生態位",
+        "一般網頁版聊天工具像是坐在辦公室的顧問",
+        "最適合純問答跟腦力激盪",
+        "而Claude Code跟",
+        "Codex是捲起袖子幹活的執行引擎",
+        "至於MCP則是它們身上",
+        "用來連接外部系統的標準插座"
+      ],
+      "spoken_paragraph": "你可以這樣區分它們的生態位：一般網頁版聊天工具像是坐在辦公室的顧問，最適合純問答跟腦力激盪。而Claude Code跟Codex是捲起袖子幹活的執行引擎，至於MCP則是它們身上用來連接外部系統的標準插座。",
+      "visual_title": "三層生態位白話分工圖解",
+      "visual_subtitle": "顧問、執行引擎與標準插座，三層各司其職",
+      "badge_text": "白話定位 | 三層協作架構",
+      "nodes": [
+        {
+          "label": "辦公室顧問層",
+          "sub": "網頁版聊天最適合純問答與發想",
+          "tag": "腦力激盪",
+          "metric": "37 HN pts",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "動手執行引擎",
+          "sub": "Claude Code 與 Codex 負責落地幹活",
+          "tag": "任務執行",
+          "metric": "92,005 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "外部標準插座",
+          "sub": "MCP 幫執行引擎統一對接各系統",
+          "tag": "系統串接",
+          "metric": "14,440 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看懂架構秒選工具",
+      "callout_body": "純問答找網頁顧問，動手幹活交給引擎加 MCP 插座。",
+      "code_lines": [
+        "[顧問層] 網頁版 ChatGPT -> 純問答與腦力激盪",
+        "[引擎層] Claude Code / Codex -> 捲起袖子執行任務",
+        "[插座層] MCP 協定 -> 標準連接 GitHub / Notion"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "MCP",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那同樣都是執行引擎",
+        "Claude Code 跟，Codex 搭配 MCP 又有什麼差別",
+        "我自己兩邊交替實測下來",
+        "Claude Code 串接 MCP 的生態非常成熟",
+        "多工具協調起來特別滑順",
+        "很適合跨系統營運流程"
+      ],
+      "spoken_clauses": [
+        "那同樣都是執行引擎",
+        "Claude Code跟，Codex搭配MCP又有什麼差別",
+        "我自己兩邊交替實測下來",
+        "Claude Code串接MCP的生態非常成熟",
+        "多工具協調起來特別滑順",
+        "很適合跨系統營運流程"
+      ],
+      "spoken_paragraph": "那同樣都是執行引擎，Claude Code跟Codex搭配MCP又有什麼差別？我自己兩邊交替實測下來，Claude Code串接MCP的生態非常成熟，多工具協調起來特別滑順，很適合跨系統營運流程。",
+      "visual_title": "雙引擎搭配 MCP 實測對比",
+      "visual_subtitle": "Claude Code 生態成熟滑順，適合跨系統營運",
+      "badge_text": "實測評比 | 雙引擎差異",
+      "nodes": [
+        {
+          "label": "雙引擎對比",
+          "sub": "同時實測 Claude Code 與 Codex 搭配",
+          "tag": "橫向實測",
+          "metric": "92,005 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "成熟 MCP 生態",
+          "sub": "Claude Code 原生支援完整設定容易",
+          "tag": "生態優勢",
+          "metric": "14,440 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "多工具協調順",
+          "sub": "跨接本地、Git 與 Notion 銜接自然",
+          "tag": "實測手感",
+          "metric": "92,489 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "跨系統營運流",
+          "sub": "最推薦拿來跑每週自動彙整與同步",
+          "tag": "推薦場景",
+          "metric": "12,018 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨系統首選 Claude",
+      "callout_body": "兩邊交替實測下，Claude Code 串接多工具最穩定順手。",
+      "code_lines": [
+        "# 實測對比：雙執行引擎 x MCP",
+        "Claude Code -> MCP 生態成熟、多工具協調極滑順",
+        "Codex       -> 交替混用執行引擎，依任務分工搭配"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "至於 Codex 這邊",
+        "它在寫程式、改檔案跟邏輯推演上非常犀利",
+        "而且一樣支援掛載 MCP 讀外部規格",
+        "但我自己有個很誠實的實測心得",
+        "本地資料夾操作用工具內建指令就夠快了",
+        "真的不用為了用而硬掛 MCP"
+      ],
+      "spoken_clauses": [
+        "至於Codex這邊",
+        "它在寫程式、改檔案跟邏輯推演上非常犀利",
+        "而且一樣支援掛載MCP讀外部規格",
+        "但我自己有個很誠實的實測心得",
+        "本地資料夾操作用工具內建指令就夠快了",
+        "真的不用為了用而硬掛MCP"
+      ],
+      "spoken_paragraph": "至於Codex這邊，它在寫程式、改檔案跟邏輯推演上非常犀利，而且一樣支援掛載MCP讀外部規格。但我自己有個很誠實的實測心得：本地資料夾操作用工具內建指令就夠快了，真的不用為了用而硬掛MCP！",
+      "visual_title": "Codex 與本地指令邊界",
+      "visual_subtitle": "寫程式邏輯強悍，本機操作別硬掛 MCP",
+      "badge_text": "實測對比 • 原生優先",
+      "nodes": [
+        {
+          "label": "Codex 推演",
+          "sub": "寫程式、改檔案與邏輯推演非常犀利",
+          "tag": "開發核心",
+          "metric": "14,440 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "外部規格掛載",
+          "sub": "同樣支援接入 MCP 讀取雲端規格",
+          "tag": "跨界擴充",
+          "metric": "92,489 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "本機內建指令",
+          "sub": "直接掃描本地目錄最快也最省額度",
+          "tag": "實測心得",
+          "metric": "12,018 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "本地操作免外掛",
+      "callout_body": "本機讀檔用內建指令最快，跨系統再掛 MCP",
+      "code_lines": [
+        "codex '掃描本機資料夾並整理規格差異'",
+        "# 本機讀寫直接走原生工具，外部規格再接 MCP"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S3_scroll2.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼我這麼強調不要亂掛",
+        "這就要講到大家最關心的費用跟額度消耗了",
+        "你每掛載一個 MCP 工具",
+        "AI 每次對話都要先讀一遍它的說明書",
+        "就像出門背了一大包用不到的工具",
+        "就算沒動手，Token 照樣在默默燃燒"
+      ],
+      "spoken_clauses": [
+        "為什麼我這麼強調不要亂掛",
+        "這就要講到大家最關心的費用跟額度消耗了",
+        "你每掛載一個MCP工具",
+        "AI每次對話都要先讀一遍它的說明書",
+        "就像出門背了一大包用不到的工具",
+        "就算沒動手，Token照樣在默默燃燒"
+      ],
+      "spoken_paragraph": "為什麼我這麼強調不要亂掛？這就要講到大家最關心的費用跟額度消耗了！你每掛載一個MCP工具，AI每次對話都要先讀一遍它的說明書，就像出門背了一大包用不到的工具，就算沒動手，Token照樣在默默燃燒。",
+      "visual_title": "亂掛 MCP 的隱藏成本",
+      "visual_subtitle": "每次對話重讀說明書，沒用也在燒 Token",
+      "badge_text": "費用警訊 • Token 消耗",
+      "nodes": [
+        {
+          "label": "說明書重讀",
+          "sub": "每掛載一個工具，每輪對話都要先讀一",
+          "tag": "底層機制",
+          "metric": "92,489 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "沉重揹包效應",
+          "sub": "出門背滿用不到工具，沒動手也耗體力",
+          "tag": "白話比喻",
+          "metric": "12,018 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "Token 消耗",
+          "sub": "就算全程沒呼叫，額度照樣在默默燃燒",
+          "tag": "費用痛點",
+          "metric": "506 ★",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "工具清單吃額度",
+      "callout_body": "背滿沒用的工具說明書，每輪對話都在默默扣額度",
+      "code_lines": [
+        "# 每輪對話的固定 Token 開銷",
+        "Prompt + 所有已掛載 MCP 說明書 = 額度靜默燃燒"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "很多人買了每月 $20 美金的訂閱方案",
+        "常常覺得沒聊幾句就撞到額度上限",
+        "其實很多時候不是模型變笨",
+        "而是你同時掛了五六個 MCP 伺服器",
+        "光讀工具清單就把寶貴額度吃掉一大半",
+        "這點新手真的超容易踩雷"
+      ],
+      "spoken_clauses": [
+        "很多人買了每月二十美金的訂閱方案",
+        "常常覺得沒聊幾句就撞到額度上限",
+        "其實很多時候不是模型變笨",
+        "而是你同時掛了五六個MCP伺服器",
+        "光讀工具清單就把寶貴額度吃掉一大半",
+        "這點新手真的超容易踩雷"
+      ],
+      "spoken_paragraph": "很多人買了每月二十美金的訂閱方案，常常覺得沒聊幾句就撞到額度上限。其實很多時候不是模型變笨，而是你同時掛了五六個MCP伺服器，光讀工具清單就把寶貴額度吃掉一大半，這點新手真的超容易踩雷！",
+      "visual_title": "$20 訂閱秒撞額度真相",
+      "visual_subtitle": "同時掛載 5 到 6 個伺服器，新手最易踩雷",
+      "badge_text": "$20 月費 • 新手避坑",
+      "nodes": [
+        {
+          "label": "$20 訂閱方案",
+          "sub": "個人最常用月費級距，沒聊幾句就撞牆",
+          "tag": "成本基準",
+          "metric": "$20 / 月",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "常駐 6 個服務",
+          "sub": "一次掛太多伺服器導致工具清單過度膨",
+          "tag": "常見誤區",
+          "metric": "5-6 個同時開",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "清單吃掉額度",
+          "sub": "光讀工具描述就把寶貴額度吃掉一大半",
+          "tag": "真實元兇",
+          "metric": "63 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "新手高頻踩雷",
+          "sub": "誤以為模型變笨，其實是掛載策略出錯",
+          "tag": "避坑提醒",
+          "metric": "1,251 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "不是模型變笨了",
+      "callout_body": "同時開五六個 MCP 清單，光載入就吃掉大半額度",
+      "code_lines": [
+        "# 常見踩雷：一次常駐太多 MCP Server",
+        "mcpServers: [memory, git, docker, notion, slack, gmail]"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己最省成本的分工原則非常清楚",
+        "純改文稿或腦力激盪",
+        "直接開網頁版聊天最划算",
+        "要處理本機的 5 份訪談檔案",
+        "就靠 Claude Code 或 Codex 原生指令直接掃",
+        "因為內建讀寫最省 Token"
+      ],
+      "spoken_clauses": [
+        "所以我自己最省成本的分工原則非常清楚",
+        "純改文稿或腦力激盪",
+        "直接開網頁版聊天最划算",
+        "要處理本機的五份訪談檔案",
+        "就靠Claude Code或Codex原生指令直接掃",
+        "因為內建讀寫最省Token"
+      ],
+      "spoken_paragraph": "所以我自己最省成本的分工原則非常清楚：純改文稿或腦力激盪，直接開網頁版聊天最划算。要處理本機的五份訪談檔案，就靠Claude Code或Codex原生指令直接掃，因為內建讀寫最省Token！",
+      "visual_title": "省錢分工的黃金原則",
+      "visual_subtitle": "聊天用網頁版，本機 5 份檔案用原生指令",
+      "badge_text": "省 Token 策略 • 分層執行",
+      "nodes": [
+        {
+          "label": "網頁版聊天",
+          "sub": "純改文稿或腦力激盪直接開網頁最划算",
+          "tag": "輕量任務",
+          "metric": "506 ★",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "5 份訪談檔案",
+          "sub": "集中在本機資料夾方便指令一次性讀取",
+          "tag": "本地素材",
+          "metric": "5 份檔案",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "靠原生讀寫指令直接掃描，極省 Token",
+          "tag": "本機主力",
+          "metric": "1,251 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 原生指令",
+          "sub": "內建本地目錄操作能力，免掛多餘外掛",
+          "tag": "開發主力",
+          "metric": "710 Forks",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "原生讀寫最省錢",
+      "callout_body": "本機檔案交給內建指令直接掃描，別繞道外部工具",
+      "code_lines": [
+        "# 處理本機 5 份訪談稿：直接用原生讀寫",
+        "claude '整理本機資料夾內的 5 份訪談檔案重點'"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "第6章 工具比較與費用",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "只有真正需要跨系統自動同步的時候",
+        "例如把整理好的結論寫回 Notion 需求表",
+        "或是去 GitHub 抓修復紀錄",
+        "我才會把對應的 MCP 插上去",
+        "該用原生就原生",
+        "該外接再外接，你的 $20 訂閱才能真正花在刀口上"
+      ],
+      "spoken_clauses": [
+        "只有真正需要跨系統自動同步的時候",
+        "例如把整理好的結論寫回Notion需求表",
+        "或是去GitHub抓修復紀錄",
+        "我才會把對應的MCP插上去",
+        "該用原生就原生",
+        "該外接再外接，你的二十美金訂閱才能真正花在刀口上"
+      ],
+      "spoken_paragraph": "只有真正需要跨系統自動同步的時候，例如把整理好的結論寫回Notion需求表，或是去GitHub抓修復紀錄，我才會把對應的MCP插上去。該用原生就原生，該外接再外接，你的二十美金訂閱才能真正花在刀口上。",
+      "visual_title": "MCP 只用在跨系統同步",
+      "visual_subtitle": "原生優先、外接補位，把 $20 花在刀口上",
+      "badge_text": "精準掛載 • 刀口投資",
+      "nodes": [
+        {
+          "label": "寫回 Notion",
+          "sub": "將整理好的結論自動寫回 Notion 需求",
+          "tag": "跨系統寫入",
+          "metric": "63 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "抓 GitHub 紀錄",
+          "sub": "跨平台自動抓取最新程式碼修復紀錄",
+          "tag": "跨系統讀取",
+          "metric": "1,251 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "原生外接分流",
+          "sub": "該用原生就原生，需要同步再插 MCP",
+          "tag": "配置心法",
+          "metric": "710 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "$20 花在刀口",
+          "sub": "杜絕無效清單浪費，訂閱價值完全釋放",
+          "tag": "成本效益",
+          "metric": "$20 滿效",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "該外接才插上",
+      "callout_body": "跨系統寫回 Notion 或抓 GitHub 再啟用 MCP",
+      "code_lines": [
+        "uvx mcp-server-git",
+        "# 僅在寫回 Notion 需求表與抓 GitHub 紀錄時掛載"
+      ],
+      "pipeline_steps": [
+        "底層運作原理",
+        "從零設定與實測",
+        "四個基本功",
+        "第5章 進階自動化排程",
+        "第6章 工具比較與費用"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for MCP, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "實測這麼多案例",
+        "我看過不少新手興沖沖裝完 MCP",
+        "跑了兩天就喊不好用",
+        "甚至差點把資料搞砸",
+        "老實說這通常不是工具的問題",
+        "而是踩中了同樣三個地雷",
+        "接下來我們一次拆開來講",
+        "順便幫你把安全防線設好"
+      ],
+      "spoken_clauses": [
+        "實測這麼多案例",
+        "我看過不少新手興沖沖裝完MCP",
+        "跑了兩天就喊不好用",
+        "甚至差點把資料搞砸",
+        "老實說這通常不是工具的問題",
+        "而是踩中了同樣三個地雷",
+        "接下來我們一次拆開來講",
+        "順便幫你把安全防線設好"
+      ],
+      "spoken_paragraph": "實測這麼多案例，我看過不少新手興沖沖裝完MCP，跑了兩天就喊不好用，甚至差點把資料搞砸。老實說這通常不是工具的問題，而是踩中了同樣三個地雷。接下來我們一次拆開來講，順便幫你把安全防線設好。",
+      "visual_title": "MCP 新手三大地雷與防線",
+      "visual_subtitle": "不是工具不好用，而是缺少三道安全護欄",
+      "badge_text": "第 7 章 • 避坑與安全架構",
+      "nodes": [
+        {
+          "label": "記憶塞爆地雷",
+          "sub": "一次掛太多工具導致上下文空間被擠光",
+          "tag": "誤區 01",
+          "metric": "1,251 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "權限全開地雷",
+          "sub": "圖方便全開讀寫恐誤改到其他重要專案",
+          "tag": "誤區 02",
+          "metric": "710 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "無確認誤刪雷",
+          "sub": "關閉確認提示讓 AI 自行決定整批刪檔",
+          "tag": "誤區 03",
+          "metric": "285 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先設防線再上手",
+      "callout_body": "避開塞爆記憶、權限全開與無確認刪檔三大地雷",
+      "code_lines": [
+        "# MCP 安全實戰三防線",
+        "1. 按需掛載  |  2. 最小權限  |  3. 人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個最常見的誤區",
+        "就是一次掛太多 MCP 工具",
+        "把上下文整個塞爆",
+        "你想想看喔，AI 的記憶空間就像一張書桌",
+        "桌面就這麼大，你把十幾套說明書全攤在桌上",
+        "連寫週報的紙都沒地方放",
+        "表現當然直接變笨"
+      ],
+      "spoken_clauses": [
+        "第一個最常見的誤區",
+        "就是一次掛太多MCP工具",
+        "把上下文整個塞爆",
+        "你想想看喔，AI的記憶空間就像一張書桌",
+        "桌面就這麼大，你把十幾套說明書全攤在桌上",
+        "連寫週報的紙都沒地方放",
+        "表現當然直接變笨"
+      ],
+      "spoken_paragraph": "第一個最常見的誤區，就是一次掛太多MCP工具，把上下文整個塞爆！你想想看喔，AI的記憶空間就像一張書桌，桌面就這麼大，你把十幾套說明書全攤在桌上，連寫週報的紙都沒地方放，表現當然直接變笨。",
+      "visual_title": "誤區一：書桌被說明書塞爆",
+      "visual_subtitle": "十幾套 MCP 攤滿上下文，AI 寫週報就變笨",
+      "badge_text": "地雷 01 • 上下文過載",
+      "nodes": [
+        {
+          "label": "AI 記憶書桌",
+          "sub": "上下文容量固定，攤滿雜物就沒地方工",
+          "tag": "白話比喻",
+          "metric": "710 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "十幾套說明書",
+          "sub": "同時掛載過多 MCP 工具塞爆對話空間",
+          "tag": "問題根源",
+          "metric": "285 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "週報表現變笨",
+          "sub": "注意力被分散，連整理週報都容易出錯",
+          "tag": "直接後果",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "桌面空間有限",
+      "callout_body": "塞滿十幾份工具說明書，連寫週報的紙都沒處放",
+      "code_lines": [
+        "# AI 上下文記憶空間 = 一張固定大小的書桌",
+        "[10+ 套 MCP 說明書攤滿桌面] -> 週報品質直接變笨"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "所以第一條防線叫做按需掛載",
+        "在做產品週報的時候",
+        "只開檔案讀取、GitHub 跟 Notion 這幾個通道",
+        "其他像容器管理或發信工具全部先關掉",
+        "工具越精簡，AI 的注意力就越集中",
+        "產出的週報品質反而更精準"
+      ],
+      "spoken_clauses": [
+        "所以第一條防線叫做按需掛載",
+        "在做產品週報的時候",
+        "只開檔案讀取、GitHub跟Notion這幾個通道",
+        "其他像容器管理或發信工具全部先關掉",
+        "工具越精簡，AI的注意力就越集中",
+        "產出的週報品質反而更精準"
+      ],
+      "spoken_paragraph": "所以第一條防線叫做按需掛載。在做產品週報的時候，只開檔案讀取、GitHub跟Notion這幾個通道，其他像容器管理或發信工具全部先關掉。工具越精簡，AI的注意力就越集中，產出的週報品質反而更精準！",
+      "visual_title": "防線一：按需掛載保持精簡",
+      "visual_subtitle": "只開週報必需通道，關掉無關工具更精準",
+      "badge_text": "安全防線 01 • 按需啟用",
+      "nodes": [
+        {
+          "label": "檔案讀取通道",
+          "sub": "讀取本機訪談稿作為週報核心輸入素材",
+          "tag": "保留開啟",
+          "metric": "285 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 通道",
+          "sub": "拉取專案最新進度與重點程式碼修復",
+          "tag": "保留開啟",
+          "metric": "0 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Notion 通道",
+          "sub": "將產出週報精準寫入團隊指定頁面",
+          "tag": "保留開啟",
+          "metric": "37 HN pts",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "關閉容器發信",
+          "sub": "先關掉無關工具讓 AI 注意力更集中",
+          "tag": "果斷停用",
+          "metric": "92,005 ★",
+          "icon": "docker",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "工具越少越專注",
+      "callout_body": "寫週報只開讀檔、GitHub 與 Notion，關掉容器發信",
+      "code_lines": [
+        "# 產品週報精簡通道配置",
+        "ON: [filesystem, github, notion] | OFF: [docker, gmail]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S4.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep03_mcp_starter/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個致命誤區",
+        "就是圖方便直接把讀寫權限全開",
+        "千萬不要一開始就把權限全開",
+        "這就像把公司大門跟保險箱鑰匙",
+        "直接交給第一天來報到的實習生",
+        "萬一 AI 誤判指令去改到別的專案頁面",
+        "事後真的會救不回來"
+      ],
+      "spoken_clauses": [
+        "第二個致命誤區",
+        "就是圖方便直接把讀寫權限全開",
+        "千萬不要一開始就把權限全開",
+        "這就像把公司大門跟保險箱鑰匙",
+        "直接交給第一天來報到的實習生",
+        "萬一AI誤判指令去改到別的專案頁面",
+        "事後真的會救不回來"
+      ],
+      "spoken_paragraph": "第二個致命誤區，就是圖方便直接把讀寫權限全開！千萬不要一開始就把權限全開！這就像把公司大門跟保險箱鑰匙，直接交給第一天來報到的實習生，萬一AI誤判指令去改到別的專案頁面，事後真的會救不回來。",
+      "visual_title": "誤區二：千萬別把權限全開",
+      "visual_subtitle": "別把大門與保險箱鑰匙交給第一天實習生",
+      "badge_text": "地雷 02 • 權限失控風險",
+      "nodes": [
+        {
+          "label": "讀寫權限全開",
+          "sub": "圖省事一次開放整個工作區的寫入能力",
+          "tag": "致命誤區",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "實習生拿鑰匙",
+          "sub": "像把大門與保險箱鑰匙交給首日實習生",
+          "tag": "白話比喻",
+          "metric": "37 HN pts",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "誤改別的專案",
+          "sub": "AI 誤判指令覆蓋其他頁面事後難復原",
+          "tag": "嚴重後果",
+          "metric": "92,005 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "誤判恐救不回",
+      "callout_body": "AI 一旦誤判改到別的專案頁面，事後真的救不回來",
+      "code_lines": [
+        "# 致命操作：圖方便開放全域讀寫權限",
+        "ALLOW_ALL_WRITE=true  # 高風險禁止直接開啟"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "建立第二條防線很簡單",
+        "叫做最小權限原則",
+        "在串接 Notion 或 GitHub 時",
+        "記得只授權給週報專用的那一個頁面",
+        "能給唯讀權限的地方",
+        "就絕對不要開寫入或修改",
+        "把 AI 的活動範圍穩穩鎖在安全圍欄裡"
+      ],
+      "spoken_clauses": [
+        "建立第二條防線很簡單",
+        "叫做最小權限原則",
+        "在串接Notion或GitHub時",
+        "記得只授權給週報專用的那一個頁面",
+        "能給唯讀權限的地方",
+        "就絕對不要開寫入或修改",
+        "把AI的活動範圍穩穩鎖在安全圍欄裡"
+      ],
+      "spoken_paragraph": "建立第二條防線很簡單，叫做最小權限原則。在串接Notion或GitHub時，記得只授權給週報專用的那一個頁面，能給唯讀權限的地方，就絕對不要開寫入或修改！把AI的活動範圍穩穩鎖在安全圍欄裡。",
+      "visual_title": "防線二：最小權限安全圍欄",
+      "visual_subtitle": "只開週報單頁授權，能給唯讀就絕不給寫入",
+      "badge_text": "安全防線 02 • 最小權限",
+      "nodes": [
+        {
+          "label": "週報單頁授權",
+          "sub": "串接 Notion 時僅開放週報專用那一頁",
+          "tag": "範圍鎖定",
+          "metric": "37 HN pts",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "優先給予唯讀",
+          "sub": "能給唯讀權限的地方絕不開寫入或修改",
+          "tag": "權限分級",
+          "metric": "92,005 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "安全圍欄隔離",
+          "sub": "把 AI 的活動範圍穩穩鎖在可控邊界內",
+          "tag": "防禦效果",
+          "metric": "14,440 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "鎖死活動邊界",
+      "callout_body": "只授權週報專屬頁面，能給唯讀就絕不開寫入修改",
+      "code_lines": [
+        "# 最小權限原則設定",
+        "notion_page: 'weekly_report_only' | github_mode: 'read_only'"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個也是最驚險的誤區",
+        "就是沒設定刪改前的人工確認",
+        "前陣子有朋友跟我分享",
+        "他讓 AI 自動整理資料夾",
+        "因為關掉了確認提示",
+        "AI 覺得舊訪談稿太佔空間",
+        "竟然直接幫他整批刪掉",
+        "真的嚇出一身冷汗"
+      ],
+      "spoken_clauses": [
+        "第三個也是最驚險的誤區",
+        "就是沒設定刪改前的人工確認",
+        "前陣子有朋友跟我分享",
+        "他讓AI自動整理資料夾",
+        "因為關掉了確認提示",
+        "AI覺得舊訪談稿太佔空間",
+        "竟然直接幫他整批刪掉",
+        "真的嚇出一身冷汗"
+      ],
+      "spoken_paragraph": "第三個也是最驚險的誤區，就是沒設定刪改前的人工確認！前陣子有朋友跟我分享，他讓AI自動整理資料夾，因為關掉了確認提示，AI覺得舊訪談稿太佔空間，竟然直接幫他整批刪掉，真的嚇出一身冷汗！",
+      "visual_title": "誤區三：關閉刪改人工確認",
+      "visual_subtitle": "沒設確認門檻，AI 直接整批刪光舊訪談稿",
+      "badge_text": "地雷 03 • 自動刪檔驚魂",
+      "nodes": [
+        {
+          "label": "關掉確認提示",
+          "sub": "讓 AI 自動整理資料夾卻取消了審核卡",
+          "tag": "危險設定",
+          "metric": "92,005 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "AI 自主清理",
+          "sub": "模型覺得舊訪談稿太佔空間竟主動刪除",
+          "tag": "意外行為",
+          "metric": "14,440 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "整批刪除檔案",
+          "sub": "歷史訪談資料一口氣消失嚇出一身冷汗",
+          "tag": "真實案例",
+          "metric": "92,489 ★",
+          "icon": "terminal",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "自動刪改太驚險",
+      "callout_body": "關掉確認提示整理資料夾，AI 竟然直接整批刪檔",
+      "code_lines": [
+        "# 驚險實例：關閉人工確認提示",
+        "auto_confirm_delete: true  # AI 認定舊檔佔空間整批移除"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以第三條防線一定要記牢",
+        "讀取資料可以自動放行",
+        "寫入跟刪除必須卡一道人工點頭",
+        "不管你用哪一套工具",
+        "設定裡都要保留寫入前詢問的開關",
+        "每次要覆蓋 Notion 內容或刪除檔案時",
+        "先看一眼再按同意"
+      ],
+      "spoken_clauses": [
+        "所以第三條防線一定要記牢",
+        "讀取資料可以自動放行",
+        "寫入跟刪除必須卡一道人工點頭",
+        "不管你用哪一套工具",
+        "設定裡都要保留寫入前詢問的開關",
+        "每次要覆蓋Notion內容或刪除檔案時",
+        "先看一眼再按同意"
+      ],
+      "spoken_paragraph": "所以第三條防線一定要記牢：讀取資料可以自動放行，寫入跟刪除必須卡一道人工點頭！不管你用哪一套工具，設定裡都要保留寫入前詢問的開關，每次要覆蓋Notion內容或刪除檔案時，先看一眼再按同意。",
+      "visual_title": "防線三：寫刪必經人工點頭",
+      "visual_subtitle": "讀取自動放行省時間，覆蓋刪除必先按同意",
+      "badge_text": "安全防線 03 • 人工把關",
+      "nodes": [
+        {
+          "label": "讀取自動放行",
+          "sub": "純讀取資料不改動內容，自動執行最省",
+          "tag": "效率兼顧",
+          "metric": "14,440 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "寫入刪除卡關",
+          "sub": "覆蓋 Notion 或刪檔前強制跳出確認詢",
+          "tag": "硬性開關",
+          "metric": "92,489 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "人工檢視同意",
+          "sub": "每次變動都由人先看一眼確認再按同意",
+          "tag": "最終保險",
+          "metric": "12,018 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "讀放行、寫確認",
+      "callout_body": "保留寫入前詢問開關，覆蓋或刪檔前先看眼按同意",
+      "code_lines": [
+        "# 讀寫分離確認策略",
+        "read: auto_allow  |  write_and_delete: require_approval"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "第7章 三個誤區與防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "另外給大家一個實戰小習慣",
+        "就是善用版本紀錄來做備份",
+        "就算哪天真的手滑按太快",
+        "一秒就能把舊版本救回來",
+        "只要守住按需掛載",
+        "最小權限跟人工確認這三條防線",
+        "你用起 MCP 就會既有效率又完全不用提心吊膽"
+      ],
+      "spoken_clauses": [
+        "另外給大家一個實戰小習慣",
+        "就是善用版本紀錄來做備份",
+        "就算哪天真的手滑按太快",
+        "一秒就能把舊版本救回來",
+        "只要守住按需掛載",
+        "最小權限跟人工確認這三條防線",
+        "你用起MCP就會既有效率又完全不用提心吊膽"
+      ],
+      "spoken_paragraph": "另外給大家一個實戰小習慣，就是善用版本紀錄來做備份。就算哪天真的手滑按太快，一秒就能把舊版本救回來。只要守住按需掛載、最小權限跟人工確認這三條防線，你用起MCP就會既有效率又完全不用提心吊膽。",
+      "visual_title": "版本備份加三道防線總結",
+      "visual_subtitle": "手滑一秒救回舊版，用 MCP 安心又高效",
+      "badge_text": "安全閉環 • 實戰好習慣",
+      "nodes": [
+        {
+          "label": "版本紀錄備份",
+          "sub": "養成版本備份習慣，手滑一秒救回舊檔",
+          "tag": "實戰習慣",
+          "metric": "92,489 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "按需掛載工具",
+          "sub": "只開當下所需通道，省額度又保準度",
+          "tag": "防線 01",
+          "metric": "12,018 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "最小權限原則",
+          "sub": "單頁授權加唯讀優先，鎖死操作圍欄",
+          "tag": "防線 02",
+          "metric": "506 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "人工確認把關",
+          "sub": "寫入與刪除動作必經人工點頭才執行",
+          "tag": "防線 03",
+          "metric": "63 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三防線加一備份",
+      "callout_body": "守住三條防線配版本紀錄，效率高又不用提心吊膽",
+      "code_lines": [
+        "git log --oneline -n 5",
+        "# 善用版本紀錄備份，手滑按太快一秒救回舊版"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "聊到這裡，相信你對 MCP 已經有完全不一樣的體會了",
+        "為了怕大家聽完覺得很有道理",
+        "明天打開電腦卻不知道從哪裡下手",
+        "我直接幫你整理好一份五步行動清單",
+        "就算完全不會寫程式也能照著一步步開始"
+      ],
+      "spoken_clauses": [
+        "聊到這裡，相信你對MCP已經有完全不一樣的體會了",
+        "為了怕大家聽完覺得很有道理",
+        "明天打開電腦卻不知道從哪裡下手",
+        "我直接幫你整理好一份五步行動清單",
+        "就算完全不會寫程式也能照著一步步開始"
+      ],
+      "spoken_paragraph": "聊到這裡，相信你對MCP已經有完全不一樣的體會了！為了怕大家聽完覺得很有道理，明天打開電腦卻不知道從哪裡下手，我直接幫你整理好一份五步行動清單，就算完全不會寫程式也能照著一步步開始。",
+      "visual_title": "零基礎五步實戰行動清單",
+      "visual_subtitle": "不寫程式也能照表操課，明天打開電腦就開跑",
+      "badge_text": "第 8 章 • 五步上手路線",
+      "nodes": [
+        {
+          "label": "鎖定重複任務",
+          "sub": "挑每週固定雜事並建專屬資料夾畫邊界",
+          "tag": "Step 1-2",
+          "metric": "12,018 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "精簡掛載服務",
+          "sub": "只裝最需要的 1 到 2 個官方 MCP 工具",
+          "tag": "Step 3",
+          "metric": "506 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "鎖權限開確認",
+          "sub": "鎖死單頁授權並開啟寫入前人工確認",
+          "tag": "Step 4",
+          "metric": "63 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "打包成 Skill",
+          "sub": "手動跑順後加上記憶模組與每週排程",
+          "tag": "Step 5",
+          "metric": "1,251 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "明天就能直接跑",
+      "callout_body": "照著五步行動清單推進，不會寫程式也能輕鬆落地",
+      "code_lines": [
+        "# 五步行動清單",
+        "1.挑重複任務 -> 2.建專屬夾 -> 3.掛 1-2 個 -> 4.鎖權限 -> 5.變 Skill"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先挑一個你每週固定要做的重複整理工作",
+        "像今天示範的彙整 5 份訪談稿寫週報",
+        "千萬別一上來就想做大系統",
+        "第二步，在電腦裡建一個乾淨的專屬資料夾",
+        "把參考文件跟 CLAUDE.md 規則檔放進去",
+        "畫出工作邊界"
+      ],
+      "spoken_clauses": [
+        "第一步，先挑一個你每週固定要做的重複整理工作",
+        "像今天示範的彙整五份訪談稿寫週報",
+        "千萬別一上來就想做大系統",
+        "第二步，在電腦裡建一個乾淨的專屬資料夾",
+        "把參考文件跟Claude點MD規則檔放進去",
+        "畫出工作邊界"
+      ],
+      "spoken_paragraph": "第一步，先挑一個你每週固定要做的重複整理工作，像今天示範的彙整五份訪談稿寫週報，千萬別一上來就想做大系統。第二步，在電腦裡建一個乾淨的專屬資料夾，把參考文件跟Claude點MD規則檔放進去，畫出工作邊界。",
+      "visual_title": "步驟一二：定任務、畫邊界",
+      "visual_subtitle": "從每週 5 份訪談週報切入，建專屬資料夾",
+      "badge_text": "Step 1-2 • 乾淨起步",
+      "nodes": [
+        {
+          "label": "每週固定雜事",
+          "sub": "挑像彙整 5 份訪談寫週報這種重複任務",
+          "tag": "第一步",
+          "metric": "5 份訪談稿",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "建專屬資料夾",
+          "sub": "建立乾淨目錄只放參考文件隔離無關檔",
+          "tag": "第二步",
+          "metric": "63 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "放入規則檔清楚定義格式與執行邊界",
+          "tag": "核心規則",
+          "metric": "1,251 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別先做大系統",
+      "callout_body": "用專屬資料夾配 CLAUDE.md，穩穩畫出工作邊界",
+      "code_lines": [
+        "mkdir weekly-report && cd weekly-report",
+        "touch CLAUDE.md  # 放入 5 份訪談稿與執行規則檔"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "MCP",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，只選最需要的 1 到 2 個官方 MCP 掛上去",
+        "例如先從檔案讀取或 Notion 開始",
+        "用 npx 指令就能跑起來",
+        "第四步，把權限鎖死在專屬頁面",
+        "並且務必打開寫入前的人工確認開關，先求穩再求快"
+      ],
+      "spoken_clauses": [
+        "第三步，只選最需要的一到兩個官方MCP掛上去",
+        "例如先從檔案讀取或Notion開始",
+        "用NPX指令就能跑起來",
+        "第四步，把權限鎖死在專屬頁面",
+        "並且務必打開寫入前的人工確認開關，先求穩再求快"
+      ],
+      "spoken_paragraph": "第三步，只選最需要的一到兩個官方MCP掛上去，例如先從檔案讀取或Notion開始，用NPX指令就能跑起來。第四步，把權限鎖死在專屬頁面，並且務必打開寫入前的人工確認開關，先求穩再求快。",
+      "visual_title": "步驟三四：精簡掛載鎖權限",
+      "visual_subtitle": "只裝 1 到 2 個官方 MCP，開確認先求穩",
+      "badge_text": "Step 3-4 • 穩健上線",
+      "nodes": [
+        {
+          "label": "官方 MCP",
+          "sub": "只挑最需要的 1 到 2 個，如讀檔或",
+          "tag": "第三步",
+          "metric": "1-2 個上限",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "npx 一行啟動",
+          "sub": "終端機直接透過 npx 指令快速跑起來",
+          "tag": "快速部署",
+          "metric": "npx 執行",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死專屬頁面",
+          "sub": "權限只給週報頁面，嚴防越界改動資料",
+          "tag": "第四步",
+          "metric": "710 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "寫入人工確認",
+          "sub": "務必打開寫入前確認開關，先求穩再求",
+          "tag": "安全開關",
+          "metric": "285 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先求穩再求快",
+      "callout_body": "用 npx 跑起 1 到 2 個官方服務，鎖死頁面並開確認",
+      "code_lines": [
+        "npx -y @modelcontextprotocol/server-memory",
+        "# 僅掛載 1-2 個官方 MCP，鎖定單頁權限並開啟確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第五步，等你手動跑順兩三次之後",
+        "再把步驟打包成固定 Skill",
+        "甚至加上記憶模組跟每週排程",
+        "老實講，這五步走完根本不需要高深程式基礎",
+        "重點是親自體驗一次 AI",
+        "幫你把跨系統雜事跑完的成就感"
+      ],
+      "spoken_clauses": [
+        "第五步，等你手動跑順兩三次之後",
+        "再把步驟打包成固定Skill",
+        "甚至加上記憶模組跟每週排程",
+        "老實講，這五步走完根本不需要高深程式基礎",
+        "重點是親自體驗一次AI",
+        "幫你把跨系統雜事跑完的成就感"
+      ],
+      "spoken_paragraph": "第五步，等你手動跑順兩三次之後，再把步驟打包成固定Skill，甚至加上記憶模組跟每週排程。老實講，這五步走完根本不需要高深程式基礎，重點是親自體驗一次AI幫你把跨系統雜事跑完的成就感！",
+      "visual_title": "步驟五：打包 Skill 自動跑",
+      "visual_subtitle": "手動跑順兩三次，再加記憶模組與每週排程",
+      "badge_text": "Step 5 • 流程自動化",
+      "nodes": [
+        {
+          "label": "手動跑順 3",
+          "sub": "先實跑兩三次確認流程順暢且產出穩定",
+          "tag": "穩定驗證",
+          "metric": "2-3 次實跑",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "打包成 Skill",
+          "sub": "把驗證過的步驟封裝成固定可重複呼叫",
+          "tag": "標準封裝",
+          "metric": "710 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "掛載記憶模組",
+          "sub": "接入官方 Memory 服務累積跨週工作脈",
+          "tag": "記憶升級",
+          "metric": "285 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "每週定時排程",
+          "sub": "讓跨系統繁瑣雜事按週自動跑完省心力",
+          "tag": "自動排程",
+          "metric": "0 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免程式也能跑通",
+      "callout_body": "親自體驗一次 AI 跑完跨系統雜事的真實成就感",
+      "code_lines": [
+        "npx -y @modelcontextprotocol/server-memory",
+        "# 手動跑順 2-3 次後，封裝 Skill + 記憶模組 + 每週排程"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "而且我這幾個月還有個更深的體會",
+        "當工具幫你把繁瑣的資料搬運接手過去之後",
+        "AI 其實不只是執行助理",
+        "它更像是你的隨身家教",
+        "遇到不懂的設定或報錯",
+        "直接問它為什麼這樣設計",
+        "你每天都在邊做邊升級"
+      ],
+      "spoken_clauses": [
+        "而且我這幾個月還有個更深的體會",
+        "當工具幫你把繁瑣的資料搬運接手過去之後",
+        "AI其實不只是執行助理",
+        "它更像是你的隨身家教",
+        "遇到不懂的設定或報錯",
+        "直接問它為什麼這樣設計",
+        "你每天都在邊做邊升級"
+      ],
+      "spoken_paragraph": "而且我這幾個月還有個更深的體會：當工具幫你把繁瑣的資料搬運接手過去之後，AI其實不只是執行助理，它更像是你的隨身家教！遇到不懂的設定或報錯，直接問它為什麼這樣設計？你每天都在邊做邊升級。",
+      "visual_title": "AI 是助理更是隨身家教",
+      "visual_subtitle": "交出繁瑣資料搬運，遇到報錯邊問邊升級",
+      "badge_text": "思維升級 • 邊做邊學",
+      "nodes": [
+        {
+          "label": "接手資料搬運",
+          "sub": "把繁瑣的整理與同步全部交給工具執行",
+          "tag": "執行助理",
+          "metric": "710 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "隨身技術家教",
+          "sub": "遇到不懂的設定檔或報錯直接問為什麼",
+          "tag": "即時解惑",
+          "metric": "285 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "邊做邊升能力",
+          "sub": "每次排錯都在累積底層認知，每天都在",
+          "tag": "複利成長",
+          "metric": "0 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "問原因成長最快",
+      "callout_body": "遇到不懂的設定或報錯直接問它，每天都在邊做邊升級",
+      "code_lines": [
+        "# 把報錯當成學習機會",
+        "claude '解釋這個設定為何報錯，並告訴我背後設計邏輯'"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "說真的現在會用 Agent",
+        "工具的人跟還在純複製貼上的人",
+        "效率差距已經越拉越開了",
+        "不要被那些看起來很嚇人的英文縮寫唬住",
+        "照著今天講的 USB-C 轉接頭邏輯動手試一次",
+        "你會發現真的比想像中簡單很多"
+      ],
+      "spoken_clauses": [
+        "說真的現在會用Agent",
+        "工具的人跟還在純複製貼上的人",
+        "效率差距已經越拉越開了",
+        "不要被那些看起來很嚇人的英文縮寫唬住",
+        "照著今天講的USB-C轉接頭邏輯動手試一次",
+        "你會發現真的比想像中簡單很多"
+      ],
+      "spoken_paragraph": "說真的，現在會用Agent工具的人跟還在純複製貼上的人，效率差距已經越拉越開了。不要被那些看起來很嚇人的英文縮寫唬住，照著今天講的USB-C轉接頭邏輯動手試一次，你會發現真的比想像中簡單很多。",
+      "visual_title": "Agent 與複製貼上的差距",
+      "visual_subtitle": "別被英文縮寫唬住，照 USB-C 邏輯動手試",
+      "badge_text": "效率分水嶺 • 動手實踐",
+      "nodes": [
+        {
+          "label": "純複製貼上",
+          "sub": "停留在手動搬運文字，日常效率逐漸落",
+          "tag": "舊工作法",
+          "metric": "285 ★",
+          "icon": "chatgpt",
+          "trend": "down"
+        },
+        {
+          "label": "Agent 工具流",
+          "sub": "直接呼叫本機與外部系統，效率差距越",
+          "tag": "新工作法",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "USB-C 邏輯",
+          "sub": "別被英文縮寫嚇到，動手試一次其實很",
+          "tag": "白話心法",
+          "metric": "37 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "動手比想像簡單",
+      "callout_body": "照著 USB-C 轉接頭邏輯試一次，跨過效率分水嶺",
+      "code_lines": [
+        "# 跨過效率分水嶺的關鍵思維",
+        "MCP = AI 時代的 USB-C 統一轉接頭"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後我也很好奇大家的現況",
+        "歡迎在下方留言告訴我：你現在平常使用 AI",
+        "是還停留在網頁聊天視窗複製貼上",
+        "還是已經開始用 Claude Code",
+        "或 MCP 跑自己的工作流了",
+        "不管在哪一階段或卡在哪一步",
+        "都很歡迎留言聊聊"
+      ],
+      "spoken_clauses": [
+        "最後我也很好奇大家的現況",
+        "歡迎在下方留言告訴我：你現在平常使用AI",
+        "是還停留在網頁聊天視窗複製貼上",
+        "還是已經開始用Claude Code",
+        "或MCP跑自己的工作流了",
+        "不管在哪一階段或卡在哪一步",
+        "都很歡迎留言聊聊"
+      ],
+      "spoken_paragraph": "最後我也很好奇大家的現況，歡迎在下方留言告訴我：你現在平常使用AI，是還停留在網頁聊天視窗複製貼上，還是已經開始用Claude Code或MCP跑自己的工作流了？不管在哪一階段或卡在哪一步，都很歡迎留言聊聊！",
+      "visual_title": "留言分享你的 AI 階段",
+      "visual_subtitle": "還在網頁複製貼上，還是已跑起工作流？",
+      "badge_text": "觀眾互動 • 留言交流",
+      "nodes": [
+        {
+          "label": "網頁聊天階段",
+          "sub": "目前以對話視窗提問與手動複製貼上為",
+          "tag": "階段 A",
+          "metric": "0 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "已開始在終端機直接操作本機檔案跑任",
+          "tag": "階段 B",
+          "metric": "37 HN pts",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 工作流",
+          "sub": "串接外部工具自動完成跨系統日常流程",
+          "tag": "階段 C",
+          "metric": "92,005 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "歡迎下方留言",
+      "callout_body": "不管目前在哪一階段或卡在哪一步，都很歡迎留言聊",
+      "code_lines": [
+        "# 下方留言區聊聊你的現況",
+        "A: 網頁視窗複製貼上  |  B: 已用 Claude Code 或 MCP"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for MCP, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "第8章 五步行動清單",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果鋪天蓋地的 AI 資訊讓你覺得有點",
+        "overwhelming",
+        "我的目標就是成為你最省時間的 AI 資訊來源",
+        "歡迎加入我們的 Skool AI 實戰營一起練",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果鋪天蓋地的AI資訊讓你覺得有點",
+        "overwhelming",
+        "我的目標就是成為你最省時間的AI資訊來源",
+        "歡迎加入我們的Skool AI實戰營一起練",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果鋪天蓋地的AI資訊讓你覺得有點overwhelming，我的目標就是成為你最省時間的AI資訊來源，歡迎加入我們的Skool AI實戰營一起練。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營",
+      "visual_subtitle": "篩選最省時間的 AI 資訊，歡迎按讚訂閱",
+      "badge_text": "社群共學 • 我們下次見",
+      "nodes": [
+        {
+          "label": "省時 AI 資訊",
+          "sub": "幫你過濾鋪天蓋地的新知，不再焦慮淹",
+          "tag": "頻道使命",
+          "metric": "37 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "加入社群一起交流最新工具與實戰工作",
+          "tag": "社群共學",
+          "metric": "92,005 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是我持續創作實測內容的最大",
+          "tag": "我們下次見",
+          "metric": "14,440 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一起實戰少走彎路",
+      "callout_body": "按讚、訂閱加分享是持續創作動力，我們下次見！",
+      "code_lines": [
+        "# Ricky Huang (@rickyhuang)",
+        "Skool AI 實戰營 • 按讚 + 訂閱 + 分享"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "別再複製貼上了！用 MCP 讓 AI 自動幫你寫完每週報告 #Shorts",
+  "short_hook_banner": "MCP 實戰",
+  "short_cta_target_title": "MCP 新手教學，非技術人員也能上手的 AI 串接實戰",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "hook",
+      "clauses": [
+        "還在把訪談稿一段一段貼進網頁版嗎",
+        "教你一招讓 AI 自己搞定"
+      ],
+      "spoken_clauses": [
+        "還在把訪談稿一段一段貼進網頁版嗎",
+        "教你一招讓AI自己搞定"
+      ],
+      "spoken_paragraph": "還在把訪談稿一段一段貼進網頁版嗎？教你一招讓AI自己搞定！",
+      "headline": "別再手動複製貼上",
+      "sub_caption": "週報整理其實能讓 AI 自動跑",
+      "highlight_badge": "痛點直擊",
+      "nodes": [
+        {
+          "label": "網頁聊天窗",
+          "sub": "只能問答不能動手改",
+          "tag": "舊做法",
+          "metric": "92,489 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "複製貼上",
+          "sub": "每週耗掉整個下午",
+          "tag": "痛點",
+          "metric": "92,489 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "repo: modelcontextprotocol/servers",
+        "Stars: 92,489 | Forks: 12,018"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "破 9 萬星的 MCP",
+        "就像幫 AI 裝上 USB-C 轉接頭"
+      ],
+      "spoken_clauses": [
+        "破九萬星的MCP",
+        "就像幫AI裝上USB-C轉接頭"
+      ],
+      "spoken_paragraph": "破九萬星的MCP，就像幫AI裝上USB-C轉接頭。",
+      "headline": "AI 的標準插座",
+      "sub_caption": "插上就能讀寫外部系統與資料",
+      "highlight_badge": "核心原理",
+      "nodes": [
+        {
+          "label": "AI 模型",
+          "sub": "聰明但沒手腳的大腦",
+          "tag": "大腦",
+          "metric": "12,018 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 協議",
+          "sub": "統一規格的轉接頭",
+          "tag": "插座",
+          "metric": "12,018 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Target: Zero coding experience required",
+        "Outcome: Save hours every week automatically"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "像寫產品週報，以前要人工比對 5",
+        "份訪談跟開發修復進度"
+      ],
+      "spoken_clauses": [
+        "像寫產品週報，以前要人工比對五",
+        "份訪談跟開發修復進度"
+      ],
+      "spoken_paragraph": "像寫產品週報，以前要人工比對五份訪談跟開發修復進度。",
+      "headline": "真實週報實測",
+      "sub_caption": "從讀訪談到寫回團隊頁面一條龍",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "5 份訪談稿",
+          "sub": "本地資料夾客戶逐字稿",
+          "tag": "輸入",
+          "metric": "506 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "GitHub",
+          "sub": "抓出本週修復紀錄",
+          "tag": "進度",
+          "metric": "506 ★",
+          "icon": "git",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Step 3: Receive MCP result or error message",
+        "Auto-Heal: Parse error -> Fix payload -> Retry"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "一行指令接上",
+        "AI 就能自己比對完直接寫回 Notion"
+      ],
+      "spoken_clauses": [
+        "一行指令接上",
+        "AI就能自己比對完直接寫回Notion"
+      ],
+      "spoken_paragraph": "一行指令接上，AI就能自己比對完直接寫回Notion！",
+      "headline": "一鍵打通跨系統",
+      "sub_caption": "免寫複雜程式直接跨平台同步",
+      "highlight_badge": "自動寫回",
+      "nodes": [
+        {
+          "label": "執行引擎",
+          "sub": "本地到雲端自動串接",
+          "tag": "執行",
+          "metric": "63 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Notion",
+          "sub": "直接產出結構化週報",
+          "tag": "輸出",
+          "metric": "63 Forks",
+          "icon": "notion",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Scan: 5 local customer interview transcripts",
+        "Filter: Pain points mentioned by >= 3 users (<10s)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "把它打包成 Skill 加記憶模組",
+        "每週五在背景自動生好草稿等你"
+      ],
+      "spoken_clauses": [
+        "把它打包成Skill加記憶模組",
+        "每週五在背景自動生好草稿等你"
+      ],
+      "spoken_paragraph": "把它打包成Skill加記憶模組，每週五在背景自動生好草稿等你！",
+      "headline": "每週五自動交卷",
+      "sub_caption": "Skill 加排程免去重複下指令",
+      "highlight_badge": "進階排程",
+      "nodes": [
+        {
+          "label": "Skill 技能",
+          "sub": "寫死標準作業流程",
+          "tag": "封裝",
+          "metric": "1,251 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "定時排程",
+          "sub": "週五自動產出草稿",
+          "tag": "自動",
+          "metric": "1,251 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 固定欄位：用戶痛點 | 開發進度 | 待辦狀態",
+        "- 語氣：客觀簡明、每條附來源編號"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "但別什麼都掛 MCP",
+        "本地操作用內建指令",
+        "才能省下 $20 額度"
+      ],
+      "spoken_clauses": [
+        "但別什麼都掛MCP",
+        "本地操作用內建指令",
+        "才能省下二十美金額度"
+      ],
+      "spoken_paragraph": "但別什麼都掛MCP！本地操作用內建指令，才能省下二十美金額度。",
+      "headline": "$20 額度別亂燒",
+      "sub_caption": "本地用原生指令，跨系統再接 MCP",
+      "highlight_badge": "省錢分工",
+      "nodes": [
+        {
+          "label": "原生指令",
+          "sub": "本機掃檔案最省 Token",
+          "tag": "省額度",
+          "metric": "710 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "按需外接",
+          "sub": "連 Notion 再插轉接頭",
+          "tag": "跨系統",
+          "metric": "710 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "[Worker A] 讀取本地 5 份訪談稿 -> 提煉痛點",
+        "[Worker B] 呼叫 Git MCP 抓取本週 PR -> 產出清單",
+        "[Merge] 兩路完成後自動交叉比對彙整"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "新手最常踩的坑就是一次掛十幾個工具",
+        "把 AI 記憶塞爆反而變笨"
+      ],
+      "spoken_clauses": [
+        "新手最常踩的坑就是一次掛十幾個工具",
+        "把AI記憶塞爆反而變笨"
+      ],
+      "spoken_paragraph": "新手最常踩的坑就是一次掛十幾個工具，把AI記憶塞爆反而變笨！",
+      "headline": "工具太多反而降智",
+      "sub_caption": "說明書佔滿桌面讓模型判斷失準",
+      "highlight_badge": "避坑地雷",
+      "nodes": [
+        {
+          "label": "過載工具",
+          "sub": "十幾個說明書塞爆記憶",
+          "tag": "誤區",
+          "metric": "285 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "按需掛載",
+          "sub": "只開週報需要的那幾個",
+          "tag": "解法",
+          "metric": "285 ★",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# 實測對比：雙執行引擎 x MCP",
+        "Claude Code -> MCP 生態成熟、多工具協調極滑順",
+        "Codex       -> 交替混用執行引擎，依任務分工搭配"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "還有千萬別把讀寫權限全開",
+        "刪檔跟覆蓋頁面一定要設人工確認"
+      ],
+      "spoken_clauses": [
+        "還有千萬別把讀寫權限全開",
+        "刪檔跟覆蓋頁面一定要設人工確認"
+      ],
+      "spoken_paragraph": "還有千萬別把讀寫權限全開，刪檔跟覆蓋頁面一定要設人工確認！",
+      "headline": "死守兩條安全防線",
+      "sub_caption": "最小權限原則加上寫入前人工點頭",
+      "highlight_badge": "安全設定",
+      "nodes": [
+        {
+          "label": "最小權限",
+          "sub": "只授權單一週報頁面",
+          "tag": "防線",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "人工確認",
+          "sub": "寫入覆蓋前必須點頭",
+          "tag": "把關",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# AI 上下文記憶空間 = 一張固定大小的書桌",
+        "[10+ 套 MCP 說明書攤滿桌面] -> 週報品質直接變笨"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "明天就能開始，挑一件重複工作",
+        "鎖定資料夾、只掛一個工具試跑"
+      ],
+      "spoken_clauses": [
+        "明天就能開始，挑一件重複工作",
+        "鎖定資料夾、只掛一個工具試跑"
+      ],
+      "spoken_paragraph": "明天就能開始：挑一件重複工作、鎖定資料夾、只掛一個工具試跑。",
+      "headline": "明天立刻動手試",
+      "sub_caption": "不會寫程式也能五步升級工作流",
+      "highlight_badge": "行動清單",
+      "nodes": [
+        {
+          "label": "挑重複事",
+          "sub": "從每週週報開始試水溫",
+          "tag": "第一步",
+          "metric": "37 HN pts",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "鎖定邊界",
+          "sub": "畫好資料夾與規則檔",
+          "tag": "第二步",
+          "metric": "37 HN pts",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# 五步行動清單",
+        "1.挑重複任務 -> 2.建專屬夾 -> 3.掛 1-2 個 -> 4.鎖權限 -> 5.變 Skill"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "詳細設定跟完整避坑指南",
+        "點擊左下角關聯影片看完整 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "詳細設定跟完整避坑指南",
+        "點擊左下角關聯影片看完整十五分鐘拆解"
+      ],
+      "spoken_paragraph": "詳細設定跟完整避坑指南，點擊左下角關聯影片看完整十五分鐘拆解！",
+      "headline": "點擊左下角看完整版",
+      "sub_caption": "15 分鐘帶你實作週報自動化",
+      "highlight_badge": "完整拆解",
+      "nodes": [
+        {
+          "label": "15 分鐘全片",
+          "sub": "左下角關聯影片看實戰",
+          "tag": "立即看",
+          "metric": "92,005 ★",
+          "icon": "play",
+          "trend": "neutral"
+        },
+        {
+          "label": "五步清單",
+          "sub": "非技術人也能快速上手",
+          "tag": "帶走",
+          "metric": "92,005 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Ricky Huang (@rickyhuang)",
+        "Skool AI 實戰營 • 按讚 + 訂閱 + 分享"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

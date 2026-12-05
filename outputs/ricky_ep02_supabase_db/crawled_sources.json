@@ -1,0 +1,225 @@
+[
+  {
+    "source_id": "S1",
+    "title": "supabase/supabase (115,823 ★)",
+    "url": "https://github.com/supabase/supabase",
+    "domain": "github.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:20Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 supabase/supabase：115,823 Stars、15,123 Forks（主要語言 TypeScript）",
+      "官方定位：The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+      "最新正式版本 v1.26.08（發布於 2026-08-07）",
+      "Supabase is the Postgres development platform. We're building the features of Firebase using enterprise-grade open source tools.",
+      "- x Hosted Postgres Database. Docs",
+      "- x Authentication and Authorization. Docs",
+      "- x Realtime subscriptions. Docs"
+    ],
+    "metrics": [
+      "115,823 ★",
+      "15,123 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [
+      "#54560 chore(docs): Add Joey Coleman to hum",
+      "#54559 chore(www): add blog post for Sign i",
+      "#54558 docs(storage): explain which policie",
+      "#54557 docs(functions): explain how a local",
+      "#54556 docs(auth): say where proxy.ts goes ",
+      "#54555 docs: replace federated Terraform do"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 supabase/supabase：115,823 Stars、15,123 Forks（主要語言 TypeScript） | 官方定位：The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. | 最新正式版本 v1.26.08（發布於 2026-08-07） | Supabase is the Postgres development platform. We're building the features of Firebase using enterprise-grade open source tools."
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Supabase | The Postgres Development Platform",
+    "url": "https://supabase.com",
+    "domain": "supabase.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:20Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Supabase | The Postgres Development Platform",
+      "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+      "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings.",
+      "Every project is a full Postgres database , the world's most trusted relational database."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings. Every project is a full Postgres database , the world's most trusted relational database. Add user sign ups and logins , securing your data with Row Level Security. Easily write custom code without deploying or scaling servers. Store, organize, and serve large files, from videos to images. Build multiplayer ex"
+  },
+  {
+    "source_id": "S3",
+    "title": "Supabase Docs",
+    "url": "https://supabase.com/docs",
+    "domain": "supabase.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:20Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S3_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Supabase Docs",
+      "Supabase is the Postgres development platform providing all the backend features you need to build a product.",
+      "Learn how to get up and running with Supabase through tutorials, APIs and platform resources.",
+      "Help me get set up with Supabase. Do the following:"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Learn how to get up and running with Supabase through tutorials, APIs and platform resources. Help me get set up with Supabase. Do the following: Install the Supabase CLI as a project dev dependency with npm install supabase --save-dev , so the version is pinned per project. Install the Supabase Plugin with npx plugins add supabase-community/supabase-plugin . Review my project and determine whether Supabase is already initialized. If it is not in"
+  },
+  {
+    "source_id": "S4",
+    "title": "illacloud/illa-builder (12,370 ★)",
+    "url": "https://github.com/illacloud/illa-builder",
+    "domain": "github.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-03T17:54:21Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S4_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 illacloud/illa-builder（12,370 Stars / 1,203 Forks）",
+      "Low-code platform allows you to build business apps, enables you to quickly create internal tools such as dashboard, crud app, admin panel, ",
+      "To try ILLA, the most convenient way is to sign up and log in to ILLA Cloud.",
+      "You can also deploy and self-host ILLA utils manually(Docker, docker-compose, and k8s)."
+    ],
+    "metrics": [
+      "12,370 ★",
+      "1,203 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 illacloud/illa-builder（12,370 Stars / 1,203 Forks） | Low-code platform allows you to build business apps, enables you to quickly create internal tools such as dashboard, crud app, admin panel,  | To try ILLA, the most convenient way is to sign up and log in to ILLA Cloud. | You can also deploy and self-host ILLA utils manually(Docker, docker-compose, and k8s)."
+  },
+  {
+    "source_id": "S5",
+    "title": "Ask HN: What in the world is going on at Supabase?",
+    "url": "https://news.ycombinator.com/item?id=45609621",
+    "domain": "news.ycombinator.com",
+    "published_date": "2025-10-16",
+    "retrieved_at": "2026-12-03T17:54:23Z",
+    "source_type": "hn_discussion",
+    "relevance_score": 0.8,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S5.png",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "媒體與社群焦點（57 Points / 20 則討論）：Ask HN: What in the world is going on at Supabase?"
+    ],
+    "metrics": [
+      "57 HN pts"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Ask HN: What in the world is going on at Supabase?"
+  },
+  {
+    "source_id": "S6",
+    "title": "marmelab/platform (17 ★)",
+    "url": "https://github.com/marmelab/platform",
+    "domain": "github.com",
+    "published_date": "2026-12-02",
+    "retrieved_at": "2026-12-03T17:54:24Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S6.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S6_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S6_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 marmelab/platform（17 Stars / 1 Forks）",
+      "Self-hosted hosting for Claude Code–built apps: a Supabase backend per app, deployed by asking Claude, on a single VM.",
+      "- docs/INSTALL.md(docs/INSTALL.md): production installation (domain, TLS, GitHub, SMTP, backups), hardening, upgrades;",
+      "- docs/USER_JOURNEYS.md(docs/USER_JOURNEYS.md): personas, main journeys, product decisions;"
+    ],
+    "metrics": [
+      "17 ★",
+      "1 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "- **Admins** see every app, in Studio and in the admin console.",
+      "- Node 24 (`nvm use` reads `.nvmrc`) and pnpm 10 (`corepack enable`)",
+      "- Deno 2 (Edge Functions unit tests only)",
+      "- `openssl`, `curl`",
+      "- Claude Code, to deploy apps through the plugin",
+      "`install.sh` is safe to rerun. It:",
+      "3. starts the `plat` docker compose project;",
+      "Both files are gitignored."
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 marmelab/platform（17 Stars / 1 Forks） | Self-hosted hosting for Claude Code–built apps: a Supabase backend per app, deployed by asking Claude, on a single VM. | - docs/INSTALL.md(docs/INSTALL.md): production installation (domain, TLS, GitHub, SMTP, backups), hardening, upgrades; | - docs/USER_JOURNEYS.md(docs/USER_JOURNEYS.md): personas, main journeys, product decisions;"
+  },
+  {
+    "source_id": "S7",
+    "title": "itsjwill/claude-memory (15 ★)",
+    "url": "https://github.com/itsjwill/claude-memory",
+    "domain": "github.com",
+    "published_date": "2026-02-14",
+    "retrieved_at": "2026-12-03T17:54:24Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 itsjwill/claude-memory（15 Stars / 2 Forks）",
+      "Persistent memory for Claude Code. Auto-capture decisions, learnings, client info. Cloud backup to Supabase. Never lose context again. Free ",
+      "Claude Memory — Persistent Memory for Claude Code That Never Forgets",
+      "Free alternative to Mem.ai, Notion AI Memory, Rewind AI, and Personal AI"
+    ],
+    "metrics": [
+      "15 ★",
+      "2 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "git clone https://github.com/itsjwill/claude-memory.git",
+      "cd claude-memory",
+      "./install.sh",
+      "/capture \"Important architectural decision about the database\"",
+      "User: \"Thanks, that's all for now\"",
+      "memory_search(query=\"database decisions\", limit=10)",
+      "memory_list(tags=[\"client\"])",
+      "Local SQLite (read-only) → Supabase (Postgres + pgvector)"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 itsjwill/claude-memory（15 Stars / 2 Forks） | Persistent memory for Claude Code. Auto-capture decisions, learnings, client info. Cloud backup to Supabase. Never lose context again. Free  | Claude Memory — Persistent Memory for Claude Code That Never Forgets | Free alternative to Mem.ai, Notion AI Memory, Rewind AI, and Personal AI"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "episode_id": "ricky_ep05_headroom_tokens",
+  "uploaded_at": "2026-12-05T09:31:56.590040+00:00",
+  "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+  "channel_title": "Ricky Huang",
+  "channel_custom_url": "@rickyhuang-g9l",
+  "long": {
+    "video_id": "DxSxVQE6tHI",
+    "url": "https://www.youtube.com/watch?v=DxSxVQE6tHI",
+    "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+    "privacy_status": "private",
+    "publish_at": "",
+    "thumbnail_applied": true,
+    "thumbnail_status": "applied",
+    "caption": {
+      "status": "pending"
+    },
+    "sha256": "6109791c3b7b5f3f5a402e55f073ac194104704c804caf9e435830cb4f1d02a7",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4"
+  },
+  "short": null
+}

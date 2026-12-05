@@ -1,0 +1,225 @@
+[
+  {
+    "source_id": "S1",
+    "title": "DayuanJiang/next-ai-draw-io (37,348 ★)",
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "domain": "github.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:36Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_scroll2.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 DayuanJiang/next-ai-draw-io：37,348 Stars、3,849 Forks（主要語言 TypeScript）",
+      "官方定位：Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
+      "最新正式版本 v0.5.2（發布於 2026-11-28）",
+      "Draw and edit draw.io diagrams by chatting with an AI.",
+      "English | 中文(./docs/cn/README_CN.md) | 日本語(./docs/ja/README_JA.md)",
+      "Live Demo · Docs · Gallery · Desktop App · MCP Server",
+      "Available as a web app, a desktop app for Windows, macOS and Linux, and an MCP server for AI agents such as Claude Code, Cursor and VS Code."
+    ],
+    "metrics": [
+      "37,348 ★",
+      "3,849 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "|---|---|---|"
+    ],
+    "pr_or_issue_items": [
+      "#1091 chore(deps): update dependency elect",
+      "#1090 chore(deps): update dependency @biom",
+      "#1089 fix: preserve Mermaid flowchart conn",
+      "#1087 chore(claude-plugin): pin the MCP se",
+      "#1086 docs: pointer files for the old READ",
+      "#1085 chore: bump version to 0.5.2"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 DayuanJiang/next-ai-draw-io：37,348 Stars、3,849 Forks（主要語言 TypeScript） | 官方定位：Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. | 最新正式版本 v0.5.2（發布於 2026-11-28） | Draw and edit draw.io diagrams by chatting with an AI."
+  },
+  {
+    "source_id": "S2",
+    "title": "jgraph/drawio (9,734 ★)",
+    "url": "https://github.com/jgraph/drawio",
+    "domain": "github.com",
+    "published_date": "2026-12-02",
+    "retrieved_at": "2026-12-04T05:28:40Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_scroll2.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_pulls.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 jgraph/drawio：9,734 Stars、1,422 Forks（主要語言 JavaScript）",
+      "官方定位：draw.io is a JavaScript, client-side editor for general diagramming.",
+      "最新正式版本 v32.8.0（發布於 2026-12-02）",
+      "The source code in this repository is licensed under the Apache License 2.0(LICENSE).",
+      "The icon sets, stencil libraries, and diagram templates are provided under the following terms:",
+      "This restriction does not apply to end-user diagram output (such as exported images or documents) created using this software.",
+      "We make no copyright claim on diagrams you create with this software."
+    ],
+    "metrics": [
+      "9,734 ★",
+      "1,422 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [
+      "#5784 Bump image-size from 2.0.2 to 2.0.3 ",
+      "#5766 Bump sharp from 0.35.3 to 0.35.4 in ",
+      "#5736 Bump crypto-js from 3.1.2 to 4.2.0 i",
+      "#5716 Bump sharp from 0.34.0 to 0.35.0 in ",
+      "#5645 Bump dompurify from 3.4.5 to 3.4.9 i",
+      "#5574 Bump mermaid from 11.14.0 to 11.15.0"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 jgraph/drawio：9,734 Stars、1,422 Forks（主要語言 JavaScript） | 官方定位：draw.io is a JavaScript, client-side editor for general diagramming. | 最新正式版本 v32.8.0（發布於 2026-12-02） | The source code in this repository is licensed under the Apache License 2.0(LICENSE)."
+  },
+  {
+    "source_id": "S3",
+    "title": "官方網站：Next AI Draw.io - AI 驅動的圖表產生器",
+    "url": "https://next-ai-drawio.jiang.jp/",
+    "domain": "next-ai-drawio.jiang.jp",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:38Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S3_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Next AI Draw.io - AI 驅動的圖表產生器",
+      "使用 AI 建立 AWS 架構圖、流程圖和技術圖表。免費線上工具整合 draw.io 與 AI 輔助，輕鬆建立專業圖表。",
+      "描述一張圖，或上傳截圖、PDF。得到的是可以繼續編輯和匯出的 draw.io 圖。"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "描述一張圖，或上傳截圖、PDF。得到的是可以繼續編輯和匯出的 draw.io 圖。"
+  },
+  {
+    "source_id": "S4",
+    "title": "官方網站：Security-first diagramming for teams | draw.io",
+    "url": "https://www.drawio.com",
+    "domain": "drawio.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:40Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S4_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Security-first diagramming for teams | draw.io",
+      "Free diagramming application with 100M+ users. Store your data wherever you want—we can't access it.",
+      "Bring your storage to our online tool, or save locally with the desktop app. Your data stays yours—we can't access it.",
+      "Free forever • No sign-up required • No lock-in"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Bring your storage to our online tool, or save locally with the desktop app. Your data stays yours—we can't access it. Free forever • No sign-up required • No lock-in Professional diagramming without the enterprise price tag or privacy compromises. Diagram files created in 2005 load in today's app. Your work is never obsolete. No license worries—anyone can open and edit draw.io files, on any platform. Work together with shared cursors. Everything"
+  },
+  {
+    "source_id": "S5",
+    "title": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+    "url": "https://modelcontextprotocol.io/introduction",
+    "domain": "modelcontextprotocol.io",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:40Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S5_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+      "Fetch the complete documentation index at: /llms.txt",
+      "Use this file to discover all available pages before exploring further.",
+      "Want to contribute to MCP? Join the MCP Contributor Discord ."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Want to contribute to MCP? Join the MCP Contributor Discord . Agents can access your Google Calendar and Notion, acting as a more personalized AI assistant. Claude Code can generate an entire web app using a Figma design. Enterprise chatbots can connect to multiple databases across an organization, empowering users to analy"
+  },
+  {
+    "source_id": "S6",
+    "title": "cuongt728076-prog/https-github.com-DayuanJiang-next-ai-draw-io (2 ★)",
+    "url": "https://github.com/cuongt728076-prog/https-github.com-DayuanJiang-next-ai-draw-io",
+    "domain": "github.com",
+    "published_date": "2026-03-08",
+    "retrieved_at": "2026-12-04T05:28:41Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 cuongt728076-prog/https-github.com-DayuanJiang-next-ai-draw-io（2 Stars / 0 Forks）"
+    ],
+    "metrics": [
+      "2 ★",
+      "0 Forks",
+      "Python"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 cuongt728076-prog/https-github.com-DayuanJiang-next-ai-draw-io（2 Stars / 0 Forks）"
+  },
+  {
+    "source_id": "S7",
+    "title": "jgraph/drawio-desktop (64,274 ★)",
+    "url": "https://github.com/jgraph/drawio-desktop",
+    "domain": "github.com",
+    "published_date": "2026-12-03",
+    "retrieved_at": "2026-12-04T05:28:42Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 jgraph/drawio-desktop（64,274 Stars / 5,819 Forks）",
+      "Official electron build of draw.io",
+      "drawio-desktop is a diagramming desktop app based on Electron that wraps the core draw.io editor.",
+      "Download built binaries from the releases section."
+    ],
+    "metrics": [
+      "64,274 ★",
+      "5,819 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "fuse: memory allocation failed",
+      "squashfuse 0.5.2 (c) 2012 Dave Vasilevsky",
+      "Can't open squashfs image: Bad address"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 jgraph/drawio-desktop（64,274 Stars / 5,819 Forks） | Official electron build of draw.io | drawio-desktop is a diagramming desktop app based on Electron that wraps the core draw.io editor. | Download built binaries from the releases section."
+  }
+]

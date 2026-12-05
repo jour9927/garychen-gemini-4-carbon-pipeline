@@ -1,0 +1,6199 @@
+{
+  "episode_id": "ricky_ep07_next_ai_drawio",
+  "title": "Next AI Draw.io 新手教學：用對話畫架構圖",
+  "thumbnail_line1": "對話畫架構圖",
+  "thumbnail_line2": "還能直接編輯",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "youtube_description_summary": "每次寫企劃或討論系統架構，光拉方塊和對齊箭頭就能耗掉半天。這集實測 GitHub 破 3.7 萬顆星的 Next AI Draw.io，帶你看懂它的底層運作、網頁與桌面版上手，以及怎麼透過 MCP Server 接進 Claude Code 與 Codex。我會用電商金流改版案例跑通從草圖到可編輯圖表的流程，最後對比它與純文字繪圖工具的差異、費用與新手避坑清單。",
+  "hashtags": [
+    "#NextAIDrawio",
+    "#ClaudeCode",
+    "#MCP",
+    "#AIAgent",
+    "#drawio",
+    "#AI教學"
+  ],
+  "chapters": [
+    "01 實機成果與路線",
+    "02 底層運作白話解",
+    "03 金流改版實戰上",
+    "04 駕馭四個基本功",
+    "05 進階自動化組合",
+    "06 工具比較與成本",
+    "07 三個避坑與防線",
+    "08 五步上手與社群"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "hook",
+      "clauses": [
+        "你看我現在畫面上這個實測結果",
+        "我剛把一份電商金流改版需求",
+        "加上會議室拍的白板截圖直接丟進去",
+        "不到 30 秒，整張對齊工整的 draw.io",
+        "架構圖就自己長出來了",
+        "連節點分層都幫你排得清清楚楚"
+      ],
+      "spoken_clauses": [
+        "你看我現在畫面上這個實測結果",
+        "我剛把一份電商金流改版需求",
+        "加上會議室拍的白板截圖直接丟進去",
+        "不到三十秒，整張對齊工整的draw.io",
+        "架構圖就自己長出來了",
+        "連節點分層都幫你排得清清楚楚"
+      ],
+      "spoken_paragraph": "你看我現在畫面上這個實測結果！我剛把一份電商金流改版需求，加上會議室拍的白板截圖直接丟進去，不到三十秒，整張對齊工整的draw.io架構圖就自己長出來了，連節點分層都幫你排得清清楚楚。",
+      "visual_title": "白板截圖 30 秒變架構圖",
+      "visual_subtitle": "丟入電商金流需求與照片直接長出對齊圖表",
+      "badge_text": "30 秒實機實測",
+      "nodes": [
+        {
+          "label": "丟入需求文件",
+          "sub": "讀取電商金流改版規格書重點",
+          "tag": "輸入",
+          "metric": "步驟 1",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "上傳白板截圖",
+          "sub": "直接辨識會議室手繪草圖結構",
+          "tag": "視覺",
+          "metric": "步驟 2",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "30秒自動排版",
+          "sub": "不到半分鐘生成整齊系統架構",
+          "tag": "速度",
+          "metric": "< 30s",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "分層節點輸出",
+          "sub": "元件層級與動線自動排清楚",
+          "tag": "結果",
+          "metric": "1,422 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分層自動對齊",
+      "callout_body": "不用手動拉方塊，丟入文字與截圖就能自動完成分層排版。",
+      "code_lines": [
+        "input: ecommerce_payment_spec.md + whiteboard.jpg",
+        "output: payment_architecture.drawio (aligned in 28s)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "而且最關鍵的不是它畫得快",
+        "你看我現在滑鼠直接點這個方塊",
+        "字可以馬上改，連線可以隨便拖拉",
+        "顏色跟位置都能現場微調",
+        "它吐出來的不是一張改不動的死圖",
+        "而是貨真價實可以繼續編輯的 draw.io 原始檔"
+      ],
+      "spoken_clauses": [
+        "而且最關鍵的不是它畫得快",
+        "你看我現在滑鼠直接點這個方塊",
+        "字可以馬上改，連線可以隨便拖拉",
+        "顏色跟位置都能現場微調",
+        "它吐出來的不是一張改不動的死圖",
+        "而是貨真價實可以繼續編輯的draw.io原始檔"
+      ],
+      "spoken_paragraph": "而且最關鍵的不是它畫得快，你看我現在滑鼠直接點這個方塊！字可以馬上改，連線可以隨便拖拉，顏色跟位置都能現場微調。它吐出來的不是一張改不動的死圖，而是貨真價實可以繼續編輯的draw.io原始檔。",
+      "visual_title": "原生可編輯 draw.io 原始檔",
+      "visual_subtitle": "點方塊就能改字拖拉，徹底告別改不動的死圖",
+      "badge_text": "原生檔案可微調",
+      "nodes": [
+        {
+          "label": "點擊即時改字",
+          "sub": "雙擊任意方塊直接修改節點名稱",
+          "tag": "編輯",
+          "metric": "3,849 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "連線自由拖拉",
+          "sub": "箭頭起終點與折線可隨意重連",
+          "tag": "動線",
+          "metric": "9,734 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "配色位置微調",
+          "sub": "開會現場就能調整分區與顏色",
+          "tag": "外觀",
+          "metric": "1,422 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "原生檔案輸出",
+          "sub": "輸出標準格式方便團隊接手改",
+          "tag": "格式",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不是壓平死圖",
+      "callout_body": "每顆方塊、連線與配色都是獨立元件，隨時能用滑鼠微調。",
+      "code_lines": [
+        "<mxCell id=\"node_gateway\" value=\"金流閘道\" style=\"rounded=1;\" vertex",
+        "<mxCell id=\"edge_pay\" source=\"node_web\" target=\"node_gateway\" ed"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這套工具叫 Next AI Draw.io",
+        "是開源社群討論度很高的 TypeScript 專案",
+        "目前在 GitHub 已經累積超過 3.7 萬顆星",
+        "3,800 多個 Forks",
+        "最新版本也更新到 v0.5.2 了"
+      ],
+      "spoken_clauses": [
+        "這套工具叫Next AI Draw.io",
+        "是開源社群討論度很高的TypeScript專案",
+        "目前在GitHub已經累積超過三點七萬顆星",
+        "三千八百多個Forks",
+        "最新版本也更新到零點五點二版了"
+      ],
+      "spoken_paragraph": "這套工具叫Next AI Draw.io，是開源社群討論度很高的TypeScript專案。目前在GitHub已經累積超過三點七萬顆星、三千八百多個Forks，最新版本也更新到零點五點二版了。",
+      "visual_title": "Next AI Draw.io 開源專案",
+      "visual_subtitle": "累積超過 3.7 萬顆星的 TypeScript 熱門工具",
+      "badge_text": "37,348 ★ | v0.5.2",
+      "nodes": [
+        {
+          "label": "TypeScript開發",
+          "sub": "現代化前端架構打造流暢繪圖體驗",
+          "tag": "語言",
+          "metric": "9,734 ★",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "3.7萬顆星標",
+          "sub": "GitHub 開源社群高度關注驗證",
+          "tag": "熱度",
+          "metric": "37,348 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "3800個Forks",
+          "sub": "大量開發者實際分支與二開應用",
+          "tag": "社群",
+          "metric": "3,849",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "v0.5.2新版",
+          "sub": "版本持續迭代修復與強化相容性",
+          "tag": "版本",
+          "metric": "v0.5.2",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開源社群實證",
+      "callout_body": "專案持續高頻維護，已更新至 v0.5.2 並擁有完整生態。",
+      "code_lines": [
+        "repo: DayuanJiang/next-ai-draw-io",
+        "release: v0.5.2 | stars: 37,348 | forks: 3,849"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼我這週特別花時間把它整套跑過一輪",
+        "因為它不只做了一個免費網頁版",
+        "連桌面端 Desktop App",
+        "跟 MCP Server 都包進去了",
+        "你可以直接接進 Claude Code",
+        "Cursor 或 Codex 裡頭用"
+      ],
+      "spoken_clauses": [
+        "為什麼我這週特別花時間把它整套跑過一輪",
+        "因為它不只做了一個免費網頁版",
+        "連桌面端Desktop App",
+        "跟MCP Server都包進去了",
+        "你可以直接接進Claude Code",
+        "Cursor或Codex裡頭用"
+      ],
+      "spoken_paragraph": "為什麼我這週特別花時間把它整套跑過一輪？因為它不只做了一個免費網頁版，連桌面端Desktop App跟MCP Server都包進去了，你可以直接接進Claude Code、Cursor或Codex裡頭用。",
+      "visual_title": "網頁、桌面與 MCP 全包",
+      "visual_subtitle": "從瀏覽器到 Claude Code 與 Cursor 全面串接",
+      "badge_text": "全端工具鏈整合",
+      "nodes": [
+        {
+          "label": "免費網頁版本",
+          "sub": "免安裝開瀏覽器就能快速試用",
+          "tag": "Web",
+          "metric": "0 門檻",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "桌面版App",
+          "sub": "本機運行更適合企業內部文件",
+          "tag": "Desktop",
+          "metric": "2 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "MCP伺服器",
+          "sub": "透過標準協定把繪圖力交給 Agent",
+          "tag": "協定",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "串接AI編輯器",
+          "sub": "支援 Claude Code、Cursor 與 Codex",
+          "tag": "整合",
+          "metric": "4+ 工具",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直接接進開發流",
+      "callout_body": "不只提供免費網頁版，還能透過 MCP 讓 AI 編輯器直接畫圖。",
+      "code_lines": [
+        "Web App: https://next-ai-drawio.jiang.jp",
+        "MCP Clients: Claude Code / Cursor / Codex / VS Code"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "平常不管是寫系統提案還是跟非技術同事對需求",
+        "畫架構圖真的超耗時間",
+        "自己用滑鼠慢慢拉方塊",
+        "一個下午就沒了",
+        "叫一般 AI 吐 Mermaid 語法",
+        "版面常常擠成一團",
+        "想手動調個位置又綁手綁腳"
+      ],
+      "spoken_clauses": [
+        "平常不管是寫系統提案還是跟非技術同事對需求",
+        "畫架構圖真的超耗時間",
+        "自己用滑鼠慢慢拉方塊",
+        "一個下午就沒了",
+        "叫一般AI吐Mermaid語法",
+        "版面常常擠成一團",
+        "想手動調個位置又綁手綁腳"
+      ],
+      "spoken_paragraph": "平常不管是寫系統提案還是跟非技術同事對需求，畫架構圖真的超耗時間！自己用滑鼠慢慢拉方塊，一個下午就沒了。叫一般AI吐Mermaid語法，版面常常擠成一團，想手動調個位置又綁手綁腳。",
+      "visual_title": "傳統畫架構圖的兩大痛點",
+      "visual_subtitle": "手拉方塊耗掉整個下午，Mermaid 又常擠成一團",
+      "badge_text": "真實工作流痛點",
+      "nodes": [
+        {
+          "label": "手拉方塊耗時",
+          "sub": "用滑鼠逐一對齊常耗掉整個下午",
+          "tag": "痛點",
+          "metric": "2 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "Mermaid易擠壓",
+          "sub": "文字語法生成複雜圖常重疊打結",
+          "tag": "限制",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "微調綁手綁腳",
+          "sub": "想手動微調特定元件位置很困難",
+          "tag": "彈性",
+          "metric": "64,274 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "提案溝通卡關",
+          "sub": "跟非技術同事對需求效率大幅下降",
+          "tag": "影響",
+          "metric": "5,819 Forks",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "排版卡住進度",
+      "callout_body": "提案與對需求最花時間的往往不是想架構，而是反覆調版面。",
+      "code_lines": [
+        "Pain 1: 手動拖拉對齊方塊 -> 耗時 3-4 小時",
+        "Pain 2: Mermaid 自動排版 -> 節點擁擠且難微調座標"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以今天這支影片",
+        "我不想只拿簡單的哈囉世界範例帶過",
+        "我會用一個真實的",
+        "電商平台金流改版提案貫穿全片",
+        "把舊版手繪白板截圖、退款規則 PDF",
+        "還有專案裡的 webhook",
+        "路由程式碼通通餵進去實測"
+      ],
+      "spoken_clauses": [
+        "所以今天這支影片",
+        "我不想只拿簡單的哈囉世界範例帶過",
+        "我會用一個真實的",
+        "電商平台金流改版提案貫穿全片",
+        "把舊版手繪白板截圖、退款規則PDF",
+        "還有專案裡的webhook",
+        "路由程式碼通通餵進去實測"
+      ],
+      "spoken_paragraph": "所以今天這支影片，我不想只拿簡單的哈囉世界範例帶過。我會用一個真實的電商平台金流改版提案貫穿全片，把舊版手繪白板截圖、退款規則PDF，還有專案裡的webhook路由程式碼通通餵進去實測。",
+      "visual_title": "電商金流改版實戰貫穿",
+      "visual_subtitle": "拒絕哈囉世界，直接餵入白板、PDF 與真實程式碼",
+      "badge_text": "真實專案素材實測",
+      "nodes": [
+        {
+          "label": "舊版白板截圖",
+          "sub": "會議室隨手拍下的手繪結帳草圖",
+          "tag": "圖片",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "退款規則PDF",
+          "sub": "財務部門提供的多頁異常處理文件",
+          "tag": "文件",
+          "metric": "64,274 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook路由",
+          "sub": "專案內真實處理金流回呼的程式碼",
+          "tag": "程式",
+          "metric": "5,819 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "金流改版提案",
+          "sub": "整合成可直接上會報告的完整圖表",
+          "tag": "目標",
+          "metric": "37,348 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三種素材一次測",
+      "callout_body": "把跨部門會議白板、退款規格與 webhook 路由全部串起來。",
+      "code_lines": [
+        "assets/whiteboard_checkout_v1.jpg",
+        "docs/finance_refund_policy.pdf",
+        "src/routes/payment_webhook.ts"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "warning",
+      "clauses": [
+        "接下來我會先用白話拆解它的底層運作原理",
+        "再帶你從網頁版、桌面版一路實戰到接上",
+        "Claude Code 的 MCP",
+        "後面還會聊自動化同步、工具成本比較",
+        "以及我自己實測踩過的三個大坑"
+      ],
+      "spoken_clauses": [
+        "接下來我會先用白話拆解它的底層運作原理",
+        "再帶你從網頁版、桌面版一路實戰到接上",
+        "Claude Code的MCP",
+        "後面還會聊自動化同步、工具成本比較",
+        "以及我自己實測踩過的三個大坑"
+      ],
+      "spoken_paragraph": "接下來我會先用白話拆解它的底層運作原理，再帶你從網頁版、桌面版一路實戰到接上Claude Code的MCP，後面還會聊自動化同步、工具成本比較。以及我自己實測踩過的三個大坑。",
+      "visual_title": "全片實戰攻略與避坑路線",
+      "visual_subtitle": "從白話原理一路實測到 MCP 自動化與三大踩坑",
+      "badge_text": "完整章節導覽",
+      "nodes": [
+        {
+          "label": "底層原理解析",
+          "sub": "用生活比喻搞懂為何產出能編輯",
+          "tag": "觀念",
+          "metric": "Part 1",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "雙版本實戰",
+          "sub": "從網頁版到桌面端完整產出架構",
+          "tag": "操作",
+          "metric": "Part 2",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "串接MCP工具",
+          "sub": "直接接進 Claude Code 讀碼畫圖",
+          "tag": "進階",
+          "metric": "Part 3",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "成本與踩坑",
+          "sub": "橫向對比工具定位與三個大坑提醒",
+          "tag": "避坑",
+          "metric": "Part 4",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一步步帶你跑完",
+      "callout_body": "涵蓋原理、雙版本實作、MCP 串接、工具成本與實測避坑。",
+      "code_lines": [
+        "1. 底層原理 -> 2. 網頁/桌面實戰 -> 3. Claude Code MCP",
+        "4. 自動化同步 -> 5. 成本比較 -> 6. 實測三大踩坑"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "實機成果與路線",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "不管你是工程師",
+        "產品經理還是常要交流程圖的專案窗口",
+        "這套方法都能幫你省下一大半排版時間",
+        "而且交出去的圖隨時都能回頭微調",
+        "路線都清楚了，接下來就跟著我一步一步實測",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "不管你是工程師",
+        "產品經理還是常要交流程圖的專案窗口",
+        "這套方法都能幫你省下一大半排版時間",
+        "而且交出去的圖隨時都能回頭微調",
+        "路線都清楚了，接下來就跟著我一步一步實測",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "不管你是工程師、產品經理還是常要交流程圖的專案窗口，這套方法都能幫你省下一大半排版時間，而且交出去的圖隨時都能回頭微調。路線都清楚了，接下來就跟著我一步一步實測，那我們直接開始！",
+      "visual_title": "跨角色都適用的繪圖工作流",
+      "visual_subtitle": "工程師、PM 與專案窗口都能省下一大半排版時間",
+      "badge_text": "跨職能實戰必備",
+      "nodes": [
+        {
+          "label": "底層運作白話解",
+          "sub": "在正式動手之前，先花兩分鐘搞懂",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "金流改版實戰上",
+          "sub": "好，現在正式進入我們貫穿全片的真",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭四個基本功",
+          "sub": "進入金流改版下半場，這才是工程師",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "進階自動化組合",
+          "sub": "前面我們已經把電商金流改版的第一",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "隨時回頭微調",
+      "callout_body": "不管哪種角色交出去的圖，後續需求變更都能快速修改。",
+      "code_lines": [
+        "Roles: Engineer | Product Manager | Project Coordinator",
+        "Outcome: -60% layout time + 100% editable diagram source"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "在正式動手之前",
+        "先花兩分鐘搞懂 Next AI Draw.io",
+        "到底是怎麼運作的",
+        "你完全不用去背複雜的程式碼細節",
+        "只要把它想像成旁邊坐著一位超懂",
+        "CAD 的繪圖助理",
+        "整個邏輯你馬上就秒懂了"
+      ],
+      "spoken_clauses": [
+        "在正式動手之前",
+        "先花兩分鐘搞懂Next AI Draw.io",
+        "到底是怎麼運作的",
+        "你完全不用去背複雜的程式碼細節",
+        "只要把它想像成旁邊坐著一位超懂",
+        "CAD的繪圖助理",
+        "整個邏輯你馬上就秒懂了"
+      ],
+      "spoken_paragraph": "在正式動手之前，先花兩分鐘搞懂Next AI Draw.io到底是怎麼運作的。你完全不用去背複雜的程式碼細節，只要把它想像成旁邊坐著一位超懂CAD的繪圖助理，整個邏輯你馬上就秒懂了！",
+      "visual_title": "把 AI 當作 CAD 繪圖助理",
+      "visual_subtitle": "不用背複雜程式碼，兩分鐘秒懂底層運作邏輯",
+      "badge_text": "白話核心心智模型",
+      "nodes": [
+        {
+          "label": "CAD繪圖助理",
+          "sub": "像專業製圖師在旁即時幫你拉線",
+          "tag": "比喻",
+          "metric": "37,348 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "口頭自然對話",
+          "sub": "用日常白話下達排版與修改指令",
+          "tag": "互動",
+          "metric": "3,849 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "懂圖面結構",
+          "sub": "理解元件之間的層級與對應關係",
+          "tag": "邏輯",
+          "metric": "9,734 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "零程式門檻",
+          "sub": "完全不需要背誦複雜語法或程式碼",
+          "tag": "門檻",
+          "metric": "1,422 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂結構的助理",
+      "callout_body": "它不是瞎畫圖片，而是像坐在旁邊懂座標結構的繪圖專家。",
+      "code_lines": [
+        "Mental Model: User (口頭下指令) -> AI (CAD 繪圖助理)",
+        "Output: Editable Vector Canvas (可隨時接手微調)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "一般畫圖 AI 像是請插畫師幫你畫一張海報",
+        "交出來就是一張壓平的圖片",
+        "字寫錯一個就得整張重畫",
+        "但這位 CAD 繪圖助理不一樣",
+        "你口頭下指令調整動線",
+        "他改的是原始圖檔座標",
+        "你隨時都能接手微調"
+      ],
+      "spoken_clauses": [
+        "一般畫圖AI像是請插畫師幫你畫一張海報",
+        "交出來就是一張壓平的圖片",
+        "字寫錯一個就得整張重畫",
+        "但這位CAD繪圖助理不一樣",
+        "你口頭下指令調整動線",
+        "他改的是原始圖檔座標",
+        "你隨時都能接手微調"
+      ],
+      "spoken_paragraph": "一般畫圖AI像是請插畫師幫你畫一張海報，交出來就是一張壓平的圖片，字寫錯一個就得整張重畫。但這位CAD繪圖助理不一樣，你口頭下指令調整動線，他改的是原始圖檔座標，你隨時都能接手微調！",
+      "visual_title": "壓平海報 vs 原始座標圖檔",
+      "visual_subtitle": "為什麼一般畫圖 AI 錯一個字就得整張重畫",
+      "badge_text": "本質差異對比",
+      "nodes": [
+        {
+          "label": "壓平點陣圖檔",
+          "sub": "一般生圖工具只吐出單層像素圖片",
+          "tag": "舊方式",
+          "metric": "3,849 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "錯字整張重畫",
+          "sub": "改一個標籤或箭頭就得全部重抽",
+          "tag": "缺點",
+          "metric": "9,734 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "座標原始圖檔",
+          "sub": "每個方塊與線條皆保留獨立座標",
+          "tag": "新方式",
+          "metric": "XML",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "隨時手動接手",
+          "sub": "AI 排完八成後自己拉兩下就完工",
+          "tag": "優勢",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "改座標不重畫",
+      "callout_body": "AI 修改的是底層座標資料，你隨時能中斷並用滑鼠接手。",
+      "code_lines": [
+        "Image AI: Prompt -> Flattened PNG (字錯得整張重抽)",
+        "Next AI Draw.io: Prompt -> XML Coordinates (隨時手動接手)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼它做得到這件事",
+        "關鍵就在底層的 draw.io 本身",
+        "draw.io 是開源的繪圖引擎",
+        "全球超過 1 億個使用者都在用",
+        "它畫出來的每一個方塊跟箭頭",
+        "背後其實都是一組結構清楚的座標資料"
+      ],
+      "spoken_clauses": [
+        "為什麼它做得到這件事",
+        "關鍵就在底層的draw.io本身",
+        "draw.io是開源的繪圖引擎",
+        "全球超過一億個使用者都在用",
+        "它畫出來的每一個方塊跟箭頭",
+        "背後其實都是一組結構清楚的座標資料"
+      ],
+      "spoken_paragraph": "為什麼它做得到這件事？關鍵就在底層的draw.io本身！draw.io是開源的繪圖引擎，全球超過一億個使用者都在用，它畫出來的每一個方塊跟箭頭，背後其實都是一組結構清楚的座標資料。",
+      "visual_title": "底層核心：開源引擎 draw.io",
+      "visual_subtitle": "全球超過 1 億人使用的繪圖引擎，結構清楚透明",
+      "badge_text": "1 億+ 全球用戶驗證",
+      "nodes": [
+        {
+          "label": "draw.io引擎",
+          "sub": "採用 Apache-2.0 授權的成熟繪圖引擎",
+          "tag": "開源",
+          "metric": "v32.8.0",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "全球1億用戶",
+          "sub": "跨產業長期驗證的免費繪圖標準",
+          "tag": "規模",
+          "metric": "100M+",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "結構化座標檔",
+          "sub": "方塊位置與連線皆為精準結構資料",
+          "tag": "底層",
+          "metric": "2 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "開放原始碼",
+          "sub": "技術透明可靠且不受單一廠商綁死",
+          "tag": "架構",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "座標結構驅動",
+      "callout_body": "畫布上的每個方塊與箭頭，底層都是乾淨可讀的座標資料。",
+      "code_lines": [
+        "repo: jgraph/drawio (Apache-2.0 | v32.8.0)",
+        "users: 100M+ worldwide | engine: client-side JS"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "當你在對話框裡輸入需求",
+        "Next AI Draw.io 並不是在算像素點",
+        "而是把你的自然語言翻譯成",
+        "draw.io 看得懂的圖檔結構",
+        "哪裡放資料庫圖示、哪條線要轉彎",
+        "通通寫成精準的節點指令"
+      ],
+      "spoken_clauses": [
+        "當你在對話框裡輸入需求",
+        "Next AI Draw.io並不是在算像素點",
+        "而是把你的自然語言翻譯成",
+        "draw.io看得懂的圖檔結構",
+        "哪裡放資料庫圖示、哪條線要轉彎",
+        "通通寫成精準的節點指令"
+      ],
+      "spoken_paragraph": "當你在對話框裡輸入需求，Next AI Draw.io並不是在算像素點，而是把你的自然語言翻譯成draw.io看得懂的圖檔結構。哪裡放資料庫圖示、哪條線要轉彎，通通寫成精準的節點指令。",
+      "visual_title": "自然語言轉譯成節點指令",
+      "visual_subtitle": "不算像素點，直接把白話需求寫成精準圖檔結構",
+      "badge_text": "語意轉結構管線",
+      "nodes": [
+        {
+          "label": "自然語言輸入",
+          "sub": "在對話框直接描述系統架構需求",
+          "tag": "輸入",
+          "metric": "1,422 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "轉譯圖檔結構",
+          "sub": "模型將需求轉為引擎看懂的節點樹",
+          "tag": "轉譯",
+          "metric": "XML",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準資料庫塊",
+          "sub": "自動套用正確的資料庫與雲端圖示",
+          "tag": "元件",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "路徑轉折指令",
+          "sub": "計算箭頭起訖點與乾淨的直角轉彎",
+          "tag": "連線",
+          "metric": "64,274 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "精準生成節點",
+      "callout_body": "資料庫放哪裡、箭頭怎麼轉彎，全部翻譯成標準繪圖指令。",
+      "code_lines": [
+        "Prompt: 加入 PostgreSQL 資料庫並連接訂單服務",
+        "Action: addVertex(icon=db, x=640, y=220) -> addEdge(elbow)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那如果我丟給它一張手繪白板截圖",
+        "或是一份十幾頁的規格 PDF 呢",
+        "它會先透過模型讀懂裡面的元件名稱",
+        "上下游關係和判斷條件",
+        "再把這些邏輯拆解成一顆一顆獨立的",
+        "draw.io 元件擺上畫布"
+      ],
+      "spoken_clauses": [
+        "那如果我丟給它一張手繪白板截圖",
+        "或是一份十幾頁的規格PDF呢",
+        "它會先透過模型讀懂裡面的元件名稱",
+        "上下游關係和判斷條件",
+        "再把這些邏輯拆解成一顆一顆獨立的",
+        "draw.io元件擺上畫布"
+      ],
+      "spoken_paragraph": "那如果我丟給它一張手繪白板截圖，或是一份十幾頁的規格PDF呢？它會先透過模型讀懂裡面的元件名稱、上下游關係和判斷條件，再把這些邏輯拆解成一顆一顆獨立的draw.io元件擺上畫布。",
+      "visual_title": "讀懂白板截圖與多頁 PDF",
+      "visual_subtitle": "拆解元件名稱、上下游關係與判斷條件再擺上畫布",
+      "badge_text": "多模態素材解析",
+      "nodes": [
+        {
+          "label": "辨識白板草圖",
+          "sub": "讀懂手繪歪斜字跡與粗略箭頭指向",
+          "tag": "視覺",
+          "metric": "OCR+理解",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "解析規格PDF",
+          "sub": "從十幾頁文字抓出核心業務規則",
+          "tag": "文件",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "拆解上下游線",
+          "sub": "釐清服務呼叫順序與條件判斷分支",
+          "tag": "邏輯",
+          "metric": "64,274 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "獨立元件上布",
+          "sub": "將每個邏輯節點轉成可編輯方塊",
+          "tag": "輸出",
+          "metric": "5,819 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邏輯轉獨立元件",
+      "callout_body": "模型先理解文件裡的判斷條件，再拆成一顆顆獨立方塊。",
+      "code_lines": [
+        "Parse: whiteboard.jpg + refund_spec_12pages.pdf",
+        "Extract: entities[], upstream_edges[], decision_branches[]"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "更實用的是後續修改",
+        "當你跟它說把退款檢查往右移",
+        "再補一條逾時重試箭頭",
+        "它不會傻傻把整張圖砍掉重練",
+        "而是精準定位對應的節點編號與連線屬性",
+        "只做局部更新，完整保留你原本排好的版面架構"
+      ],
+      "spoken_clauses": [
+        "更實用的是後續修改",
+        "當你跟它說把退款檢查往右移",
+        "再補一條逾時重試箭頭",
+        "它不會傻傻把整張圖砍掉重練",
+        "而是精準定位對應的節點編號與連線屬性",
+        "只做局部更新，完整保留你原本排好的版面架構"
+      ],
+      "spoken_paragraph": "更實用的是後續修改！當你跟它說把退款檢查往右移、再補一條逾時重試箭頭，它不會傻傻把整張圖砍掉重練，而是精準定位對應的節點編號與連線屬性，只做局部更新，完整保留你原本排好的版面架構。",
+      "visual_title": "精準局部更新，不砍掉重練",
+      "visual_subtitle": "移動退款檢查或補逾時重試箭頭，完整保留原版面",
+      "badge_text": "增量局部修改機制",
+      "nodes": [
+        {
+          "label": "定位節點編號",
+          "sub": "精準鎖定要移動的退款檢查方塊",
+          "tag": "定位",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "讀取連線屬性",
+          "sub": "辨識原本上下游連線避免斷裂錯位",
+          "tag": "關聯",
+          "metric": "64,274 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "局部精準更新",
+          "sub": "只新增逾時重試箭頭不重畫整張圖",
+          "tag": "修改",
+          "metric": "5,819 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "保留既有版面",
+          "sub": "維持你辛苦微調好的整體架構對齊",
+          "tag": "保護",
+          "metric": "37,348 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只改指定節點",
+      "callout_body": "透過節點編號與連線屬性做局部更新，不會打亂既有排版。",
+      "code_lines": [
+        "Patch: move(id=\"refund_check\", dx=+160)",
+        "Patch: addEdge(from=\"refund_check\", to=\"retry_queue\", label=\"逾時重"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warning",
+      "clauses": [
+        "我實測時也發現它有基本的自我修正能力",
+        "如果第一次產出來的箭頭不小心重疊",
+        "或是標籤文字超出框線",
+        "你可以直接截圖或口頭提醒它重排",
+        "要是隻差那幾毫米",
+        "自己滑鼠拉一下 2 秒搞定，完全不會卡死"
+      ],
+      "spoken_clauses": [
+        "我實測時也發現它有基本的自我修正能力",
+        "如果第一次產出來的箭頭不小心重疊",
+        "或是標籤文字超出框線",
+        "你可以直接截圖或口頭提醒它重排",
+        "要是隻差那幾毫米",
+        "自己滑鼠拉一下兩秒搞定，完全不會卡死"
+      ],
+      "spoken_paragraph": "我實測時也發現它有基本的自我修正能力。如果第一次產出來的箭頭不小心重疊，或是標籤文字超出框線，你可以直接截圖或口頭提醒它重排。要是隻差那幾毫米，自己滑鼠拉一下兩秒搞定，完全不會卡死！",
+      "visual_title": "自我修正加上人手最後一哩",
+      "visual_subtitle": "箭頭重疊可提醒重排，差幾毫米滑鼠拉 2 秒搞定",
+      "badge_text": "人機協作零卡死",
+      "nodes": [
+        {
+          "label": "偵測箭頭重疊",
+          "sub": "快速找出交錯線條或超框標籤文字",
+          "tag": "檢查",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "截圖提醒重排",
+          "sub": "直接把問題區塊截圖丟回對話修正",
+          "tag": "回饋",
+          "metric": "5,819 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "口頭指令修正",
+          "sub": "用白話要求拉大間距或調整文字框",
+          "tag": "重排",
+          "metric": "37,348 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "滑鼠2秒微調",
+          "sub": "差幾毫米直接手動拖拉完全不卡死",
+          "tag": "手動",
+          "metric": "2 秒",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "絕不卡在最後一步",
+      "callout_body": "大結構交給 AI 自我重排，細節微調自己拉一下最快。",
+      "code_lines": [
+        "Fix 1: 截圖回傳 -> 請將重疊箭頭分開並拉寬方塊",
+        "Fix 2: 滑鼠微調 5px -> 2 秒完成定稿"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "底層運作白話解",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且因為 draw.io",
+        "本身走的是前端儲存與開放格式",
+        "你的圖檔不會被鎖在某個封閉平台裡",
+        "匯出成標準 draw.io 檔、PNG 或 SVG 都行",
+        "原理搞懂了，下一章我們馬上進電商金流實戰"
+      ],
+      "spoken_clauses": [
+        "而且因為draw.io",
+        "本身走的是前端儲存與開放格式",
+        "你的圖檔不會被鎖在某個封閉平台裡",
+        "匯出成標準draw.io檔、PNG或SVG都行",
+        "原理搞懂了，下一章我們馬上進電商金流實戰"
+      ],
+      "spoken_paragraph": "而且因為draw.io本身走的是前端儲存與開放格式，你的圖檔不會被鎖在某個封閉平台裡。匯出成標準draw.io檔、PNG或SVG都行。原理搞懂了，下一章我們馬上進電商金流實戰！",
+      "visual_title": "開放格式與本地儲存零綁定",
+      "visual_subtitle": "圖檔完全歸你所有，支援 draw.io、PNG 與 SVG 匯出",
+      "badge_text": "資料自主無鎖定",
+      "nodes": [
+        {
+          "label": "前端本地儲存",
+          "sub": "檔案直接存在自己裝置不經第三方",
+          "tag": "隱私",
+          "metric": "5,819 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "開放圖檔格式",
+          "sub": "標準格式可被各種工具長期開啟",
+          "tag": "標準",
+          "metric": "37,348 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "無平台綁定",
+          "sub": "不需付月費訂閱也能永遠存取圖檔",
+          "tag": "自由",
+          "metric": "3,849 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "多格式匯出",
+          "sub": "一鍵輸出簡報用高解析 PNG 或 SVG",
+          "tag": "交付",
+          "metric": "3+ 格式",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不被平台綁死",
+      "callout_body": "走前端儲存與開放格式，隨時匯出放進簡報或技術文件。",
+      "code_lines": [
+        "Export Formats: .drawio | .png | .svg",
+        "Storage: Local Disk / Git Repo / Bring Your Own Storage"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Next AI Draw.io, strictly no text or letters",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "好，現在正式進入我們貫穿全片的真實案例",
+        "電商平台金流改版提案",
+        "假設你剛開完一場跨部門會議",
+        "手上只有一張歪歪斜斜的舊版白板照片",
+        "外加一份財務部門給的退款規則 PDF",
+        "明天早上就要交架構圖"
+      ],
+      "spoken_clauses": [
+        "好，現在正式進入我們貫穿全片的真實案例",
+        "電商平台金流改版提案",
+        "假設你剛開完一場跨部門會議",
+        "手上只有一張歪歪斜斜的舊版白板照片",
+        "外加一份財務部門給的退款規則PDF",
+        "明天早上就要交架構圖"
+      ],
+      "spoken_paragraph": "好，現在正式進入我們貫穿全片的真實案例：電商平台金流改版提案！假設你剛開完一場跨部門會議，手上只有一張歪歪斜斜的舊版白板照片，外加一份財務部門給的退款規則PDF，明天早上就要交架構圖。",
+      "visual_title": "實戰情境：電商金流改版提案",
+      "visual_subtitle": "手上只有歪斜白板照與財務退款 PDF，明早要交圖",
+      "badge_text": "真實職場急件場景",
+      "nodes": [
+        {
+          "label": "跨部門會議圖",
+          "sub": "剛開完會隨手拍下的舊版白板草圖",
+          "tag": "素材 1",
+          "metric": "37,348 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "財務退款PDF",
+          "sub": "充滿例外條款的正式退款規則文件",
+          "tag": "素材 2",
+          "metric": "3,849 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "隔日提案死線",
+          "sub": "明天早上就要上臺報告改版架構",
+          "tag": "時限",
+          "metric": "9,734 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "整合架構產出",
+          "sub": "將主流程與異常處理合而為一",
+          "tag": "目標",
+          "metric": "1,422 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高壓提案實測",
+      "callout_body": "把跨部門零散素材整合，限時內產出完整金流改版架構。",
+      "code_lines": [
+        "Scenario: 跨部門會議結束 -> 隔天 09:00 提案簡報",
+        "Inputs: 歪斜白板照片 + 財務部退款規則 PDF"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "先講上手門檻最低的起手式",
+        "如果你只是想快速試水溫",
+        "直接打開 Next AI Draw.io",
+        "的免費網頁版就能畫",
+        "但如果你像我一樣常處理公司內部規格書",
+        "我強烈建議直接裝它的 Desktop App 桌面版"
+      ],
+      "spoken_clauses": [
+        "先講上手門檻最低的起手式",
+        "如果你只是想快速試水溫",
+        "直接打開Next AI Draw.io",
+        "的免費網頁版就能畫",
+        "但如果你像我一樣常處理公司內部規格書",
+        "我強烈建議直接裝它的Desktop App桌面版"
+      ],
+      "spoken_paragraph": "先講上手門檻最低的起手式。如果你只是想快速試水溫，直接打開Next AI Draw.io的免費網頁版就能畫。但如果你像我一樣常處理公司內部規格書，我強烈建議直接裝它的Desktop App桌面版。",
+      "visual_title": "網頁試水溫 vs 桌面版實戰",
+      "visual_subtitle": "快速體驗用免費網頁版，處理公司規格強烈推桌面版",
+      "badge_text": "起手式選型建議",
+      "nodes": [
+        {
+          "label": "免費網頁試用",
+          "sub": "打開瀏覽器馬上體驗零安裝負擔",
+          "tag": "入門",
+          "metric": "3,849 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "桌面端應用",
+          "sub": "本機獨立執行操作更穩也更順手",
+          "tag": "推薦",
+          "metric": "9,734 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "內部規格保護",
+          "sub": "處理公司機密規格書優先選桌面端",
+          "tag": "安全",
+          "metric": "1,422 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "本地檔案優先",
+          "sub": "圖檔直接落地硬碟方便進版控管理",
+          "tag": "儲存",
+          "metric": "2 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "依資料敏感度選",
+      "callout_body": "一般練習開網頁最快；公司內部檔案直接裝 Desktop App。",
+      "code_lines": [
+        "Quick Try: Next AI Draw.io Web App (免費免安裝)",
+        "Work Use: Next AI Draw.io Desktop App (本機讀寫更安心)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "設定過程其實非常直覺",
+        "打開畫面後左邊是熟悉的 draw.io 畫布",
+        "右邊就是 AI 對話視窗",
+        "你只要填好自己的 API Key 或連上支援的模型",
+        "不用寫半行設定檔",
+        "不到 3 分鐘就能開始丟素材"
+      ],
+      "spoken_clauses": [
+        "設定過程其實非常直覺",
+        "打開畫面後左邊是熟悉的draw.io畫布",
+        "右邊就是AI對話視窗",
+        "你只要填好自己的API Key或連上支援的模型",
+        "不用寫半行設定檔",
+        "不到三分鐘就能開始丟素材"
+      ],
+      "spoken_paragraph": "設定過程其實非常直覺，打開畫面後左邊是熟悉的draw.io畫布，右邊就是AI對話視窗。你只要填好自己的API Key或連上支援的模型，不用寫半行設定檔，不到三分鐘就能開始丟素材。",
+      "visual_title": "3 分鐘直覺介面快速開工",
+      "visual_subtitle": "左邊熟悉 draw.io 畫布，右邊 AI 對話，填金鑰即用",
+      "badge_text": "免寫設定檔 3 分鐘上手",
+      "nodes": [
+        {
+          "label": "左側繪圖畫布",
+          "sub": "完整保留 draw.io 原生工具列與畫布",
+          "tag": "介面",
+          "metric": "9,734 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "右側AI對話",
+          "sub": "隨時上傳截圖、PDF 並下達指令",
+          "tag": "互動",
+          "metric": "1,422 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "填入API金鑰",
+          "sub": "直接貼上自己的 API Key 或連模型",
+          "tag": "設定",
+          "metric": "2 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "3分鐘上手",
+          "sub": "從安裝打開到開始丟素材不用三分鐘",
+          "tag": "速度",
+          "metric": "< 3 min",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "左右分割超直覺",
+      "callout_body": "不用碰複雜設定檔，連好模型就能立刻上傳素材開始畫。",
+      "code_lines": [
+        "Layout: [ Left: draw.io Canvas ] | [ Right: AI Chat Panel ]",
+        "Setup: Paste API Key -> Select Model -> Ready (< 3 min)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步，我先把會議室那張舊白板截圖上傳進去",
+        "提示詞不用寫得很花俏",
+        "我只跟它說：請辨識這張圖裡的結帳流程",
+        "幫我重繪成一張由左到右的系統架構圖",
+        "把前端結帳、金流閘道",
+        "訂單服務跟資料庫分層排好"
+      ],
+      "spoken_clauses": [
+        "第一步，我先把會議室那張舊白板截圖上傳進去",
+        "提示詞不用寫得很花俏",
+        "我只跟它說：請辨識這張圖裡的結帳流程",
+        "幫我重繪成一張由左到右的系統架構圖",
+        "把前端結帳、金流閘道",
+        "訂單服務跟資料庫分層排好"
+      ],
+      "spoken_paragraph": "第一步，我先把會議室那張舊白板截圖上傳進去，提示詞不用寫得很花俏。我只跟它說：請辨識這張圖裡的結帳流程，幫我重繪成一張由左到右的系統架構圖，把前端結帳、金流閘道、訂單服務跟資料庫分層排好。",
+      "visual_title": "第一步：白板照轉分層主架構",
+      "visual_subtitle": "簡短提示詞指定由左到右分層排好四大核心元件",
+      "badge_text": "實戰提示詞示範",
+      "nodes": [
+        {
+          "label": "前端結帳頁",
+          "sub": "負責接收使用者下單與付款觸發",
+          "tag": "第 1",
+          "metric": "1,422 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "金流閘道層",
+          "sub": "對接第三方支付與交易授權驗證",
+          "tag": "第 2",
+          "metric": "2 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "訂單處理服務",
+          "sub": "維護訂單狀態與交易結果寫入邏輯",
+          "tag": "第 3",
+          "metric": "0 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "核心資料庫",
+          "sub": "持久化保存訂單紀錄與帳務明細",
+          "tag": "第 4",
+          "metric": "64,274 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "指令不用寫花俏",
+      "callout_body": "清楚講出方向與四個分層，AI 就能把草圖翻成標準架構。",
+      "code_lines": [
+        "Prompt: 辨識圖中結帳流程，由左到右重繪為系統架構圖",
+        "Layers: 前端結帳 -> 金流閘道 -> 訂單服務 -> 資料庫"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "等它跑完這大概 20 秒的生成",
+        "你看左邊畫布，原本白板上字跡潦草的方塊",
+        "現在全變成對齊整齊的標準元件",
+        "連 AWS 或一般雲端架構常用的",
+        "分區外框都幫你拉好了",
+        "第一眼看過去就很有提案水準"
+      ],
+      "spoken_clauses": [
+        "等它跑完這大概二十秒的生成",
+        "你看左邊畫布，原本白板上字跡潦草的方塊",
+        "現在全變成對齊整齊的標準元件",
+        "連AWS或一般雲端架構常用的",
+        "分區外框都幫你拉好了",
+        "第一眼看過去就很有提案水準"
+      ],
+      "spoken_paragraph": "等它跑完這大概二十秒的生成，你看左邊畫布！原本白板上字跡潦草的方塊，現在全變成對齊整齊的標準元件，連AWS或一般雲端架構常用的分區外框都幫你拉好了，第一眼看過去就很有提案水準。",
+      "visual_title": "20 秒重繪出提案級架構圖",
+      "visual_subtitle": "潦草白板變身整齊標準元件，連雲端分區外框都拉好",
+      "badge_text": "20 秒實測產出",
+      "nodes": [
+        {
+          "label": "20秒自動重繪",
+          "sub": "短短二十秒把歪斜草圖轉成標準圖",
+          "tag": "效率",
+          "metric": "~20s",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "標準化元件",
+          "sub": "手繪方塊全部替換成對齊整齊圖示",
+          "tag": "品質",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "AWS分區外框",
+          "sub": "自動拉好雲端架構常見的分區群組",
+          "tag": "分區",
+          "metric": "64,274 ★",
+          "icon": "aws",
+          "trend": "up"
+        },
+        {
+          "label": "提案等級版面",
+          "sub": "第一眼乾淨俐落直接拿去簡報沒問題",
+          "tag": "成果",
+          "metric": "5,819 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "第一眼就具提案水準",
+      "callout_body": "自動套用標準化元件與 AWS 風格分區框，對齊工整清爽。",
+      "code_lines": [
+        "Elapsed: ~20s | Status: Layout Aligned",
+        "Applied: Standard Icons + Cloud Boundary Containers"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "但這還只是主流程",
+        "金流改版最容易出事的其實是異常處理",
+        "接著我把那份退款規則 PDF 丟進同一個對話裡",
+        "請它根據裡面的部分退款",
+        "扣款逾時跟重複通知規則",
+        "在原本架構圖下方補出異常處理分支"
+      ],
+      "spoken_clauses": [
+        "但這還只是主流程",
+        "金流改版最容易出事的其實是異常處理",
+        "接著我把那份退款規則PDF丟進同一個對話裡",
+        "請它根據裡面的部分退款",
+        "扣款逾時跟重複通知規則",
+        "在原本架構圖下方補出異常處理分支"
+      ],
+      "spoken_paragraph": "但這還只是主流程，金流改版最容易出事的其實是異常處理！接著我把那份退款規則PDF丟進同一個對話裡，請它根據裡面的部分退款、扣款逾時跟重複通知規則，在原本架構圖下方補出異常處理分支。",
+      "visual_title": "第二步：餵入 PDF 補異常分支",
+      "visual_subtitle": "金流最易出事在例外流程，同對話疊加三大異常分支",
+      "badge_text": "退款規格 PDF 疊加",
+      "nodes": [
+        {
+          "label": "部分退款分支",
+          "sub": "依財務規則拆解部分退刷帳務流向",
+          "tag": "異常 1",
+          "metric": "0 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "扣款逾時處理",
+          "sub": "補上交易超時查詢與狀態補償機制",
+          "tag": "異常 2",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "重複通知防呆",
+          "sub": "加入冪等性檢查避免重複入帳扣款",
+          "tag": "異常 3",
+          "metric": "5,819 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "同對話疊加",
+          "sub": "延續既有架構直接往下延伸不重畫",
+          "tag": "流程",
+          "metric": "37,348 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "補齊異常防呆線",
+      "callout_body": "在原圖下方精準補出部分退款、逾時與重複通知處理分支。",
+      "code_lines": [
+        "Upload: finance_refund_policy.pdf (同對話串接)",
+        "Prompt: 在原架構圖下方補出部分退款、扣款逾時與重複通知分支"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這時候你會發現一個超舒服的協作節奏",
+        "AI 幫我把重試佇列",
+        "人工審核通知跟錯誤日誌都補上去了",
+        "但我看其中一條回呼箭頭稍微壓到旁邊的字",
+        "我根本懶得再打字叫它改",
+        "直接滑鼠一拉，3 秒鐘就調到完美"
+      ],
+      "spoken_clauses": [
+        "這時候你會發現一個超舒服的協作節奏",
+        "AI幫我把重試佇列",
+        "人工審核通知跟錯誤日誌都補上去了",
+        "但我看其中一條回呼箭頭稍微壓到旁邊的字",
+        "我根本懶得再打字叫它改",
+        "直接滑鼠一拉，三秒鐘就調到完美"
+      ],
+      "spoken_paragraph": "這時候你會發現一個超舒服的協作節奏！AI幫我把重試佇列、人工審核通知跟錯誤日誌都補上去了。但我看其中一條回呼箭頭稍微壓到旁邊的字，我根本懶得再打字叫它改，直接滑鼠一拉，三秒鐘就調到完美。",
+      "visual_title": "AI 補全加上手動 3 秒微調",
+      "visual_subtitle": "重試與告警由 AI 補齊，版面細節滑鼠一拉到位",
+      "badge_text": "人機協作 3 秒精修",
+      "nodes": [
+        {
+          "label": "重試佇列節點",
+          "sub": "AI 自動補齊金流失敗後的重試流程",
+          "tag": "自動補全",
+          "metric": "64,274 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "人工審核通知",
+          "sub": "異常交易觸發營運端即時告警路徑",
+          "tag": "風控機制",
+          "metric": "5,819 Forks",
+          "icon": "slack",
+          "trend": "up"
+        },
+        {
+          "label": "錯誤日誌追蹤",
+          "sub": "串接異常紀錄方便事後稽核除錯",
+          "tag": "可觀測性",
+          "metric": "37,348 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "滑鼠微調箭頭",
+          "sub": "壓字細節免下指令直接拖拉調整",
+          "tag": "3 秒精修",
+          "metric": "3 秒完成",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人機互補最快",
+      "callout_body": "結構補全交給 AI，最後 1% 排版靠滑鼠 3 秒搞定。",
+      "code_lines": [
+        "prompt: 補上重試佇列、人工審核通知與錯誤日誌",
+        "manual: 拖曳回呼箭頭避開文字重疊 (3s)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "金流改版實戰上",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "不過問題來了，白板跟 PDF 都只是開會講的規格",
+        "真正跑在線上的邏輯其實寫在程式碼裡",
+        "想讓 AI 直接讀你專案的 webhook 路由來畫圖",
+        "下一章我們就來把 MCP 接進 Claude Code"
+      ],
+      "spoken_clauses": [
+        "不過問題來了，白板跟PDF都只是開會講的規格",
+        "真正跑在線上的邏輯其實寫在程式碼裡",
+        "想讓AI直接讀你專案的webhook路由來畫圖",
+        "下一章我們就來把MCP接進Claude Code"
+      ],
+      "spoken_paragraph": "不過問題來了！白板跟PDF都只是開會講的規格，真正跑在線上的邏輯其實寫在程式碼裡。想讓AI直接讀你專案的webhook路由來畫圖，下一章我們就來把MCP接進Claude Code！",
+      "visual_title": "從白板規格跨向真實程式碼",
+      "visual_subtitle": "線上邏輯藏在路由檔裡，準備接上 MCP 讀碼畫圖",
+      "badge_text": "下一章：MCP 串接",
+      "nodes": [
+        {
+          "label": "白板與 PDF 規格",
+          "sub": "僅代表會議共識，常落後線上版本",
+          "tag": "靜態文件",
+          "metric": "5,819 Forks",
+          "icon": "notion",
+          "trend": "neutral"
+        },
+        {
+          "label": "線上路由程式碼",
+          "sub": "金流真正執行的核心邏輯與分支判斷",
+          "tag": "唯一真相",
+          "metric": "37,348 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 雙向串接",
+          "sub": "讓 Claude Code 直接呼叫繪圖工具",
+          "tag": "下章重點",
+          "metric": "3,849 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "對齊線上真相",
+      "callout_body": "文件與白板容易過時，直接讀程式碼才能還原真實架構。",
+      "code_lines": [
+        "src/routes/payment-webhook.ts",
+        "next: connect Next AI Draw.io MCP -> Claude Code"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Next AI Draw.io",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "進入金流改版下半場",
+        "這才是工程師跟技術 PM 最有感的地方",
+        "我們直接把 Next AI Draw.io 的",
+        "MCP Server 接進 Claude Code",
+        "讓它去讀真實程式碼再幫我們更新架構圖"
+      ],
+      "spoken_clauses": [
+        "進入金流改版下半場",
+        "這才是工程師跟技術PM最有感的地方",
+        "我們直接把Next AI Draw.io的",
+        "MCP Server接進Claude Code",
+        "讓它去讀真實程式碼再幫我們更新架構圖"
+      ],
+      "spoken_paragraph": "進入金流改版下半場，這才是工程師跟技術PM最有感的地方！我們直接把Next AI Draw.io的MCP Server接進Claude Code，讓它去讀真實程式碼再幫我們更新架構圖。",
+      "visual_title": "MCP 接進 Claude Code 實戰",
+      "visual_subtitle": "讓 Agent 直接讀取專案程式碼並即時更新架構圖",
+      "badge_text": "Next AI Draw.io MC",
+      "nodes": [
+        {
+          "label": "MCP Server 串接",
+          "sub": "掛載 Next AI Draw.io 官方協議服務",
+          "tag": "環境配置",
+          "metric": "v0.5.2",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code 讀碼",
+          "sub": "直接解析專案內的真實金流邏輯",
+          "tag": "精準分析",
+          "metric": "3,849 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "架構圖即時更新",
+          "sub": "依程式碼現況自動修補現有圖檔",
+          "tag": "同步產出",
+          "metric": "9,734 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "讀碼直出架構",
+      "callout_body": "把 MCP Server 接進 Claude Code，程式碼變動立刻反映在圖上。",
+      "code_lines": [
+        "claude mcp add next-ai-drawio",
+        "read: src/payment/ -> update diagram"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "先幫非技術朋友白話翻譯一下什麼是 MCP",
+        "你可以把它想成一條標準化的 USB-C 傳輸線",
+        "一邊插在會讀程式碼的 Claude Code 上",
+        "另一邊插在繪圖桌上",
+        "兩邊不用人工複製貼上就能直接傳圖檔指令"
+      ],
+      "spoken_clauses": [
+        "先幫非技術朋友白話翻譯一下什麼是MCP",
+        "你可以把它想成一條標準化的USB-C傳輸線",
+        "一邊插在會讀程式碼的Claude Code上",
+        "另一邊插在繪圖桌上",
+        "兩邊不用人工複製貼上就能直接傳圖檔指令"
+      ],
+      "spoken_paragraph": "先幫非技術朋友白話翻譯一下什麼是MCP。你可以把它想成一條標準化的USB-C傳輸線，一邊插在會讀程式碼的Claude Code上，另一邊插在繪圖桌上，兩邊不用人工複製貼上就能直接傳圖檔指令。",
+      "visual_title": "白話看懂 MCP：標準 USB-C",
+      "visual_subtitle": "一頭接讀碼工具，一頭接繪圖桌，免人工複製貼上",
+      "badge_text": "非技術人白話轉譯",
+      "nodes": [
+        {
+          "label": "標準 USB-C 比喻",
+          "sub": "統一介面標準，不同工具隨插即用",
+          "tag": "白話理解",
+          "metric": "3,849 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "負責讀懂程式碼脈絡與系統分支",
+          "tag": "大腦讀碼",
+          "metric": "9,734 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "繪圖桌編輯端",
+          "sub": "接收結構化指令並繪製標準圖元",
+          "tag": "畫布執行",
+          "metric": "1,422 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "免貼上直傳指令",
+          "sub": "省去反覆貼圖碼與手動同步的麻煩",
+          "tag": "流暢體驗",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "標準化直連",
+      "callout_body": "MCP 就像通用傳輸線，讓 AI 讀完程式直接下達繪圖指令。",
+      "code_lines": [
+        "Claude Code <--[ MCP Protocol ]--> draw.io Canvas",
+        "No manual copy-paste required"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己把這套流程跑順之後",
+        "總結出四個一定要先立好的基本功",
+        "第一個基本功叫做工作目錄邊界",
+        "專案裡檔案那麼多",
+        "如果你不先指定圖表存放資料夾",
+        "AI 很容易隨手把新的 draw.io 檔丟在根目錄"
+      ],
+      "spoken_clauses": [
+        "我自己把這套流程跑順之後",
+        "總結出四個一定要先立好的基本功",
+        "第一個基本功叫做工作目錄邊界",
+        "專案裡檔案那麼多",
+        "如果你不先指定圖表存放資料夾",
+        "AI很容易隨手把新的draw.io檔丟在根目錄"
+      ],
+      "spoken_paragraph": "我自己把這套流程跑順之後，總結出四個一定要先立好的基本功！第一個基本功叫做工作目錄邊界。專案裡檔案那麼多，如果你不先指定圖表存放資料夾，AI很容易隨手把新的draw.io檔丟在根目錄。",
+      "visual_title": "基本功 1：劃定工作目錄邊界",
+      "visual_subtitle": "先指定圖表存放位置，防止 AI 把檔案亂丟根目錄",
+      "badge_text": "四個基本功 (1/4)",
+      "nodes": [
+        {
+          "label": "工作目錄邊界",
+          "sub": "明確限制 AI 建立與修改檔案的範圍",
+          "tag": "核心紀律",
+          "metric": "基本功 1",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "防根目錄雜亂",
+          "sub": "避免 .drawio 檔散落專案頂層目錄",
+          "tag": "環境整潔",
+          "metric": "1,422 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "圖表路徑約束",
+          "sub": "確保每次呼叫 MCP 都寫進同一處",
+          "tag": "可控輸出",
+          "metric": "2 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先立目錄規矩",
+      "callout_body": "沒設好輸出路徑，專案根目錄很快就會被臨時圖檔塞爆。",
+      "code_lines": [
+        "WARNING: ./untitled-diagram.drawio (根目錄污染)",
+        "RULE: 限制所有圖表寫入指定架構資料夾"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "我的做法是在專案裡固定開一個",
+        "docs/architecture 資料夾",
+        "所有架構圖一律收在這裡",
+        "並且要求檔名加上版本或模組名稱",
+        "這樣不管是誰來拉這份專案",
+        "一秒鐘就知道最新圖檔躺在哪裡"
+      ],
+      "spoken_clauses": [
+        "我的做法是在專案裡固定開一個",
+        "docs、architecture資料夾",
+        "所有架構圖一律收在這裡",
+        "並且要求檔名加上版本或模組名稱",
+        "這樣不管是誰來拉這份專案",
+        "一秒鐘就知道最新圖檔躺在哪裡"
+      ],
+      "spoken_paragraph": "我的做法是在專案裡固定開一個docs、architecture資料夾，所有架構圖一律收在這裡，並且要求檔名加上版本或模組名稱。這樣不管是誰來拉這份專案，一秒鐘就知道最新圖檔躺在哪裡。",
+      "visual_title": "固定架構資料夾與版本命名",
+      "visual_subtitle": "統一收進 docs/architecture，拉專案 1 秒找到最新圖",
+      "badge_text": "目錄與命名規範",
+      "nodes": [
+        {
+          "label": "固定架構資料夾",
+          "sub": "專案統一開立 docs/architecture",
+          "tag": "路徑統一",
+          "metric": "1,422 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "模組與版本命名",
+          "sub": "檔名標註業務模組與對應版本編號",
+          "tag": "命名規則",
+          "metric": "2 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "1 秒定位最新圖",
+          "sub": "新成員拉下專案立刻掌握現行架構",
+          "tag": "協作提效",
+          "metric": "1 秒找到",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "團隊 1 秒定位",
+      "callout_body": "固定路徑搭配模組版本命名，任何人接手都不必到處翻找。",
+      "code_lines": [
+        "mkdir -p docs/architecture",
+        "docs/architecture/payment-webhook-v2.drawio"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個基本功是 Context 餵法",
+        "千萬不要一句話就叫",
+        "Claude Code 掃描整個專案畫全圖",
+        "那樣資訊量太雜",
+        "畫出來的圖一定像蜘蛛網",
+        "你應該精準點名金流的",
+        "webhook 路由跟狀態機檔案就好"
+      ],
+      "spoken_clauses": [
+        "第二個基本功是Context餵法",
+        "千萬不要一句話就叫",
+        "Claude Code掃描整個專案畫全圖",
+        "那樣資訊量太雜",
+        "畫出來的圖一定像蜘蛛網",
+        "你應該精準點名金流的",
+        "webhook路由跟狀態機檔案就好"
+      ],
+      "spoken_paragraph": "第二個基本功是Context餵法！千萬不要一句話就叫Claude Code掃描整個專案畫全圖，那樣資訊量太雜，畫出來的圖一定像蜘蛛網。你應該精準點名金流的webhook路由跟狀態機檔案就好。",
+      "visual_title": "基本功 2：精準餵食 Context",
+      "visual_subtitle": "別掃描整個專案畫全圖，只點名金流路由與狀態機",
+      "badge_text": "四個基本功 (2/4)",
+      "nodes": [
+        {
+          "label": "Context 精準餵法",
+          "sub": "只提供與該張圖直接相關的程式碼",
+          "tag": "輸入控制",
+          "metric": "基本功 2",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "避免全庫蜘蛛網",
+          "sub": "排除無關雜訊防止節點連線過度擁擠",
+          "tag": "防失焦",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 路由檔",
+          "sub": "鎖定第三方金流回呼的入口與驗證",
+          "tag": "核心輸入",
+          "metric": "64,274 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "金流狀態機檔",
+          "sub": "鎖定扣款、退款與重試的狀態流轉",
+          "tag": "核心輸入",
+          "metric": "5,819 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "少即是多原則",
+      "callout_body": "全庫掃描只會畫出蜘蛛網，精準指定關鍵檔案才能畫清楚。",
+      "code_lines": [
+        "@src/routes/webhook.ts @src/payment/state-machine.ts",
+        "依據這兩個檔案更新金流架構圖"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功是權限控管",
+        "當 Claude Code 透過 MCP 呼叫繪圖工具時",
+        "寫入或覆寫現有圖檔這個動作",
+        "我會設成必須先經過我確認",
+        "這樣就算它誤判了某個分支",
+        "也不會一瞬間蓋掉我剛微調好的版本"
+      ],
+      "spoken_clauses": [
+        "第三個基本功是權限控管",
+        "當Claude Code透過MCP呼叫繪圖工具時",
+        "寫入或覆寫現有圖檔這個動作",
+        "我會設成必須先經過我確認",
+        "這樣就算它誤判了某個分支",
+        "也不會一瞬間蓋掉我剛微調好的版本"
+      ],
+      "spoken_paragraph": "第三個基本功是權限控管！當Claude Code透過MCP呼叫繪圖工具時，寫入或覆寫現有圖檔這個動作，我會設成必須先經過我確認。這樣就算它誤判了某個分支，也不會一瞬間蓋掉我剛微調好的版本。",
+      "visual_title": "基本功 3：寫入前權限控管",
+      "visual_subtitle": "透過 MCP 寫入或覆寫圖檔前，必須先經過人工確認",
+      "badge_text": "四個基本功 (3/4)",
+      "nodes": [
+        {
+          "label": "寫入權限控管",
+          "sub": "針對 MCP 檔案寫入動作加上安全鎖",
+          "tag": "風險隔離",
+          "metric": "基本功 3",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "覆寫前人工確認",
+          "sub": "覆蓋既有架構圖前強制跳出審批",
+          "tag": "人機把關",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "保護微調版本",
+          "sub": "確保剛拉好的排版與連線不會歸零",
+          "tag": "資產保全",
+          "metric": "5,819 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "守住微調心血",
+      "callout_body": "開啟覆寫確認機制，就不怕 AI 誤判分支瞬間蓋掉原檔。",
+      "code_lines": [
+        "permission: mcp__drawio__write -> ask_user",
+        "Confirm overwrite docs/architecture/payment-v2.drawio? [y/N]"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "第四個基本功最省事",
+        "就是把圖表規範直接寫進專案的 CLAUDE.md 裡",
+        "比如外部金流用灰色虛線框",
+        "內部微服務用藍色實線",
+        "所有箭頭一律標上 HTTP 方法與狀態碼",
+        "以後每次出圖風格就會完全一致"
+      ],
+      "spoken_clauses": [
+        "第四個基本功最省事",
+        "就是把圖表規範直接寫進專案的Claude點MD裡",
+        "比如外部金流用灰色虛線框",
+        "內部微服務用藍色實線",
+        "所有箭頭一律標上HTTP方法與狀態碼",
+        "以後每次出圖風格就會完全一致"
+      ],
+      "spoken_paragraph": "第四個基本功最省事，就是把圖表規範直接寫進專案的Claude點MD裡！比如外部金流用灰色虛線框、內部微服務用藍色實線、所有箭頭一律標上HTTP方法與狀態碼，以後每次出圖風格就會完全一致。",
+      "visual_title": "基本功 4：CLAUDE.md 統一風格",
+      "visual_subtitle": "把圖表配色、框線與箭頭標註規則寫進專案規範檔",
+      "badge_text": "四個基本功 (4/4)",
+      "nodes": [
+        {
+          "label": "CLAUDE.md 規範",
+          "sub": "將繪圖準則長期固化於專案根目錄",
+          "tag": "專案記憶",
+          "metric": "基本功 4",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "外部金流虛線框",
+          "sub": "灰色虛線明確區隔第三方系統邊界",
+          "tag": "視覺區分",
+          "metric": "5,819 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "內部服務藍實線",
+          "sub": "藍色實線呈現自有微服務核心模組",
+          "tag": "視覺區分",
+          "metric": "37,348 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "HTTP 方法標註",
+          "sub": "每條連線清楚寫明請求方法與狀態碼",
+          "tag": "細節標準",
+          "metric": "3,849 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次定規永久一致",
+      "callout_body": "規範寫進 CLAUDE.md 後，每次出圖自動維持團隊統一視覺。",
+      "code_lines": [
+        "# CLAUDE.md - Diagram Rules",
+        "- 外部金流: 灰色虛線框 / 內部微服務: 藍色實線",
+        "- 所有箭頭必標 HTTP Method 與狀態碼"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "現在你看實際跑起來的效果",
+        "Claude Code 讀完金流 webhook 路由程式碼",
+        "直接抓出漏畫的簽章驗證與冪等性檢查",
+        "透過 MCP 補進原本那張架構圖裡",
+        "四個基本功打穩",
+        "下一章我們來看怎麼做自動化"
+      ],
+      "spoken_clauses": [
+        "現在你看實際跑起來的效果",
+        "Claude Code讀完金流webhook路由程式碼",
+        "直接抓出漏畫的簽章驗證與冪等性檢查",
+        "透過MCP補進原本那張架構圖裡",
+        "四個基本功打穩",
+        "下一章我們來看怎麼做自動化"
+      ],
+      "spoken_paragraph": "現在你看實際跑起來的效果！Claude Code讀完金流webhook路由程式碼，直接抓出漏畫的簽章驗證與冪等性檢查，透過MCP補進原本那張架構圖裡。四個基本功打穩，下一章我們來看怎麼做自動化！",
+      "visual_title": "實測成果：自動抓出漏畫節點",
+      "visual_subtitle": "讀完 webhook 程式碼，透過 MCP 補齊簽章驗證與冪等性",
+      "badge_text": "四個基本功驗收",
+      "nodes": [
+        {
+          "label": "讀取路由程式碼",
+          "sub": "Claude Code 逐行檢視 webhook 處理",
+          "tag": "真實掃描",
+          "metric": "5,819 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "補齊簽章驗證",
+          "sub": "揪出原本圖上漏畫的來源驗簽步驟",
+          "tag": "安全補漏",
+          "metric": "+1 關鍵節點",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "補齊冪等性檢查",
+          "sub": "補上防止重複扣款的冪等防護機制",
+          "tag": "風控補漏",
+          "metric": "+1 關鍵節點",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 自動補圖",
+          "sub": "原地更新既有圖檔不破壞原有結構",
+          "tag": "無縫修補",
+          "metric": "9,734 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "程式碼反哺架構圖",
+      "callout_body": "直接對照線上程式碼，把開會漏掉的安全防線全補進圖裡。",
+      "code_lines": [
+        "detected: verifySignature() + idempotencyKeyCheck()",
+        "mcp: patch payment-webhook-v2.drawio (+2 nodes)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前面我們已經把電商金流改版的",
+        "第一版架構圖生出來",
+        "也接上 MCP 讓 Claude Code 直接讀寫",
+        "但你一定會問，如果下週工程師又改了 webhook 路由",
+        "難道每次都要手動重跑一遍嗎，其實根本不用"
+      ],
+      "spoken_clauses": [
+        "前面我們已經把電商金流改版的",
+        "第一版架構圖生出來",
+        "也接上MCP讓Claude Code直接讀寫",
+        "但你一定會問，如果下週工程師又改了webhook路由",
+        "難道每次都要手動重跑一遍嗎，其實根本不用"
+      ],
+      "spoken_paragraph": "前面我們已經把電商金流改版的第一版架構圖生出來，也接上MCP讓Claude Code直接讀寫。但你一定會問，如果下週工程師又改了webhook路由，難道每次都要手動重跑一遍嗎？其實根本不用！",
+      "visual_title": "程式碼常改，還得手動重畫嗎？",
+      "visual_subtitle": "下週路由異動免再手動重跑，進入自動化組合實戰",
+      "badge_text": "第 5 章：進階自動化",
+      "nodes": [
+        {
+          "label": "路由頻繁異動",
+          "sub": "工程師每週迭代金流邏輯與回呼參數",
+          "tag": "真實痛點",
+          "metric": "37,348 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "告別手動重繪",
+          "sub": "不再每次改完程式就重新下提示詞",
+          "tag": "解放人力",
+          "metric": "3,849 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "自動化同步起點",
+          "sub": "串聯技能包與排程實現持續更新",
+          "tag": "進階架構",
+          "metric": "9,734 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從手動跨向自動",
+      "callout_body": "打好 MCP 與基本功後，接下來讓系統跟著程式異動自動更新。",
+      "code_lines": [
+        "git diff src/routes/payment-webhook.ts",
+        "trigger: auto-sync architecture diagram"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "這時候就可以把畫圖流程封裝成一個專屬的",
+        "Skills，你可以把技能包想像成店裡",
+        "貼在牆上的標準作業手冊",
+        "只要觸發條件一到",
+        "Agent 就照表操課",
+        "不用你每次從頭交代背景、圖層配色或連線規範"
+      ],
+      "spoken_clauses": [
+        "這時候就可以把畫圖流程封裝成一個專屬的",
+        "Skills，你可以把技能包想像成店裡",
+        "貼在牆上的標準作業手冊",
+        "只要觸發條件一到",
+        "Agent就照表操課",
+        "不用你每次從頭交代背景、圖層配色或連線規範"
+      ],
+      "spoken_paragraph": "這時候就可以把畫圖流程封裝成一個專屬的Skills。你可以把技能包想像成店裡貼在牆上的標準作業手冊，只要觸發條件一到，Agent就照表操課，不用你每次從頭交代背景、圖層配色或連線規範。",
+      "visual_title": "把畫圖流程封裝成專屬 Skills",
+      "visual_subtitle": "像貼在牆上的標準作業手冊，條件一到就照表操課",
+      "badge_text": "Skills 標準化封裝",
+      "nodes": [
+        {
+          "label": "封裝繪圖 Skills",
+          "sub": "把讀碼、套規範與呼叫 MCP 寫成技能",
+          "tag": "流程復用",
+          "metric": "3,849 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "標準作業手冊",
+          "sub": "白話比喻：貼在牆上讓 Agent 照表執行",
+          "tag": "白話理解",
+          "metric": "9,734 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "條件觸發自動跑",
+          "sub": "免重覆交代圖層配色與連線命名規則",
+          "tag": "省時省力",
+          "metric": "1,422 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規則一次打包",
+      "callout_body": "封裝成技能包後，不用每次從頭交代背景、配色與連線規範。",
+      "code_lines": [
+        ".claude/skills/sync-payment-diagram/SKILL.md",
+        "steps: read diff -> apply CLAUDE.md -> call MCP"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "在我們的金流專案裡",
+        "我把這套技能綁在每次路由目錄有變動的時候",
+        "只要有人新增退款重試邏輯",
+        "或是修改第三方金流回調端點",
+        "背景排程就會自動抓出差異",
+        "透過 MCP 呼叫 Next AI Draw.io 更新圖面"
+      ],
+      "spoken_clauses": [
+        "在我們的金流專案裡",
+        "我把這套技能綁在每次路由目錄有變動的時候",
+        "只要有人新增退款重試邏輯",
+        "或是修改第三方金流回調端點",
+        "背景排程就會自動抓出差異",
+        "透過MCP呼叫Next AI Draw.io更新圖面"
+      ],
+      "spoken_paragraph": "在我們的金流專案裡，我把這套技能綁在每次路由目錄有變動的時候。只要有人新增退款重試邏輯，或是修改第三方金流回調端點，背景排程就會自動抓出差異，透過MCP呼叫Next AI Draw.io更新圖面。",
+      "visual_title": "路由目錄異動自動觸發更新",
+      "visual_subtitle": "偵測退款重試或回調端點變更，背景排程直呼 MCP",
+      "badge_text": "事件驅動背景更新",
+      "nodes": [
+        {
+          "label": "監聽路由變動",
+          "sub": "鎖定金流路由目錄作為自動化觸發點",
+          "tag": "事件綁定",
+          "metric": "9,734 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "退款重試偵測",
+          "sub": "自動捕捉新增的退款失敗重試分支",
+          "tag": "差異抓取",
+          "metric": "1,422 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "回調端點比對",
+          "sub": "偵測第三方金流回調網址與欄位調整",
+          "tag": "差異抓取",
+          "metric": "2 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "背景呼叫 MCP",
+          "sub": "排程自動驅動 Next AI Draw.io 更新",
+          "tag": "無人值守",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "改碼即同步改圖",
+      "callout_body": "把技能綁定在路由目錄變動上，差異一出現背景立刻重繪。",
+      "code_lines": [
+        "watch: src/routes/payment/**",
+        "on_change: extract diff -> mcp.update_diagram()"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更進階一點的做法",
+        "是把任務拆成並行分工",
+        "我會開兩條獨立的執行緒",
+        "一條負責掃描程式碼裡的 API 狀態機",
+        "另一條專門比對最新版退款規則 PDF",
+        "兩邊整理完再交給",
+        "Next AI Draw.io 合併成異動圖"
+      ],
+      "spoken_clauses": [
+        "更進階一點的做法",
+        "是把任務拆成並行分工",
+        "我會開兩條獨立的執行緒",
+        "一條負責掃描程式碼裡的API狀態機",
+        "另一條專門比對最新版退款規則PDF",
+        "兩邊整理完再交給",
+        "Next AI Draw.io合併成異動圖"
+      ],
+      "spoken_paragraph": "更進階一點的做法，是把任務拆成並行分工。我會開兩條獨立的執行緒，一條負責掃描程式碼裡的API狀態機，另一條專門比對最新版退款規則PDF，兩邊整理完再交給Next AI Draw.io合併成異動圖。",
+      "visual_title": "雙執行緒並行比對合併異動",
+      "visual_subtitle": "一條掃程式碼狀態機，一條比對退款 PDF，最後合併出圖",
+      "badge_text": "並行分工進階玩法",
+      "nodes": [
+        {
+          "label": "執行緒掃狀態機",
+          "sub": "獨立分析程式碼內的 API 狀態流轉",
+          "tag": "並行任務 1",
+          "metric": "1,422 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "執行緒核對 PDF",
+          "sub": "獨立解析最新版退款規則文件條款",
+          "tag": "並行任務 2",
+          "metric": "2 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "合併產出異動圖",
+          "sub": "彙整雙邊差異由 Next AI Draw.io",
+          "tag": "結果收斂",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "程式與規格雙核對",
+      "callout_body": "雙線並行整理完資訊，再統一交給 Next AI Draw.io 合併成異動圖。",
+      "code_lines": [
+        "worker-1: scan API state machine (code)",
+        "worker-2: diff refund policy v3 (PDF)",
+        "merge: Next AI Draw.io -> diff-architecture.drawio"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "這樣做的好處非常明顯",
+        "以前跨部門開金流改版會議",
+        "最怕文件永遠落後程式碼兩三個版本",
+        "大家看著過時的簡報雞同鴨講",
+        "現在只要專案一合併更新",
+        "架構圖跟異常處理流程圖",
+        "就在背景跟著同步長出來"
+      ],
+      "spoken_clauses": [
+        "這樣做的好處非常明顯",
+        "以前跨部門開金流改版會議",
+        "最怕文件永遠落後程式碼兩三個版本",
+        "大家看著過時的簡報雞同鴨講",
+        "現在只要專案一合併更新",
+        "架構圖跟異常處理流程圖",
+        "就在背景跟著同步長出來"
+      ],
+      "spoken_paragraph": "這樣做的好處非常明顯！以前跨部門開金流改版會議，最怕文件永遠落後程式碼兩三個版本，大家看著過時的簡報雞同鴨講。現在只要專案一合併更新，架構圖跟異常處理流程圖就在背景跟著同步長出來。",
+      "visual_title": "徹底告別過時文件雞同鴨講",
+      "visual_subtitle": "專案一合併更新，架構圖與異常流程圖背景同步長出",
+      "badge_text": "跨部門協作效益",
+      "nodes": [
+        {
+          "label": "消除文件落差",
+          "sub": "不再出現簡報落後線上程式碼兩三版",
+          "tag": "痛點歸零",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "合併即時出圖",
+          "sub": "程式碼合併後背景同步更新兩張核心圖",
+          "tag": "自動產出",
+          "metric": "0 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "跨部門對齊基準",
+          "sub": "工程、產品與營運看同一份真相討論",
+          "tag": "溝通提效",
+          "metric": "64,274 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "圖碼永遠零時差",
+      "callout_body": "跨部門開金流改版會議時，大家手上永遠是最新版本的圖。",
+      "code_lines": [
+        "on: pull_request_merged -> main",
+        "output: architecture.drawio + error-flow.drawio"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過自動化跑得快",
+        "驗收標準反而更不能馬虎",
+        "我在技能手冊裡加了一條硬規定",
+        "每次自動重繪完",
+        "系統不能只丟出一張圖",
+        "還必須順便產出一份變更摘要",
+        "明確列出這次新增了哪幾個節點、刪掉哪條連線"
+      ],
+      "spoken_clauses": [
+        "不過自動化跑得快",
+        "驗收標準反而更不能馬虎",
+        "我在技能手冊裡加了一條硬規定",
+        "每次自動重繪完",
+        "系統不能只丟出一張圖",
+        "還必須順便產出一份變更摘要",
+        "明確列出這次新增了哪幾個節點、刪掉哪條連線"
+      ],
+      "spoken_paragraph": "不過自動化跑得快，驗收標準反而更不能馬虎。我在技能手冊裡加了一條硬規定，每次自動重繪完，系統不能只丟出一張圖，還必須順便產出一份變更摘要，明確列出這次新增了哪幾個節點、刪掉哪條連線。",
+      "visual_title": "自動化硬規定：必附變更摘要",
+      "visual_subtitle": "不只丟出一張圖，還必須條列新增節點與刪除連線",
+      "badge_text": "驗收標準不馬虎",
+      "nodes": [
+        {
+          "label": "強制變更摘要",
+          "sub": "每次自動重繪都隨附結構化異動報告",
+          "tag": "驗收硬規",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "新增節點清單",
+          "sub": "明確點出本次畫布上多出哪些模組",
+          "tag": "可視追蹤",
+          "metric": "64,274 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "刪除連線追蹤",
+          "sub": "標示移除了哪條舊路徑防範邏輯斷鏈",
+          "tag": "風險檢查",
+          "metric": "5,819 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "有圖更要有清單",
+      "callout_body": "把變更摘要寫成硬規定，審核者不用像玩大家來找碴一樣找差異。",
+      "code_lines": [
+        "Added Nodes: [SignatureCheck, IdempotencyGuard]",
+        "Removed Edges: [Webhook -> DirectCharge]"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著我會要求它用圖檔原始結構做一次自我檢查",
+        "確認沒有文字超出方塊、箭頭沒有壓在標籤上",
+        "才把最終的 draw.io 檔案存進指定資料夾",
+        "這樣我早上打開電腦",
+        "只要花 2 分鐘核對差異清單就能直接簽核"
+      ],
+      "spoken_clauses": [
+        "接著我會要求它用圖檔原始結構做一次自我檢查",
+        "確認沒有文字超出方塊、箭頭沒有壓在標籤上",
+        "才把最終的draw.io檔案存進指定資料夾",
+        "這樣我早上打開電腦",
+        "只要花兩分鐘核對差異清單就能直接簽核"
+      ],
+      "spoken_paragraph": "接著我會要求它用圖檔原始結構做一次自我檢查，確認沒有文字超出方塊、箭頭沒有壓在標籤上，才把最終的draw.io檔案存進指定資料夾。這樣我早上打開電腦，只要花兩分鐘核對差異清單就能直接簽核。",
+      "visual_title": "原始結構自檢，2 分鐘簽核",
+      "visual_subtitle": "存檔前先查文字超框與箭頭壓字，早上快速核對就能放行",
+      "badge_text": "品質防線 2 分鐘驗收",
+      "nodes": [
+        {
+          "label": "XML 結構自檢",
+          "sub": "存檔前先檢查圖檔底層座標與邊界",
+          "tag": "自動品管",
+          "metric": "64,274 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "防文字超出方塊",
+          "sub": "確認所有節點文字完整容納不破版",
+          "tag": "排版把關",
+          "metric": "0 溢出",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "防箭頭壓標籤",
+          "sub": "排查連線路徑避免遮擋關鍵說明字",
+          "tag": "排版把關",
+          "metric": "0 重疊",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "2 分鐘快速簽核",
+          "sub": "早上核對差異清單無誤即可直接放行",
+          "tag": "極速驗收",
+          "metric": "2 分鐘",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "自檢完再入庫",
+      "callout_body": "AI 先用原始結構排查排版瑕疵，人類只要花 2 分鐘就能安心簽核。",
+      "code_lines": [
+        "lint_drawio_xml: overflow=0, label_overlap=0",
+        "save -> docs/architecture/payment-v2.drawio (2m review)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "進階自動化組合",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "當你把這些重複性的文件同步瑣事交給背景流程",
+        "你的時間就能真正花在思考架構合理性上",
+        "講完自動化組合",
+        "接下來第 6 章我們來客觀算一筆帳",
+        "看看它跟其他主流工具到底該怎麼分工才最划算"
+      ],
+      "spoken_clauses": [
+        "當你把這些重複性的文件同步瑣事交給背景流程",
+        "你的時間就能真正花在思考架構合理性上",
+        "講完自動化組合",
+        "接下來第六章我們來客觀算一筆帳",
+        "看看它跟其他主流工具到底該怎麼分工才最划算"
+      ],
+      "spoken_paragraph": "當你把這些重複性的文件同步瑣事交給背景流程，你的時間就能真正花在思考架構合理性上。講完自動化組合，接下來第六章我們來客觀算一筆帳，看看它跟其他主流工具到底該怎麼分工才最划算。",
+      "visual_title": "瑣事交背景，時間留給架構思考",
+      "visual_subtitle": "自動化收尾，下一章客觀比較主流工具分工與成本",
+      "badge_text": "下一章：工具比較與成本",
+      "nodes": [
+        {
+          "label": "解放重複瑣事",
+          "sub": "文件與圖表同步全交由自動化接管",
+          "tag": "效率釋放",
+          "metric": "5,819 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "聚焦架構決策",
+          "sub": "把腦力花在系統合理性與風險推演",
+          "tag": "高價值工",
+          "metric": "37,348 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "工具分工成本帳",
+          "sub": "第 6 章客觀拆解主流工具定位與花費",
+          "tag": "下章預告",
+          "metric": "3,849 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "回歸高價值決策",
+      "callout_body": "把重複文件同步外包給背景流程，接下來算清工具分工帳。",
+      "code_lines": [
+        "background: docs & diagram sync (automated)",
+        "next: Claude Code vs Codex vs Next AI Draw.io"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "很多朋友看到這裡會猶豫",
+        "我平常已經在用 Claude Code 跟 Codex 了",
+        "為什麼還要多學一個 Next AI Draw.io 呢",
+        "這其實跟工具的生態位有關",
+        "它們根本不是互相取代，而是互補關係"
+      ],
+      "spoken_clauses": [
+        "很多朋友看到這裡會猶豫",
+        "我平常已經在用Claude Code跟Codex了",
+        "為什麼還要多學一個Next AI Draw.io呢",
+        "這其實跟工具的生態位有關",
+        "它們根本不是互相取代，而是互補關係"
+      ],
+      "spoken_paragraph": "很多朋友看到這裡會猶豫，我平常已經在用Claude Code跟Codex了，為什麼還要多學一個Next AI Draw.io呢？這其實跟工具的生態位有關，它們根本不是互相取代，而是互補關係。",
+      "visual_title": "不是互相取代，而是生態位互補",
+      "visual_subtitle": "已有 Claude Code 與 Codex，為何還需要 Next AI Dra",
+      "badge_text": "第 6 章：生態位拆解",
+      "nodes": [
+        {
+          "label": "Claude Code 定位",
+          "sub": "擅長深度理解專案脈絡與代理協作",
+          "tag": "程式代理",
+          "metric": "37,348 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 程式定位",
+          "sub": "擅長程式碼生成、重構與自動化測試",
+          "tag": "程式代理",
+          "metric": "3,849 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "視覺圖表互補位",
+          "sub": "補足程式代理在視覺排版與編輯短板",
+          "tag": "視覺專攻",
+          "metric": "9,734 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分工而非替代",
+      "callout_body": "寫程式與畫可編輯架構圖各有所長，串起來才是完整工作流。",
+      "code_lines": [
+        "Claude Code / Codex : 讀碼、寫程式、跑測試",
+        "Next AI Draw.io     : 專攻可編輯視覺架構圖"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "Claude Code 跟 Codex",
+        "的強項在於讀懂專案脈絡、寫程式與跑測試",
+        "但叫它們直接畫架構圖",
+        "通常只能吐出文字或 Mermaid 語法",
+        "小圖還好，一旦牽涉複雜的金流分層",
+        "Mermaid 自動排版常常擠成一團"
+      ],
+      "spoken_clauses": [
+        "Claude Code跟Codex",
+        "的強項在於讀懂專案脈絡、寫程式與跑測試",
+        "但叫它們直接畫架構圖",
+        "通常只能吐出文字或Mermaid語法",
+        "小圖還好，一旦牽涉複雜的金流分層",
+        "Mermaid自動排版常常擠成一團"
+      ],
+      "spoken_paragraph": "Claude Code跟Codex的強項在於讀懂專案脈絡、寫程式與跑測試。但叫它們直接畫架構圖，通常只能吐出文字或Mermaid語法。小圖還好，一旦牽涉複雜的金流分層，Mermaid自動排版常常擠成一團。",
+      "visual_title": "複雜金流圖：Mermaid 容易擠成團",
+      "visual_subtitle": "程式代理強在讀碼寫測，但多層架構用純文字排版常失控",
+      "badge_text": "Mermaid 排版瓶頸",
+      "nodes": [
+        {
+          "label": "讀碼寫測強項",
+          "sub": "Claude Code 與 Codex 最擅長處理程",
+          "tag": "核心優勢",
+          "metric": "3,849 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Mermaid 語法輸出",
+          "sub": "純文字描述流程，適合輕量簡易圖表",
+          "tag": "輕量繪圖",
+          "metric": "9,734 ★",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "複雜圖排版擠壓",
+          "sub": "遇多層金流分支時線條常重疊難閱讀",
+          "tag": "明顯短板",
+          "metric": "1,422 Forks",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "認清工具邊界",
+      "callout_body": "小流程用 Mermaid 很快，但複雜金流分層需要精準視覺控制。",
+      "code_lines": [
+        "graph TD; A[Gateway]-->B[Webhook]; B-->C[Retry]",
+        "複雜多層分組時自動排版易交叉擠壓"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Next AI Draw.io",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "反觀 Next AI Draw.io 專攻可編輯的視覺圖表",
+        "它背後整合的是開源且有超過 1",
+        "億用戶的原生 draw.io",
+        "你拿到的不是一張改不動的死圖",
+        "而是隨時能拖拉方塊",
+        "換圖示、匯出成向量檔的標準圖檔"
+      ],
+      "spoken_clauses": [
+        "反觀Next AI Draw.io專攻可編輯的視覺圖表",
+        "它背後整合的是開源且有超過一",
+        "億用戶的原生draw.io",
+        "你拿到的不是一張改不動的死圖",
+        "而是隨時能拖拉方塊",
+        "換圖示、匯出成向量檔的標準圖檔"
+      ],
+      "spoken_paragraph": "反觀Next AI Draw.io專攻可編輯的視覺圖表，它背後整合的是開源且有超過一億用戶的原生draw.io。你拿到的不是一張改不動的死圖，而是隨時能拖拉方塊、換圖示、匯出成向量檔的標準圖檔。",
+      "visual_title": "1 億用戶原生 draw.io 可隨時精修",
+      "visual_subtitle": "拿到的不是改不動的死圖，而是可拖拉匯出的標準圖檔",
+      "badge_text": "1 億+ 用戶開源底座",
+      "nodes": [
+        {
+          "label": "原生 draw.io",
+          "sub": "開源且高度成熟的通用視覺圖表底座",
+          "tag": "開源核心",
+          "metric": "v32.8.0",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "1 億以上用戶",
+          "sub": "全球團隊廣泛採用的標準繪圖生態",
+          "tag": "市場驗證",
+          "metric": "100M+ 用戶",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "自由拖拉換圖示",
+          "sub": "拒絕改不動的死圖，隨時手動精調",
+          "tag": "完全可控",
+          "metric": "2 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "向量檔標準匯出",
+          "sub": "支援高解析向量圖與標準格式交付",
+          "tag": "專業輸出",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "活圖才經得起改",
+      "callout_body": "整合原生 draw.io，方塊能拖、圖示能換、向量檔隨時匯出。",
+      "code_lines": [
+        "Engine: jgraph/drawio (100M+ users, Apache-2.0)",
+        "Export: .drawio / .svg / .png / .pdf"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那跟原生 draw.io 比起來呢",
+        "原生 draw.io 永久免費",
+        "不用註冊也能在本地存檔",
+        "隱私性極高，但從零開始拉幾十個方塊真的很耗時",
+        "Next AI Draw.io",
+        "就是幫你把草稿與對齊先做完",
+        "再把主導權還給你"
+      ],
+      "spoken_clauses": [
+        "那跟原生draw.io比起來呢",
+        "原生draw.io永久免費",
+        "不用註冊也能在本地存檔",
+        "隱私性極高，但從零開始拉幾十個方塊真的很耗時",
+        "Next AI Draw.io",
+        "就是幫你把草稿與對齊先做完",
+        "再把主導權還給你"
+      ],
+      "spoken_paragraph": "那跟原生draw.io比起來呢？原生draw.io永久免費、不用註冊也能在本地存檔，隱私性極高。但從零開始拉幾十個方塊真的很耗時。Next AI Draw.io就是幫你把草稿與對齊先做完，再把主導權還給你。",
+      "visual_title": "原生 draw.io 對比 AI 協作",
+      "visual_subtitle": "保留免費高隱私優勢，用 AI 省下從零拉方塊時間",
+      "badge_text": "draw.io 100M+ 用戶",
+      "nodes": [
+        {
+          "label": "原生 draw.io",
+          "sub": "永久免費免註冊，支援本機離線存檔",
+          "tag": "高隱私",
+          "metric": "9,734 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "手動拉線耗時",
+          "sub": "從零擺放幾十個方塊對齊相當費工",
+          "tag": "傳統痛點",
+          "metric": "2 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "AI 草稿對齊",
+          "sub": "先產出完整架構初稿，再手動微調",
+          "tag": "省時起手",
+          "metric": "v0.5.2",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "草稿交給 AI",
+      "callout_body": "AI 先完成架構草稿與對齊，再把精修主導權還給你",
+      "code_lines": [
+        "drawio --local-save ./architecture.drawio",
+        "next-ai-drawio --export editable.drawio"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "至於像 Grok Bot 這類聊天機器人",
+        "雖然也能快速生出概念圖或流程草稿",
+        "適合拿來做初步發想",
+        "但它沒辦法直接掛載進你的本機開發環境",
+        "也無法像 MCP 那樣直接讀取專案裡",
+        "的 webhook 程式碼來對齊細節"
+      ],
+      "spoken_clauses": [
+        "至於像Grok Bot這類聊天機器人",
+        "雖然也能快速生出概念圖或流程草稿",
+        "適合拿來做初步發想",
+        "但它沒辦法直接掛載進你的本機開發環境",
+        "也無法像MCP那樣直接讀取專案裡",
+        "的webhook程式碼來對齊細節"
+      ],
+      "spoken_paragraph": "至於像Grok Bot這類聊天機器人，雖然也能快速生出概念圖或流程草稿，適合拿來做初步發想，但它沒辦法直接掛載進你的本機開發環境，也無法像MCP那樣直接讀取專案裡的webhook程式碼來對齊細節。",
+      "visual_title": "聊天機器人對比本機 MCP",
+      "visual_subtitle": "概念發想看對話機器人，專案對齊靠本機 MCP 讀取",
+      "badge_text": "MCP 直讀原始碼",
+      "nodes": [
+        {
+          "label": "Grok 對話生圖",
+          "sub": "快速生成概念草圖，適合初期發想",
+          "tag": "雲端發想",
+          "metric": "2 ★",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "本機專案掛載",
+          "sub": "直接接入開發環境，不需手動複製",
+          "tag": "環境整合",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "讀 Webhook",
+          "sub": "精準讀取專案程式邏輯並同步圖表",
+          "tag": "細節對齊",
+          "metric": "64,274 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "本機整合差距",
+      "callout_body": "只有掛載 MCP 能直接讀專案 webhook 程式碼對齊細節",
+      "code_lines": [
+        "mcp read ./src/payments/webhook.ts",
+        "mcp generate-diagram --sync-code"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來聊聊大家最關心的費用",
+        "Next AI Draw.io 本體是開源免費的",
+        "網頁版跟桌面版都能直接拿來用",
+        "你真正需要付的只有背後",
+        "串接大模型的 API 費用",
+        "或是透過 MCP 共用你原本訂閱的",
+        "Claude Code 額度"
+      ],
+      "spoken_clauses": [
+        "再來聊聊大家最關心的費用",
+        "Next AI Draw.io本體是開源免費的",
+        "網頁版跟桌面版都能直接拿來用",
+        "你真正需要付的只有背後",
+        "串接大模型的API費用",
+        "或是透過MCP共用你原本訂閱的",
+        "Claude Code額度"
+      ],
+      "spoken_paragraph": "再來聊聊大家最關心的費用。Next AI Draw.io本體是開源免費的，網頁版跟桌面版都能直接拿來用，你真正需要付的只有背後串接大模型的API費用，或是透過MCP共用你原本訂閱的Claude Code額度。",
+      "visual_title": "開源免費與模型成本結構",
+      "visual_subtitle": "工具本體完全免費，僅需負擔 API 或共用既有訂閱",
+      "badge_text": "37,348 ★ 開源免費",
+      "nodes": [
+        {
+          "label": "開源本體免費",
+          "sub": "網頁版與桌面版皆可直接免費啟用",
+          "tag": "開源工具",
+          "metric": "37,348 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "自備模型 API",
+          "sub": "依照實際生圖與微呼叫量彈性付費",
+          "tag": "按量計費",
+          "metric": "64,274 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "共用 Claude 額度",
+          "sub": "透過 MCP 直接共用原本開發訂閱",
+          "tag": "MCP 串接",
+          "metric": "5,819 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零工具授權費",
+      "callout_body": "網頁版與桌面版免費使用，可共用 Claude Code 訂閱額度",
+      "code_lines": [
+        "export ANTHROPIC_API_KEY=sk-ant-...",
+        "claude mcp add next-ai-drawio"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "以我這週實測電商金流改版為例",
+        "來回生圖加微調大概跑了 15 輪",
+        "如果是自帶 API Key",
+        "花費其實才幾十塊臺幣而已",
+        "如果你已經有每月 $20 以上的開發工具訂閱",
+        "直接掛 MCP 幾乎等於零額外支出"
+      ],
+      "spoken_clauses": [
+        "以我這週實測電商金流改版為例",
+        "來回生圖加微調大概跑了十五輪",
+        "如果是自帶API Key",
+        "花費其實才幾十塊臺幣而已",
+        "如果你已經有每月二十美金以上的開發工具訂閱",
+        "直接掛MCP幾乎等於零額外支出"
+      ],
+      "spoken_paragraph": "以我這週實測電商金流改版為例，來回生圖加微調大概跑了十五輪，如果是自帶API Key，花費其實才幾十塊臺幣而已。如果你已經有每月二十美金以上的開發工具訂閱，直接掛MCP幾乎等於零額外支出。",
+      "visual_title": "金流改版 15 輪實測花費",
+      "visual_subtitle": "自帶 API 僅數十元臺幣，掛載訂閱幾乎零額外支出",
+      "badge_text": "實測 15 輪微調",
+      "nodes": [
+        {
+          "label": "電商金流改版",
+          "sub": "來回生圖加細節微調共跑完 15",
+          "tag": "實戰場景",
+          "metric": "15 輪微調",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自帶 API Key",
+          "sub": "整套架構圖微調花費僅幾十元臺幣",
+          "tag": "銅板成本",
+          "metric": "5,819 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "訂閱開發工具",
+          "sub": "每月 $20 以上開發訂閱可直接共用",
+          "tag": "既有方案",
+          "metric": "$20+ / 月",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "直掛 MCP 額度",
+          "sub": "不需額外購買點數，直接省下預算",
+          "tag": "零額外費",
+          "metric": "$0 增量",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極低實測成本",
+      "callout_body": "已有 $20 以上工具訂閱，直掛 MCP 等於零額外支出",
+      "code_lines": [
+        "# 15 rounds of payment architecture refinement",
+        "# API cost: < NT$50 | MCP with $20 plan: $0 extra"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與成本",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己的日常分工非常固定",
+        "先讓 Claude Code 讀懂專案跟文件",
+        "透過 MCP 呼叫 Next AI Draw.io",
+        "產出 80 分的架構初稿",
+        "最後 20 分的視覺美感與重點標註",
+        "我直接打開 draw.io 手動精修"
+      ],
+      "spoken_clauses": [
+        "所以我自己的日常分工非常固定",
+        "先讓Claude Code讀懂專案跟文件",
+        "透過MCP呼叫Next AI Draw.io",
+        "產出八十分的架構初稿",
+        "最後二十分的視覺美感與重點標註",
+        "我直接打開draw.io手動精修"
+      ],
+      "spoken_paragraph": "所以我自己的日常分工非常固定：先讓Claude Code讀懂專案跟文件，透過MCP呼叫Next AI Draw.io產出八十分的架構初稿。最後二十分的視覺美感與重點標註，我直接打開draw.io手動精修。",
+      "visual_title": "80/20 日常畫圖分工流程",
+      "visual_subtitle": "AI 負責讀碼與 80 分初稿，最後 20 分手動精修美感",
+      "badge_text": "80 分 AI + 20 分人工",
+      "nodes": [
+        {
+          "label": "讀懂專案文件",
+          "sub": "讓 Claude Code 先盤點完整專案脈絡",
+          "tag": "步驟一",
+          "metric": "5,819 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "產出 80 分初稿",
+          "sub": "透過 MCP 呼叫 Next AI Draw.io 排版",
+          "tag": "步驟二",
+          "metric": "80% 完成",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "手動精修 20",
+          "sub": "打開 draw.io 調整美感與關鍵標註",
+          "tag": "步驟三",
+          "metric": "3,849 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人機黃金分工",
+      "callout_body": "Claude Code 讀專案出初稿，draw.io 接手視覺重點標註",
+      "code_lines": [
+        "1. Claude Code -> read repo & docs",
+        "2. MCP -> Next AI Draw.io (80% draft)",
+        "3. draw.io -> manual polish (final 20%)"
+      ],
+      "pipeline_steps": [
+        "底層運作白話解",
+        "金流改版實戰上",
+        "駕馭四個基本功",
+        "進階自動化組合",
+        "工具比較與成本"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Next AI Draw.io, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具再好用，只要觀念沒對齊還是會踩雷",
+        "我在實測 Next AI Draw.io v0.5.2",
+        "的這段期間，自己也撞過幾次牆",
+        "這章我整理出新手最常踩的三個誤區",
+        "還有我現在一定會加上的安全防線"
+      ],
+      "spoken_clauses": [
+        "工具再好用，只要觀念沒對齊還是會踩雷",
+        "我在實測Next AI Draw.io零點五點二版",
+        "的這段期間，自己也撞過幾次牆",
+        "這章我整理出新手最常踩的三個誤區",
+        "還有我現在一定會加上的安全防線"
+      ],
+      "spoken_paragraph": "工具再好用，只要觀念沒對齊還是會踩雷。我在實測Next AI Draw.io零點五點二版的這段期間，自己也撞過幾次牆，這章我整理出新手最常踩的三個誤區，還有我現在一定會加上的安全防線。",
+      "visual_title": "實測三大誤區與安全防線",
+      "visual_subtitle": "v0.5.2 實測踩坑總結，先對齊觀念再上防線不翻車",
+      "badge_text": "v0.5.2 實測避坑",
+      "nodes": [
+        {
+          "label": "需求分層輸入",
+          "sub": "避免單次塞入過多雜訊造成排版混亂",
+          "tag": "防線一",
+          "metric": "37,348 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "隔離覆寫權限",
+          "sub": "限制 MCP 輸出目錄，保護正式圖檔",
+          "tag": "防線二",
+          "metric": "3,849 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "人工邏輯覆核",
+          "sub": "交付前親自核對每個商業判斷分支",
+          "tag": "防線三",
+          "metric": "9,734 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三道必備防線",
+      "callout_body": "掌握分層輸入、權限隔離與人工覆核，讓出圖穩定可控",
+      "code_lines": [
+        "version: next-ai-draw-io v0.5.2",
+        "guards: [layered-prompt, draft-dir, human-review]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個誤區，是一次把太雜的需求全部塞進同一段對話",
+        "我有一次貪快，把舊白板截圖",
+        "三份退款 PDF 跟十幾個 API 檔案全丟進去",
+        "結果 AI 為了把所有東西塞進畫布",
+        "生出一張密密麻麻、連線互相打架的蜘蛛網"
+      ],
+      "spoken_clauses": [
+        "第一個誤區，是一次把太雜的需求全部塞進同一段對話",
+        "我有一次貪快，把舊白板截圖",
+        "三份退款PDF跟十幾個API檔案全丟進去",
+        "結果AI為了把所有東西塞進畫布",
+        "生出一張密密麻麻、連線互相打架的蜘蛛網"
+      ],
+      "spoken_paragraph": "第一個誤區，是一次把太雜的需求全部塞進同一段對話。我有一次貪快，把舊白板截圖、三份退款PDF跟十幾個API檔案全丟進去。結果AI為了把所有東西塞進畫布，生出一張密密麻麻、連線互相打架的蜘蛛網。",
+      "visual_title": "誤區一：一次塞爆需求變蜘蛛網",
+      "visual_subtitle": "截圖、PDF 與程式碼全丟同段對話，連線必定打架",
+      "badge_text": "踩坑實錄 #1",
+      "nodes": [
+        {
+          "label": "舊白板截圖",
+          "sub": "手繪草圖細節雜亂，容易幹擾佈局",
+          "tag": "過載輸入",
+          "metric": "3,849 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "三份退款 PDF",
+          "sub": "長篇規則混入總覽圖導致文字爆量",
+          "tag": "規格混雜",
+          "metric": "3 份文件",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "十餘個 API",
+          "sub": "硬塞底層程式細節讓畫布連線打架",
+          "tag": "過度塞入",
+          "metric": "10+ 檔案",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "過度塞入失控",
+      "callout_body": "想靠單一提示詞塞進全部資料，只會換來密密麻麻蜘蛛網",
+      "code_lines": [
+        "# BAD: 1 prompt = whiteboard.png + 3 PDFs + 15 API files",
+        "# RESULT: tangled connections & unreadable canvas"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "解法很單純，就是分層拆解",
+        "先請它畫出頂層的系統模組與金流流向",
+        "確認大骨架沒問題後",
+        "再開第二張分頁專門畫退款異常處理流程圖",
+        "每張圖只講一件事",
+        "AI 的排版穩定度會瞬間高出非常多"
+      ],
+      "spoken_clauses": [
+        "解法很單純，就是分層拆解",
+        "先請它畫出頂層的系統模組與金流流向",
+        "確認大骨架沒問題後",
+        "再開第二張分頁專門畫退款異常處理流程圖",
+        "每張圖只講一件事",
+        "AI的排版穩定度會瞬間高出非常多"
+      ],
+      "spoken_paragraph": "解法很單純，就是分層拆解！先請它畫出頂層的系統模組與金流流向，確認大骨架沒問題後，再開第二張分頁專門畫退款異常處理流程圖。每張圖只講一件事，AI的排版穩定度會瞬間高出非常多。",
+      "visual_title": "解法：分層拆解，一圖只講一事",
+      "visual_subtitle": "先畫頂層系統與金流骨架，再開第二分頁畫異常流程",
+      "badge_text": "排版穩定度大增",
+      "nodes": [
+        {
+          "label": "頂層系統模組",
+          "sub": "第一張圖先確認主系統與金流方向",
+          "tag": "第一分頁",
+          "metric": "9,734 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "退款異常流程",
+          "sub": "獨立開第二分頁專畫例外處理分支",
+          "tag": "第二分頁",
+          "metric": "1,422 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "排版穩定輸出",
+          "sub": "單圖聚焦單一任務，連線乾淨清晰",
+          "tag": "實測成效",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分頁拆層心法",
+      "callout_body": "每張圖專注單一視角，AI 的對齊與排版穩定度瞬間提升",
+      "code_lines": [
+        "Page 1: System Modules & Payment Flow",
+        "Page 2: Refund Exception Handling Flow"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep07_next_ai_drawio/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個誤區，是接上 MCP 後忽略權限控管",
+        "讓 AI 直接覆寫原本的正式圖檔",
+        "有一次我只是請它幫忙微調一個節點顏色",
+        "結果模型誤判上下文",
+        "把團隊昨天剛定稿的架構圖整張重畫",
+        "差點把心血全蓋掉"
+      ],
+      "spoken_clauses": [
+        "第二個誤區，是接上MCP後忽略權限控管",
+        "讓AI直接覆寫原本的正式圖檔",
+        "有一次我只是請它幫忙微調一個節點顏色",
+        "結果模型誤判上下文",
+        "把團隊昨天剛定稿的架構圖整張重畫",
+        "差點把心血全蓋掉"
+      ],
+      "spoken_paragraph": "第二個誤區，是接上MCP後忽略權限控管，讓AI直接覆寫原本的正式圖檔。有一次我只是請它幫忙微調一個節點顏色，結果模型誤判上下文，把團隊昨天剛定稿的架構圖整張重畫，差點把心血全蓋掉！",
+      "visual_title": "誤區二：忽略權限覆寫正式圖檔",
+      "visual_subtitle": "只請 AI 改節點顏色，模型誤判卻整張重畫蓋掉定稿",
+      "badge_text": "踩坑實錄 #2",
+      "nodes": [
+        {
+          "label": "微調節點顏色",
+          "sub": "原本只想局部修改單一區塊視覺配色",
+          "tag": "原本指令",
+          "metric": "1,422 Forks",
+          "icon": "sparkles",
+          "trend": "neutral"
+        },
+        {
+          "label": "模型誤判脈絡",
+          "sub": "上下文理解偏移導致觸發整張重繪",
+          "tag": "失控風險",
+          "metric": "2 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "覆寫正式定稿",
+          "sub": "團隊剛定稿的正式架構圖險些被蓋掉",
+          "tag": "慘痛教訓",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "無控管覆寫風險",
+      "callout_body": "接上 MCP 若未限制寫入權限，微調指令可能毀掉定稿圖",
+      "code_lines": [
+        "Prompt: Change payment node color to blue",
+        "Warning: Model overwrote ./docs/prod-arch.drawio"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我現在一定設兩道防線：第一",
+        "把輸出路徑鎖定在獨立草稿資料夾",
+        "不讓 Agent 碰正式目錄",
+        "第二，在 Claude Code 開啟寫入前確認",
+        "並且把 draw.io 圖檔一起放進 Git 版本控制",
+        "隨時能一鍵還原"
+      ],
+      "spoken_clauses": [
+        "所以我現在一定設兩道防線：第一",
+        "把輸出路徑鎖定在獨立草稿資料夾",
+        "不讓Agent碰正式目錄",
+        "第二，在Claude Code開啟寫入前確認",
+        "並且把draw.io圖檔一起放進Git版本控制",
+        "隨時能一鍵還原"
+      ],
+      "spoken_paragraph": "所以我現在一定設兩道防線：第一，把輸出路徑鎖定在獨立草稿資料夾，不讓Agent碰正式目錄。第二，在Claude Code開啟寫入前確認，並且把draw.io圖檔一起放進Git版本控制，隨時能一鍵還原。",
+      "visual_title": "防線：草稿隔離、寫入確認、Git",
+      "visual_subtitle": "鎖定輸出在草稿目錄，搭配確認開關與 Git 隨時還原",
+      "badge_text": "雙重安全防線",
+      "nodes": [
+        {
+          "label": "獨立草稿目錄",
+          "sub": "把輸出路徑鎖死，禁碰正式架構資料夾",
+          "tag": "路徑隔離",
+          "metric": "2 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "寫入前先確認",
+          "sub": "在 Claude Code 開啟寫入確認權限",
+          "tag": "人工放行",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "納入 Git 版控",
+          "sub": "圖檔與程式碼同步版控，隨時一鍵還原",
+          "tag": "版本回滾",
+          "metric": "64,274 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一鍵還原保險",
+      "callout_body": "草稿夾隔離加寫入前確認，搭配 Git 版控不怕誤刪覆寫",
+      "code_lines": [
+        "mkdir -p ./diagrams/drafts",
+        "git add ./diagrams/*.drawio && git commit -m 'save arch'"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個誤區，是對 AI 畫出來的漂亮圖表過度放心",
+        "少了人工覆核這關",
+        "圖表長得工整對齊",
+        "不代表裡面的商業邏輯就是對的",
+        "在金流改版實測裡",
+        "我就抓到它把退款超時的重試次數畫反了",
+        "不細看根本發現不了"
+      ],
+      "spoken_clauses": [
+        "第三個誤區，是對AI畫出來的漂亮圖表過度放心",
+        "少了人工覆核這關",
+        "圖表長得工整對齊",
+        "不代表裡面的商業邏輯就是對的",
+        "在金流改版實測裡",
+        "我就抓到它把退款超時的重試次數畫反了",
+        "不細看根本發現不了"
+      ],
+      "spoken_paragraph": "第三個誤區，是對AI畫出來的漂亮圖表過度放心，少了人工覆核這關。圖表長得工整對齊，不代表裡面的商業邏輯就是對的！在金流改版實測裡，我就抓到它把退款超時的重試次數畫反了，不細看根本發現不了。",
+      "visual_title": "誤區三：圖表漂亮卻藏邏輯錯誤",
+      "visual_subtitle": "排版工整不等於商業邏輯正確，實測抓出重試次數畫反",
+      "badge_text": "踩坑實錄 #3",
+      "nodes": [
+        {
+          "label": "版面工整對齊",
+          "sub": "視覺整齊美觀，最容易讓人卸下心防",
+          "tag": "視覺假象",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "重試次數畫反",
+          "sub": "金流實測中退款超時重試邏輯完全顛倒",
+          "tag": "實測抓錯",
+          "metric": "64,274 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "人工覆核關卡",
+          "sub": "逐條檢視判斷條件與箭頭方向才算過關",
+          "tag": "必備審查",
+          "metric": "5,819 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工整不等於正確",
+      "callout_body": "金流實測中退款超時重試次數被畫反，不細看根本沒發現",
+      "code_lines": [
+        "# Found logic bug in generated diagram:",
+        "# Expected: retry <= 3 -> retry | Generated: reversed"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "特別是牽涉到金流",
+        "權限或資料安全的核心架構圖",
+        "一定要把自己定位成總編輯",
+        "AI 幫你省下的是拉方塊跟對齊線條的體力活",
+        "但每一個判斷分支跟例外狀態",
+        "發給團隊或客戶之前都必須由你親自點過一遍"
+      ],
+      "spoken_clauses": [
+        "特別是牽涉到金流",
+        "權限或資料安全的核心架構圖",
+        "一定要把自己定位成總編輯",
+        "AI幫你省下的是拉方塊跟對齊線條的體力活",
+        "但每一個判斷分支跟例外狀態",
+        "發給團隊或客戶之前都必須由你親自點過一遍"
+      ],
+      "spoken_paragraph": "特別是牽涉到金流、權限或資料安全的核心架構圖，一定要把自己定位成總編輯。AI幫你省下的是拉方塊跟對齊線條的體力活，但每一個判斷分支跟例外狀態，發給團隊或客戶之前都必須由你親自點過一遍。",
+      "visual_title": "核心架構圖必當總編輯把關",
+      "visual_subtitle": "AI 扛下排版體力活，金流與權限分支由人親自審核",
+      "badge_text": "總編輯思維",
+      "nodes": [
+        {
+          "label": "金流與權限圖",
+          "sub": "涉及資安與帳務的核心架構容錯率為零",
+          "tag": "高風險區",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "省下拉線工時",
+          "sub": "AI 幫你解決拉方塊與對齊線條體力活",
+          "tag": "AI 負責",
+          "metric": "5,819 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "總編輯逐點審",
+          "sub": "發給團隊或客戶前親自覆核例外狀態",
+          "tag": "人類負責",
+          "metric": "37,348 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人為最終守門",
+      "callout_body": "牽涉金流、權限與資料安全，交付前必親自點過每個分支",
+      "code_lines": [
+        "Checklist: [x] Payment flow  [x] Auth boundaries",
+        "Checklist: [x] Exception paths  [x] Data security"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個避坑與防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "只要記住分層輸入、隔離覆寫權限",
+        "加上最後的人工邏輯把關",
+        "這套工具就會變得非常可靠",
+        "最後第 8 章",
+        "我幫你把整集內容濃縮成明天就能執行的",
+        "五步清單，讓你馬上把畫圖效率拉起來"
+      ],
+      "spoken_clauses": [
+        "只要記住分層輸入、隔離覆寫權限",
+        "加上最後的人工邏輯把關",
+        "這套工具就會變得非常可靠",
+        "最後第八章",
+        "我幫你把整集內容濃縮成明天就能執行的",
+        "五步清單，讓你馬上把畫圖效率拉起來"
+      ],
+      "spoken_paragraph": "只要記住分層輸入、隔離覆寫權限，加上最後的人工邏輯把關，這套工具就會變得非常可靠。最後第八章，我幫你把整集內容濃縮成明天就能執行的五步清單，讓你馬上把畫圖效率拉起來。",
+      "visual_title": "三大守則到位，邁向五步實戰",
+      "visual_subtitle": "分層輸入、隔離覆寫與人工把關，接著進入五步上手清單",
+      "badge_text": "穩定工作流成形",
+      "nodes": [
+        {
+          "label": "分層拆解輸入",
+          "sub": "一圖一事不混雜，維持穩定排版品質",
+          "tag": "原則一",
+          "metric": "5,819 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "隔離覆寫權限",
+          "sub": "鎖定草稿目錄加版控，守住正式圖檔",
+          "tag": "原則二",
+          "metric": "37,348 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "人工邏輯把關",
+          "sub": "逐點確認例外與分支，避免隱性錯誤",
+          "tag": "原則三",
+          "metric": "3,849 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "五步實戰清單",
+          "sub": "濃縮全集精華，明天立刻套用上工",
+          "tag": "進入終章",
+          "metric": "第 8 章",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "明天就能執行",
+      "callout_body": "守住三大原則後，下章用五步清單幫你直接拉昇畫圖效率",
+      "code_lines": [
+        "1. Layered input   2. Isolated write",
+        "3. Human logic audit -> Ready for 5-step rollout"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "走到這裡",
+        "我們已經把 Next AI Draw.io 從實機原理",
+        "金流案例一路聊到自動化跟避坑防線",
+        "如果你明天就想在工作上試試看",
+        "照著下面這五步清單走",
+        "大概 15 分鐘就能跑通整個流程"
+      ],
+      "spoken_clauses": [
+        "走到這裡",
+        "我們已經把Next AI Draw.io從實機原理",
+        "金流案例一路聊到自動化跟避坑防線",
+        "如果你明天就想在工作上試試看",
+        "照著下面這五步清單走",
+        "大概十五分鐘就能跑通整個流程"
+      ],
+      "spoken_paragraph": "走到這裡，我們已經把Next AI Draw.io從實機原理、金流案例一路聊到自動化跟避坑防線。如果你明天就想在工作上試試看，照著下面這五步清單走，大概十五分鐘就能跑通整個流程。",
+      "visual_title": "15 分鐘跑通五步上手清單",
+      "visual_subtitle": "從網頁版秒轉圖到 MCP 自動化，照表操課一次跑通",
+      "badge_text": "15 分鐘快速上手",
+      "nodes": [
+        {
+          "label": "網頁版秒轉圖",
+          "sub": "先零安裝體驗白板照片轉可編輯圖表",
+          "tag": "第 1",
+          "metric": "30 秒體驗",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "桌面版寫規範",
+          "sub": "機密檔案留本機並寫好配色字體規範",
+          "tag": "第 2",
+          "metric": "3,849 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "接上 MCP 工具",
+          "sub": "5 分鐘串接開發工具直讀專案程式碼",
+          "tag": "第 3",
+          "metric": "5 分鐘",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "專屬技加家教",
+          "sub": "建畫圖 Skills 並反問架構拆層與風險",
+          "tag": "第 4-5",
+          "metric": "15 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "五步完整落地",
+      "callout_body": "明天上班照著這五步走，15 分鐘內就能跑通完整畫圖流",
+      "code_lines": [
+        "Step 1: Web Demo -> Step 2: Desktop + CLAUDE.md",
+        "Step 3: MCP -> Step 4: Skills -> Step 5: Arch Tutor"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先不要急著折騰本機環境",
+        "直接打開 Next AI Draw.io 免費網頁版",
+        "拿一張你手邊現有的白板照片或筆記截圖上傳",
+        "親身體驗 30 秒把它轉成可編輯",
+        "draw.io 架構圖的順暢手感"
+      ],
+      "spoken_clauses": [
+        "第一步，先不要急著折騰本機環境",
+        "直接打開Next AI Draw.io免費網頁版",
+        "拿一張你手邊現有的白板照片或筆記截圖上傳",
+        "親身體驗三十秒把它轉成可編輯",
+        "draw.io架構圖的順暢手感"
+      ],
+      "spoken_paragraph": "第一步，先不要急著折騰本機環境，直接打開Next AI Draw.io免費網頁版，拿一張你手邊現有的白板照片或筆記截圖上傳，親身體驗三十秒把它轉成可編輯draw.io架構圖的順暢手感。",
+      "visual_title": "第一步：網頁版 30 秒白板轉圖",
+      "visual_subtitle": "先別折騰本機環境，上傳現有白板或筆記截圖馬上體驗",
+      "badge_text": "Step 1 • 30 秒體驗",
+      "nodes": [
+        {
+          "label": "打開免費網頁",
+          "sub": "免安裝設定，直接開啟線上工具測試",
+          "tag": "零門檻",
+          "metric": "3,849 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "上傳白板筆記",
+          "sub": "拿手邊現有的白板照片或筆記截圖上傳",
+          "tag": "隨手取材",
+          "metric": "9,734 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "轉可編輯圖表",
+          "sub": "30 秒內產出標準 draw.io 可編輯檔案",
+          "tag": "快速有感",
+          "metric": "30 秒完成",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零門檻先體驗",
+      "callout_body": "打開免費網頁版丟一張白板照，30 秒感受可編輯出圖手感",
+      "code_lines": [
+        "Input: whiteboard_photo.jpg / notes_screenshot.png",
+        "Output: editable_architecture.drawio (30s)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Next AI Draw.io",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，下載它的桌面版",
+        "把輸出檔案直接存在你自己的電腦裡",
+        "這樣就算處理公司內部的金流文件或系統規格書",
+        "也能確保資料留在本機",
+        "順手把你常用的配色與字體規範寫進 CLAUDE.md",
+        "之後出圖就會越來越穩"
+      ],
+      "spoken_clauses": [
+        "第二步，下載它的桌面版",
+        "把輸出檔案直接存在你自己的電腦裡",
+        "這樣就算處理公司內部的金流文件或系統規格書",
+        "也能確保資料留在本機",
+        "順手把你常用的配色與字體規範寫進Claude點MD",
+        "之後出圖就會越來越穩"
+      ],
+      "spoken_paragraph": "第二步，下載它的桌面版，把輸出檔案直接存在你自己的電腦裡，這樣就算處理公司內部的金流文件或系統規格書，也能確保資料留在本機。順手把你常用的配色與字體規範寫進Claude點MD，之後出圖就會越來越穩。",
+      "visual_title": "第二步：桌面版存檔加 CLAUDE.md",
+      "visual_subtitle": "公司機密留在本機，把配色字體規範寫進 CLAUDE.md",
+      "badge_text": "Step 2 • 隱私與風格",
+      "nodes": [
+        {
+          "label": "下載桌面版本",
+          "sub": "直接在自己電腦執行並本地管理圖檔",
+          "tag": "本機應用",
+          "metric": "9,734 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "機密留在本機",
+          "sub": "處理內部金流文件與規格書不外流雲端",
+          "tag": "資料安全",
+          "metric": "1,422 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "寫入 CLAUDE.md",
+          "sub": "固定常用配色與字體規範，出圖更一致",
+          "tag": "風格鎖定",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "本機隱私加一致",
+      "callout_body": "桌面版守住內部文件隱私，CLAUDE.md 讓出圖風格越畫越穩",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- Diagram font: Inter / Noto Sans TC",
+        "- Colors: primary #2563EB, error #DC2626"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，如果你平常有用 Claude Code",
+        "Cursor、Codex 或 VS Code",
+        "花 5 分鐘把官方的 MCP Server 接上",
+        "讓 AI 直接讀你現有的專案程式碼",
+        "再也不用手動複製貼上那些落落長的檔案內容"
+      ],
+      "spoken_clauses": [
+        "第三步，如果你平常有用Claude Code",
+        "Cursor、Codex或VS Code",
+        "花五分鐘把官方的MCP Server接上",
+        "讓AI直接讀你現有的專案程式碼",
+        "再也不用手動複製貼上那些落落長的檔案內容"
+      ],
+      "spoken_paragraph": "第三步，如果你平常有用Claude Code、Cursor、Codex或VS Code，花五分鐘把官方的MCP Server接上，讓AI直接讀你現有的專案程式碼，再也不用手動複製貼上那些落落長的檔案內容。",
+      "visual_title": "第三步：5 分鐘接上官方 MCP",
+      "visual_subtitle": "支援 Claude Code、Cursor、Codex 與 VS Code 直讀",
+      "badge_text": "Step 3 • 5 分鐘整合",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "終端機開發主力，直接透過 MCP 驅動",
+          "tag": "終端代理",
+          "metric": "1,422 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 與 VS",
+          "sub": "在日常編輯器內無縫掛載圖表生成工具",
+          "tag": "編輯器端",
+          "metric": "2 ★",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 協作",
+          "sub": "同樣能掛載官方 MCP 讀取專案上下文",
+          "tag": "多工具支援",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "接上 MCP 服務",
+          "sub": "5 分鐘完成設定，不用再手動貼長檔案",
+          "tag": "直讀原始碼",
+          "metric": "5 分鐘",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別複製貼上",
+      "callout_body": "接上官方 MCP Server，AI 直接讀現有程式碼同步生圖",
+      "code_lines": [
+        "claude mcp add next-ai-drawio -- npx @next-ai-drawio/mcp",
+        "# Works with Claude Code, Cursor, Codex & VS Code"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，幫你的專案建一個專屬的畫圖 Skills",
+        "並把輸出鎖定在獨立草稿資料夾",
+        "開啟覆寫確認權限",
+        "以後只要路由或流程一改動",
+        "一鍵就能重繪對照圖",
+        "把時間拿去討論真正的架構取捨"
+      ],
+      "spoken_clauses": [
+        "第四步，幫你的專案建一個專屬的畫圖Skills",
+        "並把輸出鎖定在獨立草稿資料夾",
+        "開啟覆寫確認權限",
+        "以後只要路由或流程一改動",
+        "一鍵就能重繪對照圖",
+        "把時間拿去討論真正的架構取捨"
+      ],
+      "spoken_paragraph": "第四步，幫你的專案建一個專屬的畫圖Skills，並把輸出鎖定在獨立草稿資料夾、開啟覆寫確認權限。以後只要路由或流程一改動，一鍵就能重繪對照圖，把時間拿去討論真正的架構取捨。",
+      "visual_title": "第四步：建專屬畫圖 Skills 與防護",
+      "visual_subtitle": "鎖定草稿目錄加覆寫確認，路由改動一鍵重繪對照圖",
+      "badge_text": "Step 4 • 自動化重繪",
+      "nodes": [
+        {
+          "label": "專屬畫圖 Skills",
+          "sub": "封裝專案畫圖規範，路由改動一鍵重繪",
+          "tag": "流程自動化",
+          "metric": "2 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定草稿目錄",
+          "sub": "確保自動輸出只進草稿夾，不覆蓋正式",
+          "tag": "安全隔離",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "開啟覆寫確認",
+          "sub": "每次寫入前人工放行，專注討論架構取",
+          "tag": "權限防線",
+          "metric": "64,274 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "聚焦架構取捨",
+      "callout_body": "一鍵重繪最新路由對照圖，把寶貴時間留給真正的架構討論",
+      "code_lines": [
+        ".claude/skills/draw-arch/SKILL.md",
+        "output_dir: ./diagrams/drafts/ (confirm_write: true)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "第五步，也是我這陣子最有感的心得",
+        "不要只把它當成出圖助理",
+        "試著拿它當成你的隨身架構家教",
+        "每次它畫完圖",
+        "反問它為什麼這樣拆層、哪裡可能有單點故障",
+        "你對整個系統的",
+        "掌握度會在不知不覺中拉高一個檔次"
+      ],
+      "spoken_clauses": [
+        "第五步，也是我這陣子最有感的心得",
+        "不要只把它當成出圖助理",
+        "試著拿它當成你的隨身架構家教",
+        "每次它畫完圖",
+        "反問它為什麼這樣拆層、哪裡可能有單點故障",
+        "你對整個系統的",
+        "掌握度會在不知不覺中拉高一個檔次"
+      ],
+      "spoken_paragraph": "第五步，也是我這陣子最有感的心得：不要只把它當成出圖助理，試著拿它當成你的隨身架構家教！每次它畫完圖，反問它為什麼這樣拆層、哪裡可能有單點故障？你對整個系統的掌握度會在不知不覺中拉高一個檔次。",
+      "visual_title": "第五步：把 AI 當隨身架構家教",
+      "visual_subtitle": "畫完圖別急著關，反問拆層原因與單點故障拉高系統視野",
+      "badge_text": "Step 5 • 系統思維升級",
+      "nodes": [
+        {
+          "label": "反問系統拆層",
+          "sub": "追問 AI 為何這樣劃分模組與邊界職責",
+          "tag": "深度對談",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "揪出單點故障",
+          "sub": "請它檢視架構潛在瓶頸與容錯薄弱環節",
+          "tag": "風險健檢",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "隨身架構家教",
+          "sub": "透過高頻問答，不知不覺拉高架構掌握",
+          "tag": "能力躍遷",
+          "metric": "5,819 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不只當畫圖助理",
+      "callout_body": "反問拆層邏輯與單點故障風險，讓系統掌握度拉高一個檔次",
+      "code_lines": [
+        "Ask: Why split these layers this way?",
+        "Ask: Where are the single points of failure?"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後想問問大家",
+        "你平常在工作上畫系統架構圖或流程圖的時候",
+        "最讓你頭痛的環節是什麼",
+        "是從零排版的時間太長",
+        "每次改需求都要重拉線條",
+        "還是團隊文件永遠跟不上最新程式碼",
+        "歡迎在底下留言跟我分享你的真實痛點"
+      ],
+      "spoken_clauses": [
+        "最後想問問大家",
+        "你平常在工作上畫系統架構圖或流程圖的時候",
+        "最讓你頭痛的環節是什麼",
+        "是從零排版的時間太長",
+        "每次改需求都要重拉線條",
+        "還是團隊文件永遠跟不上最新程式碼",
+        "歡迎在底下留言跟我分享你的真實痛點"
+      ],
+      "spoken_paragraph": "最後想問問大家，你平常在工作上畫系統架構圖或流程圖的時候，最讓你頭痛的環節是什麼？是從零排版的時間太長、每次改需求都要重拉線條，還是團隊文件永遠跟不上最新程式碼？歡迎在底下留言跟我分享你的真實痛點！",
+      "visual_title": "留言分享你的畫圖最大痛點",
+      "visual_subtitle": "排版太久、改需求重拉線，還是文件永遠跟不上程式碼",
+      "badge_text": "觀眾互動提問",
+      "nodes": [
+        {
+          "label": "從零排版太久",
+          "sub": "對齊方塊與調整視覺版面耗掉大量工時",
+          "tag": "痛點 A",
+          "metric": "64,274 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "改需求重拉線",
+          "sub": "每次規格小改都要整張重拉連線超崩潰",
+          "tag": "痛點 B",
+          "metric": "5,819 Forks",
+          "icon": "git",
+          "trend": "neutral"
+        },
+        {
+          "label": "文件跟不上碼",
+          "sub": "團隊架構圖老是落後線上最新程式碼",
+          "tag": "痛點 C",
+          "metric": "37,348 ★",
+          "icon": "code",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "歡迎底下留言",
+      "callout_body": "告訴我你畫系統架構圖或流程圖時，最頭痛的是哪個環節",
+      "code_lines": [
+        "Q: What hurts most when drawing system diagrams?",
+        "A) Layout time  B) Redrawing lines  C) Outdated docs"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Next AI Draw.io, strictly no text or letters",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與社群",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想把今天這套 Next AI Draw.io",
+        "搭配 MCP 的實戰範本帶回家",
+        "歡迎加入 Skool 的 AI 實戰營社群",
+        "裡面有完整設定檔",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想把今天這套Next AI Draw.io",
+        "搭配MCP的實戰範本帶回家",
+        "歡迎加入Skool的AI實戰營社群",
+        "裡面有完整設定檔",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想把今天這套Next AI Draw.io搭配MCP的實戰範本帶回家，歡迎加入Skool的AI實戰營社群，裡面有完整設定檔。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "領取 MCP 範本與實戰營社群",
+      "visual_subtitle": "加入 Skool AI 實戰營帶走完整設定檔，按讚訂閱下次見",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "MCP 實戰範本",
+          "sub": "完整 Next AI Draw.io 與 MCP 設定檔",
+          "tag": "開箱即用",
+          "metric": "5,819 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "加入 AI 實戰營社群交流第一線實測心",
+          "tag": "社群資源",
+          "metric": "37,348 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續實測創作的最大動力",
+          "tag": "支援頻道",
+          "metric": "3,849 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "完整範本帶回家",
+      "callout_body": "社群內含 Next AI Draw.io 搭配 MCP 設定檔，歡迎一起交流",
+      "code_lines": [
+        "Community: Skool AI 實戰營 (MCP + Skills templates)",
+        "CTA: Like · Subscribe · Share"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "30 秒對話直出可編輯架構圖！Next AI Draw.io 實測 #Shorts",
+  "short_hook_banner": "對話直出架構圖",
+  "short_cta_target_title": "Next AI Draw.io 新手教學：用對話畫架構圖",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "hook",
+      "clauses": [
+        "上傳白板截圖加需求",
+        "30 秒直接生出能拖拉微調的架構圖"
+      ],
+      "spoken_clauses": [
+        "上傳白板截圖加需求",
+        "三十秒直接生出能拖拉微調的架構圖"
+      ],
+      "spoken_paragraph": "上傳白板截圖加需求，三十秒直接生出能拖拉微調的架構圖！",
+      "headline": "30 秒生架構圖",
+      "sub_caption": "白板截圖直接轉成可編輯圖檔",
+      "highlight_badge": "實機直出",
+      "nodes": [
+        {
+          "label": "白板截圖",
+          "sub": "手繪草圖與口語需求",
+          "tag": "輸入",
+          "metric": "37,348 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "標準架構圖",
+          "sub": "30 秒自動對齊排版",
+          "tag": "輸出",
+          "metric": "37,348 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "input: ecommerce_payment_spec.md + whiteboard.jpg",
+        "output: payment_architecture.drawio (aligned in 28s)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "這套開源工具叫 Next AI Draw.io",
+        "已破 3.7 萬星"
+      ],
+      "spoken_clauses": [
+        "這套開源工具叫Next AI Draw.io",
+        "已破三點七萬星"
+      ],
+      "spoken_paragraph": "這套開源工具叫Next AI Draw.io，已破三點七萬星！",
+      "headline": "3.7 萬星開源",
+      "sub_caption": "GitHub 爆紅的 AI 繪圖神器",
+      "highlight_badge": "v0.5.2",
+      "nodes": [
+        {
+          "label": "底層運作白話解",
+          "sub": "在正式動手之前，先花兩分鐘搞懂",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "金流改版實戰上",
+          "sub": "好，現在正式進入我們貫穿全片的真",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭四個基本功",
+          "sub": "進入金流改版下半場，這才是工程師",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Roles: Engineer | Product Manager | Project Coordinator",
+        "Outcome: -60% layout time + 100% editable diagram source"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "它不像一般生圖給死圖",
+        "而是直接改底層座標",
+        "點一下就能改字"
+      ],
+      "spoken_clauses": [
+        "它不像一般生圖給死圖",
+        "而是直接改底層座標",
+        "點一下就能改字"
+      ],
+      "spoken_paragraph": "它不像一般生圖給死圖，而是直接改底層座標，點一下就能改字。",
+      "headline": "不是死圖可微調",
+      "sub_caption": "直接操作 draw.io 原始節點",
+      "highlight_badge": "可編輯",
+      "nodes": [
+        {
+          "label": "偵測箭頭重疊",
+          "sub": "快速找出交錯線條或超框標籤文字",
+          "tag": "檢查",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "截圖提醒重排",
+          "sub": "直接把問題區塊截圖丟回對話修正",
+          "tag": "回饋",
+          "metric": "5,819 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "口頭指令修正",
+          "sub": "用白話要求拉大間距或調整文字框",
+          "tag": "重排",
+          "metric": "37,348 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Fix 1: 截圖回傳 -> 請將重疊箭頭分開並拉寬方塊",
+        "Fix 2: 滑鼠微調 5px -> 2 秒完成定稿"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "像我們做電商金流改版",
+        "把退款 PDF 丟進去",
+        "分層流程馬上對齊"
+      ],
+      "spoken_clauses": [
+        "像我們做電商金流改版",
+        "把退款PDF丟進去",
+        "分層流程馬上對齊"
+      ],
+      "spoken_paragraph": "像我們做電商金流改版，把退款PDF丟進去，分層流程馬上對齊。",
+      "headline": "電商金流實測",
+      "sub_caption": "讀懂退款規則自動分層",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "部分退款分支",
+          "sub": "依財務規則拆解部分退刷帳務流向",
+          "tag": "異常 1",
+          "metric": "0 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "扣款逾時處理",
+          "sub": "補上交易超時查詢與狀態補償機制",
+          "tag": "異常 2",
+          "metric": "64,274 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "重複通知防呆",
+          "sub": "加入冪等性檢查避免重複入帳扣款",
+          "tag": "異常 3",
+          "metric": "5,819 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Upload: finance_refund_policy.pdf (同對話串接)",
+        "Prompt: 在原架構圖下方補出部分退款、扣款逾時與重複通知分支"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "它內建 MCP",
+        "接進 Claude Code 就能讀專案自動畫圖"
+      ],
+      "spoken_clauses": [
+        "它內建MCP",
+        "接進Claude Code就能讀專案自動畫圖"
+      ],
+      "spoken_paragraph": "它內建MCP，接進Claude Code就能讀專案自動畫圖。",
+      "headline": "無縫接上 MCP",
+      "sub_caption": "直接串聯主流開發工具",
+      "highlight_badge": "MCP 支援",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "讀專案脈絡直接呼叫出圖",
+          "tag": "核心搭配",
+          "metric": "2 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP Server",
+          "sub": "支援 Cursor 與 Codex",
+          "tag": "跨工具",
+          "metric": "2 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "@src/routes/webhook.ts @src/payment/state-machine.ts",
+        "依據這兩個檔案更新金流架構圖"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "程式碼一改動，背景流程就自動重繪最新架構圖",
+        "文件不再過時"
+      ],
+      "spoken_clauses": [
+        "程式碼一改動，背景流程就自動重繪最新架構圖",
+        "文件不再過時"
+      ],
+      "spoken_paragraph": "程式碼一改動，背景流程就自動重繪最新架構圖，文件不再過時。",
+      "headline": "程式碼同步出圖",
+      "sub_caption": "搭配 Skills 自動更新文件",
+      "highlight_badge": "自動化",
+      "nodes": [
+        {
+          "label": "執行緒掃狀態機",
+          "sub": "獨立分析程式碼內的 API 狀態流轉",
+          "tag": "並行任務 1",
+          "metric": "1,422 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "執行緒核對 PDF",
+          "sub": "獨立解析最新版退款規則文件條款",
+          "tag": "並行任務 2",
+          "metric": "2 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "合併產出異動圖",
+          "sub": "彙整雙邊差異由 Next AI Draw.io",
+          "tag": "結果收斂",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "worker-1: scan API state machine (code)",
+        "worker-2: diff refund policy v3 (PDF)",
+        "merge: Next AI Draw.io -> diff-architecture.drawio"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "比起 Mermaid 常常擠成一團",
+        "這套視覺排版穩非常多"
+      ],
+      "spoken_clauses": [
+        "比起Mermaid常常擠成一團",
+        "這套視覺排版穩非常多"
+      ],
+      "spoken_paragraph": "比起Mermaid常常擠成一團，這套視覺排版穩非常多！",
+      "headline": "補足排版短板",
+      "sub_caption": "複雜架構依然分層清楚",
+      "highlight_badge": "生態對比",
+      "nodes": [
+        {
+          "label": "原生 draw.io",
+          "sub": "開源且高度成熟的通用視覺圖表底座",
+          "tag": "開源核心",
+          "metric": "v32.8.0",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "1 億以上用戶",
+          "sub": "全球團隊廣泛採用的標準繪圖生態",
+          "tag": "市場驗證",
+          "metric": "100M+ 用戶",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "自由拖拉換圖示",
+          "sub": "拒絕改不動的死圖，隨時手動精調",
+          "tag": "完全可控",
+          "metric": "2 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Engine: jgraph/drawio (100M+ users, Apache-2.0)",
+        "Export: .drawio / .svg / .png / .pdf"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "軟體本身開源免費",
+        "網頁跟桌面版都能用",
+        "串 API 幾乎沒負擔"
+      ],
+      "spoken_clauses": [
+        "軟體本身開源免費",
+        "網頁跟桌面版都能用",
+        "串API幾乎沒負擔"
+      ],
+      "spoken_paragraph": "軟體本身開源免費，網頁跟桌面版都能用，串API幾乎沒負擔。",
+      "headline": "開源免費零壓力",
+      "sub_caption": "網頁版與桌面版直接上手",
+      "highlight_badge": "低成本",
+      "nodes": [
+        {
+          "label": "舊白板截圖",
+          "sub": "手繪草圖細節雜亂，容易幹擾佈局",
+          "tag": "過載輸入",
+          "metric": "3,849 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "三份退款 PDF",
+          "sub": "長篇規則混入總覽圖導致文字爆量",
+          "tag": "規格混雜",
+          "metric": "3 份文件",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "十餘個 API",
+          "sub": "硬塞底層程式細節讓畫布連線打架",
+          "tag": "過度塞入",
+          "metric": "10+ 檔案",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# BAD: 1 prompt = whiteboard.png + 3 PDFs + 15 API files",
+        "# RESULT: tangled connections & unreadable canvas"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "記得兩條防線：需求分層餵、開覆寫確認",
+        "重要邏輯一定要人核對"
+      ],
+      "spoken_clauses": [
+        "記得兩條防線：需求分層餵、開覆寫確認",
+        "重要邏輯一定要人核對"
+      ],
+      "spoken_paragraph": "記得兩條防線：需求分層餵、開覆寫確認，重要邏輯一定要人核對。",
+      "headline": "實戰兩大防線",
+      "sub_caption": "避免版面崩壞與誤蓋正式檔",
+      "highlight_badge": "避坑指南",
+      "nodes": [
+        {
+          "label": "網頁版秒轉圖",
+          "sub": "先零安裝體驗白板照片轉可編輯圖表",
+          "tag": "第 1",
+          "metric": "30 秒體驗",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "桌面版寫規範",
+          "sub": "機密檔案留本機並寫好配色字體規範",
+          "tag": "第 2",
+          "metric": "3,849 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "接上 MCP 工具",
+          "sub": "5 分鐘串接開發工具直讀專案程式碼",
+          "tag": "第 3",
+          "metric": "5 分鐘",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Step 1: Web Demo -> Step 2: Desktop + CLAUDE.md",
+        "Step 3: MCP -> Step 4: Skills -> Step 5: Arch Tutor"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整設定跟避坑實測",
+        "點左下角關聯影片看 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "想看完整設定跟避坑實測",
+        "點左下角關聯影片看十五分鐘拆解"
+      ],
+      "spoken_paragraph": "想看完整設定跟避坑實測，點左下角關聯影片看十五分鐘拆解！",
+      "headline": "看完整 15 分鐘",
+      "sub_caption": "點擊左下角關聯影片馬上學",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "MCP 實戰範本",
+          "sub": "完整 Next AI Draw.io 與 MCP 設定檔",
+          "tag": "開箱即用",
+          "metric": "5,819 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "加入 AI 實戰營社群交流第一線實測心",
+          "tag": "社群資源",
+          "metric": "37,348 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續實測創作的最大動力",
+          "tag": "支援頻道",
+          "metric": "3,849 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Community: Skool AI 實戰營 (MCP + Skills templates)",
+        "CTA: Like · Subscribe · Share"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Next AI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

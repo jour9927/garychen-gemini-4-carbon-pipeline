@@ -1,0 +1,44 @@
+{
+  "episode_id": "ricky_ep05_headroom_tokens",
+  "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens",
+  "long_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "short_title": "8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts",
+  "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4",
+  "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/rickyhuang_short_funnel.mp4",
+  "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/thumbnail.png",
+  "publish_pack_md": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/youtube_publish_pack.md",
+  "long_duration_sec": 897.783,
+  "short_duration_sec": 37.87,
+  "beats_count": 64,
+  "cues_count": 376,
+  "sources_count": 6,
+  "live_screenshots_count": 18,
+  "llm_model": "gemini-4-neon-medium",
+  "tts_backend": "colab_rtx_pro_6000_local:cuda:cosyvoice3_0.5b_zero_shot",
+  "image_backend": "local_procedural_fallback",
+  "compute_node": "colab_rtx_pro_6000_blackwell_96gb",
+  "hook_style": "hard_metric_shock",
+  "nvenc_enabled": true,
+  "youtube_upload": {
+    "episode_id": "ricky_ep05_headroom_tokens",
+    "uploaded_at": "2026-12-05T09:31:56.590040+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "DxSxVQE6tHI",
+      "url": "https://www.youtube.com/watch?v=DxSxVQE6tHI",
+      "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+      "privacy_status": "private",
+      "publish_at": "",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "pending"
+      },
+      "sha256": "6109791c3b7b5f3f5a402e55f073ac194104704c804caf9e435830cb4f1d02a7",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4"
+    },
+    "short": null
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "topic_id": "vibe_coding_api_webhook",
+  "title": "給非技術人員的 API 與 Webhook 教學，一支影片看懂 AI 怎麼跟外部服務溝通",
+  "primary_entity": "API & Webhook",
+  "category": "ai_fundamentals",
+  "archetype": "vibe_fundamentals",
+  "hook_angle": "用 AI 做產品或自動化工作流時，AI 常叫你去申請一組 API Key，或是設一個 Webhook 網址，對非技術背景的人來說當場就卡住了；今天用餐廳點餐跟外送通知的白話例子，帶你一次把 API 跟 Webhook 徹底看懂。",
+  "why_now": "Vibe Coding 串接金流、名單表單、Telegram/Slack 通知與外部 AI 模型時必懂的核心工程基本功",
+  "score": 94.5,
+  "seed_queries": [
+    "github webhooks documentation",
+    "stripe webhooks guide",
+    "rest api fundamentals"
+  ],
+  "seed_urls": [
+    "https://docs.github.com/en/webhooks/about-webhooks",
+    "https://docs.stripe.com/webhooks",
+    "https://github.com/public-apis/public-apis",
+    "https://www.usebruno.com",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction"
+  ],
+  "tickers": []
+}

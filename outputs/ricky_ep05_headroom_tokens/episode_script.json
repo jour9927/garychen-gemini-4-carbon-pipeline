@@ -1,0 +1,6087 @@
+{
+  "episode_id": "ricky_ep05_headroom_tokens",
+  "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "thumbnail_line1": "8.1萬星爆紅",
+  "thumbnail_line2": "Token省一半",
+  "category": "vibe_coding",
+  "avatar_mode": false,
+  "youtube_description_summary": "跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。這集我實測 GitHub 衝上 8.1 萬星的開源工具 Headroom v0.45.0，拆解它如何在資料送進模型前先壓縮雜訊，從安裝指令、電商金流除錯案例到實際省 Token 驗證，最後再跟 Claude Code 原生省額度技巧與 Codex 做完整對比。",
+  "hashtags": [
+    "#Headroom",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#Token優化",
+    "#ContextEngineering",
+    "#VibeCoding"
+  ],
+  "chapters": [
+    "01 為什麼會爆紅",
+    "02 壓縮底層邏輯",
+    "03 除錯案例拆解",
+    "04 安裝與實戰接法",
+    "05 驗收與成效復盤",
+    "06 跟原生工具對比",
+    "07 新手三個誤區",
+    "08 上線清單與總結"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "hook",
+      "clauses": [
+        "81,466 顆星、6,426 個 Fork",
+        "這是開源專案 Headroom",
+        "目前在 GitHub 上的成績",
+        "實測幫 AI Agent 省下",
+        "21% 到 57% 輸入 Token",
+        "遇到 JSON 最高甚至能壓縮 95%"
+      ],
+      "spoken_clauses": [
+        "八萬一千四百六十六顆星、六千四百二十六個Fork",
+        "這是開源專案Headroom",
+        "目前在GitHub上的成績",
+        "實測幫AI Agent省下",
+        "百分之二十一到百分之五十七輸入Token",
+        "遇到JSON最高甚至能壓縮百分之九十五"
+      ],
+      "spoken_paragraph": "八萬一千四百六十六顆星、六千四百二十六個Fork！這是開源專案Headroom目前在GitHub上的成績。實測幫AI Agent省下百分之二十一到百分之五十七輸入Token，遇到JSON最高甚至能壓縮百分之九十五！",
+      "visual_title": "Headroom 開源爆紅實測數據",
+      "visual_subtitle": "GitHub 破 8 萬星，AI Agent 輸入 Token 大幅瘦身",
+      "badge_text": "81,466 Stars / 6,4",
+      "nodes": [
+        {
+          "label": "GitHub 星標",
+          "sub": "headroomlabs-ai 開源專案爆紅",
+          "tag": "熱度指標",
+          "metric": "81,466 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "社群 Fork",
+          "sub": "Python 為主體的高活躍開源生態",
+          "tag": "開發參與",
+          "metric": "6,426 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "Agent 省幅",
+          "sub": "不換模型直接降低輸入 Token 消耗",
+          "tag": "實測區間",
+          "metric": "-21% ~ 57%",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "JSON 壓縮率",
+          "sub": "面對高度重複結構化資料表現最強",
+          "tag": "最高省幅",
+          "metric": "最高 -95%",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "核心省費幅度",
+      "callout_body": "輸入 Token 實測省 21% 到 57%，JSON 最高壓縮 95%",
+      "code_lines": [
+        "pip install headroom-ai",
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "這數字到底代表什麼",
+        "很多人跑 Claude Code 額度掉超快",
+        "總以為是自己指令寫太長",
+        "或是對話輪數拖太久",
+        "其實不是，真正把你大半預算燒光的元兇",
+        "往往是工具回傳給模型的大量重複雜訊"
+      ],
+      "spoken_clauses": [
+        "這數字到底代表什麼",
+        "很多人跑Claude Code額度掉超快",
+        "總以為是自己指令寫太長",
+        "或是對話輪數拖太久",
+        "其實不是，真正把你大半預算燒光的元兇",
+        "往往是工具回傳給模型的大量重複雜訊"
+      ],
+      "spoken_paragraph": "這數字到底代表什麼？很多人跑Claude Code額度掉超快，總以為是自己指令寫太長，或是對話輪數拖太久。其實不是！真正把你大半預算燒光的元兇，往往是工具回傳給模型的大量重複雜訊。",
+      "visual_title": "Agent 額度暴跌的真正元兇",
+      "visual_subtitle": "不是指令寫太長，而是工具回傳的重複雜訊",
+      "badge_text": "Claude Code 額度消耗拆解",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "高頻率呼叫工具導致額度掉超快",
+          "tag": "開發代理",
+          "metric": "6,426 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "常見誤判原因",
+          "sub": "以為是 Prompt 太長或對話太久",
+          "tag": "迷思釐清",
+          "metric": "90%",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "工具回傳雜訊",
+          "sub": "重複欄位與冗長輸出直接灌進模型",
+          "tag": "真正元兇",
+          "metric": "-90%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "API 預算流失",
+          "sub": "無效文字照樣逐字計費拖垮成本",
+          "tag": "帳單壓力",
+          "metric": "100%",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "成本黑洞來源",
+      "callout_body": "工具回傳大量無用雜訊，默默吃掉你大半 Token 預算",
+      "code_lines": [
+        "claude --verbose",
+        "# 檢查每輪 Tool Output 的 Input Token 佔比"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "你想想看平常除錯的畫面",
+        "你叫 Agent 去讀 3,000 行伺服器 Log",
+        "或者抓一包電商訂單 JSON",
+        "裡面九成都是重複的時間戳記跟無關欄位",
+        "結果模型只能照單全收",
+        "每一行都算你的 Token 費"
+      ],
+      "spoken_clauses": [
+        "你想想看平常除錯的畫面",
+        "你叫Agent去讀三千行伺服器Log",
+        "或者抓一包電商訂單JSON",
+        "裡面九成都是重複的時間戳記跟無關欄位",
+        "結果模型只能照單全收",
+        "每一行都算你的Token費"
+      ],
+      "spoken_paragraph": "你想想看平常除錯的畫面！你叫Agent去讀三千行伺服器Log，或者抓一包電商訂單JSON，裡面九成都是重複的時間戳記跟無關欄位。結果模型只能照單全收，每一行都算你的Token費。",
+      "visual_title": "日常除錯的 Token 浪費現場",
+      "visual_subtitle": "3,000 行 Log 與肥大訂單 JSON 全都照單全收",
+      "badge_text": "90% 以上為重複雜訊",
+      "nodes": [
+        {
+          "label": "伺服器 Log",
+          "sub": "單次除錯動輒讀取 3,000 行紀錄",
+          "tag": "日誌輸入",
+          "metric": "3,000 行",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "電商訂單資料",
+          "sub": "整包 JSON 夾雜大量空值與重複鍵",
+          "tag": "結構雜訊",
+          "metric": "-90%",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "重複時間戳記",
+          "sub": "對定位錯誤毫無幫助卻佔滿篇幅",
+          "tag": "冗餘資訊",
+          "metric": "100%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "模型照單全收",
+          "sub": "未過濾前每一行都直接換算費用",
+          "tag": "計費現實",
+          "metric": "100% 計費",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "逐行計費痛點",
+      "callout_body": "九成都是時間戳記與無關欄位，模型卻得每行付費讀取",
+      "code_lines": [
+        "tail -n 3000 server.log",
+        "curl -s https://api.shop.local/orders.json"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "更麻煩的是，這些冗長資料不只燒錢",
+        "還會把 Context 視窗塞爆",
+        "一旦上下文被垃圾資訊稀釋",
+        "模型就容易抓不到重點、開始漏看細節",
+        "最後你還得重開對話從頭交代背景",
+        "一來一回超耗時間"
+      ],
+      "spoken_clauses": [
+        "更麻煩的是，這些冗長資料不只燒錢",
+        "還會把Context視窗塞爆",
+        "一旦上下文被垃圾資訊稀釋",
+        "模型就容易抓不到重點、開始漏看細節",
+        "最後你還得重開對話從頭交代背景",
+        "一來一回超耗時間"
+      ],
+      "spoken_paragraph": "更麻煩的是，這些冗長資料不只燒錢，還會把Context視窗塞爆！一旦上下文被垃圾資訊稀釋，模型就容易抓不到重點、開始漏看細節，最後你還得重開對話從頭交代背景，一來一回超耗時間。",
+      "visual_title": "雜訊塞爆 Context 的連鎖代價",
+      "visual_subtitle": "不只多花錢，還會稀釋注意力讓模型開始漏細節",
+      "badge_text": "Context 汙染與重工成本",
+      "nodes": [
+        {
+          "label": "Context 塞爆",
+          "sub": "冗長回傳迅速吃滿有限視窗空間",
+          "tag": "容量瓶頸",
+          "metric": "-90%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "注意力被稀釋",
+          "sub": "關鍵報錯埋在雜訊裡容易被忽略",
+          "tag": "理解失準",
+          "metric": "100%",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "被迫重開對話",
+          "sub": "中斷排查節奏重新交代專案脈絡",
+          "tag": "時間成本",
+          "metric": "5 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "品質同步下滑",
+      "callout_body": "上下文被垃圾資訊稀釋，最後只能重開對話從頭交代",
+      "code_lines": [
+        "/clear",
+        "# 上下文塞爆後被迫重置對話並重貼背景"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以 Headroom 爆紅的邏輯其實非常直白",
+        "它不叫你降級改用便宜的弱模型",
+        "也沒逼你每天手動修剪提問",
+        "而是直接在資料送進大模型之前",
+        "先幫你架一層自動壓縮",
+        "把重複的雜訊通通攔截在門外"
+      ],
+      "spoken_clauses": [
+        "所以Headroom爆紅的邏輯其實非常直白",
+        "它不叫你降級改用便宜的弱模型",
+        "也沒逼你每天手動修剪提問",
+        "而是直接在資料送進大模型之前",
+        "先幫你架一層自動壓縮",
+        "把重複的雜訊通通攔截在門外"
+      ],
+      "spoken_paragraph": "所以Headroom爆紅的邏輯其實非常直白！它不叫你降級改用便宜的弱模型，也沒逼你每天手動修剪提問，而是直接在資料送進大模型之前，先幫你架一層自動壓縮，把重複的雜訊通通攔截在門外。",
+      "visual_title": "Headroom 爆紅的直白解法",
+      "visual_subtitle": "不降級模型、不手改提問，直接在入口先自動壓縮",
+      "badge_text": "模型前自動攔截壓縮層",
+      "nodes": [
+        {
+          "label": "不降級弱模型",
+          "sub": "繼續使用最強主力模型維持品質",
+          "tag": "戰力不減",
+          "metric": "100%",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "免手動修提問",
+          "sub": "不用每天費心人工刪減上下文",
+          "tag": "自動化",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "前置自動壓縮",
+          "sub": "在送進 LLM 前即時攔截冗餘雜訊",
+          "tag": "核心機制",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "無痛接入邏輯",
+      "callout_body": "資料送進大模型前先過濾重複雜訊，保留原模型戰力",
+      "code_lines": [
+        "from headroom import compress",
+        "client.chat.completions.create(model='gpt-4o', messages=result.m"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "我這幾天自己把最新發布的 v0.45.0 裝起來",
+        "實際拿來跑高強度的除錯任務",
+        "跑完一輪看帳單跟測試紀錄",
+        "我必須說，它的確打中了所有重度",
+        "Agent 使用者最痛的那個點",
+        "但也絕對不是無腦開就有效"
+      ],
+      "spoken_clauses": [
+        "我這幾天自己把最新發布的零點四五點零版裝起來",
+        "實際拿來跑高強度的除錯任務",
+        "跑完一輪看帳單跟測試紀錄",
+        "我必須說，它的確打中了所有重度",
+        "Agent使用者最痛的那個點",
+        "但也絕對不是無腦開就有效"
+      ],
+      "spoken_paragraph": "我這幾天自己把最新發布的零點四五點零版裝起來，實際拿來跑高強度的除錯任務！跑完一輪看帳單跟測試紀錄，我必須說，它的確打中了所有重度Agent使用者最痛的那個點。但也絕對不是無腦開就有效。",
+      "visual_title": "v0.45.0 高強度除錯第一手實測",
+      "visual_subtitle": "實際安裝最新版本跑完整除錯，檢視帳單與紀錄",
+      "badge_text": "Headroom v0.45.0 實",
+      "nodes": [
+        {
+          "label": "最新 v0.45.0",
+          "sub": "安裝 2026-11-22 發布的正式版本",
+          "tag": "實測版本",
+          "metric": "v0.45.0",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "高強度除錯",
+          "sub": "拿真實多檔案與長日誌專案實跑",
+          "tag": "壓測場景",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "帳單紀錄驗證",
+          "sub": "實際比對前後 Token 消耗與準確率",
+          "tag": "數據核對",
+          "metric": "81,466 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "非無腦萬靈丹",
+          "sub": "不同資料型態壓縮效果差異很大",
+          "tag": "客觀提醒",
+          "metric": "6,426 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "實測真實體感",
+      "callout_body": "確實打中重度使用者痛點，但絕非無腦開啟就萬能",
+      "code_lines": [
+        "uv tool install --python 3.13 'headroom-ai[all]'",
+        "headroom --version # v0.45.0"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "很多人看到官網寫最高省 95%",
+        "就以為裝上去每筆帳單都能直接打一折",
+        "這其實是很大的誤解",
+        "到底哪種資料壓得動、哪種純文字根本壓不了",
+        "又該怎麼確保關鍵報錯不會被誤刪",
+        "這就是我們今天要拆解的重點"
+      ],
+      "spoken_clauses": [
+        "很多人看到官網寫最高省百分之九十五",
+        "就以為裝上去每筆帳單都能直接打一折",
+        "這其實是很大的誤解",
+        "到底哪種資料壓得動、哪種純文字根本壓不了",
+        "又該怎麼確保關鍵報錯不會被誤刪",
+        "這就是我們今天要拆解的重點"
+      ],
+      "spoken_paragraph": "很多人看到官網寫最高省百分之九十五，就以為裝上去每筆帳單都能直接打一折，這其實是很大的誤解！到底哪種資料壓得動、哪種純文字根本壓不了，又該怎麼確保關鍵報錯不會被誤刪？這就是我們今天要拆解的重點。",
+      "visual_title": "破解最高省 95% 的常見誤解",
+      "visual_subtitle": "不是裝上去每筆帳單都打一折，要先看資料結構",
+      "badge_text": "三大實戰檢核問題",
+      "nodes": [
+        {
+          "label": "打一折迷思",
+          "sub": "95% 是高重複 JSON 的極端情境",
+          "tag": "預期管理",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "可壓縮資料",
+          "sub": "結構化 JSON、長 Log 壓縮效益最高",
+          "tag": "優勢戰場",
+          "metric": "81,466 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "難壓縮純文字",
+          "sub": "高密度原創文字與短指令空間有限",
+          "tag": "邊界條件",
+          "metric": "6,426 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "報錯防誤刪",
+          "sub": "確保關鍵堆疊與異常訊息完整保留",
+          "tag": "準確底線",
+          "metric": "90%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "避坑核心提問",
+      "callout_body": "分清壓得動與壓不動的資料，並守住關鍵報錯不誤刪",
+      "code_lines": [
+        "# 檢核重點：1. 資料重複度  2. 純文字上限  3. 錯誤堆疊保留"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼會爆紅",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "這支影片我會先用白話講透",
+        "Headroom 的壓縮底層邏輯",
+        "接著拿真實電商結帳 Webhook",
+        "除錯案例手把手實測安裝與接法",
+        "最後對比原生工具並整理踩雷清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "這支影片我會先用白話講透",
+        "Headroom的壓縮底層邏輯",
+        "接著拿真實電商結帳Webhook",
+        "除錯案例手把手實測安裝與接法",
+        "最後對比原生工具並整理踩雷清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "這支影片我會先用白話講透Headroom的壓縮底層邏輯，接著拿真實電商結帳Webhook除錯案例手把手實測安裝與接法。最後對比原生工具並整理踩雷清單。準備好了嗎？那我們直接開始！",
+      "visual_title": "本集實戰拆解四步驟路線圖",
+      "visual_subtitle": "從白話原理、電商案例實測到生態對比與踩雷清單",
+      "badge_text": "4 大實戰章節總覽",
+      "nodes": [
+        {
+          "label": "壓縮底層邏輯",
+          "sub": "講到壓縮 Token，很多非技術背景",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "除錯案例拆解",
+          "sub": "光看官方基準數字不夠過癮，我自己",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "安裝與實戰接法",
+          "sub": "很多人聽到要在代理工具前面架一層",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "驗收與成效復盤",
+          "sub": "上一步我們用 headroom wrap",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "完整學習路徑",
+      "callout_body": "先懂底層再看真實 Webhook 除錯，最後掌握避坑清單",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "講到壓縮 Token",
+        "很多非技術背景的",
+        "朋友會以為像把檔案壓成 ZIP 一樣",
+        "模型解開就能讀",
+        "完全不是喔，如果把內容壓成一堆亂碼",
+        "LLM 根本看不懂",
+        "最後只會直接報錯",
+        "甚至開始亂答一通"
+      ],
+      "spoken_clauses": [
+        "講到壓縮Token",
+        "很多非技術背景的",
+        "朋友會以為像把檔案壓成ZIP一樣",
+        "模型解開就能讀",
+        "完全不是喔，如果把內容壓成一堆亂碼",
+        "LLM根本看不懂",
+        "最後只會直接報錯",
+        "甚至開始亂答一通"
+      ],
+      "spoken_paragraph": "講到壓縮Token，很多非技術背景的朋友會以為像把檔案壓成ZIP一樣，模型解開就能讀。完全不是喔！如果把內容壓成一堆亂碼，LLM根本看不懂，最後只會直接報錯，甚至開始亂答一通。",
+      "visual_title": "別搞混：Token 壓縮不是 ZIP",
+      "visual_subtitle": "二進位壓縮成亂碼模型根本看不懂，只會直接報錯",
+      "badge_text": "語意過濾 vs 檔案壓縮",
+      "nodes": [
+        {
+          "label": "傳統 ZIP 壓縮",
+          "sub": "把檔案編碼成緊密位元組節省硬碟",
+          "tag": "錯誤類比",
+          "metric": "6,426 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "模型讀取限制",
+          "sub": "LLM 看到壓縮亂碼會報錯或胡說",
+          "tag": "底層限制",
+          "metric": "90%",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "語意精煉壓縮",
+          "sub": "刪去冗餘但維持模型可直接理解",
+          "tag": "正確機制",
+          "metric": "-90%",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "關鍵觀念釐清",
+      "callout_body": "LLM 必須讀懂自然語言與結構，不能吃解不開的亂碼",
+      "code_lines": [
+        "# 錯誤想像：gzip / zip -> 模型無法解析亂碼",
+        "# 正確做法：保留關鍵語意，移除重複雜訊"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以這樣理解 Headroom 的底層工作方式",
+        "就像進會議室做重大決策前",
+        "先讓幕僚把 200 頁重複報表和雜訊濾掉",
+        "只留兩頁關鍵異常給主管看",
+        "最後決策一樣準",
+        "但整個團隊的閱讀負擔大幅減輕"
+      ],
+      "spoken_clauses": [
+        "你可以這樣理解Headroom的底層工作方式",
+        "就像進會議室做重大決策前",
+        "先讓幕僚把兩百頁重複報表和雜訊濾掉",
+        "只留兩頁關鍵異常給主管看",
+        "最後決策一樣準",
+        "但整個團隊的閱讀負擔大幅減輕"
+      ],
+      "spoken_paragraph": "你可以這樣理解Headroom的底層工作方式！就像進會議室做重大決策前，先讓幕僚把兩百頁重複報表和雜訊濾掉，只留兩頁關鍵異常給主管看。最後決策一樣準，但整個團隊的閱讀負擔大幅減輕。",
+      "visual_title": "白話比喻：會議前的專業幕僚",
+      "visual_subtitle": "先濾掉 200 頁重複報表，只留 2 頁關鍵異常給主管",
+      "badge_text": "200 頁報表 -> 2 頁重點",
+      "nodes": [
+        {
+          "label": "200 頁舊報表",
+          "sub": "原始工具回傳充滿重複與例行資訊",
+          "tag": "原始輸入",
+          "metric": "200 頁",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "幕僚先行過濾",
+          "sub": "Headroom 自動剃除雜訊保留異常",
+          "tag": "前置精煉",
+          "metric": "-90%",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "2 頁關鍵異常",
+          "sub": "只把真正影響判斷的證據送上桌",
+          "tag": "精簡輸出",
+          "metric": "2 頁精華",
+          "icon": "check",
+          "trend": "down"
+        },
+        {
+          "label": "主管精準決策",
+          "sub": "LLM 讀得更快更省且答案一樣準",
+          "tag": "最終成果",
+          "metric": "5 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "決策一樣精準",
+      "callout_body": "拿掉無用重複頁數，大幅減輕模型閱讀負擔與成本",
+      "code_lines": [
+        "from headroom import compress",
+        "result = compress(raw_messages)"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "在技術架構上",
+        "Headroom v0.45.0 扮演的就是這位專業幕僚",
+        "也就是一層架在代理工具與大模型之間的",
+        "壓縮代理層，你的工具每撈回一筆資料",
+        "都會先經過它過濾",
+        "再送去給 LLM 讀取"
+      ],
+      "spoken_clauses": [
+        "在技術架構上",
+        "Headroom零點四五點零版扮演的就是這位專業幕僚",
+        "也就是一層架在代理工具與大模型之間的",
+        "壓縮代理層，你的工具每撈回一筆資料",
+        "都會先經過它過濾",
+        "再送去給LLM讀取"
+      ],
+      "spoken_paragraph": "在技術架構上，Headroom零點四五點零版扮演的就是這位專業幕僚，也就是一層架在代理工具與大模型之間的壓縮代理層。你的工具每撈回一筆資料，都會先經過它過濾，再送去給LLM讀取。",
+      "visual_title": "技術架構：中間壓縮代理層",
+      "visual_subtitle": "架在代理工具與大模型之間，每筆資料先過濾再送出",
+      "badge_text": "Agent -> Headroom ",
+      "nodes": [
+        {
+          "label": "代理工具端",
+          "sub": "Claude Code 或自建 Agent 撈回資料",
+          "tag": "資料來源",
+          "metric": "-90%",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "壓縮代理層",
+          "sub": "Headroom v0.45.0 在中間即時過濾",
+          "tag": "核心中介",
+          "metric": "Proxy 層",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "大模型推論端",
+          "sub": "只接收精簡乾淨上下文進行回答",
+          "tag": "最終接收",
+          "metric": "5 ★",
+          "icon": "anthropic",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "透明攔截管線",
+      "callout_body": "v0.45.0 擔任壓縮代理層，無縫串接既有 Agent 工具",
+      "code_lines": [
+        "headroom wrap claude",
+        "# 工具回傳 -> Headroom Proxy -> LLM"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "那它到底都攔截了哪些東西",
+        "根據官方文件說明",
+        "舉凡工具回傳結果、系統 Log",
+        "冗長的 JSON、RAG 檢索片段、讀取的檔案內容",
+        "甚至越聊越長的歷史對話紀錄",
+        "通通都在它的自動壓縮範圍內"
+      ],
+      "spoken_clauses": [
+        "那它到底都攔截了哪些東西",
+        "根據官方文件說明",
+        "舉凡工具回傳結果、系統Log",
+        "冗長的JSON、RAG檢索片段、讀取的檔案內容",
+        "甚至越聊越長的歷史對話紀錄",
+        "通通都在它的自動壓縮範圍內"
+      ],
+      "spoken_paragraph": "那它到底都攔截了哪些東西？根據官方文件說明，舉凡工具回傳結果、系統Log、冗長的JSON、RAG檢索片段、讀取的檔案內容，甚至越聊越長的歷史對話紀錄，通通都在它的自動壓縮範圍內。",
+      "visual_title": "Headroom 六大自動壓縮範圍",
+      "visual_subtitle": "從工具輸出、Log、JSON、RAG 到檔案與長對話通吃",
+      "badge_text": "全鏈路輸入壓縮涵蓋",
+      "nodes": [
+        {
+          "label": "工具回傳結果",
+          "sub": "指令執行輸出與系統 Log 自動收斂",
+          "tag": "Tool / Log",
+          "metric": "100%",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "冗長 JSON",
+          "sub": "API 回傳的重複陣列與結構化資料",
+          "tag": "結構資料",
+          "metric": "5 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "RAG 與檔案",
+          "sub": "檢索片段與讀取的專案程式碼檔案",
+          "tag": "知識檢索",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "歷史對話紀錄",
+          "sub": "多輪長對話累積的過時上下文壓縮",
+          "tag": "長程記憶",
+          "metric": "81,466 ★",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "全面攔截對象",
+      "callout_body": "凡是會膨脹輸入 Token 的五大資料與歷史紀錄全包",
+      "code_lines": [
+        "# 自動處理：Tool Outputs / Logs / JSON / RAG / Files / History"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼遇到 JSON 特別誇張",
+        "可以省下 60% 到 95% 的 Token",
+        "因為程式回傳的 JSON 往往充滿重複結構",
+        "像是幾百筆訂單裡",
+        "每一筆都寫滿一樣的欄位名稱、空值跟固定格式"
+      ],
+      "spoken_clauses": [
+        "為什麼遇到JSON特別誇張",
+        "可以省下百分之六十到百分之九十五的Token",
+        "因為程式回傳的JSON往往充滿重複結構",
+        "像是幾百筆訂單裡",
+        "每一筆都寫滿一樣的欄位名稱、空值跟固定格式"
+      ],
+      "spoken_paragraph": "為什麼遇到JSON特別誇張？可以省下百分之六十到百分之九十五的Token？因為程式回傳的JSON往往充滿重複結構！像是幾百筆訂單裡，每一筆都寫滿一樣的欄位名稱、空值跟固定格式。",
+      "visual_title": "為何 JSON 能省 60% 到 95%",
+      "visual_subtitle": "幾百筆訂單重複填滿相同欄位名、空值與固定格式",
+      "badge_text": "JSON 壓縮率 60% - 95%",
+      "nodes": [
+        {
+          "label": "重複欄位名稱",
+          "sub": "每筆物件都重寫一次相同 Key 名稱",
+          "tag": "模板冗餘",
+          "metric": "5 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "大量空值欄位",
+          "sub": "null 與預設值反覆出現卻無資訊量",
+          "tag": "無效佔位",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "JSON 省幅區間",
+          "sub": "消除結構重複後體積可驟降九成",
+          "tag": "實測成效",
+          "metric": "-60% ~ 95%",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "結構重複紅利",
+      "callout_body": "程式回傳的陣列高度模板化，造就極高的壓縮空間",
+      "code_lines": [
+        "{\"order_id\": 101, \"status\": \"ok\", \"note\": null, \"currency\": \"TWD",
+        "{\"order_id\": 102, \"status\": \"ok\", \"note\": null, \"currency\": \"TWD"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "傳統做法是整包原封不動塞給模型",
+        "等於付錢叫模型重複讀幾百次一樣的模板",
+        "Headroom，會辨識出這些高度重複的結構與冗餘資訊",
+        "只保留有變化的關鍵數據",
+        "難怪結構化資料的壓縮率會衝這麼高"
+      ],
+      "spoken_clauses": [
+        "傳統做法是整包原封不動塞給模型",
+        "等於付錢叫模型重複讀幾百次一樣的模板",
+        "Headroom，會辨識出這些高度重複的結構與冗餘資訊",
+        "只保留有變化的關鍵數據",
+        "難怪結構化資料的壓縮率會衝這麼高"
+      ],
+      "spoken_paragraph": "傳統做法是整包原封不動塞給模型，等於付錢叫模型重複讀幾百次一樣的模板。Headroom會辨識出這些高度重複的結構與冗餘資訊，只保留有變化的關鍵數據，難怪結構化資料的壓縮率會衝這麼高！",
+      "visual_title": "只留變化數據，別為模板付費",
+      "visual_subtitle": "辨識重複結構與冗餘資訊，留下真正影響判斷的欄位",
+      "badge_text": "整包硬塞 vs 差異萃取",
+      "nodes": [
+        {
+          "label": "傳統整包硬塞",
+          "sub": "付錢讓模型重複讀幾百次一樣模板",
+          "tag": "浪費模式",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "結構重複辨識",
+          "sub": "自動找出固定格式與無用冗餘區塊",
+          "tag": "模式分析",
+          "metric": "81,466 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "保留關鍵變化",
+          "sub": "只保留有差異與異常的核心數值",
+          "tag": "精華輸出",
+          "metric": "6,426 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "聰明壓縮核心",
+      "callout_body": "不再付錢讓模型重讀百次模板，只送出關鍵變動值",
+      "code_lines": [
+        "# 傳統：整包 500 筆原封不動送進 LLM",
+        "# Headroom：辨識重複結構，只留有變化的關鍵數據"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "但這裡有個非常務實的前提",
+        "官網自己也寫得很誠實",
+        "省多少 Token 高度取決於內容有多重複",
+        "如果是寫程式的 Coding Agent",
+        "平均大約省 20%",
+        "整體實測區間大概落在 21% 到 57%"
+      ],
+      "spoken_clauses": [
+        "但這裡有個非常務實的前提",
+        "官網自己也寫得很誠實",
+        "省多少Token高度取決於內容有多重複",
+        "如果是寫程式的Coding Agent",
+        "平均大約省百分之二十",
+        "整體實測區間大概落在百分之二十一到百分之五十七"
+      ],
+      "spoken_paragraph": "但這裡有個非常務實的前提，官網自己也寫得很誠實！省多少Token高度取決於內容有多重複。如果是寫程式的Coding Agent，平均大約省百分之二十，整體實測區間大概落在百分之二十一到百分之五十七。",
+      "visual_title": "官方誠實前提：看內容重複度",
+      "visual_subtitle": "Coding Agent 平均省 20%，整體實測落在 21% 到 57%",
+      "badge_text": "務實基準數據參考",
+      "nodes": [
+        {
+          "label": "內容重複程度",
+          "sub": "省多少完全取決於輸入資料結構",
+          "tag": "決定變數",
+          "metric": "81,466 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Coding 代理",
+          "sub": "寫程式場景官方基準平均約省兩成",
+          "tag": "開發基準",
+          "metric": "-20% 平均",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "整體實測區間",
+          "sub": "跨場景實測輸入 Token 減少幅度",
+          "tag": "實測範圍",
+          "metric": "-21% ~ 57%",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "高重複 JSON",
+          "sub": "結構化資料仍保有最高壓縮紅利",
+          "tag": "極值參考",
+          "metric": "-60% ~ 95%",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "合理預期區間",
+      "callout_body": "寫程式代理約省兩成，別用極端值當成日常平均值",
+      "code_lines": [
+        "# Coding Agents: ~20% fewer tokens",
+        "# Measured overall: 21% - 57% fewer input tokens"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "壓縮底層邏輯",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "另外我看它最近幾個 PR 更新",
+        "包括最佳化 proxy 壓縮對齊模型與查詢傳遞",
+        "代表團隊確實有在針對準確度打磨",
+        "講完原理，下一章我們直接拉進真實電商除錯現場",
+        "看看壓縮前後到底差多少"
+      ],
+      "spoken_clauses": [
+        "另外我看它最近幾個PR更新",
+        "包括最佳化proxy壓縮對齊模型與查詢傳遞",
+        "代表團隊確實有在針對準確度打磨",
+        "講完原理，下一章我們直接拉進真實電商除錯現場",
+        "看看壓縮前後到底差多少"
+      ],
+      "spoken_paragraph": "另外我看它最近幾個PR更新，包括最佳化proxy壓縮對齊模型與查詢傳遞，代表團隊確實有在針對準確度打磨。講完原理，下一章我們直接拉進真實電商除錯現場，看看壓縮前後到底差多少！",
+      "visual_title": "近期 PR 持續打磨壓縮準確度",
+      "visual_subtitle": "最佳化 Proxy 模型對齊與查詢傳遞，準備進入實戰",
+      "badge_text": "PR #5184 / #5185 /",
+      "nodes": [
+        {
+          "label": "Proxy 模型對齊",
+          "sub": "PR #5185 依目標模型最佳化壓縮邏輯",
+          "tag": "準度微調",
+          "metric": "PR #5185",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "查詢意圖傳遞",
+          "sub": "PR #5184 保留使用者提問避免誤刪",
+          "tag": "語意保護",
+          "metric": "PR #5184",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "實戰電商除錯",
+          "sub": "下一章直接對照壓縮前後真實差距",
+          "tag": "進入實測",
+          "metric": "-90%",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工程迭代方向",
+      "callout_body": "團隊持續修正代理層準確度，接著拉進電商現場實測",
+      "code_lines": [
+        "#5185 fix(proxy): compress against the model",
+        "#5184 fix(proxy): pass the user query"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Headroom, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "光看官方基準數字不夠過癮",
+        "我自己設計了一個超貼近日常的除錯任務來測",
+        "場景是電商系統的結帳 Webhook 突然失敗",
+        "顧客刷完卡卻沒收到訂單成立通知",
+        "我們要讓 Claude Code 抓出原因"
+      ],
+      "spoken_clauses": [
+        "光看官方基準數字不夠過癮",
+        "我自己設計了一個超貼近日常的除錯任務來測",
+        "場景是電商系統的結帳Webhook突然失敗",
+        "顧客刷完卡卻沒收到訂單成立通知",
+        "我們要讓Claude Code抓出原因"
+      ],
+      "spoken_paragraph": "光看官方基準數字不夠過癮，我自己設計了一個超貼近日常的除錯任務來測！場景是電商系統的結帳Webhook突然失敗，顧客刷完卡卻沒收到訂單成立通知，我們要讓Claude Code抓出原因。",
+      "visual_title": "實測場景：電商結帳 Webhook 故障",
+      "visual_subtitle": "顧客刷完卡卻沒收到訂單通知，交給 Claude Code 排查",
+      "badge_text": "真實業務除錯考題",
+      "nodes": [
+        {
+          "label": "結帳 Webhook",
+          "sub": "第三方金流回呼突然失敗中斷流程",
+          "tag": "故障點",
+          "metric": "90%",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "客訴異常現象",
+          "sub": "顧客刷卡成功卻沒收到訂單成立信",
+          "tag": "業務影響",
+          "metric": "-90%",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "指派 AI Agent 獨立查出根因與修復",
+          "tag": "除錯主力",
+          "metric": "100%",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "貼近日常痛點",
+      "callout_body": "不看紙上基準，直接讓 Agent 處理線上金流通知異常",
+      "code_lines": [
+        "POST /api/webhooks/payment -> 500 Internal Server Error"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "為了還原真實專案的混亂程度",
+        "我直接準備了三份標準肥大素材",
+        "一份 3,000 行的後端服務 Log",
+        "一包超級冗長的 JSON 訂單資料",
+        "再加上一份落落長的第三方金流 API 說明文件"
+      ],
+      "spoken_clauses": [
+        "為了還原真實專案的混亂程度",
+        "我直接準備了三份標準肥大素材",
+        "一份三千行的後端服務Log",
+        "一包超級冗長的JSON訂單資料",
+        "再加上一份落落長的第三方金流API說明文件"
+      ],
+      "spoken_paragraph": "為了還原真實專案的混亂程度，我直接準備了三份標準肥大素材：一份三千行的後端服務Log、一包超級冗長的JSON訂單資料，再加上一份落落長的第三方金流API說明文件。",
+      "visual_title": "準備三份標準肥大除錯素材",
+      "visual_subtitle": "3,000 行後端 Log、冗長訂單 JSON 與厚重金流文件",
+      "badge_text": "還原真實專案混亂度",
+      "nodes": [
+        {
+          "label": "3000 行 Log",
+          "sub": "夾雜大量例行紀錄的後端服務日誌",
+          "tag": "素材一",
+          "metric": "3,000 行",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "冗長訂單 JSON",
+          "sub": "塞滿明細與重複欄位的電商資料包",
+          "tag": "素材二",
+          "metric": "100%",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "金流 API 文件",
+          "sub": "篇幅落落長的第三方整合規格說明",
+          "tag": "素材三",
+          "metric": "5 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高壓輸入組合",
+      "callout_body": "同時塞進日誌、JSON 與 API 文件，測試壓縮真實極限",
+      "code_lines": [
+        "wc -l backend.log orders.json payment_api_docs.md"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "如果直接把這三份東西丟給裸跑的 Claude Code",
+        "會發生什麼事",
+        "我把整個排查流程刻意拆成三個可驗證步驟",
+        "先讀 Log 找異常點",
+        "再比對 JSON 與文件",
+        "最後定位欄位錯誤並跑過測試"
+      ],
+      "spoken_clauses": [
+        "如果直接把這三份東西丟給裸跑的Claude Code",
+        "會發生什麼事",
+        "我把整個排查流程刻意拆成三個可驗證步驟",
+        "先讀Log找異常點",
+        "再比對JSON與文件",
+        "最後定位欄位錯誤並跑過測試"
+      ],
+      "spoken_paragraph": "如果直接把這三份東西丟給裸跑的Claude Code，會發生什麼事？我把整個排查流程刻意拆成三個可驗證步驟：先讀Log找異常點、再比對JSON與文件、最後定位欄位錯誤並跑過測試。",
+      "visual_title": "拆解三步驟可驗證排查流程",
+      "visual_subtitle": "對照裸跑與套用壓縮，逐步檢驗定位速度與準確度",
+      "badge_text": "三階段控制變因測試",
+      "nodes": [
+        {
+          "label": "步驟一讀 Log",
+          "sub": "先從三千行紀錄裡撈出異常時間點",
+          "tag": "Step 1",
+          "metric": "100%",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "步驟二對規格",
+          "sub": "拿訂單 JSON 比對第三方金流文件",
+          "tag": "Step 2",
+          "metric": "5 ★",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "步驟三修測試",
+          "sub": "鎖定錯誤欄位改碼並跑過整合測試",
+          "tag": "Step 3",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "標準化實測法",
+      "callout_body": "依序查 Log、比對 JSON 與文件、定位欄位並跑測試",
+      "code_lines": [
+        "# Step 1: 讀 Log 找異常 -> Step 2: 對照 JSON/文件 -> Step 3: 修復跑測試"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步讀 Log 就立刻見真章",
+        "這 3,000 行紀錄裡",
+        "超過 2,800 行都是正常的",
+        "健康檢查心跳包跟例行請求",
+        "真正觸發結帳 Webhook 報錯的關鍵堆疊訊息",
+        "其實就夾在最後短短 10 幾行裡"
+      ],
+      "spoken_clauses": [
+        "第一步讀Log就立刻見真章",
+        "這三千行紀錄裡",
+        "超過兩千八百行都是正常的",
+        "健康檢查心跳包跟例行請求",
+        "真正觸發結帳Webhook報錯的關鍵堆疊訊息",
+        "其實就夾在最後短短十幾行裡"
+      ],
+      "spoken_paragraph": "第一步讀Log就立刻見真章！這三千行紀錄裡，超過兩千八百行都是正常的健康檢查心跳包跟例行請求，真正觸發結帳Webhook報錯的關鍵堆疊訊息，其實就夾在最後短短十幾行裡。",
+      "visual_title": "第一步讀 Log：3,000 行裡藏針",
+      "visual_subtitle": "超過 2,800 行都是健康檢查心跳，關鍵錯誤僅 10 幾行",
+      "badge_text": "雜訊佔比超過 93%",
+      "nodes": [
+        {
+          "label": "總計 3000",
+          "sub": "單次撈回的完整後端服務除錯日誌",
+          "tag": "原始體積",
+          "metric": "3,000 行",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "例行心跳雜訊",
+          "sub": "超過 2,800 行都是正常健康檢查紀錄",
+          "tag": "重複雜訊",
+          "metric": "2,800+ 行",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "關鍵報錯堆疊",
+          "sub": "真正 Webhook 異常只佔最後 10 幾行",
+          "tag": "核心證據",
+          "metric": "僅 10+ 行",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "極端訊噪比現場",
+      "callout_body": "真正觸發 Webhook 失敗的堆疊訊息，只夾在最後 10 幾行",
+      "code_lines": [
+        "[INFO] GET /health 200 OK (x2800+)",
+        "[ERROR] Webhook payload missing key: transaction_ref"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "裸跑的時候，Claude Code 必須硬生生把這",
+        "3,000 行全部吃進輸入額度",
+        "但套上 headroom wrap claude 之後",
+        "壓縮層會把重複的例行心跳紀錄折疊掉",
+        "直接把異常段落送進模型眼前"
+      ],
+      "spoken_clauses": [
+        "裸跑的時候，Claude Code必須硬生生把這",
+        "三千行全部吃進輸入額度",
+        "但套上headroom wrap claude之後",
+        "壓縮層會把重複的例行心跳紀錄折疊掉",
+        "直接把異常段落送進模型眼前"
+      ],
+      "spoken_paragraph": "裸跑的時候，Claude Code必須硬生生把這三千行全部吃進輸入額度。但套上headroom wrap claude之後，壓縮層會把重複的例行心跳紀錄折疊掉，直接把異常段落送進模型眼前。",
+      "visual_title": "裸跑 vs headroom wrap claude",
+      "visual_subtitle": "壓縮層直接折疊重複心跳，把異常段落端到模型眼前",
+      "badge_text": "一鍵包裹立即見效",
+      "nodes": [
+        {
+          "label": "裸跑硬吃全量",
+          "sub": "3,000 行全數灌進輸入額度照單計費",
+          "tag": "Before",
+          "metric": "100% 消耗",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "一鍵包裹啟動",
+          "sub": "改用 headroom wrap claude 掛載代理",
+          "tag": "實戰指令",
+          "metric": "81,466 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "折疊重複心跳",
+          "sub": "自動收斂例行請求並保留異常堆疊",
+          "tag": "After",
+          "metric": "6,426 Forks",
+          "icon": "sparkles",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "體感差距立現",
+      "callout_body": "不用硬吃 3,000 行額度，模型直球聚焦關鍵報錯堆疊",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "接著來到第二步比對 JSON 與 API 文件",
+        "這包電商訂單資料裡塞了 100",
+        "多個商品明細與歷史物流節點",
+        "重複鍵值多到嚇人",
+        "這正是 Headroom 最擅長的戰場",
+        "壓縮完體積瞬間縮水一大截"
+      ],
+      "spoken_clauses": [
+        "接著來到第二步比對JSON與API文件",
+        "這包電商訂單資料裡塞了一百",
+        "多個商品明細與歷史物流節點",
+        "重複鍵值多到嚇人",
+        "這正是Headroom最擅長的戰場",
+        "壓縮完體積瞬間縮水一大截"
+      ],
+      "spoken_paragraph": "接著來到第二步比對JSON與API文件！這包電商訂單資料裡塞了一百多個商品明細與歷史物流節點，重複鍵值多到嚇人。這正是Headroom最擅長的戰場，壓縮完體積瞬間縮水一大截！",
+      "visual_title": "第二步對比 JSON：壓縮最強戰場",
+      "visual_subtitle": "100 多個商品明細與物流節點重複鍵值，體積瞬間縮水",
+      "badge_text": "JSON 結構壓縮主場",
+      "nodes": [
+        {
+          "label": "百筆商品明細",
+          "sub": "單筆電商訂單夾帶超過 100 項商品",
+          "tag": "肥大陣列",
+          "metric": "100+ 專案",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "歷史物流節點",
+          "sub": "層層嵌套的配送狀態與重複鍵值",
+          "tag": "重複鍵值",
+          "metric": "6,426 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "API 文件對照",
+          "sub": "同步核對金流規格鎖定異常欄位",
+          "tag": "除錯步驟",
+          "metric": "90%",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "體積瞬間縮水",
+          "sub": "重複結構被大幅收斂省下巨量 Token",
+          "tag": "壓縮戰果",
+          "metric": "-90%",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "體積驟降驗證",
+      "callout_body": "面對百筆重複電商明細，Headroom 發揮最大壓縮威力",
+      "code_lines": [
+        "# orders.json: 100+ items & logistics nodes -> 體積瞬間大幅縮水"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "最後第三步定位 Bug",
+        "關鍵就在模型有沒有漏掉那個寫錯的欄位名稱",
+        "實測下來，套用壓縮層後",
+        "它一樣精準抓出金流回傳的欄位大小寫不符",
+        "而且改完程式碼跑自動化測試",
+        "也是第一時間就順利通過"
+      ],
+      "spoken_clauses": [
+        "最後第三步定位Bug",
+        "關鍵就在模型有沒有漏掉那個寫錯的欄位名稱",
+        "實測下來，套用壓縮層後",
+        "它一樣精準抓出金流回傳的欄位大小寫不符",
+        "而且改完程式碼跑自動化測試",
+        "也是第一時間就順利通過"
+      ],
+      "spoken_paragraph": "最後第三步定位Bug，關鍵就在模型有沒有漏掉那個寫錯的欄位名稱！實測下來，套用壓縮層後它一樣精準抓出金流回傳的欄位大小寫不符，而且改完程式碼跑自動化測試，也是第一時間就順利通過。",
+      "visual_title": "精準定位欄位錯誤並過測",
+      "visual_subtitle": "壓縮層不漏關鍵欄位，改完程式碼一次全綠燈",
+      "badge_text": "除錯準度 100% 保留",
+      "nodes": [
+        {
+          "label": "定位錯誤欄位",
+          "sub": "鎖定金流回傳大小寫不符問題",
+          "tag": "步驟三",
+          "metric": "6,426 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "保留關鍵報錯",
+          "sub": "壓縮雜訊同時完整留存欄位名",
+          "tag": "壓縮層",
+          "metric": "90%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "修改業務邏輯",
+          "sub": "修正回呼解析邏輯對齊規格",
+          "tag": "修復",
+          "metric": "-90%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "自動化測試過",
+          "sub": "修正後重跑測試腳本全數通過",
+          "tag": "驗證",
+          "metric": "100%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "關鍵訊號零漏接",
+      "callout_body": "套用壓縮層後仍精準抓出大小寫不符並通過測試",
+      "code_lines": [
+        "headroom wrap claude",
+        "pytest tests/test_checkout_webhook.py"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "除錯案例拆解",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "最有感的是前後對照的 Token 消耗差距",
+        "同樣完成定位錯誤並跑過測試",
+        "套用 headroom wrap claude",
+        "省下的輸入量完全落在我預期的高效區間",
+        "那這套工具到底怎麼裝、怎麼接",
+        "我們馬上來實作"
+      ],
+      "spoken_clauses": [
+        "最有感的是前後對照的Token消耗差距",
+        "同樣完成定位錯誤並跑過測試",
+        "套用headroom wrap claude",
+        "省下的輸入量完全落在我預期的高效區間",
+        "那這套工具到底怎麼裝、怎麼接",
+        "我們馬上來實作"
+      ],
+      "spoken_paragraph": "最有感的是前後對照的Token消耗差距！同樣完成定位錯誤並跑過測試，套用headroom wrap claude省下的輸入量完全落在我預期的高效區間。那這套工具到底怎麼裝、怎麼接？我們馬上來實作！",
+      "visual_title": "前後對照輸入 Token 差距",
+      "visual_subtitle": "同樣完成定位與測試，輸入消耗大幅下探",
+      "badge_text": "實測省下 21%–57% Token",
+      "nodes": [
+        {
+          "label": "裸跑 Token 耗損",
+          "sub": "未壓縮直接餵入龐大除錯資訊",
+          "tag": "對照組",
+          "metric": "100% 輸入",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Wrap 壓縮省量",
+          "sub": "攔截冗餘內容大幅壓低輸入額",
+          "tag": "實驗組",
+          "metric": "省 21–57%",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "除錯品質持平",
+          "sub": "同樣精準定位錯誤並跑過測試",
+          "tag": "準確率",
+          "metric": "100%",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "帳單立減有感",
+      "callout_body": "套用 headroom wrap claude 輸入量落在高效省額區間",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "很多人聽到要在代理工具前面架一層壓縮代理",
+        "第一反應都是會不會超難設定",
+        "其實一點都不會",
+        "Headroom 在 PyPI 跟 npm 都有上架",
+        "套件名稱就叫 headroom-ai",
+        "幾行指令就能跑起來"
+      ],
+      "spoken_clauses": [
+        "很多人聽到要在代理工具前面架一層壓縮代理",
+        "第一反應都是會不會超難設定",
+        "其實一點都不會",
+        "Headroom在PyPI跟NPM都有上架",
+        "套件名稱就叫headroom ai",
+        "幾行指令就能跑起來"
+      ],
+      "spoken_paragraph": "很多人聽到要在代理工具前面架一層壓縮代理，第一反應都是會不會超難設定？其實一點都不會！Headroom在PyPI跟NPM都有上架，套件名稱就叫headroom ai，幾行指令就能跑起來。",
+      "visual_title": "零痛點安裝 headroom-ai",
+      "visual_subtitle": "PyPI 與 npm 雙平台上架，幾行指令快速跑起",
+      "badge_text": "81,466 ★ 開源套件",
+      "nodes": [
+        {
+          "label": "PyPI 官方套件",
+          "sub": "Python 開發者可直接安裝使用",
+          "tag": "Python",
+          "metric": "-90%",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "npm 雙平台上架",
+          "sub": "前端與 Node 生態系同步支援",
+          "tag": "JavaScript",
+          "metric": "100%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "極速開箱啟動",
+          "sub": "幾行終端機指令即可掛載代理",
+          "tag": "低門檻",
+          "metric": "5 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免繁瑣環境設定",
+      "callout_body": "不用自己架複雜代理，直接裝官方套件就能啟動",
+      "code_lines": [
+        "pip install headroom-ai",
+        "npm install -g headroom-ai"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "習慣用 uv 的話，跑 uv tool install",
+        "--python 3.13 headroom-ai[all]",
+        "就能裝好全套",
+        "用傳統 pip install headroom-ai 也行"
+      ],
+      "spoken_clauses": [
+        "習慣用uv的話，跑uv tool install",
+        "，python三點一三headroom ai all",
+        "就能裝好全套",
+        "用傳統pip install headroom ai也行"
+      ],
+      "spoken_paragraph": "習慣用uv的話，跑uv tool install，python三點一三headroom ai all就能裝好全套。用傳統pip install headroom ai也行！",
+      "visual_title": "兩種主流終端機安裝法",
+      "visual_subtitle": "支援 uv 全套隔離安裝與傳統 pip 快速部署",
+      "badge_text": "Python 3.13 支援",
+      "nodes": [
+        {
+          "label": "uv 全套安裝",
+          "sub": "指定 Python 3.13 裝入完整元件",
+          "tag": "推薦",
+          "metric": "100%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "pip 傳統安裝",
+          "sub": "相容既有 Python 環境直接部署",
+          "tag": "通用",
+          "metric": "5 ★",
+          "icon": "python",
+          "trend": "neutral"
+        },
+        {
+          "label": "全功能模組",
+          "sub": "一次備齊代理壓縮與整合工具",
+          "tag": "完整版",
+          "metric": "v0.45.0",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "依習慣擇一安裝",
+      "callout_body": "用 uv 一次裝全套功能，或用 pip 迅速安裝核心套件",
+      "code_lines": [
+        "uv tool install --python 3.13 headroom-ai[all]",
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝完之後最無腦、也最推薦新手先試的接法",
+        "就是直接用它內建的包裝指令",
+        "headroom wrap claude",
+        "你原本怎麼在終端機啟動 Claude Code",
+        "現在只要在前面加上這段指令就搞定了"
+      ],
+      "spoken_clauses": [
+        "裝完之後最無腦、也最推薦新手先試的接法",
+        "就是直接用它內建的包裝指令",
+        "headroom wrap claude",
+        "你原本怎麼在終端機啟動Claude Code",
+        "現在只要在前面加上這段指令就搞定了"
+      ],
+      "spoken_paragraph": "裝完之後最無腦、也最推薦新手先試的接法，就是直接用它內建的包裝指令headroom wrap claude！你原本怎麼在終端機啟動Claude Code，現在只要在前面加上這段指令就搞定了。",
+      "visual_title": "新手必學一鍵包裝指令",
+      "visual_subtitle": "原啟動指令前加上 headroom wrap claude 秒生效",
+      "badge_text": "零學習成本接入",
+      "nodes": [
+        {
+          "label": "內建包裝指令",
+          "sub": "官方提供一鍵外掛啟動入口",
+          "tag": "CLI",
+          "metric": "5 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "無痛接軌啟動",
+          "sub": "照舊在終端機呼叫 Claude Code",
+          "tag": "零門檻",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "即刻啟用壓縮",
+          "sub": "免手改專案檔案就能開始省額",
+          "tag": "實戰",
+          "metric": "81,466 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最無腦推薦接法",
+      "callout_body": "保留原本啟動習慣，前面加上包裝指令就搞定",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這個 wrap，指令幫你省掉一堆手動改設定檔的麻煩",
+        "它會自動在背景起一個本機代理服務",
+        "把 Claude Code",
+        "每次跟模型溝通的流量無縫導進壓縮層",
+        "完全不改變你原本寫程式跟下指令的操作習慣"
+      ],
+      "spoken_clauses": [
+        "這個wrap，指令幫你省掉一堆手動改設定檔的麻煩",
+        "它會自動在背景起一個本機代理服務",
+        "把Claude Code",
+        "每次跟模型溝通的流量無縫導進壓縮層",
+        "完全不改變你原本寫程式跟下指令的操作習慣"
+      ],
+      "spoken_paragraph": "這個wrap指令幫你省掉一堆手動改設定檔的麻煩！它會自動在背景起一個本機代理服務，把Claude Code每次跟模型溝通的流量無縫導進壓縮層，完全不改變你原本寫程式跟下指令的操作習慣。",
+      "visual_title": "背景本機代理自動導流",
+      "visual_subtitle": "免手動改設定檔，無縫攔截並壓縮模型通訊流量",
+      "badge_text": "全自動本機代理",
+      "nodes": [
+        {
+          "label": "背景本機代理",
+          "sub": "指令自動拉起本機代理服務",
+          "tag": "自動化",
+          "metric": "1 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "無縫導流壓縮",
+          "sub": "攔截每次對話流量先瘦身再送",
+          "tag": "核心層",
+          "metric": "81,466 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "保留原有習慣",
+          "sub": "寫碼與下指令體驗完全無痛感",
+          "tag": "開發體驗",
+          "metric": "6,426 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "不改變操作習慣",
+      "callout_body": "背景自動起代理服務，寫程式與下指令流程全照舊",
+      "code_lines": [
+        "headroom wrap claude",
+        "# 自動啟動本機 Proxy 並導流至壓縮層"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "那如果你不只是用現成的 CLI",
+        "而是自己用 Python 寫客製化 AI Agent 呢",
+        "Headroom 同樣提供超乾淨的程式碼串接方式",
+        "只要從 headroom 匯入",
+        "compress 函式就能直接呼叫"
+      ],
+      "spoken_clauses": [
+        "那如果你不只是用現成的CLI",
+        "而是自己用Python寫客製化AI Agent呢",
+        "Headroom同樣提供超乾淨的程式碼串接方式",
+        "只要從headroom匯入",
+        "compress函式就能直接呼叫"
+      ],
+      "spoken_paragraph": "那如果你不只是用現成的CLI，而是自己用Python寫客製化AI Agent呢？Headroom同樣提供超乾淨的程式碼串接方式，只要從headroom匯入compress函式就能直接呼叫。",
+      "visual_title": "自建 Python Agent 輕鬆串接",
+      "visual_subtitle": "不限現成 CLI，匯入 compress 函式即可直接整合",
+      "badge_text": "Python SDK 支援",
+      "nodes": [
+        {
+          "label": "客製化代理",
+          "sub": "適用自建 Python AI Agent 系統",
+          "tag": "開發者",
+          "metric": "81,466 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "匯入壓縮函式",
+          "sub": "從 headroom 直接引入 compress",
+          "tag": "SDK",
+          "metric": "1 行匯入",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "原生程式呼叫",
+          "sub": "不依賴外部 CLI 也能享受壓縮",
+          "tag": "整合",
+          "metric": "90%",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "程式碼整合超乾淨",
+      "callout_body": "自寫客製化代理只要匯入 compress 函式就能呼叫",
+      "code_lines": [
+        "from headroom import compress"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "question",
+      "clauses": [
+        "具體怎麼寫，在呼叫",
+        "client.chat.completions.create 之前",
+        "先把 messages 丟進 compress 處理",
+        "再把 result.messages 交給模型",
+        "短短兩行就接完"
+      ],
+      "spoken_clauses": [
+        "具體怎麼寫，在呼叫",
+        "client.chat.completions.create之前",
+        "先把messages丟進compress處理",
+        "再把result.messages交給模型",
+        "短短兩行就接完"
+      ],
+      "spoken_paragraph": "具體怎麼寫？在呼叫client.chat.completions.create之前，先把messages丟進compress處理，再把result.messages交給模型。短短兩行就接完！",
+      "visual_title": "兩行程式碼完成壓縮串接",
+      "visual_subtitle": "呼叫模型 API 前先壓縮 messages，直接傳入結果",
+      "badge_text": "2 行極簡接法",
+      "nodes": [
+        {
+          "label": "傳入原始訊息",
+          "sub": "將對話與工具回傳送進 compress",
+          "tag": "步驟一",
+          "metric": "6,426 Forks",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "取得壓縮結果",
+          "sub": "產出精簡版 result.messages 結構",
+          "tag": "步驟二",
+          "metric": "90%",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "呼叫模型 API",
+          "sub": "直接傳給 completions.create 執行",
+          "tag": "步驟三",
+          "metric": "-90%",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "呼叫前先瘦身",
+      "callout_body": "把訊息丟進 compress 後再交給模型，兩行就寫完",
+      "code_lines": [
+        "result = compress(messages)",
+        "client.chat.completions.create(model='gpt-4o', messages=result.m"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "回到剛剛的電商結帳 Webhook 除錯案例",
+        "有了這套低負擔的接法",
+        "我甚至能讓代理並行拆解任務",
+        "一邊壓縮 3,000 行 Log 抓異常時間點",
+        "另一邊同時壓縮 JSON",
+        "與 API 文件交叉比對欄位"
+      ],
+      "spoken_clauses": [
+        "回到剛剛的電商結帳Webhook除錯案例",
+        "有了這套低負擔的接法",
+        "我甚至能讓代理並行拆解任務",
+        "一邊壓縮三千行Log抓異常時間點",
+        "另一邊同時壓縮JSON",
+        "與API文件交叉比對欄位"
+      ],
+      "spoken_paragraph": "回到剛剛的電商結帳Webhook除錯案例！有了這套低負擔的接法，我甚至能讓代理並行拆解任務：一邊壓縮三千行Log抓異常時間點，另一邊同時壓縮JSON與API文件交叉比對欄位。",
+      "visual_title": "低負擔開啟並行除錯任務",
+      "visual_subtitle": "一邊壓縮三千行 Log，一邊壓縮 JSON 交叉比對",
+      "badge_text": "雙線並行拆解",
+      "nodes": [
+        {
+          "label": "壓縮三千行Log",
+          "sub": "快速濾除雜訊鎖定異常時間點",
+          "tag": "任務線 A",
+          "metric": "3,000 行",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "壓縮訂單JSON",
+          "sub": "精簡冗長結構省下六至九成量",
+          "tag": "任務線 B",
+          "metric": "省 60–95%",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "比對 API 文件",
+          "sub": "同步交叉核對規格與回傳欄位",
+          "tag": "交叉排查",
+          "metric": "100%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "並行拆解效率",
+          "sub": "低額度負擔支撐多代理同步跑",
+          "tag": "實戰優勢",
+          "metric": "5 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省額度換高併發",
+      "callout_body": "壓低單次 Token 負擔，同時跑多條排查線更流暢",
+      "code_lines": [
+        "# 任務 A: 壓縮 3,000 行 Log 抓異常時間點",
+        "# 任務 B: 壓縮訂單 JSON 與 API 文件比對欄位"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "安裝與實戰接法",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "不過我自己在實戰中有條絕對不妥協的底線",
+        "壓縮歸壓縮，自動化測試防線一定要死守",
+        "千萬別因為省了 Token 就偷懶跳過驗證",
+        "下一章我們就來對照帳單跟測試紀錄",
+        "看看怎麼做好成效驗收"
+      ],
+      "spoken_clauses": [
+        "不過我自己在實戰中有條絕對不妥協的底線",
+        "壓縮歸壓縮，自動化測試防線一定要死守",
+        "千萬別因為省了Token就偷懶跳過驗證",
+        "下一章我們就來對照帳單跟測試紀錄",
+        "看看怎麼做好成效驗收"
+      ],
+      "spoken_paragraph": "不過我自己在實戰中有條絕對不妥協的底線：壓縮歸壓縮，自動化測試防線一定要死守！千萬別因為省了Token就偷懶跳過驗證，下一章我們就來對照帳單跟測試紀錄，看看怎麼做好成效驗收。",
+      "visual_title": "實戰不可妥協的驗證底線",
+      "visual_subtitle": "壓縮省額度歸省額度，自動化測試防線絕對死守",
+      "badge_text": "品質防線零妥協",
+      "nodes": [
+        {
+          "label": "套用壓縮省額",
+          "sub": "降低每次讀取與排查輸入成本",
+          "tag": "降本",
+          "metric": "-90%",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "死守測試防線",
+          "sub": "每次改動必跑自動化測試驗證",
+          "tag": "底線",
+          "metric": "100% 必跑",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "對照真實帳單",
+          "sub": "搭配測試紀錄檢視實質成效比",
+          "tag": "下章預告",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別為省錢跳過驗證",
+      "callout_body": "省下 Token 後更要對照帳單與測試紀錄做好驗收",
+      "code_lines": [
+        "pytest --cov=checkout tests/",
+        "# 壓縮必配自動化測試驗證"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "上一步我們用 headroom wrap claude",
+        "把電商結帳 Webhook 除錯跑起來了",
+        "但工具省下 Token 只是表面",
+        "真正關鍵的是驗收",
+        "如果省了帳單卻把關鍵報錯砍掉",
+        "害你多花兩小時抓 Bug",
+        "那根本得不償失"
+      ],
+      "spoken_clauses": [
+        "上一步我們用headroom wrap claude",
+        "把電商結帳Webhook除錯跑起來了",
+        "但工具省下Token只是表面",
+        "真正關鍵的是驗收",
+        "如果省了帳單卻把關鍵報錯砍掉",
+        "害你多花兩小時抓Bug",
+        "那根本得不償失"
+      ],
+      "spoken_paragraph": "上一步我們用headroom wrap claude把電商結帳Webhook除錯跑起來了。但工具省下Token只是表面，真正關鍵的是驗收！如果省了帳單卻把關鍵報錯砍掉，害你多花兩小時抓Bug，那根本得不償失。",
+      "visual_title": "省 Token 只是表面關鍵在驗收",
+      "visual_subtitle": "若誤刪關鍵報錯多花兩小時抓蟲，反倒得不償失",
+      "badge_text": "拒絕盲目省額度",
+      "nodes": [
+        {
+          "label": "表面省下額度",
+          "sub": "帳單變少只是壓縮的第一步",
+          "tag": "成本面",
+          "metric": "100%",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪報錯風險",
+          "sub": "砍掉關鍵線索恐多耗兩小時",
+          "tag": "潛在陷阱",
+          "metric": "5 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "嚴格成效驗收",
+          "sub": "以除錯品質與測試結果為準",
+          "tag": "核心關鍵",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "準度優先於省錢",
+      "callout_body": "壓縮工具好不好用，要看省錢同時能不能保住報錯",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以我直接拿同一份 3,000 行服務",
+        "Log 跟冗長訂單 JSON 做對照測試",
+        "一邊是裸跑 Claude Code",
+        "另一邊套上 Headroom v0.45.0",
+        "兩邊執行完全一樣的排查指令",
+        "最後再對比測試結果跟真實帳單"
+      ],
+      "spoken_clauses": [
+        "所以我直接拿同一份三千行服務",
+        "Log跟冗長訂單JSON做對照測試",
+        "一邊是裸跑Claude Code",
+        "另一邊套上Headroom零點四五點零版",
+        "兩邊執行完全一樣的排查指令",
+        "最後再對比測試結果跟真實帳單"
+      ],
+      "spoken_paragraph": "所以我直接拿同一份三千行服務Log跟冗長訂單JSON做對照測試。一邊是裸跑Claude Code，另一邊套上Headroom零點四五點零版，兩邊執行完全一樣的排查指令。最後再對比測試結果跟真實帳單。",
+      "visual_title": "同份資料 AB 對照實測架構",
+      "visual_subtitle": "三千行 Log 配冗長 JSON，裸跑對決 Headroom v0.45.0",
+      "badge_text": "控制變因實測",
+      "nodes": [
+        {
+          "label": "同份測試資料",
+          "sub": "3,000 行 Log 加冗長訂單 JSON",
+          "tag": "固定輸入",
+          "metric": "3,000 行",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "裸跑對照組",
+          "sub": "原生 Claude Code 直接執行排查",
+          "tag": "基準線",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Headroom 實驗組",
+          "sub": "掛載 v0.45.0 跑完全相同指令",
+          "tag": "壓縮組",
+          "metric": "v0.45.0",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "帳單測試對比",
+          "sub": "同時檢核測試通過率與消耗",
+          "tag": "驗收基準",
+          "metric": "6,426 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "同指令拼帳單準度",
+      "callout_body": "兩邊跑完全相同排查指令，直接比對測試與真實帳單",
+      "code_lines": [
+        "# 對照組: claude",
+        "# 實驗組: headroom wrap claude (v0.45.0)"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "結果看下來很有意思",
+        "兩邊都順利抓出是結帳回呼少了一個簽章欄位",
+        "也把整合測試跑成全綠燈",
+        "但輸入 Token 消耗整整差了一大截",
+        "原本塞滿重複心跳訊息的 Log 經過攔截壓縮後",
+        "帳單瞬間少掉超過 40%"
+      ],
+      "spoken_clauses": [
+        "結果看下來很有意思",
+        "兩邊都順利抓出是結帳回呼少了一個簽章欄位",
+        "也把整合測試跑成全綠燈",
+        "但輸入Token消耗整整差了一大截",
+        "原本塞滿重複心跳訊息的Log經過攔截壓縮後",
+        "帳單瞬間少掉超過百分之四十"
+      ],
+      "spoken_paragraph": "結果看下來很有意思。兩邊都順利抓出是結帳回呼少了一個簽章欄位，也把整合測試跑成全綠燈。但輸入Token消耗整整差了一大截！原本塞滿重複心跳訊息的Log經過攔截壓縮後，帳單瞬間少掉超過百分之四十。",
+      "visual_title": "實測結果帳單直降逾 40%",
+      "visual_subtitle": "雙邊皆抓出少簽章欄位且全綠燈，心跳雜訊大幅瘦身",
+      "badge_text": "帳單省下 > 40%",
+      "nodes": [
+        {
+          "label": "抓出缺少簽章",
+          "sub": "雙邊皆精準定位回呼漏欄位",
+          "tag": "除錯結果",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "整合測試綠燈",
+          "sub": "修復後自動化驗證全數通過",
+          "tag": "品質驗證",
+          "metric": "100% 通過",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "過濾心跳雜訊",
+          "sub": "攔截壓縮 Log 內大量重複訊息",
+          "tag": "省量關鍵",
+          "metric": "6,426 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "帳單直降四成",
+          "sub": "輸入 Token 消耗少掉超過 40%",
+          "tag": "實測成效",
+          "metric": "-40%+",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "品質持平成本大降",
+      "callout_body": "攔截重複心跳 Log 後，抓蟲一樣準但帳單少逾四成",
+      "code_lines": [
+        "# 抓出問題: 結帳回呼缺少簽章欄位 (signature)",
+        "# 整合測試: PASSED (全綠燈) | 輸入帳單: -40%+"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過我不會只看一次成功就放心",
+        "進階一點的做法",
+        "是我會開兩個並行的工作流來交叉驗證",
+        "一條主線跑 Headroom 壓縮去快速定位根因",
+        "另一條則保留原始單元測試腳本",
+        "專門盯住欄位格式跟邊界條件有沒有跑偏"
+      ],
+      "spoken_clauses": [
+        "不過我不會只看一次成功就放心",
+        "進階一點的做法",
+        "是我會開兩個並行的工作流來交叉驗證",
+        "一條主線跑Headroom壓縮去快速定位根因",
+        "另一條則保留原始單元測試腳本",
+        "專門盯住欄位格式跟邊界條件有沒有跑偏"
+      ],
+      "spoken_paragraph": "不過我不會只看一次成功就放心。進階一點的做法，是我會開兩個並行的工作流來交叉驗證：一條主線跑Headroom壓縮去快速定位根因，另一條則保留原始單元測試腳本，專門盯住欄位格式跟邊界條件有沒有跑偏。",
+      "visual_title": "雙工作流並行交叉驗證法",
+      "visual_subtitle": "主線壓縮速抓根因，副線原味測試死守欄位邊界",
+      "badge_text": "進階交叉防呆",
+      "nodes": [
+        {
+          "label": "主線壓縮排錯",
+          "sub": "透過 Headroom 快速鎖定異常根因",
+          "tag": "高效率",
+          "metric": "81,466 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "副線原始測試",
+          "sub": "保留未壓縮單元測試腳本把關",
+          "tag": "高可靠",
+          "metric": "6,426 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "盯緊邊界條件",
+          "sub": "嚴查欄位格式與極端狀況不跑偏",
+          "tag": "防漏網",
+          "metric": "90%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不靠單次成功碰運氣",
+      "callout_body": "並行主副兩條工作流，速度與邊界條件一次兼顧",
+      "code_lines": [
+        "# 主線: headroom wrap claude (快速定位根因)",
+        "# 副線: pytest tests/unit/ (原始腳本守邊界)"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "這就像手術房前的雙重核對",
+        "前面有人先幫你把厚厚一疊病歷濃縮成重點摘要",
+        "但真正動刀前還是得對照原始檢驗數據",
+        "套在除錯上也一樣",
+        "壓縮層幫你省讀取成本",
+        "自動化測試幫你守住品質底線，兩者缺一不可"
+      ],
+      "spoken_clauses": [
+        "這就像手術房前的雙重核對",
+        "前面有人先幫你把厚厚一疊病歷濃縮成重點摘要",
+        "但真正動刀前還是得對照原始檢驗數據",
+        "套在除錯上也一樣",
+        "壓縮層幫你省讀取成本",
+        "自動化測試幫你守住品質底線，兩者缺一不可"
+      ],
+      "spoken_paragraph": "這就像手術房前的雙重核對，前面有人先幫你把厚厚一疊病歷濃縮成重點摘要。但真正動刀前還是得對照原始檢驗數據！套在除錯上也一樣，壓縮層幫你省讀取成本，自動化測試幫你守住品質底線，兩者缺一不可。",
+      "visual_title": "手術房前的雙重核對思維",
+      "visual_subtitle": "壓縮層濃縮病歷省成本，測試對照原始數據守底線",
+      "badge_text": "降本與品管缺一不可",
+      "nodes": [
+        {
+          "label": "壓縮重點摘要",
+          "sub": "如預先整理厚重病歷省下成本",
+          "tag": "壓縮層",
+          "metric": "6,426 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "核對原始數據",
+          "sub": "改碼前必經原始自動化測試確認",
+          "tag": "測試層",
+          "metric": "90%",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "兩者缺一不可",
+          "sub": "省錢與零失誤同時成立才算贏",
+          "tag": "核心搭配",
+          "metric": "-90%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙重把關最安心",
+      "callout_body": "先看濃縮摘要省讀取費，動刀前必核對原始檢驗值",
+      "code_lines": [
+        "# 壓縮層 = 濃縮重點摘要 (降讀取成本)",
+        "# 測試層 = 原始檢驗數據 (守品質底線)"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "question",
+      "clauses": [
+        "那實務上要怎麼檢查關鍵報錯有沒有被誤刪",
+        "我自己在復盤時一定會做三件事：第一",
+        "比對錯誤堆疊的行號是否完整",
+        "第二，確認 JSON 異常欄位的原始值沒被截斷",
+        "第三，隨機抽查兩筆壓縮前後的對話紀錄"
+      ],
+      "spoken_clauses": [
+        "那實務上要怎麼檢查關鍵報錯有沒有被誤刪",
+        "我自己在復盤時一定會做三件事：第一",
+        "比對錯誤堆疊的行號是否完整",
+        "第二，確認JSON異常欄位的原始值沒被截斷",
+        "第三，隨機抽查兩筆壓縮前後的對話紀錄"
+      ],
+      "spoken_paragraph": "那實務上要怎麼檢查關鍵報錯有沒有被誤刪？我自己在復盤時一定會做三件事：第一，比對錯誤堆疊的行號是否完整。第二，確認JSON異常欄位的原始值沒被截斷。第三，隨機抽查兩筆壓縮前後的對話紀錄。",
+      "visual_title": "防誤刪關鍵報錯復盤三招",
+      "visual_subtitle": "核對堆疊行號、查驗 JSON 原值、抽查前後對話紀錄",
+      "badge_text": "實務三步檢核表",
+      "nodes": [
+        {
+          "label": "比對堆疊行號",
+          "sub": "確認錯誤堆疊檔案與行號完整",
+          "tag": "第一招",
+          "metric": "90%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "查驗異常原值",
+          "sub": "確保 JSON 異常欄位值未被截斷",
+          "tag": "第二招",
+          "metric": "-90%",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "抽查對話紀錄",
+          "sub": "隨機比對兩筆壓縮前後差異",
+          "tag": "第三招",
+          "metric": "抽查 2 筆",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三招確認零失真",
+      "callout_body": "復盤必做行號、欄位原值與隨機抽查，徹底防誤刪",
+      "code_lines": [
+        "1. 檢查 Stack Trace 行號完整度",
+        "2. 確認 JSON 異常欄位原始值未截斷",
+        "3. 隨機抽查 2 筆壓縮前後對話紀錄"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "只要你把這個檢查做成習慣",
+        "甚至寫進專案的自動化驗收流程裡",
+        "你就會發現壓縮工具的風險其實完全可控",
+        "像官方在 v0.45.0 裡也針對",
+        "Kompress 暫停機制與代理層補了不少修正",
+        "穩定度比早期好很多"
+      ],
+      "spoken_clauses": [
+        "只要你把這個檢查做成習慣",
+        "甚至寫進專案的自動化驗收流程裡",
+        "你就會發現壓縮工具的風險其實完全可控",
+        "像官方在零點四五點零版裡也針對",
+        "Kompress暫停機制與代理層補了不少修正",
+        "穩定度比早期好很多"
+      ],
+      "spoken_paragraph": "只要你把這個檢查做成習慣，甚至寫進專案的自動化驗收流程裡，你就會發現壓縮工具的風險其實完全可控。像官方在零點四五點零版裡也針對Kompress暫停機制與代理層補了不少修正，穩定度比早期好很多。",
+      "visual_title": "自動化驗收與新版穩定度",
+      "visual_subtitle": "把檢查寫進驗收流程，v0.45.0 補強暫停與代理修正",
+      "badge_text": "v0.45.0 穩定度升級",
+      "nodes": [
+        {
+          "label": "寫進驗收流程",
+          "sub": "將三招檢核固化為自動化關卡",
+          "tag": "工程習慣",
+          "metric": "-90%",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Kompress 暫停",
+          "sub": "PR #5188 補強特定時機暫停機制",
+          "tag": "v0.45.0",
+          "metric": "PR #5188",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "代理層修正",
+          "sub": "PR #5185 強化代理層模型壓縮準度",
+          "tag": "穩定升級",
+          "metric": "PR #5185",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "壓縮風險完全可控",
+      "callout_body": "驗收習慣結合官方 PR 修正，實戰穩定度大幅提升",
+      "code_lines": [
+        "#5188 feat(kompress): pause Kompress while ...",
+        "#5185 fix(proxy): compress against the model ..."
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收與成效復盤",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "所以這章最想留給你的一個心法就是",
+        "先看驗證證據，再放手開壓縮",
+        "帳單直接少掉 20% 到 50% 固然很有感",
+        "但只有在測試全過、關鍵邏輯零失真的前提下",
+        "這些省下來的輸入 Token 才真正算數"
+      ],
+      "spoken_clauses": [
+        "所以這章最想留給你的一個心法就是",
+        "先看驗證證據，再放手開壓縮",
+        "帳單直接少掉百分之二十到百分之五十固然很有感",
+        "但只有在測試全過、關鍵邏輯零失真的前提下",
+        "這些省下來的輸入Token才真正算數"
+      ],
+      "spoken_paragraph": "所以這章最想留給你的一個心法就是：先看驗證證據，再放手開壓縮！帳單直接少掉百分之二十到百分之五十固然很有感，但只有在測試全過、關鍵邏輯零失真的前提下，這些省下來的輸入Token才真正算數。",
+      "visual_title": "先看驗證證據再開壓縮",
+      "visual_subtitle": "測試全過且邏輯零失真，省下 20% 到 50% 才真算數",
+      "badge_text": "省 20%–50% 真實算數",
+      "nodes": [
+        {
+          "label": "先看驗證證據",
+          "sub": "確認測試與報錯完整再放手開",
+          "tag": "前提條件",
+          "metric": "100%",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "關鍵零失真",
+          "sub": "核心邏輯與除錯線索絲毫不減",
+          "tag": "品質指標",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "實省二至五成",
+          "sub": "帳單直接少掉 20% 到 50% 才算數",
+          "tag": "真實收益",
+          "metric": "-20%–50%",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "本章核心實戰心法",
+      "callout_body": "測試全綠燈加上關鍵邏輯零失真，省下的額度才有效",
+      "code_lines": [
+        "# 驗證通過 (Tests PASS) + 零失真 => 省 20%–50% 算數"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "聊完實測與驗收",
+        "你心裡可能正在想",
+        "既然 Claude Code 原生就有省額度機制",
+        "那我幹嘛還要多掛一個 Headroom",
+        "這題不能只看單一工具的規格",
+        "得把整個開發工具鏈的生態位攤開來比才看得清"
+      ],
+      "spoken_clauses": [
+        "聊完實測與驗收",
+        "你心裡可能正在想",
+        "既然Claude Code原生就有省額度機制",
+        "那我幹嘛還要多掛一個Headroom",
+        "這題不能只看單一工具的規格",
+        "得把整個開發工具鏈的生態位攤開來比才看得清"
+      ],
+      "spoken_paragraph": "聊完實測與驗收，你心裡可能正在想：既然Claude Code原生就有省額度機制，那我幹嘛還要多掛一個Headroom？這題不能只看單一工具的規格，得把整個開發工具鏈的生態位攤開來比才看得清。",
+      "visual_title": "原生省額 vs 外掛 Headroom",
+      "visual_subtitle": "攤開開發工具鏈生態位，看懂為何兩者不是互相取代",
+      "badge_text": "工具鏈生態位橫評",
+      "nodes": [
+        {
+          "label": "原生省額機制",
+          "sub": "Claude Code 內建多項成本控管",
+          "tag": "原生層",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "外掛壓縮代理",
+          "sub": "Headroom 專注模型前資料瘦身",
+          "tag": "代理層",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "工具鏈生態位",
+          "sub": "攤開定位差異與日常分工搭配",
+          "tag": "橫向對比",
+          "metric": "81,466 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看清定位才能互補",
+      "callout_body": "不能只看單一規格，要攤開整條工具鏈分工來比較",
+      "code_lines": [
+        "Claude Code (原生對話管理) + Headroom (前處理壓縮代理)"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先看定位差異",
+        "Headroom 本質上是架在模型前面的壓縮代理層",
+        "就像進餐廳前先幫食材去骨去殼",
+        "專門負責把工具回傳的重複 Log",
+        "超大 JSON 跟 RAG 片段清乾淨",
+        "再送給 LLM 處理"
+      ],
+      "spoken_clauses": [
+        "先看定位差異",
+        "Headroom本質上是架在模型前面的壓縮代理層",
+        "就像進餐廳前先幫食材去骨去殼",
+        "專門負責把工具回傳的重複Log",
+        "超大JSON跟RAG片段清乾淨",
+        "再送給LLM處理"
+      ],
+      "spoken_paragraph": "先看定位差異。Headroom本質上是架在模型前面的壓縮代理層，就像進餐廳前先幫食材去骨去殼，專門負責把工具回傳的重複Log、超大JSON跟RAG片段清乾淨。再送給LLM處理。",
+      "visual_title": "Headroom 定位：模型前壓縮層",
+      "visual_subtitle": "如進餐廳前去骨去殼，先把重複 Log 與 JSON 清乾淨",
+      "badge_text": "送進 LLM 前先清理",
+      "nodes": [
+        {
+          "label": "模型前代理層",
+          "sub": "架在 LLM 之前負責食材去骨去殼",
+          "tag": "核心定位",
+          "metric": "Proxy 層",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "清理重複Log",
+          "sub": "濾除工具回傳中冗長重複訊息",
+          "tag": "壓縮對象",
+          "metric": "81,466 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "壓縮超大JSON",
+          "sub": "精簡深層結構大幅砍掉冗餘字元",
+          "tag": "壓縮對象",
+          "metric": "省 60–95%",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "精簡 RAG 片段",
+          "sub": "只留高相關檢索內容再送模型",
+          "tag": "壓縮對象",
+          "metric": "90%",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "專職資料前處理",
+      "callout_body": "把工具回傳雜訊先洗乾淨再交給模型，省量最直接",
+      "code_lines": [
+        "Tool Outputs / Logs / JSON / RAG -> [Headroom] -> LLM"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那 Claude Code 原生在做什麼",
+        "從 Anthropic 官方成本管理文件可以看出",
+        "它主打的是對話層級的上下文管理",
+        "包含自動摘要、Prompt 快取",
+        "模型切換、延伸思考開關跟前置 Hook 控管"
+      ],
+      "spoken_clauses": [
+        "那Claude Code原生在做什麼",
+        "從Anthropic官方成本管理文件可以看出",
+        "它主打的是對話層級的上下文管理",
+        "包含自動摘要、Prompt快取",
+        "模型切換、延伸思考開關跟前置Hook控管"
+      ],
+      "spoken_paragraph": "那Claude Code原生在做什麼？從Anthropic官方成本管理文件可以看出，它主打的是對話層級的上下文管理，包含自動摘要、Prompt快取、模型切換、延伸思考開關跟前置Hook控管。",
+      "visual_title": "Claude Code 原生上下文管理",
+      "visual_subtitle": "主打對話層級控管：摘要、快取、切模型與延伸思考",
+      "badge_text": "Anthropic 官方文件",
+      "nodes": [
+        {
+          "label": "自動摘要快取",
+          "sub": "管理對話上下文與 Prompt 快取",
+          "tag": "對話層",
+          "metric": "81,466 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "彈性模型切換",
+          "sub": "依任務難度挑選合適模型省費",
+          "tag": "成本控管",
+          "metric": "6,426 Forks",
+          "icon": "anthropic",
+          "trend": "down"
+        },
+        {
+          "label": "延伸思考開關",
+          "sub": "視問題複雜度控制推理算力消耗",
+          "tag": "算力調節",
+          "metric": "90%",
+          "icon": "sparkles",
+          "trend": "neutral"
+        },
+        {
+          "label": "前置Hook控管",
+          "sub": "透過預處理掛鉤自訂上下文規則",
+          "tag": "擴充點",
+          "metric": "-90%",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專攻對話層級調度",
+      "callout_body": "原生機制管的是對話生命週期、快取與模型資源調配",
+      "code_lines": [
+        "# Claude Code 原生省額工具箱",
+        "# 自動摘要 / Prompt 快取 / 模型切換 / 延伸思考 / 前置 Hook"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "再看 Anthropic 提倡的",
+        "Context Engineering",
+        "以及用 MCP 跑程式來精簡上下文的思路",
+        "原生機制管的是整個對話節奏",
+        "跟 Headroom 專門壓縮龐大工具回傳",
+        "兩者其實是各司其職"
+      ],
+      "spoken_clauses": [
+        "再看Anthropic提倡的",
+        "Context Engineering",
+        "以及用MCP跑程式來精簡上下文的思路",
+        "原生機制管的是整個對話節奏",
+        "跟Headroom專門壓縮龐大工具回傳",
+        "兩者其實是各司其職"
+      ],
+      "spoken_paragraph": "再看Anthropic提倡的Context Engineering，以及用MCP跑程式來精簡上下文的思路。原生機制管的是整個對話節奏，跟Headroom專門壓縮龐大工具回傳，兩者其實是各司其職！",
+      "visual_title": "原生機制與壓縮分工",
+      "visual_subtitle": "對話節奏管理與工具輸出瘦身各司其職",
+      "badge_text": "Context 治理互補",
+      "nodes": [
+        {
+          "label": "上下文工程",
+          "sub": "Anthropic 原生提倡的對話精簡策略",
+          "tag": "原生思路",
+          "metric": "6,426 Forks",
+          "icon": "anthropic",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 腳本執行",
+          "sub": "透過工具呼叫跑程式來減少來回問答",
+          "tag": "官方實踐",
+          "metric": "90%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Headroom 壓縮",
+          "sub": "專職在請求前過濾肥大工具回傳資料",
+          "tag": "前置過濾",
+          "metric": "省 20-95%",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩者並不衝突",
+      "callout_body": "原生機制控管對話節奏，Headroom 專砍龐大回傳",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那 Codex 又站在哪個位置",
+        "Codex 更偏向雲端沙盒式的非同步開發環境",
+        "適合把明確的需求單丟出去",
+        "讓它在背景獨立開分支、寫程式跟跑測試",
+        "它省的是你的等待時間",
+        "而不是專門在本地攔截雜訊"
+      ],
+      "spoken_clauses": [
+        "那Codex又站在哪個位置",
+        "Codex更偏向雲端沙盒式的非同步開發環境",
+        "適合把明確的需求單丟出去",
+        "讓它在背景獨立開分支、寫程式跟跑測試",
+        "它省的是你的等待時間",
+        "而不是專門在本地攔截雜訊"
+      ],
+      "spoken_paragraph": "那Codex又站在哪個位置？Codex更偏向雲端沙盒式的非同步開發環境，適合把明確的需求單丟出去，讓它在背景獨立開分支、寫程式跟跑測試。它省的是你的等待時間，而不是專門在本地攔截雜訊。",
+      "visual_title": "Codex 雲端沙盒定位",
+      "visual_subtitle": "背景非同步開發省時間，與本地降噪不同軌",
+      "badge_text": "非同步開發環境",
+      "nodes": [
+        {
+          "label": "雲端沙盒環境",
+          "sub": "Codex 獨立在雲端執行完整開發任務",
+          "tag": "非同步",
+          "metric": "90%",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "自動分支測試",
+          "sub": "接收明確需求單後自行開分支寫碼驗證",
+          "tag": "獨立交付",
+          "metric": "-90%",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "本地雜訊攔截",
+          "sub": "Headroom 專注在本地攔截冗長輸出",
+          "tag": "定位差異",
+          "metric": "100%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省的是等待時間",
+      "callout_body": "Codex 適合派發明確需求單在雲端背景獨立執行",
+      "code_lines": [
+        "pip install headroom-ai",
+        "from headroom import compress",
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "談到費用就更現實了",
+        "Claude Code 跟 Codex",
+        "你本來就要付訂閱費或按 API 用量計價",
+        "每多讀一次肥大的 Log 都在燒錢",
+        "Headroom 本身是開源免費的",
+        "你幾乎是零授權成本",
+        "就能把多數重複輸入砍掉"
+      ],
+      "spoken_clauses": [
+        "談到費用就更現實了",
+        "Claude Code跟Codex",
+        "你本來就要付訂閱費或按API用量計價",
+        "每多讀一次肥大的Log都在燒錢",
+        "Headroom本身是開源免費的",
+        "你幾乎是零授權成本",
+        "就能把多數重複輸入砍掉"
+      ],
+      "spoken_paragraph": "談到費用就更現實了。Claude Code跟Codex你本來就要付訂閱費或按API用量計價，每多讀一次肥大的Log都在燒錢。Headroom本身是開源免費的，你幾乎是零授權成本，就能把多數重複輸入砍掉。",
+      "visual_title": "授權費用與用量帳單",
+      "visual_subtitle": "開源免費底座幫你砍掉多數重複輸入開銷",
+      "badge_text": "零授權成本",
+      "nodes": [
+        {
+          "label": "訂閱與 API",
+          "sub": "Claude Code 與 Codex 讀越多燒越多",
+          "tag": "持續成本",
+          "metric": "-90%",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "開源免費授權",
+          "sub": "Headroom 開源免授權費即可本地部署",
+          "tag": "零門檻",
+          "metric": "0 授權費",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "重複輸入削減",
+          "sub": "送給模型前直接過濾重複日誌與欄位",
+          "tag": "帳單瘦身",
+          "metric": "省 21-57%",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "少讀肥 Log 省錢",
+      "callout_body": "訂閱與 API 按量計費，用開源壓縮直接幫帳單止血",
+      "code_lines": [
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "社群甚至已經出現像",
+        "token-saver-wrappers 這類封裝工具",
+        "把 Headroom 接進 Claude 或 Codex 工作流裡",
+        "這也說明大家早就把它當成跨代理共用的",
+        "省錢底座，而不是互斥選項"
+      ],
+      "spoken_clauses": [
+        "社群甚至已經出現像",
+        "token saver wrappers這類封裝工具",
+        "把Headroom接進Claude或Codex工作流裡",
+        "這也說明大家早就把它當成跨代理共用的",
+        "省錢底座，而不是互斥選項"
+      ],
+      "spoken_paragraph": "社群甚至已經出現像token saver wrappers這類封裝工具，把Headroom接進Claude或Codex工作流裡。這也說明大家早就把它當成跨代理共用的省錢底座，而不是互斥選項。",
+      "visual_title": "跨代理共用省錢底座",
+      "visual_subtitle": "社群封裝工具已將壓縮層接入主流工作流",
+      "badge_text": "非互斥生態",
+      "nodes": [
+        {
+          "label": "社群封裝工具",
+          "sub": "token-saver-wrappers 串起多代理壓",
+          "tag": "開源生態",
+          "metric": "100%",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 工作流",
+          "sub": "本地終端機互動除錯直接掛載省額度",
+          "tag": "本地開發",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 工作流",
+          "sub": "搭配封裝層統一管理各代理輸入量",
+          "tag": "跨工具",
+          "metric": "1 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "共用省費底座",
+          "sub": "與既有代理互補而非互相取代的架構",
+          "tag": "底層架構",
+          "metric": "81,466 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各家代理都能搭",
+      "callout_body": "token-saver-wrappers 證明它是跨工具共用底座",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟原生工具對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己現在的日常搭配很明確",
+        "本地重度除錯、狂翻 Log 跟 JSON 時",
+        "用 Claude Code 掛上 Headroom 把關額度",
+        "如果是規格清楚的背景重構或補測試",
+        "就直接交給 Codex 在雲端跑",
+        "三者互補最順手"
+      ],
+      "spoken_clauses": [
+        "所以我自己現在的日常搭配很明確",
+        "本地重度除錯、狂翻Log跟JSON時",
+        "用Claude Code掛上Headroom把關額度",
+        "如果是規格清楚的背景重構或補測試",
+        "就直接交給Codex在雲端跑",
+        "三者互補最順手"
+      ],
+      "spoken_paragraph": "所以我自己現在的日常搭配很明確：本地重度除錯、狂翻Log跟JSON時，用Claude Code掛上Headroom把關額度。如果是規格清楚的背景重構或補測試，就直接交給Codex在雲端跑，三者互補最順手！",
+      "visual_title": "三工具日常實戰分工",
+      "visual_subtitle": "本地重度除錯配壓縮，雲端背景交給 Codex",
+      "badge_text": "黃金互補組合",
+      "nodes": [
+        {
+          "label": "本地重度除錯",
+          "sub": "狂翻系統 Log 與肥大 JSON 的高頻情境",
+          "tag": "即時互動",
+          "metric": "5 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 配壓縮",
+          "sub": "掛上 Headroom 把關額度避免上下文爆",
+          "tag": "主力組合",
+          "metric": "省 20%+",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 雲端跑",
+          "sub": "規格清楚的重構與補測試直接丟背景",
+          "tag": "非同步",
+          "metric": "81,466 ★",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最順手",
+      "callout_body": "本地翻 Log 用 Claude 加 Headroom，背景重構交 Codex",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [
+        "壓縮底層邏輯",
+        "除錯案例拆解",
+        "安裝與實戰接法",
+        "驗收與成效復盤",
+        "跟原生工具對比"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Headroom, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具本身確實好用",
+        "但我在這段時間高頻實測下來",
+        "也發現不少人一上手就用錯場景",
+        "跑完反而覺得沒省到錢",
+        "接下來我幫你整理新手最常踩的三個誤區",
+        "並補上幾個關鍵的安全設定",
+        "省得你白走冤枉路"
+      ],
+      "spoken_clauses": [
+        "工具本身確實好用",
+        "但我在這段時間高頻實測下來",
+        "也發現不少人一上手就用錯場景",
+        "跑完反而覺得沒省到錢",
+        "接下來我幫你整理新手最常踩的三個誤區",
+        "並補上幾個關鍵的安全設定",
+        "省得你白走冤枉路"
+      ],
+      "spoken_paragraph": "工具本身確實好用，但我在這段時間高頻實測下來，也發現不少人一上手就用錯場景，跑完反而覺得沒省到錢。接下來我幫你整理新手最常踩的三個誤區，並補上幾個關鍵的安全設定，省得你白走冤枉路！",
+      "visual_title": "新手必避三大誤區",
+      "visual_subtitle": "用錯場景反而無感，補上安全設定不走冤枉路",
+      "badge_text": "實測避坑指南",
+      "nodes": [
+        {
+          "label": "用錯場景盲點",
+          "sub": "高頻實測常見一上手就套錯任務類型",
+          "tag": "常見問題",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "三大新手誤區",
+          "sub": "迷信高壓縮、缺測試驗證與過度疊代理",
+          "tag": "避坑清單",
+          "metric": "3 大地雷",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "關鍵安全設定",
+          "sub": "搭配測試兜底與敏感憑證脫敏防護",
+          "tag": "安全紀律",
+          "metric": "6,426 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先避坑再上線",
+      "callout_body": "釐清適用場景與安全底線，才能真正省到錢不翻車",
+      "code_lines": [
+        "pip install headroom-ai",
+        "from headroom import compress",
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個誤區，就是看到網路上寫最高省 95%",
+        "就以為拿去聊純文字企劃",
+        "或短對話也能直接打一折",
+        "先講結論：不可能",
+        "官方文件寫得很白",
+        "壓縮率高度取決於內容的重複程度",
+        "不是所有文字都擠得出水分"
+      ],
+      "spoken_clauses": [
+        "第一個誤區，就是看到網路上寫最高省百分之九十五",
+        "就以為拿去聊純文字企劃",
+        "或短對話也能直接打一折",
+        "先講結論：不可能",
+        "官方文件寫得很白",
+        "壓縮率高度取決於內容的重複程度",
+        "不是所有文字都擠得出水分"
+      ],
+      "spoken_paragraph": "第一個誤區，就是看到網路上寫最高省百分之九十五，就以為拿去聊純文字企劃或短對話也能直接打一折。先講結論：不可能！官方文件寫得很白，壓縮率高度取決於內容的重複程度，不是所有文字都擠得出水分。",
+      "visual_title": "誤區一：迷信省 95%",
+      "visual_subtitle": "純文字企劃與短對話不可能直接打一折",
+      "badge_text": "誤區 1 / 3",
+      "nodes": [
+        {
+          "label": "省 95% 迷思",
+          "sub": "誤以為所有對話都能套用極限壓縮率",
+          "tag": "錯誤期待",
+          "metric": "最高 -95%",
+          "icon": "sparkles",
+          "trend": "down"
+        },
+        {
+          "label": "純文字短對話",
+          "sub": "日常企劃討論本身結構精簡難再壓縮",
+          "tag": "低效場景",
+          "metric": "6,426 Forks",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "內容重複程度",
+          "sub": "官方強調重複欄位越多壓縮成效才高",
+          "tag": "核心原理",
+          "metric": "90%",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "重複度決定效果",
+      "callout_body": "官方文件直言壓縮率看重複程度，精簡文字擠不出水",
+      "code_lines": [
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)",
+        "uv tool install --python 3.13 \"headroom-ai[all]\"",
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "實測下來非常誠實：像 JSON 陣列",
+        "重複的 API 回傳或長篇系統 Log",
+        "確實能壓掉 60% 到 95%",
+        "但一般寫程式的綜合情境大概省 20% 上下",
+        "你如果拿精簡的散文去壓",
+        "效果本來就很有限"
+      ],
+      "spoken_clauses": [
+        "實測下來非常誠實：像JSON陣列",
+        "重複的API回傳或長篇系統Log",
+        "確實能壓掉百分之六十到百分之九十五",
+        "但一般寫程式的綜合情境大概省百分之二十上下",
+        "你如果拿精簡的散文去壓",
+        "效果本來就很有限"
+      ],
+      "spoken_paragraph": "實測下來非常誠實：像JSON陣列、重複的API回傳或長篇系統Log，確實能壓掉百分之六十到百分之九十五。但一般寫程式的綜合情境大概省百分之二十上下，你如果拿精簡的散文去壓，效果本來就很有限。",
+      "visual_title": "真實情境壓縮率對照",
+      "visual_subtitle": "高重複結構省最多，寫程式約省兩成上下",
+      "badge_text": "實測誠實數據",
+      "nodes": [
+        {
+          "label": "JSON 與長 Log",
+          "sub": "重複 API 回傳與系統日誌壓縮率最高",
+          "tag": "黃金場景",
+          "metric": "省 60-95%",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "綜合寫碼情境",
+          "sub": "日常程式開發任務穩定節省約兩成額度",
+          "tag": "標準場景",
+          "metric": "省約 20%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精簡純文字",
+          "sub": "無重複結構的散文與企劃幾乎無水分",
+          "tag": "不建議用",
+          "metric": "-90%",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "對症下藥最準",
+      "callout_body": "JSON 與 Log 能砍 60 到 95%，一般寫碼約省 20%",
+      "code_lines": [
+        "headroom wrap claude",
+        "Your agent / app",
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep05_headroom_tokens/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "第二個誤區更致命",
+        "就是完全沒寫測試驗證",
+        "就對核心商業邏輯硬開高壓縮",
+        "你想想看",
+        "結帳金額、權限判斷或資料庫遷移這種敏感任務",
+        "萬一代理層把某個看似重複的邊界條件折疊掉了",
+        "上線後誰來買單"
+      ],
+      "spoken_clauses": [
+        "第二個誤區更致命",
+        "就是完全沒寫測試驗證",
+        "就對核心商業邏輯硬開高壓縮",
+        "你想想看",
+        "結帳金額、權限判斷或資料庫遷移這種敏感任務",
+        "萬一代理層把某個看似重複的邊界條件折疊掉了",
+        "上線後誰來買單"
+      ],
+      "spoken_paragraph": "第二個誤區更致命，就是完全沒寫測試驗證，就對核心商業邏輯硬開高壓縮。你想想看，結帳金額、權限判斷或資料庫遷移這種敏感任務，萬一代理層把某個看似重複的邊界條件折疊掉了，上線後誰來買單？",
+      "visual_title": "誤區二：無測試硬壓縮",
+      "visual_subtitle": "核心商業邏輯折疊掉邊界條件恐釀上線災難",
+      "badge_text": "誤區 2 / 3",
+      "nodes": [
+        {
+          "label": "結帳金額邏輯",
+          "sub": "金流計算最怕漏掉關鍵邊界條件判斷",
+          "tag": "高風險區",
+          "metric": "90%",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "權限規則判斷",
+          "sub": "看似重複的授權條件被折疊恐生漏洞",
+          "tag": "資安風險",
+          "metric": "-90%",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫遷移",
+          "sub": "結構異動腳本細節不容代理層誤刪",
+          "tag": "核心任務",
+          "metric": "100%",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "缺少測試兜底",
+          "sub": "無自動化驗證會把隱藏錯誤直接送上線",
+          "tag": "致命疏失",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "敏感邏輯別硬開",
+      "callout_body": "沒有測試保護就對核心帳務與權限開高壓縮風險極高",
+      "code_lines": [
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)",
+        "│   prompts · tool outputs · logs · RAG results · files",
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "安全做法其實很單純",
+        "高風險修改一律先靠自動化測試兜底",
+        "或者只在讀取階段壓縮大量 Log 與文件",
+        "真正要送出程式碼變更前",
+        "自己再掃一眼 Git Diff",
+        "確認沒有任何非預期的欄位改動再合併"
+      ],
+      "spoken_clauses": [
+        "安全做法其實很單純",
+        "高風險修改一律先靠自動化測試兜底",
+        "或者只在讀取階段壓縮大量Log與文件",
+        "真正要送出程式碼變更前",
+        "自己再掃一眼Git Diff",
+        "確認沒有任何非預期的欄位改動再合併"
+      ],
+      "spoken_paragraph": "安全做法其實很單純：高風險修改一律先靠自動化測試兜底，或者只在讀取階段壓縮大量Log與文件。真正要送出程式碼變更前，自己再掃一眼Git Diff，確認沒有任何非預期的欄位改動再合併。",
+      "visual_title": "高風險修改安全做法",
+      "visual_subtitle": "自動化測試兜底，送出前必掃 Git Diff",
+      "badge_text": "安全開發守則",
+      "nodes": [
+        {
+          "label": "自動化測試",
+          "sub": "高風險改動一律先靠測試綠燈做最後防",
+          "tag": "第一步",
+          "metric": "-90%",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "讀取階段壓縮",
+          "sub": "將壓縮集中在翻找大量 Log 與技術文件",
+          "tag": "安全範圍",
+          "metric": "100%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "檢查 Git Diff",
+          "sub": "合併前親眼確認無非預期欄位被改動",
+          "tag": "最後確認",
+          "metric": "5 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "讀寫分離加檢查",
+      "callout_body": "讀取階段盡量壓，改碼交給測試與 Git Diff 雙重把關",
+      "code_lines": [
+        "git diff --stat"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個誤區",
+        "是我最常在私訊裡看到的：連自己的 CLAUDE.md",
+        "目錄規則跟基本提示詞都還沒整理乾淨",
+        "就急著疊加三四層代理工具",
+        "一下掛壓縮代理",
+        "一下又接側車轉發",
+        "最後連請求卡在哪一層都查不出來"
+      ],
+      "spoken_clauses": [
+        "第三個誤區",
+        "是我最常在私訊裡看到的：連自己的Claude點MD",
+        "目錄規則跟基本提示詞都還沒整理乾淨",
+        "就急著疊加三四層代理工具",
+        "一下掛壓縮代理",
+        "一下又接側車轉發",
+        "最後連請求卡在哪一層都查不出來"
+      ],
+      "spoken_paragraph": "第三個誤區，是我最常在私訊裡看到的：連自己的Claude點MD、目錄規則跟基本提示詞都還沒整理乾淨，就急著疊加三四層代理工具。一下掛壓縮代理，一下又接側車轉發，最後連請求卡在哪一層都查不出來！",
+      "visual_title": "誤區三：過度疊代理層",
+      "visual_subtitle": "基本規範未整理就疊三四層代理，卡關無從查起",
+      "badge_text": "誤區 3 / 3",
+      "nodes": [
+        {
+          "label": "整理 CLAUDE.md",
+          "sub": "先把專案目錄規則與核心提示詞寫乾淨",
+          "tag": "基本功",
+          "metric": "100%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "過度疊加代理",
+          "sub": "同時串壓縮代理與側車轉發讓鏈路失控",
+          "tag": "常見地雷",
+          "metric": "3-4 層疊加",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "除錯鏈路黑盒",
+          "sub": "請求卡住或失敗時根本查不出哪層出錯",
+          "tag": "維護噩夢",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別把架構搞複雜",
+      "callout_body": "先整頓 CLAUDE.md 與提示詞，再考慮外掛代理工具",
+      "code_lines": [
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)",
+        "uv tool install --python 3.13 \"headroom-ai[all]\"",
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "就像廚房檯面已經堆滿髒碗盤",
+        "你不想辦法先收乾淨",
+        "卻急著買一臺高級自動洗菜機硬塞進去",
+        "結果動線整個卡死",
+        "先把每次丟進去的上下文控管好",
+        "不要動不動把整個資料夾全塞給模型",
+        "再來掛 Headroom 才會事半功倍"
+      ],
+      "spoken_clauses": [
+        "就像廚房檯面已經堆滿髒碗盤",
+        "你不想辦法先收乾淨",
+        "卻急著買一臺高級自動洗菜機硬塞進去",
+        "結果動線整個卡死",
+        "先把每次丟進去的上下文控管好",
+        "不要動不動把整個資料夾全塞給模型",
+        "再來掛Headroom才會事半功倍"
+      ],
+      "spoken_paragraph": "就像廚房檯面已經堆滿髒碗盤，你不想辦法先收乾淨，卻急著買一臺高級自動洗菜機硬塞進去。結果動線整個卡死！先把每次丟進去的上下文控管好，不要動不動把整個資料夾全塞給模型，再來掛Headroom才會事半功倍。",
+      "visual_title": "先清檯面再買洗菜機",
+      "visual_subtitle": "先控管輸入上下文，再掛壓縮才會事半功倍",
+      "badge_text": "動線最佳化原則",
+      "nodes": [
+        {
+          "label": "清理上下文",
+          "sub": "像先收乾淨廚房髒碗盤，打通開發動線",
+          "tag": "第一步",
+          "metric": "5 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "避免整夾硬塞",
+          "sub": "只挑選任務真正需要的檔案餵給模型",
+          "tag": "精準投餵",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "再掛 Headroom",
+          "sub": "基礎乾淨後再啟用壓縮效果直接翻倍",
+          "tag": "事半功倍",
+          "metric": "81,466 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "源頭控管最重要",
+      "callout_body": "別動不動整資料夾塞給模型，清乾淨再掛 Headroom",
+      "code_lines": [
+        "headroom wrap claude",
+        "Your agent / app",
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個誤區",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "還有一點安全細節別忽略",
+        "任何代理層都會經手你的原始請求",
+        "雖然 Headroom 是開源且跑在本地",
+        "但遇到含金鑰、客戶個資或正式環境憑證的資料",
+        "還是務必先做脫敏處理",
+        "這才是工程師該有的基本紀律"
+      ],
+      "spoken_clauses": [
+        "還有一點安全細節別忽略",
+        "任何代理層都會經手你的原始請求",
+        "雖然Headroom是開源且跑在本地",
+        "但遇到含金鑰、客戶個資或正式環境憑證的資料",
+        "還是務必先做脫敏處理",
+        "這才是工程師該有的基本紀律"
+      ],
+      "spoken_paragraph": "還有一點安全細節別忽略：任何代理層都會經手你的原始請求，雖然Headroom是開源且跑在本地，但遇到含金鑰、客戶個資或正式環境憑證的資料，還是務必先做脫敏處理，這才是工程師該有的基本紀律。",
+      "visual_title": "本地代理的脫敏紀律",
+      "visual_subtitle": "金鑰、個資與正式憑證送出前務必先遮蔽",
+      "badge_text": "工程資安底線",
+      "nodes": [
+        {
+          "label": "API 金鑰脫敏",
+          "sub": "避免私密金鑰與 Token 混進除錯日誌中",
+          "tag": "憑證保護",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "客戶個資遮蔽",
+          "sub": "過濾姓名、信箱與真實訂單等隱私欄位",
+          "tag": "隱私合規",
+          "metric": "81,466 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "正式憑證隔離",
+          "sub": "嚴格區分測試資料與正式環境存取憑證",
+          "tag": "環境隔離",
+          "metric": "6,426 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開源本地仍要脫敏",
+      "callout_body": "代理層會經手原始請求，敏感資料先脫敏才是好習慣",
+      "code_lines": [
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)",
+        "│   prompts · tool outputs · logs · RAG results · files",
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "講了這麼多原理跟避坑重點",
+        "如果你明天上班就想把",
+        "Headroom 導入自己的日常工作流",
+        "千萬別一口氣全專案硬切",
+        "我幫你整理了一份四階段的漸進上線清單",
+        "照著走幾乎零陣痛就能看到帳單變化"
+      ],
+      "spoken_clauses": [
+        "講了這麼多原理跟避坑重點",
+        "如果你明天上班就想把",
+        "Headroom導入自己的日常工作流",
+        "千萬別一口氣全專案硬切",
+        "我幫你整理了一份四階段的漸進上線清單",
+        "照著走幾乎零陣痛就能看到帳單變化"
+      ],
+      "spoken_paragraph": "講了這麼多原理跟避坑重點，如果你明天上班就想把Headroom導入自己的日常工作流，千萬別一口氣全專案硬切！我幫你整理了一份四階段的漸進上線清單，照著走幾乎零陣痛就能看到帳單變化。",
+      "visual_title": "四階段漸進上線清單",
+      "visual_subtitle": "別一口氣全專案硬切，照表走零陣痛降帳單",
+      "badge_text": "4 步無痛導入",
+      "nodes": [
+        {
+          "label": "唯讀除錯試水",
+          "sub": "先從安全無害的長 Log 與 JSON 排查開",
+          "tag": "階段 1",
+          "metric": "81,466 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "建立測試防線",
+          "sub": "備好單元與整合測試再讓代理改動程式",
+          "tag": "階段 2",
+          "metric": "6,426 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "一週數據追蹤",
+          "sub": "實測一週用量與準確率並排除不適用區",
+          "tag": "階段 3",
+          "metric": "7 天驗證",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "常駐腳本整合",
+          "sub": "手感穩定後常駐終端機或接 Python",
+          "tag": "階段 4",
+          "metric": "-90%",
+          "icon": "python",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "循序漸進最穩妥",
+      "callout_body": "從唯讀試水溫到常駐掛載，四階段輕鬆看到帳單下降",
+      "code_lines": [
+        "pip install headroom-ai",
+        "from headroom import compress",
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先從最安全的唯讀除錯開始",
+        "挑一個你平常最討厭翻的長篇服務 Log",
+        "或者塞滿重複欄位的 API JSON 回傳",
+        "先用 uv 或 pip 裝好 headroom-ai",
+        "單純拿來做問題排查試水溫"
+      ],
+      "spoken_clauses": [
+        "第一步，先從最安全的唯讀除錯開始",
+        "挑一個你平常最討厭翻的長篇服務Log",
+        "或者塞滿重複欄位的API JSON回傳",
+        "先用uv或pip裝好headroom ai",
+        "單純拿來做問題排查試水溫"
+      ],
+      "spoken_paragraph": "第一步，先從最安全的唯讀除錯開始。挑一個你平常最討厭翻的長篇服務Log，或者塞滿重複欄位的API JSON回傳，先用uv或pip裝好headroom ai，單純拿來做問題排查試水溫。",
+      "visual_title": "第一步：唯讀除錯試水溫",
+      "visual_subtitle": "裝好套件專攻長篇服務 Log 與肥大 JSON",
+      "badge_text": "上線步驟 1 / 4",
+      "nodes": [
+        {
+          "label": "快速安裝套件",
+          "sub": "透過 uv 或 pip 一行指令裝好",
+          "tag": "環境準備",
+          "metric": "1 行安裝",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "長篇服務 Log",
+          "sub": "鎖定平常最討厭翻找的冗長系統日誌",
+          "tag": "首選標的",
+          "metric": "90%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀問題排查",
+          "sub": "先不改寫程式碼，單純驗證查錯省額度",
+          "tag": "安全試水",
+          "metric": "-90%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從最痛的 Log 開始",
+      "callout_body": "用 uv 或 pip 安裝 headroom-ai，單純做問題排查最安全",
+      "code_lines": [
+        "uv tool install --python 3.13 \"headroom-ai[all]\"",
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，把測試防線立起來",
+        "在你準備用 headroom wrap claude",
+        "實際改動程式碼之前",
+        "先確保專案有最基本的單元測試或整合測試",
+        "讓每次壓縮後的修改都有客觀綠燈可以驗證",
+        "不用靠感覺猜"
+      ],
+      "spoken_clauses": [
+        "第二步，把測試防線立起來",
+        "在你準備用headroom wrap claude",
+        "實際改動程式碼之前",
+        "先確保專案有最基本的單元測試或整合測試",
+        "讓每次壓縮後的修改都有客觀綠燈可以驗證",
+        "不用靠感覺猜"
+      ],
+      "spoken_paragraph": "第二步，把測試防線立起來。在你準備用headroom wrap claude實際改動程式碼之前，先確保專案有最基本的單元測試或整合測試，讓每次壓縮後的修改都有客觀綠燈可以驗證。不用靠感覺猜。",
+      "visual_title": "第二步：立起測試防線",
+      "visual_subtitle": "掛載代理改碼前，先用自動化測試當綠燈",
+      "badge_text": "上線步驟 2 / 4",
+      "nodes": [
+        {
+          "label": "單元測試防護",
+          "sub": "確認核心函式與商業邏輯都有基本測試",
+          "tag": "基礎防線",
+          "metric": "90%",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "整合測試驗證",
+          "sub": "確保跨模組串接在壓縮改碼後依然正常",
+          "tag": "進階把關",
+          "metric": "-90%",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "啟動代理寫碼",
+          "sub": "有了測試兜底再放心跑 headroom wrap",
+          "tag": "實戰寫碼",
+          "metric": "100%",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "靠綠燈不靠感覺",
+      "callout_body": "跑 headroom wrap claude 改碼前，先補齊基本測試防線",
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，連續跑滿一週並記錄數據",
+        "不要只看單次對話的感覺",
+        "直接對照你這一週的輸入 Token 用量",
+        "重跑次數跟除錯時間",
+        "只要發現某個任務壓縮後準確率下降",
+        "就立刻把該場景排除",
+        "留給高重複雜訊的任務用"
+      ],
+      "spoken_clauses": [
+        "第三步，連續跑滿一週並記錄數據",
+        "不要只看單次對話的感覺",
+        "直接對照你這一週的輸入Token用量",
+        "重跑次數跟除錯時間",
+        "只要發現某個任務壓縮後準確率下降",
+        "就立刻把該場景排除",
+        "留給高重複雜訊的任務用"
+      ],
+      "spoken_paragraph": "第三步，連續跑滿一週並記錄數據。不要只看單次對話的感覺，直接對照你這一週的輸入Token用量、重跑次數跟除錯時間。只要發現某個任務壓縮後準確率下降，就立刻把該場景排除，留給高重複雜訊的任務用。",
+      "visual_title": "第三步：連跑一週看數據",
+      "visual_subtitle": "追蹤 Token、重跑次數與除錯時間做取捨",
+      "badge_text": "上線步驟 3 / 4",
+      "nodes": [
+        {
+          "label": "追蹤 Token",
+          "sub": "連續記錄七天輸入用量而非只看單次體",
+          "tag": "成本指標",
+          "metric": "-90%",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "統計重跑次數",
+          "sub": "觀察壓縮後是否增加反覆提示與除錯時",
+          "tag": "品質指標",
+          "metric": "100%",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "排除不適場景",
+          "sub": "準確率掉點就果斷移出，保留高重複任",
+          "tag": "精準收斂",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "用數據決定去留",
+      "callout_body": "準確率下降就立刻排除該任務，專留給高雜訊場景",
+      "code_lines": [
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)",
+        "│   prompts · tool outputs · logs · RAG results · files",
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，等手感真的穩了",
+        "再決定要不要常駐掛載進日常終端機設定",
+        "或是針對 RAG 檢索與自動化腳本直接串接",
+        "Python 壓縮介面",
+        "這套由淺入深的節奏",
+        "是我自己實測過最不容易翻車的導入路徑"
+      ],
+      "spoken_clauses": [
+        "第四步，等手感真的穩了",
+        "再決定要不要常駐掛載進日常終端機設定",
+        "或是針對RAG檢索與自動化腳本直接串接",
+        "Python壓縮介面",
+        "這套由淺入深的節奏",
+        "是我自己實測過最不容易翻車的導入路徑"
+      ],
+      "spoken_paragraph": "第四步，等手感真的穩了，再決定要不要常駐掛載進日常終端機設定，或是針對RAG檢索與自動化腳本直接串接Python壓縮介面。這套由淺入深的節奏，是我自己實測過最不容易翻車的導入路徑。",
+      "visual_title": "第四步：常駐與介面串接",
+      "visual_subtitle": "手感穩定後寫進終端機或接入 Python 腳本",
+      "badge_text": "上線步驟 4 / 4",
+      "nodes": [
+        {
+          "label": "終端機常駐",
+          "sub": "寫進日常 Shell 設定成為預設省額度入",
+          "tag": "日常整合",
+          "metric": "100%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "RAG 檢索壓縮",
+          "sub": "針對知識庫檢索回傳片段做高密度瘦身",
+          "tag": "進階應用",
+          "metric": "5 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Python 介面",
+          "sub": "在自動化腳本內直接呼叫 compress",
+          "tag": "程式串接",
+          "metric": "1 Forks",
+          "icon": "python",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "由淺入深不翻車",
+      "callout_body": "常駐日常終端機並擴展到 RAG 與自動化腳本壓縮",
+      "code_lines": [
+        "from headroom import compress"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "老實說，測完 Headroom 這套 8.1 萬星的工具",
+        "我最大的感觸不是它有多神奇",
+        "而是現在用 AI 寫程式早就進入精耕細作的階段",
+        "誰能先把餵給模型的垃圾雜訊清乾淨",
+        "誰就能用同樣預算跑出雙倍產出"
+      ],
+      "spoken_clauses": [
+        "老實說，測完Headroom這套八點一萬星的工具",
+        "我最大的感觸不是它有多神奇",
+        "而是現在用AI寫程式早就進入精耕細作的階段",
+        "誰能先把餵給模型的垃圾雜訊清乾淨",
+        "誰就能用同樣預算跑出雙倍產出"
+      ],
+      "spoken_paragraph": "老實說，測完Headroom這套八點一萬星的工具，我最大的感觸不是它有多神奇，而是現在用AI寫程式早就進入精耕細作的階段。誰能先把餵給模型的垃圾雜訊清乾淨，誰就能用同樣預算跑出雙倍產出！",
+      "visual_title": "AI 寫碼進入精耕時代",
+      "visual_subtitle": "8.1 萬星工具背後的真相：清雜訊換雙倍產出",
+      "badge_text": "81,466 ★ 實測洞察",
+      "nodes": [
+        {
+          "label": "8.1 萬星實測",
+          "sub": "從真實開發流程驗證開源壓縮工具的價",
+          "tag": "第一手評測",
+          "metric": "81,466 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "清除輸入雜訊",
+          "sub": "不再粗放狂餵檔案，精準過濾冗餘資訊",
+          "tag": "精耕細作",
+          "metric": "省 20-95%",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "同預算雙倍產",
+          "sub": "把省下的 Token 額度投入更多關鍵開發",
+          "tag": "長期紅利",
+          "metric": "2x 產出",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "同預算雙倍產出",
+      "callout_body": "誰先幫模型清掉垃圾雜訊，誰就能用同預算跑出翻倍效率",
+      "code_lines": [
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)",
+        "uv tool install --python 3.13 \"headroom-ai[all]\"",
+        "headroom wrap claude"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後我也很好奇你的真實經驗",
+        "平常在用 Claude Code 或其他 Agent 開發時",
+        "你最常被哪一種工具輸出吃光額度",
+        "是動輒幾千行的系統 Log",
+        "肥到不行的 JSON 回傳",
+        "還是 RAG 檢索結果",
+        "歡迎在下面留言跟我分享"
+      ],
+      "spoken_clauses": [
+        "最後我也很好奇你的真實經驗",
+        "平常在用Claude Code或其他Agent開發時",
+        "你最常被哪一種工具輸出吃光額度",
+        "是動輒幾千行的系統Log",
+        "肥到不行的JSON回傳",
+        "還是RAG檢索結果",
+        "歡迎在下面留言跟我分享"
+      ],
+      "spoken_paragraph": "最後我也很好奇你的真實經驗：平常在用Claude Code或其他Agent開發時，你最常被哪一種工具輸出吃光額度？是動輒幾千行的系統Log、肥到不行的JSON回傳，還是RAG檢索結果？歡迎在下面留言跟我分享！",
+      "visual_title": "哪種輸出最吃你額度？",
+      "visual_subtitle": "千行系統 Log、肥大 JSON 還是 RAG 檢索結果",
+      "badge_text": "留言區交流",
+      "nodes": [
+        {
+          "label": "千行系統 Log",
+          "sub": "服務報錯時動輒數千行的堆疊追蹤紀錄",
+          "tag": "選項 A",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "肥大 JSON",
+          "sub": "API 回傳一整包重複鍵值的龐大陣列資",
+          "tag": "選項 B",
+          "metric": "省 60-95%",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "RAG 檢索片段",
+          "sub": "文件檢索拉回大量重疊或無關的段落內",
+          "tag": "選項 C",
+          "metric": "6,426 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "歡迎分享實戰經驗",
+      "callout_body": "在留言區告訴我平常哪種工具輸出最快吃光你的額度",
+      "code_lines": [
+        "headroom wrap claude",
+        "Your agent / app",
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Headroom, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "上線清單與總結",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你也想系統化練好 Claude Code",
+        "工作流自動化與各種省額度實戰技巧",
+        "歡迎加入我在 Skool 的 AI 實戰營社群",
+        "跟大家一起交流第一手解法",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你也想系統化練好Claude Code",
+        "工作流自動化與各種省額度實戰技巧",
+        "歡迎加入我在Skool的AI實戰營社群",
+        "跟大家一起交流第一手解法",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你也想系統化練好Claude Code、工作流自動化與各種省額度實戰技巧，歡迎加入我在Skool的AI實戰營社群，跟大家一起交流第一手解法。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營",
+      "visual_subtitle": "系統化練好 Claude Code、自動化與省額度技巧",
+      "badge_text": "持續實戰交流",
+      "nodes": [
+        {
+          "label": "Claude 實戰課",
+          "sub": "系統化掌握終端機 AI 開發與上下文管",
+          "tag": "核心技能",
+          "metric": "81,466 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "工作流自動化",
+          "sub": "串接工具鏈打造穩定高產出的個人系統",
+          "tag": "效率升級",
+          "metric": "6,426 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "跟同好交流第一手省額度與除錯實戰解",
+          "tag": "社群共學",
+          "metric": "90%",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "歡迎加入 Skool 社群一起交流第一手解法，我們下次見",
+      "code_lines": [
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)",
+        "│   prompts · tool outputs · logs · RAG results · files",
+        "pip install headroom-ai"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts",
+  "short_hook_banner": "壓縮省額度",
+  "short_cta_target_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_shock_metric_hero",
+      "voice_style": "hook",
+      "clauses": [
+        "81,466 顆星專案實測",
+        "JSON 最高省 95% Token"
+      ],
+      "spoken_clauses": [
+        "八萬一千四百六十六顆星專案實測",
+        "JSON最高省百分之九十五Token"
+      ],
+      "spoken_paragraph": "八萬一千四百六十六顆星專案實測，JSON最高省百分之九十五Token！",
+      "headline": "8.1萬星實測數據",
+      "sub_caption": "JSON 最高省下 95% 輸入 Token",
+      "highlight_badge": "81,466 ★",
+      "nodes": [
+        {
+          "label": "GitHub 星標",
+          "sub": "headroomlabs-ai 開源專案爆紅",
+          "tag": "熱度指標",
+          "metric": "81,466 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "社群 Fork",
+          "sub": "Python 為主體的高活躍開源生態",
+          "tag": "開發參與",
+          "metric": "6,426 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "Agent 省幅",
+          "sub": "不換模型直接降低輸入 Token 消耗",
+          "tag": "實測區間",
+          "metric": "-21% ~ 57%",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "pip install headroom-ai",
+        "headroom wrap claude"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "Claude Code 額度秒蒸發",
+        "元兇其實是工具回傳的重複雜訊"
+      ],
+      "spoken_clauses": [
+        "Claude Code額度秒蒸發",
+        "元兇其實是工具回傳的重複雜訊"
+      ],
+      "spoken_paragraph": "Claude Code額度秒蒸發，元兇其實是工具回傳的重複雜訊！",
+      "headline": "額度蒸發真相",
+      "sub_caption": "重複雜訊才是燒光 Token 的元兇",
+      "highlight_badge": "痛點直擊",
+      "nodes": [
+        {
+          "label": "壓縮底層邏輯",
+          "sub": "講到壓縮 Token，很多非技術背景",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "除錯案例拆解",
+          "sub": "光看官方基準數字不夠過癮，我自己",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "安裝與實戰接法",
+          "sub": "很多人聽到要在代理工具前面架一層",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "headroom wrap claude"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "Headroom 像開會前幕僚",
+        "把 200 頁報表濾成兩頁重點"
+      ],
+      "spoken_clauses": [
+        "Headroom像開會前幕僚",
+        "把兩百頁報表濾成兩頁重點"
+      ],
+      "spoken_paragraph": "Headroom像開會前幕僚，把兩百頁報表濾成兩頁重點！",
+      "headline": "幕僚濾報表比喻",
+      "sub_caption": "只留關鍵異常給模型做決策",
+      "highlight_badge": "白話拆解",
+      "nodes": [
+        {
+          "label": "內容重複程度",
+          "sub": "省多少完全取決於輸入資料結構",
+          "tag": "決定變數",
+          "metric": "81,466 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Coding 代理",
+          "sub": "寫程式場景官方基準平均約省兩成",
+          "tag": "開發基準",
+          "metric": "-20% 平均",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "整體實測區間",
+          "sub": "跨場景實測輸入 Token 減少幅度",
+          "tag": "實測範圍",
+          "metric": "-21% ~ 57%",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# Coding Agents: ~20% fewer tokens",
+        "# Measured overall: 21% - 57% fewer input tokens"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "在資料送進 LLM 之前",
+        "它會先攔截壓縮 Log 跟 RAG 片段"
+      ],
+      "spoken_clauses": [
+        "在資料送進LLM之前",
+        "它會先攔截壓縮Log跟RAG片段"
+      ],
+      "spoken_paragraph": "在資料送進LLM之前，它會先攔截壓縮Log跟RAG片段。",
+      "headline": "模型前攔截機制",
+      "sub_caption": "支援 Log、JSON、檔案與 RAG",
+      "highlight_badge": "底層邏輯",
+      "nodes": [
+        {
+          "label": "百筆商品明細",
+          "sub": "單筆電商訂單夾帶超過 100 項商品",
+          "tag": "肥大陣列",
+          "metric": "100+ 專案",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "歷史物流節點",
+          "sub": "層層嵌套的配送狀態與重複鍵值",
+          "tag": "重複鍵值",
+          "metric": "6,426 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "API 文件對照",
+          "sub": "同步核對金流規格鎖定異常欄位",
+          "tag": "除錯步驟",
+          "metric": "90%",
+          "icon": "code",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# orders.json: 100+ items & logistics nodes -> 體積瞬間大幅縮水"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "實測結帳 Webhook 除錯",
+        "直接丟進 3,000 行 Log"
+      ],
+      "spoken_clauses": [
+        "實測結帳Webhook除錯",
+        "直接丟進三千行Log"
+      ],
+      "spoken_paragraph": "實測結帳Webhook除錯，直接丟進三千行Log。",
+      "headline": "真實除錯實測",
+      "sub_caption": "3,000 行 Log 與冗長訂單 JSON",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "客製化代理",
+          "sub": "適用自建 Python AI Agent 系統",
+          "tag": "開發者",
+          "metric": "81,466 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "匯入壓縮函式",
+          "sub": "從 headroom 直接引入 compress",
+          "tag": "SDK",
+          "metric": "1 行匯入",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "原生程式呼叫",
+          "sub": "不依賴外部 CLI 也能享受壓縮",
+          "tag": "整合",
+          "metric": "90%",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "from headroom import compress"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "一行 headroom wrap claude，免改原本流程"
+      ],
+      "spoken_clauses": [
+        "一行headroom wrap claude，免改原本流程"
+      ],
+      "spoken_paragraph": "一行headroom wrap claude，免改原本流程！",
+      "headline": "一行指令直接掛",
+      "sub_caption": "用 uv 或 pip 裝好立刻接上",
+      "highlight_badge": "極速上手",
+      "nodes": [
+        {
+          "label": "主線壓縮排錯",
+          "sub": "透過 Headroom 快速鎖定異常根因",
+          "tag": "高效率",
+          "metric": "81,466 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "副線原始測試",
+          "sub": "保留未壓縮單元測試腳本把關",
+          "tag": "高可靠",
+          "metric": "6,426 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "盯緊邊界條件",
+          "sub": "嚴查欄位格式與極端狀況不跑偏",
+          "tag": "防漏網",
+          "metric": "90%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 主線: headroom wrap claude (快速定位根因)",
+        "# 副線: pytest tests/unit/ (原始腳本守邊界)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "實測輸入 Token 省下 21% 到 57%",
+        "一樣精準抓出欄位錯"
+      ],
+      "spoken_clauses": [
+        "實測輸入Token省下百分之二十一到百分之五十七",
+        "一樣精準抓出欄位錯"
+      ],
+      "spoken_paragraph": "實測輸入Token省下百分之二十一到百分之五十七，一樣精準抓出欄位錯！",
+      "headline": "省額度不掉準度",
+      "sub_caption": "輸入省 21%-57% 測試照樣全過",
+      "highlight_badge": "省 21-57%",
+      "nodes": [
+        {
+          "label": "自動摘要快取",
+          "sub": "管理對話上下文與 Prompt 快取",
+          "tag": "對話層",
+          "metric": "81,466 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "彈性模型切換",
+          "sub": "依任務難度挑選合適模型省費",
+          "tag": "成本控管",
+          "metric": "6,426 Forks",
+          "icon": "anthropic",
+          "trend": "down"
+        },
+        {
+          "label": "延伸思考開關",
+          "sub": "視問題複雜度控制推理算力消耗",
+          "tag": "算力調節",
+          "metric": "90%",
+          "icon": "sparkles",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Claude Code 原生省額工具箱",
+        "# 自動摘要 / Prompt 快取 / 模型切換 / 延伸思考 / 前置 Hook"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "跟 Claude Code 快取",
+        "Codex 互補不衝突"
+      ],
+      "spoken_clauses": [
+        "跟Claude Code快取",
+        "Codex互補不衝突"
+      ],
+      "spoken_paragraph": "跟Claude Code快取、Codex互補不衝突！",
+      "headline": "三工具黃金分工",
+      "sub_caption": "壓縮層、原生快取與雲端沙盒互補",
+      "highlight_badge": "生態定位",
+      "nodes": [
+        {
+          "label": "省 95% 迷思",
+          "sub": "誤以為所有對話都能套用極限壓縮率",
+          "tag": "錯誤期待",
+          "metric": "最高 -95%",
+          "icon": "sparkles",
+          "trend": "down"
+        },
+        {
+          "label": "純文字短對話",
+          "sub": "日常企劃討論本身結構精簡難再壓縮",
+          "tag": "低效場景",
+          "metric": "6,426 Forks",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "內容重複程度",
+          "sub": "官方強調重複欄位越多壓縮成效才高",
+          "tag": "核心原理",
+          "metric": "90%",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)",
+        "uv tool install --python 3.13 \"headroom-ai[all]\"",
+        "headroom wrap claude"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "記得別對純文字硬開壓縮",
+        "一定要搭配自動化測試驗收才安全"
+      ],
+      "spoken_clauses": [
+        "記得別對純文字硬開壓縮",
+        "一定要搭配自動化測試驗收才安全"
+      ],
+      "spoken_paragraph": "記得別對純文字硬開壓縮，一定要搭配自動化測試驗收才安全！",
+      "headline": "避開新手踩雷",
+      "sub_caption": "看重複度開壓縮並守住測試防線",
+      "highlight_badge": "安全守則",
+      "nodes": [
+        {
+          "label": "唯讀除錯試水",
+          "sub": "先從安全無害的長 Log 與 JSON 排查開",
+          "tag": "階段 1",
+          "metric": "81,466 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "建立測試防線",
+          "sub": "備好單元與整合測試再讓代理改動程式",
+          "tag": "階段 2",
+          "metric": "6,426 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "一週數據追蹤",
+          "sub": "實測一週用量與準確率並排除不適用區",
+          "tag": "階段 3",
+          "metric": "7 天驗證",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "pip install headroom-ai",
+        "from headroom import compress",
+        "client.chat.completions.create(model=\"gpt-4o\", messages=result.messages)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "點擊左下角關聯影片",
+        "看完整 15 分鐘安裝與避坑實測拆解"
+      ],
+      "spoken_clauses": [
+        "點擊左下角關聯影片",
+        "看完整十五分鐘安裝與避坑實測拆解"
+      ],
+      "spoken_paragraph": "點擊左下角關聯影片，看完整十五分鐘安裝與避坑實測拆解！",
+      "headline": "看完整15分鐘實測",
+      "sub_caption": "左下角直達全套上線清單與教學",
+      "highlight_badge": "完整拆解",
+      "nodes": [
+        {
+          "label": "Claude 實戰課",
+          "sub": "系統化掌握終端機 AI 開發與上下文管",
+          "tag": "核心技能",
+          "metric": "81,466 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "工作流自動化",
+          "sub": "串接工具鏈打造穩定高產出的個人系統",
+          "tag": "效率升級",
+          "metric": "6,426 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "跟同好交流第一手省額度與除錯實戰解",
+          "tag": "社群共學",
+          "metric": "90%",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "(Claude Code, Cursor, Codex, LangChain, Agno, Strands, your own code…)",
+        "│   prompts · tool outputs · logs · RAG results · files",
+        "pip install headroom-ai"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Headroom",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

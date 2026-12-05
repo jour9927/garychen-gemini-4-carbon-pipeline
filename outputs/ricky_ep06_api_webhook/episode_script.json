@@ -1,0 +1,6397 @@
+{
+  "episode_id": "ricky_ep06_api_webhook",
+  "title": "API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功",
+  "thumbnail_line1": "API 與 Webhook",
+  "thumbnail_line2": "一支影片看懂",
+  "category": "ai_fundamentals",
+  "avatar_mode": false,
+  "youtube_description_summary": "用 Claude Code 或 Codex 做工具時，只要碰到申請 API Key 或設定 Webhook 網址就卡住嗎？這支影片不用任何工程黑話，直接用餐廳點餐和外送簡訊的生活例子，帶你一次看懂 API 跟 Webhook 的差別，並用 Stripe 收款發貨案例示範怎麼讓 AI 幫你寫好串接、用 Bruno 做本地測試，最後比較 Postman、Bruno 與 MCP 的分工，補齊上線前必做的 3 個安全檢查。",
+  "hashtags": [
+    "#AIAgent",
+    "#ClaudeCode",
+    "#VibeCoding",
+    "#API教學",
+    "#Webhook",
+    "#AI教學"
+  ],
+  "chapters": [
+    "01 收了錢卻沒發貨",
+    "02 點餐與外送通知",
+    "03 自動收款發貨案例",
+    "04 指揮 AI 一次接好",
+    "05 疊加功能與本地測",
+    "06 工具比較與分工",
+    "07 上線前必查三件事",
+    "08 完整觀念與下一步"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "hook",
+      "clauses": [
+        "上週幫朋友測試一套數位模板結帳頁",
+        "半夜剛上線就成交了 12 筆訂單",
+        "結果隔天早上醒來信箱直接被客訴塞爆",
+        "客人明明透過 Stripe 刷卡成功",
+        "系統卻完全沒寄出下載連結",
+        "害他大清早手忙腳亂逐筆核對帳單手動發貨"
+      ],
+      "spoken_clauses": [
+        "上週幫朋友測試一套數位模板結帳頁",
+        "半夜剛上線就成交了十二筆訂單",
+        "結果隔天早上醒來信箱直接被客訴塞爆",
+        "客人明明透過Stripe刷卡成功",
+        "系統卻完全沒寄出下載連結",
+        "害他大清早手忙腳亂逐筆核對帳單手動發貨"
+      ],
+      "spoken_paragraph": "上週幫朋友測試一套數位模板結帳頁，半夜剛上線就成交了十二筆訂單。結果隔天早上醒來信箱直接被客訴塞爆！客人明明透過Stripe刷卡成功，系統卻完全沒寄出下載連結，害他大清早手忙腳亂逐筆核對帳單手動發貨。",
+      "visual_title": "刷卡成功卻沒發貨的慘案",
+      "visual_subtitle": "半夜成交 12 筆數位模板，隔天客訴信箱直接塞爆",
+      "badge_text": "真實踩坑：12 筆漏單",
+      "nodes": [
+        {
+          "label": "Stripe 刷卡",
+          "sub": "半夜上線立刻成交 12 筆訂單",
+          "tag": "金流",
+          "metric": "12 筆",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "漏寄下載信",
+          "sub": "系統完全沒有自動寄出下載連結",
+          "tag": "異常",
+          "metric": "0 封寄出",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "客訴湧入",
+          "sub": "隔天早上信箱直接被買家塞爆",
+          "tag": "風險",
+          "metric": "1 ★",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "人工對帳",
+          "sub": "清晨逐筆核對帳單手動補發貨",
+          "tag": "補救",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "漏單真實現場",
+      "callout_body": "Stripe 收款成功卻未觸發寄信，只好清晨人工核對帳單",
+      "code_lines": [
+        "Stripe Payment: 12 succeeded ($348.00)",
+        "Email Delivery: 0 sent (missing backend trigger)",
+        "Status: Manual reconciliation required"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼會發生這種收了錢卻沒發貨的慘案",
+        "其實不是 AI 寫程式寫壞了",
+        "而是很多剛接觸 Vibe Coding 的朋友",
+        "根本沒搞懂 API 跟 Webhook 的差別",
+        "只靠前端頁面跳轉來發貨",
+        "只要客人關掉網頁就漏單"
+      ],
+      "spoken_clauses": [
+        "為什麼會發生這種收了錢卻沒發貨的慘案",
+        "其實不是AI寫程式寫壞了",
+        "而是很多剛接觸Vibe Coding的朋友",
+        "根本沒搞懂API跟Webhook的差別",
+        "只靠前端頁面跳轉來發貨",
+        "只要客人關掉網頁就漏單"
+      ],
+      "spoken_paragraph": "為什麼會發生這種收了錢卻沒發貨的慘案？其實不是AI寫程式寫壞了，而是很多剛接觸Vibe Coding的朋友，根本沒搞懂API跟Webhook的差別！只靠前端頁面跳轉來發貨，只要客人關掉網頁就漏單。",
+      "visual_title": "不是 AI 寫壞而是觀念缺口",
+      "visual_subtitle": "只靠前端跳轉發貨，客人一關網頁就斷鏈漏單",
+      "badge_text": "Vibe Coding 常見盲點",
+      "nodes": [
+        {
+          "label": "AI 開發盲點",
+          "sub": "程式語法沒錯但系統架構少一環",
+          "tag": "誤區",
+          "metric": "56,785 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "依賴前端頁",
+          "sub": "把發貨邏輯綁在刷卡後的跳轉頁",
+          "tag": "脆弱",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "關網頁漏單",
+          "sub": "買家提早關掉分頁就收不到商品",
+          "tag": "故障",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "缺事件兜底",
+          "sub": "沒有後端接收金流通知的保險機制",
+          "tag": "解法",
+          "metric": "100 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "前端跳轉陷阱",
+      "callout_body": "沒分清 API 與 Webhook，瀏覽器關閉就會直接中斷發貨",
+      "code_lines": [
+        "// 反面示範：只在前端感謝頁發貨",
+        "onCheckoutSuccess(() => sendDownloadLink(userEmail));",
+        "// 若用戶關閉分頁或斷網 -> 永久漏單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更慘的是，有人為了補救",
+        "還叫 AI 寫排程每隔 10",
+        "秒就去狂戳一次金流 API 問有沒有新訂單",
+        "結果訂單沒幾筆",
+        "API 呼叫額度先爆表",
+        "伺服器還被限流",
+        "反觀接好 Webhook 兜底的系統",
+        "付款完成 1 秒內就自動寄信開通"
+      ],
+      "spoken_clauses": [
+        "更慘的是，有人為了補救",
+        "還叫AI寫排程每隔十",
+        "秒就去狂戳一次金流API問有沒有新訂單",
+        "結果訂單沒幾筆",
+        "API呼叫額度先爆表",
+        "伺服器還被限流",
+        "反觀接好Webhook兜底的系統",
+        "付款完成一秒內就自動寄信開通"
+      ],
+      "spoken_paragraph": "更慘的是，有人為了補救，還叫AI寫排程每隔十秒就去狂戳一次金流API問有沒有新訂單。結果訂單沒幾筆，API呼叫額度先爆表，伺服器還被限流！反觀接好Webhook兜底的系統，付款完成一秒內就自動寄信開通。",
+      "visual_title": "狂戳 API 限流 vs 秒級發貨",
+      "visual_subtitle": "每 10 秒輪詢吃光額度，接上 Webhook 1 秒開通",
+      "badge_text": "10 秒輪詢 vs 1 秒觸發",
+      "nodes": [
+        {
+          "label": "10 秒輪詢",
+          "sub": "排程每隔 10 秒主動問一次有沒有單",
+          "tag": "舊法",
+          "metric": "每 10 秒",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "額度被限流",
+          "sub": "訂單沒幾筆 API 額度先爆表鎖住",
+          "tag": "踩坑",
+          "metric": "429 限流",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "Webhook 兜底",
+          "sub": "由金流端在付款完成時主動通知",
+          "tag": "正解",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "1 秒自動寄信",
+          "sub": "收款確認後 1 秒內完成權限開通",
+          "tag": "體驗",
+          "metric": "< 1 秒",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "架構效率對比",
+      "callout_body": "用排程硬問金流 API 會被限流，Webhook 才能即時兜底",
+      "code_lines": [
+        "BAD:  setInterval(() => fetchStripeOrders(), 10000); // 429 Too ",
+        "GOOD: POST /api/webhooks/stripe -> 1s 自動寄信開通"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "這兩個名詞你一定天天聽到",
+        "不管是用 Claude Code 寫工具",
+        "還是用 Codex 串自動化",
+        "螢幕上動不動就跳出 API 跟 Webhook",
+        "但坦白說，如果沒有工程背景",
+        "這兩個字看久了真的會讓人頭昏眼花"
+      ],
+      "spoken_clauses": [
+        "這兩個名詞你一定天天聽到",
+        "不管是用Claude Code寫工具",
+        "還是用Codex串自動化",
+        "螢幕上動不動就跳出API跟Webhook",
+        "但坦白說，如果沒有工程背景",
+        "這兩個字看久了真的會讓人頭昏眼花"
+      ],
+      "spoken_paragraph": "這兩個名詞你一定天天聽到，不管是用Claude Code寫工具，還是用Codex串自動化，螢幕上動不動就跳出API跟Webhook。但坦白說，如果沒有工程背景，這兩個字看久了真的會讓人頭昏眼花。",
+      "visual_title": "天天遇見卻最容易看暈的名詞",
+      "visual_subtitle": "無論 Claude Code 或 Codex 開發都繞不開這兩個字",
+      "badge_text": "AI 實戰高頻關鍵字",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "開發小工具時頻繁需要串接外部服務",
+          "tag": "工具",
+          "metric": "2 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 自動化",
+          "sub": "建立自動化流程一定會碰到事件觸發",
+          "tag": "工具",
+          "metric": "100 HN pts",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "API 介面",
+          "sub": "程式主動對外存取資料的標準管道",
+          "tag": "核心",
+          "metric": "502,864 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook",
+          "sub": "等待外部事件發生後自動回傳的機制",
+          "tag": "核心",
+          "metric": "56,785 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非工程師痛點",
+      "callout_body": "螢幕天天跳出 API 與 Webhook，沒搞懂前很容易心虛",
+      "code_lines": [
+        "Claude Code > 幫我串接外部 API 並設定 Webhook Endpoint",
+        "Codex Task  > 監聽金流事件並寫入資料庫"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己每天都在實測各種 AI 開發流程",
+        "發現一件很現實的事",
+        "AI 現在寫程式碼的速度快得嚇人",
+        "但如果你連資料該主動去要",
+        "還是該等對方主動通知都分不清楚",
+        "下出來的指令就一定會漏東漏西",
+        "最後還是會踩坑"
+      ],
+      "spoken_clauses": [
+        "我自己每天都在實測各種AI開發流程",
+        "發現一件很現實的事",
+        "AI現在寫程式碼的速度快得嚇人",
+        "但如果你連資料該主動去要",
+        "還是該等對方主動通知都分不清楚",
+        "下出來的指令就一定會漏東漏西",
+        "最後還是會踩坑"
+      ],
+      "spoken_paragraph": "我自己每天都在實測各種AI開發流程，發現一件很現實的事：AI現在寫程式碼的速度快得嚇人。但如果你連資料該主動去要、還是該等對方主動通知都分不清楚，下出來的指令就一定會漏東漏西。最後還是會踩坑！",
+      "visual_title": "寫碼交給 AI，方向你來定",
+      "visual_subtitle": "分不清主動要或被動等，下出的指令一定漏東漏西",
+      "badge_text": "第一手實測觀察",
+      "nodes": [
+        {
+          "label": "AI 極速產碼",
+          "sub": "現在生成程式碼的速度已經快得嚇人",
+          "tag": "現況",
+          "metric": "100 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "主動要資料",
+          "sub": "系統當下需要答案就該發起主動請求",
+          "tag": "判斷",
+          "metric": "502,864 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "等對方通知",
+          "sub": "無法預測發生時間就該等外部推播",
+          "tag": "判斷",
+          "metric": "56,785 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "指令不漏接",
+          "sub": "觀念對了才能給出完整不踩坑的需求",
+          "tag": "成果",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "指揮 AI 的關鍵",
+      "callout_body": "AI 寫碼極快，但資料流向判錯就會整套架構一起踩坑",
+      "code_lines": [
+        "Prompt 檢查清單：",
+        "1. 這個動作是『我主動去要』嗎？ -> 指定 API",
+        "2. 這個動作是『等對方通知我』嗎？ -> 指定 Webhook"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "好消息是",
+        "你完全不需要為了搞懂它們去背一堆通訊協定",
+        "也不用自己手寫半行程式碼",
+        "你真正需要建立的",
+        "是清楚的系統觀念",
+        "知道什麼場景該派 API 上場",
+        "什麼時候一定要把 Webhook 接上來當保險"
+      ],
+      "spoken_clauses": [
+        "好消息是",
+        "你完全不需要為了搞懂它們去背一堆通訊協定",
+        "也不用自己手寫半行程式碼",
+        "你真正需要建立的",
+        "是清楚的系統觀念",
+        "知道什麼場景該派API上場",
+        "什麼時候一定要把Webhook接上來當保險"
+      ],
+      "spoken_paragraph": "好消息是，你完全不需要為了搞懂它們去背一堆通訊協定，也不用自己手寫半行程式碼！你真正需要建立的，是清楚的系統觀念，知道什麼場景該派API上場，什麼時候一定要把Webhook接上來當保險。",
+      "visual_title": "免背協定，建立系統觀念就行",
+      "visual_subtitle": "不用手寫半行程式，知道何時派誰上場就夠用",
+      "badge_text": "非技術人友善路線",
+      "nodes": [
+        {
+          "label": "免背通訊協定",
+          "sub": "不需要死記生硬的網路底層名詞",
+          "tag": "減負",
+          "metric": "502,864 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "免手寫程式",
+          "sub": "實作細節全部交給 AI 幫你完成",
+          "tag": "減負",
+          "metric": "0 行手寫",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "派 API 上場",
+          "sub": "明確知道哪些功能要由系統主動呼叫",
+          "tag": "觀念",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 保險",
+          "sub": "關鍵交易狀態一律接上回呼防漏單",
+          "tag": "觀念",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零程式門檻",
+      "callout_body": "重點不在背誦通訊細節，而是選對工具替系統買保險",
+      "code_lines": [
+        "需要自己背 RFC 協定？  -> 不用",
+        "需要手寫底層程式碼？    -> 不用",
+        "需要懂 API 與 Webhook 分工？ -> 必備"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這支影片我會徹底拿掉那些生硬的工程黑話",
+        "直接用生活場景帶你 3",
+        "分鐘看懂兩者的核心差別",
+        "接著我們會拿一套真實的",
+        "數位模板自動收款發貨系統當案例",
+        "示範怎麼指揮 AI 一次串接外部服務跟金流事件",
+        "怎麼本地測試"
+      ],
+      "spoken_clauses": [
+        "這支影片我會徹底拿掉那些生硬的工程黑話",
+        "直接用生活場景帶你三",
+        "分鐘看懂兩者的核心差別",
+        "接著我們會拿一套真實的",
+        "數位模板自動收款發貨系統當案例",
+        "示範怎麼指揮AI一次串接外部服務跟金流事件",
+        "怎麼本地測試"
+      ],
+      "spoken_paragraph": "這支影片我會徹底拿掉那些生硬的工程黑話，直接用生活場景帶你三分鐘看懂兩者的核心差別。接著我們會拿一套真實的數位模板自動收款發貨系統當案例，示範怎麼指揮AI一次串接外部服務跟金流事件，怎麼本地測試。",
+      "visual_title": "3 分鐘白話拆解加實戰示範",
+      "visual_subtitle": "用數位模板自動收款案例，帶你串金流兼本地測試",
+      "badge_text": "本集前半段實戰",
+      "nodes": [
+        {
+          "label": "3 分鐘看懂",
+          "sub": "拿掉生硬黑話用日常場景秒懂差別",
+          "tag": "觀念",
+          "metric": "3 分鐘",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "數位模板賣場",
+          "sub": "以真實自動收款發貨系統作為範例",
+          "tag": "案例",
+          "metric": "1 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "串接金流事件",
+          "sub": "示範指揮 AI 一次整合外部服務與金流",
+          "tag": "實作",
+          "metric": "API+Hook",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "本地除錯測試",
+          "sub": "驗證事件是否正確送達與觸發動作",
+          "tag": "驗證",
+          "metric": "100 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直接看真實案例",
+      "callout_body": "徹底拿掉工程黑話，一步步指揮 AI 把金流串接跑通",
+      "code_lines": [
+        "Step 1: 3 分鐘生活場景秒懂核心差異",
+        "Step 2: 數位模板自動收款發貨系統實戰",
+        "Step 3: 串接外部服務、金流事件與本地測試"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "收了錢卻沒發貨",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "後半段我還會幫你整理實用的免費工具比較",
+        "釐清它們跟 MCP 的日常分工",
+        "以及產品上線前絕對不能漏掉的",
+        "3 個安全防呆檢查",
+        "只要看完這 15 分鐘",
+        "以後指揮 AI 串接服務心裡就完全有底了",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "後半段我還會幫你整理實用的免費工具比較",
+        "釐清它們跟MCP的日常分工",
+        "以及產品上線前絕對不能漏掉的",
+        "三個安全防呆檢查",
+        "只要看完這十五分鐘",
+        "以後指揮AI串接服務心裡就完全有底了",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "後半段我還會幫你整理實用的免費工具比較、釐清它們跟MCP的日常分工，以及產品上線前絕對不能漏掉的三個安全防呆檢查。只要看完這十五分鐘，以後指揮AI串接服務心裡就完全有底了！那我們直接開始！",
+      "visual_title": "15 分鐘建立完整串接底氣",
+      "visual_subtitle": "涵蓋免費工具、MCP 分工與上線前 3 個防呆檢查",
+      "badge_text": "全片 4 大實戰模組",
+      "nodes": [
+        {
+          "label": "點餐與外送通知",
+          "sub": "好，我們先別管什麼介面、端點還是",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "自動收款發貨案例",
+          "sub": "現在假設你要把整理好的 Notion",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "指揮 AI 一次接好",
+          "sub": "聽到這裡你可能會想：架構我懂了",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "疊加功能與本地測",
+          "sub": "數位模板商店跑通收款跟發貨後，真",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "那我們直接開始",
+      "callout_body": "看完這 15 分鐘，以後指揮 AI 串接服務心裡完全有底",
+      "code_lines": [
+        "01. 生活比喻搞懂 API vs Webhook",
+        "02. 自動收款發貨系統實戰串接",
+        "03. 免費工具與 MCP 日常分工比較",
+        "04. 上線前必查的 3 個安全防呆檢查"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "好，我們先別管什麼介面、端點還是非同步架構",
+        "先把腦袋裡的技術名詞全部清空",
+        "想像你今天中午肚子餓",
+        "決定去巷口一家熱門便當店吃飯",
+        "這個日常到不行的場景",
+        "其實就藏著 API 跟",
+        "Webhook 最核心的運作邏輯"
+      ],
+      "spoken_clauses": [
+        "好，我們先別管什麼介面、端點還是非同步架構",
+        "先把腦袋裡的技術名詞全部清空",
+        "想像你今天中午肚子餓",
+        "決定去巷口一家熱門便當店吃飯",
+        "這個日常到不行的場景",
+        "其實就藏著API跟",
+        "Webhook最核心的運作邏輯"
+      ],
+      "spoken_paragraph": "好，我們先別管什麼介面、端點還是非同步架構，先把腦袋裡的技術名詞全部清空！想像你今天中午肚子餓，決定去巷口一家熱門便當店吃飯。這個日常到不行的場景，其實就藏著API跟Webhook最核心的運作邏輯。",
+      "visual_title": "用巷口便當店秒懂底層邏輯",
+      "visual_subtitle": "先把技術名詞清空，從中午買飯看透資料流向",
+      "badge_text": "生活化原創比喻",
+      "nodes": [
+        {
+          "label": "清空技術名詞",
+          "sub": "暫時忘掉端點、介面與非同步術語",
+          "tag": "心法",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "熱門便當店",
+          "sub": "用每天都遇得到的點餐流程來對照",
+          "tag": "場景",
+          "metric": "100 HN pts",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "櫃檯主動點餐",
+          "sub": "對應由你的系統主動發起請求的模式",
+          "tag": "API",
+          "metric": "502,864 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "出餐簡訊通知",
+          "sub": "對應由外部系統主動推播結果的模式",
+          "tag": "Webhook",
+          "metric": "56,785 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "清空工程黑話",
+      "callout_body": "不用管介面或非同步架構，一個點餐動作就講透核心",
+      "code_lines": [
+        "場景設定：中午去巷口熱門便當店點餐",
+        "角色 A（你）   = 你的應用程式 / 網站",
+        "角色 B（店家） = 外部服務（Stripe / 匯率系統）"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "先講 API，它就像你親自走到餐廳櫃檯",
+        "看著菜單主動跟店員點餐",
+        "你開口說我要一份排骨飯不要酸菜",
+        "這在系統裡就叫發送請求",
+        "店員做好端出來給你",
+        "這就是收到回應",
+        "記住一個關鍵：API 是你主動去問，對方才回答"
+      ],
+      "spoken_clauses": [
+        "先講API，它就像你親自走到餐廳櫃檯",
+        "看著菜單主動跟店員點餐",
+        "你開口說我要一份排骨飯不要酸菜",
+        "這在系統裡就叫發送請求",
+        "店員做好端出來給你",
+        "這就是收到回應",
+        "記住一個關鍵：API是你主動去問，對方才回答"
+      ],
+      "spoken_paragraph": "先講API，它就像你親自走到餐廳櫃檯，看著菜單主動跟店員點餐。你開口說我要一份排骨飯不要酸菜，這在系統裡就叫發送請求。店員做好端出來給你，這就是收到回應。記住一個關鍵：API是你主動去問，對方才回答！",
+      "visual_title": "API 就像走到櫃檯看菜單點餐",
+      "visual_subtitle": "你主動開口發送請求，店員做好端出餐點就是回應",
+      "badge_text": "API 核心：主動問才回答",
+      "nodes": [
+        {
+          "label": "櫃檯看菜單",
+          "sub": "確認對方開放哪些功能可以讓你呼叫",
+          "tag": "文件",
+          "metric": "100 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "發送點餐請求",
+          "sub": "指定排骨飯不要酸菜，送出明確參數",
+          "tag": "Request",
+          "metric": "502,864 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "廚房即時處理",
+          "sub": "外部伺服器收到請求後計算或查資料",
+          "tag": "處理",
+          "metric": "56,785 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "端出餐點回應",
+          "sub": "將你要的資料或結果直接回傳給你",
+          "tag": "Response",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一問一答機制",
+      "callout_body": "API 的鐵律很單純：你的系統主動去要，對方才會回傳",
+      "code_lines": [
+        "Request  -> GET /menu?item=排骨飯&pickles=false",
+        "Response <- 200 OK { meal: 排骨飯, status: 已出餐 }"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那你常聽到的 API Key 又是什麼",
+        "其實就像這家店的會員識別卡",
+        "或是熟客專用的點餐號碼牌",
+        "你每次走去櫃檯點餐時都要亮出來",
+        "店員才知道你是誰",
+        "這個月點了幾次、有沒有超過額度",
+        "也才不會讓陌生人進來白吃白喝"
+      ],
+      "spoken_clauses": [
+        "那你常聽到的API Key又是什麼",
+        "其實就像這家店的會員識別卡",
+        "或是熟客專用的點餐號碼牌",
+        "你每次走去櫃檯點餐時都要亮出來",
+        "店員才知道你是誰",
+        "這個月點了幾次、有沒有超過額度",
+        "也才不會讓陌生人進來白吃白喝"
+      ],
+      "spoken_paragraph": "那你常聽到的API Key又是什麼？其實就像這家店的會員識別卡，或是熟客專用的點餐號碼牌。你每次走去櫃檯點餐時都要亮出來，店員才知道你是誰、這個月點了幾次、有沒有超過額度，也才不會讓陌生人進來白吃白喝。",
+      "visual_title": "API Key 就是熟客會員識別卡",
+      "visual_subtitle": "每次點餐都要亮卡驗證身分、計算額度防白吃白喝",
+      "badge_text": "API 權限與額度管理",
+      "nodes": [
+        {
+          "label": "會員識別卡",
+          "sub": "每次發起請求都必須附上的專屬金鑰",
+          "tag": "憑證",
+          "metric": "502,864 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "確認呼叫身分",
+          "sub": "讓外部服務立刻認出是哪個帳號呼叫",
+          "tag": "驗證",
+          "metric": "56,785 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "計算本月額度",
+          "sub": "精準記錄呼叫次數避免超過免費上限",
+          "tag": "計費",
+          "metric": "1 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "阻擋陌生濫用",
+          "sub": "防止未授權的人隨便進來白吃白喝",
+          "tag": "防護",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "識別卡三大作用",
+      "callout_body": "確認你是誰、算你用了幾次、擋掉沒授權的陌生人",
+      "code_lines": [
+        "curl -H 'apikey: sk_live_xxxxxxxxxxxx' \\",
+        "  https://api.apilayer.com/exchangerates_data/latest"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "聽起來很直覺對吧",
+        "但問題來了，如果今天這家店大排長龍",
+        "你點完餐根本不知道什麼時候會好",
+        "如果你只會用 API 的思維",
+        "你就得每隔 30 秒就跑去櫃檯問店員好了沒",
+        "問到店員翻白眼",
+        "你自己也累得半死，這就叫輪詢"
+      ],
+      "spoken_clauses": [
+        "聽起來很直覺對吧",
+        "但問題來了，如果今天這家店大排長龍",
+        "你點完餐根本不知道什麼時候會好",
+        "如果你只會用API的思維",
+        "你就得每隔三十秒就跑去櫃檯問店員好了沒",
+        "問到店員翻白眼",
+        "你自己也累得半死，這就叫輪詢"
+      ],
+      "spoken_paragraph": "聽起來很直覺對吧？但問題來了！如果今天這家店大排長龍，你點完餐根本不知道什麼時候會好。如果你只會用API的思維，你就得每隔三十秒就跑去櫃檯問店員好了沒，問到店員翻白眼，你自己也累得半死，這就叫輪詢。",
+      "visual_title": "每 30 秒追問好了沒就是輪詢",
+      "visual_subtitle": "大排長龍只靠 API 硬問，店員翻白眼自己也累半死",
+      "badge_text": "反面示範：無效輪詢",
+      "nodes": [
+        {
+          "label": "尖峰大排長龍",
+          "sub": "根本無法預測餐點什麼時候才會做好",
+          "tag": "情境",
+          "metric": "56,785 Forks",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "30 秒狂問",
+          "sub": "每隔 30 秒就跑去櫃檯追問一次進度",
+          "tag": "輪詢",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "耗盡雙方資源",
+          "sub": "對方伺服器被問煩、你的額度被耗乾",
+          "tag": "代價",
+          "metric": "2 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "輪詢架構陷阱",
+          "sub": "把該等通知的場景硬用主動查詢來做",
+          "tag": "警示",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "輪詢為何低效",
+      "callout_body": "不知道何時完成卻一直主動去問，最浪費時間與額度",
+      "code_lines": [
+        "[12:00:30] GET /order/status -> 還沒好",
+        "[12:01:00] GET /order/status -> 還沒好",
+        "[12:01:30] GET /order/status -> 還沒好 (額度狂燒)"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "這時候 Webhook 就登場了",
+        "Webhook 就像你在櫃檯留好手機號碼",
+        "改用外送或取餐簡訊通知",
+        "你點完餐就可以直接回座位滑手機",
+        "完全不用一直跑去問",
+        "只要廚房把餐點做好",
+        "店家就會主動傳簡訊叫你去拿，超省事"
+      ],
+      "spoken_clauses": [
+        "這時候Webhook就登場了",
+        "Webhook就像你在櫃檯留好手機號碼",
+        "改用外送或取餐簡訊通知",
+        "你點完餐就可以直接回座位滑手機",
+        "完全不用一直跑去問",
+        "只要廚房把餐點做好",
+        "店家就會主動傳簡訊叫你去拿，超省事"
+      ],
+      "spoken_paragraph": "這時候Webhook就登場了！Webhook就像你在櫃檯留好手機號碼，改用外送或取餐簡訊通知。你點完餐就可以直接回座位滑手機，完全不用一直跑去問。只要廚房把餐點做好，店家就會主動傳簡訊叫你去拿，超省事！",
+      "visual_title": "Webhook 就像留手機等取餐簡訊",
+      "visual_subtitle": "點完餐安心回座位滑手機，廚房做好主動通知你",
+      "badge_text": "Webhook 核心：等對方主動叫你",
+      "nodes": [
+        {
+          "label": "留下聯絡門牌",
+          "sub": "先在對方系統登記專屬的接收聯絡點",
+          "tag": "設定",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "安心回座等待",
+          "sub": "完全不需要自己一直主動發請求追問",
+          "tag": "省事",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "出餐瞬間觸發",
+          "sub": "只要廚房把餐點做好立刻啟動通知",
+          "tag": "事件",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "主動傳送簡訊",
+          "sub": "由店家把完成訊息直接推送給你處理",
+          "tag": "推播",
+          "metric": "502,864 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省力又即時",
+      "callout_body": "只要先留好聯絡方式，事件完成就會自動推播過來",
+      "code_lines": [
+        "1. 櫃檯留手機號碼 -> 註冊 Webhook 接收網址",
+        "2. 回座位滑手機   -> 系統不用空轉輪詢",
+        "3. 收到出餐簡訊   -> 立刻自動執行下一步"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "換成網路世界的語言",
+        "Webhook 就是你先給對方一個專屬的",
+        "HTTPS 接收網址",
+        "跟對方約定好某個事件發生時",
+        "就主動推播資料過來",
+        "像 Stripe 官方文件就寫得很清楚",
+        "金流事件屬於非同步發生",
+        "最適合用這種方式"
+      ],
+      "spoken_clauses": [
+        "換成網路世界的語言",
+        "Webhook就是你先給對方一個專屬的",
+        "HTTPS接收網址",
+        "跟對方約定好某個事件發生時",
+        "就主動推播資料過來",
+        "像Stripe官方文件就寫得很清楚",
+        "金流事件屬於非同步發生",
+        "最適合用這種方式"
+      ],
+      "spoken_paragraph": "換成網路世界的語言，Webhook就是你先給對方一個專屬的HTTPS接收網址，跟對方約定好某個事件發生時就主動推播資料過來。像Stripe官方文件就寫得很清楚，金流事件屬於非同步發生，最適合用這種方式。",
+      "visual_title": "給對方一個專屬 HTTPS 接收網址",
+      "visual_subtitle": "約定事件發生就自動推播，Stripe 金流最標準做法",
+      "badge_text": "Stripe 官方文件實證",
+      "nodes": [
+        {
+          "label": "HTTPS 網址",
+          "sub": "先準備好專屬加密網址交給外部服務",
+          "tag": "端點",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "約定監聽事件",
+          "sub": "明確勾選付款成功或退款等關鍵事件",
+          "tag": "規則",
+          "metric": "100 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "非同步推播",
+          "sub": "事件何時發生就何時主動推送資料",
+          "tag": "機制",
+          "metric": "502,864 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Stripe 標準",
+          "sub": "官方文件推薦用來處理銀行扣款與爭議",
+          "tag": "實證",
+          "metric": "56,785 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非同步事件首選",
+      "callout_body": "Stripe 明確建議用 HTTPS 端點監聽非同步金流狀態變化",
+      "code_lines": [
+        "Webhook URL: https://your-shop.com/api/stripe-webhook",
+        "Events: checkout.session.completed, charge.refunded",
+        "Delivery: Stripe 主動 POST JSON 事件資料"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "把這兩件事並排來看",
+        "差距瞬間就透明瞭",
+        "需要即時查資料、算匯率、寄出一封確認信",
+        "由你的系統主動出擊",
+        "這就是 API，需要等待外部狀態改變",
+        "像是客人刷卡成功、銀行扣款確認或是申請退款",
+        "由對方通知，這就是 Webhook"
+      ],
+      "spoken_clauses": [
+        "把這兩件事並排來看",
+        "差距瞬間就透明瞭",
+        "需要即時查資料、算匯率、寄出一封確認信",
+        "由你的系統主動出擊",
+        "這就是API，需要等待外部狀態改變",
+        "像是客人刷卡成功、銀行扣款確認或是申請退款",
+        "由對方通知，這就是Webhook"
+      ],
+      "spoken_paragraph": "把這兩件事並排來看，差距瞬間就透明瞭！需要即時查資料、算匯率、寄出一封確認信，由你的系統主動出擊，這就是API。需要等待外部狀態改變，像是客人刷卡成功、銀行扣款確認或是申請退款，由對方通知，這就是Webhook。",
+      "visual_title": "一張表看懂 API 與 Webhook 分工",
+      "visual_subtitle": "主動查資料寄信找 API，等扣款與退款找 Webhook",
+      "badge_text": "四大高頻商業場景對照",
+      "nodes": [
+        {
+          "label": "即時查詢匯率",
+          "sub": "結帳當下由你的系統主動抓取最新匯率",
+          "tag": "用 API",
+          "metric": "100 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "寄出確認信",
+          "sub": "系統主動呼叫寄信服務把通知送到位",
+          "tag": "用 API",
+          "metric": "502,864 ★",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "銀行扣款確認",
+          "sub": "等待金流與銀行端確認扣款完成後回報",
+          "tag": "Webhook",
+          "metric": "56,785 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "接收退款申請",
+          "sub": "買家後續發起退款或爭議時自動通知",
+          "tag": "Webhook",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "並排一看就懂",
+      "callout_body": "我方發起動作走 API，外部狀態改變一律交給 Webhook",
+      "code_lines": [
+        "API     (主動出擊) -> 查資料 / 算匯率 / 寄確認信",
+        "Webhook (被動通知) -> 刷卡成功 / 銀行扣款 / 申請退款"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "點餐與外送通知",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "你看，完全不用背什麼複雜定義",
+        "3 分鐘就把這對搭檔的個性摸透了",
+        "主動去要資料找 API",
+        "留個門牌等通知找 Webhook",
+        "觀念打通之後",
+        "接下來我們直接拉進一個真實會賺錢的商業案例",
+        "看它們怎麼聯手把流程跑順"
+      ],
+      "spoken_clauses": [
+        "你看，完全不用背什麼複雜定義",
+        "三分鐘就把這對搭檔的個性摸透了",
+        "主動去要資料找API",
+        "留個門牌等通知找Webhook",
+        "觀念打通之後",
+        "接下來我們直接拉進一個真實會賺錢的商業案例",
+        "看它們怎麼聯手把流程跑順"
+      ],
+      "spoken_paragraph": "你看，完全不用背什麼複雜定義，三分鐘就把這對搭檔的個性摸透了！主動去要資料找API，留個門牌等通知找Webhook。觀念打通之後，接下來我們直接拉進一個真實會賺錢的商業案例，看它們怎麼聯手把流程跑順！",
+      "visual_title": "3 分鐘摸透這對系統最佳搭檔",
+      "visual_subtitle": "主動要資料找 API，留門牌等通知找 Webhook",
+      "badge_text": "觀念總結與案例切換",
+      "nodes": [
+        {
+          "label": "主動要資料",
+          "sub": "有明確需求時立刻由系統發起 API 請求",
+          "tag": "API",
+          "metric": "502,864 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "留門牌等通知",
+          "sub": "把接收網址留給對方靜候事件推播",
+          "tag": "Webhook",
+          "metric": "56,785 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "雙向互補搭配",
+          "sub": "正式產品通常兩者混用而不是二選一",
+          "tag": "架構",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "真實商業案例",
+          "sub": "馬上拆解一套會賺錢的自動發貨系統",
+          "tag": "實戰",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "黃金記憶口訣",
+      "callout_body": "觀念打通後，立刻進真實商業案例看兩者怎麼聯手",
+      "code_lines": [
+        "口訣 1：主動去要資料 -> 找 API",
+        "口訣 2：留門牌等通知 -> 找 Webhook",
+        "下一站：數位商品自動收款發貨全流程"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for API & Webhook, strictly no text or letters",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "現在假設你要把整理好的 Notion",
+        "模板或工作流打包成數位商品來賣",
+        "售價 $29 美金，想做一套全自動收款發貨系統",
+        "客人進到你的結帳頁",
+        "填完資料、用 Stripe 刷卡付款",
+        "接著系統就要自動把檔案下載權限開通"
+      ],
+      "spoken_clauses": [
+        "現在假設你要把整理好的Notion",
+        "模板或工作流打包成數位商品來賣",
+        "售價二十九美金，想做一套全自動收款發貨系統",
+        "客人進到你的結帳頁",
+        "填完資料、用Stripe刷卡付款",
+        "接著系統就要自動把檔案下載權限開通"
+      ],
+      "spoken_paragraph": "現在假設你要把整理好的Notion模板或工作流打包成數位商品來賣，售價二十九美金，想做一套全自動收款發貨系統。客人進到你的結帳頁，填完資料、用Stripe刷卡付款，接著系統就要自動把檔案下載權限開通。",
+      "visual_title": "$29 數位模板全自動收款發貨",
+      "visual_subtitle": "把 Notion 模板打包販售，刷卡完成自動開通下載",
+      "badge_text": "實戰案例：$29 美金商品",
+      "nodes": [
+        {
+          "label": "Notion 模板",
+          "sub": "把整理好的模板與工作流打包成商品",
+          "tag": "商品",
+          "metric": "56,785 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "結帳頁 $29",
+          "sub": "客人填寫基本資料並確認商品價格",
+          "tag": "下單",
+          "metric": "$29 USD",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Stripe 刷卡",
+          "sub": "透過安全金流完成線上信用卡扣款",
+          "tag": "收款",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "自動開通下載",
+          "sub": "無需人工介入直接交付檔案下載權限",
+          "tag": "發貨",
+          "metric": "100 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "商業流程目標",
+      "callout_body": "客人進結帳頁用 Stripe 刷卡，系統自動開通檔案權限",
+      "code_lines": [
+        "Product: Notion 效率模板與工作流 ($29 USD)",
+        "Flow: 結帳頁 -> Stripe 刷卡 -> 自動開通下載權限"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "我們先看一個新手最常犯的錯",
+        "很多人叫 AI 寫完結帳頁後",
+        "直接設定刷卡跳轉到感謝頁面就顯示下載連結",
+        "聽起來好像能動對吧",
+        "但只要客人網路閃斷、手機突然跳出畫面",
+        "或者刷卡其實失敗了",
+        "整個發貨流程當場就會失靈"
+      ],
+      "spoken_clauses": [
+        "我們先看一個新手最常犯的錯",
+        "很多人叫AI寫完結帳頁後",
+        "直接設定刷卡跳轉到感謝頁面就顯示下載連結",
+        "聽起來好像能動對吧",
+        "但只要客人網路閃斷、手機突然跳出畫面",
+        "或者刷卡其實失敗了",
+        "整個發貨流程當場就會失靈"
+      ],
+      "spoken_paragraph": "我們先看一個新手最常犯的錯：很多人叫AI寫完結帳頁後，直接設定刷卡跳轉到感謝頁面就顯示下載連結。聽起來好像能動對吧？但只要客人網路閃斷、手機突然跳出畫面，或者刷卡其實失敗了，整個發貨流程當場就會失靈！",
+      "visual_title": "只靠感謝頁發貨的 3 大翻車點",
+      "visual_subtitle": "網路閃斷、手機跳出或刷卡失敗，發貨當場失靈",
+      "badge_text": "新手最常犯架構錯誤",
+      "nodes": [
+        {
+          "label": "依賴感謝頁",
+          "sub": "以為刷卡跳轉後再顯示下載連結就好",
+          "tag": "誤區",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "網路瞬間閃斷",
+          "sub": "買家扣款成功但瀏覽器沒收到跳轉",
+          "tag": "斷鏈",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "手機跳出畫面",
+          "sub": "滑掉分頁或切換 App 導致頁面關閉",
+          "tag": "斷鏈",
+          "metric": "100 HN pts",
+          "icon": "apple",
+          "trend": "down"
+        },
+        {
+          "label": "刷卡狀態失準",
+          "sub": "前端無法保證銀行端真的扣款成功",
+          "tag": "風險",
+          "metric": "502,864 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "不可靠的跳轉",
+      "callout_body": "看起來能動，但真實買家環境一有閃失就會立刻漏單",
+      "code_lines": [
+        "風險 1：刷卡完瞬間 4G/Wi-Fi 閃斷 -> 感謝頁沒載入",
+        "風險 2：手機跳通知不小心關掉頁面 -> 下載連結遺失",
+        "風險 3：前端誤判刷卡狀態 -> 付款失敗卻放行"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更麻煩的是，如果商品要賣給海外客戶",
+        "你想在結帳當下把 $29",
+        "美金即時換算成臺幣顯示",
+        "並在下單後寄出一封客製化確認信",
+        "這些動作都是由你的系統主動發起",
+        "所以這裡就得呼叫外部匯率 API",
+        "跟寄信 API 來完成任務"
+      ],
+      "spoken_clauses": [
+        "更麻煩的是，如果商品要賣給海外客戶",
+        "你想在結帳當下把二十九美金",
+        "美金即時換算成臺幣顯示",
+        "並在下單後寄出一封客製化確認信",
+        "這些動作都是由你的系統主動發起",
+        "所以這裡就得呼叫外部匯率API",
+        "跟寄信API來完成任務"
+      ],
+      "spoken_paragraph": "更麻煩的是，如果商品要賣給海外客戶，你想在結帳當下把二十九美金即時換算成臺幣顯示，並在下單後寄出一封客製化確認信。這些動作都是由你的系統主動發起，所以這裡就得呼叫外部匯率API跟寄信API來完成任務。",
+      "visual_title": "海外結帳必用的兩種主動 API",
+      "visual_subtitle": "即時把 $29 美金換算臺幣，下單後主動寄確認信",
+      "badge_text": "系統主動發起任務",
+      "nodes": [
+        {
+          "label": "海外買家結帳",
+          "sub": "跨國販售需要貼心顯示在地參考幣別",
+          "tag": "場景",
+          "metric": "2 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "呼叫匯率 API",
+          "sub": "結帳當下主動向外部取得最新匯率",
+          "tag": "API 1",
+          "metric": "100 HN pts",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "換算臺幣顯示",
+          "sub": "把 $29 美金即時轉成買家熟悉的金額",
+          "tag": "體驗",
+          "metric": "$29 -> TWD",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "呼叫寄信 API",
+          "sub": "下單後主動觸發寄出客製化確認信件",
+          "tag": "API 2",
+          "metric": "56,785 Forks",
+          "icon": "gmail",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "API 負責當下動作",
+      "callout_body": "即時算匯率與寄出客製信，都是標準的主動呼叫場景",
+      "code_lines": [
+        "1. GET  匯率 API -> $29 USD 即時換算約 NT$930",
+        "2. POST 寄信 API -> 發送客製化訂單確認信"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "可是收款這件事完全不一樣",
+        "客人按下去結帳之後",
+        "銀行端什麼時候真正扣款成功、會不會刷卡被拒",
+        "甚至 3 天後客人會不會突然申請退款",
+        "這些時間點你的網站根本猜不到",
+        "靠前端頁面去等結果",
+        "絕對會出現前面說的翻車事故"
+      ],
+      "spoken_clauses": [
+        "可是收款這件事完全不一樣",
+        "客人按下去結帳之後",
+        "銀行端什麼時候真正扣款成功、會不會刷卡被拒",
+        "甚至三天後客人會不會突然申請退款",
+        "這些時間點你的網站根本猜不到",
+        "靠前端頁面去等結果",
+        "絕對會出現前面說的翻車事故"
+      ],
+      "spoken_paragraph": "可是收款這件事完全不一樣！客人按下去結帳之後，銀行端什麼時候真正扣款成功、會不會刷卡被拒、甚至三天後客人會不會突然申請退款，這些時間點你的網站根本猜不到。靠前端頁面去等結果，絕對會出現前面說的翻車事故！",
+      "visual_title": "金流時間點網站根本猜不到",
+      "visual_subtitle": "扣款確認、刷卡被拒到 3 天後退款全是非同步發生",
+      "badge_text": "為何不能靠前端苦等",
+      "nodes": [
+        {
+          "label": "銀行扣款延遲",
+          "sub": "按下結帳後銀行何時確認成功無法預測",
+          "tag": "非同步",
+          "metric": "100 HN pts",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "刷卡授權被拒",
+          "sub": "額度不足或風控擋刷需要準確狀態回報",
+          "tag": "異常",
+          "metric": "502,864 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "3 天後退款",
+          "sub": "買家事後申請退款時早已不在網頁上",
+          "tag": "售後",
+          "metric": "T+3 天",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "前端無從得知",
+          "sub": "只靠瀏覽器等待結果註定會發生翻車",
+          "tag": "結論",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "無法預測的事件",
+      "callout_body": "銀行何時放行或買家幾天後退款，前端頁面完全管不到",
+      "code_lines": [
+        "T+0s : 銀行扣款成功或刷卡被拒（時間不確定）",
+        "T+3d : 客人 3 天後申請退款（早已離開網站）",
+        "結論 : 必須由後端 Webhook 被動接收通知"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "那如果改成寫個背景程式",
+        "每 1 分鐘就用 API 去問",
+        "Stripe 有沒有新付款呢",
+        "短期流量小好像撐得住",
+        "但只要你做活動一爆單",
+        "成千上萬次無效查詢馬上把免費額度吃光",
+        "發貨還會永遠慢半拍",
+        "客戶體驗直接扣分"
+      ],
+      "spoken_clauses": [
+        "那如果改成寫個背景程式",
+        "每一分鐘就用API去問",
+        "Stripe有沒有新付款呢",
+        "短期流量小好像撐得住",
+        "但只要你做活動一爆單",
+        "成千上萬次無效查詢馬上把免費額度吃光",
+        "發貨還會永遠慢半拍",
+        "客戶體驗直接扣分"
+      ],
+      "spoken_paragraph": "那如果改成寫個背景程式，每一分鐘就用API去問Stripe有沒有新付款呢？短期流量小好像撐得住，但只要你做活動一爆單，成千上萬次無效查詢馬上把免費額度吃光，發貨還會永遠慢半拍，客戶體驗直接扣分！",
+      "visual_title": "每分鐘查一次爆單就撐不住",
+      "visual_subtitle": "活動爆單瞬間吃光免費額度，發貨還永遠慢半拍",
+      "badge_text": "排程輪詢的擴展瓶頸",
+      "nodes": [
+        {
+          "label": "每分鐘查一次",
+          "sub": "寫背景程式定時用 API 去問 Stripe",
+          "tag": "輪詢",
+          "metric": "60 秒/次",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "活動瞬間爆單",
+          "sub": "促銷流量湧入時查詢壓力成倍放大",
+          "tag": "壓力",
+          "metric": "56,785 Forks",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "吃光免費額度",
+          "sub": "成千上萬次無效查詢迅速耗盡配額",
+          "tag": "成本",
+          "metric": "1 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "發貨慢半拍",
+          "sub": "客人付完錢還要苦等排程體驗大扣分",
+          "tag": "體驗",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "爆單即崩潰",
+      "callout_body": "流量小看似沒事，一做活動就會被無效查詢拖垮體驗",
+      "code_lines": [
+        "cron('*/1 * * * *', () => stripe.charges.list());",
+        "// 爆單時：無效查詢暴增 -> 吃光額度 -> 發貨延遲 60s"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以正確的架構其實很優雅",
+        "就是把 API 跟 Webhook 混著用",
+        "前端結帳時，你的系統先用 API 主動呼叫",
+        "APILayer 抓即時匯率",
+        "讓客人看清楚金額",
+        "同時透過 API 建立一筆 Stripe 結帳訂單"
+      ],
+      "spoken_clauses": [
+        "所以正確的架構其實很優雅",
+        "就是把API跟Webhook混著用",
+        "前端結帳時，你的系統先用API主動呼叫",
+        "APILayer抓即時匯率",
+        "讓客人看清楚金額",
+        "同時透過API建立一筆Stripe結帳訂單"
+      ],
+      "spoken_paragraph": "所以正確的架構其實很優雅，就是把API跟Webhook混著用！前端結帳時，你的系統先用API主動呼叫APILayer抓即時匯率，讓客人看清楚金額，同時透過API建立一筆Stripe結帳訂單。",
+      "visual_title": "正確架構：API 與 Webhook 混用",
+      "visual_subtitle": "先用 API 抓 APILayer 匯率與建單，再用 Webhook 收尾",
+      "badge_text": "APILayer + Stripe ",
+      "nodes": [
+        {
+          "label": "雙軌混用架構",
+          "sub": "把主動請求與被動通知放在對的位置",
+          "tag": "架構",
+          "metric": "56,785 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "APILayer 匯率",
+          "sub": "結帳頁主動呼叫取得即時精準匯率",
+          "tag": "API 1",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "透明結帳金額",
+          "sub": "讓海外買家在下單前一眼看清楚費用",
+          "tag": "體驗",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "建立 Stripe",
+          "sub": "同步透過 API 產生一筆正式結帳訂單",
+          "tag": "API 2",
+          "metric": "100 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最優雅",
+      "callout_body": "前端結帳主動呼叫抓匯率與建訂單，收款確認交給通知",
+      "code_lines": [
+        "1. API -> GET APILayer 抓取即時美金兌臺幣匯率",
+        "2. API -> POST Stripe 建立 $29 Checkout Session",
+        "3. Webhook -> 等待付款完成事件再自動發貨"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "接著關鍵來了：我們在自己的後端開一個專屬的",
+        "HTTPS Webhook 接收窗口",
+        "去 Stripe 後台註冊好",
+        "只要 Stripe 確認這筆款項真正入帳",
+        "它就會在幾秒內主動把付款",
+        "成功事件推播到我們的窗口，觸發發貨"
+      ],
+      "spoken_clauses": [
+        "接著關鍵來了：我們在自己的後端開一個專屬的",
+        "HTTPS Webhook接收窗口",
+        "去Stripe後台註冊好",
+        "只要Stripe確認這筆款項真正入帳",
+        "它就會在幾秒內主動把付款",
+        "成功事件推播到我們的窗口，觸發發貨"
+      ],
+      "spoken_paragraph": "接著關鍵來了：我們在自己的後端開一個專屬的HTTPS Webhook接收窗口，去Stripe後台註冊好。只要Stripe確認這筆款項真正入帳，它就會在幾秒內主動把付款成功事件推播到我們的窗口，觸發發貨！",
+      "visual_title": "Stripe Webhook 自動觸發發貨",
+      "visual_subtitle": "後端開專屬接收窗口，款項入帳幾秒內主動推播",
+      "badge_text": "HTTPS 事件推播",
+      "nodes": [
+        {
+          "label": "HTTPS 接收窗口",
+          "sub": "在自有後端開好專屬端點待命",
+          "tag": "後端設定",
+          "metric": "步驟 1",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Stripe 後台註冊",
+          "sub": "把接收網址填進事件目的地",
+          "tag": "官方綁定",
+          "metric": "步驟 2",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "入帳主動推播",
+          "sub": "款項確認後幾秒內發送通知",
+          "tag": "即時觸發",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "自動觸發發貨",
+          "sub": "收到付款成功事件即刻交貨",
+          "tag": "免人工盯",
+          "metric": "步驟 4",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "主動通知才即時",
+      "callout_body": "Stripe 確認入帳後秒推事件，後端立刻自動發貨",
+      "code_lines": [
+        "POST /api/webhooks/stripe HTTP/1.1",
+        "event.type: checkout.session.completed",
+        "-> triggerAutoDelivery(orderId)"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "自動收款發貨案例",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "而且這樣設計還有一個超大好處",
+        "如果客人事後申請退款",
+        "或是信用卡發生爭議扣款",
+        "Stripe 同樣會，透過 Webhook 主動通知你的系統",
+        "自動把檔案下載權限收回來",
+        "不用人工盯後台",
+        "整套收款發貨流程才算真正閉環"
+      ],
+      "spoken_clauses": [
+        "而且這樣設計還有一個超大好處",
+        "如果客人事後申請退款",
+        "或是信用卡發生爭議扣款",
+        "Stripe同樣會，透過Webhook主動通知你的系統",
+        "自動把檔案下載權限收回來",
+        "不用人工盯後台",
+        "整套收款發貨流程才算真正閉環"
+      ],
+      "spoken_paragraph": "而且這樣設計還有一個超大好處：如果客人事後申請退款，或是信用卡發生爭議扣款，Stripe同樣會透過Webhook主動通知你的系統，自動把檔案下載權限收回來。不用人工盯後台，整套收款發貨流程才算真正閉環！",
+      "visual_title": "退款與爭議扣款自動閉環",
+      "visual_subtitle": "Webhook 反向通知系統，免盯後台自動回收權限",
+      "badge_text": "收款發貨全閉環",
+      "nodes": [
+        {
+          "label": "申請退款事件",
+          "sub": "客人事後退款即時觸發事件",
+          "tag": "售後處理",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "爭議扣款通知",
+          "sub": "信用卡爭議時由 Stripe 主動回報",
+          "tag": "風控機制",
+          "metric": "100 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "自動回收權限",
+          "sub": "系統收到通知即刻關閉下載權",
+          "tag": "權限控管",
+          "metric": "502,864 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "完整業務閉環",
+          "sub": "收款發貨到售後全由程式接手",
+          "tag": "穩定運作",
+          "metric": "56,785 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "異常自動收權限",
+      "callout_body": "退款或爭議扣款同步觸發鎖權，整套流程免人工看守",
+      "code_lines": [
+        "event.type: charge.refunded | charge.dispute.created",
+        "-> revokeDownloadAccess(userId, productId)"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "聽到這裡你可能會想：架構我懂了",
+        "可是我又不會寫後端程式",
+        "難道要自己去翻幾百頁英文文件",
+        "一行一行手打程式碼嗎",
+        "放心，現在我們有 Claude Code 跟 Codex",
+        "你的角色根本不是寫程式的工程師，而是發包主管"
+      ],
+      "spoken_clauses": [
+        "聽到這裡你可能會想：架構我懂了",
+        "可是我又不會寫後端程式",
+        "難道要自己去翻幾百頁英文文件",
+        "一行一行手打程式碼嗎",
+        "放心，現在我們有Claude Code跟Codex",
+        "你的角色根本不是寫程式的工程師，而是發包主管"
+      ],
+      "spoken_paragraph": "聽到這裡你可能會想：架構我懂了，可是我又不會寫後端程式，難道要自己去翻幾百頁英文文件、一行一行手打程式碼嗎？放心，現在我們有Claude Code跟Codex，你的角色根本不是寫程式的工程師，而是發包主管！",
+      "visual_title": "非技術人轉當 AI 發包主管",
+      "visual_subtitle": "免啃百頁英文文件，交給 Claude Code 與 Codex 實作",
+      "badge_text": "角色切換思維",
+      "nodes": [
+        {
+          "label": "懂架構免手寫",
+          "sub": "不需自己翻幾百頁英文技術文件",
+          "tag": "降低門檻",
+          "metric": "100 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "負責拆解需求並寫出後端串接碼",
+          "tag": "主力執行",
+          "metric": "502,864 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 協作",
+          "sub": "同步輔助查錯與補齊測試腳本",
+          "tag": "雙核分工",
+          "metric": "56,785 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "發包主管思維",
+          "sub": "專心定義需求規格與最終驗收",
+          "tag": "核心角色",
+          "metric": "1 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "你負責發包驗收",
+      "callout_body": "懂架構就夠了，程式碼與對接細節全交給 AI 處理",
+      "code_lines": [
+        "claude \"依據 Stripe 與匯率 API 規格實作後端結帳流程\"",
+        "codex \"檢查端點欄位與權限邏輯\""
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己實測過不下幾十次",
+        "非技術人請 AI 串接 API 失敗",
+        "90% 都不是模型太笨",
+        "而是指令下得太模糊",
+        "如果你只打一句幫我接匯率",
+        "API 跟 Stripe 收款",
+        "AI 只能自己亂猜端點跟資料欄位",
+        "接出來當然跑不動"
+      ],
+      "spoken_clauses": [
+        "我自己實測過不下幾十次",
+        "非技術人請AI串接API失敗",
+        "百分之九十都不是模型太笨",
+        "而是指令下得太模糊",
+        "如果你只打一句幫我接匯率",
+        "API跟Stripe收款",
+        "AI只能自己亂猜端點跟資料欄位",
+        "接出來當然跑不動"
+      ],
+      "spoken_paragraph": "我自己實測過不下幾十次，非技術人請AI串接API失敗，百分之九十都不是模型太笨，而是指令下得太模糊！如果你只打一句幫我接匯率API跟Stripe收款，AI只能自己亂猜端點跟資料欄位，接出來當然跑不動。",
+      "visual_title": "串接失敗 90% 敗在指令模糊",
+      "visual_subtitle": "不是模型太笨，沒給規格只會讓 AI 亂猜端點與欄位",
+      "badge_text": "90% 失敗主因",
+      "nodes": [
+        {
+          "label": "90% 失敗根源",
+          "sub": "多次實測證明問題出在指令模糊",
+          "tag": "實測歸納",
+          "metric": "90% 佔比",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "模糊一句話",
+          "sub": "只喊接匯率與收款缺乏明確條件",
+          "tag": "反面教材",
+          "metric": "56,785 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "AI 亂猜端點",
+          "sub": "沒給官方規格只能憑印象拼湊網址",
+          "tag": "常見地雷",
+          "metric": "1 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "資料欄位對不上",
+          "sub": "回傳格式與預期不符導致程式報錯",
+          "tag": "串接卡關",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別讓 AI 盲猜規格",
+      "callout_body": "只打一句幫我接 API，端點與欄位猜錯當然跑不動",
+      "code_lines": [
+        "# 失敗示範：指令過於籠統",
+        "幫我接匯率 API 跟 Stripe 收款"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "想讓 AI 一次就接好",
+        "你只要掌握一個黃金法則",
+        "先拿免費又標準的服務當範例",
+        "再把 3 件事講清楚",
+        "也就是觸發時機、官方接口規格",
+        "還有你期待收到的資料格式",
+        "這套方法我自己在 Claude Code 裡天天用，穩到不行"
+      ],
+      "spoken_clauses": [
+        "想讓AI一次就接好",
+        "你只要掌握一個黃金法則",
+        "先拿免費又標準的服務當範例",
+        "再把三件事講清楚",
+        "也就是觸發時機、官方接口規格",
+        "還有你期待收到的資料格式",
+        "這套方法我自己在Claude Code裡天天用，穩到不行"
+      ],
+      "spoken_paragraph": "想讓AI一次就接好，你只要掌握一個黃金法則：先拿免費又標準的服務當範例，再把三件事講清楚，也就是觸發時機、官方接口規格，還有你期待收到的資料格式。這套方法我自己在Claude Code裡天天用，穩到不行！",
+      "visual_title": "讓 AI 一次接好的黃金法則",
+      "visual_subtitle": "免費標準服務當範例，講清 3 件事就能穩到不行",
+      "badge_text": "3 要素發包公式",
+      "nodes": [
+        {
+          "label": "免費標準範例",
+          "sub": "先拿文件清楚的免費服務練手對接",
+          "tag": "起步策略",
+          "metric": "56,785 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "明確觸發時機",
+          "sub": "說明哪個使用者動作會發動呼叫",
+          "tag": "要素 1",
+          "metric": "1 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "官方接口規格",
+          "sub": "直接提供正確端點與參數範例",
+          "tag": "要素 2",
+          "metric": "2 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "期待資料格式",
+          "sub": "指定最終只要哪幾個回傳欄位",
+          "tag": "要素 3",
+          "metric": "100 HN pts",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "3 件事講清就穩",
+      "callout_body": "觸發時機、官方規格與回傳格式齊全，Claude Code 一次過",
+      "code_lines": [
+        "1. 觸發時機：開啟結帳頁時呼叫",
+        "2. 官方規格：貼上 API 請求範例",
+        "3. 資料格式：只回傳匯率數字與幣別"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "舉例來說，我們案例要查即時匯率",
+        "就可以直接去 APILayer",
+        "申請一組免費 API Key",
+        "他們家被 211,000 位開發者使用",
+        "一個帳號就能通用財經、天氣、地理定位等 API",
+        "每個服務都有免費方案",
+        "還不用綁信用卡"
+      ],
+      "spoken_clauses": [
+        "舉例來說，我們案例要查即時匯率",
+        "就可以直接去APILayer",
+        "申請一組免費API Key",
+        "他們家被二十一萬一千位開發者使用",
+        "一個帳號就能通用財經、天氣、地理定位等API",
+        "每個服務都有免費方案",
+        "還不用綁信用卡"
+      ],
+      "spoken_paragraph": "舉例來說，我們案例要查即時匯率，就可以直接去APILayer申請一組免費API Key。他們家被二十一萬一千位開發者使用，一個帳號就能通用財經、天氣、地理定位等API，每個服務都有免費方案，還不用綁信用卡！",
+      "visual_title": "APILayer 一組金鑰查即時匯率",
+      "visual_subtitle": "211,000 開發者採用，多領域 API 免費起步免綁卡",
+      "badge_text": "211,000 開發者信賴",
+      "nodes": [
+        {
+          "label": "APILayer 平台",
+          "sub": "全球 211,000 位開發者使用的服務",
+          "tag": "真實數據",
+          "metric": "211,000 用戶",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "一組通用金鑰",
+          "sub": "單一帳號串通財經天氣與地理定位",
+          "tag": "一鍵管理",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "免費方案起步",
+          "sub": "每個 API 都有免費額度方便實測",
+          "tag": "零門檻",
+          "metric": "$0 起步",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "免綁定信用卡",
+          "sub": "註冊申請金鑰不用先輸入卡號",
+          "tag": "安心測試",
+          "metric": "502,864 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免綁卡即可起步",
+      "callout_body": "一個帳號通用財經天氣定位，每個服務都有免費額度",
+      "code_lines": [
+        "curl --request GET 'https://api.apilayer.com/exchangerates_data/",
+        "  --header 'apikey: YOUR_API_KEY'"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "拿到 Key 之後，你把官網上的請求範例貼給",
+        "Claude Code 或 Codex",
+        "明確指示它：當客人打開結帳頁時",
+        "從後端呼叫匯率 API 把美金轉成臺幣",
+        "只回傳數字跟幣別",
+        "並且把 API Key 放進環境變數保護好"
+      ],
+      "spoken_clauses": [
+        "拿到Key之後，你把官網上的請求範例貼給",
+        "Claude Code或Codex",
+        "明確指示它：當客人打開結帳頁時",
+        "從後端呼叫匯率API把美金轉成臺幣",
+        "只回傳數字跟幣別",
+        "並且把API Key放進環境變數保護好"
+      ],
+      "spoken_paragraph": "拿到Key之後，你把官網上的請求範例貼給Claude Code或Codex，明確指示它：當客人打開結帳頁時，從後端呼叫匯率API把美金轉成臺幣。只回傳數字跟幣別，並且把API Key放進環境變數保護好。",
+      "visual_title": "把官方範例貼給 AI 精準指令",
+      "visual_subtitle": "指定結帳頁美金轉臺幣，同時要求金鑰存進環境變數",
+      "badge_text": "安全串接示範",
+      "nodes": [
+        {
+          "label": "貼上請求範例",
+          "sub": "直接複製官網範例給 AI 當依據",
+          "tag": "精準輸入",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "後端呼叫匯率",
+          "sub": "打開結帳頁即時將美金轉為臺幣",
+          "tag": "觸發流程",
+          "metric": "100 HN pts",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "精簡回傳欄位",
+          "sub": "明確要求只回傳數字與幣別",
+          "tag": "乾淨輸出",
+          "metric": "2 個欄位",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "環境變數保護",
+          "sub": "將 API Key 藏進設定檔避免外洩",
+          "tag": "資安底線",
+          "metric": "56,785 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "金鑰必放環境變數",
+      "callout_body": "貼範例定好輸出欄位，並讓後端從環境變數讀取金鑰",
+      "code_lines": [
+        "# .env",
+        "APILAYER_API_KEY=your_secret_key",
+        "# 回傳格式：{ \"currency\": \"TWD\", \"amount\": 940 }"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "你會發現，只要把輸入跟輸出講白",
+        "AI 不到 30 秒就能把呼叫函式",
+        "錯誤處理跟畫面顯示全部串起來",
+        "不需要你背什麼 JSON 語法",
+        "也不需要懂什麼標頭參數",
+        "你只要負責驗收畫面上顯示的匯率對不對就好",
+        "就是這麼直覺"
+      ],
+      "spoken_clauses": [
+        "你會發現，只要把輸入跟輸出講白",
+        "AI不到三十秒就能把呼叫函式",
+        "錯誤處理跟畫面顯示全部串起來",
+        "不需要你背什麼JSON語法",
+        "也不需要懂什麼標頭參數",
+        "你只要負責驗收畫面上顯示的匯率對不對就好",
+        "就是這麼直覺"
+      ],
+      "spoken_paragraph": "你會發現，只要把輸入跟輸出講白，AI不到三十秒就能把呼叫函式、錯誤處理跟畫面顯示全部串起來！不需要你背什麼JSON語法，也不需要懂什麼標頭參數，你只要負責驗收畫面上顯示的匯率對不對就好，就是這麼直覺。",
+      "visual_title": "30 秒自動串完函式與畫面",
+      "visual_subtitle": "不用背 JSON 或標頭參數，只需直接驗收畫面匯率",
+      "badge_text": "不到 30 秒完成",
+      "nodes": [
+        {
+          "label": "30 秒自動串接",
+          "sub": "講清輸入輸出就能快速產出完整碼",
+          "tag": "極速產出",
+          "metric": "< 30 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "補齊錯誤處理",
+          "sub": "呼叫函式與例外防呆一次寫到位",
+          "tag": "穩定防呆",
+          "metric": "502,864 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "免背 JSON 語法",
+          "sub": "不需死記標頭參數或資料解析細節",
+          "tag": "非技術友善",
+          "metric": "56,785 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "直覺畫面驗收",
+          "sub": "打開結帳頁核對顯示匯率就搞定",
+          "tag": "結果導向",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輸入清楚秒出成品",
+      "callout_body": "AI 自動補齊錯誤處理與前端顯示，你只管驗收結果",
+      "code_lines": [
+        "fetchExchangeRate('USD', 'TWD') // 含 try-catch 錯誤處理",
+        "renderCheckoutPrice({ currency: 'TWD', amount: 940 })"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "接著串接 Stripe Webhook",
+        "也是一模一樣的邏輯",
+        "你直接告訴 AI",
+        "幫我建立一個 HTTPS Webhook 接收端點",
+        "專門監聽付款成功與退款這兩個事件",
+        "收到付款成功就寄出下載信並開通權限",
+        "收到退款就鎖定權限"
+      ],
+      "spoken_clauses": [
+        "接著串接Stripe Webhook",
+        "也是一模一樣的邏輯",
+        "你直接告訴AI",
+        "幫我建立一個HTTPS Webhook接收端點",
+        "專門監聽付款成功與退款這兩個事件",
+        "收到付款成功就寄出下載信並開通權限",
+        "收到退款就鎖定權限"
+      ],
+      "spoken_paragraph": "接著串接Stripe Webhook也是一模一樣的邏輯！你直接告訴AI：幫我建立一個HTTPS Webhook接收端點，專門監聽付款成功與退款這兩個事件。收到付款成功就寄出下載信並開通權限，收到退款就鎖定權限。",
+      "visual_title": "同邏輯指揮 AI 接 Stripe Webhook",
+      "visual_subtitle": "監聽付款成功與退款雙事件，自動開通與鎖定權限",
+      "badge_text": "雙事件自動分流",
+      "nodes": [
+        {
+          "label": "建 HTTPS 端點",
+          "sub": "請 AI 在後端建立專屬接收路由",
+          "tag": "接收入口",
+          "metric": "502,864 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "監聽兩大事件",
+          "sub": "專門鎖定付款成功與退款事件",
+          "tag": "事件訂閱",
+          "metric": "2 核心事件",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "成功寄信開通",
+          "sub": "入帳即自動發下載信並開通權限",
+          "tag": "自動發貨",
+          "metric": "1 ★",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "退款鎖定權限",
+          "sub": "收到退款通知自動收回檔案權限",
+          "tag": "自動回收",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一句規則管兩狀態",
+      "callout_body": "付款成功寄信開通，收到退款立刻鎖定，邏輯完全一致",
+      "code_lines": [
+        "if (event === 'checkout.session.completed') grantAccessAndEmail(",
+        "if (event === 'charge.refunded') lockUserAccess();"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "指揮 AI 一次接好",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "甚至連 Stripe 後台該勾選哪幾個事件",
+        "測試時要怎麼把事件轉發到本機",
+        "你都可以直接叫 Claude Code",
+        "幫你列成步驟清單一步步照做",
+        "不過系統接好只是第一步",
+        "接下來產品一定會一直加功能",
+        "那要怎麼測才不會改壞呢"
+      ],
+      "spoken_clauses": [
+        "甚至連Stripe後台該勾選哪幾個事件",
+        "測試時要怎麼把事件轉發到本機",
+        "你都可以直接叫Claude Code",
+        "幫你列成步驟清單一步步照做",
+        "不過系統接好只是第一步",
+        "接下來產品一定會一直加功能",
+        "那要怎麼測才不會改壞呢"
+      ],
+      "spoken_paragraph": "甚至連Stripe後台該勾選哪幾個事件、測試時要怎麼把事件轉發到本機，你都可以直接叫Claude Code幫你列成步驟清單一步步照做。不過系統接好只是第一步，接下來產品一定會一直加功能，那要怎麼測才不會改壞呢？",
+      "visual_title": "叫 AI 列清單搞定後台設定",
+      "visual_subtitle": "勾選事件與本機轉發照表操課，下一步要防改壞功能",
+      "badge_text": "清單化操作導引",
+      "nodes": [
+        {
+          "label": "列後台步驟單",
+          "sub": "讓 Claude Code 列出該勾選的事件",
+          "tag": "免摸索",
+          "metric": "56,785 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "事件轉發本機",
+          "sub": "一步步設定測試事件轉發到電腦",
+          "tag": "本機串通",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "持續疊加功能",
+          "sub": "產品上線後需求會不斷往上加",
+          "tag": "真實演進",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "防止改壞舊功能",
+          "sub": "引出下一階段必備的本地測試",
+          "tag": "核心命題",
+          "metric": "100 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "接好只是第一步",
+      "callout_body": "後台步驟交給 Claude Code 列清單，後續迭代要靠測試守門",
+      "code_lines": [
+        "1. Stripe Dashboard -> Developers -> Webhooks -> Add endpoint",
+        "2. 勾選 checkout.session.completed 與 charge.refunded",
+        "3. stripe listen --forward-to localhost:3000/api/webhooks/stripe"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "數位模板商店跑通收款跟發貨後",
+        "真實的挑戰才剛開始",
+        "如果客人下單完反悔申請退款",
+        "或是我們想順便加一個發票寄信通知",
+        "這時候你最怕的",
+        "絕對不是改不動程式碼",
+        "而是改了 B 功能",
+        "結果把原本好好的 A 功能給改壞了"
+      ],
+      "spoken_clauses": [
+        "數位模板商店跑通收款跟發貨後",
+        "真實的挑戰才剛開始",
+        "如果客人下單完反悔申請退款",
+        "或是我們想順便加一個發票寄信通知",
+        "這時候你最怕的",
+        "絕對不是改不動程式碼",
+        "而是改了B功能",
+        "結果把原本好好的A功能給改壞了"
+      ],
+      "spoken_paragraph": "數位模板商店跑通收款跟發貨後，真實的挑戰才剛開始！如果客人下單完反悔申請退款，或是我們想順便加一個發票寄信通知，這時候你最怕的，絕對不是改不動程式碼，而是改了B功能，結果把原本好好的A功能給改壞了。",
+      "visual_title": "疊加新功能最怕改壞舊流程",
+      "visual_subtitle": "加退款回收與發票寄信時，改 B 功能卻弄壞 A 功能",
+      "badge_text": "迭代最大痛點",
+      "nodes": [
+        {
+          "label": "收款發貨跑通",
+          "sub": "數位模板商店上線後挑戰才開始",
+          "tag": "既有功能 A",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "反悔申請退款",
+          "sub": "需要新增退款狀態與權限回收",
+          "tag": "新增需求",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "發票寄信通知",
+          "sub": "順便追加自動開票與寄信流程",
+          "tag": "新增功能 B",
+          "metric": "100 HN pts",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "改 B 壞 A 風險",
+          "sub": "沒回歸測試極易意外破壞既有流程",
+          "tag": "頭號地雷",
+          "metric": "502,864 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "怕的不是改不動",
+      "callout_body": "最怕加上發票與退款新功能，卻把原本的收款發貨改壞",
+      "code_lines": [
+        "+ 新增功能 B：自動退款回收 + 發票寄信通知",
+        "! 隱藏風險：原本正常的 A 功能（收款發貨）意外失效"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前非技術人遇到這種疊加需求",
+        "只能每次改完就自己去結帳頁重刷測試卡",
+        "點到手痠還很容易漏測",
+        "但這其實完全不需要靠人工硬撐",
+        "只要把測試流程搬到本地端",
+        "讓 AI 幫你做自動回歸驗證",
+        "疊加功能就會穩非常多"
+      ],
+      "spoken_clauses": [
+        "以前非技術人遇到這種疊加需求",
+        "只能每次改完就自己去結帳頁重刷測試卡",
+        "點到手痠還很容易漏測",
+        "但這其實完全不需要靠人工硬撐",
+        "只要把測試流程搬到本地端",
+        "讓AI幫你做自動回歸驗證",
+        "疊加功能就會穩非常多"
+      ],
+      "spoken_paragraph": "以前非技術人遇到這種疊加需求，只能每次改完就自己去結帳頁重刷測試卡，點到手痠還很容易漏測。但這其實完全不需要靠人工硬撐！只要把測試流程搬到本地端，讓AI幫你做自動回歸驗證，疊加功能就會穩非常多。",
+      "visual_title": "告別手刷測試卡改本地回歸",
+      "visual_subtitle": "把測試流程搬到本地端，交給 AI 自動回歸驗證更穩",
+      "badge_text": "本地自動回歸",
+      "nodes": [
+        {
+          "label": "手刷測試卡痛點",
+          "sub": "每次改版重填結帳頁點到手痠",
+          "tag": "人工瓶頸",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "測試搬到本地",
+          "sub": "把驗證腳本留在自己電腦即時執行",
+          "tag": "環境升級",
+          "metric": "100 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "AI 自動回歸測",
+          "sub": "改完程式由 AI 一次重跑全部檢查",
+          "tag": "自動防線",
+          "metric": "502,864 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "疊加功能更穩",
+          "sub": "每次加新需求都能確認舊功能健在",
+          "tag": "長期收益",
+          "metric": "56,785 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別再靠人手硬撐",
+      "callout_body": "每次改版手刷測試卡易漏測，本地自動驗證才夠穩",
+      "code_lines": [
+        "# 舊做法：每次改完手動重刷結帳頁測試卡",
+        "# 新做法：bru run ./api-tests --env local"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我現在最常用來搭配 AI 測",
+        "API 的工具叫 Bruno",
+        "它是開源而且純本地執行的",
+        "最厲害的地方在於",
+        "它不像傳統工具把測試紀錄鎖在雲端帳號裡",
+        "而是直接把每一支 API",
+        "的測試腳本存成純文字檔案",
+        "放進你的專案資料夾"
+      ],
+      "spoken_clauses": [
+        "我現在最常用來搭配AI測",
+        "API的工具叫Bruno",
+        "它是開源而且純本地執行的",
+        "最厲害的地方在於",
+        "它不像傳統工具把測試紀錄鎖在雲端帳號裡",
+        "而是直接把每一支API",
+        "的測試腳本存成純文字檔案",
+        "放進你的專案資料夾"
+      ],
+      "spoken_paragraph": "我現在最常用來搭配AI測API的工具叫Bruno。它是開源而且純本地執行的，最厲害的地方在於，它不像傳統工具把測試紀錄鎖在雲端帳號裡，而是直接把每一支API的測試腳本存成純文字檔案，放進你的專案資料夾。",
+      "visual_title": "開源純本地 API 測試工具 Bruno",
+      "visual_subtitle": "不鎖雲端帳號，直接將測試腳本存成純文字進專案",
+      "badge_text": "Git-Native 本地測試",
+      "nodes": [
+        {
+          "label": "Bruno 開源工具",
+          "sub": "純本地執行不強制綁定雲端帳號",
+          "tag": "開源免費",
+          "metric": "100 HN pts",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "脫離雲端鎖定",
+          "sub": "測試紀錄不鎖在第三方伺服器裡",
+          "tag": "資料自主",
+          "metric": "502,864 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "存成純文字檔",
+          "sub": "每支 API 測試直接存為可讀檔案",
+          "tag": "文字化管理",
+          "metric": "56,785 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "放進專案資料夾",
+          "sub": "測試與程式碼住在同一個倉庫裡",
+          "tag": "一體管理",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "測試腳本變專案檔",
+      "callout_body": "Bruno 開源且純本地執行，每支 API 腳本直接存進資料夾",
+      "code_lines": [
+        "project/",
+        "└── bruno/",
+        "    ├── convert-currency.bru",
+        "    └── send-invoice-email.bru"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "存成純文字檔案有什麼好處",
+        "因為檔案就在本地而且跟著 Git 走",
+        "Claude Code 或 Codex",
+        "可以直接讀懂你寫好的測試清單",
+        "你根本不用切視窗截圖貼給 AI 看",
+        "它自己就能看懂每個端點要帶什麼參數",
+        "該回傳什麼狀態碼"
+      ],
+      "spoken_clauses": [
+        "存成純文字檔案有什麼好處",
+        "因為檔案就在本地而且跟著Git走",
+        "Claude Code或Codex",
+        "可以直接讀懂你寫好的測試清單",
+        "你根本不用切視窗截圖貼給AI看",
+        "它自己就能看懂每個端點要帶什麼參數",
+        "該回傳什麼狀態碼"
+      ],
+      "spoken_paragraph": "存成純文字檔案有什麼好處？因為檔案就在本地而且跟著Git走，Claude Code或Codex可以直接讀懂你寫好的測試清單！你根本不用切視窗截圖貼給AI看，它自己就能看懂每個端點要帶什麼參數、該回傳什麼狀態碼。",
+      "visual_title": "純文字跟著 Git 讓 AI 直接讀",
+      "visual_subtitle": "免切視窗截圖貼圖，Claude Code 與 Codex 秒懂規格",
+      "badge_text": "AI 原生可讀",
+      "nodes": [
+        {
+          "label": "跟著 Git 版控",
+          "sub": "測試檔案隨程式碼同步追蹤異動",
+          "tag": "版本一致",
+          "metric": "502,864 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "AI 直接讀取",
+          "sub": "Claude Code 與 Codex 打開檔案就看",
+          "tag": "無縫協作",
+          "metric": "56,785 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "免切視窗截圖",
+          "sub": "不用一直複製貼上介面截圖給 AI",
+          "tag": "省時省力",
+          "metric": "1 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "看懂參數狀態碼",
+          "sub": "端點參數與 200 狀態碼一目瞭然",
+          "tag": "精準上下文",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省去截圖來回貼",
+      "callout_body": "測試清單跟著 Git 走，AI 直接讀懂參數與預期狀態碼",
+      "code_lines": [
+        "get {",
+        "  url: {{baseUrl}}/api/rates?from=USD&to=TWD",
+        "}",
+        "assert { res.status: eq 200 }"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "實際跑起來的節奏超爽快",
+        "像我們幫模板商店加上自動退款回收權限時",
+        "我會先請 Claude Code",
+        "在後端補上退款事件處理邏輯",
+        "同時讓它打開 Bruno 的測試集",
+        "把原本的匯率換算 API",
+        "跟寄信 API 全部重跑一遍"
+      ],
+      "spoken_clauses": [
+        "實際跑起來的節奏超爽快",
+        "像我們幫模板商店加上自動退款回收權限時",
+        "我會先請Claude Code",
+        "在後端補上退款事件處理邏輯",
+        "同時讓它打開Bruno的測試集",
+        "把原本的匯率換算API",
+        "跟寄信API全部重跑一遍"
+      ],
+      "spoken_paragraph": "實際跑起來的節奏超爽快。像我們幫模板商店加上自動退款回收權限時，我會先請Claude Code在後端補上退款事件處理邏輯，同時讓它打開Bruno的測試集，把原本的匯率換算API跟寄信API全部重跑一遍。",
+      "visual_title": "改退款同時重跑整套 Bruno 測試",
+      "visual_subtitle": "Claude Code 補完後端邏輯，順手重驗匯率與寄信 API",
+      "badge_text": "實戰回歸節奏",
+      "nodes": [
+        {
+          "label": "補退款權限邏輯",
+          "sub": "請 Claude Code 寫入退款回收處理",
+          "tag": "功能升級",
+          "metric": "56,785 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "開啟 Bruno 測試集",
+          "sub": "直接呼叫本地存好的全套 API 清單",
+          "tag": "一鍵觸發",
+          "metric": "1 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "重跑匯率 API",
+          "sub": "確認結帳頁美金轉臺幣沒被改壞",
+          "tag": "舊功能檢查",
+          "metric": "200 OK",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "重跑寄信 API",
+          "sub": "驗證發貨與通知信流程依然正常",
+          "tag": "舊功能檢查",
+          "metric": "200 OK",
+          "icon": "gmail",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "改完立刻全套重跑",
+      "callout_body": "補上退款回收權限的同時，把既有匯率與寄信全測過一遍",
+      "code_lines": [
+        "# 1. Claude Code 補上 charge.refunded 處理邏輯",
+        "# 2. 執行整套 Bruno 測試集驗證既有 API",
+        "bru run ./bruno --env local"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "question",
+      "clauses": [
+        "那 Stripe 的 Webhook 怎麼在本地測",
+        "總不能每次都真刷信用卡吧",
+        "這裡只要用 Stripe 官方的本地監聽工具",
+        "把測試事件轉發到你的電腦",
+        "就能一秒模擬付款成功、刷卡失敗或客人退款",
+        "完全不花半毛手續費"
+      ],
+      "spoken_clauses": [
+        "那Stripe的Webhook怎麼在本地測",
+        "總不能每次都真刷信用卡吧",
+        "這裡只要用Stripe官方的本地監聽工具",
+        "把測試事件轉發到你的電腦",
+        "就能一秒模擬付款成功、刷卡失敗或客人退款",
+        "完全不花半毛手續費"
+      ],
+      "spoken_paragraph": "那Stripe的Webhook怎麼在本地測？總不能每次都真刷信用卡吧？這裡只要用Stripe官方的本地監聽工具，把測試事件轉發到你的電腦，就能一秒模擬付款成功、刷卡失敗或客人退款，完全不花半毛手續費。",
+      "visual_title": "Stripe 本地監聽免刷卡測事件",
+      "visual_subtitle": "官方工具轉發測試事件到電腦，一秒模擬付款失敗退款",
+      "badge_text": "零手續費本地模擬",
+      "nodes": [
+        {
+          "label": "Stripe 本地監聽",
+          "sub": "官方工具將測試事件轉發至本機",
+          "tag": "官方工具",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "模擬付款成功",
+          "sub": "一秒觸發入帳事件驗證發貨流程",
+          "tag": "正向測試",
+          "metric": "1 秒模擬",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "模擬失敗與退款",
+          "sub": "輕鬆重現刷卡失敗或客人退款情境",
+          "tag": "異常演練",
+          "metric": "100 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "零真實手續費",
+          "sub": "全程免真刷信用卡完全零成本",
+          "tag": "免費測試",
+          "metric": "$0 手續費",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不花半毛手續費",
+      "callout_body": "用 Stripe 本地監聽轉發事件，一秒測完成功失敗與退款",
+      "code_lines": [
+        "stripe listen --forward-to localhost:3000/api/webhooks/stripe",
+        "stripe trigger checkout.session.completed",
+        "stripe trigger charge.refunded"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "我平常甚至會開兩個終端機做並行分工",
+        "一邊讓 Claude Code 修改退款權限與寄信模板",
+        "另一邊讓 Codex 盯著本地",
+        "Webhook 日誌跟 Bruno 測試報告",
+        "只要回傳狀態不是 200",
+        "就立刻把錯誤訊息抓出來修到過"
+      ],
+      "spoken_clauses": [
+        "我平常甚至會開兩個終端機做並行分工",
+        "一邊讓Claude Code修改退款權限與寄信模板",
+        "另一邊讓Codex盯著本地",
+        "Webhook日誌跟Bruno測試報告",
+        "只要回傳狀態不是兩百",
+        "就立刻把錯誤訊息抓出來修到過"
+      ],
+      "spoken_paragraph": "我平常甚至會開兩個終端機做並行分工。一邊讓Claude Code修改退款權限與寄信模板，另一邊讓Codex盯著本地Webhook日誌跟Bruno測試報告，只要回傳狀態不是兩百，就立刻把錯誤訊息抓出來修到過。",
+      "visual_title": "雙終端機並行分工自動修到過",
+      "visual_subtitle": "Claude Code 改權限與寄信，Codex 盯日誌與 200 報告",
+      "badge_text": "雙 Agent 並行流水線",
+      "nodes": [
+        {
+          "label": "雙終端機並行",
+          "sub": "同時開兩個視窗讓雙 AI 分頭合作",
+          "tag": "效率翻倍",
+          "metric": "2 條產線",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code 改碼",
+          "sub": "專責修改退款權限邏輯與寄信模板",
+          "tag": "開發視窗",
+          "metric": "100 HN pts",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 盯測報",
+          "sub": "緊盯本地 Webhook 日誌與 Bruno 報告",
+          "tag": "監控視窗",
+          "metric": "502,864 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "非 200 立刻修",
+          "sub": "只要狀態碼異常就抓出錯誤修到過",
+          "tag": "自動閉環",
+          "metric": "全數 200",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非 200 立刻抓錯修",
+      "callout_body": "一邊寫碼一邊盯 Webhook 日誌與 Bruno 報告，錯了馬上修",
+      "code_lines": [
+        "# Terminal 1 (Claude Code): 修改退款權限與寄信模板",
+        "# Terminal 2 (Codex): 監控 stripe listen 日誌 + bru run 報告",
+        "if (status !== 200) -> 抓出錯誤訊息並修到全綠"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與本地測",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "你看，把測試腳本留在本地變成程式碼",
+        "再搭上模擬 Webhook 事件",
+        "我們就從祈禱程式別出錯",
+        "變成每次改版都有客觀驗收標準",
+        "這套本地測試習慣一旦建立起來",
+        "之後專案越長越大",
+        "你一樣能放手讓 AI 幫你疊加新功能"
+      ],
+      "spoken_clauses": [
+        "你看，把測試腳本留在本地變成程式碼",
+        "再搭上模擬Webhook事件",
+        "我們就從祈禱程式別出錯",
+        "變成每次改版都有客觀驗收標準",
+        "這套本地測試習慣一旦建立起來",
+        "之後專案越長越大",
+        "你一樣能放手讓AI幫你疊加新功能"
+      ],
+      "spoken_paragraph": "你看，把測試腳本留在本地變成程式碼，再搭上模擬Webhook事件，我們就從祈禱程式別出錯，變成每次改版都有客觀驗收標準。這套本地測試習慣一旦建立起來，之後專案越長越大，你一樣能放手讓AI幫你疊加新功能！",
+      "visual_title": "建立客觀驗收標準安心長大",
+      "visual_subtitle": "測試腳本變程式碼搭模擬事件，專案變大也敢放手疊加",
+      "badge_text": "工程化驗收習慣",
+      "nodes": [
+        {
+          "label": "腳本變成程式碼",
+          "sub": "把測試資產留在本地專案長期累積",
+          "tag": "資產沉澱",
+          "metric": "100 HN pts",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "搭配模擬事件",
+          "sub": "結合本機 Webhook 完整演練真實流程",
+          "tag": "全鏈路測",
+          "metric": "502,864 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "客觀驗收標準",
+          "sub": "告別祈禱別出錯，改看測試全綠過關",
+          "tag": "量化品質",
+          "metric": "56,785 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "放手疊加功能",
+          "sub": "專案長大依然敢交給 AI 持續擴充",
+          "tag": "長期紅利",
+          "metric": "1 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別再祈禱程式沒錯",
+      "callout_body": "本地腳本加模擬事件建立客觀標準，專案越大越敢讓 AI 改",
+      "code_lines": [
+        "git add ./bruno/*.bru",
+        "bru run ./bruno && stripe trigger charge.refunded",
+        "# PASS: 全部端點 200 OK，安心發版"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這裡，很多朋友一定會問",
+        "市面上的 API 工具跟 AI 寫碼工具這麼多",
+        "到底該怎麼選、會不會花一堆冤枉錢",
+        "這章我直接把我自己每天實測的",
+        "生態位拉出來對比",
+        "幫你一次把工具跟預算分工看清楚"
+      ],
+      "spoken_clauses": [
+        "聊到這裡，很多朋友一定會問",
+        "市面上的API工具跟AI寫碼工具這麼多",
+        "到底該怎麼選、會不會花一堆冤枉錢",
+        "這章我直接把我自己每天實測的",
+        "生態位拉出來對比",
+        "幫你一次把工具跟預算分工看清楚"
+      ],
+      "spoken_paragraph": "聊到這裡，很多朋友一定會問，市面上的API工具跟AI寫碼工具這麼多，到底該怎麼選、會不會花一堆冤枉錢？這章我直接把我自己每天實測的生態位拉出來對比，幫你一次把工具跟預算分工看清楚。",
+      "visual_title": "API 與 AI 工具生態位對比",
+      "visual_subtitle": "每天實測拆解工具定位與預算分工，幫你少花冤枉錢",
+      "badge_text": "選型與預算分工",
+      "nodes": [
+        {
+          "label": "API 測試工具",
+          "sub": "拆解雲端老牌與本地開源的差異",
+          "tag": "測試層",
+          "metric": "502,864 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "AI 寫碼工具",
+          "sub": "盤點日常寫碼與除錯的最適搭配",
+          "tag": "執行層",
+          "metric": "56,785 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "生態位分工",
+          "sub": "確認每套工具各自最擅長的定位",
+          "tag": "精準組合",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "省下冤枉預算",
+          "sub": "避開重複訂閱與不必要的付費牆",
+          "tag": "成本控管",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看清定位不亂花錢",
+      "callout_body": "把 API 測試與 AI 寫碼工具擺上檯面比，一次搞懂怎麼配",
+      "code_lines": [
+        "# 比較維度：API 測試工具 vs AI 寫碼主力",
+        "# 評估核心：介面輕重 / 雲端限制 / Git 整合 / 預算成本"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先比 API 測試工具",
+        "大家最常聽到的 Postman 雲端協作很強",
+        "像 APILayer，甚至提供 60 秒內就能複製上手的",
+        "Postman 集合，但對個人開發者來說",
+        "Postman 介面偏重",
+        "帳號同步跟付費牆有時候也挺煩人"
+      ],
+      "spoken_clauses": [
+        "先比API測試工具",
+        "大家最常聽到的Postman雲端協作很強",
+        "像APILayer，甚至提供六十秒內就能複製上手的",
+        "Postman集合，但對個人開發者來說",
+        "Postman介面偏重",
+        "帳號同步跟付費牆有時候也挺煩人"
+      ],
+      "spoken_paragraph": "先比API測試工具：大家最常聽到的Postman雲端協作很強，像APILayer甚至提供六十秒內就能複製上手的Postman集合。但對個人開發者來說，Postman介面偏重，帳號同步跟付費牆有時候也挺煩人。",
+      "visual_title": "Postman 雲端強但對個人偏重",
+      "visual_subtitle": "APILayer 支援 60 秒上手集合，但同步與付費牆略煩人",
+      "badge_text": "60 秒上手 vs 介面偏重",
+      "nodes": [
+        {
+          "label": "Postman 雲端強",
+          "sub": "老牌工具在多人團隊協作生態成熟",
+          "tag": "核心優勢",
+          "metric": "56,785 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "60 秒快速上手",
+          "sub": "APILayer 提供現成集合一分鐘複製",
+          "tag": "真實數據",
+          "metric": "< 60 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "個人介面偏重",
+          "sub": "對獨立開發者來說功能過多較厚重",
+          "tag": "使用體感",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "同步與付費牆",
+          "sub": "強制雲端帳號同步與進階收費門檻",
+          "tag": "主要痛點",
+          "metric": "100 HN pts",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "團隊強個人略嫌重",
+      "callout_body": "Postman 雲端協作與範本豐富，但帳號同步與付費牆較幹擾",
+      "code_lines": [
+        "# APILayer 官方提供 Postman Collection",
+        "# Fork 集合後 < 60 秒即可發送測試請求"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "相比之下，本地開源的 Bruno 輕快太多了",
+        "完全免雲端同步",
+        "而且免費開源沒有團隊人頭費壓力",
+        "更重要的是它天生為 Git 跟 AI Agent 設計",
+        "只要你習慣用 Claude Code 或 Codex 寫專案",
+        "Bruno 幾乎是無腦首選"
+      ],
+      "spoken_clauses": [
+        "相比之下，本地開源的Bruno輕快太多了",
+        "完全免雲端同步",
+        "而且免費開源沒有團隊人頭費壓力",
+        "更重要的是它天生為Git跟AI Agent設計",
+        "只要你習慣用Claude Code或Codex寫專案",
+        "Bruno幾乎是無腦首選"
+      ],
+      "spoken_paragraph": "相比之下，本地開源的Bruno輕快太多了，完全免雲端同步，而且免費開源沒有團隊人頭費壓力。更重要的是它天生為Git跟AI Agent設計，只要你習慣用Claude Code或Codex寫專案，Bruno幾乎是無腦首選。",
+      "visual_title": "Bruno 為 Git 與 AI Agent 而生",
+      "visual_subtitle": "免費開源免雲端同步，搭配 Claude Code 與 Codex 首選",
+      "badge_text": "AI 開發無腦首選",
+      "nodes": [
+        {
+          "label": "本地開源輕快",
+          "sub": "啟動迅速且完全不需強制雲端同步",
+          "tag": "極致輕量",
+          "metric": "1 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "免團隊人頭費",
+          "sub": "開源免費使用沒有訂閱擴編壓力",
+          "tag": "成本優勢",
+          "metric": "$0 開源",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "天生為 Git 設計",
+          "sub": "測試集即程式碼，完美融入開發流",
+          "tag": "Git 原生",
+          "metric": "100 HN pts",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "搭 AI Agent 首選",
+          "sub": "用 Claude Code 或 Codex 開發最順手",
+          "tag": "黃金組合",
+          "metric": "502,864 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輕快開源絕配 AI",
+      "callout_body": "免雲端無人頭費且原生支援 Git，搭 AI 寫專案最順手",
+      "code_lines": [
+        "brew install --cask bruno",
+        "# 本地開源免費 + 原生 Git 版控 + AI Agent 直接讀寫"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來是找外部 API 的好幫手",
+        "GitHub 上有一個超過 502,864 顆星",
+        "56,785 個 Fork 的開源清單叫 public-apis",
+        "裡面把全球免費 API 分類整理好",
+        "從天氣、金融到地理資訊通通找得到，練手超方便"
+      ],
+      "spoken_clauses": [
+        "再來是找外部API的好幫手",
+        "GitHub上有一個超過五十萬三千顆星",
+        "五萬六千七百八十五個Fork的開源清單叫public apis",
+        "裡面把全球免費API分類整理好",
+        "從天氣、金融到地理資訊通通找得到，練手超方便"
+      ],
+      "spoken_paragraph": "再來是找外部API的好幫手。GitHub上有一個超過五十萬三千顆星、五萬六千七百八十五個Fork的開源清單叫public apis，裡面把全球免費API分類整理好，從天氣、金融到地理資訊通通找得到，練手超方便。",
+      "visual_title": "找外部資源必看 public-apis",
+      "visual_subtitle": "502,864 顆星開源清單，分類整理全球免費 API",
+      "badge_text": "502,864 ★ 開源資源庫",
+      "nodes": [
+        {
+          "label": "public-apis",
+          "sub": "收錄全球免費公開 API 清單",
+          "tag": "開源清單",
+          "metric": "502,864 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "社群活躍維護",
+          "sub": "全球開發者持續更新與分類",
+          "tag": "社群規模",
+          "metric": "56,785 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "多元應用分類",
+          "sub": "涵蓋天氣金融與地理資訊介面",
+          "tag": "實戰題材",
+          "metric": "502,864 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Python 結構整理",
+          "sub": "目錄清楚好查，適合新手練手",
+          "tag": "主要語言",
+          "metric": "56,785 Forks",
+          "icon": "python",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "練手起點首選",
+      "callout_body": "免到處盲搜文件，直接按天氣金融分類挑選免費介面",
+      "code_lines": [
+        "git clone https://github.com/public-apis/public-apis",
+        "# 分類：Weather / Finance / Geocoding / Media"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "如果你不想每個服務都各",
+        "辦一個帳號管理一堆金鑰",
+        "也可以直接看 APILayer",
+        "它主打一個帳號、一把 API Key 通吃金融",
+        "天氣與媒體等資料 API",
+        "已有超過 211,000 名開發者在用",
+        "而且每個 API 都有免綁卡免費方案"
+      ],
+      "spoken_clauses": [
+        "如果你不想每個服務都各",
+        "辦一個帳號管理一堆金鑰",
+        "也可以直接看APILayer",
+        "它主打一個帳號、一把API Key通吃金融",
+        "天氣與媒體等資料API",
+        "已有超過二十一萬一千名開發者在用",
+        "而且每個API都有免綁卡免費方案"
+      ],
+      "spoken_paragraph": "如果你不想每個服務都各辦一個帳號管理一堆金鑰，也可以直接看APILayer。它主打一個帳號、一把API Key通吃金融、天氣與媒體等資料API，已有超過二十一萬一千名開發者在用，而且每個API都有免綁卡免費方案。",
+      "visual_title": "APILayer 一把金鑰通吃資料",
+      "visual_subtitle": "單一帳號整合金融天氣媒體 API，免綁卡即用",
+      "badge_text": "211,000+ 開發者採用",
+      "nodes": [
+        {
+          "label": "單一帳號管理",
+          "sub": "一把 API Key 呼叫多項官方資料",
+          "tag": "統一金鑰",
+          "metric": "100 HN pts",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "多領域資料源",
+          "sub": "支援金融匯率、天氣與媒體搜尋",
+          "tag": "資料類型",
+          "metric": "502,864 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "開發者信賴度",
+          "sub": "生產環境穩定運作的資料平台",
+          "tag": "採用規模",
+          "metric": "211,000 人",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "免綁卡免費版",
+          "sub": "每個 API 皆提供免費額度測試",
+          "tag": "零門檻",
+          "metric": "$0 起步",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省去金鑰管理",
+      "callout_body": "不用每接一個服務就辦新帳號，所有資料介面都有免費方案",
+      "code_lines": [
+        "curl -H 'apikey: YOUR_APILAYER_KEY' \\",
+        "  https://api.apilayer.com/exchangerates_data/latest"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "接著講 AI 寫碼工具的日常分工",
+        "我自己每天同時混用 Claude Code 跟 Codex",
+        "月費各自落在 $20 起跳的訂閱區間",
+        "Claude Code 很擅長理解整個專案脈絡",
+        "幫你從零規劃 Stripe Webhook 架構與除錯"
+      ],
+      "spoken_clauses": [
+        "接著講AI寫碼工具的日常分工",
+        "我自己每天同時混用Claude Code跟Codex",
+        "月費各自落在二十美金起跳的訂閱區間",
+        "Claude Code很擅長理解整個專案脈絡",
+        "幫你從零規劃Stripe Webhook架構與除錯"
+      ],
+      "spoken_paragraph": "接著講AI寫碼工具的日常分工。我自己每天同時混用Claude Code跟Codex，月費各自落在二十美金起跳的訂閱區間。Claude Code很擅長理解整個專案脈絡，幫你從零規劃Stripe Webhook架構與除錯。",
+      "visual_title": "Claude Code 與 Codex 分工",
+      "visual_subtitle": "各自 $20 月費起跳，依專長搭配架構規劃與除錯",
+      "badge_text": "$20 訂閱雙主力混用",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "擅長全局理解專案結構與規劃",
+          "tag": "架構規劃",
+          "metric": "$20 起",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 協作",
+          "sub": "日常並用分擔明確的開發任務",
+          "tag": "平行分工",
+          "metric": "$20 起",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Stripe 架構",
+          "sub": "從零設計 Webhook 端點與資料流",
+          "tag": "實戰應用",
+          "metric": "1 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "脈絡規劃主力",
+      "callout_body": "Claude Code 讀懂整個專案脈絡，從零搭起金流架構",
+      "code_lines": [
+        "claude '規劃 Stripe Webhook 接收端點與錯誤重試架構'",
+        "# 跨檔案理解專案脈絡與除錯"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "而 Codex 我特別喜歡拿它來跑明確的",
+        "規格實作跟自動化測試",
+        "例如照著 Bruno 腳本批量補齊邊界測試",
+        "或把 APILayer 的回傳格式轉成乾淨的資料結構",
+        "兩邊各司其職，出錯率比只靠單一工具低非常多"
+      ],
+      "spoken_clauses": [
+        "而Codex我特別喜歡拿它來跑明確的",
+        "規格實作跟自動化測試",
+        "例如照著Bruno腳本批量補齊邊界測試",
+        "或把APILayer的回傳格式轉成乾淨的資料結構",
+        "兩邊各司其職，出錯率比只靠單一工具低非常多"
+      ],
+      "spoken_paragraph": "而Codex我特別喜歡拿它來跑明確的規格實作跟自動化測試，例如照著Bruno腳本批量補齊邊界測試，或把APILayer的回傳格式轉成乾淨的資料結構。兩邊各司其職，出錯率比只靠單一工具低非常多！",
+      "visual_title": "Codex 專攻規格實作與測試",
+      "visual_subtitle": "照 Bruno 腳本補齊邊界測試，雙工具大幅降低出錯",
+      "badge_text": "雙工具各司其職",
+      "nodes": [
+        {
+          "label": "Codex 規格實作",
+          "sub": "依明確規格高速產出穩定程式碼",
+          "tag": "精準執行",
+          "metric": "56,785 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Bruno 邊界測試",
+          "sub": "對照本地腳本批量補齊異常案例",
+          "tag": "測試覆蓋",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "轉換資料結構",
+          "sub": "將 APILayer 回傳整理成乾淨格式",
+          "tag": "資料清洗",
+          "metric": "2 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "雙工具互補",
+          "sub": "規劃與實作分開跑，大幅降出錯",
+          "tag": "實測心得",
+          "metric": "100 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "出錯率明顯降低",
+      "callout_body": "把規格實作與格式轉換交給 Codex，比單一工具更穩",
+      "code_lines": [
+        "codex '依 Bruno 腳本補齊 Webhook 邊界測試案例'",
+        "# 轉換 APILayer JSON 為強型別資料結構"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "最後一定要釐清 MCP 的位置",
+        "很多人以為有了 MCP 就不用懂",
+        "API 跟 Webhook，其實完全相反",
+        "MCP 比較像專門給 AI 插的標準轉接頭",
+        "方便模型直接呼叫外部工具",
+        "但轉接頭背後跑的底層血管",
+        "依然是 API 跟 Webhook"
+      ],
+      "spoken_clauses": [
+        "最後一定要釐清MCP的位置",
+        "很多人以為有了MCP就不用懂",
+        "API跟Webhook，其實完全相反",
+        "MCP比較像專門給AI插的標準轉接頭",
+        "方便模型直接呼叫外部工具",
+        "但轉接頭背後跑的底層血管",
+        "依然是API跟Webhook"
+      ],
+      "spoken_paragraph": "最後一定要釐清MCP的位置！很多人以為有了MCP就不用懂API跟Webhook，其實完全相反。MCP比較像專門給AI插的標準轉接頭，方便模型直接呼叫外部工具。但轉接頭背後跑的底層血管，依然是API跟Webhook。",
+      "visual_title": "釐清 MCP 與底層的關係",
+      "visual_subtitle": "MCP 是給 AI 用的標準轉接頭，底層依然靠 API 與 Webhook",
+      "badge_text": "MCP 不是取代 API",
+      "nodes": [
+        {
+          "label": "MCP 轉接頭",
+          "sub": "讓 AI 模型能統一呼叫外部工具",
+          "tag": "標準介面",
+          "metric": "1 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "底層 API 請求",
+          "sub": "實際執行資料查詢與寫入的主血管",
+          "tag": "主動傳輸",
+          "metric": "2 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "Webhook 推播",
+          "sub": "負責非同步事件的即時通知回報",
+          "tag": "被動接收",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "轉接頭與底層血管",
+      "callout_body": "有 MCP 更要懂 API 與 Webhook，否則斷線時完全無從查起",
+      "code_lines": [
+        "AI Model -> [MCP 標準轉接頭] -> REST API / Webhook",
+        "# MCP 封裝呼叫介面，底層傳輸仍走 HTTP 協定"
+      ],
+      "pipeline_steps": [
+        "點餐與外送通知",
+        "自動收款發貨案例",
+        "指揮 AI 一次接好",
+        "疊加功能與本地測",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for API & Webhook, strictly no text or letters",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "寫完功能、本地測試也都綠燈通過了",
+        "千萬別急著把網址丟出去收單",
+        "我自己在做 Vibe Coding 專案時",
+        "看過太多新手在最後一哩路翻車",
+        "上線對外開放前",
+        "這 3 個安全防呆檢查你一定要逐項打勾"
+      ],
+      "spoken_clauses": [
+        "寫完功能、本地測試也都綠燈通過了",
+        "千萬別急著把網址丟出去收單",
+        "我自己在做Vibe Coding專案時",
+        "看過太多新手在最後一哩路翻車",
+        "上線對外開放前",
+        "這三個安全防呆檢查你一定要逐項打勾"
+      ],
+      "spoken_paragraph": "寫完功能、本地測試也都綠燈通過了，千萬別急著把網址丟出去收單！我自己在做Vibe Coding專案時，看過太多新手在最後一哩路翻車。上線對外開放前，這三個安全防呆檢查你一定要逐項打勾。",
+      "visual_title": "上線對外前必查 3 件事",
+      "visual_subtitle": "本地綠燈不等於能收單，最後一哩路的安全防呆清單",
+      "badge_text": "上線前 3 項安全檢查",
+      "nodes": [
+        {
+          "label": "環境變數防護",
+          "sub": "徹底隔離金鑰，防止前端外洩",
+          "tag": "檢查 1",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "簽章安全驗證",
+          "sub": "確認通知真由金流平台發出",
+          "tag": "檢查 2",
+          "metric": "100 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "額度重送防呆",
+          "sub": "設帳單上限並過濾重複付款通知",
+          "tag": "檢查 3",
+          "metric": "502,864 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "避免最後一哩翻車",
+      "callout_body": "正式開放收單前，務必逐項打勾這 3 個核心防呆機制",
+      "code_lines": [
+        "[ ] 1. API Key 移入後端 .env 並排除 Git",
+        "[ ] 2. 驗證 Webhook 數位簽章防偽造",
+        "[ ] 3. 設定每月額度上限與重複事件過濾"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S7"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一件事，絕對不要把 API Key 寫死在前端程式碼裡",
+        "不管你是串 APILayer 還是寄信服務",
+        "只要金鑰出現在瀏覽器看得到的檔案",
+        "有心人按個右鍵檢視原始碼就能把你的",
+        "金鑰整把端走，拿去狂刷你的額度"
+      ],
+      "spoken_clauses": [
+        "第一件事，絕對不要把API Key寫死在前端程式碼裡",
+        "不管你是串APILayer還是寄信服務",
+        "只要金鑰出現在瀏覽器看得到的檔案",
+        "有心人按個右鍵檢視原始碼就能把你的",
+        "金鑰整把端走，拿去狂刷你的額度"
+      ],
+      "spoken_paragraph": "第一件事，絕對不要把API Key寫死在前端程式碼裡！不管你是串APILayer還是寄信服務，只要金鑰出現在瀏覽器看得到的檔案，有心人按個右鍵檢視原始碼就能把你的金鑰整把端走，拿去狂刷你的額度。",
+      "visual_title": "禁忌一：金鑰寫死在前端",
+      "visual_subtitle": "瀏覽器右鍵檢視原始碼就能端走金鑰，瞬間刷爆額度",
+      "badge_text": "新手最常踩雷點",
+      "nodes": [
+        {
+          "label": "切勿寫死前端",
+          "sub": "APILayer 或寄信金鑰禁放網頁端",
+          "tag": "高風險",
+          "metric": "100 HN pts",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "原始碼全都露",
+          "sub": "瀏覽器右鍵檢視就能直接抄走",
+          "tag": "外洩途徑",
+          "metric": "1 秒曝光",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "額度慘遭盜刷",
+          "sub": "有心人拿金鑰狂打 API 產生帳單",
+          "tag": "嚴重後果",
+          "metric": "56,785 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "前端檔案全員可見",
+      "callout_body": "只要金鑰出現在瀏覽器端，任何人都能直接複製盜用",
+      "code_lines": [
+        "// 危險寫法！千萬別放在前端程式碼",
+        "const API_KEY = 'sk_live_51Nxxxxxxxxxx'; // 右鍵即可看光"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "正確做法超簡單",
+        "把所有金鑰統統放進伺服器端的環境變數檔案",
+        "也就是常見的 .env 檔",
+        "並且確認它已經加進忽略清單",
+        "絕不推上公開 GitHub",
+        "如果你是用 Claude Code 開發",
+        "記得在提示詞裡",
+        "明講金鑰一律走後端環境變數讀取"
+      ],
+      "spoken_clauses": [
+        "正確做法超簡單",
+        "把所有金鑰統統放進伺服器端的環境變數檔案",
+        "也就是常見的.env檔",
+        "並且確認它已經加進忽略清單",
+        "絕不推上公開GitHub",
+        "如果你是用Claude Code開發",
+        "記得在提示詞裡",
+        "明講金鑰一律走後端環境變數讀取"
+      ],
+      "spoken_paragraph": "正確做法超簡單：把所有金鑰統統放進伺服器端的環境變數檔案，也就是常見的.env檔，並且確認它已經加進忽略清單，絕不推上公開GitHub！如果你是用Claude Code開發，記得在提示詞裡明講金鑰一律走後端環境變數讀取。",
+      "visual_title": "正確做法：後端 .env 保管金鑰",
+      "visual_subtitle": "金鑰存伺服器環境變數並加入 .gitignore，絕不推上 GitHub",
+      "badge_text": "環境變數標準防護",
+      "nodes": [
+        {
+          "label": "伺服器 .env",
+          "sub": "將所有 API Key 集中存放在後端",
+          "tag": "安全存放",
+          "metric": "502,864 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "加入忽略清單",
+          "sub": "確認 .env 寫進 .gitignore 檔案",
+          "tag": "版本防呆",
+          "metric": "56,785 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "禁推公開庫",
+          "sub": "絕對避免把真實金鑰上傳 GitHub",
+          "tag": "外洩防護",
+          "metric": "1 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 明確規範",
+          "sub": "在提示詞指定一律後端變數讀取",
+          "tag": "AI 開發",
+          "metric": "2 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "提示詞先講清楚",
+      "callout_body": "請 Claude Code 寫程式時，直接要求金鑰一律走後端讀取",
+      "code_lines": [
+        "echo '.env' >> .gitignore",
+        "const key = process.env.APILAYER_KEY; // 僅限後端讀取"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "第二件事，一定要驗證 Webhook 的數位簽章",
+        "你想想看，既然你的伺服器開了一個公開 HTTPS",
+        "端點等 Stripe 傳通知",
+        "那如果駭客自己偽造一封假通知",
+        "謊稱某筆訂單已經付款成功",
+        "你的系統會不會傻傻直接發貨"
+      ],
+      "spoken_clauses": [
+        "第二件事，一定要驗證Webhook的數位簽章",
+        "你想想看，既然你的伺服器開了一個公開HTTPS",
+        "端點等Stripe傳通知",
+        "那如果駭客自己偽造一封假通知",
+        "謊稱某筆訂單已經付款成功",
+        "你的系統會不會傻傻直接發貨"
+      ],
+      "spoken_paragraph": "第二件事，一定要驗證Webhook的數位簽章！你想想看，既然你的伺服器開了一個公開HTTPS端點等Stripe傳通知，那如果駭客自己偽造一封假通知，謊稱某筆訂單已經付款成功，你的系統會不會傻傻直接發貨？",
+      "visual_title": "禁忌二：不驗 Webhook 簽章",
+      "visual_subtitle": "公開 HTTPS 端點若不驗明正身，駭客能偽造付款通知",
+      "badge_text": "公開端點防偽造",
+      "nodes": [
+        {
+          "label": "公開 HTTPS 端點",
+          "sub": "伺服器開門等待 Stripe 傳送通知",
+          "tag": "接收入口",
+          "metric": "56,785 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "偽造付款通知",
+          "sub": "駭客自行發送假訂單已付款封包",
+          "tag": "攻擊手法",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "系統誤判發貨",
+          "sub": "未驗證來源就直接開通會員權限",
+          "tag": "營運損失",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "防假通知騙發貨",
+      "callout_body": "任何人都看得到公開網址，沒驗簽章等於大門敞開",
+      "code_lines": [
+        "POST https://yourdomain.com/webhook/stripe",
+        "{ 'type': 'payment_intent.succeeded' } // 駭客偽造請求！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "這可不是危言聳聽",
+        "所以 Stripe 官方文件才會反覆強調簽章驗證",
+        "你只要請 AI 用 Stripe 給的",
+        "Webhook 密鑰核對每一筆進來的標頭簽章",
+        "驗不過就直接拒收",
+        "這樣就能確保只有真正的",
+        "金流系統能觸發開通權限"
+      ],
+      "spoken_clauses": [
+        "這可不是危言聳聽",
+        "所以Stripe官方文件才會反覆強調簽章驗證",
+        "你只要請AI用Stripe給的",
+        "Webhook密鑰核對每一筆進來的標頭簽章",
+        "驗不過就直接拒收",
+        "這樣就能確保只有真正的",
+        "金流系統能觸發開通權限"
+      ],
+      "spoken_paragraph": "這可不是危言聳聽！所以Stripe官方文件才會反覆強調簽章驗證。你只要請AI用Stripe給的Webhook密鑰核對每一筆進來的標頭簽章，驗不過就直接拒收，這樣就能確保只有真正的金流系統能觸發開通權限。",
+      "visual_title": "用 Stripe 密鑰核對標頭簽章",
+      "visual_subtitle": "每筆通知先比對數位簽章，驗證不通過一律直接拒收",
+      "badge_text": "Stripe 官方必做規範",
+      "nodes": [
+        {
+          "label": "Webhook 密鑰",
+          "sub": "使用 Stripe 後台核發的專屬密鑰",
+          "tag": "驗證憑證",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "核對標頭簽章",
+          "sub": "比對每筆請求的 stripe-signature",
+          "tag": "加密驗身",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "異常直接拒收",
+          "sub": "驗不過立刻回傳 400 阻斷執行",
+          "tag": "安全防線",
+          "metric": "100 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只放行真金流",
+      "callout_body": "請 AI 補上簽章驗證程式碼，確保真付款才開通權限",
+      "code_lines": [
+        "const event = stripe.webhooks.constructEvent(",
+        "  req.body, req.headers['stripe-signature'], WEBHOOK_SECRET",
+        ");"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三件事，設定額度上限跟出錯退回機制",
+        "API 呼叫只要遇到程式寫出無窮迴圈",
+        "一個晚上就能把你的免費額度刷爆",
+        "甚至產生高額帳單",
+        "所以不管是雲端平台還是 API 後台",
+        "上線前務必先設好每月用量上限與超額警報"
+      ],
+      "spoken_clauses": [
+        "第三件事，設定額度上限跟出錯退回機制",
+        "API呼叫只要遇到程式寫出無窮迴圈",
+        "一個晚上就能把你的免費額度刷爆",
+        "甚至產生高額帳單",
+        "所以不管是雲端平台還是API後台",
+        "上線前務必先設好每月用量上限與超額警報"
+      ],
+      "spoken_paragraph": "第三件事，設定額度上限跟出錯退回機制。API呼叫只要遇到程式寫出無窮迴圈，一個晚上就能把你的免費額度刷爆，甚至產生高額帳單！所以不管是雲端平台還是API後台，上線前務必先設好每月用量上限與超額警報。",
+      "visual_title": "防呆三：額度上限與超額警報",
+      "visual_subtitle": "程式寫出無窮迴圈一晚就刷爆額度，上線前必設上限",
+      "badge_text": "荷包止血防線",
+      "nodes": [
+        {
+          "label": "防範無窮迴圈",
+          "sub": "避免程式失控整晚狂打 API 介面",
+          "tag": "常見意外",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "設定每月上限",
+          "sub": "在雲端與 API 後台鎖死最高花費",
+          "tag": "成本控管",
+          "metric": "100 HN pts",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "開啟超額警報",
+          "sub": "異常暴衝時即時通知並退回重試",
+          "tag": "即時預警",
+          "metric": "502,864 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先設煞車再上線",
+      "callout_body": "雲端平台與 API 後台都要設好每月上限與警報通知",
+      "code_lines": [
+        "Monthly_Budget_Cap = $20",
+        "Alert_Threshold = 80%  # 觸發警報與退避重試"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "另外別忘了防呆重送",
+        "也就是處理重複事件",
+        "有時候網路抖動",
+        "Stripe",
+        "可能會把同一筆付款成功通知連續推兩次過來",
+        "如果沒在資料庫先檢查這筆訂單是否已開通",
+        "客人就會一次收到兩封重複確認信，體驗瞬間扣分"
+      ],
+      "spoken_clauses": [
+        "另外別忘了防呆重送",
+        "也就是處理重複事件",
+        "有時候網路抖動",
+        "Stripe",
+        "可能會把同一筆付款成功通知連續推兩次過來",
+        "如果沒在資料庫先檢查這筆訂單是否已開通",
+        "客人就會一次收到兩封重複確認信，體驗瞬間扣分"
+      ],
+      "spoken_paragraph": "另外別忘了防呆重送，也就是處理重複事件。有時候網路抖動，Stripe可能會把同一筆付款成功通知連續推兩次過來。如果沒在資料庫先檢查這筆訂單是否已開通，客人就會一次收到兩封重複確認信，體驗瞬間扣分。",
+      "visual_title": "進階防呆：處理重複推播事件",
+      "visual_subtitle": "網路抖動可能導致通知重送，資料庫先查狀態再執行",
+      "badge_text": "防重複開通與寄信",
+      "nodes": [
+        {
+          "label": "網路抖動重送",
+          "sub": "Stripe 可能連續推兩次同筆付款",
+          "tag": "真實情境",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "neutral"
+        },
+        {
+          "label": "查資料庫狀態",
+          "sub": "開通前先確認該筆訂單處理進度",
+          "tag": "防呆邏輯",
+          "metric": "502,864 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "避免重複寄信",
+          "sub": "已開通就直接略過，顧好客人體驗",
+          "tag": "體驗保護",
+          "metric": "56,785 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "冪等性基本防呆",
+      "callout_body": "先查訂單是否已開通，避免客人連收兩封確認信扣分",
+      "code_lines": [
+        "const order = await db.orders.findUnique({ where: { id } });",
+        "if (order.status === 'PAID') return res.status(200).end();"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前必查三件事",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "把環境變數保護、Webhook 簽章驗證",
+        "還有用量上限與防重複處理這 3 件事顧好",
+        "你的專案就已經比網路上 80%",
+        "隨手部署的實驗品安全得多",
+        "這些防呆不用自己硬背",
+        "直接存成給 AI 的上線前檢查清單就搞定"
+      ],
+      "spoken_clauses": [
+        "把環境變數保護、Webhook簽章驗證",
+        "還有用量上限與防重複處理這三件事顧好",
+        "你的專案就已經比網路上百分之八十",
+        "隨手部署的實驗品安全得多",
+        "這些防呆不用自己硬背",
+        "直接存成給AI的上線前檢查清單就搞定"
+      ],
+      "spoken_paragraph": "把環境變數保護、Webhook簽章驗證，還有用量上限與防重複處理這三件事顧好，你的專案就已經比網路上百分之八十隨手部署的實驗品安全得多。這些防呆不用自己硬背，直接存成給AI的上線前檢查清單就搞定！",
+      "visual_title": "3 項防呆勝過 80% 實驗品",
+      "visual_subtitle": "不用死背細節，直接存成給 AI 的上線前標準檢查清單",
+      "badge_text": "超越 80% 隨手部署專案",
+      "nodes": [
+        {
+          "label": "環境變數保護",
+          "sub": "金鑰全放後端，不進前端與公開庫",
+          "tag": "防線 1",
+          "metric": "502,864 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 簽章",
+          "sub": "每筆通知核對密鑰，拒絕偽造請求",
+          "tag": "防線 2",
+          "metric": "56,785 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "上限與防重複",
+          "sub": "控管帳單風險並攔截重複推播",
+          "tag": "防線 3",
+          "metric": "1 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "存成 AI 清單",
+          "sub": "固化成每次部署前的必跑提示詞",
+          "tag": "實戰習慣",
+          "metric": "勝過 80%",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "存成 AI 檢查表",
+      "callout_body": "每次上線前貼給 AI 逐項體檢，穩定度立刻高一截",
+      "code_lines": [
+        "# PRE_LAUNCH_CHECKLIST.md",
+        "1. env 隔離  2. 簽章驗證  3. 額度上限與防重送"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S7"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "走到最後一章，我們一起退後一步",
+        "把你現在手上的這張現代開發地圖整個拼起來",
+        "其實不管 AI 工具怎麼進化",
+        "一個能真正幫你賺錢、解決問題的數位產品",
+        "底層核心就是前端畫面、資料庫、API",
+        "Webhook 跟 MCP 這五塊拼圖"
+      ],
+      "spoken_clauses": [
+        "走到最後一章，我們一起退後一步",
+        "把你現在手上的這張現代開發地圖整個拼起來",
+        "其實不管AI工具怎麼進化",
+        "一個能真正幫你賺錢、解決問題的數位產品",
+        "底層核心就是前端畫面、資料庫、API",
+        "Webhook跟MCP這五塊拼圖"
+      ],
+      "spoken_paragraph": "走到最後一章，我們一起退後一步，把你現在手上的這張現代開發地圖整個拼起來。其實不管AI工具怎麼進化，一個能真正幫你賺錢、解決問題的數位產品，底層核心就是前端畫面、資料庫、API、Webhook跟MCP這五塊拼圖。",
+      "visual_title": "現代數位產品的五塊拼圖",
+      "visual_subtitle": "不管 AI 怎麼進化，能賺錢的產品都離不開這五個核心",
+      "badge_text": "現代開發全景地圖",
+      "nodes": [
+        {
+          "label": "前端與資料庫",
+          "sub": "承載互動畫面與所有訂單會員紀錄",
+          "tag": "產品核心",
+          "metric": "拼圖 1-2",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "API 主動請求",
+          "sub": "向外部服務查詢與交換即時資料",
+          "tag": "主動串接",
+          "metric": "拼圖 3",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 通知",
+          "sub": "關鍵事件發生時即時回報伺服器",
+          "tag": "被動回報",
+          "metric": "拼圖 4",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 標準介面",
+          "sub": "讓 AI 助手順暢接入所有外部流程",
+          "tag": "AI 橋樑",
+          "metric": "拼圖 5",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看清底層全局",
+      "callout_body": "前端、資料庫、API、Webhook 與 MCP 拼出完整系統",
+      "code_lines": [
+        "[前端畫面] <-> [資料庫] <-> [API / Webhook] <-> [MCP / AI]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "前端負責讓客人看得見點得到",
+        "資料庫負責記住訂單跟會員權限",
+        "API 負責幫你主動向外部服務點餐拿資料",
+        "Webhook 負責在關鍵事件發生時主動回報兜底",
+        "而 MCP 則是讓你的 AI",
+        "助手能順暢接手這些流程的標準介面"
+      ],
+      "spoken_clauses": [
+        "前端負責讓客人看得見點得到",
+        "資料庫負責記住訂單跟會員權限",
+        "API負責幫你主動向外部服務點餐拿資料",
+        "Webhook負責在關鍵事件發生時主動回報兜底",
+        "而MCP則是讓你的AI",
+        "助手能順暢接手這些流程的標準介面"
+      ],
+      "spoken_paragraph": "前端負責讓客人看得見點得到，資料庫負責記住訂單跟會員權限，API負責幫你主動向外部服務點餐拿資料，Webhook負責在關鍵事件發生時主動回報兜底。而MCP則是讓你的AI助手能順暢接手這些流程的標準介面。",
+      "visual_title": "五塊拼圖各司其職的分工表",
+      "visual_subtitle": "一句白話記住前端、資料庫、API、Webhook 與 MCP 的角色",
+      "badge_text": "白話分工一次記牢",
+      "nodes": [
+        {
+          "label": "前端與資料庫",
+          "sub": "客人看得到點得到，系統記住權限",
+          "tag": "介面與記憶",
+          "metric": "門面+帳本",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "API 對外點餐",
+          "sub": "主動向外部服務發送請求拿資料",
+          "tag": "主動出擊",
+          "metric": "2 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 回報",
+          "sub": "付款完成等事件發生時主動兜底",
+          "tag": "事件推播",
+          "metric": "100 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 銜接流程",
+          "sub": "讓 AI 助手無縫接手並操作工具",
+          "tag": "模型協作",
+          "metric": "502,864 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職不混淆",
+      "callout_body": "主動拿資料找 API，等關鍵回報用 Webhook，AI 串接走 MCP",
+      "code_lines": [
+        "前端=看得見 | DB=記得住 | API=主動點餐",
+        "Webhook=主動回報 | MCP=AI 標準介面"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "講白了，你今天完全不需要變成全端工程師",
+        "也不用背熟 HTTP 狀態碼或手寫簽章演算法",
+        "你真正需要具備的能力",
+        "是看得懂資料怎麼流動",
+        "知道什麼時候該主動問 API",
+        "什麼時候該架一個 Webhook 等通知"
+      ],
+      "spoken_clauses": [
+        "講白了，你今天完全不需要變成全端工程師",
+        "也不用背熟HTTP狀態碼或手寫簽章演算法",
+        "你真正需要具備的能力",
+        "是看得懂資料怎麼流動",
+        "知道什麼時候該主動問API",
+        "什麼時候該架一個Webhook等通知"
+      ],
+      "spoken_paragraph": "講白了，你今天完全不需要變成全端工程師，也不用背熟HTTP狀態碼或手寫簽章演算法。你真正需要具備的能力，是看得懂資料怎麼流動，知道什麼時候該主動問API，什麼時候該架一個Webhook等通知。",
+      "visual_title": "不用背語法，看懂資料流就夠",
+      "visual_subtitle": "不必成為全端工程師，關鍵是分辨何時問 API 何時等通知",
+      "badge_text": "非工程師核心能力",
+      "nodes": [
+        {
+          "label": "免背生硬語法",
+          "sub": "不用背狀態碼或手寫簽章演算法",
+          "tag": "降低門檻",
+          "metric": "2 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "看懂資料流向",
+          "sub": "清楚每筆資料從哪來、往哪裡去",
+          "tag": "核心素養",
+          "metric": "100 HN pts",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "分清呼叫時機",
+          "sub": "知道何時主動問 API 或架 Webhook",
+          "tag": "決策關鍵",
+          "metric": "502,864 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "觀念大於背語法",
+      "callout_body": "程式碼交給 AI 寫，你只要掌握資料流向與架構判斷",
+      "code_lines": [
+        "需要即時查資料? -> 呼叫 API",
+        "等待非同步結果? -> 架設 Webhook 監聽"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你明天就想動手練功",
+        "我給你一個最無痛的三步行動清單",
+        "第一步，先去 GitHub 逛逛 public-apis",
+        "或註冊一個 APILayer 免費帳號",
+        "拿一把免綁卡的金鑰",
+        "親手體驗一次請求跟回應"
+      ],
+      "spoken_clauses": [
+        "如果你明天就想動手練功",
+        "我給你一個最無痛的三步行動清單",
+        "第一步，先去GitHub逛逛public apis",
+        "或註冊一個APILayer免費帳號",
+        "拿一把免綁卡的金鑰",
+        "親手體驗一次請求跟回應"
+      ],
+      "spoken_paragraph": "如果你明天就想動手練功，我給你一個最無痛的三步行動清單！第一步，先去GitHub逛逛public apis或註冊一個APILayer免費帳號，拿一把免綁卡的金鑰，親手體驗一次請求跟回應。",
+      "visual_title": "無痛練功第一步：拿金鑰實測",
+      "visual_subtitle": "逛 public-apis 或註冊 APILayer，免綁卡親手跑第一次請求",
+      "badge_text": "三步行動清單 Step 1",
+      "nodes": [
+        {
+          "label": "逛 public-apis",
+          "sub": "到 GitHub 挑選感興趣的免費介面",
+          "tag": "找題材",
+          "metric": "Step 1A",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "註冊 APILayer",
+          "sub": "免綁信用卡直接領取免費金鑰",
+          "tag": "領金鑰",
+          "metric": "Step 1B",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "實測請求回應",
+          "sub": "親手送出請求並觀察 JSON 回傳",
+          "tag": "初體驗",
+          "metric": "56,785 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "明天就能動手做",
+      "callout_body": "先拿一把免費金鑰，親眼看懂一次完整的請求與回應",
+      "code_lines": [
+        "# Step 1: 取得免費 API Key 並送出第一次測試請求",
+        "curl -H 'apikey: FREE_KEY' https://api.apilayer.com/..."
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，下載免費開源的 Bruno",
+        "請 Claude Code",
+        "幫你寫一支簡單的匯率查詢或天氣查詢小工具",
+        "把測試腳本存進資料夾跑一次",
+        "第三步，去開個 Stripe 測試模式",
+        "實際監聽一筆假付款的 Webhook 事件"
+      ],
+      "spoken_clauses": [
+        "第二步，下載免費開源的Bruno",
+        "請Claude Code",
+        "幫你寫一支簡單的匯率查詢或天氣查詢小工具",
+        "把測試腳本存進資料夾跑一次",
+        "第三步，去開個Stripe測試模式",
+        "實際監聽一筆假付款的Webhook事件"
+      ],
+      "spoken_paragraph": "第二步，下載免費開源的Bruno，請Claude Code幫你寫一支簡單的匯率查詢或天氣查詢小工具，把測試腳本存進資料夾跑一次。第三步，去開個Stripe測試模式，實際監聽一筆假付款的Webhook事件。",
+      "visual_title": "練功第二、三步：串工具接事件",
+      "visual_subtitle": "用 Bruno 配 Claude Code 寫小工具，再開 Stripe 測試監",
+      "badge_text": "三步行動清單 Step 2-3",
+      "nodes": [
+        {
+          "label": "下載開源 Bruno",
+          "sub": "本地管理測試腳本不綁雲端帳號",
+          "tag": "Step 2A",
+          "metric": "502,864 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 寫小工具",
+          "sub": "實作匯率或天氣查詢並存測試檔",
+          "tag": "Step 2B",
+          "metric": "56,785 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Stripe 測試模式",
+          "sub": "開啟沙盒環境模擬一筆假付款",
+          "tag": "Step 3A",
+          "metric": "1 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "監聽 Webhook",
+          "sub": "親眼看到伺服器收到即時付款通知",
+          "tag": "Step 3B",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "完整閉環親手跑",
+      "callout_body": "從呼叫外部查詢到接收假付款通知，整套流程跑通一次",
+      "code_lines": [
+        "# Step 2: Bruno + Claude Code 建立匯率/天氣查詢腳本",
+        "# Step 3: stripe listen --forward-to localhost:3000/webhook"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "我自己這陣子用這套觀念做自動化系統",
+        "最大的體悟是：觀念通了",
+        "跟 AI 溝通的效率會直接翻倍",
+        "你不再是盲目貼報錯訊息求救",
+        "而是能精準指揮 AI 哪裡該查簽章",
+        "哪裡該補防呆，真正把工具掌握在自己手裡"
+      ],
+      "spoken_clauses": [
+        "我自己這陣子用這套觀念做自動化系統",
+        "最大的體悟是：觀念通了",
+        "跟AI溝通的效率會直接翻倍",
+        "你不再是盲目貼報錯訊息求救",
+        "而是能精準指揮AI哪裡該查簽章",
+        "哪裡該補防呆，真正把工具掌握在自己手裡"
+      ],
+      "spoken_paragraph": "我自己這陣子用這套觀念做自動化系統，最大的體悟是：觀念通了，跟AI溝通的效率會直接翻倍！你不再是盲目貼報錯訊息求救，而是能精準指揮AI哪裡該查簽章、哪裡該補防呆，真正把工具掌握在自己手裡。",
+      "visual_title": "觀念通了，AI 溝通效率翻倍",
+      "visual_subtitle": "不再盲目貼報錯求救，而是精準指揮 AI 查簽章補防呆",
+      "badge_text": "實戰最大體悟",
+      "nodes": [
+        {
+          "label": "溝通效率翻倍",
+          "sub": "一次說清需求，大幅減少來回修改",
+          "tag": "效率提升",
+          "metric": "2x 效率",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "告別盲目貼錯",
+          "sub": "看懂問題出在金鑰、簽章或權限",
+          "tag": "精準除錯",
+          "metric": "1 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準指揮 AI",
+          "sub": "主動要求補防呆，把主導權拿回手上",
+          "tag": "掌控全局",
+          "metric": "2 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真正掌握工具",
+      "callout_body": "懂底層邏輯後，你能下達精準指令而非靠運氣抽卡",
+      "code_lines": [
+        "# 從盲目貼錯 -> 精準指揮",
+        "請幫我在 Stripe Webhook 補上簽章驗證與重複訂單過濾"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S6"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "那我也很好奇，看完 API 跟 Webhook 之後",
+        "你在用 AI 做小工具或自動化時",
+        "下一個最想讓我用白話拆解的技術關卡是什麼",
+        "是資料庫設計、OAuth 登入驗證",
+        "還是伺服器部署",
+        "歡迎在底下留言告訴我"
+      ],
+      "spoken_clauses": [
+        "那我也很好奇，看完API跟Webhook之後",
+        "你在用AI做小工具或自動化時",
+        "下一個最想讓我用白話拆解的技術關卡是什麼",
+        "是資料庫設計、OAuth登入驗證",
+        "還是伺服器部署",
+        "歡迎在底下留言告訴我"
+      ],
+      "spoken_paragraph": "那我也很好奇，看完API跟Webhook之後，你在用AI做小工具或自動化時，下一個最想讓我用白話拆解的技術關卡是什麼？是資料庫設計、OAuth登入驗證，還是伺服器部署？歡迎在底下留言告訴我！",
+      "visual_title": "下一個想拆解哪個技術關卡？",
+      "visual_subtitle": "資料庫設計、OAuth 登入驗證還是伺服器部署？歡迎留言",
+      "badge_text": "留言區點菜互動",
+      "nodes": [
+        {
+          "label": "資料庫設計",
+          "sub": "訂單與會員資料表該怎麼規劃",
+          "tag": "選項 A",
+          "metric": "1 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "OAuth 登入驗證",
+          "sub": "Google 一鍵登入背後的授權流程",
+          "tag": "選項 B",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "伺服器部署",
+          "sub": "把本地專案正式推上線對外服務",
+          "tag": "選項 C",
+          "metric": "100 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "下一集由你決定",
+      "callout_body": "在底下留言最卡關的主題，我來幫你用白話拆解實測",
+      "code_lines": [
+        "A. 資料庫設計  |  B. OAuth 登入驗證  |  C. 伺服器部署"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for API & Webhook, strictly no text or letters",
+      "source_ids": [
+        "S7"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "完整觀念與下一步",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想看更多我日常實測",
+        "AI Agent 的提示詞範本、完整工作流",
+        "或是跟一群實戰派夥伴一起交流踩坑心得",
+        "歡迎點進資訊欄加入我的 Skool AI 實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想看更多我日常實測",
+        "AI Agent的提示詞範本、完整工作流",
+        "或是跟一群實戰派夥伴一起交流踩坑心得",
+        "歡迎點進資訊欄加入我的Skool AI實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想看更多我日常實測AI Agent的提示詞範本、完整工作流，或是跟一群實戰派夥伴一起交流踩坑心得，歡迎點進資訊欄加入我的Skool AI實戰營社群！記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營社群",
+      "visual_subtitle": "取得日常實測提示詞範本與工作流，一起交流踩坑心得",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "Skool 實戰社群",
+          "sub": "與實戰派夥伴交流第一手踩坑心得",
+          "tag": "資訊欄連結",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "提示詞與工作流",
+          "sub": "完整公開日常實測範本直接套用",
+          "tag": "獨家資源",
+          "metric": "100 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱加分享",
+          "sub": "支援頻道持續帶來真實深度實測",
+          "tag": "下集見",
+          "metric": "502,864 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "點資訊欄加入社群，記得按讚訂閱分享，我們下次見",
+      "code_lines": [
+        "資訊欄連結 -> Skool AI 實戰營社群",
+        "Like + Subscribe + Share = 持續創作動力"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "客人刷卡卻沒發貨？60秒搞懂API與Webhook #Shorts",
+  "short_hook_banner": "AI串接必學",
+  "short_cta_target_title": "API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "hook",
+      "clauses": [
+        "商品上線客人刷卡卻沒發貨",
+        "靠 Webhook 就能自動兜底"
+      ],
+      "spoken_clauses": [
+        "商品上線客人刷卡卻沒發貨",
+        "靠Webhook就能自動兜底"
+      ],
+      "spoken_paragraph": "商品上線客人刷卡卻沒發貨，靠Webhook就能自動兜底！",
+      "headline": "收了錢卻沒發貨",
+      "sub_caption": "半夜信箱被客訴塞爆的翻車現場",
+      "highlight_badge": "翻車直擊",
+      "nodes": [
+        {
+          "label": "Stripe 付款",
+          "sub": "客人完成刷卡結帳",
+          "tag": "金流",
+          "metric": "502,864 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Webhook",
+          "sub": "即時推播觸發自動發貨",
+          "tag": "兜底",
+          "metric": "502,864 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Stripe Payment: 12 succeeded ($348.00)",
+        "Email Delivery: 0 sent (missing backend trigger)",
+        "Status: Manual reconciliation required"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "API 就像你親自去餐廳櫃檯點餐",
+        "有主動問，對方才會給你回應"
+      ],
+      "spoken_clauses": [
+        "API就像你親自去餐廳櫃檯點餐",
+        "有主動問，對方才會給你回應"
+      ],
+      "spoken_paragraph": "API就像你親自去餐廳櫃檯點餐，有主動問，對方才會給你回應。",
+      "headline": "API = 主動點餐",
+      "sub_caption": "有發送請求才會有資料回應",
+      "highlight_badge": "白話比喻",
+      "nodes": [
+        {
+          "label": "點餐與外送通知",
+          "sub": "好，我們先別管什麼介面、端點還是",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "自動收款發貨案例",
+          "sub": "現在假設你要把整理好的 Notion",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "指揮 AI 一次接好",
+          "sub": "聽到這裡你可能會想：架構我懂了",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "01. 生活比喻搞懂 API vs Webhook",
+        "02. 自動收款發貨系統實戰串接",
+        "03. 免費工具與 MCP 日常分工比較"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "Webhook 則是外送簡訊",
+        "留好聯絡方式，餐點好了就主動通知你"
+      ],
+      "spoken_clauses": [
+        "Webhook則是外送簡訊",
+        "留好聯絡方式，餐點好了就主動通知你"
+      ],
+      "spoken_paragraph": "Webhook則是外送簡訊，留好聯絡方式，餐點好了就主動通知你。",
+      "headline": "Webhook = 主動通知",
+      "sub_caption": "事件一發生系統立刻推播給你",
+      "highlight_badge": "非同步推播",
+      "nodes": [
+        {
+          "label": "即時查詢匯率",
+          "sub": "結帳當下由你的系統主動抓取最新匯率",
+          "tag": "用 API",
+          "metric": "100 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "寄出確認信",
+          "sub": "系統主動呼叫寄信服務把通知送到位",
+          "tag": "用 API",
+          "metric": "502,864 ★",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "銀行扣款確認",
+          "sub": "等待金流與銀行端確認扣款完成後回報",
+          "tag": "Webhook",
+          "metric": "56,785 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "API     (主動出擊) -> 查資料 / 算匯率 / 寄確認信",
+        "Webhook (被動通知) -> 刷卡成功 / 銀行扣款 / 申請退款"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "賣模板用 API 查匯率寄信",
+        "靠 Stripe 監聽付款自動開權限"
+      ],
+      "spoken_clauses": [
+        "賣模板用API查匯率寄信",
+        "靠Stripe監聽付款自動開權限"
+      ],
+      "spoken_paragraph": "賣模板用API查匯率寄信，靠Stripe監聽付款自動開權限。",
+      "headline": "自動發貨黃金分工",
+      "sub_caption": "查詢靠 API，開通權限靠 Webhook",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "APILayer",
+          "sub": "即時換算結帳匯率",
+          "tag": "API",
+          "metric": "2 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Stripe 事件",
+          "sub": "付款開通、退款回收權限",
+          "tag": "Webhook",
+          "metric": "2 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "1. API -> GET APILayer 抓取即時美金兌臺幣匯率",
+        "2. API -> POST Stripe 建立 $29 Checkout Session",
+        "3. Webhook -> 等待付款完成事件再自動發貨"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "免手寫程式，用 Bruno 存測試檔",
+        "交給 AI 自動重測驗收"
+      ],
+      "spoken_clauses": [
+        "免手寫程式，用Bruno存測試檔",
+        "交給AI自動重測驗收"
+      ],
+      "spoken_paragraph": "免手寫程式，用Bruno存測試檔，交給AI自動重測驗收！",
+      "headline": "Bruno + AI 自動測",
+      "sub_caption": "本地開源測試檔直接給 Agent 讀",
+      "highlight_badge": "本地工具",
+      "nodes": [
+        {
+          "label": "Bruno",
+          "sub": "測試腳本存成 Git 程式碼",
+          "tag": "開源",
+          "metric": "100 HN pts",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "自動重跑 API 驗證狀態",
+          "tag": "AI",
+          "metric": "100 HN pts",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# .env",
+        "APILAYER_API_KEY=your_secret_key",
+        "# 回傳格式：{ \"currency\": \"TWD\", \"amount\": 940 }"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "練手可逛 50 萬星開源清單",
+        "或用 APILayer 免綁卡試玩"
+      ],
+      "spoken_clauses": [
+        "練手可逛五十萬星開源清單",
+        "或用APILayer免綁卡試玩"
+      ],
+      "spoken_paragraph": "練手可逛五十萬星開源清單，或用APILayer免綁卡試玩。",
+      "headline": "免費練手資源庫",
+      "sub_caption": "502,864 星清單與免綁卡方案",
+      "highlight_badge": "免費資源",
+      "nodes": [
+        {
+          "label": "public-apis",
+          "sub": "超過 50 萬星免費清單",
+          "tag": "GitHub",
+          "metric": "502,864 ★",
+          "icon": "github",
+          "trend": "neutral"
+        },
+        {
+          "label": "APILayer",
+          "sub": "一把金鑰免綁卡試用",
+          "tag": "免費",
+          "metric": "502,864 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "get {",
+        "  url: {{baseUrl}}/api/rates?from=USD&to=TWD",
+        "}"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "MCP 只是 AI 專用轉接頭",
+        "底層血管依然靠 API 跟推播"
+      ],
+      "spoken_clauses": [
+        "MCP只是AI專用轉接頭",
+        "底層血管依然靠API跟推播"
+      ],
+      "spoken_paragraph": "MCP只是AI專用轉接頭，底層血管依然靠API跟推播。",
+      "headline": "看懂 MCP 的定位",
+      "sub_caption": "AI 轉接頭背後仍是 API 與 Webhook",
+      "highlight_badge": "觀念釐清",
+      "nodes": [
+        {
+          "label": "本地開源輕快",
+          "sub": "啟動迅速且完全不需強制雲端同步",
+          "tag": "極致輕量",
+          "metric": "1 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "免團隊人頭費",
+          "sub": "開源免費使用沒有訂閱擴編壓力",
+          "tag": "成本優勢",
+          "metric": "$0 開源",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "天生為 Git 設計",
+          "sub": "測試集即程式碼，完美融入開發流",
+          "tag": "Git 原生",
+          "metric": "100 HN pts",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "brew install --cask bruno",
+        "# 本地開源免費 + 原生 Git 版控 + AI Agent 直接讀寫"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "上線前第一忌：別把金鑰寫進前端",
+        "請一律放進後端環境變數保護"
+      ],
+      "spoken_clauses": [
+        "上線前第一忌：別把金鑰寫進前端",
+        "請一律放進後端環境變數保護"
+      ],
+      "spoken_paragraph": "上線前第一忌：別把金鑰寫進前端，請一律放進後端環境變數保護。",
+      "headline": "防呆 1：保護金鑰",
+      "sub_caption": "API Key 放 .env 絕不進前端",
+      "highlight_badge": "安全必查",
+      "nodes": [
+        {
+          "label": "切勿寫死前端",
+          "sub": "APILayer 或寄信金鑰禁放網頁端",
+          "tag": "高風險",
+          "metric": "100 HN pts",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "原始碼全都露",
+          "sub": "瀏覽器右鍵檢視就能直接抄走",
+          "tag": "外洩途徑",
+          "metric": "1 秒曝光",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "額度慘遭盜刷",
+          "sub": "有心人拿金鑰狂打 API 產生帳單",
+          "tag": "嚴重後果",
+          "metric": "56,785 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "// 危險寫法！千萬別放在前端程式碼",
+        "const API_KEY = 'sk_live_51Nxxxxxxxxxx'; // 右鍵即可看光"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "再來務必驗證通知簽章防假訂單",
+        "並設好用量上限避免帳單爆表"
+      ],
+      "spoken_clauses": [
+        "再來務必驗證通知簽章防假訂單",
+        "並設好用量上限避免帳單爆表"
+      ],
+      "spoken_paragraph": "再來務必驗證通知簽章防假訂單，並設好用量上限避免帳單爆表！",
+      "headline": "防呆 2&3：簽章與上限",
+      "sub_caption": "核對密鑰防偽造，設好超額警報",
+      "highlight_badge": "避坑清單",
+      "nodes": [
+        {
+          "label": "簽章驗證",
+          "sub": "拒絕偽造的假付款通知",
+          "tag": "防偽",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "額度上限",
+          "sub": "防止程式迴圈刷爆帳單",
+          "tag": "控管",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "[前端畫面] <-> [資料庫] <-> [API / Webhook] <-> [MCP / AI]"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整指令與安全清單",
+        "點左下角關聯影片看 15 分鐘實戰拆解"
+      ],
+      "spoken_clauses": [
+        "想看完整指令與安全清單",
+        "點左下角關聯影片看十五分鐘實戰拆解"
+      ],
+      "spoken_paragraph": "想看完整指令與安全清單？點左下角關聯影片看十五分鐘實戰拆解！",
+      "headline": "完整 15 分鐘教學",
+      "sub_caption": "點擊左下角關聯影片一次學會",
+      "highlight_badge": "看完整版",
+      "nodes": [
+        {
+          "label": "Skool 實戰社群",
+          "sub": "與實戰派夥伴交流第一手踩坑心得",
+          "tag": "資訊欄連結",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "提示詞與工作流",
+          "sub": "完整公開日常實測範本直接套用",
+          "tag": "獨家資源",
+          "metric": "100 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱加分享",
+          "sub": "支援頻道持續帶來真實深度實測",
+          "tag": "下集見",
+          "metric": "502,864 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "資訊欄連結 -> Skool AI 實戰營社群",
+        "Like + Subscribe + Share = 持續創作動力"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "API & Webhook",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

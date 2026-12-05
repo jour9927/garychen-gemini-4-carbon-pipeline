@@ -1,0 +1,203 @@
+[
+  {
+    "source_id": "S1",
+    "title": "public-apis/public-apis (502,864 ★)",
+    "url": "https://github.com/public-apis/public-apis",
+    "domain": "github.com",
+    "published_date": "2026-12-02",
+    "retrieved_at": "2026-12-04T05:28:37Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_scroll2.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 public-apis/public-apis：502,864 Stars、56,785 Forks（主要語言 Python）",
+      "官方定位：A collective list of free APIs",
+      "APILayer Unified Suite is now Live! 🎉 🥳",
+      "Sign up and start building today!",
+      "Fork our official APILayer Postman Collection and get started in under 60 seconds.",
+      "APIs Covered Under APILayer Suite!"
+    ],
+    "metrics": [
+      "502,864 ★",
+      "56,785 Forks",
+      "Python"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [
+      "#9867 Fix: Public APIs Situation [ READ TH",
+      "#9866 Add APIVALE API",
+      "#9865 Add West Kite API",
+      "#9864 Add Propheus Digital Atlas MCP serve",
+      "#9863 Add Propheus Digital Atlas API",
+      "#9861 Add Atlas Cloud API"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 public-apis/public-apis：502,864 Stars、56,785 Forks（主要語言 Python） | 官方定位：A collective list of free APIs | APILayer Unified Suite is now Live! 🎉 🥳 | Sign up and start building today!"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：APILayer: Production-Ready Data APIs, One Account, One Key",
+    "url": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
+    "domain": "APILayer.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:37Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "APILayer: Production-Ready Data APIs, One Account, One Key",
+      "Access production-ready APIs for finance, aviation, geolocation, search, media and weather. Trusted by 211,000 developers. One API key, no card needed.",
+      "APILayer is the API provider for production-ready data APIs across finance, aviation, geolocation, search, media, weather, and more.",
+      "Free plan on every API. No card needed."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "APILayer is the API provider for production-ready data APIs across finance, aviation, geolocation, search, media, weather, and more. Free plan on every API. No card needed. IPstack Geolocation Locate and Identify Website Visitors by IP Address Get free API key View Docs Locate and Identify Website Visitors by IP Address Positionstack Geolocation Accurate Forward & Reverse Batch Geocoding REST API Get free API key View Docs Accurate Forward & Reve"
+  },
+  {
+    "source_id": "S3",
+    "title": "Receive Stripe events in your webhook endpoint | Stripe Documentation",
+    "url": "https://docs.stripe.com/webhooks",
+    "domain": "docs.stripe.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:36Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S3_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Receive Stripe events in your webhook endpoint | Stripe Documentation",
+      "Create an event destination to receive events at an HTTPS webhook endpoint. Receiving webhook events allows you to listen to asynchronous events, such as when a",
+      "Listen for events from Stripe on your webhook endpoint so your integration can automatically trigger reactions.",
+      "Receiving webhook events helps you respond to asynchronous events, such as when a customer’s bank confirms a payment, a customer disputes a charge, or a recurri"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Listen for events from Stripe on your webhook endpoint so your integration can automatically trigger reactions. Receiving webhook events helps you respond to asynchronous events, such as when a customer’s bank confirms a payment, a customer disputes a charge, or a recurring payment succeeds. You can also consume Stripe events in your AWS or Azure infrastructure by sending events directly to Amazon EventBridge or Azure Event Grid . If you have a l"
+  },
+  {
+    "source_id": "S4",
+    "title": "Bruno - The Git-Native API Client",
+    "url": "https://www.usebruno.com",
+    "domain": "usebruno.com",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:38Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S4_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Bruno - The Git-Native API Client",
+      "Bruno is the Git-native API client for REST, GraphQL, gRPC and Websocket. A local and open-source solution to Postman. Fast, developer-first, and no cloud synci",
+      "Collections stored as code. Works with Git, your IDE, and your agents. Open-source, local, and built for developers.",
+      "Trusted by organizations that get it"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Collections stored as code. Works with Git, your IDE, and your agents. Open-source, local, and built for developers. Trusted by organizations that get it Chosen by teams who prioritize developer efficiency, security, and clear value Everything a platform does , without the platform Your collections are plain-text files in your repo. Everything else follows from that. Bruno is the open-source challenger to bloated, cloud-locked \"platforms\". A devt"
+  },
+  {
+    "source_id": "S5",
+    "title": "Introduction to web APIs - Learn web development | MDN",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction",
+    "domain": "developer.mozilla.org",
+    "published_date": "2026-12-04",
+    "retrieved_at": "2026-12-04T05:28:39Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S5_scroll1.png",
+      "/content/rickyhuang_g4c/repo/outputs/ricky_ep06_api_webhook/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "Introduction to web APIs - Learn web development | MDN",
+      "First up, we'll start by looking at APIs from a high level — what are they, how do they work, how to use them in your code, and how are they structured? We'll a",
+      "What Web APIs are, and what you can do with them.",
+      "Image source: Overloaded plug socket by The Clear Communication People , on Flickr."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "What Web APIs are, and what you can do with them. Image source: Overloaded plug socket by The Clear Communication People , on Flickr. Note: See also the API glossary entry for further description. Relationship between JavaScript, APIs, and other JavaScript tools So above, we talked about what client-side JavaScript APIs are, and how they relate to the JavaScript language. Let's recap this to make it clearer, and also mention where other JavaScrip"
+  },
+  {
+    "source_id": "S6",
+    "title": "cokeSchlumpf/daux.io (1 ★)",
+    "url": "https://github.com/cokeSchlumpf/daux.io",
+    "domain": "github.com",
+    "published_date": "2016-09-05",
+    "retrieved_at": "2026-12-04T05:28:40Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 cokeSchlumpf/daux.io（1 Stars / 2 Forks）",
+      "Daux.io docker image with additional WebHook endpoint to update documentation from GitHub.",
+      "Daux.io docker image with additional WebHook endpoint to update documentation from GitHub. See blog post."
+    ],
+    "metrics": [
+      "1 ★",
+      "2 Forks",
+      "PHP"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 cokeSchlumpf/daux.io（1 Stars / 2 Forks） | Daux.io docker image with additional WebHook endpoint to update documentation from GitHub. | Daux.io docker image with additional WebHook endpoint to update documentation from GitHub. See blog post."
+  },
+  {
+    "source_id": "S7",
+    "title": "Launch HN: Panora (YC S24) – Data Integration API for LLMs",
+    "url": "https://github.com/panoratech/Panora",
+    "domain": "github.com",
+    "published_date": "2024-09-23",
+    "retrieved_at": "2026-12-04T05:28:41Z",
+    "source_type": "hn_discussion",
+    "relevance_score": 0.8,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "媒體與社群焦點（100 Points / 19 則討論）：Launch HN: Panora (YC S24) – Data Integration API for LLMs",
+      "GitHub - panoratech/Panora: Open-Sourcing the integration engine our platform runs on · GitHub",
+      "Open-Sourcing the integration engine our platform runs on - panoratech/Panora"
+    ],
+    "metrics": [
+      "100 HN pts"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Notifications You must be signed in to change notification settings Star 1k ( 1k ) You must be signed in to star a repository Open-Sourcing the integration engine our platform runs on The OSS Product was sunset. Visit Panora to see what's new Open-Sourcing the integration engine our platform runs on"
+  }
+]

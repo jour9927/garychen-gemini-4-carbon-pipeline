@@ -1,0 +1,20 @@
+{
+  "topic_id": "gh_claude_code_spec_workflow",
+  "title": "Claude Code Spec Workflow 深度拆解！怎麼把大神的規格驅動 AI 工作流搬進你的專案？",
+  "primary_entity": "Claude Code Spec Workflow",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "很多人用 Claude Code 或 Codex 開發功能，直接丟一句模糊需求就叫它開寫，結果改到後面整個專案大亂、一直返工；GitHub 累積超過 3,849 顆星的開源專案 claude-code-spec-workflow 把需求、設計、拆任務到實作驗收做成標準化規格工作流，今天用最白話方式完整拆解。",
+  "why_now": "規格驅動開發（Requirements → Design → Tasks → Implementation）成為 Claude Code 避免 AI 失控改壞專案的核心實戰工作流",
+  "score": 92.8,
+  "seed_queries": [
+    "Pimzino/claude-code-spec-workflow",
+    "claude code spec driven development",
+    "claude code workflow"
+  ],
+  "seed_urls": [
+    "https://github.com/Pimzino/claude-code-spec-workflow",
+    "https://docs.anthropic.com/en/docs/claude-code/overview"
+  ],
+  "tickers": []
+}

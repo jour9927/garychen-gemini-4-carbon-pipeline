@@ -1,0 +1,21 @@
+{
+  "topic_id": "gh_headroom_tokens",
+  "title": "8.1 萬星爆紅的 Headroom 深度拆解！怎麼幫 Claude Code 與 AI Agent 大幅省下 Token 成本？",
+  "primary_entity": "Headroom",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "有用過 Claude Code 或 Codex 跑大專案的朋友一定很有感，工具回傳的 Log 跟檔案動不動就把 Context 塞爆、額度一下就見底；最近 GitHub 衝上 8.1 萬顆星的 headroomlabs-ai/headroom 專門在壓縮工具輸出與上下文，今天帶大家實測拆解它的運作邏輯與設定步驟。",
+  "why_now": "GitHub 突破 81,466 Stars（2026-12-04 持續更新），專門在工具回傳進 LLM 前壓縮 Log、檔案與 RAG 片段，大幅省下 Coding Agent Token 成本",
+  "score": 95.5,
+  "seed_queries": [
+    "headroomlabs-ai/headroom",
+    "anthropic context engineering claude code"
+  ],
+  "seed_urls": [
+    "https://github.com/headroomlabs-ai/headroom",
+    "https://docs.headroomlabs.ai",
+    "https://docs.anthropic.com/en/docs/claude-code/costs",
+    "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+  ],
+  "tickers": []
+}

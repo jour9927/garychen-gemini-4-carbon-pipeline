@@ -1,0 +1,6146 @@
+{
+  "episode_id": "ricky_ep02_supabase_db",
+  "title": "給非技術人員的資料庫教學，Supabase 新手實戰指南",
+  "thumbnail_line1": "網頁重整就歸零",
+  "thumbnail_line2": "資料庫必學觀念",
+  "category": "ai_fundamentals",
+  "avatar_mode": false,
+  "youtube_description_summary": "很多人用 AI 寫出漂亮網頁，卻發現一重整資料就消失。這支影片帶你認識 11.5 萬顆星的開源資料庫 Supabase，不用背 SQL 語法，我會用生活比喻講透核心原理，示範如何指揮 Claude Code 幫活動報名網站接上真實後端，最後對比它與 Codex、網頁版 ChatGPT 的分工，並附上 3 個上線前安全檢查。",
+  "hashtags": [
+    "#VibeCoding",
+    "#Supabase",
+    "#資料庫教學",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#AI教學"
+  ],
+  "chapters": [
+    "01 為什麼要學資料庫",
+    "02 資料庫到底是什麼",
+    "03 沒有資料庫的災難",
+    "04 實戰串接教學",
+    "05 疊加功能與協作",
+    "06 工具比較與分工",
+    "07 上線前安全檢查",
+    "08 觀念地圖與總結"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "question",
+      "clauses": [
+        "你有沒有遇過這種崩潰瞬間",
+        "你花一個下午用 Claude Code 做出超漂亮網頁",
+        "結果按下重新整理",
+        "資料瞬間全消失",
+        "很多人從 ChatGPT 開始學寫網頁",
+        "以為畫面跑出來就完工了",
+        "但其實你還缺最關鍵的資料庫"
+      ],
+      "spoken_clauses": [
+        "你有沒有遇過這種崩潰瞬間",
+        "你花一個下午用Claude Code做出超漂亮網頁",
+        "結果按下重新整理",
+        "資料瞬間全消失",
+        "很多人從ChatGPT開始學寫網頁",
+        "以為畫面跑出來就完工了",
+        "但其實你還缺最關鍵的資料庫"
+      ],
+      "spoken_paragraph": "你有沒有遇過這種崩潰瞬間？你花一個下午用Claude Code做出超漂亮網頁。結果按下重新整理，資料瞬間全消失！很多人從ChatGPT開始學寫網頁，以為畫面跑出來就完工了。但其實你還缺最關鍵的資料庫。",
+      "visual_title": "網頁一重整資料全歸零",
+      "visual_subtitle": "前端畫面做出來了，少了資料庫就留不住資料",
+      "badge_text": "新手最常踩的坑",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "快速生成互動網頁與精美介面",
+          "tag": "前端生成",
+          "metric": "1 個下午",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "ChatGPT 網頁",
+          "sub": "新手入門常只做到靜態展示頁",
+          "tag": "常見誤區",
+          "metric": "15,123 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "重整資料消失",
+          "sub": "缺少持久化儲存導致狀態歸零",
+          "tag": "關鍵痛點",
+          "metric": "0 筆保留",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "畫面不等於完工",
+      "callout_body": "沒有後端資料庫支撐，網頁關掉重整紀錄就會清空",
+      "code_lines": [
+        "claude '幫我做一個漂亮活動報名網頁'",
+        "// 按下重新整理後：前端狀態重置為空陣列 []"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "前幾天我們團隊裡一位完全不寫程式的",
+        "營運夥伴就跑來問我",
+        "Ricky，我靠 Vibe Coding 做好活動報名錶了",
+        "為什麼同事用手機打開裡面全都是空的",
+        "我聽完忍不住笑出來",
+        "因為這真的太常見了",
+        "幾乎每個新手都會卡在這關"
+      ],
+      "spoken_clauses": [
+        "前幾天我們團隊裡一位完全不寫程式的",
+        "營運夥伴就跑來問我",
+        "Ricky，我靠Vibe Coding做好活動報名錶了",
+        "為什麼同事用手機打開裡面全都是空的",
+        "我聽完忍不住笑出來",
+        "因為這真的太常見了",
+        "幾乎每個新手都會卡在這關"
+      ],
+      "spoken_paragraph": "前幾天我們團隊裡一位完全不寫程式的營運夥伴就跑來問我，Ricky，我靠Vibe Coding做好活動報名錶了，為什麼同事用手機打開裡面全都是空的？我聽完忍不住笑出來，因為這真的太常見了！幾乎每個新手都會卡在這關。",
+      "visual_title": "營運夥伴手機打開全空白",
+      "visual_subtitle": "報名錶自己看正常，同事手機打開卻一片空白",
+      "badge_text": "團隊真實踩坑案例",
+      "nodes": [
+        {
+          "label": "Vibe Coding",
+          "sub": "非技術營運夥伴也能快速做網頁",
+          "tag": "真實場景",
+          "metric": "15,123 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "活動報名表單",
+          "sub": "本機測試填寫看起來完全正常",
+          "tag": "本機預覽",
+          "metric": "12,370 ★",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "手機打開全空",
+          "sub": "換裝置開啟完全讀不到任何名單",
+          "tag": "同步失敗",
+          "metric": "0 筆紀錄",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "跨裝置無法同步",
+      "callout_body": "只靠前端寫出的表單無法共享，幾乎每個新手都會卡關",
+      "code_lines": [
+        "營運夥伴：報名表做好了，同事手機打開卻是空的？",
+        "Ricky：因為資料還沒存進真正的雲端資料庫"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "老實講，非技術人一聽到資料庫三個字",
+        "腦中浮現的通常是滿螢幕黑色終端機跟複雜的",
+        "SQL 語法，感覺沒念資工系根本碰不了",
+        "說真的換作 5 年前確實有點門檻",
+        "但現在已經 2026 年了",
+        "玩法早就完全不一樣"
+      ],
+      "spoken_clauses": [
+        "老實講，非技術人一聽到資料庫三個字",
+        "腦中浮現的通常是滿螢幕黑色終端機跟複雜的",
+        "SQL語法，感覺沒念資工系根本碰不了",
+        "說真的換作五年前確實有點門檻",
+        "但現在已經二零二六年了",
+        "玩法早就完全不一樣"
+      ],
+      "spoken_paragraph": "老實講，非技術人一聽到資料庫三個字，腦中浮現的通常是滿螢幕黑色終端機跟複雜的SQL語法，感覺沒念資工系根本碰不了。說真的，換作五年前確實有點門檻，但現在已經二零二六年了，玩法早就完全不一樣！",
+      "visual_title": "2026 學資料庫玩法已變",
+      "visual_subtitle": "不用再面對滿螢幕黑底終端機與複雜 SQL 語法",
+      "badge_text": "2026 觀念翻轉",
+      "nodes": [
+        {
+          "label": "黑色終端機",
+          "sub": "過去非技術人看到指令行就退縮",
+          "tag": "舊有門檻",
+          "metric": "5 年前玩法",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "複雜 SQL 語法",
+          "sub": "以前得自己手刻查詢與建表語句",
+          "tag": "技術壁壘",
+          "metric": "1,203 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "2026 新玩法",
+          "sub": "透過白話需求就能完成資料架構",
+          "tag": "時代轉折",
+          "metric": "57 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "門檻大幅降低",
+      "callout_body": "5 年前要資工背景，現在非技術人也能輕鬆駕馭資料庫",
+      "code_lines": [
+        "-- 過去手寫：SELECT * FROM regs WHERE status = 'ok';",
+        "// 2026 玩法：直接用白話告訴 AI 要存哪些欄位"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "你現在根本不用死背任何資料庫指令",
+        "也不用自己去架伺服器",
+        "因為寫程式、建資料表這些髒活累活",
+        "交給 Claude Code 或 Codex 處理就好",
+        "你真正要學會的",
+        "是搞懂資料該怎麼存",
+        "以及怎麼選對工具幫你把關"
+      ],
+      "spoken_clauses": [
+        "你現在根本不用死背任何資料庫指令",
+        "也不用自己去架伺服器",
+        "因為寫程式、建資料表這些髒活累活",
+        "交給Claude Code或Codex處理就好",
+        "你真正要學會的",
+        "是搞懂資料該怎麼存",
+        "以及怎麼選對工具幫你把關"
+      ],
+      "spoken_paragraph": "你現在根本不用死背任何資料庫指令，也不用自己去架伺服器！因為寫程式、建資料表這些髒活累活，交給Claude Code或Codex處理就好。你真正要學會的，是搞懂資料該怎麼存、以及怎麼選對工具幫你把關。",
+      "visual_title": "髒活累活交給 AI 處理",
+      "visual_subtitle": "免背指令免架主機，專心搞懂資料存法與選型",
+      "badge_text": "AI 時代新分工",
+      "nodes": [
+        {
+          "label": "免背資料庫語法",
+          "sub": "不需要死記艱澀指令或自架主機",
+          "tag": "減輕負擔",
+          "metric": "1,203 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "直接代勞寫程式與建立資料表",
+          "tag": "開發主力",
+          "metric": "57 HN pts",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 協作",
+          "sub": "輔助執行後端邏輯與程式修改",
+          "tag": "程式代理",
+          "metric": "17 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "資料架構把關",
+          "sub": "人類專注規劃欄位設計與選工具",
+          "tag": "核心能力",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂架構勝過背語法",
+      "callout_body": "寫碼建表交給 Agent 執行，人類負責決定存法與把關",
+      "code_lines": [
+        "claude '建立 registrations 資料表並接通讀寫'",
+        "codex '檢查欄位型別與上線前安全設定'"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "而我自己這半年做各種 AI 小工具跟內部系統",
+        "幾乎 9 成都是直接用 Supabase",
+        "老實講剛開始我也覺得它只是又一個雲端資料庫",
+        "但實際跑過好幾個真實專案後發現",
+        "它對 Vibe Coding 新手真的太友善了"
+      ],
+      "spoken_clauses": [
+        "而我自己這半年做各種AI小工具跟內部系統",
+        "幾乎九成都是直接用Supabase",
+        "老實講剛開始我也覺得它只是又一個雲端資料庫",
+        "但實際跑過好幾個真實專案後發現",
+        "它對Vibe Coding新手真的太友善了"
+      ],
+      "spoken_paragraph": "而我自己這半年做各種AI小工具跟內部系統，幾乎九成都是直接用Supabase。老實講剛開始我也覺得它只是又一個雲端資料庫，但實際跑過好幾個真實專案後發現，它對Vibe Coding新手真的太友善了！",
+      "visual_title": "半年實測 9 成專案用它",
+      "visual_subtitle": "內部系統首選 Supabase，新手實戰超友善",
+      "badge_text": "實測 9 成採用率",
+      "nodes": [
+        {
+          "label": "Supabase",
+          "sub": "半年內 9 成 AI 專案的雲端後端",
+          "tag": "實測首選",
+          "metric": "9 成採用",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "內部系統實戰",
+          "sub": "從小工具到團隊系統都能穩定跑",
+          "tag": "真實驗證",
+          "metric": "17 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Vibe Coding",
+          "sub": "介面直覺且極易搭配 AI 寫程式",
+          "tag": "新手友善",
+          "metric": "1 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "新手友善首選",
+      "callout_body": "半年多個真實專案驗證，Supabase 是最順手的雲端後端",
+      "code_lines": [
+        "NEXT_PUBLIC_SUPABASE_URL=https://project.supabase.co",
+        "NEXT_PUBLIC_SUPABASE_ANON_KEY=public-anon-key"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "你在 GitHub 上看就知道",
+        "Supabase 目前已經累積超過 115,823 顆星",
+        "15,123 個分支",
+        "是現在最受歡迎的開源資料庫開發平台之一",
+        "重點是它免費額度就非常夠用",
+        "你不用先刷卡就能直接拿來練手"
+      ],
+      "spoken_clauses": [
+        "你在GitHub上看就知道",
+        "Supabase目前已經累積超過十一萬六千顆星",
+        "一萬五千一百二十三個分支",
+        "是現在最受歡迎的開源資料庫開發平台之一",
+        "重點是它免費額度就非常夠用",
+        "你不用先刷卡就能直接拿來練手"
+      ],
+      "spoken_paragraph": "你在GitHub上看就知道，Supabase目前已經累積超過十一萬六千顆星、一萬五千一百二十三個分支，是現在最受歡迎的開源資料庫開發平台之一。重點是它免費額度就非常夠用，你不用先刷卡就能直接拿來練手。",
+      "visual_title": "11.5 萬星開源免費起步",
+      "visual_subtitle": "GitHub 破 115,823 顆星，免綁信用卡直接練手",
+      "badge_text": "115,823 ★ 開源實證",
+      "nodes": [
+        {
+          "label": "GitHub 星標",
+          "sub": "全球開發者高度認可的開源專案",
+          "tag": "開源指標",
+          "metric": "115,823 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "開源社群分支",
+          "sub": "龐大生態系持續維護與更新版本",
+          "tag": "社群活躍",
+          "metric": "15,123 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "免費方案額度",
+          "sub": "個人專案與練習階段完全夠使用",
+          "tag": "零成本入門",
+          "metric": "15 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "免綁卡直接用",
+          "sub": "註冊登入就能開專案不怕被扣款",
+          "tag": "安心練手",
+          "metric": "$0 開始",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免費額度超夠用",
+      "callout_body": "頂尖開源生態背書，免刷卡就能直接建立專案開始實作",
+      "code_lines": [
+        "# GitHub: supabase/supabase (TypeScript)",
+        "# 115,823 Stars | 15,123 Forks | Release v1.26.08"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以今天這支影片",
+        "我完全不講生硬的工程師術語",
+        "也不叫你背語法",
+        "我們直接用一個真實場景",
+        "也就是幫團隊做一場 50",
+        "人線下講座的報名與簽到網頁",
+        "一步步帶你從頭接通雲端資料庫",
+        "讓你的作品從玩具變成能上線的產品"
+      ],
+      "spoken_clauses": [
+        "所以今天這支影片",
+        "我完全不講生硬的工程師術語",
+        "也不叫你背語法",
+        "我們直接用一個真實場景",
+        "也就是幫團隊做一場五十",
+        "人線下講座的報名與簽到網頁",
+        "一步步帶你從頭接通雲端資料庫",
+        "讓你的作品從玩具變成能上線的產品"
+      ],
+      "spoken_paragraph": "所以今天這支影片，我完全不講生硬的工程師術語，也不叫你背語法。我們直接用一個真實場景，也就是幫團隊做一場五十人線下講座的報名與簽到網頁，一步步帶你從頭接通雲端資料庫，讓你的作品從玩具變成能上線的產品。",
+      "visual_title": "實戰 50 人講座報名系統",
+      "visual_subtitle": "不背術語直接實作，讓網頁從玩具變產品",
+      "badge_text": "真實場景從頭實作",
+      "nodes": [
+        {
+          "label": "50 人線下講座",
+          "sub": "貼近團隊日常的真實活動需求",
+          "tag": "實戰題目",
+          "metric": "50 人規模",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "報名與簽到頁",
+          "sub": "同時滿足線上收集與現場核銷",
+          "tag": "雙重功能",
+          "metric": "15 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "接通雲端資料",
+          "sub": "讓作品真正具備多人上線能力",
+          "tag": "產品化",
+          "metric": "2 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從玩具變成產品",
+      "callout_body": "透過 50 人線下講座案例，一步步接通真正的雲端資料庫",
+      "code_lines": [
+        "專案目標：50 人線下講座報名與現場簽到系統",
+        "架構升級：本機靜態網頁 -> 雲端 Supabase 產品"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為什麼要學資料庫",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "接下來我會先用 3 分鐘白話講懂資料庫原理",
+        "再實測沒接資料庫會多慘",
+        "接著帶你用 Claude Code",
+        "串接 Supabase、加上報到功能",
+        "最後補上工具分工與上線前的安全檢查",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我會先用三分鐘白話講懂資料庫原理",
+        "再實測沒接資料庫會多慘",
+        "接著帶你用Claude Code",
+        "串接Supabase、加上報到功能",
+        "最後補上工具分工與上線前的安全檢查",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我會先用三分鐘白話講懂資料庫原理，再實測沒接資料庫會多慘，接著帶你用Claude Code串接Supabase、加上報到功能。最後補上工具分工與上線前的安全檢查。準備好了嗎？那我們直接開始！",
+      "visual_title": "四大實戰章節完整路線",
+      "visual_subtitle": "原理、踩坑、串接與安全檢查一次搞懂",
+      "badge_text": "四步驟實戰地圖",
+      "nodes": [
+        {
+          "label": "資料庫到底是什麼",
+          "sub": "到底什麼是資料庫？我們先把工程師",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "沒有資料庫的災難",
+          "sub": "現在我們正式進入今天的實戰案例！",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "實戰串接教學",
+          "sub": "接下來這一段你一定要看仔細！很多",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "疊加功能與協作",
+          "sub": "前半段我們把 50 人講座的報名表單",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "跟著做就能上線",
+      "callout_body": "先懂 3 分鐘觀念再實作串接，最後把關工具分工與安全",
+      "code_lines": [
+        "1. 3 分鐘白話原理 -> 2. 無資料庫災難實測",
+        "3. Claude Code 接 Supabase -> 4. 分工與安全檢查"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "到底什麼是資料庫",
+        "我們先把工程師黑話全丟掉",
+        "你可以這樣理解",
+        "你用 AI 做出來的前端網頁",
+        "就像一間餐廳裝潢超漂亮的點餐櫃檯",
+        "而資料庫就是後場那本有編號的點單本跟總倉庫",
+        "沒有它，客人一轉身點過的菜就全忘光"
+      ],
+      "spoken_clauses": [
+        "到底什麼是資料庫",
+        "我們先把工程師黑話全丟掉",
+        "你可以這樣理解",
+        "你用AI做出來的前端網頁",
+        "就像一間餐廳裝潢超漂亮的點餐櫃檯",
+        "而資料庫就是後場那本有編號的點單本跟總倉庫",
+        "沒有它，客人一轉身點過的菜就全忘光"
+      ],
+      "spoken_paragraph": "到底什麼是資料庫？我們先把工程師黑話全丟掉！你可以這樣理解，你用AI做出來的前端網頁，就像一間餐廳裝潢超漂亮的點餐櫃檯。而資料庫就是後場那本有編號的點單本跟總倉庫，沒有它，客人一轉身點過的菜就全忘光。",
+      "visual_title": "餐廳比喻秒懂前後端",
+      "visual_subtitle": "前端是點餐櫃檯，資料庫是後場點單倉庫",
+      "badge_text": "生活化白話轉譯",
+      "nodes": [
+        {
+          "label": "前端點餐櫃檯",
+          "sub": "裝潢漂亮負責接待與收集資料",
+          "tag": "前端網頁",
+          "metric": "2 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "後場點單倉庫",
+          "sub": "專門負責永久記錄與保存資訊",
+          "tag": "資料庫",
+          "metric": "115,823 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "無存檔全忘光",
+          "sub": "少了點單本客人點過就立刻遺失",
+          "tag": "斷鏈風險",
+          "metric": "15,123 Forks",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "沒倉庫就留不住",
+      "callout_body": "只做漂亮前端卻沒後場存檔，客人點完轉身就全忘光",
+      "code_lines": [
+        "前端網頁 = 餐廳裝潢超漂亮的點餐櫃檯",
+        "後端資料庫 = 後場有編號的點單本與總倉庫"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "你想想看喔",
+        "前端網頁負責的是好看、好點、讓使用者填資料",
+        "就像櫃檯服務生笑臉迎人一樣",
+        "但服務生不可能靠大腦硬記",
+        "50 桌客人的餐點對吧",
+        "他一定要把點單寫下來送進後場存檔",
+        "這樣不管換誰值班",
+        "都能查到正確紀錄"
+      ],
+      "spoken_clauses": [
+        "你想想看喔",
+        "前端網頁負責的是好看、好點、讓使用者填資料",
+        "就像櫃檯服務生笑臉迎人一樣",
+        "但服務生不可能靠大腦硬記",
+        "五十桌客人的餐點對吧",
+        "他一定要把點單寫下來送進後場存檔",
+        "這樣不管換誰值班",
+        "都能查到正確紀錄"
+      ],
+      "spoken_paragraph": "你想想看喔，前端網頁負責的是好看、好點、讓使用者填資料，就像櫃檯服務生笑臉迎人一樣。但服務生不可能靠大腦硬記五十桌客人的餐點對吧？他一定要把點單寫下來送進後場存檔，這樣不管換誰值班，都能查到正確紀錄。",
+      "visual_title": "服務生不靠大腦記 50",
+      "visual_subtitle": "送進後場存檔，換誰值班都能查正確紀錄",
+      "badge_text": "前後端職責分工",
+      "nodes": [
+        {
+          "label": "前端櫃檯互動",
+          "sub": "負責好看好點讓使用者順利填表",
+          "tag": "介面層",
+          "metric": "115,823 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "送進後場存檔",
+          "sub": "把 50 桌餐點確實寫進永久紀錄",
+          "tag": "資料寫入",
+          "metric": "50 桌不漏",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "跨人值班查詢",
+          "sub": "換同事或換裝置都能讀到同一份",
+          "tag": "多人同步",
+          "metric": "12,370 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "存檔才能跨人共享",
+      "callout_body": "前端專注互動體驗，紀錄必須送進後場才能讓團隊共用",
+      "code_lines": [
+        "// 前端負責：表單畫面、按鈕互動、即時回饋",
+        "// 後端負責：寫入 50 桌餐點紀錄、跨裝置共享查詢"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那點單本裡面長什麼樣子",
+        "Supabase 底層用的是全球最受信任的",
+        "Postgres 關聯式資料庫",
+        "聽起來很學術",
+        "但說穿了它就像一份規矩更嚴格的雲端 Excel",
+        "裡面會有一張張資料表",
+        "每一欄固定記錄特定資訊"
+      ],
+      "spoken_clauses": [
+        "那點單本裡面長什麼樣子",
+        "Supabase底層用的是全球最受信任的",
+        "Postgres關聯式資料庫",
+        "聽起來很學術",
+        "但說穿了它就像一份規矩更嚴格的雲端Excel",
+        "裡面會有一張張資料表",
+        "每一欄固定記錄特定資訊"
+      ],
+      "spoken_paragraph": "那點單本裡面長什麼樣子？Supabase底層用的是全球最受信任的Postgres關聯式資料庫。聽起來很學術，但說穿了它就像一份規矩更嚴格的雲端Excel！裡面會有一張張資料表，每一欄固定記錄特定資訊。",
+      "visual_title": "Postgres 嚴格雲端表格",
+      "visual_subtitle": "Supabase 底層採用全球最受信任的資料庫",
+      "badge_text": "Postgres 關聯式架構",
+      "nodes": [
+        {
+          "label": "Postgres 核心",
+          "sub": "全球最受信任的關聯式資料庫",
+          "tag": "底層引擎",
+          "metric": "15,123 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "嚴格雲端表格",
+          "sub": "概念像 Excel 但格式規範更嚴謹",
+          "tag": "白話比喻",
+          "metric": "12,370 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "固定欄位設計",
+          "sub": "每張表將特定資訊分門別類存放",
+          "tag": "資料表",
+          "metric": "1,203 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規矩更嚴格的表格",
+      "callout_body": "由多張結構化資料表組成，每個欄位都固定存放特定資訊",
+      "code_lines": [
+        "Supabase Core: PostgreSQL Relational Database",
+        "結構對照：資料表 Table -> 固定欄位 Column -> 紀錄列 Row"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "舉個最直白的例子",
+        "假設我們建一張報名清單表",
+        "第一欄是姓名，第二欄是 Email",
+        "第三欄是餐飲偏好",
+        "第四欄是報到狀態",
+        "每多一個人填表送出",
+        "資料表就會多出一整列紀錄",
+        "而且系統會自動幫每個人發一個專屬編號"
+      ],
+      "spoken_clauses": [
+        "舉個最直白的例子",
+        "假設我們建一張報名清單表",
+        "第一欄是姓名，第二欄是Email",
+        "第三欄是餐飲偏好",
+        "第四欄是報到狀態",
+        "每多一個人填表送出",
+        "資料表就會多出一整列紀錄",
+        "而且系統會自動幫每個人發一個專屬編號"
+      ],
+      "spoken_paragraph": "舉個最直白的例子，假設我們建一張報名清單表，第一欄是姓名，第二欄是Email，第三欄是餐飲偏好，第四欄是報到狀態。每多一個人填表送出，資料表就會多出一整列紀錄，而且系統會自動幫每個人發一個專屬編號。",
+      "visual_title": "報名清單資料表長這樣",
+      "visual_subtitle": "一人填表新增一列，系統自動配發專屬編號",
+      "badge_text": "資料表欄位拆解",
+      "nodes": [
+        {
+          "label": "專屬編號 ID",
+          "sub": "每新增一列系統自動核發唯一碼",
+          "tag": "主鍵識別",
+          "metric": "12,370 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "姓名與 Email",
+          "sub": "前兩欄精準記錄報名者聯絡方式",
+          "tag": "基本欄位",
+          "metric": "1,203 Forks",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "餐飲偏好欄",
+          "sub": "統一記錄葷素需求方便後續統計",
+          "tag": "選項欄位",
+          "metric": "57 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "報到狀態欄",
+          "sub": "用布林值切換未報到或已報到",
+          "tag": "狀態開關",
+          "metric": "17 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "欄位固定編號唯一",
+      "callout_body": "姓名、Email、餐飲與報到各就各位，每筆都有專屬 ID",
+      "code_lines": [
+        "CREATE TABLE registrations (",
+        "  id uuid PRIMARY KEY, name text, email text UNIQUE,",
+        "  diet text, checked_in boolean DEFAULT false );"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "講到這裡你可能會問",
+        "Ricky，那我直接用 Google 試算表不就好了嗎",
+        "問題來了，試算表給人手動看很方便",
+        "但當 50 個人同時打開網頁報名",
+        "還要檢查重複跟登入權限時",
+        "試算表就會卡死甚至被改亂，資料庫不會"
+      ],
+      "spoken_clauses": [
+        "講到這裡你可能會問",
+        "Ricky，那我直接用Google試算表不就好了嗎",
+        "問題來了，試算表給人手動看很方便",
+        "但當五十個人同時打開網頁報名",
+        "還要檢查重複跟登入權限時",
+        "試算表就會卡死甚至被改亂，資料庫不會"
+      ],
+      "spoken_paragraph": "講到這裡你可能會問，Ricky，那我直接用Google試算表不就好了嗎？問題來了！試算表給人手動看很方便，但當五十個人同時打開網頁報名、還要檢查重複跟登入權限時，試算表就會卡死甚至被改亂，資料庫不會。",
+      "visual_title": "為何不用 Google 試算表",
+      "visual_subtitle": "多人同時報名加防重複，試算表會卡死改亂",
+      "badge_text": "試算表 vs 資料庫",
+      "nodes": [
+        {
+          "label": "Google 試算表",
+          "sub": "適合人工手動檢視與簡易整理",
+          "tag": "人工導向",
+          "metric": "1,203 Forks",
+          "icon": "google",
+          "trend": "neutral"
+        },
+        {
+          "label": "50 人併發報名",
+          "sub": "多人同時送出資料不會卡死衝突",
+          "tag": "併發處理",
+          "metric": "50 人同步",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "自動檢查重複",
+          "sub": "底層直接擋下重複 Email 佔名額",
+          "tag": "資料防呆",
+          "metric": "17 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "登入權限控管",
+          "sub": "精細決定誰能讀寫不怕誤刪名單",
+          "tag": "安全護城河",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "併發與權限差距大",
+      "callout_body": "試算表適合人工瀏覽，多人同時寫入與防呆必須交給資料庫",
+      "code_lines": [
+        "Google 試算表：適合手動編輯，50 人併發易卡死改亂",
+        "Postgres 資料庫：原生支援併發寫入、防重複與權限控管"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著我們來搞懂 Supabase 到底厲害在哪",
+        "很多人以為它只是一個存表格的地方",
+        "其實不是，官方定位它是完整的 Postgres 開發平台",
+        "你可以把它理解成直接租一間水電",
+        "瓦斯、保全全部配好的中央廚房"
+      ],
+      "spoken_clauses": [
+        "接著我們來搞懂Supabase到底厲害在哪",
+        "很多人以為它只是一個存表格的地方",
+        "其實不是，官方定位它是完整的Postgres開發平台",
+        "你可以把它理解成直接租一間水電",
+        "瓦斯、保全全部配好的中央廚房"
+      ],
+      "spoken_paragraph": "接著我們來搞懂Supabase到底厲害在哪。很多人以為它只是一個存表格的地方，其實不是！官方定位它是完整的Postgres開發平台，你可以把它理解成直接租一間水電、瓦斯、保全全部配好的中央廚房。",
+      "visual_title": "Supabase 全配中央廚房",
+      "visual_subtitle": "不只存表格，而是水電保全全包的開發平台",
+      "badge_text": "Postgres 開發平台",
+      "nodes": [
+        {
+          "label": "不只存資料表",
+          "sub": "打破只把當雲端表格的刻板印象",
+          "tag": "核心觀念",
+          "metric": "57 HN pts",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "全配中央廚房",
+          "sub": "水電瓦斯保全一次配好直接開工",
+          "tag": "生活比喻",
+          "metric": "17 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "Postgres 平台",
+          "sub": "從網頁行動端到 AI 應用全支援",
+          "tag": "官方定位",
+          "metric": "1 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拎包入住省去基建",
+      "callout_body": "官方定位完整開發平台，一次配齊後端所需基礎建設",
+      "code_lines": [
+        "# Supabase Official Positioning:",
+        "# The Postgres Development Platform (All-in-One)"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "除了最核心的資料庫",
+        "它還直接內建會員登入驗證",
+        "即時資料同步、圖片檔案儲存空間",
+        "以及自動生成 API",
+        "什麼是 API，簡單講就是前後場之間的傳菜窗口",
+        "網頁只要透過它就能安全讀寫資料",
+        "完全不用你從零架設"
+      ],
+      "spoken_clauses": [
+        "除了最核心的資料庫",
+        "它還直接內建會員登入驗證",
+        "即時資料同步、圖片檔案儲存空間",
+        "以及自動生成API",
+        "什麼是API，簡單講就是前後場之間的傳菜窗口",
+        "網頁只要透過它就能安全讀寫資料",
+        "完全不用你從零架設"
+      ],
+      "spoken_paragraph": "除了最核心的資料庫，它還直接內建會員登入驗證、即時資料同步、圖片檔案儲存空間，以及自動生成API。什麼是API？簡單講就是前後場之間的傳菜窗口，網頁只要透過它就能安全讀寫資料，完全不用你從零架設。",
+      "visual_title": "Supabase 四大內建神器",
+      "visual_subtitle": "驗證、同步、儲存與自動 API 一次全部備齊",
+      "badge_text": "全功能後端套件",
+      "nodes": [
+        {
+          "label": "會員登入驗證",
+          "sub": "內建帳號註冊登入與權限管理",
+          "tag": "Auth",
+          "metric": "17 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "即時資料同步",
+          "sub": "資料一變動所有畫面立刻更新",
+          "tag": "Realtime",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "檔案圖片儲存",
+          "sub": "大頭貼與活動附件直接雲端託管",
+          "tag": "Storage",
+          "metric": "15 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自動生成 API",
+          "sub": "像前後場傳菜窗口安全讀寫資料",
+          "tag": "Data API",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "API 像後場傳菜口",
+      "callout_body": "免從零手寫後端介面，網頁透過傳菜窗口即可安全讀寫",
+      "code_lines": [
+        "// 自動生成 Data API 直接安全讀寫資料：",
+        "const { data } = await supabase.from('registrations').select('*'"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "資料庫到底是什麼",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前想一次拿齊這些後端功能",
+        "大家多半會用 Google 的 Firebase",
+        "但缺點是容易被單一平台綁死",
+        "Supabase 用開源工具把這些功能全打包好",
+        "隨時能搬家，觀念通了",
+        "我們立刻來看沒接資料庫到底會有多慘"
+      ],
+      "spoken_clauses": [
+        "以前想一次拿齊這些後端功能",
+        "大家多半會用Google的Firebase",
+        "但缺點是容易被單一平台綁死",
+        "Supabase用開源工具把這些功能全打包好",
+        "隨時能搬家，觀念通了",
+        "我們立刻來看沒接資料庫到底會有多慘"
+      ],
+      "spoken_paragraph": "以前想一次拿齊這些後端功能，大家多半會用Google的Firebase。但缺點是容易被單一平台綁死。Supabase用開源工具把這些功能全打包好，隨時能搬家。觀念通了，我們立刻來看沒接資料庫到底會有多慘！",
+      "visual_title": "開源架構不怕被平台綁死",
+      "visual_subtitle": "比對 Firebase，開源打包隨時都能自由搬家",
+      "badge_text": "開源 vs 封閉平台",
+      "nodes": [
+        {
+          "label": "Firebase 侷限",
+          "sub": "功能齊全但容易被單一平台綁死",
+          "tag": "舊有方案",
+          "metric": "1 Forks",
+          "icon": "google",
+          "trend": "down"
+        },
+        {
+          "label": "Supabase 開源",
+          "sub": "用企業級開源工具完整重現功能",
+          "tag": "開放生態",
+          "metric": "15 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "資料隨時搬家",
+          "sub": "標準 Postgres 架構不怕未來遷移",
+          "tag": "資料自主",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隨時可遷移不鎖死",
+      "callout_body": "以企業級開源工具打包全套功能，資料主權握在自己手裡",
+      "code_lines": [
+        "Firebase：Google 封閉生態，後期遷移易被綁死",
+        "Supabase：開源 Postgres 工具打包，支援隨時搬家"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Supabase, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "現在我們正式進入今天的實戰案例",
+        "假設我們團隊下個月要辦一場 50 人線下講座",
+        "需要一個專屬的活動報名與簽到網頁",
+        "參與者進來只要填姓名、Email 跟餐飲偏好",
+        "送出後我們希望能看到即時更新的雲端報名清單"
+      ],
+      "spoken_clauses": [
+        "現在我們正式進入今天的實戰案例",
+        "假設我們團隊下個月要辦一場五十人線下講座",
+        "需要一個專屬的活動報名與簽到網頁",
+        "參與者進來只要填姓名、Email跟餐飲偏好",
+        "送出後我們希望能看到即時更新的雲端報名清單"
+      ],
+      "spoken_paragraph": "現在我們正式進入今天的實戰案例！假設我們團隊下個月要辦一場五十人線下講座，需要一個專屬的活動報名與簽到網頁。參與者進來只要填姓名、Email跟餐飲偏好，送出後我們希望能看到即時更新的雲端報名清單。",
+      "visual_title": "實戰任務 50 人講座網頁",
+      "visual_subtitle": "填完三項基本資料，雲端報名清單即時更新",
+      "badge_text": "實戰需求規格",
+      "nodes": [
+        {
+          "label": "50 人線下講座",
+          "sub": "下個月團隊真實要用的活動場景",
+          "tag": "專案背景",
+          "metric": "50 人上限",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "姓名與 Email",
+          "sub": "參與者進站填寫基本聯絡資訊",
+          "tag": "表單輸入",
+          "metric": "2 Forks",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "餐飲偏好選項",
+          "sub": "同步記錄葷素需求方便事前統計",
+          "tag": "客製資訊",
+          "metric": "115,823 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "即時雲端清單",
+          "sub": "送出後團隊隨時看見最新報名數",
+          "tag": "雲端同步",
+          "metric": "15,123 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極簡表單即時同步",
+      "callout_body": "鎖定 50 人線下講座流程，送出表單立刻寫入雲端清單",
+      "code_lines": [
+        "活動規模：下個月 50 人線下講座報名與簽到",
+        "表單欄位：[姓名, Email, 餐飲偏好] -> 即時雲端名單"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "而且因為是真實活動",
+        "它還得有兩個很務實的功能：第一",
+        "同一個 Email 不能重複報名佔名額",
+        "第二，活動當天現場工作人員打開後台",
+        "可以直接勾選誰已經報到",
+        "聽起來超單純對吧",
+        "我們先看看沒接資料庫會發生什麼事"
+      ],
+      "spoken_clauses": [
+        "而且因為是真實活動",
+        "它還得有兩個很務實的功能：第一",
+        "同一個Email不能重複報名佔名額",
+        "第二，活動當天現場工作人員打開後台",
+        "可以直接勾選誰已經報到",
+        "聽起來超單純對吧",
+        "我們先看看沒接資料庫會發生什麼事"
+      ],
+      "spoken_paragraph": "而且因為是真實活動，它還得有兩個很務實的功能：第一，同一個Email不能重複報名佔名額。第二，活動當天現場工作人員打開後台，可以直接勾選誰已經報到。聽起來超單純對吧？我們先看看沒接資料庫會發生什麼事！",
+      "visual_title": "兩大務實功能不能少",
+      "visual_subtitle": "防止重複佔名額，加上現場後台一鍵簽到",
+      "badge_text": "真實活動必備規則",
+      "nodes": [
+        {
+          "label": "防重複佔名額",
+          "sub": "同一 Email 禁止重複送出報名",
+          "tag": "規則一",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "現場後台簽到",
+          "sub": "工作人員當天打開頁面直接勾選",
+          "tag": "規則二",
+          "metric": "115,823 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "無資料庫實測",
+          "sub": "先看純前端做法究竟會出什麼錯",
+          "tag": "反面驗證",
+          "metric": "15,123 Forks",
+          "icon": "play",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "看似簡單暗藏門道",
+      "callout_body": "防重複報名與跨人即時簽到，沒有資料庫根本撐不起來",
+      "code_lines": [
+        "規則 1：UNIQUE(email) -> 擋下同一信箱重複佔名額",
+        "規則 2：checked_in = true -> 現場人員後台一鍵簽到"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "很多新手第一直覺就是打開 AI",
+        "請它直接生出一個報名網頁",
+        "說真的不到 3 分鐘畫面就會做得超好看",
+        "你輸入名字、選完素食按下送出",
+        "右邊清單還真的跑出一筆紀錄",
+        "但你千萬別高興得太早",
+        "現在試著按下重新整理"
+      ],
+      "spoken_clauses": [
+        "很多新手第一直覺就是打開AI",
+        "請它直接生出一個報名網頁",
+        "說真的不到三分鐘畫面就會做得超好看",
+        "你輸入名字、選完素食按下送出",
+        "右邊清單還真的跑出一筆紀錄",
+        "但你千萬別高興得太早",
+        "現在試著按下重新整理"
+      ],
+      "spoken_paragraph": "很多新手第一直覺就是打開AI，請它直接生出一個報名網頁。說真的，不到三分鐘畫面就會做得超好看，你輸入名字、選完素食按下送出，右邊清單還真的跑出一筆紀錄！但你千萬別高興得太早，現在試著按下重新整理。",
+      "visual_title": "3 分鐘生出超美假象",
+      "visual_subtitle": "送出瞬間看似成功，按下重新整理立刻破功",
+      "badge_text": "3 分鐘快速生成實測",
+      "nodes": [
+        {
+          "label": "AI 速生網頁",
+          "sub": "不到 3 分鐘做出高質感報名介面",
+          "tag": "極速原型",
+          "metric": "< 3 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "送出看似成功",
+          "sub": "填完姓名選素食右邊立刻多一筆",
+          "tag": "成功假象",
+          "metric": "畫面 +1",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "按下重新整理",
+          "sub": "檢驗資料到底有沒有真的存下來",
+          "tag": "關鍵測試",
+          "metric": "F5 考驗",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別高興得太早",
+      "callout_body": "純前端網頁送出當下看似正常，重整測試馬上見真章",
+      "code_lines": [
+        "// Prompt: 做 50 人講座報名頁，含姓名、Email、餐飲",
+        "// 測試：輸入名字選素食送出 -> 右側清單 +1 -> 按 F5"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "鏘鏘，整個名單瞬間歸零",
+        "剛剛填的資料就像從來沒存在過一樣",
+        "為什麼會這樣",
+        "因為這份網頁只把資料暫存在瀏覽器的記憶體裡",
+        "就像你把客人點的菜寫在白板上",
+        "只要一重整畫面",
+        "系統就直接拿板擦把整面擦得乾乾淨淨"
+      ],
+      "spoken_clauses": [
+        "鏘鏘，整個名單瞬間歸零",
+        "剛剛填的資料就像從來沒存在過一樣",
+        "為什麼會這樣",
+        "因為這份網頁只把資料暫存在瀏覽器的記憶體裡",
+        "就像你把客人點的菜寫在白板上",
+        "只要一重整畫面",
+        "系統就直接拿板擦把整面擦得乾乾淨淨"
+      ],
+      "spoken_paragraph": "鏘鏘，整個名單瞬間歸零！剛剛填的資料就像從來沒存在過一樣。為什麼會這樣？因為這份網頁只把資料暫存在瀏覽器的記憶體裡，就像你把客人點的菜寫在白板上，只要一重整畫面，系統就直接拿板擦把整面擦得乾乾淨淨。",
+      "visual_title": "瀏覽器記憶體像塊白板",
+      "visual_subtitle": "資料暫存瀏覽器記憶體，一重整就被板擦清空",
+      "badge_text": "重整歸零真相",
+      "nodes": [
+        {
+          "label": "名單瞬間歸零",
+          "sub": "剛剛填好的報名紀錄全數蒸發",
+          "tag": "災難現場",
+          "metric": "0 筆殘留",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "瀏覽器記憶體",
+          "sub": "資料僅暫存於當下分頁的執行中",
+          "tag": "根本原因",
+          "metric": "12,370 ★",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "白板遇上板擦",
+          "sub": "每次重整畫面就等於擦乾淨重來",
+          "tag": "生活比喻",
+          "metric": "1,203 Forks",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "白板資料一擦就沒",
+      "callout_body": "純記憶體暫存無法落地保存，刷新網頁就會還原成空白",
+      "code_lines": [
+        "const [list, setList] = useState([]); // 暫存記憶體白板",
+        "// 按下重新整理 -> 狀態重置 -> 整個名單瞬間歸零"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S6"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這時候你回去抱怨",
+        "AI 通常會說沒問題",
+        "我幫你改成存在 localStorage 裡",
+        "你一測發現重整真的不會消失了",
+        "以為大功告成，但問題來了",
+        "localStorage",
+        "其實只是你這臺電腦瀏覽器裡的小抽屜"
+      ],
+      "spoken_clauses": [
+        "這時候你回去抱怨",
+        "AI通常會說沒問題",
+        "我幫你改成存在localStorage裡",
+        "你一測發現重整真的不會消失了",
+        "以為大功告成，但問題來了",
+        "localStorage",
+        "其實只是你這臺電腦瀏覽器裡的小抽屜"
+      ],
+      "spoken_paragraph": "這時候你回去抱怨，AI通常會說沒問題，我幫你改成存在localStorage裡！你一測發現重整真的不會消失了，以為大功告成。但問題來了，localStorage其實只是你這臺電腦瀏覽器裡的小抽屜！",
+      "visual_title": "localStorage 本機小抽屜",
+      "visual_subtitle": "重整不會消失，但資料仍鎖在單機瀏覽器裡",
+      "badge_text": "最易誤判的假解方",
+      "nodes": [
+        {
+          "label": "AI 折衷修補",
+          "sub": "被抱怨後常見改用本機儲存救急",
+          "tag": "常見修補",
+          "metric": "12,370 ★",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "localStorage",
+          "sub": "讓同一臺瀏覽器重整不再遺失",
+          "tag": "本機暫存",
+          "metric": "1,203 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "個人本機抽屜",
+          "sub": "無法同步到其他人的手機與電腦",
+          "tag": "致命盲點",
+          "metric": "57 HN pts",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "單機抽屜無法共享",
+      "callout_body": "localStorage 只存在本機瀏覽器，別人完全看不到",
+      "code_lines": [
+        "localStorage.setItem('registrations', JSON.stringify(list))",
+        "// 盲點：資料只存進你自己這台電腦瀏覽器的小抽屜"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S7"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "你把網頁連結發給 50 位學員",
+        "大家在家裡用自己的手機報名",
+        "資料全鎖在他們各自手機的小抽屜裡",
+        "結果到了講座當天",
+        "你跟營運同事在報到處打開筆電一看",
+        "名單上一個人也沒有",
+        "現場直接大亂，光想就覺得超可怕對吧"
+      ],
+      "spoken_clauses": [
+        "你把網頁連結發給五十位學員",
+        "大家在家裡用自己的手機報名",
+        "資料全鎖在他們各自手機的小抽屜裡",
+        "結果到了講座當天",
+        "你跟營運同事在報到處打開筆電一看",
+        "名單上一個人也沒有",
+        "現場直接大亂，光想就覺得超可怕對吧"
+      ],
+      "spoken_paragraph": "你把網頁連結發給五十位學員，大家在家裡用自己的手機報名，資料全鎖在他們各自手機的小抽屜裡！結果到了講座當天，你跟營運同事在報到處打開筆電一看，名單上一個人也沒有，現場直接大亂，光想就覺得超可怕對吧？",
+      "visual_title": "活動當天筆電名單全空",
+      "visual_subtitle": "50 人資料各鎖手機裡，現場報到直接大亂",
+      "badge_text": "真實災難模擬",
+      "nodes": [
+        {
+          "label": "50 支學員手機",
+          "sub": "大家各自填表資料全鎖自己抽屜",
+          "tag": "資料孤島",
+          "metric": "50 份分散",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "報到處開筆電",
+          "sub": "主辦與營運同事打開後台全空白",
+          "tag": "災難引爆",
+          "metric": "後台 0 人",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "現場簽到大亂",
+          "sub": "無法核對報名紀錄與餐飲數量",
+          "tag": "真實後果",
+          "metric": "17 ★",
+          "icon": "calendar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "沒有雲端現場大亂",
+      "callout_body": "50 份資料分散鎖在各自手機抽屜，主辦方後台一人也看不到",
+      "code_lines": [
+        "學員手機 1~50：各自存進 localStorage 彼此隔離",
+        "報到處主辦筆電：讀取本機名單 -> 總人數 0 人"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "更別提我們要的",
+        "防重複報名跟現場多人同步簽到了",
+        "如果沒有一個大家共同連上的雲端倉庫",
+        "A 同事在平板上勾了王小明已報到",
+        "B 同事的電腦根本看不到",
+        "同一個人拿不同裝置也能狂按報名",
+        "最後你還是得乖乖回去手抄表單"
+      ],
+      "spoken_clauses": [
+        "更別提我們要的",
+        "防重複報名跟現場多人同步簽到了",
+        "如果沒有一個大家共同連上的雲端倉庫",
+        "A同事在平板上勾了王小明已報到",
+        "B同事的電腦根本看不到",
+        "同一個人拿不同裝置也能狂按報名",
+        "最後你還是得乖乖回去手抄表單"
+      ],
+      "spoken_paragraph": "更別提我們要的防重複報名跟現場多人同步簽到了。如果沒有一個大家共同連上的雲端倉庫，A同事在平板上勾了王小明已報到，B同事的電腦根本看不到，同一個人拿不同裝置也能狂按報名，最後你還是得乖乖回去手抄表單。",
+      "visual_title": "沒有雲端資料庫的現場災難",
+      "visual_subtitle": "多裝置無法同步，防重複與簽到全失靈",
+      "badge_text": "無資料庫痛點",
+      "nodes": [
+        {
+          "label": "防重複失效",
+          "sub": "不同裝置可反覆送出同一份報名",
+          "tag": "重複報名",
+          "metric": "0 層阻擋",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "簽到不同步",
+          "sub": "平板已勾報到但電腦完全看不到",
+          "tag": "本機孤島",
+          "metric": "17 ★",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "退回手抄表",
+          "sub": "名單混亂最後只能回歸紙本對帳",
+          "tag": "營運失控",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "缺乏雲端共倉",
+      "callout_body": "沒有共用資料庫，多臺裝置各自為政只能回頭手抄",
+      "code_lines": [
+        "A 平板: 王小明 checked_in = true (僅存本機)",
+        "B 電腦: 王小明 checked_in = false (完全不同步)",
+        "訪客換裝置: 同 Email 反覆報名全部通過"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "沒有資料庫的災難",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "這就是我常講的",
+        "有沒有接上雲端資料庫",
+        "正是玩具 Demo 跟真實產品最殘酷的分界線",
+        "前端再華麗，沒有資料庫撐腰都只能自己玩",
+        "好消息是",
+        "現在用 Claude Code 接上 Supabase 其實超快",
+        "我們馬上實作"
+      ],
+      "spoken_clauses": [
+        "這就是我常講的",
+        "有沒有接上雲端資料庫",
+        "正是玩具Demo跟真實產品最殘酷的分界線",
+        "前端再華麗，沒有資料庫撐腰都只能自己玩",
+        "好消息是",
+        "現在用Claude Code接上Supabase其實超快",
+        "我們馬上實作"
+      ],
+      "spoken_paragraph": "這就是我常講的，有沒有接上雲端資料庫，正是玩具Demo跟真實產品最殘酷的分界線！前端再華麗，沒有資料庫撐腰都只能自己玩。好消息是，現在用Claude Code接上Supabase其實超快，我們馬上實作！",
+      "visual_title": "Demo 與真實產品的分界線",
+      "visual_subtitle": "前端再漂亮，接上雲端資料庫才能上線",
+      "badge_text": "產品上線門檻",
+      "nodes": [
+        {
+          "label": "純前端畫面",
+          "sub": "視覺再華麗沒存檔也只能自己玩",
+          "tag": "玩具 Demo",
+          "metric": "17 ★",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "雲端資料庫",
+          "sub": "多人跨裝置共享同一份真實名單",
+          "tag": "產品核心",
+          "metric": "1 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "AI 快速串接",
+          "sub": "透過 Claude Code 對話快速接通",
+          "tag": "實作加速",
+          "metric": "15 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資料決定成敗",
+      "callout_body": "用 Claude Code 串 Supabase，快速跨過上線門檻",
+      "code_lines": [
+        "玩具 Demo = 純前端畫面 (沒有雲端存檔)",
+        "真實產品 = 前端介面 + Supabase 雲端資料庫",
+        "實戰捷徑 = 用 Claude Code 白話快速串接"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "接下來這一段你一定要看仔細",
+        "很多人以為串接資料庫要寫一堆看不懂的程式碼",
+        "但照我實測最順的做法",
+        "其實只要 3 個步驟",
+        "先開好 Supabase 專案、把連線資訊交給專案",
+        "最後用白話指揮 Claude Code 接通"
+      ],
+      "spoken_clauses": [
+        "接下來這一段你一定要看仔細",
+        "很多人以為串接資料庫要寫一堆看不懂的程式碼",
+        "但照我實測最順的做法",
+        "其實只要三個步驟",
+        "先開好Supabase專案、把連線資訊交給專案",
+        "最後用白話指揮Claude Code接通"
+      ],
+      "spoken_paragraph": "接下來這一段你一定要看仔細！很多人以為串接資料庫要寫一堆看不懂的程式碼，但照我實測最順的做法，其實只要三個步驟：先開好Supabase專案、把連線資訊交給專案。最後用白話指揮Claude Code接通。",
+      "visual_title": "串接資料庫其實只要 3 步驟",
+      "visual_subtitle": "不用手寫複雜程式，照順序走就能接通",
+      "badge_text": "3 步驟實測路線",
+      "nodes": [
+        {
+          "label": "開雲端專案",
+          "sub": "在 Supabase 建立專屬雲端資料庫",
+          "tag": "Step 1",
+          "metric": "約 1 分鐘",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "交連線資訊",
+          "sub": "把專案網址與公開金鑰存進環境檔",
+          "tag": "Step 2",
+          "metric": "15 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "白話下指令",
+          "sub": "交給 Claude Code 自動寫好串接碼",
+          "tag": "Step 3",
+          "metric": "2 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三步極簡流程",
+      "callout_body": "開專案、貼金鑰、下白話指令，新手也能一次打通",
+      "code_lines": [
+        "Step 1: 開好 Supabase 專案取得雲端資料庫",
+        "Step 2: 把連線資訊貼進專案的 .env 設定檔",
+        "Step 3: 用白話指揮 Claude Code 完成讀寫串接"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步超簡單",
+        "註冊登入 Supabase 後按一下建立新專案",
+        "幫專案取個名字像是 workshop-signup",
+        "伺服器地區選離臺灣最近的東京或新加坡",
+        "設一組密碼等大概 1 分鐘",
+        "你的專屬雲端資料庫就開張了"
+      ],
+      "spoken_clauses": [
+        "第一步超簡單",
+        "註冊登入Supabase後按一下建立新專案",
+        "幫專案取個名字像是workshop signup",
+        "伺服器地區選離臺灣最近的東京或新加坡",
+        "設一組密碼等大概一分鐘",
+        "你的專屬雲端資料庫就開張了"
+      ],
+      "spoken_paragraph": "第一步超簡單，註冊登入Supabase後按一下建立新專案，幫專案取個名字像是workshop signup，伺服器地區選離臺灣最近的東京或新加坡。設一組密碼等大概一分鐘，你的專屬雲端資料庫就開張了！",
+      "visual_title": "1 分鐘開張專屬雲端資料庫",
+      "visual_subtitle": "建立專案選東京或新加坡機房即完成",
+      "badge_text": "Step 1 建立專案",
+      "nodes": [
+        {
+          "label": "建立新專案",
+          "sub": "註冊登入 Supabase 後按建立新專案",
+          "tag": "開通起點",
+          "metric": "Step 1",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "專案命名",
+          "sub": "取清晰好辨識的 workshop-signup",
+          "tag": "專案識別",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "亞太近機房",
+          "sub": "選擇離臺灣最近的東京或新加坡",
+          "tag": "低延遲",
+          "metric": "115,823 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "設密碼啟用",
+          "sub": "設一組資料庫密碼等約 1 分鐘完成",
+          "tag": "雲端開張",
+          "metric": "約 1 分鐘",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "選對機房降延遲",
+      "callout_body": "選東京或新加坡節點，設好密碼等 1 分鐘就開張",
+      "code_lines": [
+        "Project Name: workshop-signup",
+        "Region: Tokyo / Singapore (離臺灣最近)",
+        "Database Password: ******** -> 1 分鐘開通完成"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "開好之後，到後台的專案設定找到 API 頁面",
+        "你會看到兩串東西：一個是專案網址",
+        "另一個是公開的金鑰",
+        "你可以把它們想成後",
+        "場倉庫的門牌號碼跟大門感應卡",
+        "我們把它們貼進專案裡的 .env 環境設定檔就好"
+      ],
+      "spoken_clauses": [
+        "開好之後，到後台的專案設定找到API頁面",
+        "你會看到兩串東西：一個是專案網址",
+        "另一個是公開的金鑰",
+        "你可以把它們想成後",
+        "場倉庫的門牌號碼跟大門感應卡",
+        "我們把它們貼進專案裡的.env環境設定檔就好"
+      ],
+      "spoken_paragraph": "開好之後，到後台的專案設定找到API頁面，你會看到兩串東西：一個是專案網址，另一個是公開的金鑰。你可以把它們想成後場倉庫的門牌號碼跟大門感應卡，我們把它們貼進專案裡的.env環境設定檔就好。",
+      "visual_title": "取得門牌與感應卡寫入 .env",
+      "visual_subtitle": "複製專案網址與公開金鑰完成連線認證",
+      "badge_text": "Step 2 連線設定",
+      "nodes": [
+        {
+          "label": "API 設定頁",
+          "sub": "進後台專案設定找到連線必備欄位",
+          "tag": "後台路徑",
+          "metric": "2 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "專案網址",
+          "sub": "像後場倉庫門牌指向資料庫位置",
+          "tag": "Project URL",
+          "metric": "115,823 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "公開金鑰",
+          "sub": "像大門感應卡貼進 .env 即可使用",
+          "tag": "Anon Key",
+          "metric": "15,123 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "倉庫門牌與鑰匙",
+      "callout_body": "把網址與金鑰貼進 .env，前端就能找到雲端倉庫",
+      "code_lines": [
+        "# 貼入專案 .env 環境設定檔",
+        "NEXT_PUBLIC_SUPABASE_URL=your_project_url",
+        "NEXT_PUBLIC_SUPABASE_ANON_KEY=your_public_anon_key"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S3.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "warning",
+      "clauses": [
+        "重頭戲來了，在打開 Claude Code 之前",
+        "千萬不要只跟它說幫我接一下資料庫",
+        "這樣 AI 很容易亂猜欄位",
+        "你只要像在寫工作交辦單一樣",
+        "把資料表要存哪幾個欄位",
+        "使用者怎麼操作講清楚",
+        "成功率就會瞬間飆高"
+      ],
+      "spoken_clauses": [
+        "重頭戲來了，在打開Claude Code之前",
+        "千萬不要只跟它說幫我接一下資料庫",
+        "這樣AI很容易亂猜欄位",
+        "你只要像在寫工作交辦單一樣",
+        "把資料表要存哪幾個欄位",
+        "使用者怎麼操作講清楚",
+        "成功率就會瞬間飆高"
+      ],
+      "spoken_paragraph": "重頭戲來了！在打開Claude Code之前，千萬不要只跟它說幫我接一下資料庫，這樣AI很容易亂猜欄位！你只要像在寫工作交辦單一樣，把資料表要存哪幾個欄位、使用者怎麼操作講清楚，成功率就會瞬間飆高。",
+      "visual_title": "別讓 AI 亂猜！先寫交辦單",
+      "visual_subtitle": "講清楚欄位與操作流程，串接成功率飆升",
+      "badge_text": "提示詞避坑關鍵",
+      "nodes": [
+        {
+          "label": "拒絕模糊句",
+          "sub": "只說接資料庫會讓 AI 亂猜欄位名",
+          "tag": "常見踩雷",
+          "metric": "115,823 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "列清楚欄位",
+          "sub": "像寫工作交辦單把欄位一次列明",
+          "tag": "規格明確",
+          "metric": "15,123 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "說明操作流",
+          "sub": "交代使用者怎麼送出與檢視資料",
+          "tag": "高成功率",
+          "metric": "12,370 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "明確交辦防踩雷",
+      "callout_body": "拒絕模糊指令，把資料表欄位跟流程說死最省時",
+      "code_lines": [
+        "[NG] 幫我接一下資料庫 (AI 容易亂猜欄位)",
+        "[OK] 條列資料表名稱與每一個必要欄位",
+        "[OK] 說明使用者送出與讀取頁面的操作方式"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "像我們這場 50 人講座",
+        "我直接給 Claude Code 一句很明確的提示詞",
+        "請幫我寫一段建表用的 SQL",
+        "資料表叫 registrations",
+        "裡面要有姓名、Email、餐飲偏好",
+        "報到狀態和建立時間 5 個欄位"
+      ],
+      "spoken_clauses": [
+        "像我們這場五十人講座",
+        "我直接給Claude Code一句很明確的提示詞",
+        "請幫我寫一段建表用的SQL",
+        "資料表叫registrations",
+        "裡面要有姓名、Email、餐飲偏好",
+        "報到狀態和建立時間五個欄位"
+      ],
+      "spoken_paragraph": "像我們這場五十人講座，我直接給Claude Code一句很明確的提示詞：請幫我寫一段建表用的SQL，資料表叫registrations，裡面要有姓名、Email、餐飲偏好、報到狀態和建立時間五個欄位。",
+      "visual_title": "一句提示詞產出建表 SQL",
+      "visual_subtitle": "針對 50 人講座明確定義 5 個核心欄位",
+      "badge_text": "50 人講座實測",
+      "nodes": [
+        {
+          "label": "姓名與信箱",
+          "sub": "記錄報名者姓名與主要聯絡 Email",
+          "tag": "基本資料",
+          "metric": "欄位 1-2",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "餐飲偏好",
+          "sub": "標註葷食或素食方便後續訂餐",
+          "tag": "活動需求",
+          "metric": "欄位 3",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "報到狀態",
+          "sub": "追蹤活動當天是否已完成簽到",
+          "tag": "現場管控",
+          "metric": "欄位 4",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "建立時間",
+          "sub": "自動寫入每筆報名的送出時間點",
+          "tag": "報名順序",
+          "metric": "欄位 5",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "五欄位精準建表",
+      "callout_body": "指定表名與 5 個欄位，讓 AI 直接輸出標準 SQL",
+      "code_lines": [
+        "CREATE TABLE registrations (",
+        "  name text, email text, diet text,",
+        "  checked_in boolean DEFAULT false, created_at timestamptz",
+        ");"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "拿到這段語法後",
+        "你根本不用看得懂裡面每個單字",
+        "只要複製起來，貼到 Supabase",
+        "左邊選單的 SQL 編輯器按下執行",
+        "不到 2 秒鐘，這張資料表就在雲端建好了",
+        "如果嫌複製貼上麻煩",
+        "以後也能掛 MCP 讓 AI 自動跑"
+      ],
+      "spoken_clauses": [
+        "拿到這段語法後",
+        "你根本不用看得懂裡面每個單字",
+        "只要複製起來，貼到Supabase",
+        "左邊選單的SQL編輯器按下執行",
+        "不到兩秒鐘，這張資料表就在雲端建好了",
+        "如果嫌複製貼上麻煩",
+        "以後也能掛MCP讓AI自動跑"
+      ],
+      "spoken_paragraph": "拿到這段語法後，你根本不用看得懂裡面每個單字！只要複製起來，貼到Supabase左邊選單的SQL編輯器按下執行，不到兩秒鐘，這張資料表就在雲端建好了。如果嫌複製貼上麻煩，以後也能掛MCP讓AI自動跑。",
+      "visual_title": "貼上 SQL 編輯器 2 秒建表",
+      "visual_subtitle": "不用看懂每行語法，進階還可掛 MCP 自動跑",
+      "badge_text": "2 秒雲端建表",
+      "nodes": [
+        {
+          "label": "複製建表碼",
+          "sub": "不用背誦每個單字直接整段複製",
+          "tag": "零門檻",
+          "metric": "12,370 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "SQL 編輯器",
+          "sub": "貼進 Supabase 左側選單按下執行",
+          "tag": "雲端建表",
+          "metric": "不到 2 秒",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 自動化",
+          "sub": "嫌貼上麻煩可掛 MCP 讓 AI 自動跑",
+          "tag": "進階升級",
+          "metric": "57 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零手寫建資料表",
+      "callout_body": "複製貼上執行即完成，熟練後可接 MCP 全自動跑",
+      "code_lines": [
+        "1. 複製 Claude Code 產出的建表 SQL",
+        "2. 貼至 Supabase 左側 SQL Editor 按下 Run",
+        "3. 進階做法: 掛載 MCP 讓 AI 自動幫你執行"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "接著給 Claude Code 第二句指令",
+        "請讀取 .env 裡的 Supabase 設定",
+        "把報名表單的送出按鈕改成寫入",
+        "registrations 資料表",
+        "並且在頁面載入時從雲端抓出最新名單顯示",
+        "結果一跑通，效率真的差太多"
+      ],
+      "spoken_clauses": [
+        "接著給Claude Code第二句指令",
+        "請讀取.env裡的Supabase設定",
+        "把報名表單的送出按鈕改成寫入",
+        "registrations資料表",
+        "並且在頁面載入時從雲端抓出最新名單顯示",
+        "結果一跑通，效率真的差太多"
+      ],
+      "spoken_paragraph": "接著給Claude Code第二句指令：請讀取.env裡的Supabase設定，把報名表單的送出按鈕改成寫入registrations資料表。並且在頁面載入時從雲端抓出最新名單顯示。結果一跑通，效率真的差太多！",
+      "visual_title": "第二句指令打通雲端讀寫",
+      "visual_subtitle": "讓按鈕寫入資料庫，載入自動抓最新名單",
+      "badge_text": "Step 3 前後端接通",
+      "nodes": [
+        {
+          "label": "讀取環境檔",
+          "sub": "自動套用 .env 裡的網址與金鑰",
+          "tag": "連線就緒",
+          "metric": "1,203 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "送出寫雲端",
+          "sub": "點擊報名按鈕直接寫進資料表",
+          "tag": "資料寫入",
+          "metric": "57 HN pts",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "載入抓名單",
+          "sub": "開啟網頁自動從雲端拉最新紀錄",
+          "tag": "即時呈現",
+          "metric": "17 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "效率大躍升",
+          "sub": "白話指令跑通省下大把串接時間",
+          "tag": "實測有感",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次打通存與讀",
+      "callout_body": "讀 .env、寫資料、抓名單一次搞定，效率瞬間拉開",
+      "code_lines": [
+        "Prompt: 讀取 .env 的 Supabase 設定",
+        "送出表單 -> supabase.from('registrations').insert(formData)",
+        "載入頁面 -> supabase.from('registrations').select('*')"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "實戰串接教學",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "現在我們實際測一次",
+        "在網頁輸入名字、Email 和餐飲偏好送出後",
+        "馬上重新整理，資料穩穩待在畫面上",
+        "切換到 Supabase 後台的表格檢視",
+        "也能像看試算表一樣即時看到紀錄",
+        "下一段我們來加上報到勾選跟防重複機制"
+      ],
+      "spoken_clauses": [
+        "現在我們實際測一次",
+        "在網頁輸入名字、Email和餐飲偏好送出後",
+        "馬上重新整理，資料穩穩待在畫面上",
+        "切換到Supabase後台的表格檢視",
+        "也能像看試算表一樣即時看到紀錄",
+        "下一段我們來加上報到勾選跟防重複機制"
+      ],
+      "spoken_paragraph": "現在我們實際測一次！在網頁輸入名字、Email和餐飲偏好送出後，馬上重新整理，資料穩穩待在畫面上。切換到Supabase後台的表格檢視，也能像看試算表一樣即時看到紀錄！下一段我們來加上報到勾選跟防重複機制。",
+      "visual_title": "重整不遺失！後台秒看紀錄",
+      "visual_subtitle": "前端填寫立刻落庫，後台像試算表即時驗收",
+      "badge_text": "串接驗收成功",
+      "nodes": [
+        {
+          "label": "表單實測送",
+          "sub": "輸入姓名信箱與餐飲偏好後送出",
+          "tag": "實戰測試",
+          "metric": "57 HN pts",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "重整不消失",
+          "sub": "重新整理網頁名單依然穩穩留著",
+          "tag": "雲端保存",
+          "metric": "100% 保留",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "表格即時看",
+          "sub": "切換 Supabase 後台像試算表查看",
+          "tag": "即時核對",
+          "metric": "1 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資料穩穩落雲端",
+      "callout_body": "重整頁面資料都在，後台表格也能即時對帳確認",
+      "code_lines": [
+        "網頁送出: name='王小明', email='ming@demo.tw', diet='素食'",
+        "按下重新整理 -> 畫面名單穩穩保留不消失",
+        "Supabase 表格檢視 -> 像試算表即時看到新紀錄"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前半段我們把 50 人講座的",
+        "報名表單接進 Supabase 了",
+        "但真實活動上線後問題才正要開始",
+        "我們團隊一位不寫程式的營運夥伴就問我",
+        "萬一有人連續按兩次送出怎麼辦",
+        "還有當天現場要怎麼即時對名單簽到"
+      ],
+      "spoken_clauses": [
+        "前半段我們把五十人講座的",
+        "報名表單接進Supabase了",
+        "但真實活動上線後問題才正要開始",
+        "我們團隊一位不寫程式的營運夥伴就問我",
+        "萬一有人連續按兩次送出怎麼辦",
+        "還有當天現場要怎麼即時對名單簽到"
+      ],
+      "spoken_paragraph": "前半段我們把五十人講座的報名表單接進Supabase了。但真實活動上線後問題才正要開始！我們團隊一位不寫程式的營運夥伴就問我，萬一有人連續按兩次送出怎麼辦？還有當天現場要怎麼即時對名單簽到？",
+      "visual_title": "活動上線考驗：營運兩痛點",
+      "visual_subtitle": "表單接通只是開始，現場防呆與簽到更關鍵",
+      "badge_text": "真實營運需求",
+      "nodes": [
+        {
+          "label": "表單已接通",
+          "sub": "50 人講座報名資料已順利進雲端",
+          "tag": "前半段完成",
+          "metric": "50 人講座",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "連按防重複",
+          "sub": "避免訪客連按送出佔用活動名額",
+          "tag": "營運痛點 1",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "現場即簽到",
+          "sub": "當天入口處需要即時同步核對名單",
+          "tag": "營運痛點 2",
+          "metric": "15 ★",
+          "icon": "users",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "真實場景新挑戰",
+      "callout_body": "非技術營運夥伴最在乎防重複報名與現場即時簽到",
+      "code_lines": [
+        "已完成: 50 人講座報名表單成功接進 Supabase",
+        "營運痛點 1: 萬一有人連續按兩次送出怎麼辦？",
+        "營運痛點 2: 活動當天現場要怎麼即時對名單簽到？"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "你想想看喔，如果沒有擋住重複報名",
+        "50 個名額可能被同一個人按 3 次就佔滿了",
+        "這時我們只要請 Claude Code",
+        "幫資料表裡的 Email 欄位加上唯一值限制",
+        "就像櫃檯規定一個電話只能訂一桌",
+        "系統就會自動擋下來"
+      ],
+      "spoken_clauses": [
+        "你想想看喔，如果沒有擋住重複報名",
+        "五十個名額可能被同一個人按三次就佔滿了",
+        "這時我們只要請Claude Code",
+        "幫資料表裡的Email欄位加上唯一值限制",
+        "就像櫃檯規定一個電話只能訂一桌",
+        "系統就會自動擋下來"
+      ],
+      "spoken_paragraph": "你想想看喔，如果沒有擋住重複報名，五十個名額可能被同一個人按三次就佔滿了！這時我們只要請Claude Code幫資料表裡的Email欄位加上唯一值限制，就像櫃檯規定一個電話只能訂一桌，系統就會自動擋下來。",
+      "visual_title": "加唯一值限制自動擋重複",
+      "visual_subtitle": "一個信箱限報一次，防止 50 個名額被佔滿",
+      "badge_text": "防呆機制升級",
+      "nodes": [
+        {
+          "label": "名額被灌水",
+          "sub": "不擋重複 50 席恐被連按 3 次佔滿",
+          "tag": "上線風險",
+          "metric": "50 個名額",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "信箱唯一值",
+          "sub": "請 Claude Code 為 Email 加唯一限制",
+          "tag": "資料層防呆",
+          "metric": "15 ★",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "系統自動擋",
+          "sub": "像一通電話限訂一桌自動攔截重複",
+          "tag": "免人工清",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一信箱限報一席",
+      "callout_body": "由資料庫層加上 UNIQUE 限制，同信箱自動攔截",
+      "code_lines": [
+        "ALTER TABLE registrations",
+        "ADD CONSTRAINT registrations_email_unique UNIQUE (email);",
+        "-- 同一 Email 重複送出即自動擋下"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著加上現場報到功能",
+        "老實講我最喜歡 Supabase",
+        "的 Realtime 即時同步",
+        "入口處有 2 位夥伴",
+        "同時拿手機幫來賓勾選已報到",
+        "另一邊負責訂便當跟算素食人數的夥伴",
+        "畫面數字會秒級跳動更新",
+        "根本不用一直按重新整理"
+      ],
+      "spoken_clauses": [
+        "接著加上現場報到功能",
+        "老實講我最喜歡Supabase",
+        "的Realtime即時同步",
+        "入口處有兩位夥伴",
+        "同時拿手機幫來賓勾選已報到",
+        "另一邊負責訂便當跟算素食人數的夥伴",
+        "畫面數字會秒級跳動更新",
+        "根本不用一直按重新整理"
+      ],
+      "spoken_paragraph": "接著加上現場報到功能，老實講我最喜歡Supabase的Realtime即時同步！入口處有兩位夥伴同時拿手機幫來賓勾選已報到，另一邊負責訂便當跟算素食人數的夥伴，畫面數字會秒級跳動更新，根本不用一直按重新整理。",
+      "visual_title": "即時同步多人現場報到",
+      "visual_subtitle": "入口 2 人手機勾選，訂餐統計秒級跳動更新",
+      "badge_text": "Supabase Realtime",
+      "nodes": [
+        {
+          "label": "雙人手機簽",
+          "sub": "入口 2 位夥伴同步拿手機勾選報到",
+          "tag": "多人協作",
+          "metric": "2 位夥伴",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "Realtime",
+          "sub": "Supabase 內建即時推播秒級同步",
+          "tag": "核心引擎",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "素食即統計",
+          "sub": "訂便當與素食人數隨報到即時更新",
+          "tag": "營運同步",
+          "metric": "115,823 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "免按重新整理",
+          "sub": "所有畫面自動更新不必手動重整",
+          "tag": "現場流暢",
+          "metric": "0 次重整",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免重整秒級同步",
+      "callout_body": "靠內建 Realtime 功能，多支手機簽到與算餐全同步",
+      "code_lines": [
+        "supabase.channel('workshop-checkin')",
+        "  .on('postgres_changes', { event: 'UPDATE', table: 'registratio",
+        "  .subscribe() // 2 支手機簽到與便當統計秒級同步"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "但問題來了",
+        "現場報到後台總不能誰拿到網址都能亂改吧",
+        "這時候就要打開 Supabase 內建的",
+        "Authentication 驗證功能",
+        "你可以把它簡單理解成發給工作人員的",
+        "電子門禁卡，登入後才準進後場改報到狀態"
+      ],
+      "spoken_clauses": [
+        "但問題來了",
+        "現場報到後台總不能誰拿到網址都能亂改吧",
+        "這時候就要打開Supabase內建的",
+        "Authentication驗證功能",
+        "你可以把它簡單理解成發給工作人員的",
+        "電子門禁卡，登入後才準進後場改報到狀態"
+      ],
+      "spoken_paragraph": "但問題來了，現場報到後台總不能誰拿到網址都能亂改吧？這時候就要打開Supabase內建的Authentication驗證功能。你可以把它簡單理解成發給工作人員的電子門禁卡，登入後才準進後場改報到狀態。",
+      "visual_title": "內建帳號驗證守住報到後台",
+      "visual_subtitle": "用內建驗證發電子門禁卡，防陌生人亂改",
+      "badge_text": "Authentication 權限",
+      "nodes": [
+        {
+          "label": "後台防亂改",
+          "sub": "避免外人拿到網址就能竄改名單",
+          "tag": "權限防護",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "內建驗證",
+          "sub": "直接啟用 Supabase Authentication",
+          "tag": "開箱即用",
+          "metric": "115,823 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "電子門禁卡",
+          "sub": "核發給工作人員登入後才準改報到",
+          "tag": "身分控管",
+          "metric": "15,123 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "後台加裝門禁卡",
+      "callout_body": "開啟內建驗證功能，唯有登入工作人員才能改狀態",
+      "code_lines": [
+        "const { data: { user } } = await supabase.auth.getUser()",
+        "if (!user) redirect('/login') // 未持門禁卡一律擋下",
+        "-- 登入工作人員才允許修改報到狀態"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S3_scroll1.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己實測最爽的地方是",
+        "當資料庫結構先定好",
+        "團隊就能真正並行分工",
+        "我們可以開兩個工作流",
+        "一邊讓 AI 最佳化前臺報名頁的手機排版",
+        "另一邊同時把後台的餐飲統計與搜尋篩選做出來",
+        "兩邊互不打架"
+      ],
+      "spoken_clauses": [
+        "我自己實測最爽的地方是",
+        "當資料庫結構先定好",
+        "團隊就能真正並行分工",
+        "我們可以開兩個工作流",
+        "一邊讓AI最佳化前臺報名頁的手機排版",
+        "另一邊同時把後台的餐飲統計與搜尋篩選做出來",
+        "兩邊互不打架"
+      ],
+      "spoken_paragraph": "我自己實測最爽的地方是，當資料庫結構先定好，團隊就能真正並行分工！我們可以開兩個工作流，一邊讓AI最佳化前臺報名頁的手機排版，另一邊同時把後台的餐飲統計與搜尋篩選做出來，兩邊互不打架。",
+      "visual_title": "結構定好就能雙線並行開發",
+      "visual_subtitle": "前後台各自照規格推進，開發完全不打架",
+      "badge_text": "雙工作流並行",
+      "nodes": [
+        {
+          "label": "先定資料表",
+          "sub": "固定欄位規格當作前後台共同介面",
+          "tag": "協作地基",
+          "metric": "115,823 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "前臺手機版",
+          "sub": "工作流一專心最佳化報名頁手機排版",
+          "tag": "工作流 A",
+          "metric": "15,123 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "後台篩選表",
+          "sub": "工作流二同步做餐飲統計與搜尋篩選",
+          "tag": "工作流 B",
+          "metric": "12,370 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先定表再並行做",
+      "callout_body": "資料庫欄位先拍板，前臺排版與後台統計同時完工",
+      "code_lines": [
+        "共用結構: registrations (欄位先行定案)",
+        "工作流 1: AI 最佳化前台報名頁手機版排版",
+        "工作流 2: 同時開發後台餐飲統計與搜尋篩選"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "excited",
+      "clauses": [
+        "甚至等表單送出後",
+        "你還能順手加上自動寄信通知",
+        "透過 Supabase 的 Edge Functions",
+        "只要資料庫新增一筆報名",
+        "後端就自動幫你發確認信給參與者",
+        "以前這得自己架伺服器搞好幾天",
+        "現在幾段對話就跑通"
+      ],
+      "spoken_clauses": [
+        "甚至等表單送出後",
+        "你還能順手加上自動寄信通知",
+        "透過Supabase的Edge Functions",
+        "只要資料庫新增一筆報名",
+        "後端就自動幫你發確認信給參與者",
+        "以前這得自己架伺服器搞好幾天",
+        "現在幾段對話就跑通"
+      ],
+      "spoken_paragraph": "甚至等表單送出後，你還能順手加上自動寄信通知！透過Supabase的Edge Functions，只要資料庫新增一筆報名，後端就自動幫你發確認信給參與者。以前這得自己架伺服器搞好幾天，現在幾段對話就跑通！",
+      "visual_title": "報名成功自動寄出確認信",
+      "visual_subtitle": "用雲端函式免自架主機，新報名自動發信",
+      "badge_text": "Edge Functions",
+      "nodes": [
+        {
+          "label": "入庫即觸發",
+          "sub": "資料庫一有新報名立刻啟動流程",
+          "tag": "事件驅動",
+          "metric": "15,123 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "邊緣函式",
+          "sub": "用 Supabase Edge Functions 跑後端",
+          "tag": "免架主機",
+          "metric": "12,370 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "自動發確認",
+          "sub": "省下數天架站工幾段對話就能寄信",
+          "tag": "效率爆發",
+          "metric": "1,203 Forks",
+          "icon": "gmail",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免架主機自動寄信",
+      "callout_body": "資料入庫自動觸發 Edge Functions，省下數天工時",
+      "code_lines": [
+        "Event: registrations 新增一筆報名紀錄",
+        "-> 觸發 Supabase Edge Functions (send-confirmation)",
+        "-> 自動寄送報名確認信，免自己架伺服器"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "而且功能做完之後",
+        "千萬不要只看程式有沒有報錯就當作過關",
+        "我會直接請營運夥伴用自己的手機當場測一遍",
+        "先填 1 筆素食報名",
+        "再故意用同一個 Email 填第 2 次看會不會被擋",
+        "最後進後台點一下報到勾選"
+      ],
+      "spoken_clauses": [
+        "而且功能做完之後",
+        "千萬不要只看程式有沒有報錯就當作過關",
+        "我會直接請營運夥伴用自己的手機當場測一遍",
+        "先填一筆素食報名",
+        "再故意用同一個Email填第兩次看會不會被擋",
+        "最後進後台點一下報到勾選"
+      ],
+      "spoken_paragraph": "而且功能做完之後，千萬不要只看程式有沒有報錯就當作過關！我會直接請營運夥伴用自己的手機當場測一遍：先填一筆素食報名，再故意用同一個Email填第兩次看會不會被擋。最後進後台點一下報到勾選。",
+      "visual_title": "營運拿手機實測才算真過關",
+      "visual_subtitle": "別只看程式無報錯，走完三道真實情境驗收",
+      "badge_text": "上線前實機驗收",
+      "nodes": [
+        {
+          "label": "手機填素食",
+          "sub": "請營運夥伴用個人手機送第 1",
+          "tag": "實測 1",
+          "metric": "1 筆素食",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "重複測阻擋",
+          "sub": "同 Email 故意送第 2 次測防重複",
+          "tag": "實測 2",
+          "metric": "第 2 次擋下",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "後台點報到",
+          "sub": "登入後台親手點選報到勾選確認",
+          "tag": "實測 3",
+          "metric": "57 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕假過關",
+          "sub": "不只看程式無報錯要跑真實流程",
+          "tag": "驗收原則",
+          "metric": "17 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真機三步驗收法",
+      "callout_body": "讓非技術夥伴用手機走過報名、防呆與簽到全流程",
+      "code_lines": [
+        "實測 1: 營運夥伴用手機填 1 筆素食報名",
+        "實測 2: 故意用同 Email 填第 2 次確認有被擋下",
+        "實測 3: 進入後台實際點擊一次報到勾選"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "疊加功能與協作",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "每次測完，我就帶她打開 Supabase 後台的",
+        "Table Editor 表格畫面",
+        "像看 Excel，一樣直接核對剛剛那幾筆",
+        "測試資料有沒有真的寫進去",
+        "狀態有沒有變成 true",
+        "看到後台數字穩穩躺在那邊，她才真的放心"
+      ],
+      "spoken_clauses": [
+        "每次測完，我就帶她打開Supabase後台的",
+        "Table Editor表格畫面",
+        "像看Excel，一樣直接核對剛剛那幾筆",
+        "測試資料有沒有真的寫進去",
+        "狀態有沒有變成true",
+        "看到後台數字穩穩躺在那邊，她才真的放心"
+      ],
+      "spoken_paragraph": "每次測完，我就帶她打開Supabase後台的Table Editor表格畫面，像看Excel一樣直接核對剛剛那幾筆測試資料有沒有真的寫進去、狀態有沒有變成true。看到後台數字穩穩躺在那邊，她才真的放心！",
+      "visual_title": "像看試算表核對後台資料",
+      "visual_subtitle": "打開表格畫面親眼確認寫入與報到狀態",
+      "badge_text": "Table Editor 核帳",
+      "nodes": [
+        {
+          "label": "表格檢視器",
+          "sub": "打開 Supabase Table Editor 看完整",
+          "tag": "視覺後台",
+          "metric": "類 Excel",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "核對測試筆",
+          "sub": "檢查剛剛測試送出的資料確實寫入",
+          "tag": "逐筆確認",
+          "metric": "57 HN pts",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "核對狀態值",
+          "sub": "親眼看到報到狀態變成 true 才安心",
+          "tag": "團隊信任",
+          "metric": "17 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "眼見為憑最安心",
+      "callout_body": "非工程師也能看懂表格畫面，確認狀態變成 true",
+      "code_lines": [
+        "Supabase 後台 > Table Editor > registrations",
+        "#1 | 王小明 | ming@demo.tw | 素食 | checked_in: true",
+        "-- 像看 Excel 一樣直接核對，營運夥伴才放心"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "很多人做完小作品後會問我",
+        "市面上資料庫工具那麼多",
+        "為什麼我特別推薦新手先用 Supabase",
+        "攤開它的開源成績來看",
+        "它在 GitHub 上已經累積超過 115,823 顆星",
+        "最新正式版也更新到 v1.26.08，社群非常成熟"
+      ],
+      "spoken_clauses": [
+        "很多人做完小作品後會問我",
+        "市面上資料庫工具那麼多",
+        "為什麼我特別推薦新手先用Supabase",
+        "攤開它的開源成績來看",
+        "它在GitHub上已經累積超過十一萬六千顆星",
+        "最新正式版也更新到一點二六點零八版，社群非常成熟"
+      ],
+      "spoken_paragraph": "很多人做完小作品後會問我，市面上資料庫工具那麼多，為什麼我特別推薦新手先用Supabase？攤開它的開源成績來看，它在GitHub上已經累積超過十一萬六千顆星，最新正式版也更新到一點二六點零八版，社群非常成熟。",
+      "visual_title": "為何新手首推 Supabase",
+      "visual_subtitle": "115,823 顆星驗證，成熟社群踩坑有解答",
+      "badge_text": "115,823 ★ / v1.26.",
+      "nodes": [
+        {
+          "label": "開源高星數",
+          "sub": "GitHub 官方儲存庫突破 115,823",
+          "tag": "市場驗證",
+          "metric": "115,823 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "持續穩定更新",
+          "sub": "最新正式版本已推進至 v1.26.08",
+          "tag": "活躍迭代",
+          "metric": "v1.26.08",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "成熟開源社群",
+          "sub": "15,123 Forks 與海量資源解惑最快",
+          "tag": "新手首選",
+          "metric": "15,123 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開源生態極成熟",
+      "callout_body": "十萬星級活躍社群加上持續更新，新手學起來最穩",
+      "code_lines": [
+        "GitHub: supabase/supabase (TypeScript)",
+        "Stars: 115,823 ★  |  Forks: 15,123",
+        "Latest Release: v1.26.08 (2026-08-07)"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "更重要的是它提供免費方案讓你直接起步",
+        "而且底層用的是全球最通用的",
+        "Postgres 關聯式資料庫",
+        "說白了，今天你用開源架構把資料存進去",
+        "未來哪怕專案長大想搬家自架",
+        "整套資料也能帶走",
+        "完全不怕被單一廠商綁死"
+      ],
+      "spoken_clauses": [
+        "更重要的是它提供免費方案讓你直接起步",
+        "而且底層用的是全球最通用的",
+        "Postgres關聯式資料庫",
+        "說白了，今天你用開源架構把資料存進去",
+        "未來哪怕專案長大想搬家自架",
+        "整套資料也能帶走",
+        "完全不怕被單一廠商綁死"
+      ],
+      "spoken_paragraph": "更重要的是它提供免費方案讓你直接起步，而且底層用的是全球最通用的Postgres關聯式資料庫。說白了，今天你用開源架構把資料存進去，未來哪怕專案長大想搬家自架，整套資料也能帶走，完全不怕被單一廠商綁死！",
+      "visual_title": "免費起步又能整套搬家自架",
+      "visual_subtitle": "底層標準 Postgres，未來長大隨時能帶走",
+      "badge_text": "零鎖定開源底層",
+      "nodes": [
+        {
+          "label": "免費起步",
+          "sub": "提供免費方案讓新手零成本開跑",
+          "tag": "零門檻",
+          "metric": "17 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "標準資料庫",
+          "sub": "底層是全球通用的 Postgres 資料庫",
+          "tag": "業界標準",
+          "metric": "1 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "搬家不被綁",
+          "sub": "專案長大想自架也能整套資料帶走",
+          "tag": "資料自主",
+          "metric": "0 廠商鎖定",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不怕廠商綁死",
+      "callout_body": "免費方案零負擔起步，標準 Postgres 讓你保有搬家權",
+      "code_lines": [
+        "Plan: Start for free (免費方案直接起步)",
+        "Database: Full Postgres Relational Database",
+        "Freedom: 開源標準架構，未來可整套匯出自架"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "不過新手最常搞混一件事：我有買 ChatGPT 了",
+        "還需要 Supabase 嗎",
+        "這就像請了設計師",
+        "蓋房子還是得有地跟水電管線對吧",
+        "AI 工具負責寫程式",
+        "Supabase 則是幫你存資料與管帳號的雲端地基"
+      ],
+      "spoken_clauses": [
+        "不過新手最常搞混一件事：我有買ChatGPT了",
+        "還需要Supabase嗎",
+        "這就像請了設計師",
+        "蓋房子還是得有地跟水電管線對吧",
+        "AI工具負責寫程式",
+        "Supabase則是幫你存資料與管帳號的雲端地基"
+      ],
+      "spoken_paragraph": "不過新手最常搞混一件事：我有買ChatGPT了，還需要Supabase嗎？這就像請了設計師，蓋房子還是得有地跟水電管線對吧！AI工具負責寫程式，Supabase則是幫你存資料與管帳號的雲端地基。",
+      "visual_title": "有 AI 工具還要資料庫嗎？",
+      "visual_subtitle": "AI 是幫你寫程式的設計師，資料庫才是地基",
+      "badge_text": "工具定位釐清",
+      "nodes": [
+        {
+          "label": "ChatGPT",
+          "sub": "像請來的設計師專心幫你產出程式",
+          "tag": "AI 寫程式",
+          "metric": "1 Forks",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "Supabase",
+          "sub": "像土地與水電管線幫你存資料管帳",
+          "tag": "雲端地基",
+          "metric": "15 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "分工互補",
+          "sub": "兩者定位完全不同搭起來才成產品",
+          "tag": "完整架構",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "設計師配好地基",
+      "callout_body": "AI 工具負責寫程式，Supabase 穩住資料與帳號地基",
+      "code_lines": [
+        "ChatGPT / AI = 建築設計師 (負責寫出畫面與程式)",
+        "Supabase     = 土地與水電管線 (存資料 + 管帳號)",
+        "黃金搭配     = AI 寫程式 + Supabase 雲端地基"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "我自己的日常工作流",
+        "會把這幾個工具拆得非常清楚",
+        "首先在發想階段",
+        "我一定先開網頁版 ChatGPT 來聊需求",
+        "規劃資料表欄位",
+        "例如講座需要哪些欄位、怎麼防重複報名",
+        "在聊天視窗聊透了再動手",
+        "幾乎不浪費寫碼額度"
+      ],
+      "spoken_clauses": [
+        "我自己的日常工作流",
+        "會把這幾個工具拆得非常清楚",
+        "首先在發想階段",
+        "我一定先開網頁版ChatGPT來聊需求",
+        "規劃資料表欄位",
+        "例如講座需要哪些欄位、怎麼防重複報名",
+        "在聊天視窗聊透了再動手",
+        "幾乎不浪費寫碼額度"
+      ],
+      "spoken_paragraph": "我自己的日常工作流，會把這幾個工具拆得非常清楚！首先在發想階段，我一定先開網頁版ChatGPT來聊需求、規劃資料表欄位。例如講座需要哪些欄位、怎麼防重複報名，在聊天視窗聊透了再動手，幾乎不浪費寫碼額度。",
+      "visual_title": "發想階段分工：先聊透再寫碼",
+      "visual_subtitle": "用網頁版 ChatGPT 釐清欄位與防重複報名邏輯",
+      "badge_text": "工具分工 Step 1",
+      "nodes": [
+        {
+          "label": "ChatGPT 網頁版",
+          "sub": "發想階段先聊清需求與商業規則",
+          "tag": "需求規劃",
+          "metric": "Step 1",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "規劃資料表欄位",
+          "sub": "先列出姓名 Email 與餐飲欄位",
+          "tag": "藍圖設計",
+          "metric": "2 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "防重複報名設計",
+          "sub": "提前決定如何擋下重複填寫名單",
+          "tag": "邏輯檢查",
+          "metric": "115,823 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "省下寫碼額度",
+          "sub": "定案後才進開發環境避免白燒額度",
+          "tag": "成本控管",
+          "metric": "15,123 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "聊透再動手",
+      "callout_body": "先把資料表規格在聊天視窗談清楚，幾乎不消耗寫碼額度。",
+      "code_lines": [
+        "# ChatGPT 需求發想清單",
+        "table: workshop_registrations (name, email, diet, checked_in)",
+        "rule: UNIQUE(email) 防止重複報名"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S3_scroll2.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "等欄位藍圖定案",
+        "真正要寫網頁跟串接 Supabase 時",
+        "就換 Claude Code 和 Codex 上場",
+        "Claude Code 適合整體架構與多檔串接",
+        "Codex 則擅長單點改動與修 bug",
+        "兩邊搭起來效率差太多"
+      ],
+      "spoken_clauses": [
+        "等欄位藍圖定案",
+        "真正要寫網頁跟串接Supabase時",
+        "就換Claude Code和Codex上場",
+        "Claude Code適合整體架構與多檔串接",
+        "Codex則擅長單點改動與修bug",
+        "兩邊搭起來效率差太多"
+      ],
+      "spoken_paragraph": "等欄位藍圖定案，真正要寫網頁跟串接Supabase時，就換Claude Code和Codex上場！Claude Code適合整體架構與多檔串接，Codex則擅長單點改動與修bug，兩邊搭起來效率差太多！",
+      "visual_title": "寫碼與串接：雙 AI 代理接力",
+      "visual_subtitle": "Claude Code 負責整體架構，Codex 負責單點修補",
+      "badge_text": "工具分工 Step 2",
+      "nodes": [
+        {
+          "label": "欄位藍圖定案",
+          "sub": "確認規格後才交給開發代理執行",
+          "tag": "前置完成",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "擅長整體架構規劃與多檔案串接",
+          "tag": "主架構師",
+          "metric": "115,823 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 修 Bug",
+          "sub": "專攻單點功能微調與精準除錯",
+          "tag": "單點快修",
+          "metric": "15,123 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Supabase 串接",
+          "sub": "將前端報名頁面連上雲端資料庫",
+          "tag": "後端落地",
+          "metric": "12,370 ★",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙代理各司其職",
+      "callout_body": "一個扛多檔架構、一個快修單點 Bug，搭起來效率差很多。",
+      "code_lines": [
+        "claude '依藍圖建立前端表單並串接 Supabase 資料表'",
+        "codex '修正報名送出後的 Email 格式驗證錯誤'"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼這樣搭最省",
+        "最燒 Token 的不是寫碼",
+        "而是邊寫邊改需求",
+        "先用 ChatGPT 網頁版想好規格",
+        "再交給 Claude Code 或",
+        "Codex 一次串接 Supabase",
+        "來回返工的 Token 浪費就能少一半"
+      ],
+      "spoken_clauses": [
+        "為什麼這樣搭最省",
+        "最燒Token的不是寫碼",
+        "而是邊寫邊改需求",
+        "先用ChatGPT網頁版想好規格",
+        "再交給Claude Code或",
+        "Codex一次串接Supabase",
+        "來回返工的Token浪費就能少一半"
+      ],
+      "spoken_paragraph": "為什麼這樣搭最省？最燒Token的不是寫碼，而是邊寫邊改需求！先用ChatGPT網頁版想好規格，再交給Claude Code或Codex一次串接Supabase，來回返工的Token浪費就能少一半。",
+      "visual_title": "省 Token 核心：減少返工重寫",
+      "visual_subtitle": "最燒額度的是邊寫邊改需求，先定規格可省一半",
+      "badge_text": "返工浪費少 50%",
+      "nodes": [
+        {
+          "label": "先定規格再動工",
+          "sub": "在網頁版把需求改到滿意再寫碼",
+          "tag": "防返工",
+          "metric": "115,823 ★",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "一次串接資料庫",
+          "sub": "把清晰規格直接交給代理落地執行",
+          "tag": "高命中",
+          "metric": "15,123 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "返工 Token 減半",
+          "sub": "避免邊寫邊改造成大量來回消耗",
+          "tag": "省成本",
+          "metric": "-50% 浪費",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規格先行最省錢",
+      "callout_body": "先定規格再交給寫碼代理一次串接，返工 Token 浪費少一半。",
+      "code_lines": [
+        "# 省 Token 流程",
+        "ChatGPT (定規格) -> Claude Code / Codex (一次串接 Supabase)"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "而且因為生態系成熟",
+        "延伸專案也多，像 12,370 顆星的",
+        "illa-builder 能快速搭後台",
+        "還有 marmelab/platform 這種開源工具",
+        "專門幫 Claude Code 應用自架 Supabase 後端"
+      ],
+      "spoken_clauses": [
+        "而且因為生態系成熟",
+        "延伸專案也多，像一萬兩千三百七十顆星的",
+        "illa builder能快速搭後台",
+        "還有marmelab、platform這種開源工具",
+        "專門幫Claude Code應用自架Supabase後端"
+      ],
+      "spoken_paragraph": "而且因為生態系成熟，延伸專案也多！像一萬兩千三百七十顆星的illa builder能快速搭後台，還有marmelab、platform這種開源工具，專門幫Claude Code應用自架Supabase後端。",
+      "visual_title": "成熟開源生態：後台與自架方案",
+      "visual_subtitle": "大量現成開源工具延伸 Supabase 建置能力",
+      "badge_text": "illa-builder 12,37",
+      "nodes": [
+        {
+          "label": "Supabase 生態",
+          "sub": "開源社群龐大延伸專案選擇豐富",
+          "tag": "核心平台",
+          "metric": "115,823 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "illa-builder",
+          "sub": "低程式碼開源工具快速拉出管理後台",
+          "tag": "後台神器",
+          "metric": "12,370 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "marmelab 專案",
+          "sub": "幫 Claude Code 應用自架後端環境",
+          "tag": "自架方案",
+          "metric": "1,203 Forks",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "快速搭建後台",
+          "sub": "不用從零刻介面就能建儀錶板系統",
+          "tag": "內部工具",
+          "metric": "57 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "生態完整好擴充",
+      "callout_body": "從快速拉後台到自架 Supabase，社群都有成熟開源工具可用。",
+      "code_lines": [
+        "git clone https://github.com/illacloud/illa-builder",
+        "docker compose up -d"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "工具比較與分工",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "但對一般人來說",
+        "根本不用一開始就自己架主機",
+        "把 ChatGPT 當軍師、Claude Code",
+        "跟 Codex 當雙手、Supabase 當雲端倉庫",
+        "這套組合就夠你做完 8 成實用工具了",
+        "不過對外上線前",
+        "還有一關千萬不能漏"
+      ],
+      "spoken_clauses": [
+        "但對一般人來說",
+        "根本不用一開始就自己架主機",
+        "把ChatGPT當軍師、Claude Code",
+        "跟Codex當雙手、Supabase當雲端倉庫",
+        "這套組合就夠你做完八成實用工具了",
+        "不過對外上線前",
+        "還有一關千萬不能漏"
+      ],
+      "spoken_paragraph": "但對一般人來說，根本不用一開始就自己架主機！把ChatGPT當軍師、Claude Code跟Codex當雙手、Supabase當雲端倉庫，這套組合就夠你做完八成實用工具了。不過對外上線前，還有一關千萬不能漏。",
+      "visual_title": "黃金組合：完成 8 成實用工具",
+      "visual_subtitle": "新手不必自己架主機，三段式雲端組合最輕量",
+      "badge_text": "覆蓋 80% 實用場景",
+      "nodes": [
+        {
+          "label": "ChatGPT 當軍師",
+          "sub": "專門負責需求拆解與資料架構發想",
+          "tag": "腦力軍師",
+          "metric": "12,370 ★",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "雙代理當雙手",
+          "sub": "Claude Code 與 Codex 負責寫碼施工",
+          "tag": "執行雙手",
+          "metric": "1,203 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Supabase 雲倉庫",
+          "sub": "免自架主機直接提供雲端資料庫",
+          "tag": "雲端倉庫",
+          "metric": "57 HN pts",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "完成 8 成小工具",
+          "sub": "一般團隊日常實用系統都能搞定",
+          "tag": "高涵蓋率",
+          "metric": "80% 場景",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輕量組合就夠用",
+      "callout_body": "軍師、雙手與雲端倉庫搭好就夠用，但上線前還有一關必查。",
+      "code_lines": [
+        "# 實用工具黃金鐵三角",
+        "軍師: ChatGPT | 雙手: Claude Code + Codex | 倉庫: Supabase"
+      ],
+      "pipeline_steps": [
+        "資料庫到底是什麼",
+        "沒有資料庫的災難",
+        "實戰串接教學",
+        "疊加功能與協作",
+        "工具比較與分工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Supabase, strictly no text or letters",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "老實講，Vibe Coding 做出網頁很快樂",
+        "但我看過太多新手一跑通就急著丟網址給客人填",
+        "結果資料直接裸奔",
+        "你想想看喔",
+        "我們這場 50 人講座裡面有姓名跟 Email",
+        "萬一資料外洩，真的會出大事"
+      ],
+      "spoken_clauses": [
+        "老實講，Vibe Coding做出網頁很快樂",
+        "但我看過太多新手一跑通就急著丟網址給客人填",
+        "結果資料直接裸奔",
+        "你想想看喔",
+        "我們這場五十人講座裡面有姓名跟Email",
+        "萬一資料外洩，真的會出大事"
+      ],
+      "spoken_paragraph": "老實講，Vibe Coding做出網頁很快樂，但我看過太多新手一跑通就急著丟網址給客人填。結果資料直接裸奔！你想想看喔，我們這場五十人講座裡面有姓名跟Email，萬一資料外洩，真的會出大事！",
+      "visual_title": "上線前最大危機：個資直接裸奔",
+      "visual_subtitle": "網頁跑通就急著公開網址，50 人名單恐整包外洩",
+      "badge_text": "安全警訊：50 人個資",
+      "nodes": [
+        {
+          "label": "急著對外分享",
+          "sub": "剛跑通頁面就把網址丟給來賓填寫",
+          "tag": "新手地雷",
+          "metric": "1,203 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "50 人個資風險",
+          "sub": "講座名單含真實姓名與 Email 資料",
+          "tag": "敏感資料",
+          "metric": "50 筆個資",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "上線前安全把關",
+          "sub": "發佈前務必逐項核對金鑰與權限鎖",
+          "tag": "必做防線",
+          "metric": "3 道檢查",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跑通不等於安全",
+      "callout_body": "名單裡有真實姓名與 Email，公開網址前務必做完安全檢查。",
+      "code_lines": [
+        "# 高風險情境警示",
+        "公開報名網址 + 未設權限 = 50 位來賓個資外洩風險"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個必做的檢查",
+        "是分清楚兩把 API 金鑰",
+        "你可以把 anon key 想成餐廳門口的對講機",
+        "放網頁沒關係，但 service_role key",
+        "是整間倉庫的萬能總鑰匙",
+        "千萬不要寫進前端公開網頁裡"
+      ],
+      "spoken_clauses": [
+        "第一個必做的檢查",
+        "是分清楚兩把API金鑰",
+        "你可以把anon key想成餐廳門口的對講機",
+        "放網頁沒關係，但service role key",
+        "是整間倉庫的萬能總鑰匙",
+        "千萬不要寫進前端公開網頁裡"
+      ],
+      "spoken_paragraph": "第一個必做的檢查，是分清楚兩把API金鑰！你可以把anon key想成餐廳門口的對講機，放網頁沒關係。但service role key是整間倉庫的萬能總鑰匙，千萬不要寫進前端公開網頁裡！",
+      "visual_title": "安全檢查一：分清兩把 API 金鑰",
+      "visual_subtitle": "anon key 像門口對講機，service_role 則是倉庫總鑰匙",
+      "badge_text": "防呆檢查 #1",
+      "nodes": [
+        {
+          "label": "anon key 公開",
+          "sub": "像餐廳門口對講機放網頁沒問題",
+          "tag": "前端可用",
+          "metric": "57 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "service_role",
+          "sub": "整間倉庫萬能總鑰匙可繞過權限鎖",
+          "tag": "最高權限",
+          "metric": "17 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "嚴禁寫進前端",
+          "sub": "絕對不要把總鑰匙放進公開網頁碼",
+          "tag": "安全鐵律",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "總鑰匙絕不公開",
+      "callout_body": "anon key 可放前端，但 service_role key 嚴禁寫進公開網頁。",
+      "code_lines": [
+        "NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ... # 前端對講機(受 RLS 管制)",
+        "SUPABASE_SERVICE_ROLE_KEY=eyJ...     # 僅限後端伺服器使用！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "很多新手測試時圖方便",
+        "叫 AI 把金鑰直接寫死在程式碼裡",
+        "結果一推上公開儲存庫就被爬蟲掃走",
+        "正確做法是一律存進本機環境變數檔案",
+        "並且檢查 Git 忽略清單有把它擋掉",
+        "這個動作 30 秒就能救你一命"
+      ],
+      "spoken_clauses": [
+        "很多新手測試時圖方便",
+        "叫AI把金鑰直接寫死在程式碼裡",
+        "結果一推上公開儲存庫就被爬蟲掃走",
+        "正確做法是一律存進本機環境變數檔案",
+        "並且檢查Git忽略清單有把它擋掉",
+        "這個動作三十秒就能救你一命"
+      ],
+      "spoken_paragraph": "很多新手測試時圖方便，叫AI把金鑰直接寫死在程式碼裡。結果一推上公開儲存庫就被爬蟲掃走！正確做法是一律存進本機環境變數檔案，並且檢查Git忽略清單有把它擋掉，這個動作三十秒就能救你一命。",
+      "visual_title": "30 秒防洩漏：環境變數與 Git 忽略",
+      "visual_subtitle": "切忌把金鑰寫死在程式碼，推上公開庫立刻被爬蟲掃走",
+      "badge_text": "30 秒救你一命",
+      "nodes": [
+        {
+          "label": "忌寫死金鑰",
+          "sub": "測試貪快寫進程式碼推上雲端會出事",
+          "tag": "常見失誤",
+          "metric": "17 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": ".env 環境變數",
+          "sub": "所有敏感金鑰一律存進本機變數檔",
+          "tag": "標準做法",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": ".gitignore",
+          "sub": "確認 Git 忽略清單確實擋住變數檔",
+          "tag": "上傳防線",
+          "metric": "30 秒檢查",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "防公開庫外洩",
+          "sub": "避免剛推上 GitHub 就被自動爬蟲掃走",
+          "tag": "阻擋爬蟲",
+          "metric": "2 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "金鑰一律走環境變數",
+      "callout_body": "存入本機環境變數檔並確認 Git 忽略清單擋掉，30 秒保命。",
+      "code_lines": [
+        "echo '.env.local' >> .gitignore",
+        "git status --ignored"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S4.png",
+      "live_video_override": "/content/rickyhuang_g4c/repo/outputs/ricky_ep02_supabase_db/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個大坑，就是測試時嫌麻煩",
+        "把資料表的 RLS 權限鎖整個關掉",
+        "RLS 白話講就是每一筆資料的獨立門鎖",
+        "如果沒開這道鎖",
+        "外人只要打開瀏覽器檢查工具",
+        "就能把 50 位來賓的",
+        "Email 跟餐飲紀錄整包看光"
+      ],
+      "spoken_clauses": [
+        "第二個大坑，就是測試時嫌麻煩",
+        "把資料表的RLS權限鎖整個關掉",
+        "RLS白話講就是每一筆資料的獨立門鎖",
+        "如果沒開這道鎖",
+        "外人只要打開瀏覽器檢查工具",
+        "就能把五十位來賓的",
+        "Email跟餐飲紀錄整包看光"
+      ],
+      "spoken_paragraph": "第二個大坑，就是測試時嫌麻煩，把資料表的RLS權限鎖整個關掉！RLS白話講就是每一筆資料的獨立門鎖。如果沒開這道鎖，外人只要打開瀏覽器檢查工具，就能把五十位來賓的Email跟餐飲紀錄整包看光！",
+      "visual_title": "安全檢查二：千萬別關 RLS 權限鎖",
+      "visual_subtitle": "RLS 是每筆資料的獨立門鎖，關掉會讓外人看光名單",
+      "badge_text": "防呆檢查 #2",
+      "nodes": [
+        {
+          "label": "RLS 獨立門鎖",
+          "sub": "Row Level Security 控制每列存取權",
+          "tag": "核心防護",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "關閉權限風險",
+          "sub": "測試嫌麻煩整張關掉等同開放查詢",
+          "tag": "第二大坑",
+          "metric": "15 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "50 人名單外洩",
+          "sub": "外人開檢查工具即可看光 Email 紀錄",
+          "tag": "裸奔後果",
+          "metric": "2 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "沒開鎖名單全透明",
+      "callout_body": "關掉 RLS 等於大門敞開，外人開瀏覽器工具就能撈光 50 筆資料。",
+      "code_lines": [
+        "ALTER TABLE workshop_registrations",
+        "ENABLE ROW LEVEL SECURITY;"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "那該怎麼設才對",
+        "其實你不用手寫權限語法",
+        "直接叫 Claude Code",
+        "幫你寫好兩條 RLS 規則就好",
+        "第一條只准訪客新增報名",
+        "不準讀取別人的資料",
+        "第二條規定只有登入過的工作人員帳號",
+        "才能讀取跟修改簽到狀態"
+      ],
+      "spoken_clauses": [
+        "那該怎麼設才對",
+        "其實你不用手寫權限語法",
+        "直接叫Claude Code",
+        "幫你寫好兩條RLS規則就好",
+        "第一條只准訪客新增報名",
+        "不準讀取別人的資料",
+        "第二條規定只有登入過的工作人員帳號",
+        "才能讀取跟修改簽到狀態"
+      ],
+      "spoken_paragraph": "那該怎麼設才對？其實你不用手寫權限語法，直接叫Claude Code幫你寫好兩條RLS規則就好：第一條只准訪客新增報名，不準讀取別人的資料。第二條規定只有登入過的工作人員帳號，才能讀取跟修改簽到狀態。",
+      "visual_title": "免手寫語法：AI 代寫兩條 RLS 規則",
+      "visual_subtitle": "直接讓 Claude Code 設好訪客只寫不讀、員工管理簽到",
+      "badge_text": "2 條規則搞定權限",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "口語下指令讓 AI 直接產出權限規則",
+          "tag": "免背語法",
+          "metric": "15 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "訪客僅限新增",
+          "sub": "只准訪客送出報名錶不準偷看別人",
+          "tag": "規則一",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "員工管理簽到",
+          "sub": "僅限登入過的工作人員讀取與修改",
+          "tag": "規則二",
+          "metric": "115,823 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "雙條 RLS 規則",
+          "sub": "把公開寫入與內部管理權限清楚分流",
+          "tag": "權限分流",
+          "metric": "2 條搞定",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "讀寫分離最安心",
+      "callout_body": "訪客只能送出報名錶，只有登入的工作人員能看名單與改簽到。",
+      "code_lines": [
+        "CREATE POLICY 'guest_insert' ON regs FOR INSERT TO anon WITH CHE",
+        "CREATE POLICY 'staff_manage' ON regs FOR ALL TO authenticated US"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個常見誤區",
+        "是已經有真實名單進來了",
+        "還讓 AI 直接去改資料表欄位",
+        "結果把舊資料改爛",
+        "這就像餐廳營業到一半突然打掉廚房重蓋",
+        "動結構前一定要留一份退回腳本跟備份快照",
+        "改壞了才有一鍵復原的退路"
+      ],
+      "spoken_clauses": [
+        "第三個常見誤區",
+        "是已經有真實名單進來了",
+        "還讓AI直接去改資料表欄位",
+        "結果把舊資料改爛",
+        "這就像餐廳營業到一半突然打掉廚房重蓋",
+        "動結構前一定要留一份退回腳本跟備份快照",
+        "改壞了才有一鍵復原的退路"
+      ],
+      "spoken_paragraph": "第三個常見誤區，是已經有真實名單進來了，還讓AI直接去改資料表欄位。結果把舊資料改爛！這就像餐廳營業到一半突然打掉廚房重蓋。動結構前一定要留一份退回腳本跟備份快照，改壞了才有一鍵復原的退路。",
+      "visual_title": "安全檢查三：改表前先留退路備份",
+      "visual_subtitle": "已有真實名單別直接改結構，先留退回腳本與備份快照",
+      "badge_text": "防呆檢查 #3",
+      "nodes": [
+        {
+          "label": "忌直接改表結構",
+          "sub": "真實名單進場後硬改欄位易毀掉舊資料",
+          "tag": "第三誤區",
+          "metric": "2 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "先留退回腳本",
+          "sub": "變更欄位前先備好可還原的指令檔",
+          "tag": "一鍵退路",
+          "metric": "115,823 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "建立備份快照",
+          "sub": "先存下完整資料庫快照再讓 AI 施工",
+          "tag": "快照保險",
+          "metric": "15,123 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "營業中別硬拆廚房",
+      "callout_body": "動資料表結構前先留退回腳本與快照，改壞才有一鍵復原退路。",
+      "code_lines": [
+        "supabase db dump -f backup_before_migration.sql",
+        "supabase migration new add_checkin_timestamp"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "我自己最穩的習慣是",
+        "在 Supabase 開 2 個專案",
+        "一個叫測試版隨便你玩",
+        "另一個才是正式對外的活動名單",
+        "另外講座報名滿 50 人後",
+        "花 5 秒鐘從後台按一下匯出成 CSV 留底",
+        "這是最便宜又安心的雙重保險"
+      ],
+      "spoken_clauses": [
+        "我自己最穩的習慣是",
+        "在Supabase開兩個專案",
+        "一個叫測試版隨便你玩",
+        "另一個才是正式對外的活動名單",
+        "另外講座報名滿五十人後",
+        "花五秒鐘從後台按一下匯出成CSV留底",
+        "這是最便宜又安心的雙重保險"
+      ],
+      "spoken_paragraph": "我自己最穩的習慣是，在Supabase開兩個專案，一個叫測試版隨便你玩，另一個才是正式對外的活動名單！另外講座報名滿五十人後，花五秒鐘從後台按一下匯出成CSV留底，這是最便宜又安心的雙重保險。",
+      "visual_title": "雙重保險：雙專案隔離與 CSV 匯出",
+      "visual_subtitle": "測試與正式環境拆成 2 個專案，滿 50 人再匯出 CSV 留底",
+      "badge_text": "2 個專案 + 5 秒匯出",
+      "nodes": [
+        {
+          "label": "測試版獨立專案",
+          "sub": "專門用來測試新功能改壞完全不心痛",
+          "tag": "環境隔離",
+          "metric": "專案 #1",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "正式版名單環境",
+          "sub": "獨立存放真實來賓資料確保運作穩定",
+          "tag": "正式對外",
+          "metric": "專案 #2",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "5 秒匯出 CSV",
+          "sub": "報名滿 50 人後直接從後台下載留底",
+          "tag": "離線備份",
+          "metric": "5 秒完成",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最便宜的安心保險",
+      "callout_body": "測試正式拆開不互相干擾，活動滿額花 5 秒匯出 CSV 留底最穩。",
+      "code_lines": [
+        "Project 1: workshop-dev  (測試版隨便改)",
+        "Project 2: workshop-prod (正式名單) -> Export CSV (5s)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前安全檢查",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "記住這 3 個防呆動作",
+        "金鑰不放前端、RLS 權限務必打開",
+        "改結構前先留退路與備份",
+        "把這三道鎖扣上之後",
+        "就算你完全不會寫後端程式",
+        "做出來的 Vibe Coding",
+        "產品也能穩穩接住真實使用者的流量"
+      ],
+      "spoken_clauses": [
+        "記住這三個防呆動作",
+        "金鑰不放前端、RLS權限務必打開",
+        "改結構前先留退路與備份",
+        "把這三道鎖扣上之後",
+        "就算你完全不會寫後端程式",
+        "做出來的Vibe Coding",
+        "產品也能穩穩接住真實使用者的流量"
+      ],
+      "spoken_paragraph": "記住這三個防呆動作：金鑰不放前端、RLS權限務必打開、改結構前先留退路與備份！把這三道鎖扣上之後，就算你完全不會寫後端程式，做出來的Vibe Coding產品也能穩穩接住真實使用者的流量。",
+      "visual_title": "上線三道鎖：零後端也能穩接流量",
+      "visual_subtitle": "扣上金鑰隔離、RLS 權限與結構備份三大防呆機制",
+      "badge_text": "上線前 3 道防呆鎖",
+      "nodes": [
+        {
+          "label": "金鑰不放前端",
+          "sub": "總鑰匙留在後端並由環境變數管理",
+          "tag": "第一道鎖",
+          "metric": "Checklist 1",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "開啟 RLS 權限",
+          "sub": "確保訪客無法跨筆讀取他人個資",
+          "tag": "第二道鎖",
+          "metric": "Checklist 2",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "改表先留備份",
+          "sub": "動結構前先留快照與退回腳本防呆",
+          "tag": "第三道鎖",
+          "metric": "Checklist 3",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "穩接真實流量",
+          "sub": "Vibe Coding 成品正式具備上線體質",
+          "tag": "安心發布",
+          "metric": "57 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "扣上三鎖安心上線",
+      "callout_body": "做好這三個防呆動作，不會寫後端也能穩穩接住真實使用者流量。",
+      "code_lines": [
+        "[x] API 金鑰進 .env 且不放前端",
+        "[x] RLS 權限鎖與規則已啟用",
+        "[x] 測試正式分離 + 結構變更先備份"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "到這邊，我們終於把 Vibe Coding",
+        "最後一塊關鍵拼圖補齊了",
+        "整張觀念地圖其實超單純：前端網頁是門面櫃檯",
+        "Claude Code 跟 Codex 是幫你施工的工程師",
+        "而 Supabase 就是存放資料跟守門的後場倉庫"
+      ],
+      "spoken_clauses": [
+        "到這邊，我們終於把Vibe Coding",
+        "最後一塊關鍵拼圖補齊了",
+        "整張觀念地圖其實超單純：前端網頁是門面櫃檯",
+        "Claude Code跟Codex是幫你施工的工程師",
+        "而Supabase就是存放資料跟守門的後場倉庫"
+      ],
+      "spoken_paragraph": "到這邊，我們終於把Vibe Coding最後一塊關鍵拼圖補齊了！整張觀念地圖其實超單純：前端網頁是門面櫃檯、Claude Code跟Codex是幫你施工的工程師，而Supabase就是存放資料跟守門的後場倉庫。",
+      "visual_title": "Vibe Coding 全景觀念地圖",
+      "visual_subtitle": "門面櫃檯、施工工程師與後場倉庫三層架構一次看懂",
+      "badge_text": "補齊最後關鍵拼圖",
+      "nodes": [
+        {
+          "label": "前端門面櫃檯",
+          "sub": "使用者直接點擊填寫的網頁互動介面",
+          "tag": "視覺門面",
+          "metric": "12,370 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "AI 施工工程師",
+          "sub": "Claude Code 與 Codex 負責寫碼串接",
+          "tag": "開發引擎",
+          "metric": "1,203 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Supabase 後倉庫",
+          "sub": "統一存放資料、驗證身分與守住權限",
+          "tag": "後端底座",
+          "metric": "57 HN pts",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三層角色超單純",
+      "callout_body": "前端當櫃檯、AI 代理負責施工、Supabase 管資料與守門。",
+      "code_lines": [
+        "前端網頁 (門面櫃檯) <-> Claude Code / Codex (施工工程師)",
+        "                   <-> Supabase (資料與權限後場倉庫)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "說真的我自己每天高頻率混用這套流程下來",
+        "最大的感想是，非技術夥伴根本不需要去背 SQL 語法",
+        "你真正要練的能力",
+        "是把生活或工作問題拆解成一張表格",
+        "想清楚有哪幾個欄位、誰能看、誰能改"
+      ],
+      "spoken_clauses": [
+        "說真的我自己每天高頻率混用這套流程下來",
+        "最大的感想是，非技術夥伴根本不需要去背SQL語法",
+        "你真正要練的能力",
+        "是把生活或工作問題拆解成一張表格",
+        "想清楚有哪幾個欄位、誰能看、誰能改"
+      ],
+      "spoken_paragraph": "說真的，我自己每天高頻率混用這套流程下來最大的感想是：非技術夥伴根本不需要去背SQL語法！你真正要練的能力，是把生活或工作問題拆解成一張表格，想清楚有哪幾個欄位、誰能看、誰能改。",
+      "visual_title": "非技術人核心能力：拆解表格與權限",
+      "visual_subtitle": "根本不用硬背 SQL，把問題轉成一張清楚的表格最重要",
+      "badge_text": "免背 SQL 語法",
+      "nodes": [
+        {
+          "label": "免背 SQL 語法",
+          "sub": "語法細節全部交給 AI 代理協助產出",
+          "tag": "降門檻",
+          "metric": "1,203 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "問題拆解成表格",
+          "sub": "把日常或工作流程轉化成結構化表單",
+          "tag": "核心能力",
+          "metric": "57 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "定義關鍵欄位",
+          "sub": "想清楚每筆紀錄需要收集哪些資訊",
+          "tag": "欄位設計",
+          "metric": "17 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "釐清讀寫權限",
+          "sub": "明確界定誰能新增、誰能查看與修改",
+          "tag": "權限思維",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "練的是拆表思維",
+      "callout_body": "語法交給 AI 寫，你只要想清楚欄位、誰能看、誰能改就好。",
+      "code_lines": [
+        "# 非技術人只需定義這三件事",
+        "1. 表格有哪些欄位  2. 誰有權限看  3. 誰有權限改"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你明天就想動手試試看",
+        "照這 4 步走最不會卡關",
+        "第一步，先拿你手邊一個小需求",
+        "例如會議室登記或團購統計",
+        "用 ChatGPT 聊出資料欄位",
+        "第二步，去註冊免費的 Supabase 帳號",
+        "開出你的第一個專案"
+      ],
+      "spoken_clauses": [
+        "如果你明天就想動手試試看",
+        "照這四步走最不會卡關",
+        "第一步，先拿你手邊一個小需求",
+        "例如會議室登記或團購統計",
+        "用ChatGPT聊出資料欄位",
+        "第二步，去註冊免費的Supabase帳號",
+        "開出你的第一個專案"
+      ],
+      "spoken_paragraph": "如果你明天就想動手試試看，照這四步走最不會卡關！第一步，先拿你手邊一個小需求，例如會議室登記或團購統計，用ChatGPT聊出資料欄位。第二步，去註冊免費的Supabase帳號，開出你的第一個專案。",
+      "visual_title": "明天動手 4 步走：起手前 2",
+      "visual_subtitle": "挑一個身邊小需求聊出欄位，再開免費 Supabase 專案",
+      "badge_text": "新手實作 Step 1-2",
+      "nodes": [
+        {
+          "label": "挑一個小需求",
+          "sub": "從會議室登記或團購統計開始練手",
+          "tag": "Step 1",
+          "metric": "57 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "ChatGPT 聊欄位",
+          "sub": "先把所有資料欄位與防呆規則談定",
+          "tag": "Step 1",
+          "metric": "17 ★",
+          "icon": "chatgpt",
+          "trend": "up"
+        },
+        {
+          "label": "開免費 Supabase",
+          "sub": "註冊免費方案並建立你的第一個專案",
+          "tag": "Step 2",
+          "metric": "1 Forks",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從小需求切入最快",
+      "callout_body": "先挑會議室登記或團購統計，用 ChatGPT 聊欄位並開免費專案。",
+      "code_lines": [
+        "Step 1: ChatGPT 規劃會議室登記 / 團購統計欄位",
+        "Step 2: 註冊免費 Supabase 帳號 -> New Project"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，打開 Claude Code 或 Codex",
+        "把剛剛定好的欄位跟環境變數貼給它",
+        "請它幫你接好前端頁面與寫入功能",
+        "第四步，別忘了補上 RLS 權限鎖跟重複檢查",
+        "再用手機實測一筆資料是否穩穩進到後台"
+      ],
+      "spoken_clauses": [
+        "第三步，打開Claude Code或Codex",
+        "把剛剛定好的欄位跟環境變數貼給它",
+        "請它幫你接好前端頁面與寫入功能",
+        "第四步，別忘了補上RLS權限鎖跟重複檢查",
+        "再用手機實測一筆資料是否穩穩進到後台"
+      ],
+      "spoken_paragraph": "第三步，打開Claude Code或Codex，把剛剛定好的欄位跟環境變數貼給它，請它幫你接好前端頁面與寫入功能。第四步，別忘了補上RLS權限鎖跟重複檢查，再用手機實測一筆資料是否穩穩進到後台！",
+      "visual_title": "明天動手 4 步走：串接與實測",
+      "visual_subtitle": "交給寫碼代理接前端與防呆鎖，最後拿手機實測入庫",
+      "badge_text": "新手實作 Step 3-4",
+      "nodes": [
+        {
+          "label": "貼欄位與變數",
+          "sub": "將藍圖與環境變數交給寫碼代理執行",
+          "tag": "Step 3",
+          "metric": "17 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "串接前端寫入",
+          "sub": "由 AI 一次完成表單介面與資料寫入",
+          "tag": "Step 3",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "補上 RLS 防重複",
+          "sub": "加上資料表權限鎖與重複報名檢查",
+          "tag": "Step 4",
+          "metric": "15 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "手機實測入庫",
+          "sub": "用手機填單確認資料穩穩進到後台",
+          "tag": "Step 4",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "手機實測才算完工",
+      "callout_body": "補齊 RLS 與重複檢查後，親自用手機送一筆資料確認入庫。",
+      "code_lines": [
+        "Step 3: 貼欄位與 .env 給 Claude Code / Codex 串接寫入",
+        "Step 4: 開啟 RLS + 重複檢查 -> 手機實測一筆進後台"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "只要親手跑通這一次",
+        "你就會發現原本只敢放在電腦裡的玩具 Demo",
+        "瞬間變成團隊每天真的能用的小系統",
+        "不要等學會所有程式語法才開始",
+        "先用這套流程解決一個眼前的小麻煩",
+        "那種成就感真的會讓你回不去"
+      ],
+      "spoken_clauses": [
+        "只要親手跑通這一次",
+        "你就會發現原本只敢放在電腦裡的玩具Demo",
+        "瞬間變成團隊每天真的能用的小系統",
+        "不要等學會所有程式語法才開始",
+        "先用這套流程解決一個眼前的小麻煩",
+        "那種成就感真的會讓你回不去"
+      ],
+      "spoken_paragraph": "只要親手跑通這一次，你就會發現原本只敢放在電腦裡的玩具Demo，瞬間變成團隊每天真的能用的小系統！不要等學會所有程式語法才開始，先用這套流程解決一個眼前的小麻煩，那種成就感真的會讓你回不去。",
+      "visual_title": "從玩具 Demo 升級成團隊小系統",
+      "visual_subtitle": "不用等學完程式語法，先親手解決一個眼前的小麻煩",
+      "badge_text": "跑通一次就回不去",
+      "nodes": [
+        {
+          "label": "告別本機玩具",
+          "sub": "不再只是存在電腦裡不敢分享的 Demo",
+          "tag": "跨越門檻",
+          "metric": "從 0 到 1",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "上線團隊小系統",
+          "sub": "變成夥伴每天真的打開運作的實用工具",
+          "tag": "真實價值",
+          "metric": "15 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "解決眼前麻煩",
+          "sub": "邊做邊學最快建立無法取代的成就感",
+          "tag": "實戰起步",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "動手跑通最有感",
+      "callout_body": "只要完整跑通這一次，本機玩具立刻變身團隊每天能用的工具。",
+      "code_lines": [
+        "本機靜態玩具 Demo  ==>  團隊每日上線小系統"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "像我們團隊那位不寫程式的夥伴",
+        "自從把 50 人講座報名與簽到頁面搞定後",
+        "現在連內部資產盤點都自己用",
+        "Supabase 搭起來了",
+        "工具門檻已經降到這麼低",
+        "接下來比的就是誰更懂把需求說清楚"
+      ],
+      "spoken_clauses": [
+        "像我們團隊那位不寫程式的夥伴",
+        "自從把五十人講座報名與簽到頁面搞定後",
+        "現在連內部資產盤點都自己用",
+        "Supabase搭起來了",
+        "工具門檻已經降到這麼低",
+        "接下來比的就是誰更懂把需求說清楚"
+      ],
+      "spoken_paragraph": "像我們團隊那位不寫程式的夥伴，自從把五十人講座報名與簽到頁面搞定後，現在連內部資產盤點都自己用Supabase搭起來了！工具門檻已經降到這麼低，接下來比的就是誰更懂把需求說清楚。",
+      "visual_title": "團隊真實案例：不寫程式也能建系統",
+      "visual_subtitle": "從 50 人講座簽到延伸到內部資產盤點，門檻全面下降",
+      "badge_text": "非工程師實測成果",
+      "nodes": [
+        {
+          "label": "非技術夥伴實作",
+          "sub": "完全不寫程式的營運夥伴也能獨立上手",
+          "tag": "真實見證",
+          "metric": "0 程式背景",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "50 人報名簽到",
+          "sub": "成功搞定講座報名錶與現場簽到流程",
+          "tag": "首個成品",
+          "metric": "50 人實戰",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "自建資產盤點",
+          "sub": "舉一反三連內部設備盤點都自己搭好",
+          "tag": "持續延伸",
+          "metric": "115,823 ★",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "關鍵在說清需求",
+      "callout_body": "工具門檻已經降到極低，接下來比的是誰更懂把需求說清楚。",
+      "code_lines": [
+        "Case 1: 50 人講座報名 + 現場簽到系統",
+        "Case 2: 團隊內部資產盤點系統 (Supabase)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這邊，我也想在留言區問問大家",
+        "你目前用 AI 做小工具",
+        "還停留在網頁聊天視窗貼程式碼的階段",
+        "還是已經開始接上資料庫跑真實應用了呢",
+        "下面也歡迎留言告訴我",
+        "下一集最想補課哪個實戰主題"
+      ],
+      "spoken_clauses": [
+        "聊到這邊，我也想在留言區問問大家",
+        "你目前用AI做小工具",
+        "還停留在網頁聊天視窗貼程式碼的階段",
+        "還是已經開始接上資料庫跑真實應用了呢",
+        "下面也歡迎留言告訴我",
+        "下一集最想補課哪個實戰主題"
+      ],
+      "spoken_paragraph": "聊到這邊，我也想在留言區問問大家！你目前用AI做小工具，還停留在網頁聊天視窗貼程式碼的階段，還是已經開始接上資料庫跑真實應用了呢？下面也歡迎留言告訴我，下一集最想補課哪個實戰主題！",
+      "visual_title": "留言區聊聊：你現在走到哪一步？",
+      "visual_subtitle": "還在聊天視窗貼程式碼，還是已經接上資料庫跑真實應用？",
+      "badge_text": "觀眾互動提問",
+      "nodes": [
+        {
+          "label": "聊天視窗貼碼",
+          "sub": "仍在網頁版對話框來回複製貼上程式碼",
+          "tag": "階段 A",
+          "metric": "2 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "接資料庫實戰",
+          "sub": "已經開始串接雲端後端跑真實應用流程",
+          "tag": "階段 B",
+          "metric": "115,823 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "留言點菜主題",
+          "sub": "在下方留言許願下一集想看的實戰拆解",
+          "tag": "下集預告",
+          "metric": "15,123 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "歡迎留言點菜",
+      "callout_body": "留言分享你目前的 AI 工具階段，以及下一集最想補課的主題。",
+      "code_lines": [
+        "Q1: 目前停在聊天視窗貼碼，還是已接資料庫跑應用？",
+        "Q2: 下一集最想補課哪個 AI 實戰主題？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Supabase, strictly no text or letters",
+      "source_ids": [
+        "S7"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "觀念地圖與總結",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果鋪天蓋地的 AI 資訊讓你覺得有點",
+        "overwhelming",
+        "我的目標就是成為你最省時間的 AI 資訊來源",
+        "歡迎加入 Skool 的 AI 實戰營",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果鋪天蓋地的AI資訊讓你覺得有點",
+        "overwhelming",
+        "我的目標就是成為你最省時間的AI資訊來源",
+        "歡迎加入Skool的AI實戰營",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果鋪天蓋地的AI資訊讓你覺得有點overwhelming，我的目標就是成為你最省時間的AI資訊來源。歡迎加入Skool的AI實戰營，記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "成為你最省時間的 AI 資訊來源",
+      "visual_subtitle": "加入 Skool AI 實戰營，一起把 AI 工具落地到日常工作",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "過濾雜訊省時間",
+          "sub": "幫你篩選真正值得落地的 AI 實戰資訊",
+          "tag": "頻道定位",
+          "metric": "115,823 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool AI 實戰營",
+          "sub": "和同好交流工作流、拆解卡關問題",
+          "tag": "學習社群",
+          "metric": "15,123 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是我持續實測與創作的最大動",
+          "tag": "下次見",
+          "metric": "12,370 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "感謝看到最後，歡迎加入社群一起交流實戰心得，我們下次見！",
+      "code_lines": [
+        "Community: Skool AI 實戰營",
+        "Action: 按讚 + 訂閱 + 分享，我們下次見！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "AI 做的網頁一重整就歸零？非技術人的 Supabase 救星！ #Shorts",
+  "short_hook_banner": "新手必學後端",
+  "short_cta_target_title": "給非技術人員的資料庫教學，Supabase 新手實戰指南",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "hook",
+      "clauses": [
+        "AI 做的報名網頁一重整就歸零",
+        "其實你只差一個免費資料庫"
+      ],
+      "spoken_clauses": [
+        "AI做的報名網頁一重整就歸零",
+        "其實你只差一個免費資料庫"
+      ],
+      "spoken_paragraph": "AI做的報名網頁一重整就歸零？其實你只差一個免費資料庫！",
+      "headline": "網頁重整就歸零？",
+      "sub_caption": "沒接資料庫只能算玩具 Demo",
+      "highlight_badge": "常見痛點",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "快速生成互動網頁與精美介面",
+          "tag": "前端生成",
+          "metric": "1 個下午",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "ChatGPT 網頁",
+          "sub": "新手入門常只做到靜態展示頁",
+          "tag": "常見誤區",
+          "metric": "15,123 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "重整資料消失",
+          "sub": "缺少持久化儲存導致狀態歸零",
+          "tag": "關鍵痛點",
+          "metric": "0 筆保留",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "claude '幫我做一個漂亮活動報名網頁'",
+        "// 按下重新整理後：前端狀態重置為空陣列 []"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "網頁像漂亮點餐櫃檯",
+        "Supabase 就是後場的點單倉庫"
+      ],
+      "spoken_clauses": [
+        "網頁像漂亮點餐櫃檯",
+        "Supabase就是後場的點單倉庫"
+      ],
+      "spoken_paragraph": "網頁像漂亮點餐櫃檯，Supabase就是後場的點單倉庫！",
+      "headline": "資料庫白話比喻",
+      "sub_caption": "有點單本才不會轉身就忘光",
+      "highlight_badge": "核心觀念",
+      "nodes": [
+        {
+          "label": "點餐櫃檯",
+          "sub": "負責畫面與互動",
+          "tag": "前端",
+          "metric": "15,123 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "後場倉庫",
+          "sub": "Supabase 永久存檔",
+          "tag": "後端",
+          "metric": "15,123 Forks",
+          "icon": "database",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "1. 3 分鐘白話原理 -> 2. 無資料庫災難實測",
+        "3. Claude Code 接 Supabase -> 4. 分工與安全檢查"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "像做 50 人講座報名頁",
+        "姓名、Email 跟餐飲全穩穩存雲端"
+      ],
+      "spoken_clauses": [
+        "像做五十人講座報名頁",
+        "姓名、Email跟餐飲全穩穩存雲端"
+      ],
+      "spoken_paragraph": "像做五十人講座報名頁，姓名、Email跟餐飲全穩穩存雲端！",
+      "headline": "50 人講座實戰",
+      "sub_caption": "換臺電腦打開名單依然在",
+      "highlight_badge": "真實案例",
+      "nodes": [
+        {
+          "label": "報名表單",
+          "sub": "姓名 Email 餐飲偏好",
+          "tag": "輸入",
+          "metric": "12,370 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "雲端清單",
+          "sub": "跨裝置同步讀取",
+          "tag": "產出",
+          "metric": "12,370 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "// 自動生成 Data API 直接安全讀寫資料：",
+        "const { data } = await supabase.from('registrations').select('*'"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "不用背 SQL 指令",
+        "講清楚欄位叫 Claude Code 幫你接"
+      ],
+      "spoken_clauses": [
+        "不用背SQL指令",
+        "講清楚欄位叫Claude Code幫你接"
+      ],
+      "spoken_paragraph": "不用背SQL指令，講清楚欄位叫Claude Code幫你接！",
+      "headline": "免背語法直接串",
+      "sub_caption": "自然語言定義欄位立刻建表",
+      "highlight_badge": "實作串接",
+      "nodes": [
+        {
+          "label": "50 支學員手機",
+          "sub": "大家各自填表資料全鎖自己抽屜",
+          "tag": "資料孤島",
+          "metric": "50 份分散",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "報到處開筆電",
+          "sub": "主辦與營運同事打開後台全空白",
+          "tag": "災難引爆",
+          "metric": "後台 0 人",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "現場簽到大亂",
+          "sub": "無法核對報名紀錄與餐飲數量",
+          "tag": "真實後果",
+          "metric": "17 ★",
+          "icon": "calendar",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "學員手機 1~50：各自存進 localStorage 彼此隔離",
+        "報到處主辦筆電：讀取本機名單 -> 總人數 0 人"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "加上 Email 防重複跟即時簽到",
+        "多人現場勾選也不會打架"
+      ],
+      "spoken_clauses": [
+        "加上Email防重複跟即時簽到",
+        "多人現場勾選也不會打架"
+      ],
+      "spoken_paragraph": "加上Email防重複跟即時簽到，多人現場勾選也不會打架！",
+      "headline": "現場報到即時同步",
+      "sub_caption": "防重複報名與多人協作簽到",
+      "highlight_badge": "協作升級",
+      "nodes": [
+        {
+          "label": "防重複檢查",
+          "sub": "同 Email 自動擋下",
+          "tag": "規則",
+          "metric": "57 HN pts",
+          "icon": "check",
+          "trend": "neutral"
+        },
+        {
+          "label": "Realtime",
+          "sub": "現場勾選秒級更新",
+          "tag": "同步",
+          "metric": "57 HN pts",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "CREATE TABLE registrations (",
+        "  name text, email text, diet text,",
+        "  checked_in boolean DEFAULT false, created_at timestamptz"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "GitHub 破 11.5 萬星開源地基",
+        "免費起步不怕被綁死"
+      ],
+      "spoken_clauses": [
+        "GitHub破十一點五萬星開源地基",
+        "免費起步不怕被綁死"
+      ],
+      "spoken_paragraph": "GitHub破十一點五萬星開源地基，免費起步不怕被綁死！",
+      "headline": "開源免費雲端地基",
+      "sub_caption": "11.5萬星 Postgres 底座",
+      "highlight_badge": "開源優勢",
+      "nodes": [
+        {
+          "label": "後台防亂改",
+          "sub": "避免外人拿到網址就能竄改名單",
+          "tag": "權限防護",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "內建驗證",
+          "sub": "直接啟用 Supabase Authentication",
+          "tag": "開箱即用",
+          "metric": "115,823 ★",
+          "icon": "supabase",
+          "trend": "up"
+        },
+        {
+          "label": "電子門禁卡",
+          "sub": "核發給工作人員登入後才準改報到",
+          "tag": "身分控管",
+          "metric": "15,123 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "const { data: { user } } = await supabase.auth.getUser()",
+        "if (!user) redirect('/login') // 未持門禁卡一律擋下",
+        "-- 登入工作人員才允許修改報到狀態"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "ChatGPT 管規劃",
+        "Codex 與 Claude 寫碼串接最省"
+      ],
+      "spoken_clauses": [
+        "ChatGPT管規劃",
+        "Codex與Claude寫碼串接最省"
+      ],
+      "spoken_paragraph": "ChatGPT管規劃，Codex與Claude寫碼串接最省！",
+      "headline": "AI 黃金分工省成本",
+      "sub_caption": "規劃與寫碼拆開省下大量 Token",
+      "highlight_badge": "省錢心法",
+      "nodes": [
+        {
+          "label": "ChatGPT",
+          "sub": "規劃資料表規格",
+          "tag": "軍師",
+          "metric": "1 Forks",
+          "icon": "chatgpt",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex",
+          "sub": "搭配 Claude 寫碼",
+          "tag": "施工",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "ChatGPT / AI = 建築設計師 (負責寫出畫面與程式)",
+        "Supabase     = 土地與水電管線 (存資料 + 管帳號)",
+        "黃金搭配     = AI 寫程式 + Supabase 雲端地基"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "上線前切記主鑰不放前端",
+        "RLS 權限鎖打開才不會外洩"
+      ],
+      "spoken_clauses": [
+        "上線前切記主鑰不放前端",
+        "RLS權限鎖打開才不會外洩"
+      ],
+      "spoken_paragraph": "上線前切記主鑰不放前端，RLS權限鎖打開才不會外洩！",
+      "headline": "上線必做安全鎖",
+      "sub_caption": "保護主金鑰並開啟 RLS 權限",
+      "highlight_badge": "安全防呆",
+      "nodes": [
+        {
+          "label": "金鑰隔離",
+          "sub": "私鑰不進前端程式碼",
+          "tag": "檢查",
+          "metric": "15 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "RLS 門鎖",
+          "sub": "限制訪客只能寫入",
+          "tag": "權限",
+          "metric": "15 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ... # 前端對講機(受 RLS 管制)",
+        "SUPABASE_SERVICE_ROLE_KEY=eyJ...     # 僅限後端伺服器使用！"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "動資料結構前先留退回腳本跟 CSV 備份",
+        "改壞才有退路"
+      ],
+      "spoken_clauses": [
+        "動資料結構前先留退回腳本跟CSV備份",
+        "改壞才有退路"
+      ],
+      "spoken_paragraph": "動資料結構前先留退回腳本跟CSV備份，改壞才有退路！",
+      "headline": "結構修改先備份",
+      "sub_caption": "預留退回腳本與 CSV 留底",
+      "highlight_badge": "備份習慣",
+      "nodes": [
+        {
+          "label": "前端門面櫃檯",
+          "sub": "使用者直接點擊填寫的網頁互動介面",
+          "tag": "視覺門面",
+          "metric": "12,370 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "AI 施工工程師",
+          "sub": "Claude Code 與 Codex 負責寫碼串接",
+          "tag": "開發引擎",
+          "metric": "1,203 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Supabase 後倉庫",
+          "sub": "統一存放資料、驗證身分與守住權限",
+          "tag": "後端底座",
+          "metric": "57 HN pts",
+          "icon": "supabase",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "前端網頁 (門面櫃檯) <-> Claude Code / Codex (施工工程師)",
+        "                   <-> Supabase (資料與權限後場倉庫)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "點擊左下角關聯影片",
+        "帶你看完整 15 分鐘實戰與安全拆解"
+      ],
+      "spoken_clauses": [
+        "點擊左下角關聯影片",
+        "帶你看完整十五分鐘實戰與安全拆解"
+      ],
+      "spoken_paragraph": "點擊左下角關聯影片，帶你看完整十五分鐘實戰與安全拆解！",
+      "headline": "完整15分鐘實戰拆解",
+      "sub_caption": "從 0 接通資料庫到安全上線",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "過濾雜訊省時間",
+          "sub": "幫你篩選真正值得落地的 AI 實戰資訊",
+          "tag": "頻道定位",
+          "metric": "115,823 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool AI 實戰營",
+          "sub": "和同好交流工作流、拆解卡關問題",
+          "tag": "學習社群",
+          "metric": "15,123 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是我持續實測與創作的最大動",
+          "tag": "下次見",
+          "metric": "12,370 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Community: Skool AI 實戰營",
+        "Action: 按讚 + 訂閱 + 分享，我們下次見！"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Supabase",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
