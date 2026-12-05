@@ -13,7 +13,10 @@
     "thumbnail_applied": true,
     "thumbnail_status": "applied",
     "caption": {
-      "status": "pending"
+      "status": "applied",
+      "caption_id": "AUieDabE2d7gGpK1kB063u9FXIZxaoKeJXgbtStmt6hNkDZHqS_MvamqByuadeaNGOs",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/long_subtitles.vtt"
     },
     "sha256": "f1219b4c76c928dc792b2a92450894bf6efa3bab59d28fc2cea22c6e379004ac",
     "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_long.mp4"
@@ -27,9 +30,18 @@
     "thumbnail_applied": false,
     "thumbnail_status": "none",
     "caption": {
-      "status": "pending"
+      "status": "applied",
+      "caption_id": "AUieDabmMK7o87WyVgvKpbkJQbduF40GK7EEvmst8beF_tGzrlEaz-CQd8E9QL_sfH8",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/short_subtitles.vtt"
     },
     "sha256": "69cdb4ec430cb5f1cee96ee09207cd1c29a240b2280de9474b748ee6b59d5e62",
-    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_short_funnel.mp4"
-  }
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_short_funnel.mp4",
+    "funnel_comment": {
+      "status": "deferred_private",
+      "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=6EixD8Tq5TE\n《Next AI Draw.io 新手教學：用對話畫架構圖》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "extras_checked_at": "2026-12-05T09:42:17.467272+00:00"
 }

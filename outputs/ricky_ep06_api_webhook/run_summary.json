@@ -34,7 +34,10 @@
       "thumbnail_applied": true,
       "thumbnail_status": "applied",
       "caption": {
-        "status": "pending"
+        "status": "applied",
+        "caption_id": "AUieDaZZ-zI8EAIPS9q2C2WsfLHjN9PDDLjcjMzmtTC0tWc8FF69jHaGrSGIV__H04A",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/long_subtitles.vtt"
       },
       "sha256": "6dcc737c0c24aa201a5d62c808ba114c7c41c6276caf6d6cbdc83deab7905049",
       "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_long.mp4"
@@ -48,10 +51,19 @@
       "thumbnail_applied": false,
       "thumbnail_status": "none",
       "caption": {
-        "status": "pending"
+        "status": "applied",
+        "caption_id": "AUieDaYSpLaUK5OcLflqxdhJKW-_bYTrUNYGTbfweVfliNVEY5BWw5U4KC5do9G1-HI",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/short_subtitles.vtt"
       },
       "sha256": "fd7b478cff78532807a8ee84235247fa900c18aed442f17e94cad6bdacfd0826",
-      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_short_funnel.mp4"
-    }
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=e_I11aF6Z4s\n《API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-05T09:42:11.838239+00:00"
   }
 }

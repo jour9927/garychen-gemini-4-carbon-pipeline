@@ -13,7 +13,10 @@
     "thumbnail_applied": true,
     "thumbnail_status": "applied",
     "caption": {
-      "status": "pending"
+      "status": "applied",
+      "caption_id": "AUieDabaySjKVWHZOBiwRqtlYJeun4Px5yZ46J-A7zBYaxN0nhfZD2yW7RgKAma2W0U",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/long_subtitles.vtt"
     },
     "sha256": "6109791c3b7b5f3f5a402e55f073ac194104704c804caf9e435830cb4f1d02a7",
     "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4"
@@ -27,9 +30,18 @@
     "thumbnail_applied": false,
     "thumbnail_status": "none",
     "caption": {
-      "status": "pending"
+      "status": "applied",
+      "caption_id": "AUieDaaO_qOZuufp3G1648q1QfA-pNIz_UyMiFXW9vGzXdV_2MUftvWdghB2xTLOyOs",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/short_subtitles.vtt"
     },
     "sha256": "041489939adf5242e00e32cf56f4e96869dbf7302aaf123d2601f6e2d29ff580",
-    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_short_funnel.mp4"
-  }
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_short_funnel.mp4",
+    "funnel_comment": {
+      "status": "deferred_private",
+      "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=DxSxVQE6tHI\n《8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "extras_checked_at": "2026-12-05T09:42:07.082015+00:00"
 }
