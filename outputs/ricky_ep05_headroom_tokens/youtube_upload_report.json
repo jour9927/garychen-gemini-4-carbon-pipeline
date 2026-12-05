@@ -18,5 +18,18 @@
     "sha256": "6109791c3b7b5f3f5a402e55f073ac194104704c804caf9e435830cb4f1d02a7",
     "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4"
   },
-  "short": null
+  "short": {
+    "video_id": "4Hk9leLl75s",
+    "url": "https://www.youtube.com/watch?v=4Hk9leLl75s",
+    "title": "8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts",
+    "privacy_status": "private",
+    "publish_at": "",
+    "thumbnail_applied": false,
+    "thumbnail_status": "none",
+    "caption": {
+      "status": "pending"
+    },
+    "sha256": "041489939adf5242e00e32cf56f4e96869dbf7302aaf123d2601f6e2d29ff580",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_short_funnel.mp4"
+  }
 }
