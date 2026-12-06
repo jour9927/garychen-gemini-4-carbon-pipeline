@@ -2,7 +2,7 @@
   "episode_id": "ricky_ep01_a100_master",
   "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master",
   "long_title": "Playwright MCP 新手教學，讓 AI 自己操作瀏覽器與驗收網頁",
-  "short_title": "別再截圖問AI了！讓Claude Code自己開瀏覽器驗收網頁 #Shorts",
+  "short_title": "別再截圖問 AI 了！讓 Claude Code 自己開瀏覽器驗收網頁 #Shorts",
   "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/rickyhuang_long.mp4",
   "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/rickyhuang_short_funnel.mp4",
   "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep01_a100_master/thumbnail.png",
@@ -14,5 +14,9 @@
   "sources_count": 6,
   "live_screenshots_count": 16,
   "tts_backend": "b850_tailscale:cuda:cosyvoice3_0.5b_zero_shot",
-  "image_backend": "local_disk_cache"
+  "image_backend": "local_disk_cache",
+  "primary_keyword": "Playwright MCP",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
 }

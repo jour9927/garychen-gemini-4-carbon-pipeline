@@ -1,26 +1,53 @@
 {
   "episode_id": "ricky_ep05_headroom_tokens",
-  "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
   "thumbnail_line1": "8.1萬星爆紅",
   "thumbnail_line2": "Token省一半",
   "category": "vibe_coding",
   "avatar_mode": false,
+  "primary_keyword": "Headroom",
+  "secondary_keywords": [],
+  "seo_tags": [
+    "Headroom",
+    "Headroom 教學",
+    "Headroom 實測",
+    "Headroom 怎麼用",
+    "Headroom 入門",
+    "headroom claude",
+    "headroom token",
+    "headroom github",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "Token 優化",
+    "AI Agent",
+    "GitHub",
+    "RickyHuang",
+    "ContextEngineering",
+    "VibeCoding",
+    "Vibe Coding 教學",
+    "Claude Code 教學",
+    "AI 寫程式",
+    "AI 開發工作流",
+    "AI 工具",
+    "AI 教學",
+    "程式開發"
+  ],
   "youtube_description_summary": "跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。這集我實測 GitHub 衝上 8.1 萬星的開源工具 Headroom v0.45.0，拆解它如何在資料送進模型前先壓縮雜訊，從安裝指令、電商金流除錯案例到實際省 Token 驗證，最後再跟 Claude Code 原生省額度技巧與 Codex 做完整對比。",
   "hashtags": [
     "#Headroom",
     "#ClaudeCode",
     "#AIAgent",
     "#Token優化",
-    "#ContextEngineering",
-    "#VibeCoding"
+    "#RickyHuang"
   ],
   "chapters": [
-    "01 為什麼會爆紅",
+    "01 Headroom 為什麼爆紅",
     "02 壓縮底層邏輯",
     "03 除錯案例拆解",
-    "04 安裝與實戰接法",
+    "04 Headroom 安裝與實戰接法",
     "05 驗收與成效復盤",
-    "06 跟原生工具對比",
+    "06 跟 Claude Code 原生對比",
     "07 新手三個誤區",
     "08 上線清單與總結"
   ],
@@ -5381,9 +5408,18 @@
       "sfx_cue": "thock"
     }
   ],
-  "short_title": "8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts",
+  "short_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Tok #Shorts",
   "short_hook_banner": "壓縮省額度",
-  "short_cta_target_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "short_cta_target_title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "short_description": "跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。這集我實測 GitHub 衝上 8.1 萬星的開源工具 Headroom v0.45.0，拆解它如何在資料送進模型前先壓縮雜訊，從安裝指令、電商\n\n👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！\n📺 完整長片：《Headroom 實測：幫 Claude Code 省 Token 的底層邏輯》\nhttps://www.youtube.com/watch?v=DxSxVQE6tHI\n📚 完整筆記與提示詞模板：https://www.skool.com/ricky-huang\n\n#Shorts #Headroom #ClaudeCode #AIAgent #RickyHuang",
+  "short_hashtags": [
+    "#Shorts",
+    "#Headroom",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#RickyHuang"
+  ],
+  "pinned_comment_question": "你平常在用 Headroom 或 AI 工作流時，最常卡在哪一個步驟？歡迎在下方留言跟我分享，我會挑大家最常問的做下一集實戰拆解！",
   "short_beats": [
     {
       "beat_id": "sbeat_01",

@@ -1,8 +1,8 @@
 {
   "episode_id": "ricky_ep05_headroom_tokens",
   "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens",
-  "long_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
-  "short_title": "8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts",
+  "long_title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+  "short_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Tok #Shorts",
   "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4",
   "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/rickyhuang_short_funnel.mp4",
   "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/thumbnail.png",
@@ -65,5 +65,9 @@
       }
     },
     "extras_checked_at": "2026-12-05T09:42:07.082015+00:00"
-  }
+  },
+  "primary_keyword": "Headroom",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "Vibe Coding 實戰工作流｜AI 寫程式提效拆解"
 }

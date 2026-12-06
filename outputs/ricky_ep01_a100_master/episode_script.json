@@ -5,19 +5,46 @@
   "thumbnail_line2": "裝上眼睛跟雙手",
   "category": "ai_agent",
   "avatar_mode": false,
+  "primary_keyword": "Playwright MCP",
+  "secondary_keywords": [],
+  "seo_tags": [
+    "Playwright MCP",
+    "Playwright MCP 教學",
+    "Playwright MCP 新手教學",
+    "Playwright MCP 怎麼用",
+    "Playwright MCP 入門",
+    "playwright mcp claude code",
+    "playwright mcp ai",
+    "playwright 教學",
+    "playwright 教学",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "Playwright",
+    "Token 優化",
+    "AIAgent",
+    "RickyHuang",
+    "VibeCoding",
+    "AI教學",
+    "AI Agent 教學",
+    "Claude Code 教學",
+    "AI 工具",
+    "AI 工具推薦",
+    "AI 自動化"
+  ],
   "youtube_description_summary": "你是不是常常請 Claude Code 或 Codex 寫完網頁，卻還要自己開瀏覽器一步一步點、截圖貼回去給它改？這支影片我會用最白話的方式，帶你認識微軟官方開源、突破 40,380 顆星的 Playwright MCP。從底層無障礙樹原理、一行指令安裝設定，到用真實活動報名頁案例完整跑通自動驗收，最後也會跟 Playwright CLI、Claude Code、Codex 與網頁版 ChatGPT 做橫向比較，告訴你怎麼搭配最省 Token。",
   "hashtags": [
     "#PlaywrightMCP",
     "#ClaudeCode",
     "#Codex",
     "#AIAgent",
-    "#VibeCoding",
-    "#AI教學"
+    "#RickyHuang"
   ],
   "chapters": [
-    "01 為什麼需要它",
-    "02 白話看懂原理",
-    "03 安裝與實戰上集",
+    "01 Playwright MCP 為什麼需要它",
+    "02 Playwright MCP 白話看懂原理",
+    "03 Playwright MCP 安裝與實戰上集",
     "04 四個實戰基本功",
     "05 進階自動化組合",
     "06 工具比較與成本",
@@ -48,6 +75,7 @@
         "手機版跑版就耗掉整個下午",
         "老實講這流程真的非常耗神"
       ],
+      "spoken_paragraph": "",
       "visual_title": "手動截圖改版面的惡夢",
       "visual_subtitle": "非工程師用網頁版 AI 微調活動頁的真實痛點",
       "badge_text": "真實團隊痛點",
@@ -124,6 +152,7 @@
         "更沒辦法幫你點按鈕或填表單",
         "最後苦力活還是得自己來"
       ],
+      "spoken_paragraph": "",
       "visual_title": "聊天視窗的先天限制",
       "visual_subtitle": "一般網頁版 AI 看不到真實畫面也無法互動",
       "badge_text": "網頁版 AI 侷限",
@@ -200,6 +229,7 @@
         "還是只能憑空猜測畫面有沒有跑掉",
         "你依然得當它的人肉眼睛不斷截圖回報"
       ],
+      "spoken_paragraph": "",
       "visual_title": "寫碼代理的人肉眼睛",
       "visual_subtitle": "沒接瀏覽器工具時 Claude Code 只能憑空猜畫面",
       "badge_text": "Coding Agent 盲點",
@@ -274,6 +304,7 @@
         "四萬零三百八十顆星跟三千五百二十個Fork",
         "最新版本也已經穩定推進到零點零點八六版"
       ],
+      "spoken_paragraph": "",
       "visual_title": "微軟開源 Playwright MCP",
       "visual_subtitle": "超過 4 萬顆星的官方瀏覽器自動化協議",
       "badge_text": "40,380 ★ | v0.0.86",
@@ -350,6 +381,7 @@
         "我必須承認這套工具的",
         "穩定度跟實用性確實有點東西"
       ],
+      "spoken_paragraph": "",
       "visual_title": "實測後的真實改觀",
       "visual_subtitle": "不只是工程師的測試玩具而是日常開發利器",
       "badge_text": "深度實測心得",
@@ -426,6 +458,7 @@
         "錯誤再直接修好程式碼",
         "整個驗收閉環完全不用你一直在旁邊手動截圖"
       ],
+      "spoken_paragraph": "",
       "visual_title": "全自動網頁驗收閉環",
       "visual_subtitle": "從開瀏覽器操作到抓錯修碼一次全部搞定",
       "badge_text": "端到端自動修復",
@@ -502,6 +535,7 @@
         "幫你把活動頁或報名表單從頭到尾仔細檢查一遍",
         "大幅省下反覆確認的成本"
       ],
+      "spoken_paragraph": "",
       "visual_title": "非技術人也能輕鬆上手",
       "visual_subtitle": "用白話文指揮 AI 檢查活動頁與報名表單",
       "badge_text": "零門檻工作流",
@@ -580,6 +614,7 @@
         "聊到工具成本比較跟新手避坑指南",
         "那我們直接開始"
       ],
+      "spoken_paragraph": "",
       "visual_title": "15 分鐘實戰教學路線",
       "visual_subtitle": "從白話原理到線下講座報名表單完整實作",
       "badge_text": "15 分鐘完整攻略",
@@ -667,6 +702,7 @@
         "其實你可以把它簡單理解成",
         "AI專用的USB-C轉接頭"
       ],
+      "spoken_paragraph": "",
       "visual_title": "MCP 就是 AI 的 USB-C",
       "visual_subtitle": "花 2 分鐘用生活化比喻搞懂模型上下文協議",
       "badge_text": "Model Context Prot",
@@ -749,6 +785,7 @@
         "原本就是微軟開發的瀏覽器自動化框架",
         "專門用來控制網頁的各種操作"
       ],
+      "spoken_paragraph": "",
       "visual_title": "聰明大腦配上靈活手腳",
       "visual_subtitle": "Claude Code 負責思考而 Playwright 負責操作網頁",
       "badge_text": "大腦 + 雙手架構",
@@ -832,6 +869,7 @@
         "就像幫大腦裝上眼睛跟雙手",
         "可以直接看懂網頁自己操作"
       ],
+      "spoken_paragraph": "",
       "visual_title": "幫裝潢師傅摘下眼罩",
       "visual_subtitle": "從拍照溝通進化成 AI 直接看懂網頁自己動手",
       "badge_text": "開發體驗升級",
@@ -912,6 +950,7 @@
         "它底層讀的不是一張張高解析度的截圖像素",
         "而是直接讀取瀏覽器內建的無障礙樹結構"
       ],
+      "spoken_paragraph": "",
       "visual_title": "不讀截圖讀無障礙樹",
       "visual_subtitle": "Playwright MCP 捨棄像素辨識改讀底層結構",
       "badge_text": "Accessibility Tree",
@@ -996,6 +1035,7 @@
         "而且全都是純文字資訊",
         "完全不用經過圖片辨識"
       ],
+      "spoken_paragraph": "",
       "visual_title": "白話看懂無障礙樹",
       "visual_subtitle": "原本給螢幕閱讀器用的網頁純文字結構清單",
       "badge_text": "純文字語意清單",
@@ -1078,6 +1118,7 @@
         "不會像早期看圖點擊的工具那樣",
         "只要瀏覽器視窗稍微一縮放就點偏甚至按錯按鈕"
       ],
+      "spoken_paragraph": "",
       "visual_title": "無障礙樹的三大紅利",
       "visual_subtitle": "速度更快、大省 Token 成本且不怕視窗縮放",
       "badge_text": "快・省・準",
@@ -1158,6 +1199,7 @@
         "Claude Code操作時直接叫編號就好",
         "不用辛苦去猜那些複雜又容易失效的網頁語法"
       ],
+      "spoken_paragraph": "",
       "visual_title": "動態配發 ref_id 編號",
       "visual_subtitle": "每個互動元素都有專屬編號免猜複雜網頁語法",
       "badge_text": "ref_id 定位機制",
@@ -1240,6 +1282,7 @@
         "帶你一步步把Playwright MCP",
         "裝進電腦裡跑起來"
       ],
+      "spoken_paragraph": "",
       "visual_title": "兩大核心與實戰起點",
       "visual_subtitle": "掌握無障礙樹與 ref_id 後直接進電腦實作",
       "badge_text": "理論轉實戰",
@@ -1320,6 +1363,7 @@
         "在本機端做好一個報名表單網頁",
         "裡面包含姓名、Email、場次選擇跟送出按鈕"
       ],
+      "spoken_paragraph": "",
       "visual_title": "真實案例：講座報名頁",
       "visual_subtitle": "籌備小型線下 AI 交流講座的本機表單網頁",
       "badge_text": "實戰情境設定",
@@ -1404,6 +1448,7 @@
         "裝上Playwright MCP",
         "把這整段交給它"
       ],
+      "spoken_paragraph": "",
       "visual_title": "把繁瑣測試交給 AI",
       "visual_subtitle": "不再手動填表縮視窗與來回切換終端機",
       "badge_text": "工作流交接",
@@ -1484,6 +1529,7 @@
         "把指令設成NPX搭配",
         "Playwright MCP latest就能完成串接"
       ],
+      "spoken_paragraph": "",
       "visual_title": "三行設定搞定安裝",
       "visual_subtitle": "只要有 Node.js 就能透過 npx 串接最新版",
       "badge_text": "極簡 MCP 設定",
@@ -1567,6 +1613,7 @@
         "只要看到playwright順利亮燈連線",
         "就代表已經完全準備就緒了"
       ],
+      "spoken_paragraph": "",
       "visual_title": "終端機一行指令掛載",
       "visual_subtitle": "Claude Code 使用者連設定檔都不用手動編輯",
       "badge_text": "CLI 快速掛載",
@@ -1645,6 +1692,7 @@
         "幫我測試填寫一組假資料並按下送出",
         "順便確認手機版寬度下排版有沒有跑掉"
       ],
+      "spoken_paragraph": "",
       "visual_title": "白話文下達驗收任務",
       "visual_subtitle": "一句口語指令完成填表送出與手機版檢查",
       "badge_text": "自然語言驅動",
@@ -1729,6 +1777,7 @@
         "再把視窗寬度拉成標準手機尺寸",
         "逐一檢查按鈕位置"
       ],
+      "spoken_paragraph": "",
       "visual_title": "真人般的自動操作秀",
       "visual_subtitle": "自動彈出瀏覽器讀樹、打字與切換手機尺寸",
       "badge_text": "實時自動化演練",
@@ -1809,6 +1858,7 @@
         "在手機版寬度下",
         "底部的送出確認按鈕右側邊界也微微超出了螢幕畫面"
       ],
+      "spoken_paragraph": "",
       "visual_title": "送出表單秒抓兩大隱形錯誤",
       "visual_subtitle": "肉眼沒發現的 Console 報錯與手機版破版一次現形",
       "badge_text": "實戰驗收抓錯",
@@ -1890,6 +1940,7 @@
         "改完又主動重開網頁再測一輪",
         "直到整個報名流程零錯誤才跟我們回報驗收過關"
       ],
+      "spoken_paragraph": "",
       "visual_title": "免截圖全自動修程式再重測",
       "visual_subtitle": "Claude Code 讀完報錯直接改碼並重跑驗收直到零錯誤",
       "badge_text": "全自動修復閉環",
@@ -2000,6 +2051,7 @@
         "你必須先練好四個最核心的實戰基本功",
         "才不會越用越卡甚至把專案弄亂"
       ],
+      "spoken_paragraph": "",
       "visual_title": "瀏覽器 Agent 必練四個基本功",
       "visual_subtitle": "光會安裝還不夠，先打好底子才不會越跑越卡",
       "badge_text": "穩定實戰心法",
@@ -2089,6 +2141,7 @@
         "千萬別讓它連上對外公開的正式網站",
         "免得把假資料灌進真實名單"
       ],
+      "spoken_paragraph": "",
       "visual_title": "基本功一：劃清測試網址邊界",
       "visual_subtitle": "指令鎖死本機端或測試環境，嚴防假資料灌進正式站",
       "badge_text": "防呆安全邊界",
@@ -2170,6 +2223,7 @@
         "十幾個頁面全點過一遍",
         "白板瞬間就會被塞滿"
       ],
+      "spoken_paragraph": "",
       "visual_title": "基本功二：精準餵 Context",
       "visual_subtitle": "把 Context 當成桌上的工作白板，別一次把十幾頁全塞爆",
       "badge_text": "Context 白板管理",
@@ -2249,6 +2303,7 @@
         "像這次就專心測報名表單的填寫跟手機版排版",
         "測完確認沒問題再清掉Context進入下個任務"
       ],
+      "spoken_paragraph": "",
       "visual_title": "單一流程驗收完就清白板",
       "visual_subtitle": "避免 AI 忘記規則出現降智，測完報名表單再進下個任務",
       "badge_text": "防降智實戰節奏",
@@ -2330,6 +2385,7 @@
         "很多新手覺得煩就會直接全部按永遠允許",
         "這其實風險很高"
       ],
+      "spoken_paragraph": "",
       "visual_title": "基本功三：做好權限控管",
       "visual_subtitle": "別因覺得煩就全按永遠允許，盲目放行操作風險極高",
       "badge_text": "MCP 權限防線",
@@ -2412,6 +2468,7 @@
         "刪除資料或登入後台帳號等關鍵操作",
         "我一定會保留人工點頭確認這道安全閥"
       ],
+      "spoken_paragraph": "",
       "visual_title": "兩層權限配置保留安全閥",
       "visual_subtitle": "唯讀動作直接放行，送出刪除與登入一律人工點頭確認",
       "badge_text": "兩層權限策略",
@@ -2493,6 +2550,7 @@
         "裡面寫清楚以後只要改完網頁",
         "就必須自動執行哪些檢查"
       ],
+      "spoken_paragraph": "",
       "visual_title": "基本功四：寫進 CLAUDE.md",
       "visual_subtitle": "把驗收標準寫成新人的入職手冊，改完網頁自動照表操課",
       "badge_text": "最省時間的一招",
@@ -2572,6 +2630,7 @@
         "並跑完一次報名表單送出流程",
         "以後就不用每次都在聊天框重打落落長的指令了"
       ],
+      "spoken_paragraph": "",
       "visual_title": "講座專案 CLAUDE.md 實戰範本",
       "visual_subtitle": "寫死桌面版、390px 手機版、零報錯與完整送出四大標準",
       "badge_text": "開箱即用清單",
@@ -2653,6 +2712,7 @@
         "但如果上線前文案跟表單欄位改了五次",
         "每次都要重講一遍，其實還是很累"
       ],
+      "spoken_paragraph": "",
       "visual_title": "上線前狂改五次的手動痛點",
       "visual_subtitle": "單頁偶爾測很快，但文案與表單連改五次每次重講還是累",
       "badge_text": "進階自動化契機",
@@ -2736,6 +2796,7 @@
         "AI就會照著同樣的劇本打開瀏覽器",
         "把桌面版跟手機版從頭測到尾"
       ],
+      "spoken_paragraph": "",
       "visual_title": "把驗收步驟打包成專屬 Skill",
       "visual_subtitle": "標準作業流程寫成固定劇本，一句指令從頭測到尾",
       "badge_text": "Skill 劇本封裝",
@@ -2820,6 +2881,7 @@
         "你不用盯著螢幕",
         "喝杯咖啡回來直接看驗收報告就好"
       ],
+      "spoken_paragraph": "",
       "visual_title": "排程與背景任務雙線分頭巡檢",
       "visual_subtitle": "像請兩位工讀生各拿清單查場地，喝杯咖啡回來直接看報告",
       "badge_text": "背景平行巡檢",
@@ -2909,6 +2971,7 @@
         "的驗收流程寫成YAML設定檔",
         "讓測試步驟變成可重複執行的腳本"
       ],
+      "spoken_paragraph": "",
       "visual_title": "YAML 腳本化可重複驗收外掛",
       "visual_subtitle": "GitHub 185 顆星開源工具，把 Claude Code 驗收寫成設定檔",
       "badge_text": "185 ★ 開源生態",
@@ -2991,6 +3054,7 @@
         "就算頁面排版微調",
         "AI也不容易點錯"
       ],
+      "spoken_paragraph": "",
       "visual_title": "動態 ref_id 號碼牌不怕排版改",
       "visual_subtitle": "免寫複雜網頁定位語法，元素貼上專屬號碼牌 AI 不易點錯",
       "badge_text": "無障礙樹定位",
@@ -3074,6 +3138,7 @@
         "配色跟字體規範抽成設計系統",
         "再交給AI套到報名頁"
       ],
+      "spoken_paragraph": "",
       "visual_title": "design-extract 一鍵抽大廠設計",
       "visual_subtitle": "5,245 顆星開源 MCP 專案，把參考網站配色字體抽成設計系統",
       "badge_text": "5,245 ★ 設計外掛",
@@ -3157,6 +3222,7 @@
         "隨時打開瀏覽器就能偷看",
         "AI現在到底點到哪一頁"
       ],
+      "spoken_paragraph": "",
       "visual_title": "Docker 加 noVNC 遠端監視螢幕",
       "visual_subtitle": "驗收丟主機背景跑也能開瀏覽器偷看，就像在機房架監視器",
       "badge_text": "背景視覺化監控",
@@ -3240,6 +3306,7 @@
         "這剛好帶出大家最關心的問題",
         "這麼多工具到底怎麼選"
       ],
+      "spoken_paragraph": "",
       "visual_title": "輕量 Skill 路線省 Context 消耗",
       "visual_subtitle": "Hacker News 189 讚熱議方案，帶出這麼多工具到底怎麼選",
       "badge_text": "189 HN pts 熱議",
@@ -3322,6 +3389,7 @@
         "Codex跟Playwright MCP",
         "這些東西疊在一起會不會重複花錢"
       ],
+      "spoken_paragraph": "",
       "visual_title": "已有 ChatGPT 還要裝這麼多嗎",
       "visual_subtitle": "非技術營運夥伴最常問：工具疊在一起會不會重複花冤枉錢",
       "badge_text": "新手選型疑問",
@@ -3403,6 +3471,7 @@
         "但它碰不到你的專案資料夾",
         "也沒辦法幫你打開瀏覽器實際點點看"
       ],
+      "spoken_paragraph": "",
       "visual_title": "網頁版 ChatGPT 的真實生態位",
       "visual_subtitle": "像坐在對面的專業顧問，能給建議但碰不到資料夾與瀏覽器",
       "badge_text": "生態位橫向對比",
@@ -3505,6 +3574,7 @@
         "重度使用再往上加",
         "差別在於你習慣哪一家的推理風格跟工具生態"
       ],
+      "spoken_paragraph": "",
       "visual_title": "Claude Code 與 Codex 實戰大腦",
       "visual_subtitle": "真正寫程式改檔案的工程師夥伴，月費皆約 $20 美元起跳",
       "badge_text": "$20 美元起跳",
@@ -3588,6 +3658,7 @@
         "只要接上去，不管是Claude Code",
         "還是Codex都能直接操作網頁"
       ],
+      "spoken_paragraph": "",
       "visual_title": "Playwright MCP 幫大腦裝手腳",
       "visual_subtitle": "微軟官方維護，讓 AI 直接操作真實網頁",
       "badge_text": "40,380 ★ | v0.0.86",
@@ -3678,6 +3749,7 @@
         "很多人一開始沒注意到",
         "結果Token燒得超快"
       ],
+      "spoken_paragraph": "",
       "visual_title": "微軟官方的省錢真心話",
       "visual_subtitle": "寫程式 Agent 搭配 CLI 加 Skills 更划算",
       "badge_text": "官方文件關鍵提醒",
@@ -3759,6 +3831,7 @@
         "Context越滾越大",
         "你的Token費用當然跟著往上噴"
       ],
+      "spoken_paragraph": "",
       "visual_title": "為何 MCP 容易燒光 Token",
       "visual_subtitle": "每點一步都要回傳整頁無障礙樹結構",
       "badge_text": "Context 滾雪球效應",
@@ -3838,6 +3911,7 @@
         "就像派人去現場驗收完只交一頁重點摘要",
         "省下來的Token差距非常明顯"
       ],
+      "spoken_paragraph": "",
       "visual_title": "CLI 加 Skill 的省錢原理",
       "visual_subtitle": "終端機跑完測試只回傳幾行結果摘要",
       "badge_text": "只交一頁重點摘要",
@@ -3921,6 +3995,7 @@
         "等流程定型要做長期重複回歸測試",
         "就轉成CLI加Skill省成本"
       ],
+      "spoken_paragraph": "",
       "visual_title": "我的日常 AI 工具分工法",
       "visual_subtitle": "四種工具各司其職，兼顧效率與成本",
       "badge_text": "實戰生態位搭配",
@@ -4010,6 +4085,7 @@
         "但如果少做了幾個安全設定",
         "它出錯的速度也會比你自己手動點快上好幾倍"
       ],
+      "spoken_paragraph": "",
       "visual_title": "實測踩過的三個真實大坑",
       "visual_subtitle": "少了安全設定，AI 出錯比手點快好幾倍",
       "badge_text": "新手必看避坑指南",
@@ -4084,6 +4160,7 @@
         "讓它連到線上的正式活動頁面去亂填測試資料",
         "差點把真實報名名單給搞亂"
       ],
+      "spoken_paragraph": "",
       "visual_title": "誤區一：圖方便把權限全開",
       "visual_subtitle": "沒鎖本機網址，差點搞亂真實報名名單",
       "badge_text": "真實踩坑案例",
@@ -4158,6 +4235,7 @@
         "千萬不要第一天拿駕照就直接把自動駕駛開上",
         "尖峰時段的高速公路"
       ],
+      "spoken_paragraph": "",
       "visual_title": "測試階段的網址安全鐵律",
       "visual_subtitle": "永遠只讓 Agent 跑在 localhost 或測試站",
       "badge_text": "安全邊界設定",
@@ -4234,6 +4312,7 @@
         "大腦記憶體一下就被雜訊淹沒",
         "開始出現明顯降智"
       ],
+      "spoken_paragraph": "",
       "visual_title": "誤區二：開太多分頁塞爆記憶",
       "visual_subtitle": "五個分頁反覆重整，大腦被雜訊淹沒降智",
       "badge_text": "Context 過載警告",
@@ -4308,6 +4387,7 @@
         "規定每次驗收完畢都要關掉多餘分頁",
         "而且每修完一個大功能就開新對話清空包袱"
       ],
+      "spoken_paragraph": "",
       "visual_title": "寫進 CLAUDE.md 防原地鬼打牆",
       "visual_subtitle": "驗收完必關分頁，修完大功能就開新對話",
       "badge_text": "兩招清空 Context",
@@ -4388,6 +4468,7 @@
         "它不會像人類一樣在按下送出前",
         "突然猶豫這筆資料能不能發"
       ],
+      "spoken_paragraph": "",
       "visual_title": "誤區三：關鍵步驟沒設人工確認",
       "visual_subtitle": "登入、送表單或金流付款，AI 不會自己猶豫",
       "badge_text": "最高風險紅線",
@@ -4462,6 +4543,7 @@
         "一定要設定成暫停詢問",
         "等你本人看一眼點頭再執行"
       ],
+      "spoken_paragraph": "",
       "visual_title": "瀏覽器動作的兩級權限管控",
       "visual_subtitle": "唯讀檢查放手自動跑，寫入動作暫停等你點頭",
       "badge_text": "人機協作分級策略",
@@ -4537,6 +4619,7 @@
         "把測試環境跟個人隱私切乾淨",
         "你用這套工作流才會既順手又安心"
       ],
+      "spoken_paragraph": "",
       "visual_title": "切乾淨測試環境與個人隱私",
       "visual_subtitle": "準備專用假帳號，別掛存滿密碼的個人 Chrome",
       "badge_text": "隱私隔離實戰",
@@ -4611,6 +4694,7 @@
         "只要跟著這五步實際跑通一次",
         "就能真正體會到瀏覽器Agent的威力"
       ],
+      "spoken_paragraph": "",
       "visual_title": "明天就能走的五步上手清單",
       "visual_subtitle": "不必一次裝滿進階套件，先跑通第一次實戰",
       "badge_text": "5 步實戰路線圖",
@@ -4693,6 +4777,7 @@
         "用NPX Playwright MCP latest",
         "把服務接上你的Claude Code或Codex"
       ],
+      "spoken_paragraph": "",
       "visual_title": "第 1 與第 2 步：挑網頁接服務",
       "visual_subtitle": "從本機小網頁起手，一行指令接上 MCP",
       "badge_text": "Step 1 & Step 2",
@@ -4788,6 +4873,7 @@
         "只要這一步跑通了",
         "你其實就已經跨過新手最容易卡住的門檻"
       ],
+      "spoken_paragraph": "",
       "visual_title": "第 3 步：下第一個簡單指令",
       "visual_subtitle": "開本機網址切手機寬度，查跑版與 Console 錯",
       "badge_text": "Step 3 跨過新手門檻",
@@ -4860,6 +4946,7 @@
         "第五步，等這套流程重複跑了三次都穩定後",
         "再考慮包成Skill或改用CLI省Token"
       ],
+      "spoken_paragraph": "",
       "visual_title": "第 4 與第 5 步：沉澱規則再省錢",
       "visual_subtitle": "驗收重點寫進 CLAUDE.md，穩跑三次轉 CLI",
       "badge_text": "Step 4 & Step 5",
@@ -4936,6 +5023,7 @@
         "直接幫你點開網頁重現問題",
         "還會解釋為什麼那個按鈕沒反應"
       ],
+      "spoken_paragraph": "",
       "visual_title": "AI 從問答機變成隨身家教",
       "visual_subtitle": "不再焦慮截圖發問，AI 直接重現並解釋問題",
       "badge_text": "實戰角色轉變",
@@ -5010,6 +5098,7 @@
         "真正拉開差距的",
         "是你願不願意親手跑完第一次實戰"
       ],
+      "spoken_paragraph": "",
       "visual_title": "不寫程式也能指揮 AI 把關",
       "visual_subtitle": "會用白話描述需求與安全邊界就能上手",
       "badge_text": "工具門檻快速下降",
@@ -5084,6 +5173,7 @@
         "讓它直接動手操作了",
         "歡迎在下方留言跟我分享你最想自動化的網頁流程"
       ],
+      "spoken_paragraph": "",
       "visual_title": "你目前的 AI 使用進度到哪？",
       "visual_subtitle": "停留在聊天視窗，還是已經讓 Agent 動手操作？",
       "badge_text": "歡迎留言互動",
@@ -5158,6 +5248,7 @@
         "記得幫我按讚、訂閱加分享",
         "這是我持續創作下去的動力，我們下次見"
       ],
+      "spoken_paragraph": "",
       "visual_title": "成為你最省時間的 AI 來源",
       "visual_subtitle": "歡迎加入 AI 實戰營 Skool 社群一起實作",
       "badge_text": "Ricky Huang 頻道",
@@ -5210,9 +5301,18 @@
       "sfx_cue": "thock"
     }
   ],
-  "short_title": "別再截圖問AI了！讓Claude Code自己開瀏覽器驗收網頁 #Shorts",
+  "short_title": "別再截圖問 AI 了！讓 Claude Code 自己開瀏覽器驗收網頁 #Shorts",
   "short_hook_banner": "AI自動驗收",
   "short_cta_target_title": "Playwright MCP 新手教學，讓 AI 自己操作瀏覽器與驗收網頁",
+  "short_description": "你是不是常常請 Claude Code 或 Codex 寫完網頁，卻還要自己開瀏覽器一步一步點、截圖貼回去給它改？這支影片我會用最白話的方式，帶你認識微軟官方開源、突破 40,380 顆星的 Playwright MCP。\n\n👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！\n📚 完整筆記與提示詞模板：https://www.skool.com/ricky-huang\n\n#Shorts #PlaywrightMCP #ClaudeCode #Codex #RickyHuang",
+  "short_hashtags": [
+    "#Shorts",
+    "#PlaywrightMCP",
+    "#ClaudeCode",
+    "#Codex",
+    "#RickyHuang"
+  ],
+  "pinned_comment_question": "你平常在用 Playwright MCP 或 AI 工作流時，最常卡在哪一個步驟？歡迎在下方留言跟我分享，我會挑大家最常問的做下一集實戰拆解！",
   "short_beats": [
     {
       "beat_id": "sbeat_01",
@@ -5226,6 +5326,7 @@
         "你還在改完網頁一直截圖貼給AI除錯嗎",
         "其實現在不用這麼累了"
       ],
+      "spoken_paragraph": "",
       "headline": "別再手動狂截圖",
       "sub_caption": "改完網頁還要貼圖問 AI 太耗時",
       "highlight_badge": "痛點直擊",
@@ -5296,6 +5397,7 @@
         "微軟開源的Playwright MCP",
         "已經突破四萬顆星"
       ],
+      "spoken_paragraph": "",
       "headline": "微軟開源瀏覽器手腳",
       "sub_caption": "GitHub 突破 40,380 顆星",
       "highlight_badge": "40,380 ★",
@@ -5366,6 +5468,7 @@
         "以前叫AI寫網頁像矇眼裝潢",
         "接上它等於幫大腦裝上眼睛跟雙手"
       ],
+      "spoken_paragraph": "",
       "headline": "幫大腦裝上眼與手",
       "sub_caption": "AI 不再矇眼盲改你的網頁",
       "highlight_badge": "核心比喻",
@@ -5428,6 +5531,7 @@
         "它不是靠看截圖猜位置",
         "而是直接讀懂網頁的無障礙樹結構，又快又準"
       ],
+      "spoken_paragraph": "",
       "headline": "讀無障礙樹更精準",
       "sub_caption": "不靠像素猜測，輕量又少點錯",
       "highlight_badge": "底層原理",
@@ -5498,6 +5602,7 @@
         "像我幫團隊做講座報名表單",
         "裝好後AI直接開瀏覽器自己填資料"
       ],
+      "spoken_paragraph": "",
       "headline": "實戰自動填表驗收",
       "sub_caption": "講座報名表單交給 AI 自己測",
       "highlight_badge": "真實案例",
@@ -5567,6 +5672,7 @@
         "按鈕點不動，手機版跑版或Console報錯",
         "它都能自己抓出來修好"
       ],
+      "spoken_paragraph": "",
       "headline": "抓錯到修正一條龍",
       "sub_caption": "排版、按鈕與報錯自動收尾",
       "highlight_badge": "自動閉環",
@@ -5637,6 +5743,7 @@
         "想省Token還能配CLI跟Skill",
         "重複驗收更划算"
       ],
+      "spoken_paragraph": "",
       "headline": "省 Token 進階搭法",
       "sub_caption": "長流程改搭 CLI 與 Skill 分工",
       "highlight_badge": "成本最佳化",
@@ -5706,6 +5813,7 @@
         "不過實戰記得設好邊界",
         "別讓它直接連上正式網站亂送真實表單"
       ],
+      "spoken_paragraph": "",
       "headline": "新手必設安全邊界",
       "sub_caption": "先跑本機測試，關鍵動作要確認",
       "highlight_badge": "避坑重點",
@@ -5774,6 +5882,7 @@
         "把規則寫進Claude點MD",
         "AI就能從聊天工具變成你的驗收夥伴"
       ],
+      "spoken_paragraph": "",
       "headline": "寫進規則變隨身家教",
       "sub_caption": "從純問答升級成自動化工作流",
       "highlight_badge": "工作流升級",
@@ -5842,6 +5951,7 @@
         "完整安裝與三大避坑指南",
         "點左下角關聯影片看十五分鐘實戰拆解"
       ],
+      "spoken_paragraph": "",
       "headline": "看完整 15 分鐘實戰",
       "sub_caption": "點擊左下角關聯影片一次學會",
       "highlight_badge": "點擊觀看",

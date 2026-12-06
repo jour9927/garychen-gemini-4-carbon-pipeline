@@ -5,14 +5,41 @@
   "thumbnail_line2": "一支影片看懂",
   "category": "ai_fundamentals",
   "avatar_mode": false,
+  "primary_keyword": "API & Webhook",
+  "secondary_keywords": [],
+  "seo_tags": [
+    "API & Webhook",
+    "API & Webhook 教學",
+    "API & Webhook 新手教學",
+    "API & Webhook 怎麼用",
+    "API & Webhook 入門",
+    "api webhook",
+    "whatsapp cloud api webhook",
+    "whatsapp business api webhook",
+    "line messaging api webhook",
+    "api怎么用",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "Webhook",
+    "API",
+    "Stripe",
+    "Bruno",
+    "Postman",
+    "AIAgent",
+    "RickyHuang",
+    "VibeCoding",
+    "API教學",
+    "AI教學"
+  ],
   "youtube_description_summary": "用 Claude Code 或 Codex 做工具時，只要碰到申請 API Key 或設定 Webhook 網址就卡住嗎？這支影片不用任何工程黑話，直接用餐廳點餐和外送簡訊的生活例子，帶你一次看懂 API 跟 Webhook 的差別，並用 Stripe 收款發貨案例示範怎麼讓 AI 幫你寫好串接、用 Bruno 做本地測試，最後比較 Postman、Bruno 與 MCP 的分工，補齊上線前必做的 3 個安全檢查。",
   "hashtags": [
+    "#API",
+    "#Webhook",
     "#AIAgent",
     "#ClaudeCode",
-    "#VibeCoding",
-    "#API教學",
-    "#Webhook",
-    "#AI教學"
+    "#RickyHuang"
   ],
   "chapters": [
     "01 收了錢卻沒發貨",
@@ -20,7 +47,7 @@
     "03 自動收款發貨案例",
     "04 指揮 AI 一次接好",
     "05 疊加功能與本地測",
-    "06 工具比較與分工",
+    "06 API 與 Webhook 與主流工具對比",
     "07 上線前必查三件事",
     "08 完整觀念與下一步"
   ],
@@ -5725,9 +5752,18 @@
       "sfx_cue": "thock"
     }
   ],
-  "short_title": "客人刷卡卻沒發貨？60秒搞懂API與Webhook #Shorts",
+  "short_title": "客人刷卡卻沒發貨？60 秒搞懂 API 與 Webhook #Shorts",
   "short_hook_banner": "AI串接必學",
   "short_cta_target_title": "API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功",
+  "short_description": "用 Claude Code 或 Codex 做工具時，只要碰到申請 API Key 或設定 Webhook 網址就卡住嗎？這支影片不用任何工程黑話，直接用餐廳點餐和外送簡訊的生活例子，帶你一次看懂 API 跟 Webhook 的差別，並用 Stripe 收款發貨案例示範怎麼讓 A\n\n👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！\n📺 完整長片：《API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功》\nhttps://www.youtube.com/watch?v=e_I11aF6Z4s\n📚 完整筆記與提示詞模板：https://www.skool.com/ricky-huang\n\n#Shorts #API #Webhook #AIAgent #RickyHuang",
+  "short_hashtags": [
+    "#Shorts",
+    "#API",
+    "#Webhook",
+    "#AIAgent",
+    "#RickyHuang"
+  ],
+  "pinned_comment_question": "你平常在用 API & Webhook 或 AI 工作流時，最常卡在哪一個步驟？歡迎在下方留言跟我分享，我會挑大家最常問的做下一集實戰拆解！",
   "short_beats": [
     {
       "beat_id": "sbeat_01",

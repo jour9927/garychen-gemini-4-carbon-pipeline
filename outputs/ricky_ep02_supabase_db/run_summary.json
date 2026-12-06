@@ -15,5 +15,9 @@
   "live_screenshots_count": 15,
   "tts_backend": "b850_tailscale:cuda:cosyvoice3_0.5b_zero_shot",
   "image_backend": "b850_tailscale:cuda:sdxl_base",
-  "compute_node": "colab_rtx_pro_6000_blackwell_96gb"
+  "compute_node": "colab_rtx_pro_6000_blackwell_96gb",
+  "primary_keyword": "Supabase",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "非技術人必學的 AI 工程基本功"
 }

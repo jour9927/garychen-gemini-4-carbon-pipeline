@@ -2,7 +2,7 @@
   "episode_id": "ricky_ep06_api_webhook",
   "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep06_api_webhook",
   "long_title": "API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功",
-  "short_title": "客人刷卡卻沒發貨？60秒搞懂API與Webhook #Shorts",
+  "short_title": "客人刷卡卻沒發貨？60 秒搞懂 API 與 Webhook #Shorts",
   "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep06_api_webhook/rickyhuang_long.mp4",
   "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep06_api_webhook/rickyhuang_short_funnel.mp4",
   "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep06_api_webhook/thumbnail.png",
@@ -65,5 +65,9 @@
       }
     },
     "extras_checked_at": "2026-12-05T09:42:11.838239+00:00"
-  }
+  },
+  "primary_keyword": "API & Webhook",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "非技術人必學的 AI 工程基本功"
 }

@@ -5,24 +5,51 @@
   "thumbnail_line2": "打通日常工具",
   "category": "ai_agent",
   "avatar_mode": false,
+  "primary_keyword": "MCP",
+  "secondary_keywords": [],
+  "seo_tags": [
+    "MCP",
+    "MCP 教學",
+    "MCP 新手教學",
+    "MCP 怎麼用",
+    "MCP 入門",
+    "mcp蟲",
+    "mcp 是什麼",
+    "mcp server 教學",
+    "mcp taping",
+    "figma mcp 教學",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AIAgent",
+    "RickyHuang",
+    "VibeCoding",
+    "AI教學",
+    "AI Agent 教學",
+    "Claude Code 教學",
+    "AI 工具",
+    "AI 工具推薦",
+    "AI 自動化",
+    "AI 工作流",
+    "非技術人學 AI"
+  ],
   "youtube_description_summary": "為什麼別人的 AI 可以直接讀筆記、查專案進度跟整理本地檔案，你的卻只能困在單一資料夾裡手動複製貼上？關鍵就在 MCP 這個標準協定。這支影片我會用最白話的方式，帶非技術人從零搞懂底層原理、完成安全權限設定，實際跑通跨工具整理客戶訪談週報的流程，最後客觀比較它跟 Claude Code、Codex 及 ChatGPT 的分工搭配。",
   "hashtags": [
     "#MCP",
     "#AIAgent",
     "#ClaudeCode",
     "#Codex",
-    "#VibeCoding",
-    "#AI教學"
+    "#RickyHuang"
   ],
   "chapters": [
     "01 為什麼學 MCP",
-    "02 底層運作原理",
-    "03 從零設定與實測",
+    "02 MCP 底層運作原理",
+    "03 MCP 從零設定與實測",
     "04 四個基本功",
-    "05 第5章 進階自動化排程",
-    "06 第6章 工具比較與費用",
-    "07 第7章 三個誤區與防線",
-    "08 第8章 五步行動清單"
+    "05 進階自動化排程",
+    "06 工具比較與費用",
+    "07 三個誤區與防線",
+    "08 五步行動清單"
   ],
   "beats": [
     {
@@ -5536,6 +5563,15 @@
   "short_title": "別再複製貼上了！用 MCP 讓 AI 自動幫你寫完每週報告 #Shorts",
   "short_hook_banner": "MCP 實戰",
   "short_cta_target_title": "MCP 新手教學，非技術人員也能上手的 AI 串接實戰",
+  "short_description": "為什麼別人的 AI 可以直接讀筆記、查專案進度跟整理本地檔案，你的卻只能困在單一資料夾裡手動複製貼上？關鍵就在 MCP 這個標準協定。\n\n👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！\n📚 完整筆記與提示詞模板：https://www.skool.com/ricky-huang\n\n#Shorts #MCP #AIAgent #ClaudeCode #RickyHuang",
+  "short_hashtags": [
+    "#Shorts",
+    "#MCP",
+    "#AIAgent",
+    "#ClaudeCode",
+    "#RickyHuang"
+  ],
+  "pinned_comment_question": "你平常在用 MCP 或 AI 工作流時，最常卡在哪一個步驟？歡迎在下方留言跟我分享，我會挑大家最常問的做下一集實戰拆解！",
   "short_beats": [
     {
       "beat_id": "sbeat_01",

@@ -15,5 +15,9 @@
   "live_screenshots_count": 17,
   "tts_backend": "b850_tailscale:cuda:cosyvoice3_0.5b_zero_shot",
   "image_backend": "b850_tailscale:cuda:sdxl_base",
-  "compute_node": "colab_rtx_pro_6000_blackwell_96gb"
+  "compute_node": "colab_rtx_pro_6000_blackwell_96gb",
+  "primary_keyword": "MCP",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
 }
