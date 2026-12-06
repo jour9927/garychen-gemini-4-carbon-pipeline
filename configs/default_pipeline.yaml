@@ -2,7 +2,7 @@ channel:
   name: "Ricky Huang"
   first_name: "Ricky"
   slug: "rickyhuang"
-  handle: "@rickyhuang"
+  handle: "@rickyhuang-g9l"
   youtube_channel_id: "UC8mEStROskuQskzXVhCWDqA"
   youtube_custom_url: "@rickyhuang-g9l"
   url: "https://www.youtube.com/@rickyhuang-g9l"
@@ -31,7 +31,7 @@ compute_cluster:
     repo_dir: "/home/alan-eagle/garychen-gemini4-carbon/repo"
     worker_port: 18793
     gpu: "NVIDIA GeForce RTX 5070 Ti (16GB)"
-    role: "Primary Master Controller — ALL heavy & light work (Topic Scout, Crawler, native agy CLI Gemini 4 scriptwriting, CosyVoice3 CUDA TTS, SDXL image gen, 60fps rendering, QA, YouTube upload & Telegram delivery)"
+    role: "Primary Master Controller — ALL heavy & light work (Topic Scout, Crawler, native agy CLI Gemini 4 Neon scriptwriting, CosyVoice3 CUDA TTS, SDXL image gen, 60fps rendering, QA, YouTube upload & Telegram delivery)"
   secondary_gpu_failover:
     name: "colab_rtx_pro_6000"
     gpu: "NVIDIA RTX PRO 6000 Blackwell Server Edition (96GB)"
@@ -46,4 +46,53 @@ unattended_defaults:
   chapters: 8
   min_crawled_sources: 5
   generate_funnel_short: true
+  auto_upload_youtube: true
   default_upload_privacy: "private"
+  upload_captions: true
+  post_short_funnel_comment: true
+  daily_target_per_day: 1
+  daily_schedule_taipei: "18:30"
+  upload_new_only: true
+  upload_min_created_at: "2026-12-06T23:45:00+08:00"
+  pipeline_version: "v8_daily_new_only"
+  min_pipeline_version_prefix: "v8_"
+  blocked_legacy_episodes:
+    - "ep01_unattended_ai_agent"
+    - "ep02_us_stocks_analysis"
+    - "v2_ep01_ai_agent_unattended"
+    - "v2_ep02_us_stocks_nvda"
+    - "v3_ep01_ai_agent_master"
+    - "v3_ep02_nvda_earnings_master"
+    - "v4_ep01_ai_agent_remotion"
+    - "v4_ep02_nvda_remotion"
+    - "v5_ep01_gemini4_agent"
+    - "v5_ep02_gemini4_nvda"
+    - "v6_ep01_agent_master"
+    - "v6_ep02_nvda_master"
+    - "v7_ep01_playwright_mcp_master"
+    - "ricky_ep01_a100_master"
+    - "ricky_ep02_supabase_db"
+    - "ricky_ep03_mcp_starter"
+    - "ricky_ep04_claude_spec_workflow"
+    - "ricky_ep05_headroom_tokens"
+    - "ricky_ep06_api_webhook"
+    - "ricky_ep07_next_ai_drawio"
+
+seo_defaults:
+  category_id: "27" # 27 = Education (matches 90% of @garychenai benchmark)
+  description_lead_mode: "seo_first" # Put keyword-rich summary in above-the-fold first 150 chars, Skool CTA right below
+  max_hashtags: 5 # Matches @garychenai 5-hashtag sweet spot (top 3 display above title)
+  max_source_links: 4 # Authoritative official docs / high-star repos only (no UTM / low-star noise)
+  min_github_stars_for_desc: 50
+  target_title_min_chars: 18
+  target_title_max_chars: 38
+  target_tags_min: 15
+  target_tags_max: 24
+  enable_youtube_suggest: true
+  auto_playlist: true
+  post_long_engagement_comment: true
+  playlists:
+    ai_agent: "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+    vibe_coding: "Vibe Coding 實戰工作流｜AI 寫程式提效拆解"
+    ai_fundamentals: "非技術人必學的 AI 工程基本功"
+    us_stocks: "美股財報與 AI 產業深度拆解"

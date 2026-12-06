@@ -31,8 +31,8 @@ class RickyHuangImageGenerator:
             return cached, "local_disk_cache"
 
         eps = load_cluster_endpoints()
-        # B850M-first priority: B850M (self-manages CUDA/CPU SDXL eviction) -> Colab secondary failover -> procedural fallback
-        eps_img = sorted(eps, key=lambda e: (0 if "b850" in e.name else (1 if "colab" in e.name else 2)))
+        # Respect configured cluster priority (Colab RTX PRO 6000 when preferred/local, otherwise B850M -> Colab -> procedural fallback)
+        eps_img = sorted(eps, key=lambda e: e.priority)
         for ep in eps_img:
             try:
                 hr = httpx.get(f"{ep.url}/health", timeout=6.0, trust_env=False)
@@ -41,11 +41,11 @@ class RickyHuangImageGenerator:
                 hj = hr.json()
                 gpu = hj.get("gpu") or {}
                 loaded = hj.get("loaded_models") or []
-                is_b850 = "b850" in ep.name
-                # On B850M, worker_v6 automatically frees its own loaded models or runs SDXL-Turbo cleanly;
-                # only skip non-B850 CUDA nodes if they have insufficient VRAM and aren't holding SDXL.
+                is_primary = (ep.priority <= 1)
+                # On primary node (Colab 96GB or B850M), worker automatically frees its own loaded models or runs SDXL cleanly;
+                # only skip secondary CUDA nodes if they have insufficient VRAM and aren't holding SDXL.
                 if (
-                    not is_b850
+                    not is_primary
                     and gpu.get("cuda_available")
                     and int(gpu.get("free_mb", 0)) < 8500
                     and "sdxl_pipe" not in loaded

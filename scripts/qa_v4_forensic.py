@@ -10,6 +10,7 @@ Quantitative & Visual Forensic QA for Garychen Gemini 4 Carbon V4 Masters:
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -106,11 +107,20 @@ def make_contact_sheets(ep_dir: Path, artifact_dir: Path):
     tg_mp4 = ep_dir / "garychen_long_tg.mp4"
     if long_mp4.stat().st_size > 44 * 1024 * 1024:
         max_kbps = max(500, min(1400, int((40 * 8 * 1024) / max(60.0, long_dur)) - 128))
+        if os.environ.get("GC_USE_NVENC", "").strip().lower() in ("1", "true", "yes"):
+            tg_vcodec = [
+                "-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", "24", "-b:v", "0",
+                "-maxrate", f"{max_kbps}k", "-bufsize", f"{max_kbps * 2}k",
+            ]
+        else:
+            tg_vcodec = [
+                "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
+                "-maxrate", f"{max_kbps}k", "-bufsize", f"{max_kbps * 2}k",
+            ]
         subprocess.run(
             [
                 "ffmpeg", "-y", "-v", "error", "-i", str(long_mp4),
-                "-c:v", "libx264", "-preset", "veryfast", "-crf", "24",
-                "-maxrate", f"{max_kbps}k", "-bufsize", f"{max_kbps * 2}k",
+                *tg_vcodec,
                 "-pix_fmt", "yuv420p", "-profile:v", "high",
                 "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(tg_mp4),
             ],
@@ -152,6 +162,13 @@ def measure_speaking_rate(ep_dir: Path, summary: dict) -> dict:
     return out
 
 
+def measure_seo_health(ep_dir: Path) -> dict:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+    from garychen_pipeline.seo import audit_episode_seo
+
+    return audit_episode_seo(ep_dir)
+
+
 def main():
     proj = Path(__file__).resolve().parents[1]
     art_dir = Path(sys.argv[1])
@@ -174,6 +191,7 @@ def main():
         s_act_pct, s_ev_min = measure_motion_density(short_mp4, sample_sec=55)
         aud = measure_audio_floor(ep_dir / "long_master.wav")
         pace = measure_speaking_rate(ep_dir, summary)
+        seo = measure_seo_health(ep_dir)
         make_contact_sheets(ep_dir, art_dir)
         print(
             json.dumps(
@@ -185,6 +203,12 @@ def main():
                     "short_visual_events_per_min": s_ev_min,
                     "speaking_rate": pace,
                     "audio": aud,
+                    "seo": {
+                        "score": seo.get("score"),
+                        "grade": seo.get("grade"),
+                        "primary_keyword": seo.get("primary_keyword"),
+                        "warnings": seo.get("warnings"),
+                    },
                 },
                 ensure_ascii=False,
             )

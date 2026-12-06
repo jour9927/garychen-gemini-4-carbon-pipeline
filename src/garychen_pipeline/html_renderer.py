@@ -7,7 +7,7 @@ import math
 from pathlib import Path
 from typing import Any
 
-from .config import ASSETS_DIR, CrawledSource, DesignTokens, EpisodeScript, ShortBeatSpec, VisualBeat
+from .config import ASSETS_DIR, CrawledSource, DesignTokens, EpisodeScript, ShortBeatSpec, VisualBeat, VisualNode
 
 FONT_BOLD = (ASSETS_DIR / "fonts/NotoSansTC-Bold.otf").resolve()
 FONT_MED = (ASSETS_DIR / "fonts/NotoSansTC-Medium.otf").resolve()
@@ -375,7 +375,6 @@ def build_long_beat_html(
     s0 = cited[0] if cited else None
     nodes = beat.nodes[:4]
     while len(nodes) < 3:
-        from .config import VisualNode
         nodes.append(VisualNode(label=beat.visual_title or "關鍵重點", sub=beat.clauses[-1][:20], icon="sparkles"))
     n_clauses = max(1, len(beat.clauses))
     lt = beat.layout_type
@@ -514,27 +513,35 @@ def build_long_beat_html(
         </div>
         <div data-step="{step_of(2)}">{_cite_pill(s0)}</div>"""
 
-    # 4. APP SQUIRCLES + PRICE STRIKETHROUGH (UrFrDJ t=9s..18s)
+    # 4. DYNAMIC LEGACY-PAIN VS PROTAGONIST CONTRAST (zero hardcoded icons or prices!)
     elif lt == "app_squircles_strikethrough":
-        comp_icons = [("claude", "Claude Code"), ("openai", "Operator"), ("zapier", "Zapier")]
-        comp_items = [
-            f'<div style="display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0.48;filter:grayscale(0.8);">'
-            f'{app_squircle(ic_k, 76, False)}'
-            f'<span style="font-size:16px;color:#A1A1AA;">{ic_lbl}</span>'
-            f'<span class="pill pill-red" style="font-size:14px;">$20–$200/月</span></div>'
-            for ic_k, ic_lbl in comp_icons
-        ]
         hero_nd = nodes[0]
-        hero_badge = beat.badge_text or "$0 / 月"
+        old_nodes = [nd for nd in nodes[1:4] if nd.label]
+        while len(old_nodes) < 3:
+            fallback_old = [
+                VisualNode(label="傳統手動", sub="逐項搬運", tag="舊痛點", icon="globe"),
+                VisualNode(label="反覆返工", sub="人工除錯", tag="高耗時", icon="terminal"),
+                VisualNode(label="資訊斷層", sub="無法串接", tag="易出錯", icon="layers"),
+            ][len(old_nodes)]
+            old_nodes.append(fallback_old)
+        comp_items = [
+            f'<div style="display:flex;flex-direction:column;align-items:center;gap:10px;opacity:0.52;filter:grayscale(0.75);">'
+            f'{app_squircle(nd.icon, 76, False)}'
+            f'<span style="font-size:17px;color:#CBD5E1;font-weight:700;">{esc(nd.label[:10])}</span>'
+            f'<span class="pill pill-red" style="font-size:14px;">{esc((nd.tag or nd.metric or nd.sub)[:12])}</span></div>'
+            for nd in old_nodes[:3]
+        ]
+        strike_txt = (beat.callout_title or old_nodes[0].tag or old_nodes[0].label)[:14]
+        hero_badge = beat.badge_text or hero_nd.metric or hero_nd.tag or "全新解法"
         stage_inner = f"""
-        <div data-step="{step_of(0)}" style="display:flex;gap:52px;margin-bottom:44px;">{''.join(comp_items)}</div>
-        <div style="display:flex;align-items:center;gap:46px;">
-          <div data-step="{step_of(1)}" style="font-size:38px;font-weight:700;color:#EF4444;text-decoration:line-through;opacity:0.88;">$20–$200</div>
+        <div data-step="{step_of(0)}" style="display:flex;gap:52px;margin-bottom:42px;">{''.join(comp_items)}</div>
+        <div style="display:flex;align-items:center;gap:42px;">
+          <div data-step="{step_of(1)}" style="font-size:34px;font-weight:700;color:#EF4444;text-decoration:line-through;opacity:0.90;max-width:300px;text-align:right;">{esc(strike_txt)}</div>
           <div class="slot-wrap" style="width:140px;height:140px;">
             <div class="ghost base-only" style="border-radius:35px;"></div>
             <div data-step="{step_of(1)}">{app_squircle(hero_nd.icon, 140, True)}</div>
           </div>
-          <div data-step="{step_of(2)}" style="font-size:50px;font-weight:700;color:#4ADE80;">{esc(hero_badge)}</div>
+          <div data-step="{step_of(2)}" style="font-size:46px;font-weight:700;color:#4ADE80;max-width:360px;">{esc(hero_badge)}</div>
         </div>
         <div data-step="{step_of(2)}" style="margin-top:30px;display:flex;flex-direction:column;align-items:center;">
           <span class="pill pill-muted" style="font-size:21px;padding:8px 26px;color:#FFFFFF;">{esc(beat.visual_title or hero_nd.label)}</span>
@@ -1039,7 +1046,6 @@ def build_short_beat_html(
     n_clauses = max(1, len(sbeat.clauses))
     nodes = sbeat.nodes[:3]
     while len(nodes) < 3:
-        from .config import VisualNode
         nodes.append(VisualNode(label=sbeat.headline, sub=sbeat.clauses[-1][:18], icon="zap"))
 
     def step_of(i: int) -> int:
@@ -1063,16 +1069,46 @@ def build_short_beat_html(
           </div>
         </div>"""
 
-    elif slt in ("short_squircles_hook", "short_shock_metric_hero"):
+    elif slt == "short_shock_metric_hero":
+        hero_val = sbeat.highlight_badge or nodes[0].metric or nodes[0].tag or "100%"
+        sub_cards = "".join(
+            f'<div class="glass-card" style="flex:1;padding:24px 20px;text-align:center;">'
+            f'<div style="font-size:34px;font-weight:700;color:{"#06B6D4" if i==0 else "#4ADE80"};">{esc(nd.metric or nd.tag or nd.label[:8])}</div>'
+            f'<div style="font-size:22px;color:#D4D4D8;margin-top:8px;">{esc(nd.label[:10])}</div></div>'
+            for i, nd in enumerate(nodes[1:3])
+        )
+        body_inner = f"""
+        <div class="base-only" style="text-align:center;margin-bottom:26px;">
+          <div style="font-size:58px;font-weight:700;line-height:1.18;">{esc(sbeat.headline)}</div>
+          <div style="font-size:26px;color:#A1A1AA;margin-top:12px;">{esc(sbeat.sub_caption)}</div>
+        </div>
+        <div data-step="{step_of(0)}" class="glass-card orange-glow" style="width:920px;padding:52px 36px;display:flex;flex-direction:column;align-items:center;gap:18px;margin-bottom:26px;">
+          <span class="pill pill-orange" style="font-size:22px;">{esc(nodes[0].label)}</span>
+          <div style="font-size:96px;font-weight:700;color:#22D3EE;letter-spacing:-2px;line-height:1.05;">{esc(hero_val)}</div>
+          <div style="font-size:28px;color:#E4E4E7;text-align:center;">{esc(nodes[0].sub[:24])}</div>
+        </div>
+        <div data-step="{step_of(1)}" style="display:flex;gap:22px;width:920px;">{sub_cards}</div>
+        <div data-step="{step_of(1)}">{_cite_pill(s0)}</div>"""
+
+    elif slt == "short_squircles_hook":
+        dyn_icons: list[str] = []
+        for nd in nodes:
+            if nd.icon and nd.icon not in dyn_icons:
+                dyn_icons.append(nd.icon)
+        for fb_ic in ("terminal", "layers", "sparkles"):
+            if len(dyn_icons) >= 3:
+                break
+            if fb_ic not in dyn_icons:
+                dyn_icons.append(fb_ic)
         body_inner = f"""
         <div class="base-only" style="text-align:center;margin-bottom:28px;">
           <div style="font-size:58px;font-weight:700;line-height:1.18;">{esc(sbeat.headline)}</div>
           <div style="font-size:26px;color:#A1A1AA;margin-top:12px;">{esc(sbeat.sub_caption)}</div>
         </div>
         <div data-step="{step_of(0)}" style="display:flex;gap:38px;margin-bottom:36px;">
-          {app_squircle("claude" if not script.avatar_mode else "microsoft", 96, False)}
-          {app_squircle("openai" if not script.avatar_mode else "meta", 96, False)}
-          {app_squircle("zapier" if not script.avatar_mode else "google", 96, False)}
+          {app_squircle(dyn_icons[0], 96, False)}
+          {app_squircle(dyn_icons[1], 96, False)}
+          {app_squircle(dyn_icons[2], 96, False)}
         </div>
         <div data-step="{step_of(1)}" class="glass-card orange-glow" style="width:900px;padding:40px 36px;display:flex;flex-direction:column;align-items:center;gap:20px;">
           {app_squircle(nodes[0].icon, 146, True)}

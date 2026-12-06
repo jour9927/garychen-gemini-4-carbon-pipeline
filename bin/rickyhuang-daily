@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PATH="$HOME/.local/bin:/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin:${PATH:-}"
+
+HOST_LC="$(hostname 2>/dev/null | tr '[:upper:]' '[:lower:]')"
+IS_B850=0
+if [[ "$HOST_LC" == *b850* || "$HOST_LC" == *alan-eagle* || -d "/home/alan-eagle/garychen-gemini4-carbon" ]]; then
+  IS_B850=1
+fi
+
+if [[ "$IS_B850" == "1" ]]; then
+  if [[ -x "/home/alan-eagle/garychen-gemini4-carbon/.venv/bin/python" ]]; then
+    PY="/home/alan-eagle/garychen-gemini4-carbon/.venv/bin/python"
+  elif [[ -x "$ROOT/.venv/bin/python" ]]; then
+    PY="$ROOT/.venv/bin/python"
+  else
+    PY="$(command -v python3)"
+  fi
+  export PYTHONPATH="$ROOT/src:${PYTHONPATH:-}"
+  exec "$PY" -u "$ROOT/scripts/daily_production.py" "$@"
+fi
+
+# Running on alan-hub (macOS): sync latest code to B850M and execute on B850M Master!
+if [[ -x "$ROOT/scripts/sync_hub_to_b850.sh" ]]; then
+  "$ROOT/scripts/sync_hub_to_b850.sh" --quiet || true
+fi
+
+REMOTE_ARGS=""
+for a in "$@"; do
+  REMOTE_ARGS+=" $(printf '%q' "$a")"
+done
+
+exec "$ROOT/bin/ssh-b850" "PATH=\$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin cd /home/alan-eagle/garychen-gemini4-carbon/repo && ./bin/rickyhuang-daily${REMOTE_ARGS}"

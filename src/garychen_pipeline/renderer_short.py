@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import io
 import math
+import os
 import platform
 import subprocess
 from pathlib import Path
@@ -89,7 +90,7 @@ class RickyHuangShortsRenderer:
             launch_kwargs["executable_path"] = chrome_bin
 
         with sync_playwright() as p:
-            browser = p.chromium.launch(**launch_kwargs, args=["--allow-file-access-from-files"])
+            browser = p.chromium.launch(**launch_kwargs, args=["--allow-file-access-from-files", "--no-sandbox", "--disable-dev-shm-usage"])
             page = browser.new_page(viewport={"width": W, "height": H, "device_scale_factor": 1})
             for sb in script.short_beats:
                 if sb.layout_type in ("short_browser_zoom_proof", "short_live_source_proof"):
@@ -167,6 +168,8 @@ class RickyHuangShortsRenderer:
 
         if platform.system() == "Darwin":
             vcodec = ["-c:v", "h264_videotoolbox", "-b:v", "3000k", "-maxrate", "3800k", "-bufsize", "7600k", "-profile:v", "high", "-allow_sw", "1"]
+        elif os.environ.get("GC_USE_NVENC", "").strip().lower() in ("1", "true", "yes"):
+            vcodec = ["-c:v", "h264_nvenc", "-preset", "p4", "-rc", "vbr", "-cq", "20", "-b:v", "0", "-maxrate", "3600k", "-bufsize", "7200k", "-profile:v", "high"]
         else:
             vcodec = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "3200k", "-bufsize", "6400k", "-profile:v", "high"]
         tmp_mp4 = out_mp4.with_suffix(".encoding.mp4")

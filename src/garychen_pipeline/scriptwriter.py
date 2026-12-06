@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
+import hashlib
 import json
 import os
 import re
@@ -15,12 +16,26 @@ from .config import (
     CONFIGS_DIR,
     CrawledSource,
     EpisodeScript,
+    OUTPUTS_DIR,
     PROJECT_ROOT,
     ShortBeatLayoutType,
     ShortBeatSpec,
     TopicCandidate,
     VisualBeat,
     VisualNode,
+    load_channel_brand,
+    load_seo_defaults,
+)
+from .seo import (
+    build_seo_tags,
+    clean_chapter_title,
+    enrich_chapter_titles,
+    extract_pinned_comment_question,
+    fetch_youtube_suggest,
+    infer_primary_keyword,
+    optimize_long_title,
+    optimize_short_title,
+    select_seo_hashtags,
 )
 from .tts_normalizer import (
     infer_expressive_voice_style,
@@ -66,7 +81,7 @@ SHORT_TUTORIAL_SEQUENCE: list[ShortBeatLayoutType] = [
 ]
 
 SHORT_STOCKS_SEQUENCE: list[ShortBeatLayoutType] = [
-    "short_squircles_hook",
+    "short_shock_metric_hero",
     "short_growth_curve",
     "short_browser_zoom_proof",
     "short_second_level_crowd",
@@ -77,6 +92,258 @@ SHORT_STOCKS_SEQUENCE: list[ShortBeatLayoutType] = [
     "short_second_level_crowd",
     "short_funnel_cta",
 ]
+
+# 5 genuinely distinct opening hook styles (visual Beat-1 + Shorts Beat-1 + verbal opening structure)
+# Rotated automatically against recent episodes so no two videos ever share a cookie-cutter intro!
+OPENING_HOOK_STYLES: dict[str, dict[str, Any]] = {
+    "live_demo_first": {
+        "label": "實機成品畫面直切（開門見山 Demo 開場）",
+        "preferred_archetypes": ("agent_guide", "skill_workflow"),
+        "long_ch1_layouts": [
+            "browser_ui_live_tour",
+            "stocks_kpi_asymmetric",
+            "before_after_workflow_card",
+            "code_editor_live_preview",
+            "protagonist_app_flow",
+            "claude_chat_dialog",
+            "slash_command_prompt_bar",
+            "agenda_four_steps",
+        ],
+        "short_sequence": [
+            "short_browser_zoom_proof",
+            "short_kpi_stack",
+            "short_live_typing_card",
+            "short_versus_stamp",
+            "short_live_typing_card",
+            "short_growth_curve",
+            "short_second_level_crowd",
+            "short_kpi_stack",
+            "short_squircles_hook",
+            "short_funnel_cta",
+        ],
+        "long_opening_instruction": (
+            "【實機成品直切開場】：第 1 句直接帶觀眾看畫面上這個專案／工具跑出來的真實結果或官方介面（零鋪陳、不講閒聊故事），"
+            "前兩段先展示「它能直接做到什麼過去很麻煩的事」與真實操作效果，再倒推介紹這個工具是什麼與本集實測重點。"
+        ),
+        "short_opening_instruction": (
+            "第 1 幕直接描述畫面上正在發生的真實工具成果或介面操作（不要問『你還在…嗎』，直接講眼前這個東西怎麼運作）。"
+        ),
+    },
+    "hard_metric_shock": {
+        "label": "硬核實測數據反差（數字直球開場）",
+        "preferred_archetypes": ("skill_workflow", "official_playbook", "agent_guide"),
+        "long_ch1_layouts": [
+            "stocks_kpi_asymmetric",
+            "animated_growth_curve",
+            "browser_ui_live_tour",
+            "before_after_workflow_card",
+            "code_editor_live_preview",
+            "protagonist_app_flow",
+            "slash_command_prompt_bar",
+            "agenda_four_steps",
+        ],
+        "short_sequence": [
+            "short_shock_metric_hero",
+            "short_growth_curve",
+            "short_browser_zoom_proof",
+            "short_live_typing_card",
+            "short_versus_stamp",
+            "short_kpi_stack",
+            "short_live_typing_card",
+            "short_second_level_crowd",
+            "short_kpi_stack",
+            "short_funnel_cta",
+        ],
+        "long_opening_instruction": (
+            "【硬核數據直球開場】：第 1 句直接丟出本集爬蟲查證到的具體數字（例如真實星標暴衝、省下的時間／Token 比例、或版本關鍵效能差距），"
+            "立刻指出這個數字背後的真正含義，不鋪墊人設小劇場，直接用證據勾起好奇心。"
+        ),
+        "short_opening_instruction": (
+            "第 1 幕直接用本集查證到的最驚人具體數字開場，一秒拉出反差（禁止套用『你有沒有遇過…』或『你還在…嗎』）。"
+        ),
+    },
+    "before_after_disaster": {
+        "label": "真實翻車現場直擊（事故對比開場）",
+        "preferred_archetypes": ("vibe_fundamentals", "skill_workflow"),
+        "long_ch1_layouts": [
+            "before_after_workflow_card",
+            "code_editor_live_preview",
+            "browser_ui_live_tour",
+            "stocks_kpi_asymmetric",
+            "protagonist_app_flow",
+            "claude_chat_dialog",
+            "slash_command_prompt_bar",
+            "agenda_four_steps",
+        ],
+        "short_sequence": [
+            "short_versus_stamp",
+            "short_live_typing_card",
+            "short_browser_zoom_proof",
+            "short_kpi_stack",
+            "short_growth_curve",
+            "short_live_typing_card",
+            "short_second_level_crowd",
+            "short_kpi_stack",
+            "short_squircles_hook",
+            "short_funnel_cta",
+        ],
+        "long_opening_instruction": (
+            "【真實翻車現場直擊開場】：第 1 句直接切進一個跟本集技術主題高度專屬的具體出包瞬間（例如上線後帳單異常、資料漏存、改壞既有功能、權限裸奔），"
+            "用具體的『舊做法出事 vs 正確機制兜底』對比抓住注意力，不要泛泛聊聊天機器人。"
+        ),
+        "short_opening_instruction": (
+            "第 1 幕直接描繪一個跟本集主題專屬的具體上線翻車瞬間與反轉解法（不要用泛用問句）。"
+        ),
+    },
+    "live_command_terminal": {
+        "label": "終端機一行指令實戰（實作直切開場）",
+        "preferred_archetypes": ("agent_guide", "skill_workflow", "vibe_fundamentals"),
+        "long_ch1_layouts": [
+            "code_editor_live_preview",
+            "slash_command_prompt_bar",
+            "browser_ui_live_tour",
+            "before_after_workflow_card",
+            "stocks_kpi_asymmetric",
+            "protagonist_app_flow",
+            "ecosystem_node_graph",
+            "agenda_four_steps",
+        ],
+        "short_sequence": [
+            "short_live_typing_card",
+            "short_browser_zoom_proof",
+            "short_versus_stamp",
+            "short_kpi_stack",
+            "short_growth_curve",
+            "short_live_typing_card",
+            "short_second_level_crowd",
+            "short_kpi_stack",
+            "short_squircles_hook",
+            "short_funnel_cta",
+        ],
+        "long_opening_instruction": (
+            "【終端機實作直切開場】：第 1 句直接亮出本集最核心的設定檔、指令或串接動作（例如一行啟動指令或設定檔關鍵欄位），"
+            "講清楚把這一步接進專案後整個工作流立刻改變了什麼，讓觀眾先看到可落地的硬實力。"
+        ),
+        "short_opening_instruction": (
+            "第 1 幕直接點出一個最關鍵的指令或設定動作與它省下的工作量，乾淨俐落。"
+        ),
+    },
+    "paradigm_shift_contrast": {
+        "label": "反直覺架構觀點（底層邏輯翻轉開場）",
+        "preferred_archetypes": ("official_playbook", "vibe_fundamentals", "agent_guide"),
+        "long_ch1_layouts": [
+            "ecosystem_node_graph",
+            "second_level_thinking_crowd",
+            "browser_ui_live_tour",
+            "app_squircles_strikethrough",
+            "stocks_kpi_asymmetric",
+            "before_after_workflow_card",
+            "protagonist_app_flow",
+            "agenda_four_steps",
+        ],
+        "short_sequence": [
+            "short_second_level_crowd",
+            "short_squircles_hook",
+            "short_browser_zoom_proof",
+            "short_live_typing_card",
+            "short_kpi_stack",
+            "short_versus_stamp",
+            "short_growth_curve",
+            "short_kpi_stack",
+            "short_live_typing_card",
+            "short_funnel_cta",
+        ],
+        "long_opening_instruction": (
+            "【反直覺觀點開場】：第 1 句直接提出一個打破多數人預設假設的精準觀察（針對本集主題的底層架構盲點，而非泛談 AI 趨勢），"
+            "說明為什麼大家花最多力氣優化的地方其實不是瓶頸，順勢引出本集主角怎麼從架構層解決問題。"
+        ),
+        "short_opening_instruction": (
+            "第 1 幕直接丟出一句針對本集主題的反直覺核心判斷，立刻點破常見誤區。"
+        ),
+    },
+}
+
+_LAYOUT_TO_HOOK_KEY: dict[str, str] = {
+    v["long_ch1_layouts"][0]: k for k, v in OPENING_HOOK_STYLES.items()
+}
+
+
+def _scan_recent_episode_openings(exclude_episode_id: str = "", limit: int = 3) -> tuple[list[str], list[str]]:
+    """Inspects recent episodes in outputs/ so consecutive videos never reuse the same visual or verbal opening."""
+    recent_styles: list[str] = []
+    recent_first_lines: list[str] = []
+    if not OUTPUTS_DIR.exists():
+        return recent_styles, recent_first_lines
+    script_files = sorted(
+        OUTPUTS_DIR.glob("ricky_ep*/episode_script.json"),
+        key=lambda p: p.stat().st_mtime,
+        reverse=True,
+    )
+    for sp in script_files:
+        if exclude_episode_id and sp.parent.name == exclude_episode_id:
+            continue
+        try:
+            d = json.loads(sp.read_text(encoding="utf-8"))
+            beats = d.get("beats") or []
+            if beats:
+                lt0 = str(beats[0].get("layout_type") or "")
+                hk = _LAYOUT_TO_HOOK_KEY.get(lt0, lt0)
+                if hk:
+                    recent_styles.append(hk)
+                txt0 = str(beats[0].get("spoken_paragraph") or "，".join(beats[0].get("clauses") or []))[:48]
+                if txt0:
+                    recent_first_lines.append(txt0)
+        except Exception:
+            continue
+        if len(recent_styles) >= limit:
+            break
+    return recent_styles, recent_first_lines
+
+
+def select_opening_hook_style(
+    topic: TopicCandidate,
+    sources: list[CrawledSource],
+    episode_id: str = "",
+    hook_style_override: str | None = None,
+) -> tuple[str, dict[str, Any], list[str]]:
+    """Deterministically picks a fresh, topic-fitting opening style that avoids repeating the last 2-3 episodes."""
+    recent_styles, recent_lines = _scan_recent_episode_openings(exclude_episode_id=episode_id, limit=3)
+    if hook_style_override and hook_style_override in OPENING_HOOK_STYLES:
+        return hook_style_override, OPENING_HOOK_STYLES[hook_style_override], recent_lines
+    arch = getattr(topic, "archetype", "agent_guide") or "agent_guide"
+    has_captures = any(s.screenshot_path or s.live_video_path for s in sources)
+    has_cmds = any(s.code_or_commands for s in sources)
+    has_metrics = any(s.metrics for s in sources)
+
+    scored: list[tuple[float, str]] = []
+    seed_h = int(hashlib.sha256(f"{episode_id}:{topic.topic_id}:{topic.title}".encode("utf-8")).hexdigest()[:8], 16)
+    for idx, (k, spec) in enumerate(OPENING_HOOK_STYLES.items()):
+        sc = 0.0
+        if arch in spec["preferred_archetypes"]:
+            sc += 1.0
+        if k == "live_demo_first" and has_captures:
+            sc += 0.55 if arch == "agent_guide" else 0.25
+        elif k == "before_after_disaster" and arch == "vibe_fundamentals":
+            sc += 0.65
+        elif k == "paradigm_shift_contrast" and arch == "official_playbook":
+            sc += 0.65
+        elif k == "live_command_terminal" and has_cmds:
+            sc += 0.45 if arch == "skill_workflow" else 0.20
+        elif k == "hard_metric_shock" and has_metrics:
+            sc += 0.45
+        if k in recent_styles[:1]:
+            sc -= 10.0
+        elif k in recent_styles[:2]:
+            sc -= 5.0
+        elif k in recent_styles:
+            sc -= 2.5
+        # Deterministic topic rotation so distinct topics spread cleanly across all 5 styles
+        sc += (((seed_h >> (idx * 3)) + idx * 37) % 150) / 100.0
+        scored.append((sc, k))
+
+    scored.sort(key=lambda t: t[0], reverse=True)
+    chosen_key = scored[0][1]
+    return chosen_key, OPENING_HOOK_STYLES[chosen_key], recent_lines
 
 VALID_ICONS = {
     "sparkles", "github", "git", "terminal", "code", "globe", "cpu", "shield",
@@ -106,7 +373,7 @@ TW_REPLACEMENTS = [
     ("不準碰", "不准碰"), ("超出了，螢幕", "超出了螢幕"),
 ]
 
-# Anti-marketing-slop replacements to enforce Ricky Huang's grounded, calm builder voice
+# Anti-marketing-slop & anti-cookie-cutter-cliché replacements
 SLOP_REPLACEMENTS = [
     ("價值連城", "非常關鍵"),
     ("黑科技", "核心設計"),
@@ -120,6 +387,11 @@ SLOP_REPLACEMENTS = [
     ("老朋友主角 Ricky", "實際工作情境"),
     ("老朋友主角 Gary", "實際工作情境"),
     ("第二層思考", "更深一層的關鍵"),
+    ("你有沒有遇過這種崩潰瞬間？", ""),
+    ("你有沒有遇過這種崩潰瞬間", ""),
+    ("我們團隊有個完全不寫程式的營運夥伴，", ""),
+    ("我們團隊有個完全不寫程式的營運夥伴", "不少非技術背景的朋友"),
+    ("我們團隊裡一位完全不寫程式的營運夥伴", "不少非技術背景的朋友"),
 ]
 
 EDITORIAL_SCENES = [
@@ -160,8 +432,8 @@ ARCHETYPE_BLUEPRINT_GUIDES: dict[str, dict[str, Any]] = {
             "五步上手清單",
         ],
         "chapter_directives": [
-            "第 1 章：從社群討論度或團隊非技術夥伴的真實疑問切入，拿日常網頁版 ChatGPT『問一句答一句』當對照組，一秒講懂這個 Agent 能直接動手做事的差異，預告本集路線並說『那我們直接開始』。",
-            "第 2 章：介面與底層運作白話導覽——用『大腦配上手腳（Tools / 外掛）』的生活比喻，讓技術小白也聽懂它背後怎麼讀資料、改東西、看結果自我修正。",
+            "第 1 章：嚴格依本集指定的【開場鉤子風格】直接切入核心亮點或真實痛點（禁止套用固定閒聊開場或硬扯 ChatGPT），交代完本集路線後自然帶出『那我們直接開始』。",
+            "第 2 章：介面與底層運作白話導覽——用一個專屬於本集工具的生活化原創比喻，讓技術小白也聽懂它背後怎麼讀資料、改東西與自我修正。",
             "第 3 章：進入貫穿全片的單一真實工作案例（上半場）——從環境準備、基礎設定到跑通第一個馬上有感的日常任務。",
             "第 4 章：貫穿案例（下半場）——駕馭任何 Agent 必懂的四個基本功（工作資料夾邊界、上下文 Context 餵法、權限控管、規則檔如 CLAUDE.md 或 AGENTS.md）。",
             "第 5 章：進階自動化組合技——怎麼搭配 Skills、外掛或定時排程（Routines），把每天重複的瑣事交給它在背景自動完成。",
@@ -183,7 +455,7 @@ ARCHETYPE_BLUEPRINT_GUIDES: dict[str, dict[str, Any]] = {
             "一般人的升級清單",
         ],
         "chapter_directives": [
-            "第 1 章：直接亮出原作者背景或這套開源專案的驚人實戰成果，點出一般人『丟一句模糊 Prompt 就叫 AI 開工、結果一直返工』的痛點，說清楚今天怎麼拆解並說『那我們直接開始』。",
+            "第 1 章：嚴格依本集指定的【開場鉤子風格】開門見山切入這個專案為什麼爆紅或解決了哪個具體工程瓶頸，說清楚今天怎麼拆解並接『那我們直接開始』。",
             "第 2 章：規劃階段拆解——為什麼動手前一定要先讀懂現有脈絡、甚至讓 AI 反過來拷問你把規格逼出來？用白話講透背後的設計哲學。",
             "第 3 章：用一個貫穿全片的具體專案案例示範——怎麼把規格書拆成有前後依賴關係、每一步都能馬上驗證的小任務（避免 AI 自己亂排順序）。",
             "第 4 章：實作階段拆解——如何利用獨立工作區（Worktree）或子代理（Subagents）並行推進，同時守住測試防線，不會改東壞西。",
@@ -206,9 +478,9 @@ ARCHETYPE_BLUEPRINT_GUIDES: dict[str, dict[str, Any]] = {
             "完整觀念地圖復盤",
         ],
         "chapter_directives": [
-            "第 1 章：描繪非技術人用 AI 寫產品最常撞牆的真實瞬間（AI 突然吐出陌生專業名詞、或 Demo 看起來能動一上線就出事），承諾用最白話方式一支影片講透，『那我們直接開始』。",
-            "第 2 章：徹底拿掉工程師黑話！用一個超直覺日常生活比喻，三分鐘內讓完全沒寫過程式的人秒懂這個機制到底在負責什麼。",
-            "第 3 章：建立一個貫穿全片的接地氣小產品案例（例如做一款內部報表或活動報名工具），對比『沒加這塊基本功』時會發生什麼真實災難。",
+            "第 1 章：嚴格依本集指定的【開場鉤子風格】直接切進這個技術觀念沒搞懂時會發生的真實上線狀況，承諾用最白話方式一支影片講透，最後自然帶出『那我們直接開始』。",
+            "第 2 章：徹底拿掉工程師黑話！用一個專屬於本集主題的超直覺日常生活原創比喻，三分鐘內讓完全沒寫過程式的人秒懂這個機制到底在負責什麼。",
+            "第 3 章：建立一個貫穿全片的原創接地氣產品案例，對比『沒加這塊基本功』時會發生什麼真實災難。",
             "第 4 章：實戰串接教學——示範你根本不用背複雜指令，只要懂觀念，怎麼用精準的幾句話指揮 Claude Code 或 Codex 幫你把設定一次建好。",
             "第 5 章：進階協作流程——當你繼續往上疊新功能時，這套機制怎麼在背後自動幫你檢查與運作，讓你放心迭代。",
             "第 6 章：主流工具與免費額度橫向比較——新手現在該選哪一套服務最省事？跟現有 AI 開發工具怎麼搭配最順手？",
@@ -229,7 +501,7 @@ ARCHETYPE_BLUEPRINT_GUIDES: dict[str, dict[str, Any]] = {
             "拉高認知行動清單",
         ],
         "chapter_directives": [
-            "第 1 章：點出一個兩極現象——同樣的模型與月費，有人只拿來改信件，有人已經拿來重塑整個工作流；引出今天要拆解的官方長文／指南，『那我們直接開始』。",
+            "第 1 章：嚴格依本集指定的【開場鉤子風格】直接拋出官方長文中最反直覺的核心洞察或數據落差，說明這支影片怎麼幫你轉譯成實戰步驟，最後接『那我們直接開始』。",
             "第 2 章：濃縮官方團隊看到的第一手數據與核心框架，解釋為什麼舊時代『一問一答』的習慣正在限制 AI 的真正實力。",
             "第 3 章：第一個核心方法轉譯——搭配具體職場例子（如做季報或產品改版），示範怎麼多問幾次『然後呢』把交給 AI 的目標往上推一層。",
             "第 4 章：第二個核心方法轉譯——怎麼把你腦中的領域經驗與好壞標準寫進上下文，讓 AI 不再交出充滿塑膠味的平庸產出。",
@@ -289,9 +561,9 @@ def normalize_visual_numbers(text: str) -> str:
 
 
 DEFAULT_AGY_MODELS: tuple[str, ...] = (
-    "gemini-4-carbon-high",
     "gemini-4-neon-high",
-    "gemini-4-carbon-medium",
+    "gemini-4-neon-medium",
+    "gemini-4-neon-xhigh",
     "gemini-4-hydrogen-high",
     "claude-sonnet-5-5-medium",
     "claude-opus-5-5-low",
@@ -377,7 +649,7 @@ def load_gemini_api_key() -> tuple[str, str]:
     ).strip()
     if key == "your_gemini_api_key_here":
         key = ""
-    model = (os.environ.get("GC_GEMINI_MODEL") or file_vars.get("GC_GEMINI_MODEL") or "agy:gemini-4-carbon").strip()
+    model = (os.environ.get("GC_GEMINI_MODEL") or file_vars.get("GC_GEMINI_MODEL") or "agy:gemini-4-neon").strip()
     return key, model
 
 
@@ -632,6 +904,7 @@ class RickyHuangScriptwriter:
         self.api_key, cfg_model = load_gemini_api_key()
         self.agy_model = (agy_model or os.environ.get("GC_AGY_MODEL", "")).strip()
         self.agy_models = resolve_agy_models(agy_model)
+        self.last_used_model: str = self.agy_models[0] if self.agy_models else "gemini-4-neon-high"
         self._agy_model_cooldowns: dict[str, float] = {}
         self.gemini_model = cfg_model if not cfg_model.startswith("agy:") else "gemini-2.5-pro"
         self.sandbox_dir = PROJECT_ROOT / ".runtime/agy_sandbox"
@@ -692,6 +965,7 @@ class RickyHuangScriptwriter:
                     out = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", (r.stdout or "")).strip()
                     err = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", (r.stderr or "")).strip()
                     if r.returncode == 0 and len(out) >= 20:
+                        self.last_used_model = mdl or "agy:default"
                         print(
                             f"  [agy-gemini-v7] pass ok ({time.time() - t0:.1f}s, model={mdl or 'default'}, chars={len(out)})",
                             flush=True,
@@ -771,13 +1045,16 @@ class RickyHuangScriptwriter:
     def _genre_system_prompt() -> str:
         return (
             "你是台灣頂尖 AI Agent、Claude Code 與 Vibe Coding 實戰 YouTube 頻道「Ricky Huang (@rickyhuang)」本人主筆。\n"
-            "請維持 Ricky 在《Codex 新手教學》、《/grill-me 深度拆解》、《Grok Bot 新手教學》與《借我 40 分鐘搞懂 Claude Code》等實戰長片的口語靈魂：\n"
-            "1. 【第一人稱真實實測人設】：你平常每天高頻率混用 Claude Code、Codex 與各種開源 Skill，團隊裡也有完全不寫程式的營運夥伴。語氣像剛自己實測了幾天、坐在麥克風前跟朋友誠懇平實地聊心得（如『我自己這幾天實際跑下來發現…』『我們團隊有個完全不寫程式的夥伴問我…』『老實講剛推出時我覺得還好，但這次更新確實有點東西』）。\n"
-            "2. 【嚴禁行銷號誇張詞與假口頭禪】：絕對禁止出現『價值連城』『黑科技』『狂掃』『吊打』『輾壓』『封神』『保證不卡關』『老朋友主角 Ricky』『老朋友主角 Gary』『第二層思考』『走起』！Ricky 講話克制、有邏輯、重實證，絕不喊廉價口號。\n"
-            "3. 【對非技術人極度友善的白話轉譯】：每當提到技術概念（如 MCP、Context、Worktree、PR、Subagent、API、權限），一定馬上接一句生活化比喻（例如『把 Codex 當 ChatGPT 用就像買了特斯拉只拿來聽廣播』『Tools 就是幫大腦裝上雙手雙腳』『你可以把它簡單理解成…』），絕不堆砌生硬學術縮寫！\n"
-            "4. 【必做生態位橫向對比】：在介紹任何新工具或工作流時，一定會客觀告訴觀眾它跟 Claude Code、Codex 或一般網頁版 ChatGPT 差在哪裡、各自適合處理哪一段工作、怎麼搭配最省 Token 成本。\n"
-            "5. 【原片招牌轉場與收尾】：第 1 章交代完路線後自然帶出『那我們直接開始！』；第 8 章尾聲會先拋一個具體問題請觀眾留言互動（如問大家目前用 AI 停留在聊天視窗還是已經開始跑 Agent 工作流？），最後自然提到 Skool 的 AI 實戰營社群（『如果鋪天蓋地的 AI 資訊讓你覺得有點 overwhelming，我的目標就是成為你最省時間的 AI 資訊來源』）並以『記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！』收尾。\n"
-            "6. 【真人呼吸與情緒起伏節奏（拒絕死板念稿！）】：必須寫出真人在麥克風前聊天的『長短句反差』與『情緒標點（？、！、。）』！適時穿插短促反問（如『但問題來了，為什麼會這樣？』『你有沒有遇過這種崩潰瞬間？』『對吧？』）、實測驚喜或避坑重音（如『結果一跑通，效率真的差太多！』『千萬不要一開始就把權限全開！』）以及自然口語轉折（『老實講』『說真的』『你想想看喔』），嚴禁每一段都寫成工整平淡的百科說明文！\n"
+            "請維持 Ricky 克制、有邏輯、重第一手實證與白話拆解的口語靈魂：\n"
+            "1. 【第一人稱真實實測人設】：你每天高頻率混用 Claude Code、Codex 與各種開源工具，語氣像剛自己動手跑完一輪實測、坐在麥克風前跟朋友誠懇平實地聊觀察，絕不裝腔作勢。\n"
+            "2. 【嚴禁罐頭套話與行銷號誇張詞（最高鐵律！）】：\n"
+            "   - 絕對禁止使用『我們團隊有個完全不寫程式的營運夥伴…』『你有沒有遇過這種崩潰瞬間？』『老實講剛推出時我覺得還好，確實有點東西』『買了特斯拉只拿來聽廣播』『幫大腦裝上雙手雙腳』『你還在…嗎』這類萬用罐頭開場或重複梗！\n"
+            "   - 絕對禁止每集都硬扯『網頁版 ChatGPT 一問一答』當開場稻草人，只有在真的需要生態對比（如第 6 章）或主題直接相關時才能自然提及！\n"
+            "   - 絕對禁止出現『價值連城』『黑科技』『狂掃』『吊打』『輾壓』『封神』『保證不卡關』『老朋友主角 Ricky』『老朋友主角 Gary』『第二層思考』『走起』！\n"
+            "3. 【對非技術人極度友善的原創白話轉譯】：提到技術名詞（如 MCP、Context、Worktree、Webhook、PR、Subagent、權限）時，針對該集主題現寫一個新鮮貼切的生活比喻，絕不重複套用舊比喻，也不堆砌生硬學術縮寫！\n"
+            "4. 【生態位橫向對比】：在第 6 章客觀比較主角跟同類主流工具（如 Claude Code、Codex 或既有工具鏈）的定位差異、成本與日常分工搭配。\n"
+            "5. 【自然轉場與招牌收尾】：第 1 章交代完路線後自然帶出『那我們直接開始！』；第 8 章尾聲拋一個跟本集主題緊密相關的留言互動提問，最後自然帶出 Skool 的 AI 實戰營社群並以『記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！』收尾。\n"
+            "6. 【真人呼吸與情緒起伏節奏（拒絕死板念稿！）】：寫出真人在麥克風前聊天的長短句反差，自然運用 `？`、`！`、`。` 情緒標點與實測停頓，嚴禁把每一段寫成工整平淡的百科說明文，也不要反覆複讀同一組口頭禪！\n"
             "7. 【字幕數字鐵律】：台詞中所有金額、星標數、時間、倍數、版本與英文專有名詞，一律保留清晰阿拉伯數字與英文（如 `$20`、`28 萬顆星`、`30 分鐘`、`Claude Code`、`Codex`、`MCP`、`CLAUDE.md`），不要把數字硬寫成國字！口語內不要唸 http 網址，且盡量不要使用『』括號。"
         )
 
@@ -786,53 +1063,91 @@ class RickyHuangScriptwriter:
         topic: TopicCandidate,
         src_digest: list[dict[str, Any]],
         sys_prompt: str,
+        hook_key: str,
+        hook_spec: dict[str, Any],
+        recent_openings: list[str],
     ) -> dict[str, Any]:
         arch_key = getattr(topic, "archetype", "agent_guide") or "agent_guide"
         guide = ARCHETYPE_BLUEPRINT_GUIDES.get(arch_key, ARCHETYPE_BLUEPRINT_GUIDES["agent_guide"])
         directives_txt = "\n".join(guide["chapter_directives"])
+        avoid_txt = (
+            "\n".join(f"  - 「{ln}…」" for ln in recent_openings)
+            if recent_openings
+            else "  - （無，但嚴禁套用任何『不寫程式的營運夥伴』或『你有沒有遇過崩潰瞬間』罐頭句）"
+        )
+        seo_cfg = load_seo_defaults()
+        yt_suggests: list[str] = []
+        if seo_cfg.get("enable_youtube_suggest", True) and topic.primary_entity:
+            yt_suggests = fetch_youtube_suggest(topic.primary_entity, max_items=6)
+        suggest_block = (
+            f"台灣 YouTube 即時搜尋聯想詞（可自然融入標題、長尾關鍵字與章節）：{', '.join(yt_suggests)}\n"
+            if yt_suggests
+            else ""
+        )
 
         bp_prompt = (
             f"候選主題：{topic.title}\n"
             f"核心主角：{topic.primary_entity}\n"
             f"選題切角：{topic.hook_angle}\n"
             f"影片母題類型：{guide['label']}\n"
+            f"本集指定開場鉤子風格：【{hook_spec['label']}】\n"
+            f"  → 開場指令：{hook_spec['long_opening_instruction']}\n"
+            f"前幾集已用過的開頭（本集必須在視角、情境與句型上完全區隔！）：\n{avoid_txt}\n"
+            f"{suggest_block}"
             f"公開查證事實摘要：\n{json.dumps(src_digest[:5], ensure_ascii=False, indent=2)}\n\n"
-            "在正式撰寫 15 分鐘逐字稿前，請先以總編身分規劃全片【單一貫穿藍圖 JSON】，確保前半部與後半部首尾呼應、一氣呵成：\n"
-            "1. `title`：100% 符合 @rickyhuang 真實爆款風格的標題（18～30 字，如『XX 新手教學，非技術人員也能上手的 AI Agent 實戰指南』『XX 深度拆解！怎麼讓 AI 自動把事情做對？』『給非技術人員的 XX 教學，Vibe Coding 必學的基本功』，嚴禁寫『省下 $200 攻略』這類促銷廣告詞）！\n"
-            "2. `core_case_study`：設計 **1 個貫穿第 3～5 章的接地氣真實生活／工作案例**（例如籌備一場小型線下講座、整理每週客戶訪談與競品報表、或開發一個團隊內部小工具，寫清楚具體輸入與產出，絕不換題）！\n"
-            "3. `core_metaphor`：設計 **1 個讓技術小白一秒聽懂的日常生活比喻**（用於第 2 章講解底層原理）。\n"
-            "4. `ecosystem_comparison`：明確定義主角跟 **Claude Code、Codex、一般網頁版 ChatGPT** 的定位差異與分工搭配方式（用於第 6 章）。\n"
-            f"5. 參考以下 8 章脈絡規劃精煉直白的章節短標題（每章 `chapter_title` 4～8 字，像原片『為什麼選它』『四個基本功』『跟 Codex 比較』一樣直白，不要喊口號）：\n{directives_txt}\n\n"
+            "在正式撰寫 15 分鐘逐字稿前，請先以總編＋YouTube SEO 策略師身分規劃全片【單一貫穿藍圖 JSON】，確保前半部與後半部首尾呼應、並同時拉滿搜尋流量與點擊率：\n"
+            "1. `title`：100% 符合 @rickyhuang 實戰風格的自然 SEO 標題（**嚴格控制在 18～34 字內**，**核心搜尋主詞務必出現在前 12 字內**，不要用『8.1 萬星』之類數字前綴把主關鍵字推到後面，星標數字留給封面與摘要；直白具體、拒絕促銷口號）。\n"
+            "2. `thumbnail_line1` / `thumbnail_line2`：封面兩行大字（每行 4～7 字），**必須跟 `title` 互補、不可重複照抄標題字眼**（標題搶搜尋詞、封面製造反差／痛點／具體數字鉤子）！\n"
+            "3. `primary_keyword` 與 `secondary_keywords`：定義 1 個核心搜尋主詞（如 `Headroom`、`Playwright MCP`、`Supabase`）以及 6～10 個台灣觀眾真正會在 YouTube 搜尋的中英混合長尾詞（如 `Claude Code 省 Token`、`MCP 安裝教學`）。\n"
+            "4. `opening_hook_plan`：嚴格按照本集指定的【開場鉤子風格】設計前 30 秒（第 1～2 段）的專屬切入點，**必須在前 30 秒自然唸出主關鍵字至少一次**，並直接扣緊本集查證到的具體畫面、數據、指令或事故（絕不可寫『團隊不寫程式的營運夥伴』或『網頁版 ChatGPT』萬用開場）！\n"
+            "5. `core_case_study`：設計 **1 個專屬於本集工具的原創真實工作案例**（禁止重複寫『50 人線下講座』或『整理每週客戶報表』！請從該工具真實最擅長的場景發想，例如電商對帳、客服工單分類、SaaS 改版驗收、開源 PR 審查、跨平台資料同步、內部知識庫權限控管等，寫清楚具體輸入與產出，貫穿第 3～5 章不換題）！\n"
+            "6. `core_metaphor`：設計 **1 個專屬於本集機制的新鮮生活比喻**（用於第 2 章，禁止重複『特斯拉聽廣播』或『大腦配雙手雙腳』）。\n"
+            "7. `ecosystem_comparison`：明確定義主角跟主流開發工具（如 Claude Code、Codex 或既有工具鏈）的定位差異與分工搭配方式（用於第 6 章）。\n"
+            "8. `youtube_description_summary`：140～180 字原片風格白話資訊欄摘要，**前 60 字內必須自然出現主關鍵字與具體痛點**（作為 YouTube 搜尋摺疊前摘要），並交代帶你看哪幾個重點與最後跟誰比較。\n"
+            "9. `hashtags`：精選 **5 個**高搜尋量精準標籤（前 3 個最重要，會顯示在 YouTube 影片標題上方：第 1 個為主角工具、第 2 個為核心生態如 `#ClaudeCode`、第 3 個為大類詞如 `#AIAgent` 或 `#VibeCoding`）。\n"
+            "10. `pinned_comment_question`：1 句 20～55 字、緊扣本集主題的留言區互動問題（影片發佈後自動置頂衝互動率）。\n"
+            f"11. 參考以下 8 章脈絡規劃精煉直白的章節短標題（每章 `chapter_title` 5～12 字，**絕不可加『第1章』『01』等編號前綴**；且至少 3 章要自然帶入主角工具名或具體技術關鍵字如『{topic.primary_entity} 安裝設定』『跟 Claude Code 對比』以搶 Google 關鍵片段搜尋）：\n{directives_txt}\n\n"
             "輸出純 JSON：\n"
             "{\n"
-            '  "title": "符合原頻道爆款語感的自然標題(18-30字)",\n'
-            '  "thumbnail_line1": "封面第一行大字(4-7字)",\n'
-            '  "thumbnail_line2": "封面第二行大字(4-7字)",\n'
-            '  "youtube_description_summary": "130-170字原片風格白話資訊欄摘要(不喊口號，直接講清楚主角是什麼、帶你看哪幾個重點、最後跟誰比較)",\n'
-            '  "hashtags": ["#AIAgent", "#ClaudeCode", "#AI教學", "..."],\n'
-            '  "core_case_study": "貫穿全片的具體真實工作情境描述(60-100字)",\n'
-            '  "core_metaphor": "一句話白話生活比喻(30-60字)",\n'
-            '  "ecosystem_comparison": "與 Claude Code / Codex / ChatGPT 的差異與搭配方式(50-90字)",\n'
+            '  "title": "主詞前置、18-34字的自然 SEO 標題",\n'
+            '  "primary_keyword": "核心搜尋主詞",\n'
+            '  "secondary_keywords": ["長尾關鍵字1", "長尾關鍵字2", "長尾關鍵字3", "長尾關鍵字4", "長尾關鍵字5", "長尾關鍵字6"],\n'
+            '  "thumbnail_line1": "封面第一行大字(4-7字，與標題互補不重複)",\n'
+            '  "thumbnail_line2": "封面第二行大字(4-7字，與標題互補不重複)",\n'
+            '  "opening_hook_plan": "本集前30秒專屬開場切入設計(50-90字，含主關鍵字、對應指定鉤子風格、零萬用套話)",\n'
+            '  "youtube_description_summary": "140-180字原片風格白話資訊欄摘要(前60字內含主關鍵字與痛點)",\n'
+            '  "hashtags": ["#主角工具", "#ClaudeCode", "#AIAgent", "#VibeCoding", "#AI教學"],\n'
+            '  "pinned_comment_question": "緊扣本集主題的留言區互動提問？",\n'
+            '  "core_case_study": "專屬於本集工具的原創工作情境描述(60-100字)",\n'
+            '  "core_metaphor": "新鮮貼切的一句話白話生活比喻(30-60字)",\n'
+            '  "ecosystem_comparison": "與主流工具鏈的差異與搭配方式(50-90字)",\n'
             '  "chapters_plan": [\n'
-            '    {"index": 1, "chapter_title": "4-8字直白章節名", "focus": "本章具體講什麼(40-70字)"}\n'
+            '    {"index": 1, "chapter_title": "5-12字直白含關鍵字章節名(無編號前綴)", "focus": "本章具體講什麼(40-70字)"}\n'
             "  ]\n"
             "}"
         )
         try:
             bp = self._call_llm_json(sys_prompt, bp_prompt, effort="low")
             if isinstance(bp.get("chapters_plan"), list) and len(bp["chapters_plan"]) >= 6:
+                if yt_suggests:
+                    bp.setdefault("secondary_keywords", [])
+                    bp["secondary_keywords"] = list(dict.fromkeys([*(bp.get("secondary_keywords") or []), *yt_suggests]))
                 return bp
         except Exception as exc:
             print(f"  [agy-gemini-v7] blueprint fallback ({exc})", flush=True)
 
         return {
             "title": topic.title,
+            "primary_keyword": topic.primary_entity,
+            "secondary_keywords": yt_suggests or [f"{topic.primary_entity} 教學", f"{topic.primary_entity} 實測", "Claude Code", "AI Agent 教學"],
             "thumbnail_line1": smart_trim(topic.primary_entity, 7.0),
-            "thumbnail_line2": "非技術人也能上手",
+            "thumbnail_line2": "實戰完整拆解",
+            "opening_hook_plan": f"直接從 {topic.primary_entity} 最核心的實測結果與公開查證數據切入，先亮出解決前後的具體差異。",
             "youtube_description_summary": topic.hook_angle,
             "hashtags": ["#AIAgent", "#ClaudeCode", "#Codex", "#VibeCoding", "#AI教學"],
-            "core_case_study": f"把團隊每週要花半天手動蒐集資料、整理表格並產出網頁簡報的例行專案，交給 {topic.primary_entity} 從頭到尾自動跑完並完成檢查。",
-            "core_metaphor": f"如果一般聊天 AI 像只會給建議的顧問，那 {topic.primary_entity} 就是幫大腦裝上雙手雙腳、能直接進工作區幫你把活幹完的執行夥伴。",
+            "pinned_comment_question": f"你平常在使用 {topic.primary_entity} 或 AI Agent 時，最常卡在哪一個環節？歡迎在下方留言分享！",
+            "core_case_study": f"把真實產品開發與營運流程中最耗時重複的環節交給 {topic.primary_entity} 串接執行，從原始輸入一路驗證到最終產出。",
+            "core_metaphor": f"把 {topic.primary_entity} 想像成專門負責這段流程的自動化中繼站，讓你不用每次手動盯著每個細節。",
             "ecosystem_comparison": f"日常寫程式與改本地專案交給 Claude Code 或 Codex，而針對 {topic.primary_entity} 最擅長的特定場景與外部工具串接則交給它專門負責，兩邊分工最省 Token。",
             "chapters_plan": [
                 {"index": i + 1, "chapter_title": guide["default_chapters"][i], "focus": guide["chapter_directives"][i]}
@@ -846,6 +1161,7 @@ class RickyHuangScriptwriter:
         sources: list[CrawledSource],
         episode_id: str,
         num_chapters: int = 8,
+        hook_style_override: str | None = None,
     ) -> EpisodeScript:
         num_chapters = 8
         beats_per_chap = 8  # 64 high-density Remotion beats (~14–16 minutes, ~7.5s/beat!)
@@ -871,7 +1187,7 @@ class RickyHuangScriptwriter:
             for m in s.metrics:
                 if re.search(r"[\d$%+xX億萬★]", m) and m not in all_real_metrics:
                     all_real_metrics.append(m)
-            if s.live_video_path and Path(s.live_video_path).exists():
+            if s.live_video_path and (Path(s.live_video_path).exists() or str(s.live_video_path).startswith("/content/")):
                 all_live_videos.append((s.source_id, s.live_video_path))
             if s.screenshot_path:
                 all_screenshots.append((s.source_id, s.screenshot_path))
@@ -881,7 +1197,22 @@ class RickyHuangScriptwriter:
         sys_prompt = self._genre_system_prompt()
         arch_key = getattr(topic, "archetype", "agent_guide") or "agent_guide"
         guide = ARCHETYPE_BLUEPRINT_GUIDES.get(arch_key, ARCHETYPE_BLUEPRINT_GUIDES["agent_guide"])
-        blueprint = self._plan_episode_blueprint(topic, src_digest, sys_prompt)
+        hook_key, hook_spec, recent_openings = select_opening_hook_style(
+            topic, sources, episode_id=episode_id, hook_style_override=hook_style_override
+        )
+        print(
+            f"  [opening-style] {episode_id}: hook={hook_key} ({hook_spec['label']}) | "
+            f"long_beat01={hook_spec['long_ch1_layouts'][0]} | short_beat01={hook_spec['short_sequence'][0]}",
+            flush=True,
+        )
+        blueprint = self._plan_episode_blueprint(
+            topic,
+            src_digest,
+            sys_prompt,
+            hook_key=hook_key,
+            hook_spec=hook_spec,
+            recent_openings=recent_openings,
+        )
 
         raw_plan = list(blueprint.get("chapters_plan") or [])
         while len(raw_plan) < 8:
@@ -899,26 +1230,32 @@ class RickyHuangScriptwriter:
             f"【全片統一總編藍圖（前後半部必須 100% 連貫呼應！）】\n"
             f"- 定稿標題：{blueprint.get('title') or topic.title}\n"
             f"- 核心主角：{topic.primary_entity}\n"
-            f"- 第 2 章白話生活比喻：{blueprint.get('core_metaphor')}\n"
-            f"- 貫穿全片的單一真實工作案例：{blueprint.get('core_case_study')}\n"
-            f"- 第 6 章生態位橫向對比（vs Claude Code / Codex / ChatGPT）：{blueprint.get('ecosystem_comparison')}\n"
+            f"- 本集指定開場鉤子風格：【{hook_spec['label']}】\n"
+            f"- 前 30 秒專屬開場規劃：{blueprint.get('opening_hook_plan') or hook_spec['long_opening_instruction']}\n"
+            f"- 第 2 章原創白話生活比喻：{blueprint.get('core_metaphor')}\n"
+            f"- 貫穿全片的原創真實工作案例：{blueprint.get('core_case_study')}\n"
+            f"- 第 6 章生態位橫向對比：{blueprint.get('ecosystem_comparison')}\n"
             f"- 全片 8 章完整路線：\n"
             + "\n".join(f"  第 {i+1} 章《{c.get('chapter_title')}》：{c.get('focus')}" for i, c in enumerate(raw_plan))
         )
 
         def _write_part1() -> dict[str, Any]:
+            pk_hint = str(blueprint.get("primary_keyword") or topic.primary_entity or "").strip()
             p1 = (
                 f"{shared_spine}\n\n"
                 f"公開查證資料：\n{json.dumps(src_digest[:6], ensure_ascii=False, indent=2)}\n\n"
                 "請根據上方【全片統一總編藍圖】，撰寫本集 15 分鐘長片的 **前半部（第 1～4 章）** 逐字稿 JSON：\n"
                 "- 每個章節必須包含 **8 段 (`paragraphs`) 層層推進、像真人在麥克風前自然分享的台灣口語逐字稿**（前半部共 **32 段**）！\n"
-                "- **每段必填 88～115 個字**（混合短促反問／感嘆短句與白話拆解句，務必保留明確的 `？`、`！`、`。` 情緒標點，保留阿拉伯數字與英文專有名詞，不要用『』引號，不要喊『價值連城』『黑科技』）！\n"
-                "- 第 1 章第 1 段直接切入痛點或社群熱議現象，拿日常 ChatGPT 對照講懂差異，第 8 段交代完本集路線並自然接一句『那我們直接開始』。\n"
-                "- 第 2 章善用藍圖裡的【白話生活比喻】把底層運作講到非技術人員也秒懂；第 3、4 章進入【貫穿全片的單一真實工作案例】手把手推進！\n"
+                "- **每段必填 88～115 個字**（混合短促反問／感嘆短句與白話拆解句，務必保留明確的 `？`、`！`、`。` 情緒標點，保留阿拉伯數字與英文專有名詞，不要用『』引號）！\n"
+                f"- **第 1 章開場鐵律（必須跟上集完全不同！）**：{hook_spec['long_opening_instruction']}\n"
+                f"  ⚠️ 第 1～2 段（前 30 秒）口播內必須自然唸出核心關鍵字「{pk_hint}」至少一次，以強化 YouTube 字幕與標題語意一致！\n"
+                "  ⚠️ 絕對禁止寫『我們團隊有個完全不寫程式的營運夥伴…』『你有沒有遇過這種崩潰瞬間？』『老實講剛推出時我覺得還好』，也不要強行拿網頁版 ChatGPT 當第 1 段稻草人！第 1 章第 8 段交代完本集路線並自然接一句『那我們直接開始』。\n"
+                "- 章節標題 `chapter_title` 嚴禁包含『第1章』『01』等編號前綴。\n"
+                "- 第 2 章善用藍圖裡的【原創白話生活比喻】把底層運作講到非技術人員也秒懂；第 3、4 章進入【貫穿全片的原創真實工作案例】手把手推進！\n"
                 "輸出純 JSON：\n"
                 "{\n"
                 '  "chapters": [\n'
-                '    {"index": 1, "chapter_title": "第1章標題", "paragraphs": ["第1段92-115字...", "第2段...", "第3段...", "第4段...", "第5段...", "第6段...", "第7段...", "第8段..."]}\n'
+                '    {"index": 1, "chapter_title": "不含編號前綴的章節名", "paragraphs": ["第1段92-115字...", "第2段...", "第3段...", "第4段...", "第5段...", "第6段...", "第7段...", "第8段..."]}\n'
                 "  ]\n"
                 "}"
             )
@@ -930,15 +1267,19 @@ class RickyHuangScriptwriter:
                 f"公開查證資料：\n{json.dumps(src_digest[:6], ensure_ascii=False, indent=2)}\n\n"
                 "請無縫接續前半部的同一個【貫穿案例】與語氣，撰寫本集 **後半部（第 5～8 章）＋對應 10 幕推流 Shorts** JSON：\n"
                 "- 第 5、6、7、8 章每章必須包含 **8 段 (`paragraphs`) 層層遞進、絕不與前半部重複的自然台灣口語逐字稿**（後半部共 **32 段**，每段 **88～115 個字**，務必善用短句反問 `？`、避坑強調 `！` 與句號 `。` 營造真人抑揚頓挫，保留阿拉伯數字與英文名詞，不要用『』引號）！\n"
-                "- 第 5 章延續同一個工作案例講進階自動化／並行分工與驗收；第 6 章具體對比 **Claude Code、Codex 與一般聊天工具** 的定位差異、費用與我自己的日常搭配方式；第 7 章拆解新手實戰最常踩的三個誤區與安全設定。\n"
-                "- 第 8 章前 6 段整理一般人明天就能照著走的行動清單與真實心得；**第 7 段拋出一個具體問題邀請觀眾在下方留言互動**（例如問大家目前平常怎麼用 AI）；**第 8 段自然帶出 AI 實戰營 Skool 社群與原片招牌收尾（『這是我持續創作下去的動力，我們下次見』）**！\n"
-                "- 同時附上 **10 幕對應推流 Shorts (`short_beats`)**，每幕 `narration` **26～35 字**（精準控制在 55 秒內），第 10 幕引導點擊左下角關聯影片看完整 15 分鐘拆解！\n"
+                "- 章節標題 `chapter_title` 嚴禁包含『第5章』『05』等編號前綴。\n"
+                "- 第 5 章延續同一個工作案例講進階自動化／並行分工與驗收；第 6 章具體對比 **Claude Code、Codex 與既有工具鏈** 的定位差異、費用與我自己的日常搭配方式；第 7 章拆解新手實戰最常踩的三個誤區與安全設定。\n"
+                "- 第 8 章前 6 段整理一般人明天就能照著走的行動清單與真實心得；**第 7 段拋出一個跟本集主題相關的具體問題邀請觀眾留言互動**；**第 8 段自然帶出 AI 實戰營 Skool 社群與原片招牌收尾（『這是我持續創作下去的動力，我們下次見』）**！\n"
+                f"- 同時附上 **10 幕對應推流 Shorts (`short_beats`)**，每幕 `narration` **26～35 字**（精準控制在 55 秒內）；**Shorts 第 1 幕規則**：{hook_spec['short_opening_instruction']} 第 10 幕引導點擊左下角關聯影片看完整 15 分鐘拆解！\n"
+                "- 同時產出 `short_description`（60～110 字白話精華摘要，自然含主關鍵字）與 `short_hashtags`（3～4 個精準主題標籤）。\n"
                 "輸出純 JSON：\n"
                 "{\n"
                 '  "chapters": [\n'
-                '    {"index": 5, "chapter_title": "第5章標題", "paragraphs": ["第1段92-115字...", "第2段...", "第3段...", "第4段...", "第5段...", "第6段...", "第7段...", "第8段..."]}\n'
+                '    {"index": 5, "chapter_title": "不含編號前綴的章節名", "paragraphs": ["第1段92-115字...", "第2段...", "第3段...", "第4段...", "第5段...", "第6段...", "第7段...", "第8段..."]}\n'
                 "  ],\n"
-                '  "short_title": "自然高張力短片標題 #Shorts",\n'
+                '  "short_title": "自然高張力短片標題(40字內) #Shorts",\n'
+                '  "short_description": "60-110字含主關鍵字的 Shorts 精華摘要",\n'
+                '  "short_hashtags": ["#主角工具", "#ClaudeCode", "#AIAgent"],\n'
                 '  "short_hook_banner": "6字內頂部標籤",\n'
                 '  "short_beats": [\n'
                 '    {"narration": "26-35字自然口語", "headline": "10字內標題", "sub_caption": "18字內副標", "highlight_badge": "關鍵標籤", "nodes": [{"label": "8字內名詞", "sub": "16字內白話說明", "tag": "標籤", "icon": "claude"}]}\n'
@@ -965,12 +1306,24 @@ class RickyHuangScriptwriter:
                 }
             )
 
-        all_chapter_titles = [
-            taiwanize_text(str(c.get("chapter_title") or raw_plan[i].get("chapter_title") or default_titles[i]))[:14]
+        raw_pk = str(blueprint.get("primary_keyword") or topic.primary_entity or "").strip()
+        summary_for_seo = scrub_slop_phrases(str(blueprint.get("youtube_description_summary") or topic.hook_angle))
+        primary_kw = infer_primary_keyword(
+            str(blueprint.get("title") or topic.title),
+            primary_entity=raw_pk,
+            summary=summary_for_seo,
+            hashtags=blueprint.get("hashtags") or [],
+        )
+        raw_ch_titles = [
+            clean_chapter_title(taiwanize_text(str(c.get("chapter_title") or raw_plan[i].get("chapter_title") or default_titles[i])))
             for i, c in enumerate(raw_chaps[:8])
         ]
-        pipeline_bar_labels = all_chapter_titles[1:6]
-        layout_grid = TUTORIAL_CHAPTER_LAYOUT_MAP
+        all_chapter_titles = [
+            t[:18]
+            for t in enrich_chapter_titles(raw_ch_titles, primary_keyword=primary_kw, summary=summary_for_seo)
+        ]
+        pipeline_bar_labels = [t[:10] for t in all_chapter_titles[1:6]]
+        layout_grid = [list(hook_spec["long_ch1_layouts"]), *TUTORIAL_CHAPTER_LAYOUT_MAP[1:]]
 
         flat_items: list[dict[str, Any]] = []
         for ch_pos, c_obj in enumerate(raw_chaps[:8]):
@@ -1233,8 +1586,8 @@ class RickyHuangScriptwriter:
                 )
             )
 
-        # Build 10-beat Pure-Remotion 9:16 Funnel Shorts (<58s crisp target!)
-        short_seq = SHORT_TUTORIAL_SEQUENCE
+        # Build 10-beat Pure-Remotion 9:16 Funnel Shorts (<58s crisp target!) matching this episode's opening hook style
+        short_seq = list(hook_spec["short_sequence"])
         raw_sbeats = doc_p2.get("short_beats") or []
         short_beats: list[ShortBeatSpec] = []
         anchor_step = max(1, len(all_beats) // 9)
@@ -1323,39 +1676,79 @@ class RickyHuangScriptwriter:
                 )
             )
 
-        ep_title = scrub_slop_phrases(str(blueprint.get("title") or topic.title))
+        seo_cfg = load_seo_defaults()
+        brand = load_channel_brand()
+        ep_category = topic.category if topic.category != "us_stocks" else "ai_agent"
+        ep_title = optimize_long_title(
+            scrub_slop_phrases(str(blueprint.get("title") or topic.title)),
+            primary_keyword=primary_kw,
+            max_chars=int(seo_cfg.get("target_title_max_chars", 38)),
+        )
         tl1 = smart_trim(str(blueprint.get("thumbnail_line1") or topic.primary_entity), 8.5)
         tl2 = smart_trim(str(blueprint.get("thumbnail_line2") or "非技術人也能上手"), 8.5)
         if not tl1:
             tl1 = smart_trim(topic.primary_entity, 8.5)
         if not tl2 or tl2 == tl1:
             tl2 = "AI 實戰完整拆解"
-        s_title = scrub_slop_phrases(str(doc_p2.get("short_title") or f"{ep_title[:22]}｜精華拆解 #Shorts"))
-        if "#Shorts" not in s_title and "#shorts" not in s_title:
-            s_title = f"{s_title} #Shorts"
+        s_title = optimize_short_title(
+            scrub_slop_phrases(str(doc_p2.get("short_title") or f"{ep_title[:22]}｜精華拆解 #Shorts")),
+            long_title=ep_title,
+            primary_keyword=primary_kw,
+        )
+        secondary_kws = [
+            str(x).strip()
+            for x in (blueprint.get("secondary_keywords") or [])
+            if str(x).strip()
+        ][:12]
+        final_hashtags = select_seo_hashtags(
+            primary_keyword=primary_kw,
+            raw_hashtags=blueprint.get("hashtags") or [],
+            category=ep_category,
+            brand=brand,
+            max_count=int(seo_cfg.get("max_hashtags", 5)),
+        )
+        final_seo_tags = build_seo_tags(
+            title=ep_title,
+            primary_keyword=primary_kw,
+            secondary_keywords=secondary_kws,
+            hashtags=[*final_hashtags, *(blueprint.get("hashtags") or [])],
+            category=ep_category,
+            summary=summary_for_seo,
+            brand=brand,
+            use_youtube_suggest=False,  # Suggestions already merged into secondary_keywords in blueprint
+            max_tags=int(seo_cfg.get("target_tags_max", 24)),
+        )
+        raw_short_desc = scrub_slop_phrases(str(doc_p2.get("short_description") or ""))
+        raw_short_hts = [str(h) for h in (doc_p2.get("short_hashtags") or []) if str(h).strip()]
+        pinned_q = scrub_slop_phrases(str(blueprint.get("pinned_comment_question") or ""))
 
-        return EpisodeScript(
+        ep_script = EpisodeScript(
             episode_id=episode_id,
             title=ep_title,
             thumbnail_line1=tl1,
             thumbnail_line2=tl2,
-            category=topic.category if topic.category != "us_stocks" else "ai_agent",
+            category=ep_category,
             avatar_mode=False,
-            youtube_description_summary=scrub_slop_phrases(str(blueprint.get("youtube_description_summary") or topic.hook_angle)),
-            hashtags=[
-                "#RickyHuang" if str(h).lower() == "#garychen" else str(h)
-                for h in (
-                    blueprint.get("hashtags")
-                    or ["#AIAgent", "#ClaudeCode", "#Codex", "#VibeCoding", "#AI教學", "#RickyHuang"]
-                )[:6]
-            ],
+            primary_keyword=primary_kw,
+            secondary_keywords=secondary_kws,
+            seo_tags=final_seo_tags,
+            youtube_description_summary=summary_for_seo,
+            hashtags=final_hashtags,
             chapters=[f"{i + 1:02d} {t}" for i, t in enumerate(all_chapter_titles)],
             beats=all_beats,
             short_title=s_title,
             short_hook_banner=smart_trim(str(doc_p2.get("short_hook_banner") or tl1), 9.0),
             short_cta_target_title=ep_title,
+            short_description=raw_short_desc,
+            short_hashtags=raw_short_hts,
+            pinned_comment_question=pinned_q,
             short_beats=short_beats,
         )
+        if not ep_script.pinned_comment_question:
+            ep_script = ep_script.model_copy(
+                update={"pinned_comment_question": extract_pinned_comment_question(ep_script, primary_keyword=primary_kw)}
+            )
+        return ep_script
 
 
 GarychenScriptwriter = RickyHuangScriptwriter

@@ -9,6 +9,7 @@ from pathlib import Path
 
 import httpx
 from rich.console import Console
+from rich.markup import escape as rich_escape
 from rich.table import Table
 
 from .config import (
@@ -19,6 +20,7 @@ from .config import (
     is_running_on_b850,
     load_channel_brand,
     load_cluster_endpoints,
+    load_unattended_defaults,
 )
 from .orchestrator import RickyHuangUnattendedPipeline
 from .scriptwriter import (
@@ -28,7 +30,11 @@ from .scriptwriter import (
     resolve_agy_models,
 )
 from .topic_scout import UnattendedTopicScout
-from .youtube_uploader import upload_episode_to_youtube, verify_youtube_auth
+from .youtube_uploader import (
+    resolve_youtube_token_path,
+    upload_episode_to_youtube,
+    verify_youtube_auth,
+)
 
 console = Console()
 
@@ -59,7 +65,7 @@ def cmd_health(verify_credentials: bool = False):
     brand = load_channel_brand()
     on_b850 = is_running_on_b850()
     host_role = "B850M PRIMARY MASTER" if on_b850 else "alan-hub (Git Push / Sync Mirror Only)"
-    t = Table(title=f"{brand.name} Gemini 4 Carbon — Cluster, AGY CLI & Credentials Health ({socket.gethostname()} · {host_role})")
+    t = Table(title=f"{brand.name} Gemini 4 Neon — Cluster, AGY CLI & Credentials Health ({socket.gethostname()} · {host_role})")
     t.add_column("Priority", style="cyan")
     t.add_column("Component", style="bold")
     t.add_column("Endpoint / Path")
@@ -78,7 +84,7 @@ def cmd_health(verify_credentials: bool = False):
                     ep.name,
                     ep.url,
                     "[green]ONLINE[/green]",
-                    f"{g.get('gpu_name')} (free VRAM: {g.get('free_mb')} MB, CPUs: {g.get('cpus')}, disk: {d.get('disk_free_gb')} GB) [{caps}]",
+                    f"{g.get('gpu_name')} (free VRAM: {g.get('free_mb')} MB, CPUs: {g.get('cpus')}, disk: {d.get('disk_free_gb')} GB) {rich_escape(f'[{caps}]')}",
                 )
             else:
                 t.add_row(str(ep.priority), ep.name, ep.url, f"[yellow]HTTP {r.status_code}[/yellow]", "")
@@ -97,7 +103,7 @@ def cmd_health(verify_credentials: bool = False):
             "AGY CLI (Native)",
             agy_bin,
             "[green]ONLINE[/green]",
-            f"v{ver or '?'} · {email_tag} · models=[{models_str},...]",
+            f"v{ver or '?'} · {email_tag} · models={rich_escape(f'[{models_str},...]')}",
         )
     elif g_key:
         t.add_row("Master LLM", "Google Gemini API", "generativelanguage.googleapis.com", "[green]CONFIGURED[/green]", f"model={g_model} (key_len={len(g_key)})")
@@ -141,18 +147,33 @@ def _sync_back_to_alan_hub():
 
 def main():
     brand = load_channel_brand()
+    defaults = load_unattended_defaults()
+    default_auto_yt = bool(defaults.get("auto_upload_youtube", True))
+    default_privacy = str(defaults.get("default_upload_privacy", "private"))
+    default_captions = bool(defaults.get("upload_captions", True))
+    default_comment = bool(defaults.get("post_short_funnel_comment", True))
+
     ap = argparse.ArgumentParser(description=f"{brand.name} ({brand.handle}) B850M-Master Unattended AI-Practical Long + Funnel Shorts Pipeline")
     ap.add_argument("--topic", default=None, help="Optional custom AI topic (omit for 100%% unattended auto-discovery)")
     ap.add_argument("--category", choices=["ai_agent", "vibe_coding", "ai_fundamentals"], default=None, help="AI practical track filter")
     ap.add_argument("--seed-url", action="append", default=[], help="Optional public URLs to crawl first")
     ap.add_argument("--episode-id", default=None, help="Optional fixed episode directory ID (enables checkpoint resume)")
-    ap.add_argument("--chapters", type=int, default=8, help="Number of chapters/scenes in long video (default: 8 x 8 = 64 beats)")
+    ap.add_argument("--chapters", type=int, default=int(defaults.get("chapters", 8)), help="Number of chapters/scenes in long video (default: 8 x 8 = 64 beats)")
     ap.add_argument("--scout-only", action="store_true", help="Discover and print ranked topics without rendering")
     ap.add_argument("--health", action="store_true", help="Check B850M GPU worker, native agy CLI, and migrated upload credentials")
     ap.add_argument("--verify-credentials", action="store_true", help="Perform live read-only YouTube & Telegram auth check during --health")
-    ap.add_argument("--upload-youtube", action="store_true", help="Upload rendered Long + Funnel Short to YouTube from B850M")
-    ap.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private", help="YouTube upload privacy (default: private)")
+    ap.add_argument(
+        "--upload-youtube",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help=f"Upload rendered Long + Funnel Short to YouTube (default from config: {'enabled' if default_auto_yt else 'disabled'}; use --no-upload-youtube to skip)",
+    )
+    ap.add_argument("--privacy", choices=["private", "unlisted", "public"], default=default_privacy, help=f"YouTube upload privacy (default: {default_privacy})")
     ap.add_argument("--publish-at", default=None, help="Optional RFC3339 publishAt timestamp for scheduled YouTube release")
+    ap.add_argument("--no-short-upload", action="store_true", help="Skip uploading the funnel Short to YouTube")
+    ap.add_argument("--no-captions", action="store_true", help="Skip uploading zh-TW VTT CC subtitles to YouTube")
+    ap.add_argument("--no-funnel-comment", action="store_true", help="Skip posting Shorts funnel comment linking back to Long video")
+    ap.add_argument("--force-upload", action="store_true", help="Force re-upload even if youtube_upload_report.json already exists")
     ap.add_argument("--send-telegram", action="store_true", help="Deliver finished episode pack via Telegram Bot API from B850M")
     ap.add_argument("--no-sync-hub", action="store_true", help="Skip syncing episode artifacts back to alan-hub after completion")
     args = ap.parse_args()
@@ -177,16 +198,26 @@ def main():
     )
 
     ep_dir = Path(summary["episode_dir"])
-    if args.upload_youtube:
-        console.rule("[bold cyan]YouTube Upload (B850M Master)")
-        yt_rep = upload_episode_to_youtube(
-            ep_dir=ep_dir,
-            privacy_status=args.privacy,
-            publish_at=args.publish_at,
-            upload_short=True,
-        )
-        summary["youtube_upload"] = yt_rep
-        console.print(f"[green]✓ Uploaded to YouTube:[/green] {yt_rep['long']['url']}")
+    explicit_upload = args.upload_youtube is True
+    should_upload = default_auto_yt if args.upload_youtube is None else bool(args.upload_youtube)
+    if should_upload:
+        if not explicit_upload and resolve_youtube_token_path() is None:
+            console.print("[yellow]⚠ Skipping default YouTube upload on this host (no local YouTube OAuth token; run on B850M or via ./bin/rickyhuang-upload).[/yellow]")
+        else:
+            console.rule("[bold cyan]YouTube Upload (B850M Master · Idempotent + CC + Funnel Comment)")
+            yt_rep = upload_episode_to_youtube(
+                ep_dir=ep_dir,
+                privacy_status=args.privacy,
+                publish_at=args.publish_at,
+                upload_short=not args.no_short_upload,
+                upload_captions=default_captions and (not args.no_captions),
+                post_short_comment=default_comment and (not args.no_funnel_comment),
+                force=args.force_upload,
+            )
+            summary["youtube_upload"] = yt_rep
+            console.print(f"[green]✓ Uploaded Long to YouTube ({yt_rep['long']['privacy_status']}):[/green] {yt_rep['long']['url']}")
+            if isinstance(yt_rep.get("short"), dict) and yt_rep["short"].get("url"):
+                console.print(f"[green]✓ Uploaded Short to YouTube ({yt_rep['short']['privacy_status']}):[/green] {yt_rep['short']['url']}")
 
     if args.send_telegram:
         console.rule("[bold cyan]Telegram Bot Delivery (B850M Master)")

@@ -124,7 +124,11 @@ def render_studio_thumbnail(script: EpisodeScript, out_png: Path):
             f'<span style="width:38px;height:38px;border-radius:50%;background:#06B6D4;color:#061018;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;">✓</span></div>'
             for nd in nodes[:3]
         )
-        hero_ic = next((nd.icon for nd in nodes if nd.icon not in ("dollar", "check", "trending_up")), (nodes[0].icon if nodes else "robot"))
+        title_low = f"{script.title} {script.thumbnail_line1} {script.thumbnail_line2}".lower()
+        skip_icons = {"dollar", "check", "trending_up"}
+        if not any(k in title_low for k in ("chatgpt", "openai", "gpt", "codex")):
+            skip_icons.update({"openai", "chatgpt"})
+        hero_ic = next((nd.icon for nd in nodes if nd.icon not in skip_icons), (nodes[0].icon if nodes else "robot"))
         prop_html = f"""
         <div style="position:absolute;left:76px;bottom:68px;z-index:10;display:flex;align-items:center;gap:30px;">
           {app_squircle(hero_ic, 178, True)}
@@ -171,7 +175,7 @@ def render_studio_thumbnail(script: EpisodeScript, out_png: Path):
     if chrome_bin:
         launch_kwargs["executable_path"] = chrome_bin
     with sync_playwright() as p:
-        br = p.chromium.launch(**launch_kwargs, args=["--allow-file-access-from-files"])
+        br = p.chromium.launch(**launch_kwargs, args=["--allow-file-access-from-files", "--no-sandbox", "--disable-dev-shm-usage"])
         pg = br.new_page(viewport={"width": 1920, "height": 1080, "device_scale_factor": 1})
         pg.goto(tmp_html.resolve().as_uri(), wait_until="load")
         pg.evaluate("() => document.fonts.ready")

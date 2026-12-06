@@ -3,12 +3,13 @@ from __future__ import annotations
 import datetime as dt
 import json
 import re
+from pathlib import Path
 from typing import Literal
 from urllib.parse import urlparse
 
 import httpx
 
-from .config import REF_CHANNEL_DIR, TopicCandidate
+from .config import OUTPUTS_DIR, REF_CHANNEL_DIR, TopicCandidate
 
 AICategory = Literal["ai_agent", "vibe_coding", "ai_fundamentals"]
 AIArchetype = Literal["agent_guide", "skill_workflow", "vibe_fundamentals", "official_playbook"]
@@ -68,70 +69,107 @@ COVERED_CONCEPT_ALIASES: tuple[tuple[str, ...], ...] = (
     ("model routing",),
     ("chatgpt pet",),
     ("voice mode",),
+    # Already produced episodes on @rickyhuang-g9l (ep01..ep07) — never repeat in unattended daily scout
+    ("playwright mcp", "playwright-mcp"),
+    ("supabase",),
+    ("claude spec workflow", "spec workflow"),
+    ("headroom", "headroomlabs"),
+    ("api & webhook", "api 與 webhook", "api和webhook"),
+    ("next ai draw.io", "next-ai-draw-io", "nextaidrawio"),
 )
 
 # High-CTR evergreen gaps aligned with @garychenai's 250K–570K view pillars
-# (Follow-ups to his viral Github 284K, Security 250K, Deploy 57K, and CI/CD 77K episodes)
+# (Fresh backup pool — scored below trending live GitHub/HN discoveries so live topics always lead)
 CURATED_GAP_POOL: list[dict] = [
     {
-        "topic_id": "playwright_mcp_agent_guide",
-        "title": "Playwright MCP 新手教學，讓 Claude Code 與 Codex 直接幫你操作瀏覽器與驗收網頁！",
-        "primary_entity": "Playwright MCP",
+        "topic_id": "chrome_devtools_mcp_guide",
+        "title": "Chrome DevTools MCP 實戰教學：讓 Claude Code 直接進瀏覽器抓錯與調效能！",
+        "primary_entity": "Chrome DevTools MCP",
         "category": "ai_agent",
         "archetype": "agent_guide",
         "hook_angle": (
-            "以前請 Claude Code 或 Codex 寫完網頁或處理線上表單，最後還是得自己打開瀏覽器一步一步點、截圖貼回去給它改；"
-            "接上微軟官方開源的 Playwright MCP 之後，你的 AI Agent 直接長出眼睛跟雙手，自己開網頁、看結構、點按鈕、抓錯誤一次搞定。"
+            "以前請 AI 除錯網頁，總是要手動開 F12 複製 Console 紅字、截圖網路請求再貼回去；"
+            "接上 Google 官方推出的 Chrome DevTools MCP 之後，Claude Code 直接自己讀 Console、看 Network 與效能瓶頸一次修完。"
         ),
-        "why_now": "微軟官方開源 Playwright MCP 成為 Claude Code 與 Codex 串接真實瀏覽器最穩定的標準外掛",
-        "score": 95.8,
-        "seed_queries": ["microsoft/playwright-mcp", "playwright mcp claude code", "modelcontextprotocol servers"],
-        "seed_urls": ["https://github.com/microsoft/playwright-mcp", "https://modelcontextprotocol.io"],
+        "why_now": "Chrome 官方推出 DevTools MCP Server，補齊 AI Agent 深度前端除錯與效能分析能力",
+        "score": 90.8,
+        "seed_queries": ["ChromeDevTools/chrome-devtools-mcp", "chrome devtools mcp claude code"],
+        "seed_urls": ["https://github.com/ChromeDevTools/chrome-devtools-mcp"],
     },
     {
-        "topic_id": "vibe_coding_supabase_db",
-        "title": "給非技術人員的資料庫教學，Vibe Coding 做出真實產品必學的基本功",
-        "primary_entity": "Supabase",
-        "category": "ai_fundamentals",
-        "archetype": "vibe_fundamentals",
-        "hook_angle": (
-            "很多人用 AI 寫出漂亮的前端網頁，結果網頁一重新整理，填好的會員資料跟訂單全部消失；"
-            "想從玩具 Demo 跨到真正能上線收費的產品，你不需要去背厚厚的 SQL 教科書，只要先搞懂資料庫這塊最關鍵的拼圖。"
-        ),
-        "why_now": "繼 GitHub、部署、資安與 CI/CD 之後，非技術人 Vibe Coding 最常卡關的最後一哩路就是資料儲存與權限隔離",
-        "score": 94.6,
-        "seed_queries": ["supabase/supabase", "supabase mcp claude code", "postgres row level security"],
-        "seed_urls": ["https://github.com/supabase/supabase", "https://supabase.com/docs"],
-    },
-    {
-        "topic_id": "mcp_practical_starter",
-        "title": "MCP 實戰教學，非技術人員也能讓 AI Agent 安全串接 Notion、GitHub 與本地檔案！",
-        "primary_entity": "MCP",
+        "topic_id": "context7_mcp_live_docs",
+        "title": "Context7 MCP 新手教學：終結 AI 寫出過時 API 程式碼的最強外掛！",
+        "primary_entity": "Context7",
         "category": "ai_agent",
         "archetype": "agent_guide",
         "hook_angle": (
-            "為什麼別人的 Claude Code 跟 Codex 可以直接讀 Notion 筆記、查資料庫、自動發訊息，你的卻只能困在單一資料夾裡？"
-            "關鍵就在於 MCP 這個像 USB-C 轉接頭一樣的標準協定，學會這套設定，你不用寫半行串接程式碼就能打通所有日常工具。"
+            "用 Vibe Coding 寫專案最常遇到 AI 滿口胡言，寫出一堆兩年前早就改版的套件寫法，跑起來全是報錯；"
+            "裝上開源爆紅的 Context7 MCP 後，每次寫程式前自動抓取最新官方文件，一次把幻覺降到最低。"
         ),
-        "why_now": "Anthropic、OpenAI 與 Google 全面支援 Model Context Protocol，成為個人 AI 工作流必備基礎設施",
-        "score": 94.2,
-        "seed_queries": ["modelcontextprotocol/servers", "model context protocol tutorial", "mcp claude code"],
-        "seed_urls": ["https://github.com/modelcontextprotocol/servers", "https://modelcontextprotocol.io/introduction"],
+        "why_now": "Context7 成為 Claude Code 與 Cursor 開發者解決過時文件幻覺的必裝 MCP 工具",
+        "score": 90.4,
+        "seed_queries": ["upstash/context7", "context7 mcp claude code docs"],
+        "seed_urls": ["https://github.com/upstash/context7"],
     },
     {
-        "topic_id": "vibe_coding_api_webhook",
-        "title": "給非技術人員的 API 與 Webhook 教學，一支影片看懂 AI 怎麼跟外部服務溝通",
-        "primary_entity": "API & Webhook",
+        "topic_id": "git_worktree_parallel_agents",
+        "title": "Git Worktree 平行開發工作流：一次開 3 個 Claude Code 不打架的實戰心法",
+        "primary_entity": "Git Worktree",
+        "category": "vibe_coding",
+        "archetype": "skill_workflow",
+        "hook_angle": (
+            "很多人在同一個資料夾同時跑兩個 AI 寫功能，結果檔案互相覆蓋、Git 衝突解到崩潰；"
+            "用 Git 內建的 Worktree 搭配平行 Agent 工作流，讓不同任務在獨立分身資料夾同時推進，開發速度直接翻倍。"
+        ),
+        "why_now": "Anthropic 與一線工程團隊全面採用 Git Worktree 作為多 Agent 平行開發標準姿勢",
+        "score": 89.8,
+        "seed_queries": ["git worktree claude code parallel agents", "anthropic claude code worktree workflow"],
+        "seed_urls": ["https://git-scm.com/docs/git-worktree", "https://docs.anthropic.com/en/docs/claude-code/common-workflows"],
+    },
+    {
+        "topic_id": "vibe_coding_auth_oauth",
+        "title": "給非技術人員的登入與權限教學：Vibe Coding 做出真正安全的會員系統",
+        "primary_entity": "OAuth & JWT",
         "category": "ai_fundamentals",
         "archetype": "vibe_fundamentals",
         "hook_angle": (
-            "用 AI 做產品或自動化工作流時，AI 常叫你去申請一組 API Key，或是設一個 Webhook 網址，對非技術背景的人來說當場就卡住了；"
-            "今天我們用餐廳點餐跟外送通知的白話例子，帶你一次把 API 跟 Webhook 徹底看懂。"
+            "用 AI 做出網站之後，一旦要讓客戶登入帳號、付費開通功能，馬上就會冒出 OAuth、JWT、Cookie、Session 一堆名詞；"
+            "今天用飯店房卡跟護照的白話比喻，帶你一次搞懂現代網站的登入與權限安全底層邏輯。"
         ),
-        "why_now": "Vibe Coding 串接金流、名單表單、Slack/Telegram 通知與外部模型時必懂的核心基礎觀念",
-        "score": 93.4,
-        "seed_queries": ["webhook api fundamentals developer guide", "stripe webhook docs"],
-        "seed_urls": ["https://docs.github.com/en/webhooks/about-webhooks"],
+        "why_now": "非技術人把 Vibe Coding 作品推向收費產品時，帳號登入與權限隔離是最常踩雷的資安痛點",
+        "score": 89.2,
+        "seed_queries": ["oauth 2.0 jwt session authentication guide", "better-auth github"],
+        "seed_urls": ["https://github.com/better-auth/better-auth", "https://oauth.net/2/"],
+    },
+    {
+        "topic_id": "vibe_coding_docker_basics",
+        "title": "給非技術人員的 Docker 教學：為什麼 AI 寫的程式在我電腦能跑、上線就壞？",
+        "primary_entity": "Docker",
+        "category": "ai_fundamentals",
+        "archetype": "vibe_fundamentals",
+        "hook_angle": (
+            "明明在自己電腦測試都正常，一丟上雲端伺服器就狂報缺套件、版本不合；"
+            "這支影片用貨櫃船的白話概念，帶你 15 分鐘看懂 Docker 容器與 Dockerfile，讓 AI 幫你把環境打包到哪都能一鍵啟動。"
+        ),
+        "why_now": "AI 自架開源工具與 MCP Server 普及，搞懂 Docker 成為非技術人穩定部署的必學基本功",
+        "score": 88.8,
+        "seed_queries": ["docker compose beginner guide", "docker official docs overview"],
+        "seed_urls": ["https://docs.docker.com/get-started/"],
+    },
+    {
+        "topic_id": "n8n_ai_agent_automation",
+        "title": "n8n AI Agent 自動化實戰教學：零程式串接 Gmail、Notion 與自動排程工作流",
+        "primary_entity": "n8n",
+        "category": "ai_agent",
+        "archetype": "agent_guide",
+        "hook_angle": (
+            "如果你想要一套每天定時自動收信、整理重點、寫進 Notion 還會發通知的 AI 助理，不用從零寫後端程式；"
+            "這支影片帶你實測 GitHub 破十萬星的開源自動化神器 n8n，從節點思維到 AI Agent 工具串接一次上手。"
+        ),
+        "why_now": "n8n 開源原生整合 AI Agent 與 MCP 節點，成為非技術人打造 24 小時自動化產線的首選",
+        "score": 88.4,
+        "seed_queries": ["n8n-io/n8n", "n8n ai agent mcp workflow"],
+        "seed_urls": ["https://github.com/n8n-io/n8n", "https://docs.n8n.io/"],
     },
 ]
 
@@ -167,7 +205,10 @@ class UnattendedTopicScout:
       - Deduplicates against all 84 existing videos in `reference_channel/` (`all_tabs.jsonl` + `.info.json`).
     """
 
-    def __init__(self):
+    def __init__(self, outputs_dir: Path | None = None):
+        self.outputs_dir = outputs_dir or OUTPUTS_DIR
+        self.produced_topic_ids: set[str] = set()
+        self.produced_entities: set[str] = set()
         self.existing_titles = self._load_existing_channel_titles()
 
     def _load_existing_channel_titles(self) -> list[str]:
@@ -196,15 +237,53 @@ class UnattendedTopicScout:
                         titles.append(t)
                 except Exception:
                     pass
+        # Also deduplicate against all previously produced episodes in outputs/
+        if self.outputs_dir and self.outputs_dir.is_dir():
+            for ep_dir in sorted(self.outputs_dir.iterdir()):
+                if not ep_dir.is_dir():
+                    continue
+                tp = ep_dir / "topic.json"
+                if tp.is_file():
+                    try:
+                        td = json.loads(tp.read_text(encoding="utf-8", errors="ignore"))
+                        tid = str(td.get("topic_id") or "").strip().lower()
+                        if tid:
+                            self.produced_topic_ids.add(tid)
+                        ent = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", str(td.get("primary_entity") or "").lower())
+                        if ent:
+                            self.produced_entities.add(ent)
+                        t = str(td.get("title") or "").strip()
+                        if t and t not in seen:
+                            seen.add(t)
+                            titles.append(t)
+                    except Exception:
+                        pass
+                sp = ep_dir / "run_summary.json"
+                if sp.is_file():
+                    try:
+                        sd = json.loads(sp.read_text(encoding="utf-8", errors="ignore"))
+                        for k in ("long_title", "primary_keyword"):
+                            val = str(sd.get(k) or "").strip()
+                            if k == "primary_keyword" and val:
+                                self.produced_entities.add(re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", val.lower()))
+                            elif val and val not in seen:
+                                seen.add(val)
+                                titles.append(val)
+                    except Exception:
+                        pass
         return titles
 
-    def _is_duplicate(self, entity: str, text_blob: str = "") -> bool:
+    def _is_duplicate(self, entity: str, text_blob: str = "", topic_id: str = "") -> bool:
+        if topic_id and topic_id.strip().lower() in self.produced_topic_ids:
+            return True
         e_low = entity.lower().strip()
         blob_low = f"{e_low} {text_blob.lower()}".strip()
         for alias_group in COVERED_CONCEPT_ALIASES:
             if any(a in blob_low for a in alias_group):
                 return True
         norm_ent = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", e_low)
+        if norm_ent and norm_ent in self.produced_entities:
+            return True
         if len(norm_ent) >= 4 and norm_ent not in ("mcp", "claude", "codex", "agent", "skill", "skills", "github"):
             for t in self.existing_titles:
                 t_norm = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", t.lower())
@@ -432,7 +511,7 @@ class UnattendedTopicScout:
         for gap in CURATED_GAP_POOL:
             if category_filter and gap["category"] != category_filter:
                 continue
-            if not self._is_duplicate(gap["primary_entity"], gap["title"]):
+            if not self._is_duplicate(gap["primary_entity"], gap["title"], topic_id=gap["topic_id"]):
                 candidates.append(TopicCandidate(**gap))
 
         uniq: dict[str, TopicCandidate] = {}

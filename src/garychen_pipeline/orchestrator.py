@@ -7,12 +7,23 @@ from pathlib import Path
 
 from rich.console import Console
 
-from .config import CrawledSource, EpisodeScript, OUTPUTS_DIR, TopicCandidate, load_channel_brand
+from .config import CrawledSource, EpisodeScript, OUTPUTS_DIR, TopicCandidate, is_running_on_colab, load_channel_brand, load_seo_defaults, load_unattended_defaults
 from .crawler import PublicInfoCrawler
 from .image_gen import RickyHuangImageGenerator
 from .renderer_long import RickyHuangLongRenderer
 from .renderer_short import RickyHuangShortsRenderer
 from .scriptwriter import RickyHuangScriptwriter
+from .seo import (
+    _yt_tag_payload_len,
+    audit_episode_seo,
+    build_long_description,
+    build_long_engagement_comment,
+    build_seo_tags,
+    build_short_metadata,
+    clean_chapter_title,
+    enrich_chapter_titles,
+    infer_primary_keyword,
+)
 from .topic_scout import UnattendedTopicScout
 from .voice_cloner import RickyHuangVoiceCloner
 
@@ -79,7 +90,7 @@ class RickyHuangUnattendedPipeline:
             ep_id = episode_id
         else:
             topic = self.scout.pick_unattended(custom_topic=custom_topic, category=category, seed_urls=seed_urls)
-            ep_id = episode_id or f"{ts_slug}_{re.sub(r'[^a-zA-Z0-9]+', '_', topic.topic_id).strip('_')[:20]}"
+            ep_id = episode_id or f"ricky_{ts_slug}_{re.sub(r'[^a-zA-Z0-9]+', '_', topic.topic_id).strip('_')[:20]}"
         ep_dir = self.outputs_root / ep_id
         ep_dir.mkdir(parents=True, exist_ok=True)
         (ep_dir / "topic.json").write_text(topic.model_dump_json(indent=2), encoding="utf-8")
@@ -223,11 +234,26 @@ class RickyHuangUnattendedPipeline:
             tmp_s.replace(short_mp4)
             short_dur = round(short_dur / spd_fix, 3)
         publish_md = self._write_publish_pack(ep_dir, script, long_cues, sources)
+        seo_cfg = load_seo_defaults()
+        unattended_cfg = load_unattended_defaults()
+        seo_audit = audit_episode_seo(ep_dir, script=script)
+        pk = script.primary_keyword or infer_primary_keyword(
+            script.title, summary=script.youtube_description_summary, hashtags=script.hashtags
+        )
         summary = {
             "episode_id": ep_id,
             "episode_dir": str(ep_dir),
+            "created_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+            "pipeline_version": str(unattended_cfg.get("pipeline_version", "v8_daily_new_only")),
+            "upload_policy": "new_only",
             "long_title": script.title,
             "short_title": script.short_title,
+            "primary_keyword": pk,
+            "seo_category_id": str(seo_cfg.get("category_id", "27")),
+            "seo_tags_count": len(script.seo_tags or []),
+            "seo_playlist": (seo_cfg.get("playlists") or {}).get(script.category, ""),
+            "seo_score": seo_audit.get("score", 0),
+            "seo_grade": seo_audit.get("grade", ""),
             "long_mp4": str(long_mp4),
             "short_mp4": str(short_mp4),
             "thumbnail_png": str(thumb_png),
@@ -238,10 +264,16 @@ class RickyHuangUnattendedPipeline:
             "cues_count": len(long_cues),
             "sources_count": len(sources),
             "live_screenshots_count": n_scr,
+            "llm_model": getattr(self.scriptwriter, "last_used_model", "gemini-4-neon-high"),
             "tts_backend": tts_backend,
             "image_backend": img_backend,
+            "compute_node": "colab_rtx_pro_6000_blackwell_96gb" if is_running_on_colab() else "b850_rtx_5070_ti_16gb",
         }
         (ep_dir / "run_summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+        console.print(
+            f"[green]✓ YouTube SEO Scorecard:[/green] {seo_audit.get('score')}/100 ({seo_audit.get('grade')}) "
+            f"| pk='{pk}' | cat={summary['seo_category_id']} | tags={summary['seo_tags_count']}"
+        )
         console.print(f"[bold green]🎉 V4 Studio Episode Complete![/bold green] -> {ep_dir}")
         return summary
 
@@ -255,57 +287,78 @@ class RickyHuangUnattendedPipeline:
         chap_starts: dict[int, tuple[str, float]] = {}
         for b in script.beats:
             if b.chapter_index not in chap_starts:
-                chap_starts[b.chapter_index] = (b.chapter_title, beat_starts.get(b.beat_id, 0.0))
-
-        chap_lines = [f"{_fmt_yt_chap_ts(0.0 if idx == 1 else csec)} {ctitle}" for idx, (ctitle, csec) in sorted(chap_starts.items())]
-        src_lines = [f"- [{s.source_id}] {s.title} ({s.domain})：{s.url}" for s in sources]
+                chap_starts[b.chapter_index] = (clean_chapter_title(b.chapter_title), beat_starts.get(b.beat_id, 0.0))
 
         brand = load_channel_brand()
-        is_stocks = (script.category == "us_stocks")
-        top_block = (
-            [script.youtube_description_summary]
-            if is_stocks
-            else [
-                f"加入我的 Skool，查看完整文章還有提示詞模板：{brand.skool_cta}",
-                "--",
-                script.youtube_description_summary,
-            ]
+        seo_cfg = load_seo_defaults()
+        pk = script.primary_keyword or infer_primary_keyword(
+            script.title, summary=script.youtube_description_summary, hashtags=script.hashtags
         )
-        footer_block = (
-            [
-                f"📢 追蹤 {brand.first_name} 聊美股",
-                "👍 覺得有幫助請按讚、訂閱、開小鈴鐺！",
-                "",
-                "⚠️ 免責聲明：本頻道內容僅供參考，不構成投資建議。投資有風險，請自行判斷。",
-            ]
-            if is_stocks
-            else [
-                f"📢 追蹤 {brand.name} 頻道 ({brand.handle})",
-                "👍 覺得有幫助請按讚、訂閱、開小鈴鐺！",
-            ]
+        sorted_chaps = sorted(chap_starts.items())
+        enriched_names = enrich_chapter_titles(
+            [ctitle for _, (ctitle, _) in sorted_chaps],
+            primary_keyword=pk,
+            summary=script.youtube_description_summary,
         )
+        chap_lines = [
+            f"{_fmt_yt_chap_ts(0.0 if idx == 1 else csec)} {enriched_names[pos]}"
+            for pos, (idx, (_, csec)) in enumerate(sorted_chaps)
+        ]
+
+        tags = list(script.seo_tags or []) or build_seo_tags(
+            title=script.title,
+            primary_keyword=pk,
+            secondary_keywords=script.secondary_keywords,
+            hashtags=script.hashtags,
+            category=script.category,
+            summary=script.youtube_description_summary,
+            brand=brand,
+            use_youtube_suggest=bool(seo_cfg.get("enable_youtube_suggest", True)),
+            max_tags=int(seo_cfg.get("target_tags_max", 24)),
+        )
+        long_desc = build_long_description(
+            script=script,
+            chapter_lines=chap_lines,
+            sources=sources,
+            brand=brand,
+            seo_cfg=seo_cfg,
+        )
+        short_meta = build_short_metadata(
+            script=script,
+            long_url="",
+            long_title=script.title,
+            long_tags=tags,
+            brand=brand,
+        )
+        category_id = str(seo_cfg.get("category_id", "27"))
+        playlist_name = (seo_cfg.get("playlists") or {}).get(script.category, "")
+        pinned_cmt = build_long_engagement_comment(script, brand=brand, primary_keyword=pk)
 
         md = [
             f"# {script.title}",
             "",
+            "## 🎯 SEO 關鍵字與上傳參數",
+            f"- **主關鍵字**：`{pk}`",
+            f"- **YouTube 分類**：`categoryId={category_id}`（Education）",
+            f"- **建議播放清單**：`{playlist_name}`",
+            f"- **YouTube Tags ({len(tags)} 個 / {_yt_tag_payload_len(tags)} 字元)**：`{', '.join(tags)}`",
+            "",
             "## 📺 長片 YouTube 資訊欄 (直接複製貼上)",
             "```text",
-            *top_block,
-            "",
-            "📌 時間戳",
-            *chap_lines,
-            "",
-            "🌐 本集爬蟲查證公開資訊與資料來源",
-            *src_lines,
-            "",
-            *footer_block,
-            "",
-            " ".join(script.hashtags),
+            long_desc,
             "```",
             "",
-            "## 📱 對應推流 Shorts 標題與關聯設定",
-            f"- **Shorts 標題**：`{script.short_title}`",
-            f"- **關聯影片 (Related Video)**：綁定本集長片《{script.title}》作為左下角推流入口",
+            "## 💬 長片置頂互動留言",
+            "```text",
+            pinned_cmt,
+            "```",
+            "",
+            "## 📱 對應推流 Shorts 標題、資訊欄與關聯設定",
+            f"- **Shorts 標題**：`{short_meta['short_title']}`",
+            f"- **關聯影片 (Related Video)**：請於 YouTube Studio 將本支 Shorts 的「關聯影片」綁定長片《{script.title}》",
+            "```text",
+            short_meta["short_description"],
+            "```",
             "",
         ]
         out_p = ep_dir / "youtube_publish_pack.md"

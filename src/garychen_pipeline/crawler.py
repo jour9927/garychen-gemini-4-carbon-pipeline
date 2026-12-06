@@ -674,7 +674,7 @@ class PublicInfoCrawler:
             if chrome_bin:
                 launch_kwargs["executable_path"] = chrome_bin
             with sync_playwright() as p:
-                browser = p.chromium.launch(**launch_kwargs)
+                browser = p.chromium.launch(**launch_kwargs, args=["--no-sandbox", "--disable-dev-shm-usage"])
                 ctx = browser.new_context(
                     viewport={"width": 1600, "height": 1000},
                     color_scheme="dark",

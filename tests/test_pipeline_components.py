@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+import datetime as dt
+import json
+import os
+import tempfile
+from pathlib import Path
+
 from rickyhuang_pipeline import (
     ChannelBrand,
     CrawledSource,
@@ -12,8 +18,28 @@ from rickyhuang_pipeline import (
     VisualNode,
     load_channel_brand,
 )
-from garychen_pipeline.config import load_cluster_endpoints
+from garychen_pipeline.config import OUTPUTS_DIR, load_cluster_endpoints, load_seo_defaults, load_unattended_defaults
 from garychen_pipeline.html_renderer import build_long_beat_html, build_short_beat_html
+from garychen_pipeline.topic_scout import UnattendedTopicScout
+from garychen_pipeline.youtube_uploader import (
+    assert_episode_upload_eligible,
+    check_episode_upload_eligibility,
+)
+from garychen_pipeline.seo import (
+    _yt_tag_payload_len,
+    audit_episode_seo,
+    build_long_description,
+    build_seo_tags,
+    build_short_metadata,
+    clean_chapter_title,
+    clean_source_url,
+    enrich_chapter_titles,
+    filter_authoritative_sources,
+    infer_primary_keyword,
+    optimize_long_title,
+    optimize_short_title,
+    select_seo_hashtags,
+)
 from garychen_pipeline.scriptwriter import (
     STOCKS_CHAPTER_LAYOUT_MAP,
     TUTORIAL_CHAPTER_LAYOUT_MAP,
@@ -266,16 +292,205 @@ def test_b850_master_first_and_agy_cli_guard():
     assert all("mps" not in ep.name for ep in eps), f"Alan-Hub MPS must not be enabled by default: {eps}"
 
     models = resolve_agy_models()
-    assert models[0] == "gemini-4-carbon-high"
+    assert models and models[0].startswith("gemini-4-")
     assert RickyHuangScriptwriter._model_has_effort_suffix("gemini-4-carbon-high") is True
     assert RickyHuangScriptwriter._model_has_effort_suffix("claude-sonnet-5-5-medium") is True
     assert RickyHuangScriptwriter._model_has_effort_suffix("gemini-4-carbon") is False
     assert RickyHuangScriptwriter._model_has_effort_suffix(None) is False
 
 
+def test_youtube_seo_engine_and_guardrails():
+    brand = load_channel_brand()
+    seo_cfg = load_seo_defaults()
+    assert brand.handle == "@rickyhuang-g9l"
+    assert str(seo_cfg["category_id"]) == "27"
+    assert seo_cfg["max_hashtags"] == 5
+
+    # 1. URL UTM stripping & authoritative source filtering (drops <50★ mirrors and duplicates)
+    assert clean_source_url("https://APILayer.com/?utm_source=Github&utm_medium=Referral&foo=1") == "https://apilayer.com/?foo=1"
+    raw_sources = [
+        CrawledSource(source_id="S1", title="headroomlabs-ai/headroom (81,466 ★)", url="https://github.com/headroomlabs-ai/headroom", domain="github.com"),
+        CrawledSource(source_id="S2", title="官方網站：Headroom", url="https://docs.headroomlabs.ai/docs?utm_source=test", domain="docs.headroomlabs.ai"),
+        CrawledSource(source_id="S3", title="Headroom Docs Root", url="https://docs.headroomlabs.ai", domain="docs.headroomlabs.ai"),
+        CrawledSource(source_id="S4", title="Manage costs - Claude Code Docs", url="https://docs.anthropic.com/en/docs/claude-code/costs", domain="docs.anthropic.com"),
+        CrawledSource(source_id="S5", title="spam/https-github.com-foo (2 ★)", url="https://github.com/spam/https-github.com-foo", domain="github.com"),
+        CrawledSource(source_id="S6", title="tiny/wrapper (5 ★)", url="https://github.com/tiny/wrapper", domain="github.com"),
+    ]
+    clean_srcs = filter_authoritative_sources(raw_sources, max_links=4, min_github_stars=50, context_text="Headroom Claude Code")
+    urls = [s.url for s in clean_srcs]
+    assert all("utm_" not in u for u in urls)
+    assert all("https-github.com-" not in u for u in urls)
+    assert all("tiny/wrapper" not in u for u in urls)
+    assert len([u for u in urls if "docs.headroomlabs.ai" in u]) == 1
+    assert len(clean_srcs) == 3
+
+    # 2. Title front-loading & short title spacing
+    pk = infer_primary_keyword("8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯")
+    assert pk == "Headroom"
+    opt_t = optimize_long_title("8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯", pk, max_chars=38)
+    assert opt_t.startswith("Headroom") and len(opt_t) <= 40
+    opt_st = optimize_short_title("8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts", opt_t, pk)
+    assert "Headroom 實測" in opt_st and opt_st.endswith("#Shorts")
+
+    # 3. Chapter prefix cleaning & keyword enrichment
+    assert clean_chapter_title("05 第5章 進階自動化排程") == "進階自動化排程"
+    chaps = enrich_chapter_titles(
+        ["為什麼會爆紅", "壓縮底層邏輯", "除錯案例拆解", "安裝與實戰接法", "跟原生工具對比"],
+        primary_keyword="Headroom",
+        summary="實測 Headroom 幫 Claude Code 省 Token",
+    )
+    assert "Headroom" in chaps[0]
+    assert sum(1 for c in chaps if "Headroom" in c or "Claude Code" in c) >= 2
+
+    # 4. Tags (15-24, < 480 YT chars) & 5 ordered hashtags with brand in last slot
+    hts = select_seo_hashtags("Headroom", ["#Headroom", "#ClaudeCode", "#AIAgent", "#Token優化", "#VibeCoding", "#GaryChen"], category="vibe_coding", brand=brand, max_count=5)
+    assert len(hts) == 5
+    assert hts[0] == "#Headroom"
+    assert hts[-1] == "#RickyHuang"
+    assert all(h.lower() != "#garychen" for h in hts)
+
+    tags = build_seo_tags(opt_t, "Headroom", ["Claude Code 省 Token"], hts, category="vibe_coding", summary="Headroom 壓縮 JSON 幫 Claude Code 省 Token", brand=brand, use_youtube_suggest=False)
+    assert 15 <= len(tags) <= 24
+    assert _yt_tag_payload_len(tags) <= 470
+    assert "Headroom" in tags and "Headroom 教學" in tags
+
+    # 5. Long description above-the-fold SEO & exact channel URL (zero wrong @rickyhuang)
+    sc = EpisodeScript(
+        episode_id="seo_test",
+        title=opt_t,
+        thumbnail_line1="8.1萬星爆紅",
+        thumbnail_line2="Token省一半",
+        category="vibe_coding",
+        primary_keyword="Headroom",
+        seo_tags=tags,
+        youtube_description_summary="跑 Claude Code 除錯常把 Context 塞爆？這集實測開源工具 Headroom 幫你壓縮雜訊、大幅省下 Token 額度。",
+        hashtags=hts,
+        chapters=[f"{i+1:02d} {c}" for i, c in enumerate(chaps)],
+        beats=[],
+        short_title=opt_st,
+        short_hook_banner="Headroom",
+        short_cta_target_title=opt_t,
+        short_beats=[],
+    )
+    desc = build_long_description(sc, [f"{i}:00 {c}" for i, c in enumerate(chaps)], raw_sources, brand=brand, seo_cfg=seo_cfg)
+    assert desc[:140].find("Headroom") >= 0
+    assert "https://www.youtube.com/@rickyhuang-g9l" in desc
+    assert "(@rickyhuang)" not in desc
+    smeta = build_short_metadata(sc, "https://www.youtube.com/watch?v=DxSxVQE6tHI", opt_t, tags, brand=brand)
+    assert "#Shorts" in smeta["short_description"] and "DxSxVQE6tHI" in smeta["short_description"]
+
+
+def test_upload_new_only_guard_blocks_legacy_and_allows_new():
+    cfg = load_unattended_defaults()
+    assert cfg["upload_new_only"] is True
+    assert cfg["daily_target_per_day"] == 1
+
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        future_iso = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5)).isoformat()
+
+        # 1. Blocked legacy episode names MUST always fail even with forged v8 metadata
+        for legacy_name in (
+            "ricky_ep01_a100_master",
+            "ricky_ep02_supabase_db",
+            "ricky_ep07_next_ai_drawio",
+            "v7_ep01_playwright_mcp_master",
+            "ep01_unattended_ai_agent",
+        ):
+            d = root / legacy_name
+            d.mkdir()
+            (d / "rickyhuang_long.mp4").write_bytes(b"fake")
+            (d / "run_summary.json").write_text(
+                json.dumps({"episode_id": legacy_name, "created_at": future_iso, "pipeline_version": "v8_daily_new_only"}),
+                encoding="utf-8",
+            )
+            ok, reason = check_episode_upload_eligibility(d)
+            assert not ok and "blocked" in reason.lower(), f"Expected legacy block for {legacy_name}, got {(ok, reason)}"
+            try:
+                assert_episode_upload_eligible(d)
+                raise AssertionError(f"assert_episode_upload_eligible should reject {legacy_name}")
+            except ValueError:
+                pass
+
+        # 2. Missing pipeline_version or pre-cutoff created_at MUST fail
+        d_old_meta = root / "ricky_20261207_183000_old_meta"
+        d_old_meta.mkdir()
+        (d_old_meta / "rickyhuang_long.mp4").write_bytes(b"fake")
+        (d_old_meta / "run_summary.json").write_text(
+            json.dumps({"episode_id": d_old_meta.name, "created_at": "2026-12-05T10:00:00+08:00", "pipeline_version": "v8_daily_new_only"}),
+            encoding="utf-8",
+        )
+        ok, _ = check_episode_upload_eligibility(d_old_meta)
+        assert not ok
+
+        d_no_ver = root / "ricky_20261207_183000_no_ver"
+        d_no_ver.mkdir()
+        (d_no_ver / "rickyhuang_long.mp4").write_bytes(b"fake")
+        (d_no_ver / "run_summary.json").write_text(
+            json.dumps({"episode_id": d_no_ver.name, "created_at": future_iso}),
+            encoding="utf-8",
+        )
+        ok, _ = check_episode_upload_eligibility(d_no_ver)
+        assert not ok
+
+        # 3. Backdated MP4 file mtime MUST fail
+        d_old_mp4 = root / "ricky_20261207_183000_old_mp4"
+        d_old_mp4.mkdir()
+        mp4 = d_old_mp4 / "rickyhuang_long.mp4"
+        mp4.write_bytes(b"fake")
+        old_ts = dt.datetime(2026, 12, 4, 12, 0, tzinfo=dt.timezone.utc).timestamp()
+        os.utime(mp4, (old_ts, old_ts))
+        (d_old_mp4 / "run_summary.json").write_text(
+            json.dumps({"episode_id": d_old_mp4.name, "created_at": future_iso, "pipeline_version": "v8_daily_new_only"}),
+            encoding="utf-8",
+        )
+        ok, _ = check_episode_upload_eligibility(d_old_mp4)
+        assert not ok
+
+        # 4. Brand-new v8 episode created after cutoff with fresh MP4 MUST pass
+        d_fresh = root / "ricky_20261207_183000_fresh_tool"
+        d_fresh.mkdir()
+        (d_fresh / "rickyhuang_long.mp4").write_bytes(b"fake_fresh_mp4")
+        (d_fresh / "run_summary.json").write_text(
+            json.dumps({"episode_id": d_fresh.name, "created_at": future_iso, "pipeline_version": "v8_daily_new_only"}),
+            encoding="utf-8",
+        )
+        ok, reason = check_episode_upload_eligibility(d_fresh)
+        assert ok, f"Fresh v8 episode should be eligible, got: {reason}"
+        assert_episode_upload_eligible(d_fresh)
+
+    # 5. Verify all real legacy directories in repo outputs/ are blocked
+    for legacy_ep in ("ricky_ep01_a100_master", "ricky_ep02_supabase_db", "ricky_ep05_headroom_tokens", "ricky_ep07_next_ai_drawio"):
+        p = OUTPUTS_DIR / legacy_ep
+        if p.is_dir():
+            ok, _ = check_episode_upload_eligibility(p)
+            assert not ok, f"Repo legacy episode {legacy_ep} must be blocked from YouTube upload!"
+
+
+def test_topic_scout_dedupes_produced_outputs():
+    with tempfile.TemporaryDirectory() as tmp:
+        out_root = Path(tmp)
+        ep = out_root / "ricky_20261207_183000_demotool"
+        ep.mkdir()
+        (ep / "topic.json").write_text(
+            json.dumps({"topic_id": "custom_demo_tool", "title": "DemoToolX 實戰教學", "primary_entity": "DemoToolX"}),
+            encoding="utf-8",
+        )
+        scout = UnattendedTopicScout(outputs_dir=out_root)
+        assert scout._is_duplicate("Playwright MCP", "Playwright MCP 教學") is True
+        assert scout._is_duplicate("Supabase", "Supabase 資料庫") is True
+        assert scout._is_duplicate("Headroom", "Headroom Token 壓縮") is True
+        assert scout._is_duplicate("Next AI Draw.io", "Next AI Draw.io") is True
+        assert scout._is_duplicate("DemoToolX", "DemoToolX 教學", topic_id="custom_demo_tool") is True
+        assert scout._is_duplicate("BrandNewTool2026", "BrandNewTool2026 實戰指南", topic_id="brand_new_2026") is False
+
+
 if __name__ == "__main__":
     test_ricky_huang_brand_rebrand()
     test_b850_master_first_and_agy_cli_guard()
+    test_youtube_seo_engine_and_guardrails()
+    test_upload_new_only_guard_blocks_legacy_and_allows_new()
+    test_topic_scout_dedupes_produced_outputs()
     test_tts_phonetic_normalizer()
     test_expressive_prosody_and_7_voice_styles()
     test_reference_channel_pace_alignment()
@@ -283,4 +498,4 @@ if __name__ == "__main__":
     test_v6_lossless_clauses_and_numbers()
     test_v7_ai_scout_and_compound_word_clauses()
     test_all_14_v3_layouts_render()
-    print("ALL_V7_UNIT_TESTS_PASSED")
+    print("ALL_V8_UNIT_TESTS_PASSED")

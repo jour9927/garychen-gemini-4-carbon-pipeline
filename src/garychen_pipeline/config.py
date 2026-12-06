@@ -21,7 +21,20 @@ B850_REPO_DIR = "/home/alan-eagle/garychen-gemini4-carbon/repo"
 ALAN_HUB_REPO_DIR = "/Users/alan_dingchaoliao/Downloads/garychen"
 
 
+def is_running_on_colab() -> bool:
+    forced = os.environ.get("GC_MASTER_HOST", "").strip().lower()
+    if forced in ("colab", "rtx6000", "colab_rtx_pro_6000"):
+        return True
+    return Path("/content").exists() and (
+        os.environ.get("COLAB_RELEASE_TAG") is not None
+        or Path("/content/rickyhuang_g4c").exists()
+        or Path("/local-scratch/rickyhuang_g4c").exists()
+    )
+
+
 def is_running_on_b850() -> bool:
+    if is_running_on_colab():
+        return False
     forced = os.environ.get("GC_MASTER_HOST", "").strip().lower()
     if forced in ("b850", "b850m", "alan-eagle"):
         return True
@@ -32,11 +45,11 @@ def is_running_on_b850() -> bool:
 
 
 class ChannelBrand(BaseModel):
-    """Channel identity configuration for Ricky Huang (@rickyhuang)."""
+    """Channel identity configuration for Ricky Huang (@rickyhuang-g9l)."""
     name: str = "Ricky Huang"
     first_name: str = "Ricky"
     slug: str = "rickyhuang"
-    handle: str = "@rickyhuang"
+    handle: str = "@rickyhuang-g9l"
     youtube_channel_id: str = "UC8mEStROskuQskzXVhCWDqA"
     youtube_custom_url: str = "@rickyhuang-g9l"
     url: str = "https://www.youtube.com/@rickyhuang-g9l"
@@ -56,6 +69,94 @@ def load_channel_brand() -> ChannelBrand:
         except Exception:
             pass
     return ChannelBrand()
+
+
+def load_unattended_defaults() -> dict[str, Any]:
+    defaults: dict[str, Any] = {
+        "chapters": 8,
+        "min_crawled_sources": 5,
+        "generate_funnel_short": True,
+        "auto_upload_youtube": True,
+        "default_upload_privacy": "private",
+        "upload_captions": True,
+        "post_short_funnel_comment": True,
+        "daily_target_per_day": 1,
+        "daily_schedule_taipei": "18:30",
+        "upload_new_only": True,
+        "upload_min_created_at": "2026-12-06T23:45:00+08:00",
+        "pipeline_version": "v8_daily_new_only",
+        "min_pipeline_version_prefix": "v8_",
+        "blocked_legacy_episodes": [
+            "ep01_unattended_ai_agent",
+            "ep02_us_stocks_analysis",
+            "v2_ep01_ai_agent_unattended",
+            "v2_ep02_us_stocks_nvda",
+            "v3_ep01_ai_agent_master",
+            "v3_ep02_nvda_earnings_master",
+            "v4_ep01_ai_agent_remotion",
+            "v4_ep02_nvda_remotion",
+            "v5_ep01_gemini4_agent",
+            "v5_ep02_gemini4_nvda",
+            "v6_ep01_agent_master",
+            "v6_ep02_nvda_master",
+            "v7_ep01_playwright_mcp_master",
+            "ricky_ep01_a100_master",
+            "ricky_ep02_supabase_db",
+            "ricky_ep03_mcp_starter",
+            "ricky_ep04_claude_spec_workflow",
+            "ricky_ep05_headroom_tokens",
+            "ricky_ep06_api_webhook",
+            "ricky_ep07_next_ai_drawio",
+        ],
+    }
+    cfg_path = CONFIGS_DIR / "default_pipeline.yaml"
+    if cfg_path.exists():
+        try:
+            raw = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) or {}
+            ud = raw.get("unattended_defaults") or {}
+            if isinstance(ud, dict):
+                defaults.update(ud)
+        except Exception:
+            pass
+    return defaults
+
+
+def load_seo_defaults() -> dict[str, Any]:
+    defaults: dict[str, Any] = {
+        "category_id": "27",
+        "description_lead_mode": "seo_first",
+        "max_hashtags": 5,
+        "max_source_links": 4,
+        "min_github_stars_for_desc": 50,
+        "target_title_min_chars": 18,
+        "target_title_max_chars": 38,
+        "target_tags_min": 15,
+        "target_tags_max": 24,
+        "enable_youtube_suggest": True,
+        "auto_playlist": True,
+        "post_long_engagement_comment": True,
+        "playlists": {
+            "ai_agent": "AI Agent 實戰教學｜Claude Code / MCP / 自動化",
+            "vibe_coding": "Vibe Coding 實戰工作流｜AI 寫程式提效拆解",
+            "ai_fundamentals": "非技術人必學的 AI 工程基本功",
+            "us_stocks": "美股財報與 AI 產業深度拆解",
+        },
+    }
+    cfg_path = CONFIGS_DIR / "default_pipeline.yaml"
+    if cfg_path.exists():
+        try:
+            raw = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) or {}
+            sd = raw.get("seo_defaults") or {}
+            if isinstance(sd, dict):
+                pl = sd.get("playlists")
+                merged_pl = dict(defaults["playlists"])
+                if isinstance(pl, dict):
+                    merged_pl.update(pl)
+                defaults.update(sd)
+                defaults["playlists"] = merged_pl
+        except Exception:
+            pass
+    return defaults
 
 
 class DesignTokens(BaseModel):
@@ -231,6 +332,9 @@ class EpisodeScript(BaseModel):
     thumbnail_line2: str = ""
     category: Literal["ai_agent", "vibe_coding", "ai_fundamentals", "us_stocks"] = "ai_agent"
     avatar_mode: bool = False
+    primary_keyword: str = ""
+    secondary_keywords: list[str] = Field(default_factory=list)
+    seo_tags: list[str] = Field(default_factory=list)
     youtube_description_summary: str
     hashtags: list[str] = Field(default_factory=list)
     chapters: list[str] = Field(default_factory=list)
@@ -238,6 +342,9 @@ class EpisodeScript(BaseModel):
     short_title: str
     short_hook_banner: str
     short_cta_target_title: str
+    short_description: str = ""
+    short_hashtags: list[str] = Field(default_factory=list)
+    pinned_comment_question: str = ""
     short_beats: list[ShortBeatSpec]
 
 
@@ -251,13 +358,28 @@ class RemoteNodeEndpoint(BaseModel):
 
 def load_cluster_endpoints() -> list[RemoteNodeEndpoint]:
     """
-    B850M-first compute cluster priority:
-      - Priority 1: B850M (`127.0.0.1:18793` when running on B850M, or `100.100.230.119:18793` via Tailscale)
-      - Priority 2: Optional Colab RTX PRO 6000 failover (if `configs/colab_endpoint.json` is configured)
-      - Alan-Hub MPS is disabled by default so Alan-Hub stays strictly a lightweight git-push & sync hub.
+    Compute cluster priority:
+      - When running directly on Colab (`is_running_on_colab()`), strictly use local Colab GPU worker `127.0.0.1:19743` first.
+      - When `GC_PREFER_COLAB=1` is set and `configs/colab_endpoint.json` exists, prioritize Colab RTX PRO 6000 (priority 0).
+      - Default on B850M/alan-hub: Priority 1 B850M (`:18793`), Priority 2 Colab failover (`:19743`).
     """
     nodes: list[RemoteNodeEndpoint] = []
+    on_colab = is_running_on_colab()
     on_b850 = is_running_on_b850()
+    prefer_colab = on_colab or (os.environ.get("GC_PREFER_COLAB", "0") == "1")
+
+    if on_colab:
+        colab_port = int(os.environ.get("GC_WORKER_PORT", "19743"))
+        colab_tok = os.environ.get("GC_WORKER_TOKEN", "gc_rtx6000_carbon_2026")
+        nodes.append(
+            RemoteNodeEndpoint(
+                name="colab_rtx_pro_6000_local",
+                url=f"http://127.0.0.1:{colab_port}",
+                token=colab_tok,
+                priority=0,
+            )
+        )
+        return nodes
 
     b850_cfg = CONFIGS_DIR / "b850_endpoint.json"
     b850_url = f"http://127.0.0.1:{B850_WORKER_PORT}" if on_b850 else f"http://{B850_TAILSCALE_IP}:{B850_WORKER_PORT}"
@@ -277,7 +399,7 @@ def load_cluster_endpoints() -> list[RemoteNodeEndpoint]:
             url=b850_url,
             token=b850_token,
             ssh_alias="b850",
-            priority=1,
+            priority=2 if prefer_colab else 1,
         )
     )
 
@@ -291,7 +413,7 @@ def load_cluster_endpoints() -> list[RemoteNodeEndpoint]:
                         name="colab_rtx_pro_6000",
                         url=d["url"].rstrip("/"),
                         token=d.get("token", "gc_rtx6000_carbon_2026"),
-                        priority=2,
+                        priority=1 if prefer_colab else 2,
                     )
                 )
         except Exception:

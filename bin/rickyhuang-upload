@@ -11,6 +11,10 @@ if [[ "$HOST_LC" == *b850* || "$HOST_LC" == *alan-eagle* || -d "/home/alan-eagle
   exec "$PY" "$ROOT/scripts/upload_to_youtube.py" "$@"
 fi
 
+if [[ -x "$ROOT/scripts/sync_hub_to_b850.sh" ]]; then
+  "$ROOT/scripts/sync_hub_to_b850.sh" --quiet || true
+fi
+
 REMOTE_ARGS=""
 for a in "$@"; do
   REMOTE_ARGS+=" $(printf '%q' "$a")"

@@ -23,7 +23,7 @@
    - 內建多組 YouTube 男聲試聽包（`assets/voice_candidates/`），取得創作者授權後可一鍵切換生效。
 
 4. **B850M 全權主控（所有重活＋輕活＋原生 `agy` CLI＋YouTube/Telegram 上傳）＋ `alan-hub` 輕量 Git Push 同步中樞**
-   - **主控與算力核心 (`b850` / `b850-ubuntu`, `100.100.230.119`, RTX 5070 Ti 16GB)**：所有重活與輕活全面優先在 B850M 執行——包含無人值守選題爬蟲、Playwright 暗色截圖、**B850M 原生 `agy` CLI（Gemini 4 Carbon / Neon 多模型自動容錯）產稿**、常駐 systemd GPU Worker (`:18793`, `Fun-CosyVoice3-0.5B-2512` 語音克隆＋SDXL 產圖)、60fps 長短片渲染、QA 稽核，以及 **YouTube OAuth (`Ricky Huang` / `@rickyhuang-g9l`) 與 Telegram Bot 直傳**（憑證皆已遷移至 B850M `~/.config/rickyhuang/` 與 `configs/`，無須重新授權）。
+   - **主控與算力核心 (`b850` / `b850-ubuntu`, `100.100.230.119`, RTX 5070 Ti 16GB)**：所有重活與輕活全面優先在 B850M 執行——包含無人值守選題爬蟲、Playwright 暗色截圖、**B850M 原生 `agy` CLI（Gemini 4 Neon 多模型自動容錯）產稿**、常駐 systemd GPU Worker (`:18793`, `Fun-CosyVoice3-0.5B-2512` 語音克隆＋SDXL 產圖)、60fps 長短片渲染、QA 稽核，以及 **YouTube OAuth (`Ricky Huang` / `@rickyhuang-g9l`) 與 Telegram Bot 直傳**（憑證皆已遷移至 B850M `~/.config/rickyhuang/` 與 `configs/`，無須重新授權）。
    - **可選備援節點 (`RTX PRO 6000 Blackwell 96GB` Colab `:19743`)**：僅在 B850M 無法使用時作為第二順位容錯備援。
    - **本機 (`alan-hub`)**：僅保留輕量雙向同步（`com.rickyhuang.git-sync` LaunchAgent 每 2 分鐘與 B850M 同步）與 GitHub `git push`（`./bin/hub-sync-push`），不再承擔任何重活、輕活或 `agy` CLI 產稿；在 `alan-hub` 執行 `./bin/rickyhuang-run`、 `./bin/rickyhuang-upload`、`./bin/rickyhuang-telegram` 會自動派工至 B850M 執行。
 
@@ -37,16 +37,32 @@
 ./bin/ssh-b850 "hostname && uptime"
 ```
 
-### 2. 全自動無人值守產出（自動派工於 B850M 執行，可選擇一鍵 YouTube 上傳與 Telegram 交片）
+### 2. 每日一集全自動無人值守產出與「只傳新片」YouTube 上傳護欄
+- **B850M 每日排程 (`rickyhuang-daily.timer`)**：每日 **18:30 (Asia/Taipei)**（避開 16:00 配額重置尖峰與其他產線波段）自動執行 `./bin/rickyhuang-daily`，每日嚴格產出並上傳 **1 支全新長片＋對應推流 Shorts**（以 `flock` 防重入、台北日曆日冪等防重複）。
+- **嚴格只傳新片護欄 (`upload_new_only: true`)**：所有既有舊集數（`ep01..ep07`、`v2..v7`）及早於 `upload_min_created_at` 或缺少 `v8_*` 版本標記的目錄／影片檔一律被 `youtube_uploader.py` 硬性攔截，絕不補傳舊片至 YouTube。
+
 ```bash
-# 於 B850M 主控自動執行全流程，完成後自動同步回 alan-hub
+# 演練每日排程檢查（鎖、OAuth、今日進度、最新不重複選題、舊片封鎖驗證），不渲染不上傳
+./bin/rickyhuang-daily --dry-run
+
+# 手動立即執行今日 1 集無人值守產出＋上傳（若今日已完成則自動跳過）
+./bin/rickyhuang-daily
+
+# 於 B850M 主控單次執行全流程，完成後預設以 private 草稿上傳長片＋縮圖＋zh-TW CC 字幕＋Shorts，並同步回 alan-hub
 ./bin/rickyhuang-run
 
-# 產出後直接於 B850M 私人上傳至 Ricky Huang (@rickyhuang-g9l) 並推送 Telegram
-./bin/rickyhuang-run --upload-youtube --privacy private --send-telegram
+# 若本次測試不想自動上傳 YouTube，可加上 --no-upload-youtube
+./bin/rickyhuang-run --no-upload-youtube
 
-# 單獨於 B850M 上傳已產出集數或驗證憑證
+# 同時推送 Telegram 驗收包，或指定排程發佈
+./bin/rickyhuang-run --privacy private --send-telegram
+
+# 單獨於 B850M 批次上傳（防重複、兩階段配額保護）、更新已上傳影片 SEO Metadata 或補掛 CC 字幕／播放清單／互動留言
 ./bin/rickyhuang-upload --verify-auth
+./bin/rickyhuang-upload ricky_ep05_headroom_tokens ricky_ep06_api_webhook ricky_ep07_next_ai_drawio --privacy private
+./bin/rickyhuang-upload --update-metadata
+./bin/rickyhuang-upload --audit-seo
+./bin/rickyhuang-upload --attach-extras
 ./bin/rickyhuang-telegram --verify-auth
 
 # 本機 alan-hub 立即同步 B850M 並 git push 至 GitHub

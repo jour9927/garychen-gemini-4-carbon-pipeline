@@ -198,18 +198,18 @@ class RickyHuangVoiceCloner:
                 has_cosy3 = "cosyvoice3_tts" in caps
                 has_qwen3 = "qwen3_tts" in caps
                 has_fast_cuda = bool(gpu.get("cuda_available") and (int(gpu.get("free_mb", 0)) >= 2000 or "cosyvoice3" in loaded or "qwen3_tts" in loaded))
-                is_b850 = "b850" in ep.name
+                is_primary_node = (ep.priority <= 1)
                 has_mps = bool(gpu.get("mps_available") or "mps" in ep.name)
-                # Priority-1: B850M local/Tailscale CUDA running Fun-CosyVoice3-0.5B-2512, then Colab failover, then Qwen3-TTS fallback!
-                if has_cosy3 and is_b850 and has_fast_cuda:
+                # Respect endpoint priority (Colab local/preferred or B850M primary) running Fun-CosyVoice3-0.5B-2512 first!
+                if has_cosy3 and is_primary_node and has_fast_cuda:
                     rank = 0
                 elif has_cosy3 and has_fast_cuda:
                     rank = 1
-                elif has_qwen3 and is_b850 and has_fast_cuda:
+                elif has_qwen3 and is_primary_node and has_fast_cuda:
                     rank = 2
                 elif has_qwen3 and has_fast_cuda:
                     rank = 3
-                elif is_b850 and has_cosy3:
+                elif is_primary_node and has_cosy3:
                     rank = 4
                 elif has_fast_cuda:
                     rank = 5
