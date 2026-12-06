@@ -4,7 +4,7 @@
 - **主關鍵字**：`Playwright MCP`
 - **YouTube 分類**：`categoryId=27`（Education）
 - **建議播放清單**：`AI Agent 實戰教學｜Claude Code / MCP / 自動化`
-- **YouTube Tags (24 個 / 326 字元)**：`Playwright MCP, Playwright MCP 教學, Playwright MCP 新手教學, Playwright MCP 怎麼用, Playwright MCP 入門, playwright mcp claude code, playwright mcp ai, playwright 教學, playwright 教学, Claude Code, Claude, Codex, MCP, Playwright, Token 優化, AIAgent, RickyHuang, VibeCoding, AI教學, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化`
+- **YouTube Tags (24 個 / 359 字元)**：`Playwright MCP, Playwright MCP 教學, Playwright MCP 新手教學, Playwright MCP 怎麼用, Playwright MCP 入門, playwright mcp claude code, playwright mcp ai, playwright mcp opencode, playwright mcp codex, playwright 教學, playwright 教学, Claude Code, Claude, Codex, MCP, Playwright, Token 優化, AIAgent, RickyHuang, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化`
 
 ## 📺 長片 YouTube 資訊欄 (直接複製貼上)
 ```text

@@ -4,7 +4,7 @@
 - **主關鍵字**：`MCP`
 - **YouTube 分類**：`categoryId=27`（Education）
 - **建議播放清單**：`AI Agent 實戰教學｜Claude Code / MCP / 自動化`
-- **YouTube Tags (24 個 / 241 字元)**：`MCP, MCP 教學, MCP 新手教學, MCP 怎麼用, MCP 入門, mcp蟲, mcp 是什麼, mcp server 教學, mcp taping, figma mcp 教學, Claude Code, Claude, Codex, AIAgent, RickyHuang, VibeCoding, AI教學, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化, AI 工作流, 非技術人學 AI`
+- **YouTube Tags (24 個 / 257 字元)**：`MCP, MCP 教學, MCP 新手教學, MCP 怎麼用, MCP 入門, mcp蟲, mcp 是什麼, mcp server, mcpvp, mcp server 教學, mcp taping, figma mcp 教學, playwright mcp 教學, n8n mcp 教學, Claude Code, Claude, Codex, AIAgent, RickyHuang, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化`
 
 ## 📺 長片 YouTube 資訊欄 (直接複製貼上)
 ```text

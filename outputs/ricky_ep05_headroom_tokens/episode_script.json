@@ -16,6 +16,8 @@
     "headroom claude",
     "headroom token",
     "headroom github",
+    "headroom cursor",
+    "headroom ai",
     "Claude Code",
     "Claude",
     "Codex",
@@ -23,15 +25,13 @@
     "AI Agent",
     "GitHub",
     "RickyHuang",
-    "ContextEngineering",
-    "VibeCoding",
+    "Vibe Coding",
     "Vibe Coding 教學",
     "Claude Code 教學",
     "AI 寫程式",
     "AI 開發工作流",
     "AI 工具",
-    "AI 教學",
-    "程式開發"
+    "AI 教學"
   ],
   "youtube_description_summary": "跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。這集我實測 GitHub 衝上 8.1 萬星的開源工具 Headroom v0.45.0，拆解它如何在資料送進模型前先壓縮雜訊，從安裝指令、電商金流除錯案例到實際省 Token 驗證，最後再跟 Claude Code 原生省額度技巧與 Codex 做完整對比。",
   "hashtags": [
@@ -5411,7 +5411,7 @@
   "short_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Tok #Shorts",
   "short_hook_banner": "壓縮省額度",
   "short_cta_target_title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
-  "short_description": "跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。這集我實測 GitHub 衝上 8.1 萬星的開源工具 Headroom v0.45.0，拆解它如何在資料送進模型前先壓縮雜訊，從安裝指令、電商\n\n👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！\n📺 完整長片：《Headroom 實測：幫 Claude Code 省 Token 的底層邏輯》\nhttps://www.youtube.com/watch?v=DxSxVQE6tHI\n📚 完整筆記與提示詞模板：https://www.skool.com/ricky-huang\n\n#Shorts #Headroom #ClaudeCode #AIAgent #RickyHuang",
+  "short_description": "跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。\n\n👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！\n📺 完整長片：《Headroom 實測：幫 Claude Code 省 Token 的底層邏輯》\nhttps://www.youtube.com/watch?v=DxSxVQE6tHI\n📚 完整筆記與提示詞模板：https://www.skool.com/ricky-huang\n\n#Shorts #Headroom #ClaudeCode #AIAgent #RickyHuang",
   "short_hashtags": [
     "#Shorts",
     "#Headroom",

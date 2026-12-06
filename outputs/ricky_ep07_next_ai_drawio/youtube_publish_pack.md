@@ -4,7 +4,7 @@
 - **主關鍵字**：`Next AI Draw.io`
 - **YouTube 分類**：`categoryId=27`（Education）
 - **建議播放清單**：`AI Agent 實戰教學｜Claude Code / MCP / 自動化`
-- **YouTube Tags (24 個 / 282 字元)**：`Next AI Draw.io, Next AI Draw.io 教學, Next AI Draw.io 實測, Next AI Draw.io 怎麼用, Next AI Draw.io 入門, next ai, ai 3d 生成, ai製圖 免費, ai 圖像生成, Claude Code, Claude, Codex, MCP, draw.io, GitHub, AI 畫架構圖, NextAIDrawio, AIAgent, RickyHuang, drawio, AI教學, AI Agent 教學, Claude Code 教學, AI 工具`
+- **YouTube Tags (24 個 / 285 字元)**：`Next AI Draw.io, Next AI Draw.io 教學, Next AI Draw.io 實測, Next AI Draw.io 怎麼用, Next AI Draw.io 入門, Claude Code, Claude, Codex, MCP, draw.io, GitHub, AI 畫架構圖, NextAIDrawio, AIAgent, RickyHuang, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化, AI 工作流, MCP 教學, 非技術人學 AI, AI 教學`
 
 ## 📺 長片 YouTube 資訊欄 (直接複製貼上)
 ```text
@@ -24,9 +24,9 @@
 
 🔗 本集官方資源與查證來源
 - 官方網站：Security-first diagramming for teams | draw.io：https://www.drawio.com
+- 官方網站：Next AI Draw.io - AI 驅動的圖表產生器：https://next-ai-drawio.jiang.jp
 - DayuanJiang/next-ai-draw-io (37,348 ★)：https://github.com/DayuanJiang/next-ai-draw-io
 - jgraph/drawio-desktop (64,274 ★)：https://github.com/jgraph/drawio-desktop
-- What is the Model Context Protocol (MCP)? - Model Context Protocol：https://modelcontextprotocol.io/introduction
 
 📢 追蹤 Ricky Huang 頻道：https://www.youtube.com/@rickyhuang-g9l
 👍 覺得有幫助請按讚、訂閱、開小鈴鐺！

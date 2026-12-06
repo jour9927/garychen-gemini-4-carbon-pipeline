@@ -1,10 +1,10 @@
 # API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功
 
 ## 🎯 SEO 關鍵字與上傳參數
-- **主關鍵字**：`API & Webhook`
+- **主關鍵字**：`API 與 Webhook`
 - **YouTube 分類**：`categoryId=27`（Education）
 - **建議播放清單**：`非技術人必學的 AI 工程基本功`
-- **YouTube Tags (24 個 / 310 字元)**：`API & Webhook, API & Webhook 教學, API & Webhook 新手教學, API & Webhook 怎麼用, API & Webhook 入門, api webhook, whatsapp cloud api webhook, whatsapp business api webhook, line messaging api webhook, api怎么用, Claude Code, Claude, Codex, MCP, Webhook, API, Stripe, Bruno, Postman, AIAgent, RickyHuang, VibeCoding, API教學, AI教學`
+- **YouTube Tags (24 個 / 270 字元)**：`API 與 Webhook, API 與 Webhook 教學, API 與 Webhook 新手教學, API 與 Webhook 怎麼用, API 與 Webhook 入門, API, API 教學, Webhook, Webhook 教學, Claude Code, Claude, Codex, MCP, Stripe, Bruno, Postman, AIAgent, RickyHuang, Vibe Coding, Vibe Coding 基本功, 非技術人員 AI 教學, AI 寫程式, AI 入門, AI 工具`
 
 ## 📺 長片 YouTube 資訊欄 (直接複製貼上)
 ```text
@@ -13,7 +13,7 @@
 📚 加入我的 Skool 社群，領取本集完整文章與提示詞模板：https://www.skool.com/ricky-huang
 
 📌 時間戳
-0:00 收了錢卻沒發貨
+0:00 API/Webhook：收了錢卻沒發貨
 1:57 點餐與外送通知
 4:01 自動收款發貨案例
 6:01 指揮 AI 一次接好
@@ -45,7 +45,7 @@
 - **Shorts 標題**：`客人刷卡卻沒發貨？60 秒搞懂 API 與 Webhook #Shorts`
 - **關聯影片 (Related Video)**：請於 YouTube Studio 將本支 Shorts 的「關聯影片」綁定長片《API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功》
 ```text
-用 Claude Code 或 Codex 做工具時，只要碰到申請 API Key 或設定 Webhook 網址就卡住嗎？這支影片不用任何工程黑話，直接用餐廳點餐和外送簡訊的生活例子，帶你一次看懂 API 跟 Webhook 的差別，並用 Stripe 收款發貨案例示範怎麼讓 A
+用 Claude Code 或 Codex 做工具時，只要碰到申請 API Key 或設定 Webhook 網址就卡住嗎？
 
 👇 點擊左下角「關聯影片」看完整 15 分鐘實戰教學！
 📺 完整長片：《API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功》
