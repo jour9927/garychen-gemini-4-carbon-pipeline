@@ -2,7 +2,7 @@
   "episode_id": "ricky_ep05_headroom_tokens",
   "episode_dir": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens",
   "long_title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
-  "short_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Tok #Shorts",
+  "short_title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Token #Shorts",
   "long_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4",
   "short_mp4": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/rickyhuang_short_funnel.mp4",
   "thumbnail_png": "/Users/alan_dingchaoliao/Downloads/garychen/outputs/ricky_ep05_headroom_tokens/thumbnail.png",
@@ -28,7 +28,7 @@
     "long": {
       "video_id": "DxSxVQE6tHI",
       "url": "https://www.youtube.com/watch?v=DxSxVQE6tHI",
-      "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+      "title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
       "privacy_status": "private",
       "publish_at": "",
       "thumbnail_applied": true,
@@ -40,12 +40,26 @@
         "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/long_subtitles.vtt"
       },
       "sha256": "6109791c3b7b5f3f5a402e55f073ac194104704c804caf9e435830cb4f1d02a7",
-      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4"
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep05_headroom_tokens/rickyhuang_long.mp4",
+      "category_id": "27",
+      "tags_count": 24,
+      "metadata_update": {
+        "status": "updated",
+        "title": "Headroom 實測：幫 Claude Code 省 Token 的底層邏輯",
+        "category_id": "27",
+        "tags_count": 24,
+        "description_chars": 936
+      },
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLYYcvVYy8ZXs",
+        "playlist_title": "Vibe Coding 實戰工作流｜AI 寫程式提效拆解"
+      }
     },
     "short": {
       "video_id": "4Hk9leLl75s",
       "url": "https://www.youtube.com/watch?v=4Hk9leLl75s",
-      "title": "8.1萬星Headroom實測：幫Claude Code省95% JSON Token #Shorts",
+      "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Token #Shorts",
       "privacy_status": "private",
       "publish_at": "",
       "thumbnail_applied": false,
@@ -62,9 +76,21 @@
         "status": "deferred_private",
         "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=DxSxVQE6tHI\n《8.1 萬星 Headroom 實測：幫 Claude Code 省 Token 的底層邏輯》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
         "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      },
+      "category_id": "27",
+      "tags_count": 25,
+      "metadata_update": {
+        "status": "updated",
+        "title": "8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Token #Shorts",
+        "category_id": "27",
+        "tags_count": 25,
+        "description_chars": 289
       }
     },
-    "extras_checked_at": "2026-12-05T09:42:07.082015+00:00"
+    "extras_checked_at": "2026-12-05T09:42:07.082015+00:00",
+    "seo_score": 100,
+    "seo_grade": "A+",
+    "metadata_updated_at": "2026-12-06T12:16:02.286531+00:00"
   },
   "primary_keyword": "Headroom",
   "seo_category_id": "27",

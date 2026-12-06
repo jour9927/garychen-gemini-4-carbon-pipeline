@@ -4,7 +4,7 @@
 - **主關鍵字**：`Next AI Draw.io`
 - **YouTube 分類**：`categoryId=27`（Education）
 - **建議播放清單**：`AI Agent 實戰教學｜Claude Code / MCP / 自動化`
-- **YouTube Tags (24 個 / 285 字元)**：`Next AI Draw.io, Next AI Draw.io 教學, Next AI Draw.io 實測, Next AI Draw.io 怎麼用, Next AI Draw.io 入門, Claude Code, Claude, Codex, MCP, draw.io, GitHub, AI 畫架構圖, NextAIDrawio, AIAgent, RickyHuang, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化, AI 工作流, MCP 教學, 非技術人學 AI, AI 教學`
+- **YouTube Tags (24 個 / 278 字元)**：`Next AI Draw.io, Next AI Draw.io 教學, Next AI Draw.io 實測, Next AI Draw.io 怎麼用, Next AI Draw.io 入門, Claude Code, Claude, Codex, MCP, draw.io, GitHub, AI 畫架構圖, NextAIDrawio, AIAgent, RickyHuang, drawio, AI教學, AI Agent 教學, Claude Code 教學, AI 工具, AI 工具推薦, AI 自動化, AI 工作流, MCP 教學`
 
 ## 📺 長片 YouTube 資訊欄 (直接複製貼上)
 ```text
@@ -13,9 +13,9 @@
 📚 加入我的 Skool 社群，領取本集完整文章與提示詞模板：https://www.skool.com/ricky-huang
 
 📌 時間戳
-0:00 Next AI Draw.i 實機成果
-1:48 Next AI Draw.i 底層運作白話解
-3:45 Next AI Draw.i 金流改版實戰上
+0:00 Next AI Draw.io 實機成果
+1:48 Next AI Draw.io 底層運作白話解
+3:45 Next AI Draw.io 金流改版實戰上
 5:38 駕馭四個基本功
 7:28 進階自動化組合
 9:26 工具比較與成本

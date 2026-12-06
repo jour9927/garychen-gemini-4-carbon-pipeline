@@ -23,15 +23,15 @@
     "NextAIDrawio",
     "AIAgent",
     "RickyHuang",
+    "drawio",
+    "AI教學",
     "AI Agent 教學",
     "Claude Code 教學",
     "AI 工具",
     "AI 工具推薦",
     "AI 自動化",
     "AI 工作流",
-    "MCP 教學",
-    "非技術人學 AI",
-    "AI 教學"
+    "MCP 教學"
   ],
   "youtube_description_summary": "每次寫企劃或討論系統架構，光拉方塊和對齊箭頭就能耗掉半天。這集實測 GitHub 破 3.7 萬顆星的 Next AI Draw.io，帶你看懂它的底層運作、網頁與桌面版上手，以及怎麼透過 MCP Server 接進 Claude Code 與 Codex。我會用電商金流改版案例跑通從草圖到可編輯圖表的流程，最後對比它與純文字繪圖工具的差異、費用與新手避坑清單。",
   "hashtags": [
@@ -42,9 +42,9 @@
     "#RickyHuang"
   ],
   "chapters": [
-    "01 Next AI Draw.i 實機成果",
-    "02 Next AI Draw.i 底層運作白話解",
-    "03 Next AI Draw.i 金流改版實戰上",
+    "01 Next AI Draw.io 實機成果",
+    "02 Next AI Draw.io 底層運作白話解",
+    "03 Next AI Draw.io 金流改版實戰上",
     "04 駕馭四個基本功",
     "05 進階自動化組合",
     "06 工具比較與成本",

@@ -40,7 +40,21 @@
         "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/long_subtitles.vtt"
       },
       "sha256": "f1219b4c76c928dc792b2a92450894bf6efa3bab59d28fc2cea22c6e379004ac",
-      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_long.mp4"
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep07_next_ai_drawio/rickyhuang_long.mp4",
+      "category_id": "27",
+      "tags_count": 24,
+      "metadata_update": {
+        "status": "updated",
+        "title": "Next AI Draw.io 新手教學：用對話畫架構圖",
+        "category_id": "27",
+        "tags_count": 24,
+        "description_chars": 865
+      },
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      }
     },
     "short": {
       "video_id": "5mFq5nF1pog",
@@ -62,9 +76,21 @@
         "status": "deferred_private",
         "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=6EixD8Tq5TE\n《Next AI Draw.io 新手教學：用對話畫架構圖》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
         "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      },
+      "category_id": "27",
+      "tags_count": 25,
+      "metadata_update": {
+        "status": "updated",
+        "title": "30 秒對話直出可編輯架構圖！Next AI Draw.io 實測 #Shorts",
+        "category_id": "27",
+        "tags_count": 25,
+        "description_chars": 339
       }
     },
-    "extras_checked_at": "2026-12-05T09:42:17.467272+00:00"
+    "extras_checked_at": "2026-12-05T09:42:17.467272+00:00",
+    "seo_score": 100,
+    "seo_grade": "A+",
+    "metadata_updated_at": "2026-12-06T12:16:15.924158+00:00"
   },
   "primary_keyword": "Next AI Draw.io",
   "seo_category_id": "27",

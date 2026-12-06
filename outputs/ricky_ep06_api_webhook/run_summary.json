@@ -40,12 +40,26 @@
         "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/long_subtitles.vtt"
       },
       "sha256": "6dcc737c0c24aa201a5d62c808ba114c7c41c6276caf6d6cbdc83deab7905049",
-      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_long.mp4"
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_ep06_api_webhook/rickyhuang_long.mp4",
+      "category_id": "27",
+      "tags_count": 24,
+      "metadata_update": {
+        "status": "updated",
+        "title": "API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功",
+        "category_id": "27",
+        "tags_count": 24,
+        "description_chars": 983
+      },
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLEptBILq2sfI",
+        "playlist_title": "非技術人必學的 AI 工程基本功"
+      }
     },
     "short": {
       "video_id": "kpJ0f7kVUL8",
       "url": "https://www.youtube.com/watch?v=kpJ0f7kVUL8",
-      "title": "客人刷卡卻沒發貨？60秒搞懂API與Webhook #Shorts",
+      "title": "客人刷卡卻沒發貨？60 秒搞懂 API 與 Webhook #Shorts",
       "privacy_status": "private",
       "publish_at": "",
       "thumbnail_applied": false,
@@ -62,9 +76,21 @@
         "status": "deferred_private",
         "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=e_I11aF6Z4s\n《API 與 Webhook 一支影片看懂，非技術人必學的 AI 串接基本功》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
         "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      },
+      "category_id": "27",
+      "tags_count": 25,
+      "metadata_update": {
+        "status": "updated",
+        "title": "客人刷卡卻沒發貨？60 秒搞懂 API 與 Webhook #Shorts",
+        "category_id": "27",
+        "tags_count": 25,
+        "description_chars": 272
       }
     },
-    "extras_checked_at": "2026-12-05T09:42:11.838239+00:00"
+    "extras_checked_at": "2026-12-05T09:42:11.838239+00:00",
+    "seo_score": 92,
+    "seo_grade": "A",
+    "metadata_updated_at": "2026-12-06T12:16:08.853014+00:00"
   },
   "primary_keyword": "API 與 Webhook",
   "seo_category_id": "27",

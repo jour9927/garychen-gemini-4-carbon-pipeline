@@ -4,7 +4,7 @@
 - **主關鍵字**：`Headroom`
 - **YouTube 分類**：`categoryId=27`（Education）
 - **建議播放清單**：`Vibe Coding 實戰工作流｜AI 寫程式提效拆解`
-- **YouTube Tags (24 個 / 301 字元)**：`Headroom, Headroom 教學, Headroom 實測, Headroom 怎麼用, Headroom 入門, headroom claude, headroom token, headroom github, headroom cursor, headroom ai, Claude Code, Claude, Codex, Token 優化, AI Agent, GitHub, RickyHuang, Vibe Coding, Vibe Coding 教學, Claude Code 教學, AI 寫程式, AI 開發工作流, AI 工具, AI 教學`
+- **YouTube Tags (24 個 / 309 字元)**：`Headroom, Headroom 教學, Headroom 實測, Headroom 怎麼用, Headroom 入門, headroom claude, headroom token, headroom github, headroom cursor, headroom ai, Claude Code, Claude, Codex, Token 優化, AI Agent, GitHub, RickyHuang, ContextEngineering, VibeCoding, Vibe Coding 教學, Claude Code 教學, AI 寫程式, AI 開發工作流, AI 工具`
 
 ## 📺 長片 YouTube 資訊欄 (直接複製貼上)
 ```text
@@ -42,7 +42,7 @@
 ```
 
 ## 📱 對應推流 Shorts 標題、資訊欄與關聯設定
-- **Shorts 標題**：`8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Tok #Shorts`
+- **Shorts 標題**：`8.1 萬星 Headroom 實測：幫 Claude Code 省 95% JSON Token #Shorts`
 - **關聯影片 (Related Video)**：請於 YouTube Studio 將本支 Shorts 的「關聯影片」綁定長片《Headroom 實測：幫 Claude Code 省 Token 的底層邏輯》
 ```text
 跑 Claude Code 或 AI Agent 除錯時，工具回傳的 Log 和 JSON 常常瞬間塞爆 Context、額度直接見底。
