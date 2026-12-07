@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_worldmonitor",
+  "title": "Worldmonitor 深度拆解！9.2 萬星開源專案怎麼幫你全自動完成 AI 工作流？",
+  "primary_entity": "Worldmonitor",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "最近 GitHub 上累積 91,574 顆星的 koala73/worldmonitor 引起不少討論（Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo）；這支影片我用最白話的方式帶你看懂它的核心架構、實際跑一個真實工作案例，再分析它跟 Claude Code、Codex 各自適合怎麼搭配。",
+  "why_now": "GitHub 突破 91,574 Stars（近期更新 2026-12-07）：Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s",
+  "score": 94.29,
+  "seed_queries": [
+    "koala73/worldmonitor",
+    "worldmonitor claude code workflow",
+    "worldmonitor guide"
+  ],
+  "seed_urls": [
+    "https://github.com/koala73/worldmonitor"
+  ],
+  "tickers": []
+}

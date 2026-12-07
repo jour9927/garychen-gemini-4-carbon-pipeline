@@ -1,0 +1,6376 @@
+{
+  "episode_id": "ricky_20261207_183001_gh_worldmonitor",
+  "title": "Worldmonitor 實測教學：全球即時情報 MCP 怎麼用？",
+  "thumbnail_line1": "9.2萬星免費",
+  "thumbnail_line2": "免爬蟲自動監控",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Worldmonitor",
+  "secondary_keywords": [
+    "world monitor github",
+    "world monitor live",
+    "world monitor install",
+    "world monitor.app",
+    "Worldmonitor MCP 教學",
+    "Claude Code MCP 設定",
+    "開源全球情報儀表板",
+    "AI Agent 自動化工作流",
+    "world monitor",
+    "world monitor website"
+  ],
+  "seo_tags": [
+    "Worldmonitor",
+    "Worldmonitor 教學",
+    "Worldmonitor 實測",
+    "Worldmonitor 怎麼用",
+    "Worldmonitor 入門",
+    "world monitor github",
+    "world monitor live",
+    "world monitor install",
+    "world monitor.app",
+    "Worldmonitor MCP 教學",
+    "Claude Code MCP 設定",
+    "開源全球情報儀表板",
+    "AI Agent 自動化工作流",
+    "world monitor website",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "GitHub",
+    "AIAgent",
+    "RickyHuang",
+    "VibeCoding",
+    "AI Agent 教學",
+    "Claude Code 教學"
+  ],
+  "youtube_description_summary": "用 Worldmonitor 解決 AI 盯全球情報永遠慢半拍的痛點！每天刷新聞與航運網站還是漏訊號？這集實測 GitHub 9.1 萬星免費開源專案，帶你看 worldmonitor.app、本地安裝與 MCP 串接，實作供應鏈風險簡報工作流，最後對比 Claude Code、Codex、Grok Bot 定位與分工。",
+  "hashtags": [
+    "#Worldmonitor",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#MCP",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 AI 情報為何總慢半拍",
+    "02 Worldmonitor 運作原理",
+    "03 Worldmonitor 安裝設定",
+    "04 駕馭 MCP 四個基本功",
+    "05 排程自動化早報工作流",
+    "06 跟 Claude Code 對比",
+    "07 實測三個新手避坑地雷",
+    "08 五步行動清單與社群"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人拿 AI 追蹤國際局勢跟市場風險",
+        "拚命改提示詞，報告卻還是慢半拍",
+        "其實瓶頸根本不在模型",
+        "而是它少了即時又結構化的情報來源",
+        "今天實測的 Worldmonitor",
+        "就是直接從底層架構解掉這個問題"
+      ],
+      "spoken_clauses": [
+        "很多人拿AI追蹤國際局勢跟市場風險",
+        "拚命改提示詞，報告卻還是慢半拍",
+        "其實瓶頸根本不在模型",
+        "而是它少了即時又結構化的情報來源",
+        "今天實測的Worldmonitor",
+        "就是直接從底層架構解掉這個問題"
+      ],
+      "spoken_paragraph": "很多人拿AI追蹤國際局勢跟市場風險，拚命改提示詞，報告卻還是慢半拍！其實瓶頸根本不在模型，而是它少了即時又結構化的情報來源。今天實測的Worldmonitor，就是直接從底層架構解掉這個問題。",
+      "visual_title": "AI 情報為何總慢半拍",
+      "visual_subtitle": "瓶頸不在模型，而是缺少即時結構化資料",
+      "badge_text": "底層情報架構實測",
+      "nodes": [
+        {
+          "label": "改提示詞無效",
+          "sub": "只調指令無法取得最新現場數據",
+          "tag": "誤區",
+          "metric": "91,574 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "模型不是瓶頸",
+          "sub": "推理能力夠強但缺乏即時輸入",
+          "tag": "診斷",
+          "metric": "14,243 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "結構化情報",
+          "sub": "直接餵給 AI 乾淨的即時數據流",
+          "tag": "解法",
+          "metric": "76 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Worldmonitor",
+          "sub": "從底層架構打通全球情資與 AI",
+          "tag": "主角",
+          "metric": "51 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "核心瓶頸解析",
+      "callout_body": "改提示詞無法補齊過時資訊，必須從資料源下手。",
+      "code_lines": [
+        "Worldmonitor = 即時情資圖層 + REST API + MCP"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "你可以先想想看",
+        "平常我們叫 AI 查海運塞港或地緣衝突",
+        "它頂多去搜尋引擎抓幾篇零散新聞",
+        "資訊早就過時了",
+        "Worldmonitor 不一樣",
+        "它直接把 45 個即時",
+        "情報圖層跟內建 MCP 打包在一起",
+        "讓 AI 第一時間讀到現場數據"
+      ],
+      "spoken_clauses": [
+        "你可以先想想看",
+        "平常我們叫AI查海運塞港或地緣衝突",
+        "它頂多去搜尋引擎抓幾篇零散新聞",
+        "資訊早就過時了",
+        "Worldmonitor不一樣",
+        "它直接把四十五個即時",
+        "情報圖層跟內建MCP打包在一起",
+        "讓AI第一時間讀到現場數據"
+      ],
+      "spoken_paragraph": "你可以先想想看，平常我們叫AI查海運塞港或地緣衝突，它頂多去搜尋引擎抓幾篇零散新聞，資訊早就過時了。Worldmonitor不一樣，它直接把四十五個即時情報圖層跟內建MCP打包在一起，讓AI第一時間讀到現場數據。",
+      "visual_title": "零散搜尋 vs 即時圖層",
+      "visual_subtitle": "45 個情報圖層搭配 MCP，告別過時新聞",
+      "badge_text": "45 圖層 × 內建 MCP",
+      "nodes": [
+        {
+          "label": "傳統搜尋引擎",
+          "sub": "只能抓到零散又落後的二手報導",
+          "tag": "舊做法",
+          "metric": "14,243 Forks",
+          "icon": "google",
+          "trend": "down"
+        },
+        {
+          "label": "海運地緣動態",
+          "sub": "塞港與衝突變化極快難以手動追",
+          "tag": "痛點",
+          "metric": "76 ★",
+          "icon": "maps",
+          "trend": "neutral"
+        },
+        {
+          "label": "45 個即時圖層",
+          "sub": "把全球即時事件收斂成結構圖層",
+          "tag": "核心",
+          "metric": "45 Layers",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "內建 MCP 介面",
+          "sub": "讓 AI 第一時間直讀即時現場資料",
+          "tag": "連接",
+          "metric": "3 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "第一手數據直連",
+      "callout_body": "不再靠搜尋引擎拼湊二手新聞，AI 直接讀現場。",
+      "code_lines": [
+        "layers: 45 real-time feeds",
+        "protocol: built-in MCP server"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "這套開源專案在 GitHub",
+        "已經拿到 91,574 顆星",
+        "還有 14,243 個 Fork",
+        "熱度非常驚人，最近剛更新到 v2.11.10",
+        "不只免費就能看全球戰情",
+        "連 REST API 跟 MCP 都幫你內建好了"
+      ],
+      "spoken_clauses": [
+        "這套開源專案在GitHub",
+        "已經拿到九萬一千五百七十四顆星",
+        "還有一萬四千兩百四十三個Fork",
+        "熱度非常驚人，最近剛更新到兩點一一點一零版",
+        "不只免費就能看全球戰情",
+        "連REST API跟MCP都幫你內建好了"
+      ],
+      "spoken_paragraph": "這套開源專案在GitHub已經拿到九萬一千五百七十四顆星，還有一萬四千兩百四十三個Fork，熱度非常驚人！最近剛更新到兩點一一點一零版，不只免費就能看全球戰情，連REST API跟MCP都幫你內建好了。",
+      "visual_title": "9.1 萬星開源全球戰情室",
+      "visual_subtitle": "最新版本 v2.11.10，免費內建 API 與 MCP",
+      "badge_text": "GitHub 91,574 ★",
+      "nodes": [
+        {
+          "label": "91,574 顆星",
+          "sub": "GitHub 高熱度驗證的開源情資專案",
+          "tag": "熱度",
+          "metric": "91,574 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "14,243 Forks",
+          "sub": "大量開發者參與延伸與社群維護",
+          "tag": "社群",
+          "metric": "14.2K Fork",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "v2.11.10 新版",
+          "sub": "官方持續迭代更新至最新穩定版",
+          "tag": "版本",
+          "metric": "2026-12",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "API 與 MCP",
+          "sub": "免費看板同時內建兩大標準介面",
+          "tag": "介面",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開源熱度與完整度",
+      "callout_body": "開箱免費看全球戰情，同時提供程式與 AI 串接介面。",
+      "code_lines": [
+        "repo: koala73/worldmonitor",
+        "release: v2.11.10 (2026-12-05)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "warning",
+      "clauses": [
+        "我自己這幾天把它接進 Claude Code 跑了一輪",
+        "以前要花整個早上對照新聞、航運跟報價",
+        "現在幾分鐘就能抓出異常",
+        "它背後整合超過 435 個新聞源",
+        "橫跨 15 種分類，資料密度跟亂搜網頁完全不同檔次"
+      ],
+      "spoken_clauses": [
+        "我自己這幾天把它接進Claude Code跑了一輪",
+        "以前要花整個早上對照新聞、航運跟報價",
+        "現在幾分鐘就能抓出異常",
+        "它背後整合超過四百三十五個新聞源",
+        "橫跨十五種分類，資料密度跟亂搜網頁完全不同檔次"
+      ],
+      "spoken_paragraph": "我自己這幾天把它接進Claude Code跑了一輪，以前要花整個早上對照新聞、航運跟報價，現在幾分鐘就能抓出異常！它背後整合超過四百三十五個新聞源、橫跨十五種分類，資料密度跟亂搜網頁完全不同檔次。",
+      "visual_title": "接進 Claude Code 實測",
+      "visual_subtitle": "數分鐘掃描 435+ 新聞源，大幅縮短研判時間",
+      "badge_text": "435+ 新聞源 × 15 分類",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "直接串接情資端點自動分析異常",
+          "tag": "AI 代理",
+          "metric": "51 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "435+ 新聞源",
+          "sub": "精選媒體匯流取代盲目翻找網頁",
+          "tag": "資料量",
+          "metric": "435+ Feeds",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "15 種情報分類",
+          "sub": "橫跨航運地緣與金融報價等維度",
+          "tag": "分類",
+          "metric": "15 領域",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "幾分鐘抓異常",
+          "sub": "把一整個早上的對照壓縮到分鐘級",
+          "tag": "成效",
+          "metric": "91,574 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實測效率對比",
+      "callout_body": "以前人工比對一整早，串接後幾分鐘就抓出異常。",
+      "code_lines": [
+        "Claude Code <--MCP--> Worldmonitor (435+ feeds / 15 categories)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "不過先講在前頭",
+        "工具本身再強，如果你只是把它當成炫酷的",
+        "3D 地球儀拿來盯著看",
+        "那其實只發揮了不到兩成實力",
+        "真正值錢的用法",
+        "是透過 MCP 把它變成 AI Agent 的即時眼睛",
+        "讓系統每天主動幫你盯盤、抓風險"
+      ],
+      "spoken_clauses": [
+        "不過先講在前頭",
+        "工具本身再強，如果你只是把它當成炫酷的",
+        "三D地球儀拿來盯著看",
+        "那其實只發揮了不到兩成實力",
+        "真正值錢的用法",
+        "是透過MCP把它變成AI Agent的即時眼睛",
+        "讓系統每天主動幫你盯盤、抓風險"
+      ],
+      "spoken_paragraph": "不過先講在前頭，工具本身再強，如果你只是把它當成炫酷的三D地球儀拿來盯著看，那其實只發揮了不到兩成實力。真正值錢的用法，是透過MCP把它變成AI Agent的即時眼睛，讓系統每天主動幫你盯盤、抓風險！",
+      "visual_title": "別只當 3D 地球儀看",
+      "visual_subtitle": "透過 MCP 升級成 AI Agent 的即時眼睛",
+      "badge_text": "主動盯盤 × 風險預警",
+      "nodes": [
+        {
+          "label": "3D 地球儀視圖",
+          "sub": "只用人眼盯著看僅發揮不到兩成",
+          "tag": "侷限",
+          "metric": "< 20% 價值",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "AI 即時眼睛",
+          "sub": "透過 MCP 讓代理主動讀取全球狀態",
+          "tag": "轉型",
+          "metric": "1 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "每日主動盯盤",
+          "sub": "由系統定時掃描異常並回報風險",
+          "tag": "自動化",
+          "metric": "91,574 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "發揮八成以上價值",
+      "callout_body": "人工盯介面只是入門，讓 Agent 自動巡檢才是關鍵。",
+      "code_lines": [
+        "Passive: 人工盯 3D 地球儀 (<20% 價值)",
+        "Active: MCP 接 AI Agent 主動抓風險"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "所以這支影片我不只帶你逛介面",
+        "我會直接拿一個真實工作場景貫穿全片",
+        "假設你是電子零組件採購窗口",
+        "手上有一批關鍵航線跟供應商產區要顧",
+        "我們怎麼用 Worldmonitor 搭配 MCP",
+        "每天開盤前自動產出供應鏈風險簡報"
+      ],
+      "spoken_clauses": [
+        "所以這支影片我不只帶你逛介面",
+        "我會直接拿一個真實工作場景貫穿全片",
+        "假設你是電子零組件採購窗口",
+        "手上有一批關鍵航線跟供應商產區要顧",
+        "我們怎麼用Worldmonitor搭配MCP",
+        "每天開盤前自動產出供應鏈風險簡報"
+      ],
+      "spoken_paragraph": "所以這支影片我不只帶你逛介面，我會直接拿一個真實工作場景貫穿全片：假設你是電子零組件採購窗口，手上有一批關鍵航線跟供應商產區要顧，我們怎麼用Worldmonitor搭配MCP。每天開盤前自動產出供應鏈風險簡報？",
+      "visual_title": "實戰案例：電子採購早報",
+      "visual_subtitle": "開盤前自動產出關鍵航線與產區風險簡報",
+      "badge_text": "供應鏈風險實戰場景",
+      "nodes": [
+        {
+          "label": "電子採購窗口",
+          "sub": "需緊盯交期與料件斷鏈的實務角色",
+          "tag": "角色",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "關鍵航線監控",
+          "sub": "即時追蹤海運咽喉是否發生阻塞",
+          "tag": "標的",
+          "metric": "91,574 ★",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "供應商產區",
+          "sub": "同步掌握工廠聚落周邊突發事件",
+          "tag": "標的",
+          "metric": "14,243 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "開盤前自動報",
+          "sub": "結合 MCP 定時彙整供應鏈簡報",
+          "tag": "產出",
+          "metric": "76 ★",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "貫穿全片任務",
+      "callout_body": "從航線監控到產區動態，打造開盤前自動早報。",
+      "code_lines": [
+        "Role: 電子零組件採購窗口",
+        "Goal: 開盤前自動產出供應鏈風險簡報"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "你不需要是資深工程師",
+        "也不用背一堆冷冰冰的縮寫",
+        "我會全部用白話拆解給你聽",
+        "從底層運作邏輯、本機安裝啟動",
+        "到駕馭 MCP 一定要懂的四個基本功",
+        "甚至怎麼包成排程自動化早報",
+        "每一步都會帶你實際跑通"
+      ],
+      "spoken_clauses": [
+        "你不需要是資深工程師",
+        "也不用背一堆冷冰冰的縮寫",
+        "我會全部用白話拆解給你聽",
+        "從底層運作邏輯、本機安裝啟動",
+        "到駕馭MCP一定要懂的四個基本功",
+        "甚至怎麼包成排程自動化早報",
+        "每一步都會帶你實際跑通"
+      ],
+      "spoken_paragraph": "你不需要是資深工程師，也不用背一堆冷冰冰的縮寫，我會全部用白話拆解給你聽。從底層運作邏輯、本機安裝啟動，到駕馭MCP一定要懂的四個基本功，甚至怎麼包成排程自動化早報，每一步都會帶你實際跑通。",
+      "visual_title": "零基礎也能跑通全流程",
+      "visual_subtitle": "從原理解析到排程早報，四階段白話帶做",
+      "badge_text": "非工程師友善教學",
+      "nodes": [
+        {
+          "label": "底層運作邏輯",
+          "sub": "白話拆解資料圖層與串接原理",
+          "tag": "階段 1",
+          "metric": "91,574 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "本機安裝啟動",
+          "sub": "快速在自己電腦把系統跑起來",
+          "tag": "階段 2",
+          "metric": "14,243 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 四基本功",
+          "sub": "掌握讓 AI 精準查情資的核心設定",
+          "tag": "階段 3",
+          "metric": "4 大技巧",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "排程自動早報",
+          "sub": "把流程封裝成每日定時自動執行",
+          "tag": "階段 4",
+          "metric": "51 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "全片實作路線",
+      "callout_body": "不背生硬縮寫，手把手從本機安裝跑到自動排程。",
+      "code_lines": [
+        "Step 1: 底層原理 -> Step 2: 本機安裝",
+        "Step 3: MCP 基本功 -> Step 4: 排程早報"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 情報為何總慢半拍",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "後面我也會客觀比較它跟 Claude Code",
+        "Codex 還有 Grok Bot 的日常分工",
+        "順便分享我實測踩過的三個新手地雷",
+        "最後留給你一份馬上能執行的五步清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "後面我也會客觀比較它跟Claude Code",
+        "Codex還有Grok Bot的日常分工",
+        "順便分享我實測踩過的三個新手地雷",
+        "最後留給你一份馬上能執行的五步清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "後面我也會客觀比較它跟Claude Code、Codex還有Grok Bot的日常分工，順便分享我實測踩過的三個新手地雷。最後留給你一份馬上能執行的五步清單。準備好了嗎？那我們直接開始！",
+      "visual_title": "生態分工、避坑與五步清單",
+      "visual_subtitle": "橫向對比主流 AI 工具，附上實測地雷與清單",
+      "badge_text": "實戰收尾預告",
+      "nodes": [
+        {
+          "label": "Worldmonitor",
+          "sub": "在動手安裝之前，我們先花兩分鐘把",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Worldmonitor",
+          "sub": "好，現在我們正式切進這集的真實工",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭 MCP 四個基",
+          "sub": "很多人剛接通 Worldmonitor",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "排程自動化早報工",
+          "sub": "前半段我們已經把資料夾邊界、唯讀",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "看完立刻上手",
+      "callout_body": "釐清工具定位、避開踩坑點，照著五步直接開跑。",
+      "code_lines": [
+        "Stack: Worldmonitor + Claude Code + Codex + Grok Bot"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "在動手安裝之前",
+        "我們先花兩分鐘把",
+        "Worldmonitor 的底層邏輯搞懂",
+        "後面設定才不會霧煞煞",
+        "你可以把它想像成一座機場塔臺",
+        "平常氣象、航道跟航班資訊散落在不同單位",
+        "根本沒辦法一眼看清全貌"
+      ],
+      "spoken_clauses": [
+        "在動手安裝之前",
+        "我們先花兩分鐘把",
+        "Worldmonitor的底層邏輯搞懂",
+        "後面設定才不會霧煞煞",
+        "你可以把它想像成一座機場塔臺",
+        "平常氣象、航道跟航班資訊散落在不同單位",
+        "根本沒辦法一眼看清全貌"
+      ],
+      "spoken_paragraph": "在動手安裝之前，我們先花兩分鐘把Worldmonitor的底層邏輯搞懂，後面設定才不會霧煞煞。你可以把它想像成一座機場塔臺，平常氣象、航道跟航班資訊散落在不同單位，根本沒辦法一眼看清全貌。",
+      "visual_title": "機場塔臺式的底層邏輯",
+      "visual_subtitle": "先懂架構再動手，把分散情資收斂成全貌",
+      "badge_text": "2 分鐘看懂核心架構",
+      "nodes": [
+        {
+          "label": "分散情報孤島",
+          "sub": "氣象航道與新聞散落在各個單位",
+          "tag": "現況",
+          "metric": "76 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "機場塔臺比喻",
+          "sub": "集中控管所有關鍵動態的指揮中心",
+          "tag": "比喻",
+          "metric": "51 Forks",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "一眼看清全貌",
+          "sub": "整合空間與時間資訊降低誤判率",
+          "tag": "價值",
+          "metric": "3 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "為什麼需要塔臺",
+      "callout_body": "氣象、航道與航班原本各散一方，整合才能看全局。",
+      "code_lines": [
+        "氣象 + 航道 + 航班資訊 ==> 單一機場塔臺視角"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "Worldmonitor 做的第一件事",
+        "就是把分散在全球各地的氣象",
+        "航道、衝突跟金融數據",
+        "全部投射到同一面雷達牆上",
+        "而且這面牆不只給人眼看",
+        "它還特地留了一條標準內線電話",
+        "讓你的 AI 副駕隨時打進來直接查數據"
+      ],
+      "spoken_clauses": [
+        "Worldmonitor做的第一件事",
+        "就是把分散在全球各地的氣象",
+        "航道、衝突跟金融數據",
+        "全部投射到同一面雷達牆上",
+        "而且這面牆不只給人眼看",
+        "它還特地留了一條標準內線電話",
+        "讓你的AI副駕隨時打進來直接查數據"
+      ],
+      "spoken_paragraph": "Worldmonitor做的第一件事，就是把分散在全球各地的氣象、航道、衝突跟金融數據，全部投射到同一面雷達牆上！而且這面牆不只給人眼看，它還特地留了一條標準內線電話，讓你的AI副駕隨時打進來直接查數據。",
+      "visual_title": "雷達牆加上 AI 內線電話",
+      "visual_subtitle": "一面看板給人看，一條標準專線讓 AI 直接查",
+      "badge_text": "人機雙軌情資介面",
+      "nodes": [
+        {
+          "label": "全球多維數據",
+          "sub": "涵蓋氣象航道衝突與金融即時報價",
+          "tag": "輸入",
+          "metric": "51 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "統一雷達牆",
+          "sub": "把所有訊號投射到同一介面判讀",
+          "tag": "人眼看",
+          "metric": "3 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "標準內線電話",
+          "sub": "預留給程式與代理呼叫的專屬通道",
+          "tag": "機讀口",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "AI 副駕直查",
+          "sub": "讓代理隨時打進來拉取最新數據",
+          "tag": "協作",
+          "metric": "91,574 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙重消費設計",
+      "callout_body": "視覺化雷達給人判讀，標準介面給 AI 副駕直連。",
+      "code_lines": [
+        "Human -> Web 雷達牆看板",
+        "AI Agent -> 標準內線電話 (MCP)"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "這條標準內線電話",
+        "在技術上就叫做 MCP",
+        "過去你叫 AI 查國際新聞",
+        "它得像路人一樣自己去翻十幾個網頁",
+        "不只慢還容易看錯行",
+        "有了 MCP 之後，AI 就能用統一格式直接向",
+        "Worldmonitor 要精準的結構化資料"
+      ],
+      "spoken_clauses": [
+        "這條標準內線電話",
+        "在技術上就叫做MCP",
+        "過去你叫AI查國際新聞",
+        "它得像路人一樣自己去翻十幾個網頁",
+        "不只慢還容易看錯行",
+        "有了MCP之後，AI就能用統一格式直接向",
+        "Worldmonitor要精準的結構化資料"
+      ],
+      "spoken_paragraph": "這條標準內線電話，在技術上就叫做MCP。過去你叫AI查國際新聞，它得像路人一樣自己去翻十幾個網頁，不只慢還容易看錯行。有了MCP之後，AI就能用統一格式直接向Worldmonitor要精準的結構化資料！",
+      "visual_title": "MCP：告別盲翻網頁",
+      "visual_subtitle": "從路人爬網頁，升級為統一格式精準呼叫",
+      "badge_text": "MCP 標準協定解析",
+      "nodes": [
+        {
+          "label": "路人翻找網頁",
+          "sub": "過去靠爬網頁既耗時又容易看錯行",
+          "tag": "舊模式",
+          "metric": "3 ★",
+          "icon": "google",
+          "trend": "down"
+        },
+        {
+          "label": "MCP 統一格式",
+          "sub": "把查詢參數與回傳欄位完全標準化",
+          "tag": "核心",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準結構資料",
+          "sub": "直接向系統拿乾淨數據供模型推理",
+          "tag": "結果",
+          "metric": "91,574 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "結構化呼叫優勢",
+      "callout_body": "不用再慢吞吞翻十幾個網頁，直接回傳精準資料。",
+      "code_lines": [
+        "Before: AI 翻找 10+ 網頁 (慢且易漏看)",
+        "After:  AI --MCP--> Worldmonitor (結構化 JSON)"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "那這面雷達牆上到底塞了多少料",
+        "根據官方架構，它內建了雙地圖引擎",
+        "同時支援 3D 地球跟 WebGL 平面視圖",
+        "上面疊了整整 45 個即時資料圖層",
+        "從海運咽喉要道、航班動態",
+        "網路攻擊到戰爭衝突通通都在裡面"
+      ],
+      "spoken_clauses": [
+        "那這面雷達牆上到底塞了多少料",
+        "根據官方架構，它內建了雙地圖引擎",
+        "同時支援三D地球跟WebGL平面視圖",
+        "上面疊了整整四十五個即時資料圖層",
+        "從海運咽喉要道、航班動態",
+        "網路攻擊到戰爭衝突通通都在裡面"
+      ],
+      "spoken_paragraph": "那這面雷達牆上到底塞了多少料？根據官方架構，它內建了雙地圖引擎，同時支援三D地球跟WebGL平面視圖，上面疊了整整四十五個即時資料圖層，從海運咽喉要道、航班動態、網路攻擊到戰爭衝突通通都在裡面。",
+      "visual_title": "雙地圖引擎 × 45 圖層",
+      "visual_subtitle": "3D 地球與 WebGL 平面，海空網戰全覆蓋",
+      "badge_text": "globe.gl + deck.gl",
+      "nodes": [
+        {
+          "label": "雙地圖引擎",
+          "sub": "同時支援 globe.gl 3D 與 deck.gl",
+          "tag": "引擎",
+          "metric": "3D + WebGL",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "海運與航班",
+          "sub": "即時掌握航運咽喉要道與飛行軌跡",
+          "tag": "交通",
+          "metric": "91,574 ★",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "網攻與衝突",
+          "sub": "把資安攻擊與地緣衝突同步上圖",
+          "tag": "安全",
+          "metric": "14,243 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "45 個資料圖層",
+          "sub": "高密度即時圖層可按需求自由切換",
+          "tag": "規模",
+          "metric": "45 Layers",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "空間圖層全覆蓋",
+      "callout_body": "從海運咽喉、航班到網路攻擊與衝突，一圖疊加呈現。",
+      "code_lines": [
+        "3D Engine: globe.gl",
+        "2D WebGL:  deck.gl (45 data layers)"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "除了地理空間圖層之外",
+        "它還接了 435 個以上的精選新聞源",
+        "橫跨 15 個不同領域分類",
+        "這點超關鍵，因為很多突發事件單看文字沒感覺",
+        "可是一旦把新聞疊回地圖座標",
+        "你馬上就會看到這起事件離你的",
+        "工廠或航道有多近"
+      ],
+      "spoken_clauses": [
+        "除了地理空間圖層之外",
+        "它還接了四百三十五個以上的精選新聞源",
+        "橫跨十五個不同領域分類",
+        "這點超關鍵，因為很多突發事件單看文字沒感覺",
+        "可是一旦把新聞疊回地圖座標",
+        "你馬上就會看到這起事件離你的",
+        "工廠或航道有多近"
+      ],
+      "spoken_paragraph": "除了地理空間圖層之外，它還接了四百三十五個以上的精選新聞源，橫跨十五個不同領域分類。這點超關鍵！因為很多突發事件單看文字沒感覺，可是一旦把新聞疊回地圖座標，你馬上就會看到這起事件離你的工廠或航道有多近。",
+      "visual_title": "新聞疊回地圖座標",
+      "visual_subtitle": "435+ 媒體跨 15 領域，距離風險一眼看穿",
+      "badge_text": "新聞 × 地理座標融合",
+      "nodes": [
+        {
+          "label": "435+ 新聞源",
+          "sub": "精選全球可靠資訊流並由 AI 彙整",
+          "tag": "來源",
+          "metric": "435+ Feeds",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "15 個領域分類",
+          "sub": "依地緣科技能源等主題結構化分流",
+          "tag": "分類",
+          "metric": "15 類主題",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "新聞疊回座標",
+          "sub": "讓文字快訊直接標記在真實地理位置",
+          "tag": "融合",
+          "metric": "76 ★",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "工廠航道距離",
+          "sub": "直觀評估事件對自家供應鏈的衝擊",
+          "tag": "判讀",
+          "metric": "51 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "空間定位價值",
+      "callout_body": "把文字快訊放回座標，立刻判讀離工廠與航道多近。",
+      "code_lines": [
+        "435+ curated news feeds (15 categories) -> Geo-mapped"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "官方團隊也很懂不同產業的需求",
+        "直接把視圖拆成專用頻道",
+        "除了綜合版主畫面",
+        "還有科技業的 tech、盯金融的 finance",
+        "看原物料的 commodity",
+        "甚至有 energy 能源專版讓你按需求切換"
+      ],
+      "spoken_clauses": [
+        "官方團隊也很懂不同產業的需求",
+        "直接把視圖拆成專用頻道",
+        "除了綜合版主畫面",
+        "還有科技業的tech、盯金融的finance",
+        "看原物料的commodity",
+        "甚至有energy能源專版讓你按需求切換"
+      ],
+      "spoken_paragraph": "官方團隊也很懂不同產業的需求，直接把視圖拆成專用頻道。除了綜合版主畫面，還有科技業的tech、盯金融的finance、看原物料的commodity，甚至有energy能源專版讓你按需求切換！",
+      "visual_title": "四大產業專用情資頻道",
+      "visual_subtitle": "科技、金融、原物料與能源視圖按需切換",
+      "badge_text": "多產業分眾視圖",
+      "nodes": [
+        {
+          "label": "tech 科技版",
+          "sub": "聚焦半導體、供應鏈與科技動態",
+          "tag": "科技",
+          "metric": "14,243 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "finance 金融",
+          "sub": "專盯全球市場波動與資金風險指標",
+          "tag": "金融",
+          "metric": "76 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "原物料專版",
+          "sub": "追蹤大宗商品供需與關鍵運輸線",
+          "tag": "商品",
+          "metric": "51 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "energy 能源",
+          "sub": "監控油氣管線、電力與能源產區",
+          "tag": "能源",
+          "metric": "3 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "減少資訊雜訊",
+      "callout_body": "不用在綜合看板大海撈針，直接切進所屬產業專版。",
+      "code_lines": [
+        "variants: tech / finance / commodity / energy"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "這也是為什麼官網敢寫下一句很狂的標語",
+        "大意是說等事情變成新聞的時候",
+        "你早就知道了，因為它不是等你被動刷推播",
+        "而是把海運訊號",
+        "能源波動跟衝突動態先收斂成機器讀得懂的指標",
+        "搶在媒體發酵前就亮燈"
+      ],
+      "spoken_clauses": [
+        "這也是為什麼官網敢寫下一句很狂的標語",
+        "大意是說等事情變成新聞的時候",
+        "你早就知道了，因為它不是等你被動刷推播",
+        "而是把海運訊號",
+        "能源波動跟衝突動態先收斂成機器讀得懂的指標",
+        "搶在媒體發酵前就亮燈"
+      ],
+      "spoken_paragraph": "這也是為什麼官網敢寫下一句很狂的標語，大意是說等事情變成新聞的時候，你早就知道了。因為它不是等你被動刷推播，而是把海運訊號、能源波動跟衝突動態先收斂成機器讀得懂的指標，搶在媒體發酵前就亮燈。",
+      "visual_title": "搶在媒體發酵前亮燈",
+      "visual_subtitle": "把海運、能源與衝突訊號收斂成機器可讀指標",
+      "badge_text": "By the time it's n",
+      "nodes": [
+        {
+          "label": "被動刷推播",
+          "sub": "等主流媒體寫成新聞往往已經太晚",
+          "tag": "落後",
+          "metric": "76 ★",
+          "icon": "x",
+          "trend": "down"
+        },
+        {
+          "label": "海運能源訊號",
+          "sub": "從航跡異常與能源波動抓早期徵兆",
+          "tag": "指標",
+          "metric": "51 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "機器可讀格式",
+          "sub": "將原始訊號收斂成模型判讀指標",
+          "tag": "結構化",
+          "metric": "3 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "搶先亮燈預警",
+          "sub": "在新聞發酵前就完成風險定位",
+          "tag": "領先",
+          "metric": "1 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "領先指標思維",
+      "callout_body": "不靠被動刷推播，在事件變成頭條前就先收到訊號。",
+      "code_lines": [
+        "Signals (Shipping + Energy + Conflict) -> Early Alert"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 運作原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "更棒的是整個專案用 TypeScript 寫成",
+        "完全開源，最新 PR 也剛修完好幾個安全性跟",
+        "MCP 連線穩定度問題",
+        "原理搞清楚之後",
+        "接下來我們馬上進入實戰",
+        "直接把這座雷達塔臺架到你的電腦上跑起來"
+      ],
+      "spoken_clauses": [
+        "更棒的是整個專案用TypeScript寫成",
+        "完全開源，最新PR也剛修完好幾個安全性跟",
+        "MCP連線穩定度問題",
+        "原理搞清楚之後",
+        "接下來我們馬上進入實戰",
+        "直接把這座雷達塔臺架到你的電腦上跑起來"
+      ],
+      "spoken_paragraph": "更棒的是整個專案用TypeScript寫成、完全開源，最新PR也剛修完好幾個安全性跟MCP連線穩定度問題。原理搞清楚之後，接下來我們馬上進入實戰，直接把這座雷達塔臺架到你的電腦上跑起來！",
+      "visual_title": "TypeScript 開源與近期修復",
+      "visual_subtitle": "近期 PR 強化安全與 MCP 連線，準備開架",
+      "badge_text": "PR #12076 & #12074",
+      "nodes": [
+        {
+          "label": "TypeScript",
+          "sub": "全專案採用現代前端與後端語言開發",
+          "tag": "技術棧",
+          "metric": "51 Forks",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "安全性修復",
+          "sub": "PR #12076 清理既有安全風險專案",
+          "tag": "資安",
+          "metric": "PR #12076",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 連線修復",
+          "sub": "PR #12074 提升外部客戶端連線穩定",
+          "tag": "穩定度",
+          "metric": "PR #12074",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "本機架設實戰",
+          "sub": "懂原理後立刻在自己電腦啟動塔臺",
+          "tag": "下一步",
+          "metric": "91,574 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "穩定度持續進化",
+      "callout_body": "全開源透明維護，安全漏洞與 MCP 連線剛完成修復。",
+      "code_lines": [
+        "#12076 fix(security): clear open CVEs",
+        "#12074 fix(mcp): connect MCP clients"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Worldmonitor, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "好，現在我們正式切進這集的真實工作案例",
+        "想像你是一家電子零組件公司的採購窗口",
+        "每天要盯緊紅海、麻六甲海峽這些關鍵航線",
+        "還有東南亞跟華南供應商產區的突發狀況",
+        "只要哪裡卡關就得立刻啟動備援"
+      ],
+      "spoken_clauses": [
+        "好，現在我們正式切進這集的真實工作案例",
+        "想像你是一家電子零組件公司的採購窗口",
+        "每天要盯緊紅海、麻六甲海峽這些關鍵航線",
+        "還有東南亞跟華南供應商產區的突發狀況",
+        "只要哪裡卡關就得立刻啟動備援"
+      ],
+      "spoken_paragraph": "好，現在我們正式切進這集的真實工作案例！想像你是一家電子零組件公司的採購窗口，每天要盯緊紅海、麻六甲海峽這些關鍵航線，還有東南亞跟華南供應商產區的突發狀況，只要哪裡卡關就得立刻啟動備援。",
+      "visual_title": "採購窗口的日常監控清單",
+      "visual_subtitle": "緊盯紅海麻六甲航線，顧好東南亞華南產區",
+      "badge_text": "電子零組件供應鏈",
+      "nodes": [
+        {
+          "label": "紅海關鍵航線",
+          "sub": "地緣衝突高發區，影響歐亞交期",
+          "tag": "航道",
+          "metric": "3 ★",
+          "icon": "maps",
+          "trend": "down"
+        },
+        {
+          "label": "麻六甲海峽",
+          "sub": "亞洲零組件海運必經咽喉要道",
+          "tag": "航道",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "東南亞與華南",
+          "sub": "電子零組件主要供應商生產聚落",
+          "tag": "產區",
+          "metric": "91,574 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "即時啟動備援",
+          "sub": "提前發現卡關才能及時調度料源",
+          "tag": "目標",
+          "metric": "14,243 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "斷鏈即時備援",
+      "callout_body": "航線與產區一旦出現異常，必須第一時間啟動備援。",
+      "code_lines": [
+        "Chokepoints: Red Sea, Strait of Malacca",
+        "Regions: SE Asia & South China suppliers"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前做這件事真的超累",
+        "早上八點進公司就要開五六個網站輪流看",
+        "有時候漏掉一條航運改道快訊",
+        "下午交期就整個大延誤",
+        "今天我們就把 Worldmonitor 裝起來",
+        "從零跑通你的第一個即時供應鏈異常查詢"
+      ],
+      "spoken_clauses": [
+        "以前做這件事真的超累",
+        "早上八點進公司就要開五六個網站輪流看",
+        "有時候漏掉一條航運改道快訊",
+        "下午交期就整個大延誤",
+        "今天我們就把Worldmonitor裝起來",
+        "從零跑通你的第一個即時供應鏈異常查詢"
+      ],
+      "spoken_paragraph": "以前做這件事真的超累，早上八點進公司就要開五六個網站輪流看，有時候漏掉一條航運改道快訊，下午交期就整個大延誤。今天我們就把Worldmonitor裝起來，從零跑通你的第一個即時供應鏈異常查詢！",
+      "visual_title": "告別五六個網站輪流盯",
+      "visual_subtitle": "避免漏看改道快訊，從零跑通供應鏈異常查詢",
+      "badge_text": "從零開始本機實作",
+      "nodes": [
+        {
+          "label": "早八多開分頁",
+          "sub": "每天手動切換五六個網站疲於奔命",
+          "tag": "痛點",
+          "metric": "5-6 網站",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "漏看改道快訊",
+          "sub": "錯失一條航運通知就害下午交期延誤",
+          "tag": "風險",
+          "metric": "91,574 ★",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "即時異常查詢",
+          "sub": "從零安裝並跑通第一個供應鏈查詢",
+          "tag": "目標",
+          "metric": "14,243 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人工巡檢的痛點",
+      "callout_body": "多開分頁容易漏訊號，整合工具才能守住交期。",
+      "code_lines": [
+        "Before: 08:00 手動開 5-6 個網站輪流查",
+        "After:  Worldmonitor 單一介面即時查異常"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "excited",
+      "clauses": [
+        "安裝其實比你想像中簡單非常多",
+        "官方直接提供了一行終端機安裝腳本",
+        "只要打開電腦終端機貼上官方的",
+        "install 腳本指令並執行",
+        "它就會自動幫你把環境拉下來",
+        "完全不用自己慢慢折騰一堆相依套件"
+      ],
+      "spoken_clauses": [
+        "安裝其實比你想像中簡單非常多",
+        "官方直接提供了一行終端機安裝腳本",
+        "只要打開電腦終端機貼上官方的",
+        "install腳本指令並執行",
+        "它就會自動幫你把環境拉下來",
+        "完全不用自己慢慢折騰一堆相依套件"
+      ],
+      "spoken_paragraph": "安裝其實比你想像中簡單非常多！官方直接提供了一行終端機安裝腳本，只要打開電腦終端機貼上官方的install腳本指令並執行，它就會自動幫你把環境拉下來，完全不用自己慢慢折騰一堆相依套件。",
+      "visual_title": "方法一：官方一行腳本安裝",
+      "visual_subtitle": "貼上終端機指令自動拉環境，免折騰相依套件",
+      "badge_text": "最快上手安裝法",
+      "nodes": [
+        {
+          "label": "打開電腦終端",
+          "sub": "不需複雜前置設定，開終端機即可",
+          "tag": "步驟 1",
+          "metric": "91,574 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "一行安裝腳本",
+          "sub": "執行官方 install.sh 自動下載建置",
+          "tag": "步驟 2",
+          "metric": "1 行指令",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "免折騰相依包",
+          "sub": "腳本自動補齊執行環境省去踩坑",
+          "tag": "優點",
+          "metric": "76 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一鍵自動建置",
+      "callout_body": "打開終端機貼上官方腳本，自動處理環境與相依套件。",
+      "code_lines": [
+        "curl -fsSL https://www.worldmonitor.app/install.sh | bash"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "如果你習慣自己掌握專案原始碼",
+        "也可以用標準開源流程：先把 koala73 的",
+        "worldmonitor 儲存庫用 git clone 下來",
+        "切換進資料夾跑一次 npm install",
+        "大概一兩分鐘就把所有套件裝齊了"
+      ],
+      "spoken_clauses": [
+        "如果你習慣自己掌握專案原始碼",
+        "也可以用標準開源流程：先把koala七十三的",
+        "worldmonitor儲存庫用git clone下來",
+        "切換進資料夾跑一次NPM install",
+        "大概一兩分鐘就把所有套件裝齊了"
+      ],
+      "spoken_paragraph": "如果你習慣自己掌握專案原始碼，也可以用標準開源流程：先把koala七十三的worldmonitor儲存庫用git clone下來，切換進資料夾跑一次NPM install，大概一兩分鐘就把所有套件裝齊了。",
+      "visual_title": "方法二：Git 原始碼安裝",
+      "visual_subtitle": "clone 儲存庫後跑 npm install，兩分鐘裝齊",
+      "badge_text": "開發者自控流程",
+      "nodes": [
+        {
+          "label": "git clone 下載",
+          "sub": "把 koala73/worldmonitor 完整拉回",
+          "tag": "步驟 1",
+          "metric": "14,243 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "切換專案目錄",
+          "sub": "使用 cd worldmonitor 進入工作路徑",
+          "tag": "步驟 2",
+          "metric": "76 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "npm install",
+          "sub": "約一兩分鐘自動安裝完整相依套件",
+          "tag": "步驟 3",
+          "metric": "1-2 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三條指令裝齊",
+      "callout_body": "依序 clone、進資料夾、執行 npm install 即可完成。",
+      "code_lines": [
+        "git clone https://github.com/koala73/worldmonitor.git",
+        "cd worldmonitor",
+        "npm install"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "裝好後，跑 npm run dev 就能開綜合版",
+        "但做電子採購我更推薦分眾視圖",
+        "輸入 npm run dev:tech 會開科技專版",
+        "跑 npm run dev:finance 則是金融市場視圖",
+        "資訊乾淨非常多"
+      ],
+      "spoken_clauses": [
+        "裝好後，跑NPM run dev就能開綜合版",
+        "但做電子採購我更推薦分眾視圖",
+        "輸入NPM run dev:tech會開科技專版",
+        "跑NPM run dev:finance則是金融市場視圖",
+        "資訊乾淨非常多"
+      ],
+      "spoken_paragraph": "裝好後，跑NPM run dev就能開綜合版，但做電子採購我更推薦分眾視圖！輸入NPM run dev:tech會開科技專版，跑NPM run dev:finance則是金融市場視圖，資訊乾淨非常多。",
+      "visual_title": "啟動分眾產業專用視圖",
+      "visual_subtitle": "切換 tech 與 finance 專版，畫面更乾淨",
+      "badge_text": "npm run dev:tech",
+      "nodes": [
+        {
+          "label": "綜合版主畫面",
+          "sub": "執行 npm run dev 開啟完整全球視圖",
+          "tag": "預設",
+          "metric": "76 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "科技產業專版",
+          "sub": "跑 dev:tech 聚焦電子供應鏈與科技",
+          "tag": "推薦",
+          "metric": "51 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "金融市場視圖",
+          "sub": "跑 dev:finance 同步監控報價與匯市",
+          "tag": "進階",
+          "metric": "3 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "採購推薦專版",
+      "callout_body": "直接啟動科技或金融專版，濾掉無關雜訊效率更高。",
+      "code_lines": [
+        "npm run dev          # 綜合版",
+        "npm run dev:tech     # 科技專版",
+        "npm run dev:finance  # 金融市場視圖"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "畫面跑起來別急著關",
+        "重頭戲是把內建 MCP 接進 Claude Code",
+        "只要在 MCP 設定檔加上",
+        "Worldmonitor 本機端點",
+        "重開對話視窗，看到工具清單亮起綠燈",
+        "就代表那條塔臺內線電話接通了"
+      ],
+      "spoken_clauses": [
+        "畫面跑起來別急著關",
+        "重頭戲是把內建MCP接進Claude Code",
+        "只要在MCP設定檔加上",
+        "Worldmonitor本機端點",
+        "重開對話視窗，看到工具清單亮起綠燈",
+        "就代表那條塔臺內線電話接通了"
+      ],
+      "spoken_paragraph": "畫面跑起來別急著關，重頭戲是把內建MCP接進Claude Code！只要在MCP設定檔加上Worldmonitor本機端點，重開對話視窗，看到工具清單亮起綠燈，就代表那條塔臺內線電話接通了。",
+      "visual_title": "把 MCP 接進 Claude Code",
+      "visual_subtitle": "設定本機端點並重開視窗，亮綠燈即接通內線",
+      "badge_text": "MCP 端點綠燈驗證",
+      "nodes": [
+        {
+          "label": "開啟 MCP 設定",
+          "sub": "在 Claude Code 設定檔新增伺服器專",
+          "tag": "步驟 1",
+          "metric": "51 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "填入本機端點",
+          "sub": "指向正在執行的 Worldmonitor MCP",
+          "tag": "步驟 2",
+          "metric": "3 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "重開對話視窗",
+          "sub": "讓 Claude Code 重新載入最新工具清",
+          "tag": "步驟 3",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "確認工具綠燈",
+          "sub": "清單亮起綠燈代表塔臺內線正式接通",
+          "tag": "驗證",
+          "metric": "91,574 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "接通 AI 內線",
+      "callout_body": "填入本機端點、重開視窗確認工具亮綠燈即完工。",
+      "code_lines": [
+        "// MCP config: 新增 worldmonitor 本機端點",
+        "// 重開 Claude Code 確認工具清單亮綠燈"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這時候我們馬上丟第一個實測任務給它",
+        "請幫我檢查紅海跟麻六甲海峽最近",
+        "24 小時有沒有航運咽喉異常或衝突升溫",
+        "並標出可能影響電子零組件海運交期的事件",
+        "你會看到它立刻呼叫 MCP",
+        "幾秒鐘就把即時數據抓回來"
+      ],
+      "spoken_clauses": [
+        "這時候我們馬上丟第一個實測任務給它",
+        "請幫我檢查紅海跟麻六甲海峽最近",
+        "二十四小時有沒有航運咽喉異常或衝突升溫",
+        "並標出可能影響電子零組件海運交期的事件",
+        "你會看到它立刻呼叫MCP",
+        "幾秒鐘就把即時數據抓回來"
+      ],
+      "spoken_paragraph": "這時候我們馬上丟第一個實測任務給它：請幫我檢查紅海跟麻六甲海峽最近二十四小時有沒有航運咽喉異常或衝突升溫，並標出可能影響電子零組件海運交期的事件。你會看到它立刻呼叫MCP，幾秒鐘就把即時數據抓回來！",
+      "visual_title": "首發實測：查航運咽喉異常",
+      "visual_subtitle": "用自然語言觸發 MCP 秒抓紅海與麻六甲情報",
+      "badge_text": "MCP 即時連線實測",
+      "nodes": [
+        {
+          "label": "紅海麻六甲鎖定",
+          "sub": "鎖定關鍵航運咽喉與衝突升溫點",
+          "tag": "監控海域",
+          "metric": "24H 即時",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 即時呼叫",
+          "sub": "自動串接世界監控即時情報介面",
+          "tag": "工具觸發",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "零組件交期標記",
+          "sub": "自動篩出影響電子料件海運事件",
+          "tag": "衝擊分析",
+          "metric": "91,574 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "即時衝突驗證",
+          "sub": "直接比對最新航運與地緣異常訊號",
+          "tag": "情報回傳",
+          "metric": "14,243 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "秒抓即時航運數據",
+      "callout_body": "丟出自然語言指令，幾秒內鎖定影響交期的衝突事件",
+      "code_lines": [
+        "/mcp worldmonitor",
+        "檢查紅海與麻六甲海峽最近 24 小時航運咽喉異常",
+        "標記可能影響電子零組件海運交期的衝突升溫事件"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Worldmonitor 安裝設定",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "看到這邊你可能已經覺得超順手了",
+        "對吧，先別高興得太早",
+        "實測跑通第一次查詢只是暖身",
+        "如果你沒有建立正確的使用邊界",
+        "接下來餵越多情報給 AI",
+        "它反而越容易胡言亂語",
+        "下一章我們馬上來拆解四個關鍵基本功"
+      ],
+      "spoken_clauses": [
+        "看到這邊你可能已經覺得超順手了",
+        "對吧，先別高興得太早",
+        "實測跑通第一次查詢只是暖身",
+        "如果你沒有建立正確的使用邊界",
+        "接下來餵越多情報給AI",
+        "它反而越容易胡言亂語",
+        "下一章我們馬上來拆解四個關鍵基本功"
+      ],
+      "spoken_paragraph": "看到這邊你可能已經覺得超順手了，對吧？先別高興得太早！實測跑通第一次查詢只是暖身，如果你沒有建立正確的使用邊界，接下來餵越多情報給AI，它反而越容易胡言亂語。下一章我們馬上來拆解四個關鍵基本功。",
+      "visual_title": "跑通只是暖身：建立邊界",
+      "visual_subtitle": "沒設好邊界前餵越多情報越容易失真",
+      "badge_text": "過載幻覺風險警示",
+      "nodes": [
+        {
+          "label": "首次查詢跑通",
+          "sub": "成功接通即時數據只是基礎暖身",
+          "tag": "起步階段",
+          "metric": "Step 1",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "情報過載失真",
+          "sub": "毫無過濾塞入訊號容易胡言亂語",
+          "tag": "常見陷阱",
+          "metric": "91,574 ★",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "四大使用邊界",
+          "sub": "先定規則與範圍再放手讓 AI",
+          "tag": "進階解法",
+          "metric": "4 項基本功",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先立規矩再餵情報",
+      "callout_body": "缺乏邊界控管時，情報量暴增反而會拉低研判準確率",
+      "code_lines": [
+        "# 情報餵入量暴增且無邊界控管 → 雜訊干擾與幻覺上升",
+        "# 解法：先建立 4 項 MCP 實戰基本功"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人剛接通 Worldmonitor 的 MCP",
+        "興奮到把整個公司資料夾跟",
+        "所有圖層一次全丟給 AI",
+        "結果產出來的風險報告又長又沒重點",
+        "想要讓 AI 真的像資深採購幕僚一樣靠譜",
+        "以下四個基本功你一定要先打穩"
+      ],
+      "spoken_clauses": [
+        "很多人剛接通Worldmonitor的MCP",
+        "興奮到把整個公司資料夾跟",
+        "所有圖層一次全丟給AI",
+        "結果產出來的風險報告又長又沒重點",
+        "想要讓AI真的像資深採購幕僚一樣靠譜",
+        "以下四個基本功你一定要先打穩"
+      ],
+      "spoken_paragraph": "很多人剛接通Worldmonitor的MCP，興奮到把整個公司資料夾跟所有圖層一次全丟給AI。結果產出來的風險報告又長又沒重點！想要讓AI真的像資深採購幕僚一樣靠譜，以下四個基本功你一定要先打穩。",
+      "visual_title": "駕馭 MCP 的四個基本功",
+      "visual_subtitle": "別把公司檔案跟全圖層一次倒給 AI",
+      "badge_text": "資深採購幕僚調校法",
+      "nodes": [
+        {
+          "label": "劃清資料夾邊界",
+          "sub": "隔離工作目錄避免誤讀無關檔案",
+          "tag": "基本功 1",
+          "metric": "91,574 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "精準篩選圖層",
+          "sub": "鎖定關鍵圖層不讓雜訊稀釋重點",
+          "tag": "基本功 2",
+          "metric": "14,243 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀權限控管",
+          "sub": "保護原始採購單不被模型隨意改寫",
+          "tag": "基本功 3",
+          "metric": "76 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "寫入規則手冊",
+          "sub": "透過 CLAUDE.md 固定報告格式",
+          "tag": "基本功 4",
+          "metric": "51 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "聚焦才像專業幕僚",
+      "callout_body": "全盤餵料只會換來冗長廢話，打穩四招才能精準研判",
+      "code_lines": [
+        "# 錯誤示範：開放整個公司資料夾 + 載入全部 45 個圖層",
+        "# 正確做法：邊界隔離 + 精準 Context + 唯讀 + CLAUDE.md"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一個基本功是劃清資料夾邊界",
+        "你可以把它想成幫新進助理準備一張專屬辦公桌",
+        "只放這次要查的採購清單跟產區名單",
+        "不要把整間公司的檔案櫃鑰匙全交給他",
+        "專門開一個 supply-chain",
+        "資料夾來啟動 Agent，安全又乾淨"
+      ],
+      "spoken_clauses": [
+        "第一個基本功是劃清資料夾邊界",
+        "你可以把它想成幫新進助理準備一張專屬辦公桌",
+        "只放這次要查的採購清單跟產區名單",
+        "不要把整間公司的檔案櫃鑰匙全交給他",
+        "專門開一個supply chain",
+        "資料夾來啟動Agent，安全又乾淨"
+      ],
+      "spoken_paragraph": "第一個基本功是劃清資料夾邊界。你可以把它想成幫新進助理準備一張專屬辦公桌，只放這次要查的採購清單跟產區名單，不要把整間公司的檔案櫃鑰匙全交給他。專門開一個supply chain資料夾來啟動Agent，安全又乾淨！",
+      "visual_title": "基本功一：劃清資料夾邊界",
+      "visual_subtitle": "開專屬工作目錄，像替助理備妥獨立辦公桌",
+      "badge_text": "工作區隔離原則",
+      "nodes": [
+        {
+          "label": "獨立工作資料夾",
+          "sub": "建立 supply-chain 專屬空間啟動",
+          "tag": "實體隔離",
+          "metric": "14,243 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "採購產區清單",
+          "sub": "桌上只放本次任務必要的參考文件",
+          "tag": "最小範圍",
+          "metric": "76 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕全域存取",
+          "sub": "不把整間公司檔案櫃鑰匙交給 AI",
+          "tag": "資安防線",
+          "metric": "51 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專屬目錄安全乾淨",
+      "callout_body": "只放採購清單與產區名單，絕不交出整間公司檔案鑰匙",
+      "code_lines": [
+        "mkdir supply-chain && cd supply-chain",
+        "ls -la  # 僅放入 vendors.csv 與 regions.md",
+        "claude  # 在隔離資料夾內啟動 Agent"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "第二個基本功是 Context 的精準餵法",
+        "什麼叫 Context",
+        "白話講就是你開會前遞給助理的那疊簡報紙",
+        "如果這疊紙塞了 45 個圖層的全部原始紀錄",
+        "助理看兩頁就頭暈了",
+        "反而會把真正攸關交期的海運預警給看漏掉"
+      ],
+      "spoken_clauses": [
+        "第二個基本功是Context的精準餵法",
+        "什麼叫Context",
+        "白話講就是你開會前遞給助理的那疊簡報紙",
+        "如果這疊紙塞了四十五個圖層的全部原始紀錄",
+        "助理看兩頁就頭暈了",
+        "反而會把真正攸關交期的海運預警給看漏掉"
+      ],
+      "spoken_paragraph": "第二個基本功是Context的精準餵法。什麼叫Context？白話講就是你開會前遞給助理的那疊簡報紙！如果這疊紙塞了四十五個圖層的全部原始紀錄，助理看兩頁就頭暈了，反而會把真正攸關交期的海運預警給看漏掉。",
+      "visual_title": "基本功二：精準餵 Context",
+      "visual_subtitle": "塞滿 45 圖層只會漏看海運預警",
+      "badge_text": "45 個圖層過載風險",
+      "nodes": [
+        {
+          "label": "會前簡報紙比喻",
+          "sub": "就像開會前遞給助理的參考簡報紙",
+          "tag": "白話拆解",
+          "metric": "76 ★",
+          "icon": "notion",
+          "trend": "neutral"
+        },
+        {
+          "label": "45 圖層過載",
+          "sub": "一次塞入全部原始紀錄讓判斷失焦",
+          "tag": "雜訊陷阱",
+          "metric": "45 Layers",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "海運預警遺漏",
+          "sub": "雜訊太多容易漏掉攸關交期的訊號",
+          "tag": "實戰後果",
+          "metric": "3 ★",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "塞太滿反而看漏",
+      "callout_body": "一次倒進 45 個圖層原始紀錄，關鍵交期預警會被淹沒",
+      "code_lines": [
+        "# 全開狀態：45 個資料圖層 + 435 個新聞源全部塞入",
+        "# 風險：關鍵海運預警遭大量非相關事件稀釋"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "所以我自己在跑電子零組件採購案例時",
+        "一定會明確指定過濾條件",
+        "只抓海運咽喉，能源價格跟特定產區的衝突這三個圖層",
+        "時間鎖在最近 24 小時內",
+        "餵進去的 Context 越精煉",
+        "AI 抓出來的風險判斷就越銳利"
+      ],
+      "spoken_clauses": [
+        "所以我自己在跑電子零組件採購案例時",
+        "一定會明確指定過濾條件",
+        "只抓海運咽喉，能源價格跟特定產區的衝突這三個圖層",
+        "時間鎖在最近二十四小時內",
+        "餵進去的Context越精煉",
+        "AI抓出來的風險判斷就越銳利"
+      ],
+      "spoken_paragraph": "所以我自己在跑電子零組件採購案例時，一定會明確指定過濾條件：只抓海運咽喉、能源價格跟特定產區的衝突這三個圖層，時間鎖在最近二十四小時內。餵進去的Context越精煉，AI抓出來的風險判斷就越銳利！",
+      "visual_title": "三圖層加 24H 精準過濾",
+      "visual_subtitle": "明確縮小抓取範圍，AI 風險研判立刻變銳利",
+      "badge_text": "3 圖層 × 24 小時鎖定",
+      "nodes": [
+        {
+          "label": "海運咽喉圖層",
+          "sub": "專盯紅海麻六甲等關鍵航道壅塞",
+          "tag": "圖層 1",
+          "metric": "51 Forks",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "能源價格圖層",
+          "sub": "追蹤油氣波動對運費與製程影響",
+          "tag": "圖層 2",
+          "metric": "3 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "產區衝突圖層",
+          "sub": "聚焦供應商所在地的地緣突發事件",
+          "tag": "圖層 3",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定近 24 小時",
+          "sub": "嚴格限縮時間窗只抓最新有效變動",
+          "tag": "時效過濾",
+          "metric": "24H 視窗",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資訊越精煉越銳利",
+      "callout_body": "鎖定海運、能源與產區衝突三圖層，排除多餘雜訊幹擾",
+      "code_lines": [
+        "layers: [shipping_chokepoints, energy, regional_conflicts]",
+        "window: 24h",
+        "scope: 電子零組件供應鏈交期風險評估"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功超容易被忽略",
+        "叫做唯讀權限控管",
+        "聽起來很硬，其實就像銀行帳戶的查詢卡",
+        "只能看餘額、不能轉帳",
+        "我們讓 AI 透過 MCP 讀取 Worldmonitor",
+        "也只開放它讀取本地供應商表",
+        "絕對不讓它隨便改寫你的主採購單"
+      ],
+      "spoken_clauses": [
+        "第三個基本功超容易被忽略",
+        "叫做唯讀權限控管",
+        "聽起來很硬，其實就像銀行帳戶的查詢卡",
+        "只能看餘額、不能轉帳",
+        "我們讓AI透過MCP讀取Worldmonitor",
+        "也只開放它讀取本地供應商表",
+        "絕對不讓它隨便改寫你的主採購單"
+      ],
+      "spoken_paragraph": "第三個基本功超容易被忽略，叫做唯讀權限控管。聽起來很硬，其實就像銀行帳戶的查詢卡，只能看餘額、不能轉帳！我們讓AI透過MCP讀取Worldmonitor，也只開放它讀取本地供應商表，絕對不讓它隨便改寫你的主採購單。",
+      "visual_title": "基本功三：唯讀權限控管",
+      "visual_subtitle": "像銀行查詢卡只能看餘額不能轉帳",
+      "badge_text": "最小權限安全原則",
+      "nodes": [
+        {
+          "label": "銀行查詢卡比喻",
+          "sub": "只能檢視帳戶餘額絕對不能轉帳",
+          "tag": "白話比喻",
+          "metric": "3 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "讀取情報與清單",
+          "sub": "僅授權查 Worldmonitor 與供應商表",
+          "tag": "允許動作",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死主採購單",
+          "sub": "禁止模型直接修改核心採購主檔",
+          "tag": "保護目標",
+          "metric": "91,574 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只准查詢禁止改寫",
+      "callout_body": "開放讀取即時情報與供應商表，鎖死主採購單寫入權限",
+      "code_lines": [
+        "# 權限設計：Worldmonitor MCP (Read-Only)",
+        "# 本地檔案：suppliers.csv (Read-Only) / master_po.xlsx (Locked)"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "所有產出的風險摘要跟備援建議",
+        "我都會要求它獨立寫進一個",
+        "reports 子資料夾的新檔案裡",
+        "跟原始報價單完全隔離",
+        "這樣就算哪天模型抽風寫錯數字",
+        "你原本辛苦維護的供應商主檔也毫髮無傷",
+        "心裡踏實很多"
+      ],
+      "spoken_clauses": [
+        "所有產出的風險摘要跟備援建議",
+        "我都會要求它獨立寫進一個",
+        "reports子資料夾的新檔案裡",
+        "跟原始報價單完全隔離",
+        "這樣就算哪天模型抽風寫錯數字",
+        "你原本辛苦維護的供應商主檔也毫髮無傷",
+        "心裡踏實很多"
+      ],
+      "spoken_paragraph": "所有產出的風險摘要跟備援建議，我都會要求它獨立寫進一個reports子資料夾的新檔案裡，跟原始報價單完全隔離。這樣就算哪天模型抽風寫錯數字，你原本辛苦維護的供應商主檔也毫髮無傷，心裡踏實很多！",
+      "visual_title": "輸出隔離進獨立報告夾",
+      "visual_subtitle": "報告與原始報價單完全隔離保平安",
+      "badge_text": "讀寫分離實戰架構",
+      "nodes": [
+        {
+          "label": "原始報價單保護",
+          "sub": "核心供應商主檔完全隔離絕不覆蓋",
+          "tag": "唯讀來源",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "報告獨立子目錄",
+          "sub": "每次風險摘要與備援都存成全新檔案",
+          "tag": "寫入隔離",
+          "metric": "91,574 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "容錯防呆機制",
+          "sub": "就算模型算錯數字也不汙染既有資料",
+          "tag": "實戰安心",
+          "metric": "14,243 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "抽風也不傷主檔",
+      "callout_body": "強制將摘要寫入獨立子資料夾，確保原始報價單零風險",
+      "code_lines": [
+        "supply-chain/",
+        "├── quotes_master.csv      # 原始報價單（唯讀保護）",
+        "└── reports/2026-12-07.md  # AI 產出摘要（獨立新檔）"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "最後第四個基本功",
+        "就是把這套規矩寫進專案根目錄的",
+        "CLAUDE.md 規則檔裡",
+        "你可以把它當成部門的新人入職手冊",
+        "裡面寫清楚簡報固定分三段",
+        "紅燈急件、受影響料號跟建議備援方案",
+        "以後每次啟動它都會自動照表操課"
+      ],
+      "spoken_clauses": [
+        "最後第四個基本功",
+        "就是把這套規矩寫進專案根目錄的",
+        "Claude點MD規則檔裡",
+        "你可以把它當成部門的新人入職手冊",
+        "裡面寫清楚簡報固定分三段",
+        "紅燈急件、受影響料號跟建議備援方案",
+        "以後每次啟動它都會自動照表操課"
+      ],
+      "spoken_paragraph": "最後第四個基本功，就是把這套規矩寫進專案根目錄的Claude點MD規則檔裡！你可以把它當成部門的新人入職手冊，裡面寫清楚簡報固定分三段：紅燈急件、受影響料號跟建議備援方案，以後每次啟動它都會自動照表操課。",
+      "visual_title": "基本功四：寫入規則手冊",
+      "visual_subtitle": "像部門新人入職手冊，固定三段格式照表操課",
+      "badge_text": "CLAUDE.md 規則持久化",
+      "nodes": [
+        {
+          "label": "新人入職手冊",
+          "sub": "放專案根目錄啟動即自動載入規則",
+          "tag": "規則中樞",
+          "metric": "91,574 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "紅燈急件清單",
+          "sub": "第一段先列出最迫切的供應鏈異常",
+          "tag": "簡報段 1",
+          "metric": "14,243 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "受影響料號對照",
+          "sub": "第二段明確標出波及的電子零組件",
+          "tag": "簡報段 2",
+          "metric": "76 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "建議備援方案",
+          "sub": "第三段直接給出可執行的替代對策",
+          "tag": "簡報段 3",
+          "metric": "51 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "每次啟動照表操課",
+      "callout_body": "把格式與邊界寫死在根目錄規則檔，省去重複提醒成本",
+      "code_lines": [
+        "# CLAUDE.md",
+        "## 簡報固定三段輸出",
+        "1. 紅燈急件  2. 受影響料號  3. 建議備援方案"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 MCP 四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "做到這四步，你的採購情報助手就已經從",
+        "玩具變成穩定可用的工具了",
+        "不過現在還是得靠你每天手動打開來問它",
+        "對吧，下一章我們直接進階",
+        "教你怎麼把這套巡檢流程包成 Skill 加上排程",
+        "每天開盤前自動把早報送到你手上"
+      ],
+      "spoken_clauses": [
+        "做到這四步，你的採購情報助手就已經從",
+        "玩具變成穩定可用的工具了",
+        "不過現在還是得靠你每天手動打開來問它",
+        "對吧，下一章我們直接進階",
+        "教你怎麼把這套巡檢流程包成Skill加上排程",
+        "每天開盤前自動把早報送到你手上"
+      ],
+      "spoken_paragraph": "做到這四步，你的採購情報助手就已經從玩具變成穩定可用的工具了。不過現在還是得靠你每天手動打開來問它，對吧？下一章我們直接進階，教你怎麼把這套巡檢流程包成Skill加上排程，每天開盤前自動把早報送到你手上！",
+      "visual_title": "從手動提問進化自動早報",
+      "visual_subtitle": "下一步接 Skill 與排程解放雙手",
+      "badge_text": "手動巡檢 → 自動早報",
+      "nodes": [
+        {
+          "label": "穩定採購工具",
+          "sub": "四招到位後情報助手正式脫離玩具期",
+          "tag": "當前進度",
+          "metric": "4 招完成",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "封裝成 Skill",
+          "sub": "把固定巡檢步驟收斂成可重用腳本",
+          "tag": "進階步驟",
+          "metric": "76 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "開盤前自動排程",
+          "sub": "免去每天手動提問定時自動送達早報",
+          "tag": "下章預告",
+          "metric": "51 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開盤前自動送早報",
+      "callout_body": "四個基本功讓助手穩定可用，封裝排程後免手動天天查",
+      "code_lines": [
+        "# Before: 每天手動開啟 → 輸入提示詞 → 等待回傳",
+        "# After:  Skill SOP + 定時排程 → 開盤前自動產出早報"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "前半段我們已經把資料夾邊界",
+        "唯讀權限跟 CLAUDE.md 規則都設好了",
+        "但每天早上自己手動敲指令還是太累",
+        "這章我們直接進入實戰最香的一步",
+        "把電子零組件的供應鏈巡檢",
+        "打包成一個可以自動起床幫你跑的早報工作流"
+      ],
+      "spoken_clauses": [
+        "前半段我們已經把資料夾邊界",
+        "唯讀權限跟Claude點MD規則都設好了",
+        "但每天早上自己手動敲指令還是太累",
+        "這章我們直接進入實戰最香的一步",
+        "把電子零組件的供應鏈巡檢",
+        "打包成一個可以自動起床幫你跑的早報工作流"
+      ],
+      "spoken_paragraph": "前半段我們已經把資料夾邊界、唯讀權限跟Claude點MD規則都設好了。但每天早上自己手動敲指令還是太累！這章我們直接進入實戰最香的一步：把電子零組件的供應鏈巡檢，打包成一個可以自動起床幫你跑的早報工作流。",
+      "visual_title": "打造自動起床的早報流程",
+      "visual_subtitle": "免去每天早上敲指令，自動完成電子料件巡檢",
+      "badge_text": "供應鏈早報自動化",
+      "nodes": [
+        {
+          "label": "基礎防護就緒",
+          "sub": "目錄邊界與唯讀規則皆已設定完成",
+          "tag": "前置地基",
+          "metric": "76 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "終結手動敲指令",
+          "sub": "不必每天早上重複貼提示詞查情報",
+          "tag": "效率升級",
+          "metric": "51 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "零組件自動巡檢",
+          "sub": "針對電子供應鏈定時掃描最新異常",
+          "tag": "核心任務",
+          "metric": "3 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "早報自動工作流",
+          "sub": "系統自動起床跑完並輸出結構摘要",
+          "tag": "實戰成果",
+          "metric": "1 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免手動自動跑巡檢",
+      "callout_body": "整合邊界、權限與規則檔，讓工作流每天定時自動巡檢",
+      "code_lines": [
+        "# 基礎設施就緒：隔離目錄 + 唯讀權限 + CLAUDE.md",
+        "# 本章目標：封裝 Skill + 排程觸發 → 自動產出供應鏈早報"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "先講怎麼把重複動作收斂起來",
+        "你不用每次都貼一大段提示詞",
+        "只要在專案裡寫一份 Skill 腳本",
+        "把採購窗口最關心的紅海航線、關鍵港口",
+        "能源價格跟衝突圖層寫成固定步驟",
+        "AI 每次被叫醒就會照這份 SOP 執行"
+      ],
+      "spoken_clauses": [
+        "先講怎麼把重複動作收斂起來",
+        "你不用每次都貼一大段提示詞",
+        "只要在專案裡寫一份Skill腳本",
+        "把採購窗口最關心的紅海航線、關鍵港口",
+        "能源價格跟衝突圖層寫成固定步驟",
+        "AI每次被叫醒就會照這份SOP執行"
+      ],
+      "spoken_paragraph": "先講怎麼把重複動作收斂起來。你不用每次都貼一大段提示詞，只要在專案裡寫一份Skill腳本，把採購窗口最關心的紅海航線、關鍵港口、能源價格跟衝突圖層寫成固定步驟，AI每次被叫醒就會照這份SOP執行。",
+      "visual_title": "Skill 收斂固定巡檢步驟",
+      "visual_subtitle": "免貼長提示詞，將航線港口能源寫成固定 SOP",
+      "badge_text": "重複提示詞 SOP 化",
+      "nodes": [
+        {
+          "label": "紅海關鍵港口",
+          "sub": "固定追蹤航線咽喉與樞紐港口壅塞",
+          "tag": "監控項 1",
+          "metric": "51 Forks",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "能源價格波動",
+          "sub": "自動納入油電成本變動避免漏看",
+          "tag": "監控項 2",
+          "metric": "3 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "地緣衝突圖層",
+          "sub": "鎖定影響交期的區域衝突異常訊號",
+          "tag": "監控項 3",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "固定 SOP 腳本",
+          "sub": "每次被喚醒直接照步驟跑免貼長文",
+          "tag": "流程收斂",
+          "metric": "91,574 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "叫醒就照 SOP",
+      "callout_body": "把航線、港口與能源圖層寫成腳本，免每次重貼長指令",
+      "code_lines": [
+        "skills/supply-chain-brief/SKILL.md",
+        "step1: 查詢紅海航線與關鍵港口狀態",
+        "step2: 擷取能源價格與產區衝突圖層"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "什麼叫 Skill",
+        "白話講就是你幫新進助理寫好的標準作業手冊",
+        "裡面寫清楚要先透過 MCP 去查",
+        "Worldmonitor 哪幾個圖層",
+        "再比對你本地的供應商產區清單",
+        "最後固定輸出成風險等級跟備援方案兩個區塊"
+      ],
+      "spoken_clauses": [
+        "什麼叫Skill",
+        "白話講就是你幫新進助理寫好的標準作業手冊",
+        "裡面寫清楚要先透過MCP去查",
+        "Worldmonitor哪幾個圖層",
+        "再比對你本地的供應商產區清單",
+        "最後固定輸出成風險等級跟備援方案兩個區塊"
+      ],
+      "spoken_paragraph": "什麼叫Skill？白話講就是你幫新進助理寫好的標準作業手冊，裡面寫清楚要先透過MCP去查Worldmonitor哪幾個圖層、再比對你本地的供應商產區清單。最後固定輸出成風險等級跟備援方案兩個區塊。",
+      "visual_title": "白話拆解：什麼是 Skill？",
+      "visual_subtitle": "像給助理的作業手冊，明訂查資料到輸出",
+      "badge_text": "Skill 標準作業手冊",
+      "nodes": [
+        {
+          "label": "標準作業手冊",
+          "sub": "把操作邏輯寫成固定指令供重複呼叫",
+          "tag": "白話比喻",
+          "metric": "3 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "查指定情報圖層",
+          "sub": "先透過 MCP 抓取對應的即時圖層",
+          "tag": "Step 1",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "比對本地產區表",
+          "sub": "核對哪些供應商與料號落在風險區",
+          "tag": "Step 2",
+          "metric": "91,574 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "風險與備援區塊",
+          "sub": "固定產出風險分級與具體備援對策",
+          "tag": "Step 3",
+          "metric": "14,243 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三步寫死標準流程",
+      "callout_body": "依序查即時圖層、比對本地產區表，固定產出兩大區塊",
+      "code_lines": [
+        "1. 透過 MCP 查詢指定 Worldmonitor 圖層",
+        "2. 交叉比對本地 suppliers_regions.csv 清單",
+        "3. 輸出固定區塊：[風險等級] + [備援方案]"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "光有手冊還不夠",
+        "真正的解放雙手要靠定時排程",
+        "我實測是設在每天早上 7 點 30 分",
+        "也就是亞洲股市開盤前",
+        "讓系統背景自動觸發這組 Skill",
+        "直接去抓 Worldmonitor",
+        "最新一輪的海運與地緣異常訊號"
+      ],
+      "spoken_clauses": [
+        "光有手冊還不夠",
+        "真正的解放雙手要靠定時排程",
+        "我實測是設在每天早上七點三十分",
+        "也就是亞洲股市開盤前",
+        "讓系統背景自動觸發這組Skill",
+        "直接去抓Worldmonitor",
+        "最新一輪的海運與地緣異常訊號"
+      ],
+      "spoken_paragraph": "光有手冊還不夠，真正的解放雙手要靠定時排程。我實測是設在每天早上七點三十分，也就是亞洲股市開盤前，讓系統背景自動觸發這組Skill，直接去抓Worldmonitor最新一輪的海運與地緣異常訊號。",
+      "visual_title": "07:30 排程自動抓訊號",
+      "visual_subtitle": "亞股開盤前背景自動喚醒 Skill 抓情報",
+      "badge_text": "每日 07:30 背景排程",
+      "nodes": [
+        {
+          "label": "每日 07:30 觸發",
+          "sub": "選在亞洲股市開盤前搶先啟動巡檢",
+          "tag": "黃金時段",
+          "metric": "07:30 AM",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "背景自動喚醒",
+          "sub": "不需人工介入由系統準時喚醒執行",
+          "tag": "解放雙手",
+          "metric": "91,574 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "抓取最新異常",
+          "sub": "第一時間同步海運與地緣突發訊號",
+          "tag": "即時情報",
+          "metric": "14,243 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "搶先開盤抓異常",
+      "callout_body": "固定早上 7 點 30 分背景啟動，最新航運地緣訊號不漏接",
+      "code_lines": [
+        "# Cron 排程：每天早上 07:30（亞股開盤前）",
+        "30 7 * * 1-5 claude -p /supply-chain-brief --allowedTools mcp__w"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且這裡可以玩一點並行分工",
+        "如果供應商分散在東南亞、歐洲跟北美",
+        "你可以讓系統拆出多個 Subagent 同時跑",
+        "一個專看海運瓶頸、一個專追能源與電網狀態",
+        "最後再彙整成同一份簡報",
+        "整體耗時直接砍半"
+      ],
+      "spoken_clauses": [
+        "而且這裡可以玩一點並行分工",
+        "如果供應商分散在東南亞、歐洲跟北美",
+        "你可以讓系統拆出多個Subagent同時跑",
+        "一個專看海運瓶頸、一個專追能源與電網狀態",
+        "最後再彙整成同一份簡報",
+        "整體耗時直接砍半"
+      ],
+      "spoken_paragraph": "而且這裡可以玩一點並行分工！如果供應商分散在東南亞、歐洲跟北美，你可以讓系統拆出多個Subagent同時跑，一個專看海運瓶頸、一個專追能源與電網狀態，最後再彙整成同一份簡報，整體耗時直接砍半。",
+      "visual_title": "多代理並行，耗時直接砍半",
+      "visual_subtitle": "分頭查海運與能源，再彙整成同份簡報",
+      "badge_text": "Subagent 並行分工實測",
+      "nodes": [
+        {
+          "label": "跨區供應商覆蓋",
+          "sub": "同時照看東南亞、歐洲與北美產區",
+          "tag": "全球佈局",
+          "metric": "3 大區域",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "海運瓶頸分身",
+          "sub": "專屬 Subagent 負責航道壅塞追蹤",
+          "tag": "分身 A",
+          "metric": "14,243 Forks",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "能源電網分身",
+          "sub": "同步監控能源波動與供電穩定度",
+          "tag": "分身 B",
+          "metric": "76 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "彙整簡報砍半",
+          "sub": "整合多路回報成單份摘要大幅提速",
+          "tag": "總結提速",
+          "metric": "耗時 -50%",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分頭並跑效率翻倍",
+      "callout_body": "拆出多個 Subagent 同步巡檢各區域，總耗時直接砍半",
+      "code_lines": [
+        "Subagent A → 專盯東南亞/歐美海運瓶頸",
+        "Subagent B → 專追能源價格與區域電網狀態",
+        "Aggregator → 彙整產出單一供應鏈簡報（耗時 -50%）"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "question",
+      "clauses": [
+        "很多人問我，排程自動產出的早報到底準不準",
+        "老實說，你千萬別指望 AI 第一次就完美",
+        "我自己的驗收習慣是看三個指標",
+        "異常事件有沒有附上時間戳記",
+        "受影響的料號跟產區有沒有對上",
+        "以及備援建議是不是具體可執行"
+      ],
+      "spoken_clauses": [
+        "很多人問我，排程自動產出的早報到底準不準",
+        "老實說，你千萬別指望AI第一次就完美",
+        "我自己的驗收習慣是看三個指標",
+        "異常事件有沒有附上時間戳記",
+        "受影響的料號跟產區有沒有對上",
+        "以及備援建議是不是具體可執行"
+      ],
+      "spoken_paragraph": "很多人問我，排程自動產出的早報到底準不準？老實說，你千萬別指望AI第一次就完美！我自己的驗收習慣是看三個指標：異常事件有沒有附上時間戳記、受影響的料號跟產區有沒有對上、以及備援建議是不是具體可執行。",
+      "visual_title": "自動早報三項驗收指標",
+      "visual_subtitle": "別指望 AI 一次完美，用三關卡把關真實準度",
+      "badge_text": "早報品質三關驗收",
+      "nodes": [
+        {
+          "label": "附上時間戳記",
+          "sub": "確認事件為最新發生而非舊聞重炒",
+          "tag": "驗收 1",
+          "metric": "14,243 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "料號產區對齊",
+          "sub": "核實衝擊清單與自家供應商相符",
+          "tag": "驗收 2",
+          "metric": "76 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "備援具體可行",
+          "sub": "檢查替代對策能否立刻派工執行",
+          "tag": "驗收 3",
+          "metric": "51 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三指標把關準確率",
+      "callout_body": "核對時間戳記、料號產區對應與備援可行性，避免空話",
+      "code_lines": [
+        "[OK] 指標 1：異常事件附帶明確時間戳記",
+        "[OK] 指標 2：受影響料號與供應商產區精準對上",
+        "[OK] 指標 3：備援建議具體可執行、非空泛口號"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "我跑完一輪實測後發現",
+        "這套流程最爽的",
+        "地方在於它不是丟給你一堆新聞連結",
+        "而是早上 8 點你泡好咖啡打開資料夾",
+        "裡面已經躺好一份不到",
+        "500 字的紅黃綠燈風險摘要",
+        "哪條航線塞船、該先連絡哪家二供，一眼就看懂"
+      ],
+      "spoken_clauses": [
+        "我跑完一輪實測後發現",
+        "這套流程最爽的",
+        "地方在於它不是丟給你一堆新聞連結",
+        "而是早上八點你泡好咖啡打開資料夾",
+        "裡面已經躺好一份不到",
+        "五百字的紅黃綠燈風險摘要",
+        "哪條航線塞船、該先連絡哪家二供，一眼就看懂"
+      ],
+      "spoken_paragraph": "我跑完一輪實測後發現，這套流程最爽的地方在於它不是丟給你一堆新聞連結，而是早上八點你泡好咖啡打開資料夾，裡面已經躺好一份不到五百字的紅黃綠燈風險摘要。哪條航線塞船、該先連絡哪家二供，一眼就看懂。",
+      "visual_title": "08:00 打開即看紅綠燈摘要",
+      "visual_subtitle": "拒絕新聞連結轟炸，500 字紅綠燈一眼決策",
+      "badge_text": "500 字紅黃綠燈早報",
+      "nodes": [
+        {
+          "label": "告別連結轟炸",
+          "sub": "不再自己點開幾十篇外電新聞拼湊",
+          "tag": "痛點消除",
+          "metric": "76 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "500 字紅綠燈",
+          "sub": "早上 8 點直接交付精簡風險分級摘要",
+          "tag": "交付格式",
+          "metric": "< 500 字",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定二供行動",
+          "sub": "航線塞船與該先聯繫的二供一目瞭然",
+          "tag": "決策落地",
+          "metric": "3 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一眼看懂該找誰",
+      "callout_body": "早上 8 點打開資料夾，塞船航線與二供名單直接就位",
+      "code_lines": [
+        "# reports/2026-12-07-brief.md (< 500 字)",
+        "[紅燈] 紅海航線延誤 +4 天 → 優先聯絡二供 B 廠",
+        "[黃燈] 歐洲能源微漲 / [綠燈] 北美交期正常"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "排程自動化早報工作流",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "就算你不是做採購",
+        "只要把清單換成投資持股或海外客戶地區",
+        "同一套 Skill 加排程照樣能直接套用",
+        "那問題來了，Worldmonitor 跟 Claude Code",
+        "Codex 到底怎麼分工最省錢",
+        "下一章我們攤開來對比"
+      ],
+      "spoken_clauses": [
+        "就算你不是做採購",
+        "只要把清單換成投資持股或海外客戶地區",
+        "同一套Skill加排程照樣能直接套用",
+        "那問題來了，Worldmonitor跟Claude Code",
+        "Codex到底怎麼分工最省錢",
+        "下一章我們攤開來對比"
+      ],
+      "spoken_paragraph": "就算你不是做採購，只要把清單換成投資持股或海外客戶地區，同一套Skill加排程照樣能直接套用。那問題來了，Worldmonitor跟Claude Code、Codex到底怎麼分工最省錢？下一章我們攤開來對比！",
+      "visual_title": "跨領域套用與工具分工",
+      "visual_subtitle": "換成持股或海外客戶就能直接套用",
+      "badge_text": "一套架構跨場景複用",
+      "nodes": [
+        {
+          "label": "投資持股監控",
+          "sub": "換上持股清單自動追地緣事件衝擊",
+          "tag": "延伸場景",
+          "metric": "51 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "海外客戶預警",
+          "sub": "換成客戶分佈表搶先掌握區域異常",
+          "tag": "延伸場景",
+          "metric": "3 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "跨工具分工對比",
+          "sub": "下章拆解三大工具怎麼搭配最省錢",
+          "tag": "下章亮點",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "換份清單就能複用",
+      "callout_body": "同套排程適用投資與業務，下章攤開對比工具分工省錢法",
+      "code_lines": [
+        "# 採購版：suppliers.csv → 供應鏈交期早報",
+        "# 投資版：holdings.csv  → 持股地緣風險早報",
+        "# 業務版：clients.csv   → 海外客戶區域預警"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "很多觀眾看到 Worldmonitor",
+        "內建 AI 摘要又開源免費",
+        "第一個反應就是問：那我還需要付費訂",
+        "Claude Code 或 Codex 嗎",
+        "答案是完全不衝突",
+        "因為它們在整條情報工作流裡",
+        "根本站在完全不同的生態位"
+      ],
+      "spoken_clauses": [
+        "很多觀眾看到Worldmonitor",
+        "內建AI摘要又開源免費",
+        "第一個反應就是問：那我還需要付費訂",
+        "Claude Code或Codex嗎",
+        "答案是完全不衝突",
+        "因為它們在整條情報工作流裡",
+        "根本站在完全不同的生態位"
+      ],
+      "spoken_paragraph": "很多觀眾看到Worldmonitor內建AI摘要又開源免費，第一個反應就是問：那我還需要付費訂Claude Code或Codex嗎？答案是完全不衝突，因為它們在整條情報工作流裡，根本站在完全不同的生態位！",
+      "visual_title": "免費開源與付費工具不衝突",
+      "visual_subtitle": "情報源與主力代理各自站穩不同生態位",
+      "badge_text": "生態位客觀分工對比",
+      "nodes": [
+        {
+          "label": "開源免費情報站",
+          "sub": "內建摘要與圖層解決資料來源問題",
+          "tag": "前端供給",
+          "metric": "$0 開源",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "付費主力代理",
+          "sub": "負責跨檔推理與自動化工作流執行",
+          "tag": "後端引擎",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "互補而非取代",
+          "sub": "兩者位於情報鏈上下游完全不衝突",
+          "tag": "生態定位",
+          "metric": "91,574 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "生態位完全不重疊",
+      "callout_body": "免費開源工具與付費模型各司其職，串聯起來威力才大",
+      "code_lines": [
+        "# Worldmonitor (開源免費) → 負責前端即時情報採集",
+        "# Claude Code / Codex     → 負責後端深度推理與執行"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先定調 Worldmonitor 的角色",
+        "它本質上是免費的全球即時情報源",
+        "整合了 45 個圖層跟 435 個新聞源",
+        "而且內建標準 MCP 介面",
+        "你可以把它想成專門幫你採買新鮮食材的",
+        "早市批發商，重點在快跟結構化"
+      ],
+      "spoken_clauses": [
+        "先定調Worldmonitor的角色",
+        "它本質上是免費的全球即時情報源",
+        "整合了四十五個圖層跟四百三十五個新聞源",
+        "而且內建標準MCP介面",
+        "你可以把它想成專門幫你採買新鮮食材的",
+        "早市批發商，重點在快跟結構化"
+      ],
+      "spoken_paragraph": "先定調Worldmonitor的角色。它本質上是免費的全球即時情報源，整合了四十五個圖層跟四百三十五個新聞源，而且內建標準MCP介面。你可以把它想成專門幫你採買新鮮食材的早市批發商，重點在快跟結構化。",
+      "visual_title": "定調角色：即時情報批發商",
+      "visual_subtitle": "45 圖層加 435 新聞源，主打快與結構化",
+      "badge_text": "45 圖層 × 435 新聞源",
+      "nodes": [
+        {
+          "label": "45 個即時圖層",
+          "sub": "涵蓋航運、衝突與市場等多維地理層",
+          "tag": "空間情報",
+          "metric": "45 Layers",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "435 個新聞源",
+          "sub": "精選多語系情報源即時彙整不漏拍",
+          "tag": "廣度覆蓋",
+          "metric": "435+ Feeds",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "標準 MCP 介面",
+          "sub": "讓外部代理可直接呼叫結構化數據",
+          "tag": "開放接頭",
+          "metric": "14,243 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "早市批發商比喻",
+          "sub": "專注採買最新鮮原料，重速度與整理",
+          "tag": "生態角色",
+          "metric": "76 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專供新鮮結構情報",
+      "callout_body": "角色就像早市批發商，透過標準 MCP 快速遞送即時原料",
+      "code_lines": [
+        "# Worldmonitor 定位：免費即時情報批發商",
+        "# 45 Data Layers + 435+ Curated Feeds + Standard MCP"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那 Claude Code 負責什麼",
+        "它就是負責深度研判的主廚",
+        "當你要把即時情報交叉比對本地合約跟歷史交期",
+        "推理事件對供應商的連鎖衝擊時",
+        "Claude Code 的邏輯推理與長文本掌控力",
+        "目前依然是我的主力首選"
+      ],
+      "spoken_clauses": [
+        "那Claude Code負責什麼",
+        "它就是負責深度研判的主廚",
+        "當你要把即時情報交叉比對本地合約跟歷史交期",
+        "推理事件對供應商的連鎖衝擊時",
+        "Claude Code的邏輯推理與長文本掌控力",
+        "目前依然是我的主力首選"
+      ],
+      "spoken_paragraph": "那Claude Code負責什麼？它就是負責深度研判的主廚！當你要把即時情報交叉比對本地合約跟歷史交期，推理事件對供應商的連鎖衝擊時，Claude Code的邏輯推理與長文本掌控力，目前依然是我的主力首選。",
+      "visual_title": "定調角色：深度研判主廚",
+      "visual_subtitle": "比對合約與歷史交期，推理連鎖衝擊",
+      "badge_text": "長文本推理主力首選",
+      "nodes": [
+        {
+          "label": "深度研判主廚",
+          "sub": "把批發商送來的原料烹調成決策報告",
+          "tag": "生態角色",
+          "metric": "91,574 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "合約交期比對",
+          "sub": "交叉核對本地合約條款與歷史交期表",
+          "tag": "本地結合",
+          "metric": "14,243 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "連鎖衝擊推理",
+          "sub": "推演單一事件對上游供應商的波及鏈",
+          "tag": "深度思考",
+          "metric": "76 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "長文本掌控力",
+          "sub": "消化龐雜文件仍保持邏輯清晰不斷片",
+          "tag": "核心優勢",
+          "metric": "51 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "負責複雜連鎖推理",
+      "callout_body": "結合即時原料與本地合約交期，展現頂級長文本研判力",
+      "code_lines": [
+        "# Claude Code 定位：把關邏輯與決策的主廚",
+        "# 任務：即時情報 × 本地合約 × 歷史交期 → 連鎖衝擊研判"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "至於 Codex，我在日常工作流裡",
+        "會把它安排去跑背景排程跟批次任務",
+        "像剛剛講的每日開盤前自動巡檢",
+        "這種步驟固定",
+        "不需要你盯在螢幕前來回對話的例行作業",
+        "丟給 Codex 在雲端或背景默默跑完最省心"
+      ],
+      "spoken_clauses": [
+        "至於Codex，我在日常工作流裡",
+        "會把它安排去跑背景排程跟批次任務",
+        "像剛剛講的每日開盤前自動巡檢",
+        "這種步驟固定",
+        "不需要你盯在螢幕前來回對話的例行作業",
+        "丟給Codex在雲端或背景默默跑完最省心"
+      ],
+      "spoken_paragraph": "至於Codex，我在日常工作流裡會把它安排去跑背景排程跟批次任務。像剛剛講的每日開盤前自動巡檢，這種步驟固定、不需要你盯在螢幕前來回對話的例行作業，丟給Codex在雲端或背景默默跑完最省心！",
+      "visual_title": "Codex 扛背景排程與批次任務",
+      "visual_subtitle": "固定步驟例行巡檢交給雲端默默跑完最省心",
+      "badge_text": "背景排程分工",
+      "nodes": [
+        {
+          "label": "Codex 排程",
+          "sub": "負責雲端與背景例行批次任務",
+          "tag": "分工",
+          "metric": "14,243 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "每日開盤巡檢",
+          "sub": "固定時段自動拉取最新市場風險",
+          "tag": "排程",
+          "metric": "76 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "固定批次作業",
+          "sub": "流程明確重複性高的標準化巡檢",
+          "tag": "批次",
+          "metric": "51 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "免盯螢幕回報",
+          "sub": "省去人工在對話框反覆下指令",
+          "tag": "省時",
+          "metric": "3 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省心定位分工",
+      "callout_body": "步驟固定不需來回對話的例行作業直接丟給 Codex",
+      "code_lines": [
+        "codex exec \"run daily pre-market worldmonitor briefing\"",
+        "0 8 * * 1-5 codex-batch --task pre-market-scan"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "還有一塊是社群快訊",
+        "我會補上 Grok Bot",
+        "很多突發事件在新聞或航運系統更新前",
+        "現場貼文早就傳開了",
+        "用 Grok Bot 追社群風向",
+        "再拿 Worldmonitor 查地圖數據",
+        "剛好形成最穩的雙重驗證"
+      ],
+      "spoken_clauses": [
+        "還有一塊是社群快訊",
+        "我會補上Grok Bot",
+        "很多突發事件在新聞或航運系統更新前",
+        "現場貼文早就傳開了",
+        "用Grok Bot追社群風向",
+        "再拿Worldmonitor查地圖數據",
+        "剛好形成最穩的雙重驗證"
+      ],
+      "spoken_paragraph": "還有一塊是社群快訊，我會補上Grok Bot。很多突發事件在新聞或航運系統更新前，現場貼文早就傳開了！用Grok Bot追社群風向，再拿Worldmonitor查地圖數據，剛好形成最穩的雙重驗證。",
+      "visual_title": "Grok Bot 與地圖雙重驗證",
+      "visual_subtitle": "先抓現場社群貼文再用即時地圖核對數據",
+      "badge_text": "社群與數據互驗",
+      "nodes": [
+        {
+          "label": "Grok 追快訊",
+          "sub": "第一時間捕捉現場社群突發貼文",
+          "tag": "快訊",
+          "metric": "76 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "現場突發貼文",
+          "sub": "航運系統更新前早已有目擊回報",
+          "tag": "風向",
+          "metric": "51 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "地圖數據驗證",
+          "sub": "用 Worldmonitor 圖層核實事件真偽",
+          "tag": "核實",
+          "metric": "3 ★",
+          "icon": "maps",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最穩情報組合",
+      "callout_body": "社群風向搶先機搭配地圖實證大幅降低誤判",
+      "code_lines": [
+        "grok-bot watch --topic shipping,geopolitics",
+        "worldmonitor-mcp verify --layer shipping,conflicts"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來聊大家最在乎的費用跟 Token 成本",
+        "Worldmonitor 開源免費",
+        "連官方站點或自架本地都不用多繳訂閱費",
+        "真正的花費，只會落在你用 Claude Code 或",
+        "Codex 分析資料時消耗的月費與 Token 額度"
+      ],
+      "spoken_clauses": [
+        "再來聊大家最在乎的費用跟Token成本",
+        "Worldmonitor開源免費",
+        "連官方站點或自架本地都不用多繳訂閱費",
+        "真正的花費，只會落在你用Claude Code或",
+        "Codex分析資料時消耗的月費與Token額度"
+      ],
+      "spoken_paragraph": "再來聊大家最在乎的費用跟Token成本。Worldmonitor開源免費，連官方站點或自架本地都不用多繳訂閱費！真正的花費，只會落在你用Claude Code或Codex分析資料時消耗的月費與Token額度。",
+      "visual_title": "開源零月費與 Token 成本盤點",
+      "visual_subtitle": "官方站與本地自架都免費只需算模型額度",
+      "badge_text": "91,574 ★ 開源免費",
+      "nodes": [
+        {
+          "label": "開源免費自架",
+          "sub": "下載程式碼跑在本地端零授權費",
+          "tag": "開源",
+          "metric": "$0 訂閱費",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "官方站零月費",
+          "sub": "直接開官方網頁版同樣不用付費",
+          "tag": "免費",
+          "metric": "3 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude 額度",
+          "sub": "成本僅落在深度研判的月費額度",
+          "tag": "分析",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 額度",
+          "sub": "背景定時巡檢所耗用的模型額度",
+          "tag": "排程",
+          "metric": "91,574 ★",
+          "icon": "openai",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "透明成本結構",
+      "callout_body": "Worldmonitor 本體免訂閱費花費只在模型月費",
+      "code_lines": [
+        "git clone https://github.com/koala73/worldmonitor.git",
+        "cd worldmonitor && npm install && npm run dev"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "而且正因為 Worldmonitor 已經",
+        "透過 MCP 把 435 個來源先濃縮成結構化訊號",
+        "你不需要讓 AI 去亂爬一大堆雜亂網頁",
+        "單次巡檢省下來的 Token 非常可觀",
+        "原本每個月 $20 美元的基礎方案就能撐很久"
+      ],
+      "spoken_clauses": [
+        "而且正因為Worldmonitor已經",
+        "透過MCP把四百三十五個來源先濃縮成結構化訊號",
+        "你不需要讓AI去亂爬一大堆雜亂網頁",
+        "單次巡檢省下來的Token非常可觀",
+        "原本每個月二十美金的基礎方案就能撐很久"
+      ],
+      "spoken_paragraph": "而且正因為Worldmonitor已經透過MCP把四百三十五個來源先濃縮成結構化訊號，你不需要讓AI去亂爬一大堆雜亂網頁，單次巡檢省下來的Token非常可觀。原本每個月二十美金的基礎方案就能撐很久。",
+      "visual_title": "MCP 濃縮 435 源狂省 Token",
+      "visual_subtitle": "免爬雜亂網頁讓 $20 基礎方案撐很久",
+      "badge_text": "435+ 來源 / $20 方案",
+      "nodes": [
+        {
+          "label": "MCP 濃縮",
+          "sub": "直接透過介面回傳精煉情報訊號",
+          "tag": "協議",
+          "metric": "3 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "435 源結構化",
+          "sub": "橫跨 15 大分類預先整理成摘要",
+          "tag": "來源",
+          "metric": "435+ 來源",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "免爬雜亂網頁",
+          "sub": "不讓模型浪費額度解析原始頁面",
+          "tag": "省量",
+          "metric": "91,574 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "$20 基礎版",
+          "sub": "每月 $20 美元入門方案就能撐很久",
+          "tag": "預算",
+          "metric": "$20 / 月",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "大幅壓低消耗",
+      "callout_body": "先濃縮成結構化訊號再交給 AI 讀省下大量 Token",
+      "code_lines": [
+        "mcp_call: worldmonitor.get_structured_signals({ feeds: 435 })",
+        "# output: compact JSON signals -> low token cost"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我的日常分工很單純",
+        "Worldmonitor 當免費雷達",
+        "Grok Bot 補社群快訊",
+        "Codex 跑定時早報",
+        "要深度研判再找 Claude Code",
+        "搞懂分工後",
+        "下一章直接盤點我實測踩過的三個新手地雷"
+      ],
+      "spoken_clauses": [
+        "所以我的日常分工很單純",
+        "Worldmonitor當免費雷達",
+        "Grok Bot補社群快訊",
+        "Codex跑定時早報",
+        "要深度研判再找Claude Code",
+        "搞懂分工後",
+        "下一章直接盤點我實測踩過的三個新手地雷"
+      ],
+      "spoken_paragraph": "所以我的日常分工很單純：Worldmonitor當免費雷達，Grok Bot補社群快訊，Codex跑定時早報，要深度研判再找Claude Code。搞懂分工後，下一章直接盤點我實測踩過的三個新手地雷！",
+      "visual_title": "日常四工具情報分工總表",
+      "visual_subtitle": "雷達快訊早報與深度研判各司其職最順手",
+      "badge_text": "實戰四件套分工",
+      "nodes": [
+        {
+          "label": "免費情報雷達",
+          "sub": "Worldmonitor 負責即時地圖與數據",
+          "tag": "雷達",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "社群快訊補強",
+          "sub": "Grok Bot 追蹤突發貼文與現場風向",
+          "tag": "社群",
+          "metric": "91,574 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 早報",
+          "sub": "定時在背景自動產出每日開盤簡報",
+          "tag": "批次",
+          "metric": "14,243 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 研判",
+          "sub": "處理複雜情境交叉分析與深度決策",
+          "tag": "研判",
+          "metric": "76 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "清楚角色定位",
+      "callout_body": "搞懂四款工具日常分工接著盤點實測三大地雷",
+      "code_lines": [
+        "radar: Worldmonitor (free) | social: Grok Bot",
+        "batch: Codex (cron)        | deep: Claude Code"
+      ],
+      "pipeline_steps": [
+        "Worldmonit",
+        "Worldmonit",
+        "駕馭 MCP 四個基",
+        "排程自動化早報工作流",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Worldmonitor, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具看起來很猛",
+        "但老實說，我自己把 Worldmonitor",
+        "接進日常工作流的前兩天",
+        "照樣踩了好幾個坑",
+        "這章我直接把最容易讓新手翻車的",
+        "三個地雷攤開來講",
+        "你照著避開，至少能省下好幾個小時的除錯時間"
+      ],
+      "spoken_clauses": [
+        "工具看起來很猛",
+        "但老實說，我自己把Worldmonitor",
+        "接進日常工作流的前兩天",
+        "照樣踩了好幾個坑",
+        "這章我直接把最容易讓新手翻車的",
+        "三個地雷攤開來講",
+        "你照著避開，至少能省下好幾個小時的除錯時間"
+      ],
+      "spoken_paragraph": "工具看起來很猛，但老實說，我自己把Worldmonitor接進日常工作流的前兩天，照樣踩了好幾個坑！這章我直接把最容易讓新手翻車的三個地雷攤開來講，你照著避開，至少能省下好幾個小時的除錯時間。",
+      "visual_title": "實測兩天踩過的三個新手地雷",
+      "visual_subtitle": "先避開這三個翻車點直接省下數小時除錯",
+      "badge_text": "避坑實戰復盤",
+      "nodes": [
+        {
+          "label": "圖層全開降智",
+          "sub": "一次塞入過多雜訊導致判斷失焦",
+          "tag": "地雷 1",
+          "metric": "Context 爆量",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "本機權限過大",
+          "sub": "開放全自動寫入恐誤改核心主檔",
+          "tag": "地雷 2",
+          "metric": "14,243 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "缺少人工確認",
+          "sub": "遇誤報自動發信直接釀成大麻煩",
+          "tag": "地雷 3",
+          "metric": "76 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "前置避坑清單",
+      "callout_body": "接進工作流前先把圖層權限與人工防線一次設好",
+      "code_lines": [
+        "# Pitfall 1: 45 layers overload Context",
+        "# Pitfall 2: full write access | Pitfall 3: no human gate"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個地雷，就是貪心把 45 個圖層一次全開塞給 AI",
+        "你想說反正資料越多越安心",
+        "結果海運、航班、網路攻擊",
+        "地震跟股市數據全部湧進同一個對話框",
+        "Context 瞬間被雜訊灌爆",
+        "AI 反而開始抓不到重點、直接降智"
+      ],
+      "spoken_clauses": [
+        "第一個地雷，就是貪心把四十五個圖層一次全開塞給AI",
+        "你想說反正資料越多越安心",
+        "結果海運、航班、網路攻擊",
+        "地震跟股市數據全部湧進同一個對話框",
+        "Context瞬間被雜訊灌爆",
+        "AI反而開始抓不到重點、直接降智"
+      ],
+      "spoken_paragraph": "第一個地雷，就是貪心把四十五個圖層一次全開塞給AI！你想說反正資料越多越安心，結果海運、航班、網路攻擊、地震跟股市數據全部湧進同一個對話框，Context瞬間被雜訊灌爆，AI反而開始抓不到重點、直接降智。",
+      "visual_title": "地雷一：45 圖層全開灌爆語境",
+      "visual_subtitle": "海運航班地震股市一起湧入讓 AI 直接降智",
+      "badge_text": "地雷 1 / 45 圖層",
+      "nodes": [
+        {
+          "label": "45 圖層全開",
+          "sub": "貪心全選所有數據一次倒給模型",
+          "tag": "過載",
+          "metric": "45 圖層",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "多源雜訊湧入",
+          "sub": "海運航班網攻地震全混在同一視窗",
+          "tag": "雜訊",
+          "metric": "76 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "語境瞬間灌爆",
+          "sub": "對話框 Context 塞滿無關事件資訊",
+          "tag": "塞爆",
+          "metric": "Context 過載",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "重點失焦降智",
+          "sub": "模型抓不到核心風險產出變空泛",
+          "tag": "後果",
+          "metric": "3 ★",
+          "icon": "claude",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雜訊反害判斷",
+      "callout_body": "資料越多不代表越準反而把關鍵訊號徹底淹沒",
+      "code_lines": [
+        "# BAD: enable all 45 layers at once",
+        "layers: [shipping, flights, cyber, quakes, markets, ...45]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實很簡單",
+        "記住少即是多，像電子零組件採購這個案例",
+        "你只要鎖定海運瓶頸",
+        "能源跟區域衝突這 3 到 5 個核心圖層就夠了",
+        "先讓 Worldmonitor 端做好篩選",
+        "再餵進 MCP，AI 的判斷精準度會立刻拉回來"
+      ],
+      "spoken_clauses": [
+        "解法其實很簡單",
+        "記住少即是多，像電子零組件採購這個案例",
+        "你只要鎖定海運瓶頸",
+        "能源跟區域衝突這三到五個核心圖層就夠了",
+        "先讓Worldmonitor端做好篩選",
+        "再餵進MCP，AI的判斷精準度會立刻拉回來"
+      ],
+      "spoken_paragraph": "解法其實很簡單，記住少即是多！像電子零組件採購這個案例，你只要鎖定海運瓶頸、能源跟區域衝突這三到五個核心圖層就夠了。先讓Worldmonitor端做好篩選，再餵進MCP，AI的判斷精準度會立刻拉回來。",
+      "visual_title": "解法：少即是多隻鎖 3 到 5 圖層",
+      "visual_subtitle": "先在 Worldmonitor 篩好核心訊號再餵進 MCP",
+      "badge_text": "精準鎖定 3-5 層",
+      "nodes": [
+        {
+          "label": "鎖定海運瓶頸",
+          "sub": "緊盯關鍵航道阻塞與運力異常",
+          "tag": "核心 1",
+          "metric": "76 ★",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "追蹤能源訊號",
+          "sub": "掌握能源供應與價格連動風險",
+          "tag": "核心 2",
+          "metric": "51 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "聚焦區域衝突",
+          "sub": "即時監控產地周邊地緣局勢變動",
+          "tag": "核心 3",
+          "metric": "3 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "篩完再進MCP",
+          "sub": "先在前端減量讓模型判斷立刻準確",
+          "tag": "解法",
+          "metric": "3-5 圖層",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "精準度立刻回升",
+      "callout_body": "以電子零組件採購為例只留海運能源與衝突就夠",
+      "code_lines": [
+        "# GOOD: filter to 3-5 core layers before MCP",
+        "layers: [shipping_chokepoints, energy, regional_conflicts]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個地雷，是為了圖方便把 Agent 的本機權限全開",
+        "很多人跑自動化怕一直跳確認視窗",
+        "乾脆直接開全自動寫入",
+        "結果有一次我測試腳本寫歪了一行",
+        "AI 差點把原本的供應商主檔直接覆蓋掉",
+        "現在想起來還是會冒冷汗"
+      ],
+      "spoken_clauses": [
+        "第二個地雷，是為了圖方便把Agent的本機權限全開",
+        "很多人跑自動化怕一直跳確認視窗",
+        "乾脆直接開全自動寫入",
+        "結果有一次我測試腳本寫歪了一行",
+        "AI差點把原本的供應商主檔直接覆蓋掉",
+        "現在想起來還是會冒冷汗"
+      ],
+      "spoken_paragraph": "第二個地雷，是為了圖方便把Agent的本機權限全開！很多人跑自動化怕一直跳確認視窗，乾脆直接開全自動寫入。結果有一次我測試腳本寫歪了一行，AI差點把原本的供應商主檔直接覆蓋掉，現在想起來還是會冒冷汗！",
+      "visual_title": "地雷二：貪圖方便全開本機寫入",
+      "visual_subtitle": "測試腳本寫歪一行差點把供應商主檔直接覆蓋",
+      "badge_text": "地雷 2 / 權限失守",
+      "nodes": [
+        {
+          "label": "全開本機寫入",
+          "sub": "為了省事開放 Agent 任意改寫檔案",
+          "tag": "危險",
+          "metric": "51 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "略過確認視窗",
+          "sub": "關閉寫入前提示失去最後煞車機制",
+          "tag": "盲點",
+          "metric": "3 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "腳本寫歪一行",
+          "sub": "自動化測試過程偶發路徑或指令錯誤",
+          "tag": "觸發",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "險覆寫供應商",
+          "sub": "原本核心供應商主檔差點被直接洗掉",
+          "tag": "驚險",
+          "metric": "91,574 ★",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "全自動寫入很險",
+      "callout_body": "為了省去跳確認視窗全開權限極易誤毀重要檔案",
+      "code_lines": [
+        "# DANGEROUS: unrestricted write permission",
+        "agent --allow-all-writes ./suppliers_master.csv"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我強烈建議你嚴格執行讀寫分離",
+        "查 Worldmonitor",
+        "情報跟讀取供應商清單的步驟",
+        "一律鎖成唯讀權限",
+        "只有最終輸出每日早報的那個專屬資料夾",
+        "才開放寫入權限",
+        "這樣就算模型偶爾抽風",
+        "也不可能弄壞你的核心檔案"
+      ],
+      "spoken_clauses": [
+        "所以我強烈建議你嚴格執行讀寫分離",
+        "查Worldmonitor",
+        "情報跟讀取供應商清單的步驟",
+        "一律鎖成唯讀權限",
+        "只有最終輸出每日早報的那個專屬資料夾",
+        "才開放寫入權限",
+        "這樣就算模型偶爾抽風",
+        "也不可能弄壞你的核心檔案"
+      ],
+      "spoken_paragraph": "所以我強烈建議你嚴格執行讀寫分離！查Worldmonitor情報跟讀取供應商清單的步驟，一律鎖成唯讀權限。只有最終輸出每日早報的那個專屬資料夾，才開放寫入權限，這樣就算模型偶爾抽風，也不可能弄壞你的核心檔案。",
+      "visual_title": "解法：嚴格執行檔案讀寫分離",
+      "visual_subtitle": "查情報與讀主檔鎖唯讀只放行早報專屬夾寫入",
+      "badge_text": "唯讀護欄設計",
+      "nodes": [
+        {
+          "label": "情報查詢唯讀",
+          "sub": "向 Worldmonitor 拉取數據一律唯讀",
+          "tag": "唯讀",
+          "metric": "3 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "主檔鎖定唯讀",
+          "sub": "供應商清單只准讀取嚴禁任何改寫",
+          "tag": "保護",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "早報夾開寫入",
+          "sub": "僅開放每日簡報專屬目錄產出檔案",
+          "tag": "隔離",
+          "metric": "91,574 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "隔離核心檔案",
+          "sub": "就算模型偶爾出錯也不會破壞主檔",
+          "tag": "安全",
+          "metric": "14,243 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "核心檔案零風險",
+      "callout_body": "把寫入範圍鎖死在輸出資料夾模型抽風也傷不到主檔",
+      "code_lines": [
+        "read_only: [worldmonitor_mcp, ./data/suppliers.csv]",
+        "write_allow: [./reports/daily_briefing/]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個地雷最致命",
+        "就是收到關鍵預警卻沒設人工確認防線",
+        "有些新手會把工作流直接串到寄信或發訊息工具",
+        "想說發現航線中斷就自動發信通知廠商改單",
+        "但萬一新聞源出現誤報或假警報",
+        "你直接自動發出去",
+        "那絕對是職場災難"
+      ],
+      "spoken_clauses": [
+        "第三個地雷最致命",
+        "就是收到關鍵預警卻沒設人工確認防線",
+        "有些新手會把工作流直接串到寄信或發訊息工具",
+        "想說發現航線中斷就自動發信通知廠商改單",
+        "但萬一新聞源出現誤報或假警報",
+        "你直接自動發出去",
+        "那絕對是職場災難"
+      ],
+      "spoken_paragraph": "第三個地雷最致命，就是收到關鍵預警卻沒設人工確認防線！有些新手會把工作流直接串到寄信或發訊息工具，想說發現航線中斷就自動發信通知廠商改單。但萬一新聞源出現誤報或假警報，你直接自動發出去，那絕對是職場災難！",
+      "visual_title": "地雷三：預警直串外發沒人工防線",
+      "visual_subtitle": "新聞源若出現誤報自動寄信改單恐變職場災難",
+      "badge_text": "地雷 3 / 誤報風險",
+      "nodes": [
+        {
+          "label": "直串自動寄信",
+          "sub": "把預警工作流直接連上信箱或通訊軟體",
+          "tag": "風險",
+          "metric": "1 Forks",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "自動通知改單",
+          "sub": "一偵測航線中斷就發訊要廠商調整",
+          "tag": "越界",
+          "metric": "91,574 ★",
+          "icon": "slack",
+          "trend": "down"
+        },
+        {
+          "label": "遇假警報誤報",
+          "sub": "外部新聞或單一來源難免出現錯誤訊號",
+          "tag": "誤報",
+          "metric": "14,243 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "釀成職場災難",
+          "sub": "錯誤改單通知發出去後果難以收拾",
+          "tag": "後果",
+          "metric": "76 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "外發絕不能無人管",
+      "callout_body": "情報訊號難免有假警報直接自動發給廠商風險極高",
+      "code_lines": [
+        "# BAD: auto-send external email on raw alert",
+        "on_alert(shipping_cut) -> gmail.send(vendors, change_order)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "正確的做法是把自動化分成兩段",
+        "前半段的抓數據、做交叉比對跟寫好通知草稿",
+        "全部交給 AI 幫你自動跑完",
+        "但按下發送鍵或調整採購單這一步",
+        "一定要保留人工審核關卡",
+        "讓你花 30 秒看過證據來源再點頭放行"
+      ],
+      "spoken_clauses": [
+        "正確的做法是把自動化分成兩段",
+        "前半段的抓數據、做交叉比對跟寫好通知草稿",
+        "全部交給AI幫你自動跑完",
+        "但按下發送鍵或調整採購單這一步",
+        "一定要保留人工審核關卡",
+        "讓你花三十秒看過證據來源再點頭放行"
+      ],
+      "spoken_paragraph": "正確的做法是把自動化分成兩段：前半段的抓數據、做交叉比對跟寫好通知草稿，全部交給AI幫你自動跑完。但按下發送鍵或調整採購單這一步，一定要保留人工審核關卡，讓你花三十秒看過證據來源再點頭放行。",
+      "visual_title": "解法：兩段式自動化加 30 秒人工審",
+      "visual_subtitle": "AI 跑完抓數據寫草稿最後由你查證後點頭放行",
+      "badge_text": "Human-in-the-Loop",
+      "nodes": [
+        {
+          "label": "自動抓取比對",
+          "sub": "前半段數據蒐集與交叉核對全自動",
+          "tag": "前半段",
+          "metric": "91,574 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "AI 生成草稿",
+          "sub": "先整理好通知內文與佐證來源清單",
+          "tag": "草稿",
+          "metric": "14,243 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "30秒人工審",
+          "sub": "花 30 秒快速看過原始證據再決定",
+          "tag": "關卡",
+          "metric": "30 秒把關",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "查證後再放行",
+          "sub": "按下發送鍵與改採購單由人親自確認",
+          "tag": "放行",
+          "metric": "51 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "速度與安全兼得",
+      "callout_body": "把 90% 苦工交給 AI 自己只花 30 秒把關發送鍵",
+      "code_lines": [
+        "stage_1_auto: fetch -> cross_check -> save_draft.md",
+        "stage_2_human: verify_source(30s) -> approve_send"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "實測三個新手避坑地雷",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "把圖層瘦身，讀寫分離跟人工確認這三道安全閥裝好",
+        "你的情報系統才算真的能上生產線",
+        "講完避坑指南",
+        "最後一章我幫大家整理一份明天就能照著走的",
+        "五步行動清單，把這套系統真正變成你的隨身情報家教"
+      ],
+      "spoken_clauses": [
+        "把圖層瘦身，讀寫分離跟人工確認這三道安全閥裝好",
+        "你的情報系統才算真的能上生產線",
+        "講完避坑指南",
+        "最後一章我幫大家整理一份明天就能照著走的",
+        "五步行動清單，把這套系統真正變成你的隨身情報家教"
+      ],
+      "spoken_paragraph": "把圖層瘦身、讀寫分離跟人工確認這三道安全閥裝好，你的情報系統才算真的能上生產線。講完避坑指南，最後一章我幫大家整理一份明天就能照著走的五步行動清單，把這套系統真正變成你的隨身情報家教！",
+      "visual_title": "三道安全閥裝好才能上生產線",
+      "visual_subtitle": "圖層瘦身讀寫分離加人工確認打造穩定系統",
+      "badge_text": "生產線三大護欄",
+      "nodes": [
+        {
+          "label": "核心圖層瘦身",
+          "sub": "只留 3 到 5 個關鍵圖層維持高準度",
+          "tag": "安全閥 1",
+          "metric": "14,243 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "嚴格讀寫分離",
+          "sub": "主檔唯讀只開放早報資料夾寫入",
+          "tag": "安全閥 2",
+          "metric": "76 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "關鍵人工確認",
+          "sub": "外部發訊與改單保留 30 秒人工審核",
+          "tag": "安全閥 3",
+          "metric": "51 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "系統上線就緒",
+          "sub": "三道防線到位即可放心投入日常作業",
+          "tag": "達標",
+          "metric": "3 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "穩健上線標準",
+      "callout_body": "裝完三道安全閥接著照五步清單打造隨身情報家教",
+      "code_lines": [
+        "guardrails: [core_layers_only, read_write_split, human_gate]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "看到這裡，你可能覺得概念都懂了",
+        "但明天打開電腦到底該從哪裡下手",
+        "我直接幫你把這整集濃縮成五步行動清單",
+        "不需要一次全做完",
+        "照順序每天推進一小步",
+        "一個禮拜內你就能跑出自己的",
+        "第一套即時情報系統"
+      ],
+      "spoken_clauses": [
+        "看到這裡，你可能覺得概念都懂了",
+        "但明天打開電腦到底該從哪裡下手",
+        "我直接幫你把這整集濃縮成五步行動清單",
+        "不需要一次全做完",
+        "照順序每天推進一小步",
+        "一個禮拜內你就能跑出自己的",
+        "第一套即時情報系統"
+      ],
+      "spoken_paragraph": "看到這裡，你可能覺得概念都懂了，但明天打開電腦到底該從哪裡下手？我直接幫你把這整集濃縮成五步行動清單，不需要一次全做完，照順序每天推進一小步，一個禮拜內你就能跑出自己的第一套即時情報系統！",
+      "visual_title": "一週落地：五步行動清單總覽",
+      "visual_subtitle": "每天推進一小步七天跑出第一套即時情報系統",
+      "badge_text": "5 步落地路線",
+      "nodes": [
+        {
+          "label": "挑3核心圖層",
+          "sub": "先逛官方介面挑出最相關訊號建立體感",
+          "tag": "步驟 1",
+          "metric": "10 分鐘",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "裝MCP接工具",
+          "sub": "一鍵安裝並把服務接進 Claude Code",
+          "tag": "步驟 2",
+          "metric": "51 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "寫專案規範",
+          "sub": "建立乾淨資料夾寫好第一版 CLAUDE.md",
+          "tag": "步驟 3",
+          "metric": "3 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "包Skill排程",
+          "sub": "手動穩跑三天後再掛上每日開盤排程",
+          "tag": "步驟 4-5",
+          "metric": "1 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不必一次全做完",
+      "callout_body": "照順序每天做一步一個禮拜內就能跑通整套流程",
+      "code_lines": [
+        "Step 1: Pick 3 layers -> Step 2: Install & MCP",
+        "Step 3: CLAUDE.md -> Step 4: Skill -> Step 5: Cron"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步最簡單，先去打開 Worldmonitor 官方介面",
+        "花 10 分鐘逛一圈 tech 或 finance 視圖",
+        "從 45 個圖層裡，挑出跟你工作最相關的 3 個就好",
+        "先有體感，你才知道自己真正想盯哪些訊號"
+      ],
+      "spoken_clauses": [
+        "第一步最簡單，先去打開Worldmonitor官方介面",
+        "花十分鐘逛一圈tech或finance視圖",
+        "從四十五個圖層裡，挑出跟你工作最相關的三個就好",
+        "先有體感，你才知道自己真正想盯哪些訊號"
+      ],
+      "spoken_paragraph": "第一步最簡單，先去打開Worldmonitor官方介面，花十分鐘逛一圈tech或finance視圖，從四十五個圖層裡挑出跟你工作最相關的三個就好。先有體感，你才知道自己真正想盯哪些訊號。",
+      "visual_title": "第一步：花 10 分鐘逛官方介面挑圖層",
+      "visual_subtitle": "從 45 個圖層裡挑出跟工作最相關的 3 個就好",
+      "badge_text": "Step 1 / 10 分鐘",
+      "nodes": [
+        {
+          "label": "逛官方介面",
+          "sub": "先不用裝軟體直接打開網頁建立體感",
+          "tag": "起手",
+          "metric": "10 分鐘",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "看tech視圖",
+          "sub": "瀏覽科技產業與基礎設施即時動態",
+          "tag": "視圖",
+          "metric": "3 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "看財經視圖",
+          "sub": "觀察 finance 視圖的市場與大宗商品",
+          "tag": "視圖",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "挑3關鍵圖層",
+          "sub": "從 45 個圖層中精選最切身的 3",
+          "tag": "聚焦",
+          "metric": "3 / 45 層",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先有體感再動手",
+      "callout_body": "先逛 tech 與 finance 視圖釐清真正想盯的訊號",
+      "code_lines": [
+        "npm run dev:tech     # tech.worldmonitor.app",
+        "npm run dev:finance  # finance.worldmonitor.app"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，用官方的一鍵安裝腳本把",
+        "Worldmonitor 跑起來",
+        "並把 MCP 順利接上你的 Claude Code",
+        "第三步，建立一個乾淨的專屬專案資料夾",
+        "寫好第一版 CLAUDE.md",
+        "把唯讀邊界跟早報輸出格式定死"
+      ],
+      "spoken_clauses": [
+        "第二步，用官方的一鍵安裝腳本把",
+        "Worldmonitor跑起來",
+        "並把MCP順利接上你的Claude Code",
+        "第三步，建立一個乾淨的專屬專案資料夾",
+        "寫好第一版Claude點MD",
+        "把唯讀邊界跟早報輸出格式定死"
+      ],
+      "spoken_paragraph": "第二步，用官方的一鍵安裝腳本把Worldmonitor跑起來，並把MCP順利接上你的Claude Code。第三步，建立一個乾淨的專屬專案資料夾，寫好第一版Claude點MD，把唯讀邊界跟早報輸出格式定死。",
+      "visual_title": "第二步與第三步：裝 MCP 定 CLAUDE.md",
+      "visual_subtitle": "跑官方一鍵腳本並把唯讀邊界與早報格式定死",
+      "badge_text": "Step 2-3 / 環境建置",
+      "nodes": [
+        {
+          "label": "一鍵安裝腳本",
+          "sub": "執行官方安裝指令快速把服務跑起來",
+          "tag": "步驟 2",
+          "metric": "3 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "接上MCP",
+          "sub": "將 Worldmonitor MCP 順利連上",
+          "tag": "串接",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "建專屬資料夾",
+          "sub": "開一個乾淨專案目錄隔離所有檔案",
+          "tag": "步驟 3",
+          "metric": "91,574 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "寫定唯讀規則",
+          "sub": "在 CLAUDE.md 鎖死唯讀邊界與早報格",
+          "tag": "規範",
+          "metric": "14,243 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打好規則地基",
+      "callout_body": "先建乾淨專案夾寫好 CLAUDE.md 讓工具乖乖照規矩跑",
+      "code_lines": [
+        "curl -fsSL https://www.worldmonitor.app/install.sh | bash",
+        "mkdir intel-briefing && touch intel-briefing/CLAUDE.md"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，把你最常重複問的巡檢步驟包成一份 Skill",
+        "手動實測跑個三天",
+        "邊跑邊修裡面的判斷條件",
+        "確認摘要品質夠穩",
+        "第五步，最後才掛上定時排程",
+        "讓系統每天開盤前",
+        "自動把風險簡報放進資料夾等你驗收"
+      ],
+      "spoken_clauses": [
+        "第四步，把你最常重複問的巡檢步驟包成一份Skill",
+        "手動實測跑個三天",
+        "邊跑邊修裡面的判斷條件",
+        "確認摘要品質夠穩",
+        "第五步，最後才掛上定時排程",
+        "讓系統每天開盤前",
+        "自動把風險簡報放進資料夾等你驗收"
+      ],
+      "spoken_paragraph": "第四步，把你最常重複問的巡檢步驟包成一份Skill，手動實測跑個三天，邊跑邊修裡面的判斷條件，確認摘要品質夠穩。第五步，最後才掛上定時排程，讓系統每天開盤前自動把風險簡報放進資料夾等你驗收。",
+      "visual_title": "第四步與第五步：包 Skill 穩跑再排程",
+      "visual_subtitle": "先手動實測三天修條件最後掛定時早報等你驗收",
+      "badge_text": "Step 4-5 / 自動上線",
+      "nodes": [
+        {
+          "label": "封裝巡檢技能",
+          "sub": "把最常重複問的步驟整理成一份 Skill",
+          "tag": "步驟 4",
+          "metric": "1 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "手動實測三天",
+          "sub": "連續三天親自執行驗證真實產出品質",
+          "tag": "驗證",
+          "metric": "實測 3 天",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "微調判斷條件",
+          "sub": "邊跑邊修篩選門檻確保摘要夠穩夠準",
+          "tag": "調校",
+          "metric": "14,243 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "掛上每日排程",
+          "sub": "開盤前自動把風險簡報放進夾等你驗收",
+          "tag": "步驟 5",
+          "metric": "76 ★",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先求穩再求自動",
+      "callout_body": "確認三天摘要品質穩定後再交給排程每日開盤前跑",
+      "code_lines": [
+        "# Step 4: manual test Skill for 3 days & refine rules",
+        "# Step 5: 0 8 * * 1-5 run-skill daily-risk-briefing"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "老實說，我自己跑完這套流程最大的心得是",
+        "當你不再只是把 AI 當問答機器",
+        "而是幫它接上即時世界數據之後",
+        "它的角色會從被動的執行助理",
+        "瞬間升級成隨時幫你掃描盲點",
+        "提醒風險的隨身情報家教"
+      ],
+      "spoken_clauses": [
+        "老實說，我自己跑完這套流程最大的心得是",
+        "當你不再只是把AI當問答機器",
+        "而是幫它接上即時世界數據之後",
+        "它的角色會從被動的執行助理",
+        "瞬間升級成隨時幫你掃描盲點",
+        "提醒風險的隨身情報家教"
+      ],
+      "spoken_paragraph": "老實說，我自己跑完這套流程最大的心得是：當你不再只是把AI當問答機器，而是幫它接上即時世界數據之後，它的角色會從被動的執行助理，瞬間升級成隨時幫你掃描盲點、提醒風險的隨身情報家教！",
+      "visual_title": "從被動助理升級成隨身情報家教",
+      "visual_subtitle": "幫 AI 接上即時世界數據後主動幫你掃描盲點",
+      "badge_text": "角色質變心得",
+      "nodes": [
+        {
+          "label": "串接即時數據",
+          "sub": "讓模型持續看見全球最新動態與事件",
+          "tag": "輸入",
+          "metric": "91,574 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "擺脫被動問答",
+          "sub": "跳脫你問一句才答一句的傳統互動模式",
+          "tag": "轉型",
+          "metric": "14,243 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "主動掃描盲點",
+          "sub": "定時替你監控可能忽略的外部衝擊",
+          "tag": "預警",
+          "metric": "76 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "升級情報家教",
+          "sub": "把即時訊號轉成你聽得懂的決策摘要",
+          "tag": "升級",
+          "metric": "51 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實測最大收穫",
+      "callout_body": "不再只是問答機器而是隨時提醒風險的隨身情報家教",
+      "code_lines": [
+        "before: static Q&A assistant",
+        "after: live world-data -> proactive risk radar"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "你不需要是資深工程師",
+        "也不用花大錢買企業級情報終端",
+        "只要把開源工具跟 Agent 基本功串起來",
+        "一個人就能擁有過去跨國團隊才配得起的",
+        "情報雷達，真正拉開差距的",
+        "從來不是工具多貴",
+        "而是你有沒有親自動手跑通第一條管線"
+      ],
+      "spoken_clauses": [
+        "你不需要是資深工程師",
+        "也不用花大錢買企業級情報終端",
+        "只要把開源工具跟Agent基本功串起來",
+        "一個人就能擁有過去跨國團隊才配得起的",
+        "情報雷達，真正拉開差距的",
+        "從來不是工具多貴",
+        "而是你有沒有親自動手跑通第一條管線"
+      ],
+      "spoken_paragraph": "你不需要是資深工程師，也不用花大錢買企業級情報終端，只要把開源工具跟Agent基本功串起來，一個人就能擁有過去跨國團隊才配得起的情報雷達。真正拉開差距的，從來不是工具多貴，而是你有沒有親自動手跑通第一條管線！",
+      "visual_title": "拉開差距的關鍵是親手跑通管線",
+      "visual_subtitle": "免買天價終端一人也能擁有跨國級情報雷達",
+      "badge_text": "個人槓桿實證",
+      "nodes": [
+        {
+          "label": "免買昂貴終端",
+          "sub": "不用花大錢採購企業級付費情報軟體",
+          "tag": "降本",
+          "metric": "14,243 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "開源串接代理",
+          "sub": "非資深工程師靠基本功就能串起工具",
+          "tag": "門檻",
+          "metric": "76 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "一人情報雷達",
+          "sub": "個人也能配齊過去跨國團隊的監控視野",
+          "tag": "槓桿",
+          "metric": "51 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "跑通首條管線",
+          "sub": "親自動手把第一條自動化跑順才是關鍵",
+          "tag": "行動",
+          "metric": "3 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "動手跑通才算數",
+      "callout_body": "重點從來不是工具多貴而是你有沒有跑通第一條管線",
+      "code_lines": [
+        "open_source(Worldmonitor) + agent_basics -> 1-person intel radar"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "那最後我想問問大家",
+        "如果明天讓你把",
+        "Worldmonitor 接上自己的工作流",
+        "你最想拿它來即時追蹤哪一塊情報",
+        "是供應鏈航運、科技股財經動向",
+        "還是哪個產業的突發新聞",
+        "歡迎在底下留言跟我分享你的實戰場景"
+      ],
+      "spoken_clauses": [
+        "那最後我想問問大家",
+        "如果明天讓你把",
+        "Worldmonitor接上自己的工作流",
+        "你最想拿它來即時追蹤哪一塊情報",
+        "是供應鏈航運、科技股財經動向",
+        "還是哪個產業的突發新聞",
+        "歡迎在底下留言跟我分享你的實戰場景"
+      ],
+      "spoken_paragraph": "那最後我想問問大家：如果明天讓你把Worldmonitor接上自己的工作流，你最想拿它來即時追蹤哪一塊情報？是供應鏈航運、科技股財經動向，還是哪個產業的突發新聞？歡迎在底下留言跟我分享你的實戰場景！",
+      "visual_title": "留言分享你想追蹤哪一塊情報",
+      "visual_subtitle": "明天接上工作流你最想盯航運財經還是產業新聞",
+      "badge_text": "觀眾實戰交流",
+      "nodes": [
+        {
+          "label": "供應鏈與航運",
+          "sub": "即時監控航道瓶頸與交期延誤風險",
+          "tag": "場景 A",
+          "metric": "76 ★",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "科技財經動向",
+          "sub": "緊盯科技股消息與全球金融市場波動",
+          "tag": "場景 B",
+          "metric": "51 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "產業突發新聞",
+          "sub": "第一時間捕捉特定產業的突發事件",
+          "tag": "場景 C",
+          "metric": "3 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "留言實戰場景",
+          "sub": "歡迎在影片底下分享你的工作流點子",
+          "tag": "互動",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "底下留言聊聊",
+      "callout_body": "跟我分享你最想用 Worldmonitor 追蹤的真實場景",
+      "code_lines": [
+        "question: Which live intelligence feed will you connect first?"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Worldmonitor, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與社群",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想看更多 Claude Code",
+        "與 MCP 實戰拆解",
+        "或卡關時想找同好一起討論",
+        "歡迎加入我們在 Skool 的 AI 實戰營社群",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想看更多Claude Code",
+        "與MCP實戰拆解",
+        "或卡關時想找同好一起討論",
+        "歡迎加入我們在Skool的AI實戰營社群",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想看更多Claude Code與MCP實戰拆解，或卡關時想找同好一起討論，歡迎加入我們在Skool的AI實戰營社群，連結在資訊欄！記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營一起交流",
+      "visual_subtitle": "更多 Claude Code 與 MCP 拆解都在社群等你討論",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "實戰拆解教學",
+          "sub": "持續更新 Claude Code 與 MCP 深度實",
+          "tag": "內容",
+          "metric": "51 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 社群",
+          "sub": "資訊欄點擊加入 AI 實戰營一起學習",
+          "tag": "社群",
+          "metric": "3 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "卡關同好交流",
+          "sub": "動手跑流程遇到問題隨時找同好討論",
+          "tag": "互助",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "支援頻道持續產出第一手實測內容",
+          "tag": "支援",
+          "metric": "91,574 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "資訊欄有社群連結謝謝支援這是我創作的動力下次見",
+      "code_lines": [
+        "# Join Skool AI Bootcamp -> link in description",
+        "# Like, Subscribe & Share -> see you next time!"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "AI 情報總慢半拍？免費 Worldmonitor 接 MCP 實測！ #Shorts",
+  "short_hook_banner": "即時情報實測",
+  "short_cta_target_title": "Worldmonitor 實測教學：全球即時情報 MCP 怎麼用？",
+  "short_description": "多數人用 AI 追蹤市場總慢半拍，問題不在提示詞，而是缺即時輸入源！這支短片快速拆解破 9 萬星的 Worldmonitor 如何透過 MCP 串接 Claude Code，每天自動產出供應鏈風險早報。",
+  "short_hashtags": [
+    "#Worldmonitor",
+    "#MCP",
+    "#ClaudeCode",
+    "#AIAgent"
+  ],
+  "pinned_comment_question": "你平常工作最需要 AI 幫你即時追蹤哪一類外部情報？海運供應鏈、金融市場，還是科技產業動態？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "hook",
+      "clauses": [
+        "你拼命改提示詞",
+        "但 AI 情報總慢半拍",
+        "其實是缺即時輸入源"
+      ],
+      "spoken_clauses": [
+        "你拼命改提示詞",
+        "但AI情報總慢半拍",
+        "其實是缺即時輸入源"
+      ],
+      "spoken_paragraph": "你拼命改提示詞，但AI情報總慢半拍，其實是缺即時輸入源！",
+      "headline": "問題不在提示詞",
+      "sub_caption": "AI 其實缺即時結構化情報源",
+      "highlight_badge": "核心盲點",
+      "nodes": [
+        {
+          "label": "改提示詞無效",
+          "sub": "只調指令無法取得最新現場數據",
+          "tag": "誤區",
+          "metric": "91,574 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "模型不是瓶頸",
+          "sub": "推理能力夠強但缺乏即時輸入",
+          "tag": "診斷",
+          "metric": "14,243 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "結構化情報",
+          "sub": "直接餵給 AI 乾淨的即時數據流",
+          "tag": "解法",
+          "metric": "76 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Worldmonitor = 即時情資圖層 + REST API + MCP"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "這個破 9 萬星的免費專案",
+        "Worldmonitor 直接從底層解題"
+      ],
+      "spoken_clauses": [
+        "這個破九萬星的免費專案",
+        "Worldmonitor直接從底層解題"
+      ],
+      "spoken_paragraph": "這個破九萬星的免費專案Worldmonitor直接從底層解題。",
+      "headline": "免費即時情報雷達",
+      "sub_caption": "91,574 顆星開源情報儀錶板",
+      "highlight_badge": "GitHub爆紅",
+      "nodes": [
+        {
+          "label": "Worldmonitor",
+          "sub": "在動手安裝之前，我們先花兩分鐘把",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Worldmonitor",
+          "sub": "好，現在我們正式切進這集的真實工",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭 MCP 四個基",
+          "sub": "很多人剛接通 Worldmonitor",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Stack: Worldmonitor + Claude Code + Codex + Grok Bot"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "它把 45 個圖層跟 435 個新聞源",
+        "全投上同一面塔臺雷達牆"
+      ],
+      "spoken_clauses": [
+        "它把四十五個圖層跟四百三十五個新聞源",
+        "全投上同一面塔臺雷達牆"
+      ],
+      "spoken_paragraph": "它把四十五個圖層跟四百三十五個新聞源，全投上同一面塔臺雷達牆！",
+      "headline": "機場塔臺雷達牆",
+      "sub_caption": "45 圖層整合 435 個即時新聞源",
+      "highlight_badge": "全景監控",
+      "nodes": [
+        {
+          "label": "被動刷推播",
+          "sub": "等主流媒體寫成新聞往往已經太晚",
+          "tag": "落後",
+          "metric": "76 ★",
+          "icon": "x",
+          "trend": "down"
+        },
+        {
+          "label": "海運能源訊號",
+          "sub": "從航跡異常與能源波動抓早期徵兆",
+          "tag": "指標",
+          "metric": "51 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "機器可讀格式",
+          "sub": "將原始訊號收斂成模型判讀指標",
+          "tag": "結構化",
+          "metric": "3 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Signals (Shipping + Energy + Conflict) -> Early Alert"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "更關鍵的是內建 MCP",
+        "像多留一條內線電話讓 AI 直接查數據"
+      ],
+      "spoken_clauses": [
+        "更關鍵的是內建MCP",
+        "像多留一條內線電話讓AI直接查數據"
+      ],
+      "spoken_paragraph": "更關鍵的是內建MCP，像多留一條內線電話讓AI直接查數據。",
+      "headline": "內建 MCP 內線",
+      "sub_caption": "不用爬網頁直接讀取結構化訊號",
+      "highlight_badge": "原生支援",
+      "nodes": [
+        {
+          "label": "開啟 MCP 設定",
+          "sub": "在 Claude Code 設定檔新增伺服器專",
+          "tag": "步驟 1",
+          "metric": "51 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "填入本機端點",
+          "sub": "指向正在執行的 Worldmonitor MCP",
+          "tag": "步驟 2",
+          "metric": "3 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "重開對話視窗",
+          "sub": "讓 Claude Code 重新載入最新工具清",
+          "tag": "步驟 3",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "// MCP config: 新增 worldmonitor 本機端點",
+        "// 重開 Claude Code 確認工具清單亮綠燈"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "我拿電子零組件採購實測",
+        "鎖定海運跟產區就能自動抓異常"
+      ],
+      "spoken_clauses": [
+        "我拿電子零組件採購實測",
+        "鎖定海運跟產區就能自動抓異常"
+      ],
+      "spoken_paragraph": "我拿電子零組件採購實測，鎖定海運跟產區就能自動抓異常！",
+      "headline": "供應鏈實戰案例",
+      "sub_caption": "輸入航線與產區清單即時監控",
+      "highlight_badge": "真實場景",
+      "nodes": [
+        {
+          "label": "銀行查詢卡比喻",
+          "sub": "只能檢視帳戶餘額絕對不能轉帳",
+          "tag": "白話比喻",
+          "metric": "3 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "讀取情報與清單",
+          "sub": "僅授權查 Worldmonitor 與供應商表",
+          "tag": "允許動作",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死主採購單",
+          "sub": "禁止模型直接修改核心採購主檔",
+          "tag": "保護目標",
+          "metric": "91,574 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 權限設計：Worldmonitor MCP (Read-Only)",
+        "# 本地檔案：suppliers.csv (Read-Only) / master_po.xlsx (Locked)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "把巡檢包成 Skill 加上排程",
+        "每天開盤前早報自動躺進資料夾"
+      ],
+      "spoken_clauses": [
+        "把巡檢包成Skill加上排程",
+        "每天開盤前早報自動躺進資料夾"
+      ],
+      "spoken_paragraph": "把巡檢包成Skill加上排程，每天開盤前早報自動躺進資料夾。",
+      "headline": "排程自動化早報",
+      "sub_caption": "包成 Skill 每天開盤前自動跑",
+      "highlight_badge": "解放雙手",
+      "nodes": [
+        {
+          "label": "每日 07:30 觸發",
+          "sub": "選在亞洲股市開盤前搶先啟動巡檢",
+          "tag": "黃金時段",
+          "metric": "07:30 AM",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "背景自動喚醒",
+          "sub": "不需人工介入由系統準時喚醒執行",
+          "tag": "解放雙手",
+          "metric": "91,574 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "抓取最新異常",
+          "sub": "第一時間同步海運與地緣突發訊號",
+          "tag": "即時情報",
+          "metric": "14,243 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Cron 排程：每天早上 07:30（亞股開盤前）",
+        "30 7 * * 1-5 claude -p /supply-chain-brief --allowedTools mcp__w"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "分工上免費雷達供料",
+        "深度研判交給 Claude Code"
+      ],
+      "spoken_clauses": [
+        "分工上免費雷達供料",
+        "深度研判交給Claude Code"
+      ],
+      "spoken_paragraph": "分工上免費雷達供料，深度研判交給Claude Code！",
+      "headline": "工具黃金分工",
+      "sub_caption": "雷達供料搭配 Claude Code 研判",
+      "highlight_badge": "省Token",
+      "nodes": [
+        {
+          "label": "深度研判主廚",
+          "sub": "把批發商送來的原料烹調成決策報告",
+          "tag": "生態角色",
+          "metric": "91,574 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "合約交期比對",
+          "sub": "交叉核對本地合約條款與歷史交期表",
+          "tag": "本地結合",
+          "metric": "14,243 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "連鎖衝擊推理",
+          "sub": "推演單一事件對上游供應商的波及鏈",
+          "tag": "深度思考",
+          "metric": "76 ★",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Claude Code 定位：把關邏輯與決策的主廚",
+        "# 任務：即時情報 × 本地合約 × 歷史交期 → 連鎖衝擊研判"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "實測提醒兩個地雷：別把 45 個圖層全開",
+        "權限也要鎖唯讀"
+      ],
+      "spoken_clauses": [
+        "實測提醒兩個地雷：別把四十五個圖層全開",
+        "權限也要鎖唯讀"
+      ],
+      "spoken_paragraph": "實測提醒兩個地雷：別把四十五個圖層全開，權限也要鎖唯讀！",
+      "headline": "避開兩個新手地雷",
+      "sub_caption": "圖層瘦身防降智加上讀寫分離",
+      "highlight_badge": "實測避坑",
+      "nodes": [
+        {
+          "label": "45 圖層全開",
+          "sub": "貪心全選所有數據一次倒給模型",
+          "tag": "過載",
+          "metric": "45 圖層",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "多源雜訊湧入",
+          "sub": "海運航班網攻地震全混在同一視窗",
+          "tag": "雜訊",
+          "metric": "76 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "語境瞬間灌爆",
+          "sub": "對話框 Context 塞滿無關事件資訊",
+          "tag": "塞爆",
+          "metric": "Context 過載",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# BAD: enable all 45 layers at once",
+        "layers: [shipping, flights, cyber, quakes, markets, ...45]"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "最後記得留人工確認防線",
+        "別讓誤報直接自動發信通知廠商"
+      ],
+      "spoken_clauses": [
+        "最後記得留人工確認防線",
+        "別讓誤報直接自動發信通知廠商"
+      ],
+      "spoken_paragraph": "最後記得留人工確認防線，別讓誤報直接自動發信通知廠商！",
+      "headline": "關鍵預警人工把關",
+      "sub_caption": "草稿自動寫但發送前人工放行",
+      "highlight_badge": "防線必設",
+      "nodes": [
+        {
+          "label": "挑3核心圖層",
+          "sub": "先逛官方介面挑出最相關訊號建立體感",
+          "tag": "步驟 1",
+          "metric": "10 分鐘",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "裝MCP接工具",
+          "sub": "一鍵安裝並把服務接進 Claude Code",
+          "tag": "步驟 2",
+          "metric": "51 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "寫專案規範",
+          "sub": "建立乾淨資料夾寫好第一版 CLAUDE.md",
+          "tag": "步驟 3",
+          "metric": "3 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Step 1: Pick 3 layers -> Step 2: Install & MCP",
+        "Step 3: CLAUDE.md -> Step 4: Skill -> Step 5: Cron"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "完整安裝、基本功跟避坑細節",
+        "點左下角看 15 分鐘實測拆解"
+      ],
+      "spoken_clauses": [
+        "完整安裝、基本功跟避坑細節",
+        "點左下角看十五分鐘實測拆解"
+      ],
+      "spoken_paragraph": "完整安裝、基本功跟避坑細節，點左下角看十五分鐘實測拆解！",
+      "headline": "看完整實測教學",
+      "sub_caption": "點擊左下角收看 15 分鐘全拆解",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "實戰拆解教學",
+          "sub": "持續更新 Claude Code 與 MCP 深度實",
+          "tag": "內容",
+          "metric": "51 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 社群",
+          "sub": "資訊欄點擊加入 AI 實戰營一起學習",
+          "tag": "社群",
+          "metric": "3 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "卡關同好交流",
+          "sub": "動手跑流程遇到問題隨時找同好討論",
+          "tag": "互助",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Join Skool AI Bootcamp -> link in description",
+        "# Like, Subscribe & Share -> see you next time!"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Worldmonitor",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "episode_id": "ricky_20261207_183001_gh_worldmonitor",
+  "episode_dir": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor",
+  "created_at": "2026-12-07T11:48:51.233706+00:00",
+  "pipeline_version": "v8_daily_new_only",
+  "upload_policy": "new_only",
+  "long_title": "Worldmonitor 實測教學：全球即時情報 MCP 怎麼用？",
+  "short_title": "AI 情報總慢半拍？免費 Worldmonitor 接 MCP 實測！ #Shorts",
+  "primary_keyword": "Worldmonitor",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "AI Agent 實戰教學｜Claude Code / MCP / 自動化",
+  "seo_score": 94,
+  "seo_grade": "A",
+  "long_mp4": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/rickyhuang_long.mp4",
+  "short_mp4": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/rickyhuang_short_funnel.mp4",
+  "thumbnail_png": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/thumbnail.png",
+  "publish_pack_md": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/youtube_publish_pack.md",
+  "long_duration_sec": 925.444,
+  "short_duration_sec": 40.036,
+  "beats_count": 64,
+  "cues_count": 399,
+  "sources_count": 4,
+  "live_screenshots_count": 15,
+  "llm_model": "gemini-4-neon-high",
+  "tts_backend": "b850_local:cuda:cosyvoice3_0.5b_zero_shot",
+  "image_backend": "local_procedural_fallback",
+  "compute_node": "b850_rtx_5070_ti_16gb",
+  "youtube_upload": {
+    "episode_id": "ricky_20261207_183001_gh_worldmonitor",
+    "uploaded_at": "2026-12-07T11:48:51.556439+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "n7BjVAk0HTc",
+      "url": "https://www.youtube.com/watch?v=n7BjVAk0HTc",
+      "title": "Worldmonitor 實測教學：全球即時情報 MCP 怎麼用？",
+      "category_id": "27",
+      "tags_count": 24,
+      "privacy_status": "private",
+      "publish_at": "2026-12-08T02:45:00Z",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaa7wWW_2HnzplY3XrEt89hcecdPiyiR6i84KKlXiHJ5B4x87RMgi0K7cVFdm7U",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/long_subtitles.vtt"
+      },
+      "sha256": "bd088c467660f1f3aae917bfdfcb9eed49414890e5f162a10a7236274583b230",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/rickyhuang_long.mp4",
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      },
+      "engagement_comment": {
+        "status": "deferred_private",
+        "comment_text": "💬 你平常工作最需要 AI 幫你即時追蹤哪一類外部情報？海運供應鏈、金融市場，還是科技產業動態？\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "short": {
+      "video_id": "t8_6cMqVx8k",
+      "url": "https://www.youtube.com/watch?v=t8_6cMqVx8k",
+      "title": "AI 情報總慢半拍？免費 Worldmonitor 接 MCP 實測！ #Shorts",
+      "category_id": "27",
+      "tags_count": 25,
+      "privacy_status": "private",
+      "publish_at": "2026-12-08T02:45:00Z",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaZhDnCzX_-yU1VZ0UvWdsF1PPmlEbrDL946OYyHUDLl5_U7sDRAhNcj0d0jAhY",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/short_subtitles.vtt"
+      },
+      "sha256": "6b2c509590dbdaa2eb70ceb30fa43f2b666dd83f267677c034386117ab76b2db",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261207_183001_gh_worldmonitor/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=n7BjVAk0HTc\n《Worldmonitor 實測教學：全球即時情報 MCP 怎麼用？》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-07T11:50:01.413468+00:00"
+  }
+}
