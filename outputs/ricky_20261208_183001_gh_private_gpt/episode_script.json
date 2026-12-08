@@ -1,0 +1,6358 @@
+{
+  "episode_id": "ricky_20261208_183001_gh_private_gpt",
+  "title": "PrivateGPT 實戰教學：用 Ollama 跑本地 RAG",
+  "thumbnail_line1": "5.8萬星開源",
+  "thumbnail_line2": "資料不上雲",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "PrivateGPT",
+  "secondary_keywords": [
+    "Private GPT 教學",
+    "PrivateGPT Ollama",
+    "本地 RAG 建置",
+    "私有 AI 知識庫",
+    "離線 LLM 工作流",
+    "PrivateGPT MCP",
+    "企業資料不上雲 AI",
+    "Claude Code 本地模型",
+    "private gpt",
+    "privategpt ollama",
+    "chatgpt private",
+    "chatgpt private kaise kare"
+  ],
+  "seo_tags": [
+    "PrivateGPT",
+    "PrivateGPT 教學",
+    "PrivateGPT 實測",
+    "PrivateGPT 怎麼用",
+    "PrivateGPT 入門",
+    "PrivateGPT Ollama",
+    "本地 RAG 建置",
+    "私有 AI 知識庫",
+    "離線 LLM 工作流",
+    "PrivateGPT MCP",
+    "企業資料不上雲 AI",
+    "Claude Code 本地模型",
+    "chatgpt private",
+    "chatgpt private kaise kare",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "API",
+    "AIAgent",
+    "Ollama",
+    "RickyHuang",
+    "VibeCoding",
+    "AI Agent 教學"
+  ],
+  "youtube_description_summary": "怕公司機密合約上傳雲端外洩，又想用 AI 查資料？這集實測 PrivateGPT v1.0.1 這套 5.8 萬星開源專案，配 Ollama 在本機建完整 API 層。我用合約與採購 CSV 稽核案例，實跑帶引用的 RAG、Text-to-SQL 與 MCP 串接，最後再跟 Claude Code、Codex 做定位與成本對比。",
+  "hashtags": [
+    "#PrivateGPT",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#Ollama",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 Ollama 啟動私有 AI",
+    "02 密室窗口看懂 RAG 層",
+    "03 PrivateGPT 安裝",
+    "04 駕馭 Agent 四個基本功",
+    "05 MCP 與排程自動稽核",
+    "06 對比 Codex 與成本",
+    "07 新手必踩三大誤區防線",
+    "08 隨身家教五步行動"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "今天我們直接看終端機",
+        "只要把 PrivateGPT",
+        "設定檔裡的推論端點指向本地 Ollama",
+        "再一行指令把服務跑起來",
+        "整套離線 AI 系統就活了",
+        "檔案檢索、引用溯源加上 MCP 串接",
+        "完全不連外網也能一次打通"
+      ],
+      "spoken_clauses": [
+        "今天我們直接看終端機",
+        "只要把PrivateGPT",
+        "設定檔裡的推論端點指向本地Ollama",
+        "再一行指令把服務跑起來",
+        "整套離線AI系統就活了",
+        "檔案檢索、引用溯源加上MCP串接",
+        "完全不連外網也能一次打通"
+      ],
+      "spoken_paragraph": "今天我們直接看終端機，只要把PrivateGPT設定檔裡的推論端點指向本地Ollama，再一行指令把服務跑起來，整套離線AI系統就活了！檔案檢索、引用溯源加上MCP串接，完全不連外網也能一次打通。",
+      "visual_title": "一行指令啟動離線私有 AI",
+      "visual_subtitle": "端點指向本地 Ollama，免連外網一次打通 RAG 與 MCP",
+      "badge_text": "100% 離線部署",
+      "nodes": [
+        {
+          "label": "本地 Ollama",
+          "sub": "擔任完全不連外網的底層推論引擎",
+          "tag": "引擎",
+          "metric": "100% 離線",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "檔案檢索層",
+          "sub": "直接建立本機文件向量索引與查詢",
+          "tag": "RAG",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "引用溯源",
+          "sub": "每次回答都能回頭對應原始檔案出處",
+          "tag": "稽核",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 串接",
+          "sub": "無需外網也能打通本地工具與工作流",
+          "tag": "擴充",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "本地全鏈路通車",
+      "callout_body": "設定指向 Ollama 並啟動服務，離線檢索與 MCP 立即就緒。",
+      "code_lines": [
+        "base_url: http://localhost:11434/v1",
+        "uv run private-gpt serve --port 8001"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "你可能會想，這跟平常自己開 Ollama 聊天有什麼差",
+        "差太多了，單純跑模型只是有個會講話的引擎",
+        "但 PrivateGPT 把它變成了",
+        "能直接接進工作流的正式 API 層",
+        "讓你真的能拿來處理機密檔案"
+      ],
+      "spoken_clauses": [
+        "你可能會想，這跟平常自己開Ollama聊天有什麼差",
+        "差太多了，單純跑模型只是有個會講話的引擎",
+        "但PrivateGPT把它變成了",
+        "能直接接進工作流的正式API層",
+        "讓你真的能拿來處理機密檔案"
+      ],
+      "spoken_paragraph": "你可能會想，這跟平常自己開Ollama聊天有什麼差？差太多了！單純跑模型只是有個會講話的引擎，但PrivateGPT把它變成了能直接接進工作流的正式API層，讓你真的能拿來處理機密檔案。",
+      "visual_title": "引擎與正式 API 層的差距",
+      "visual_subtitle": "單開 Ollama 只能聊天，PrivateGPT 讓它接進機密工作流",
+      "badge_text": "Production API 層",
+      "nodes": [
+        {
+          "label": "純模型引擎",
+          "sub": "單跑 Ollama 只有基礎對話缺少管線",
+          "tag": "現況",
+          "metric": "7,631 Forks",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "正式 API",
+          "sub": "PrivateGPT 補足標準化應用開發介面",
+          "tag": "定位",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "機密檔案流",
+          "sub": "真正把本地模型拿來處理敏感文件",
+          "tag": "實戰",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從聊天變生產系統",
+      "callout_body": "PrivateGPT 把純模型引擎封裝成能處理機密檔案的正式介面。",
+      "code_lines": [
+        "POST /v1/messages (streaming + async)",
+        "POST /v1/ingest/file (private workflow)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "我自己這幾天實測下來",
+        "最有感的是它在 GitHub 上已經累積超過",
+        "57,665 顆星跟 7,631 個 Forks",
+        "而且背後是 Zylon",
+        "團隊持續維護的 Python 專案",
+        "不是那種寫完就放生的玩具"
+      ],
+      "spoken_clauses": [
+        "我自己這幾天實測下來",
+        "最有感的是它在GitHub上已經累積超過",
+        "五萬七千六百六十五顆星跟七千六百三十一個Forks",
+        "而且背後是Zylon",
+        "團隊持續維護的Python專案",
+        "不是那種寫完就放生的玩具"
+      ],
+      "spoken_paragraph": "我自己這幾天實測下來，最有感的是它在GitHub上已經累積超過五萬七千六百六十五顆星跟七千六百三十一個Forks，而且背後是Zylon團隊持續維護的Python專案。不是那種寫完就放生的玩具。",
+      "visual_title": "57,665 顆星的開源實力",
+      "visual_subtitle": "Zylon 團隊長期維護的 Python 專案，絕非一次性玩具",
+      "badge_text": "57,665 ★ / 7,631 F",
+      "nodes": [
+        {
+          "label": "GitHub 星標",
+          "sub": "全球開源社群長期實測累積的高關注",
+          "tag": "熱度",
+          "metric": "57,665 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "分支參與度",
+          "sub": "大量開發者實際分支與二次整合部署",
+          "tag": "生態",
+          "metric": "7,631 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "Zylon 維護",
+          "sub": "背後團隊持續迭代維護並非棄坑專案",
+          "tag": "團隊",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Python 架構",
+          "sub": "直接對齊主流 AI 工程與工具鏈生態",
+          "tag": "語言",
+          "metric": "7,631 Forks",
+          "icon": "python",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "成熟開源專案背書",
+      "callout_body": "高星標加上原廠團隊持續更新，適合作為企業本地底座。",
+      "code_lines": [
+        "repo: zylon-ai/private-gpt",
+        "stars: 57,665 | forks: 7,631 | lang: Python"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "尤其今年 6 月釋出的 v1.0.1 正式版",
+        "定位非常清楚：不管你底層是用 Ollama",
+        "llama.cpp 還是 vLLM",
+        "只要支援 OpenAI 相容介面",
+        "它就能無痛接上",
+        "把本地模型撐成完整應用"
+      ],
+      "spoken_clauses": [
+        "尤其今年六月釋出的一點零點一版正式版",
+        "定位非常清楚：不管你底層是用Ollama",
+        "llama.cpp還是vLLM",
+        "只要支援OpenAI相容介面",
+        "它就能無痛接上",
+        "把本地模型撐成完整應用"
+      ],
+      "spoken_paragraph": "尤其今年六月釋出的一點零點一版正式版，定位非常清楚：不管你底層是用Ollama、llama.cpp還是vLLM，只要支援OpenAI相容介面，它就能無痛接上，把本地模型撐成完整應用。",
+      "visual_title": "v1.0.1 相容全主流推論引擎",
+      "visual_subtitle": "只要支援 OpenAI 相容介面，底層引擎隨你自由抽換",
+      "badge_text": "v1.0.1 正式版",
+      "nodes": [
+        {
+          "label": "v1.0.1 正式版",
+          "sub": "今年 6 月釋出定位明確的穩定大版本",
+          "tag": "版本",
+          "metric": "2026-06-18",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Ollama 接入",
+          "sub": "單機開發最容易上手的本地模型引擎",
+          "tag": "本地",
+          "metric": "57,665 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "llama.cpp",
+          "sub": "高效率輕量推論底層一樣能無痛對接",
+          "tag": "輕量",
+          "metric": "7,631 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "vLLM 引擎",
+          "sub": "進階機房多卡高併發場景也能直接撐起",
+          "tag": "高併發",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "引擎完全不綁死",
+      "callout_body": "Ollama、llama.cpp 與 vLLM 皆可透過標準介面無痛接軌。",
+      "code_lines": [
+        "release: v1.0.1 (2026-06-18)",
+        "inference: Ollama | llama.cpp | vLLM"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼我會特別花一集拍這個",
+        "因為我每天重度用 Claude Code",
+        "跟 Codex 開發，還是常碰到一個死穴",
+        "公司合約，財務報表跟客戶名單根本不能上傳雲端",
+        "一貼出去就踩到資安紅線，根本沒得商量"
+      ],
+      "spoken_clauses": [
+        "為什麼我會特別花一集拍這個",
+        "因為我每天重度用Claude Code",
+        "跟Codex開發，還是常碰到一個死穴",
+        "公司合約，財務報表跟客戶名單根本不能上傳雲端",
+        "一貼出去就踩到資安紅線，根本沒得商量"
+      ],
+      "spoken_paragraph": "為什麼我會特別花一集拍這個？因為我每天重度用Claude Code跟Codex開發，還是常碰到一個死穴：公司合約、財務報表跟客戶名單根本不能上傳雲端，一貼出去就踩到資安紅線，根本沒得商量！",
+      "visual_title": "雲端 AI 碰不到的資安死穴",
+      "visual_subtitle": "合約、財報與客戶名單嚴禁上雲，一貼就踩資安紅線",
+      "badge_text": "資料合規紅線",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "日常寫程式主力卻無法直接碰公司機密",
+          "tag": "雲端",
+          "metric": "57,665 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 工具",
+          "sub": "開發自動化極順但一樣不能上傳敏感檔",
+          "tag": "雲端",
+          "metric": "7,631 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "合約與財報",
+          "sub": "商業條款與帳務數據外流風險零容忍",
+          "tag": "機密",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "客戶名單庫",
+          "sub": "個資與客戶往來紀錄必須全程本機處理",
+          "tag": "紅線",
+          "metric": "100% 本地",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "機密資料不能上雲",
+      "callout_body": "即使重度愛用 Claude Code 與 Codex，敏感檔案仍須留在本機。",
+      "code_lines": [
+        "policy: zero_cloud_upload = true",
+        "restricted: contracts.pdf, finance.csv, clients.db"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "excited",
+      "clauses": [
+        "偏偏這些最不能上雲的資料",
+        "才是團隊每天花最多時間人工核對的痛點",
+        "以前要自己兜本地 RAG",
+        "光是切文件、算向量",
+        "對頁碼跟接資料庫就寫到懷疑人生",
+        "現在 PrivateGPT 直接幫你打包成標準介面"
+      ],
+      "spoken_clauses": [
+        "偏偏這些最不能上雲的資料",
+        "才是團隊每天花最多時間人工核對的痛點",
+        "以前要自己兜本地RAG",
+        "光是切文件、算向量",
+        "對頁碼跟接資料庫就寫到懷疑人生",
+        "現在PrivateGPT直接幫你打包成標準介面"
+      ],
+      "spoken_paragraph": "偏偏這些最不能上雲的資料，才是團隊每天花最多時間人工核對的痛點。以前要自己兜本地RAG，光是切文件、算向量、對頁碼跟接資料庫就寫到懷疑人生，現在PrivateGPT直接幫你打包成標準介面。",
+      "visual_title": "告別手搓本地 RAG 的惡夢",
+      "visual_subtitle": "切文件、算向量、對頁碼與接資料庫，直接打包標準介面",
+      "badge_text": "開箱即用管線",
+      "nodes": [
+        {
+          "label": "文件切塊",
+          "sub": "不用自己硬寫長文件拆段與清理腳本",
+          "tag": "痛點 1",
+          "metric": "7,631 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "向量計算",
+          "sub": "自動串起本地 Embedding 與索引編排",
+          "tag": "痛點 2",
+          "metric": "0 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "頁碼對照",
+          "sub": "系統原生記錄出處頁碼免手刻追蹤邏輯",
+          "tag": "痛點 3",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "資料庫串接",
+          "sub": "同步打通結構化 CSV 與資料庫查詢層",
+          "tag": "痛點 4",
+          "metric": "57,665 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省下重複造輪子",
+      "callout_body": "把最繁瑣的本地 RAG 苦工全部封裝成統一 API 直接呼叫。",
+      "code_lines": [
+        "pipeline: ingest -> chunk -> embed -> cite",
+        "access: files + CSVs + SQL databases"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "為了讓大家不是隻聽概念",
+        "今天整集我會用一個真實的",
+        "企業供應商合約稽核案例貫穿到底",
+        "我們會把不能外流的合約 PDF",
+        "跟採購 CSV 餵進本地環境",
+        "一路做到附出處引用的異常請款清單自動產出",
+        "完全離線"
+      ],
+      "spoken_clauses": [
+        "為了讓大家不是隻聽概念",
+        "今天整集我會用一個真實的",
+        "企業供應商合約稽核案例貫穿到底",
+        "我們會把不能外流的合約PDF",
+        "跟採購CSV餵進本地環境",
+        "一路做到附出處引用的異常請款清單自動產出",
+        "完全離線"
+      ],
+      "spoken_paragraph": "為了讓大家不是隻聽概念，今天整集我會用一個真實的企業供應商合約稽核案例貫穿到底。我們會把不能外流的合約PDF跟採購CSV餵進本地環境，一路做到附出處引用的異常請款清單自動產出，完全離線！",
+      "visual_title": "貫穿全集：供應商合約稽核",
+      "visual_subtitle": "合約 PDF 配採購 CSV，全離線產出附出處的異常請款單",
+      "badge_text": "真實企業案例",
+      "nodes": [
+        {
+          "label": "合約 PDF",
+          "sub": "不能外流的供應商正式條款與協議書",
+          "tag": "輸入 1",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "採購 CSV",
+          "sub": "對應期間的採購單據與請款金額明細",
+          "tag": "輸入 2",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "離線稽核層",
+          "sub": "全程在本機環境交叉核對條款與數字",
+          "tag": "處理",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "異常請款單",
+          "sub": "自動輸出附原始出處引用的稽核清單",
+          "tag": "產出",
+          "metric": "7,631 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "端到端離線實戰",
+      "callout_body": "從原始合約與帳表一路做到附頁碼證據的異常請款清單。",
+      "code_lines": [
+        "input: ./contracts/*.pdf + ./procurement.csv",
+        "output: ./anomalies_with_citations.md"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "Ollama 啟動私有 AI",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "整支影片會先用白話拆解底層架構",
+        "接著手把手安裝並練完四個 Agent 基本功",
+        "再串 MCP 與排程自動稽核",
+        "最後對比 Codex",
+        "盤點三大地雷並送上五步行動清單",
+        "路線很清楚，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "整支影片會先用白話拆解底層架構",
+        "接著手把手安裝並練完四個Agent基本功",
+        "再串MCP與排程自動稽核",
+        "最後對比Codex",
+        "盤點三大地雷並送上五步行動清單",
+        "路線很清楚，那我們直接開始"
+      ],
+      "spoken_paragraph": "整支影片會先用白話拆解底層架構，接著手把手安裝並練完四個Agent基本功，再串MCP與排程自動稽核。最後對比Codex、盤點三大地雷並送上五步行動清單，路線很清楚，那我們直接開始！",
+      "visual_title": "本集實戰四階段學習路線",
+      "visual_subtitle": "從架構原理、安裝基本功到 MCP 自動稽核與對比避坑",
+      "badge_text": "4 階段全攻略",
+      "nodes": [
+        {
+          "label": "密室窗口看懂 RAG",
+          "sub": "動手安裝前，我們先花 2 分鐘把",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "PrivateGPT 安裝",
+          "sub": "好，現在正式進入我們的供應商合約",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭 Agent 四個",
+          "sub": "很多人裝完本地 RAG，第一天覺得很",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 與排程自動稽",
+          "sub": "上一章我們把合約資料夾跟",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "路線清楚直接開跑",
+      "callout_body": "依序完成觀念拆解、動手實戰、自動排程與工具定位對比。",
+      "code_lines": [
+        "01. Architecture -> 02. Setup & 4 Agent Skills",
+        "03. MCP & Cron -> 04. Codex Diff & 5 Steps"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "動手安裝前，我們先花 2 分鐘把",
+        "PrivateGPT 的底層邏輯看懂",
+        "不然裝完你只會覺得它是一堆程式碼",
+        "你可以把它想像成公司密室裡的檔案收發窗口",
+        "專門幫你在不外洩機密的前提下",
+        "把資料查得清清楚楚"
+      ],
+      "spoken_clauses": [
+        "動手安裝前，我們先花兩分鐘把",
+        "PrivateGPT的底層邏輯看懂",
+        "不然裝完你只會覺得它是一堆程式碼",
+        "你可以把它想像成公司密室裡的檔案收發窗口",
+        "專門幫你在不外洩機密的前提下",
+        "把資料查得清清楚楚"
+      ],
+      "spoken_paragraph": "動手安裝前，我們先花兩分鐘把PrivateGPT的底層邏輯看懂，不然裝完你只會覺得它是一堆程式碼。你可以把它想像成公司密室裡的檔案收發窗口，專門幫你在不外洩機密的前提下，把資料查得清清楚楚。",
+      "visual_title": "2 分鐘看懂密室收發窗口",
+      "visual_subtitle": "把 PrivateGPT 當成公司密室的檔案收發櫃檯來理解",
+      "badge_text": "白話架構拆解",
+      "nodes": [
+        {
+          "label": "密室收發窗口",
+          "sub": "PrivateGPT 擔任統一收件與調檔櫃檯",
+          "tag": "比喻",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "機密不外洩",
+          "sub": "所有機密卷宗始終留在內部密室不動",
+          "tag": "隱私",
+          "metric": "7,631 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "精準查資料",
+          "sub": "有條理地幫你把內部檔案查得清清楚楚",
+          "tag": "效率",
+          "metric": "2 分鐘看懂",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不外洩的專屬櫃檯",
+      "callout_body": "動手安裝前先懂角色分工，就不會只看到一堆零散程式碼。",
+      "code_lines": [
+        "User -> [PrivateGPT Window] -> Local Vault",
+        "privacy: 100% local, zero data leaves machine"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "怎麼說呢，坐在密室最裡頭埋頭看資料的",
+        "其實是 Ollama 跑起來的本地大語言模型",
+        "而站在櫃檯接單的窗口就是 PrivateGPT",
+        "你把問題遞進去",
+        "窗口負責收件編號、調閱卷宗",
+        "再附上出處交件給你"
+      ],
+      "spoken_clauses": [
+        "怎麼說呢，坐在密室最裡頭埋頭看資料的",
+        "其實是Ollama跑起來的本地大語言模型",
+        "而站在櫃檯接單的窗口就是PrivateGPT",
+        "你把問題遞進去",
+        "窗口負責收件編號、調閱卷宗",
+        "再附上出處交件給你"
+      ],
+      "spoken_paragraph": "怎麼說呢？坐在密室最裡頭埋頭看資料的，其實是Ollama跑起來的本地大語言模型。而站在櫃檯接單的窗口就是PrivateGPT。你把問題遞進去，窗口負責收件編號、調閱卷宗，再附上出處交件給你！",
+      "visual_title": "密室大腦與櫃檯如何協作",
+      "visual_subtitle": "Ollama 埋頭讀資料，PrivateGPT 負責收件調卷與交件",
+      "badge_text": "前中後端分工",
+      "nodes": [
+        {
+          "label": "Ollama 引擎",
+          "sub": "坐在密室最裡面埋頭閱讀推理的大腦",
+          "tag": "大腦",
+          "metric": "7,631 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "櫃檯收發層",
+          "sub": "PrivateGPT 站在前線負責收件與編號",
+          "tag": "窗口",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "卷宗調閱",
+          "sub": "依據問題迅速抽出最相關的文件段落",
+          "tag": "檢索",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "附出處交件",
+          "sub": "交回答案時同步附上原始卷宗來源",
+          "tag": "交付",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "模型與窗口各司其職",
+      "callout_body": "由窗口編號調閱卷宗再交本地模型推理，最後附出處交付。",
+      "code_lines": [
+        "1. PrivateGPT receives query & retrieves chunks",
+        "2. Ollama reasons locally -> returns cited answer"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "這就解決了第一個核心問題：讀檔與切塊",
+        "當你把幾百頁的合約 PDF 丟進窗口",
+        "它不會傻傻整本塞給模型",
+        "而是先用內建的檔案攝取與 Embedding 流程",
+        "把內容切段建索引",
+        "就像幫每份文件貼上條碼歸檔"
+      ],
+      "spoken_clauses": [
+        "這就解決了第一個核心問題：讀檔與切塊",
+        "當你把幾百頁的合約PDF丟進窗口",
+        "它不會傻傻整本塞給模型",
+        "而是先用內建的檔案攝取與Embedding流程",
+        "把內容切段建索引",
+        "就像幫每份文件貼上條碼歸檔"
+      ],
+      "spoken_paragraph": "這就解決了第一個核心問題：讀檔與切塊。當你把幾百頁的合約PDF丟進窗口，它不會傻傻整本塞給模型，而是先用內建的檔案攝取與Embedding流程，把內容切段建索引，就像幫每份文件貼上條碼歸檔。",
+      "visual_title": "核心機制一：讀檔切塊歸檔",
+      "visual_subtitle": "百頁合約不硬塞，自動攝取與 Embedding 像貼條碼建索引",
+      "badge_text": "File Ingestion & R",
+      "nodes": [
+        {
+          "label": "長合約 PDF",
+          "sub": "幾百頁複雜條款直接丟進窗口即可處理",
+          "tag": "輸入",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動切段",
+          "sub": "不整本硬塞模型而是智慧切分語意段落",
+          "tag": "切塊",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "向量編碼",
+          "sub": "用本地 Embedding 把文字轉成語意座",
+          "tag": "編碼",
+          "metric": "57,665 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "條碼化索引",
+          "sub": "幫每段文件貼條碼歸檔方便精準調閱",
+          "tag": "歸檔",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "文件條碼化好檢索",
+      "callout_body": "透過內建檔案攝取與向量編碼，讓幾百頁 PDF 隨時秒級調閱。",
+      "code_lines": [
+        "POST /v1/ingest/file (contract_200p.pdf)",
+        "chunk_document() -> embed_local() -> index_store"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "再來更關鍵的是附出處引用",
+        "我們做商業稽核最怕 AI 瞎掰對吧",
+        "PrivateGPT 在 RAG",
+        "檢索階段會保留每段文字的來源檔名與頁碼",
+        "回答時直接把證據掛在旁邊",
+        "哪一條款說了算",
+        "你一眼就能回頭複查"
+      ],
+      "spoken_clauses": [
+        "再來更關鍵的是附出處引用",
+        "我們做商業稽核最怕AI瞎掰對吧",
+        "PrivateGPT在RAG",
+        "檢索階段會保留每段文字的來源檔名與頁碼",
+        "回答時直接把證據掛在旁邊",
+        "哪一條款說了算",
+        "你一眼就能回頭複查"
+      ],
+      "spoken_paragraph": "再來更關鍵的是附出處引用！我們做商業稽核最怕AI瞎掰對吧？PrivateGPT在RAG檢索階段會保留每段文字的來源檔名與頁碼，回答時直接把證據掛在旁邊，哪一條款說了算，你一眼就能回頭複查。",
+      "visual_title": "核心機制二：回答必附出處",
+      "visual_subtitle": "檢索保留檔名與頁碼，讓商業稽核每一句都能回頭複查",
+      "badge_text": "Citations 溯源",
+      "nodes": [
+        {
+          "label": "抑制幻覺",
+          "sub": "嚴格依據本機合約原文作答拒絕腦補",
+          "tag": "防呆",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "檔名與頁碼",
+          "sub": "RAG 檢索全程保留原始檔名與頁碼座標",
+          "tag": "溯源",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "一鍵複查",
+          "sub": "證據直接掛在回答旁邊方便人工秒查",
+          "tag": "稽核",
+          "metric": "7,631 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "杜絕稽核最怕的瞎掰",
+      "callout_body": "回答旁邊直接掛上檔名與頁碼證據，哪一條款說了算一眼確認。",
+      "code_lines": [
+        "retrieval: citations = true",
+        "evidence: vendor_A.pdf (page 14, section 4.2)"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "而且它不只是死板的單次搜尋",
+        "而是支援 Agentic RAG",
+        "簡單講，如果窗口第一次翻檔案發現線索不夠",
+        "它會自己換關鍵字再查一次",
+        "確認證據齊全才交卷",
+        "這就是它會自我修正的地方，準確率差很多"
+      ],
+      "spoken_clauses": [
+        "而且它不只是死板的單次搜尋",
+        "而是支援Agentic RAG",
+        "簡單講，如果窗口第一次翻檔案發現線索不夠",
+        "它會自己換關鍵字再查一次",
+        "確認證據齊全才交卷",
+        "這就是它會自我修正的地方，準確率差很多"
+      ],
+      "spoken_paragraph": "而且它不只是死板的單次搜尋，而是支援Agentic RAG。簡單講，如果窗口第一次翻檔案發現線索不夠，它會自己換關鍵字再查一次，確認證據齊全才交卷，這就是它會自我修正的地方，準確率差很多！",
+      "visual_title": "核心機制三：會自查的 Agentic RAG",
+      "visual_subtitle": "線索不夠就自動換關鍵字重查，證據齊全才正式交卷",
+      "badge_text": "Agentic RAG",
+      "nodes": [
+        {
+          "label": "Agentic RAG",
+          "sub": "超越單次查詢的自主多輪檢索新架構",
+          "tag": "核心",
+          "metric": "57,665 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "線索評估",
+          "sub": "先判斷首次調閱到的證據是否足夠完整",
+          "tag": "自檢",
+          "metric": "7,631 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "換詞重查",
+          "sub": "發現缺漏主動更換關鍵字再翻一次檔案",
+          "tag": "迭代",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "齊全交卷",
+          "sub": "確認所有條款證據到位後才整理輸出",
+          "tag": "交付",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "會自我修正差很多",
+      "callout_body": "打破單次死板搜尋限制，主動補齊漏網線索大幅拉高準確率。",
+      "code_lines": [
+        "round 1: search('違約金') -> incomplete",
+        "round 2: rewrite('逾期罰則 折讓') -> verified"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "那如果資料不是 PDF",
+        "而是幾萬筆採購紀錄的 CSV 或資料庫呢",
+        "硬用文字檢索一定漏算",
+        "所以 PrivateGPT",
+        "還內建結構化查詢與 Text-to-SQL",
+        "讓模型直接寫查詢語法去翻帳本",
+        "數字對得精準又快"
+      ],
+      "spoken_clauses": [
+        "那如果資料不是PDF",
+        "而是幾萬筆採購紀錄的CSV或資料庫呢",
+        "硬用文字檢索一定漏算",
+        "所以PrivateGPT",
+        "還內建結構化查詢與Text to SQL",
+        "讓模型直接寫查詢語法去翻帳本",
+        "數字對得精準又快"
+      ],
+      "spoken_paragraph": "那如果資料不是PDF，而是幾萬筆採購紀錄的CSV或資料庫呢？硬用文字檢索一定漏算！所以PrivateGPT還內建結構化查詢與Text to SQL，讓模型直接寫查詢語法去翻帳本，數字對得精準又快。",
+      "visual_title": "核心機制四：Text-to-SQL 精準翻帳",
+      "visual_subtitle": "面對萬筆採購 CSV 與資料庫，讓模型直接寫查詢語法對帳",
+      "badge_text": "Structured & SQL",
+      "nodes": [
+        {
+          "label": "萬筆採購表",
+          "sub": "海量採購紀錄 CSV 與內部資料庫表格",
+          "tag": "數據",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "文字檢索盲區",
+          "sub": "硬拿純文字 RAG 去算總額一定會漏算",
+          "tag": "痛點",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "Text-to-SQL",
+          "sub": "內建語法生成能力直接對資料庫下指令",
+          "tag": "解法",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準翻帳本",
+          "sub": "篩選、比對與加總金額全部精準又快速",
+          "tag": "成果",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "數字計算不再漏算",
+      "callout_body": "結構化數據交給 Text-to-SQL 直接跑查詢，對帳又快又精準。",
+      "code_lines": [
+        "SELECT vendor, SUM(amount) FROM procurement_csv",
+        "WHERE amount > 500000 GROUP BY vendor;"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "往外看，這個收發窗口也提供標準的 Messages API",
+        "串流輸出、非同步處理跟 Token 計算都包好了",
+        "更棒的是它支援自訂工具與 MCP 連接器",
+        "就像幫窗口裝上內部專線",
+        "直接跟其他系統交換資料"
+      ],
+      "spoken_clauses": [
+        "往外看，這個收發窗口也提供標準的Messages API",
+        "串流輸出、非同步處理跟Token計算都包好了",
+        "更棒的是它支援自訂工具與MCP連接器",
+        "就像幫窗口裝上內部專線",
+        "直接跟其他系統交換資料"
+      ],
+      "spoken_paragraph": "往外看，這個收發窗口也提供標準的Messages API，串流輸出、非同步處理跟Token計算都包好了。更棒的是它支援自訂工具與MCP連接器，就像幫窗口裝上內部專線，直接跟其他系統交換資料。",
+      "visual_title": "對外專線：Messages API 與 MCP",
+      "visual_subtitle": "串流、非同步、Token 計算全包，還能外接自訂工具與 MCP",
+      "badge_text": "API & MCP 擴充",
+      "nodes": [
+        {
+          "label": "Messages API",
+          "sub": "內建串流輸出與非同步高效率訊息介面",
+          "tag": "介面",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Token 計量",
+          "sub": "完整追蹤每次推論的 Token 消耗數據",
+          "tag": "監控",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "自訂工具",
+          "sub": "彈性掛載團隊專屬腳本與內部業務指令",
+          "tag": "工具",
+          "metric": "57,665 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 連接器",
+          "sub": "如同內部專線直接與其他系統雙向連動",
+          "tag": "協議",
+          "metric": "7,631 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "為窗口裝上內部專線",
+      "callout_body": "標準化訊息介面加上 MCP 連接器，輕鬆跟其他系統交換資料。",
+      "code_lines": [
+        "POST /v1/messages (stream=true, async, token_count)",
+        "connectors: custom_tools + mcp_servers"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "密室窗口看懂 RAG 層",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "講到這裡你應該發現了",
+        "PrivateGPT 真正的價值不是取代本地模型",
+        "而是把模型、檔案櫃",
+        "帳本跟外部介面整合成一套穩定的 API 層",
+        "概念通了以後，下一章我們馬上進終端機",
+        "實際把環境架起來"
+      ],
+      "spoken_clauses": [
+        "講到這裡你應該發現了",
+        "PrivateGPT真正的價值不是取代本地模型",
+        "而是把模型、檔案櫃",
+        "帳本跟外部介面整合成一套穩定的API層",
+        "概念通了以後，下一章我們馬上進終端機",
+        "實際把環境架起來"
+      ],
+      "spoken_paragraph": "講到這裡你應該發現了，PrivateGPT真正的價值不是取代本地模型，而是把模型、檔案櫃、帳本跟外部介面整合成一套穩定的API層。概念通了以後，下一章我們馬上進終端機，實際把環境架起來！",
+      "visual_title": "四合一打造穩定私有 API",
+      "visual_subtitle": "不取代本地模型，而是整合模型、檔案櫃、帳本與外部介面",
+      "badge_text": "架構全景總結",
+      "nodes": [
+        {
+          "label": "本地模型層",
+          "sub": "承接 Ollama 等本地模型推論而非取代",
+          "tag": "核心 1",
+          "metric": "1 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "文件檔案櫃",
+          "sub": "統一管理合約等非結構化檔案向量索引",
+          "tag": "核心 2",
+          "metric": "57,665 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "數據大帳本",
+          "sub": "納管採購 CSV 與關聯式資料庫精準查詢",
+          "tag": "核心 3",
+          "metric": "Text-to-SQL",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "統一 API",
+          "sub": "對外輸出標準介面，馬上進終端機架設",
+          "tag": "核心 4",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "觀念打通準備開裝",
+      "callout_body": "把零散元件整合成生產級 API 層後，接著進終端機實際搭建。",
+      "code_lines": [
+        "Local LLM + File RAG + SQL Ledger + MCP",
+        "=> Unified PrivateGPT API Layer"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Private Gpt, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "好，現在正式進入我們的供應商合約稽核實戰",
+        "假設你手上有一批絕對不能上",
+        "雲的供應商合約 PDF",
+        "還有這季的採購明細 CSV",
+        "我們要在本機搭好 PrivateGPT v1.0.1",
+        "先讓它看懂合約條款"
+      ],
+      "spoken_clauses": [
+        "好，現在正式進入我們的供應商合約稽核實戰",
+        "假設你手上有一批絕對不能上",
+        "雲的供應商合約PDF",
+        "還有這季的採購明細CSV",
+        "我們要在本機搭好PrivateGPT一點零點一版",
+        "先讓它看懂合約條款"
+      ],
+      "spoken_paragraph": "好，現在正式進入我們的供應商合約稽核實戰！假設你手上有一批絕對不能上雲的供應商合約PDF，還有這季的採購明細CSV，我們要在本機搭好PrivateGPT一點零點一版，先讓它看懂合約條款。",
+      "visual_title": "實戰開跑：搭建合約稽核環境",
+      "visual_subtitle": "準備機密合約 PDF 與採購明細 CSV，本機部署 v1.0.1",
+      "badge_text": "實戰環境目標",
+      "nodes": [
+        {
+          "label": "供應商合約",
+          "sub": "準備多份絕對不能上傳雲端的年度 PDF",
+          "tag": "資料 1",
+          "metric": "57,665 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "採購明細表",
+          "sub": "匯集本季供應商實際請款與採購 CSV",
+          "tag": "資料 2",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "v1.0.1 環境",
+          "sub": "於本機架設最新正式版先讀懂合約條款",
+          "tag": "目標",
+          "metric": "v1.0.1",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先讓系統看懂合約",
+      "callout_body": "把絕不上雲的合約與採購表準備好，第一步搭起本地 v1.0.1。",
+      "code_lines": [
+        "ls ./audit_data/ -> contracts/*.pdf procurement.csv",
+        "target: local PrivateGPT v1.0.1"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步先把底層引擎準備好",
+        "請確認本機已經裝好 Ollama",
+        "並且把要用的對話模型跟",
+        "Embedding 模型先拉下來",
+        "我實測時會特別選對繁體中文支援穩定的模型",
+        "同時留意電腦記憶體是不是夠撐住上下文"
+      ],
+      "spoken_clauses": [
+        "第一步先把底層引擎準備好",
+        "請確認本機已經裝好Ollama",
+        "並且把要用的對話模型跟",
+        "Embedding模型先拉下來",
+        "我實測時會特別選對繁體中文支援穩定的模型",
+        "同時留意電腦記憶體是不是夠撐住上下文"
+      ],
+      "spoken_paragraph": "第一步先把底層引擎準備好。請確認本機已經裝好Ollama，並且把要用的對話模型跟Embedding模型先拉下來。我實測時會特別選對繁體中文支援穩定的模型，同時留意電腦記憶體是不是夠撐住上下文。",
+      "visual_title": "安裝第一步：備齊本地雙模型",
+      "visual_subtitle": "確認 Ollama 就緒，拉下繁中穩定的對話與 Embedding 模型",
+      "badge_text": "Step 1 底層引擎",
+      "nodes": [
+        {
+          "label": "確認 Ollama",
+          "sub": "先確保本機已經安裝並啟動 Ollama",
+          "tag": "前置",
+          "metric": "7,631 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "拉取對話模型",
+          "sub": "優先挑選繁體中文理解穩定的開源模型",
+          "tag": "LLM",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "拉取向量模型",
+          "sub": "下載專用 Embedding 模型支援本地檢",
+          "tag": "RAG",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "檢查記憶體",
+          "sub": "留意本機 RAM 容量是否足夠撐住長文",
+          "tag": "硬體",
+          "metric": "57,665 ★",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "挑對模型兼顧記憶體",
+      "callout_body": "同時備好繁中穩定的對話模型與向量模型，並預留上下文記憶體。",
+      "code_lines": [
+        "ollama pull qwen2.5:14b",
+        "ollama pull nomic-embed-text"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著把 zylon-ai 的 private-gpt 專案抓下來",
+        "切到最新的 v1.0.1 版本",
+        "因為它是 Python 專案",
+        "官方現在也支援用 uv 管理套件",
+        "我強烈建議直接用 uv 建立獨立環境",
+        "省去套件打架的麻煩"
+      ],
+      "spoken_clauses": [
+        "接著把zylon ai的private gpt專案抓下來",
+        "切到最新的一點零點一版本",
+        "因為它是Python專案",
+        "官方現在也支援用uv管理套件",
+        "我強烈建議直接用uv建立獨立環境",
+        "省去套件打架的麻煩"
+      ],
+      "spoken_paragraph": "接著把zylon ai的private gpt專案抓下來，切到最新的一點零點一版本。因為它是Python專案，官方現在也支援用uv管理套件，我強烈建議直接用uv建立獨立環境，省去套件打架的麻煩！",
+      "visual_title": "用 uv 一鍵建立乾淨 v1.0.1 環境",
+      "visual_subtitle": "抓下 zylon-ai/private-gpt 並切換版本，徹底避免套件打架",
+      "badge_text": "Step 2 專案部署",
+      "nodes": [
+        {
+          "label": "拉取專案",
+          "sub": "下載 zylon-ai 官方開源 private-gpt",
+          "tag": "Git",
+          "metric": "0 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "切換 v1.0.1",
+          "sub": "鎖定最新正式版標籤確保功能與設定一",
+          "tag": "版本",
+          "metric": "v1.0.1",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "uv 套件管理",
+          "sub": "採用官方支援的 uv 快速解析 Python",
+          "tag": "工具",
+          "metric": "57,665 ★",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "獨立虛擬環境",
+          "sub": "與系統環境完全隔離省去套件衝突煩惱",
+          "tag": "穩定",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "uv 隔離依賴最省心",
+      "callout_body": "善用官方支援的 uv 管理 Python 獨立環境，安裝快又穩定。",
+      "code_lines": [
+        "git clone https://github.com/zylon-ai/private-gpt.git",
+        "cd private-gpt && git checkout v1.0.1 && uv sync"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝完套件後，最關鍵的就是開頭秀給大家看的那步設定",
+        "打開設定檔，把 OpenAI 相容推論伺服器的",
+        "位址指到本機 Ollama 預設埠口",
+        "填上你剛剛下載的模型名稱",
+        "不用填任何雲端 API Key",
+        "資料全程不出這臺電腦"
+      ],
+      "spoken_clauses": [
+        "裝完套件後，最關鍵的就是開頭秀給大家看的那步設定",
+        "打開設定檔，把OpenAI相容推論伺服器的",
+        "位址指到本機Ollama預設埠口",
+        "填上你剛剛下載的模型名稱",
+        "不用填任何雲端API Key",
+        "資料全程不出這臺電腦"
+      ],
+      "spoken_paragraph": "裝完套件後，最關鍵的就是開頭秀給大家看的那步設定：打開設定檔，把OpenAI相容推論伺服器的位址指到本機Ollama預設埠口，填上你剛剛下載的模型名稱。不用填任何雲端API Key，資料全程不出這臺電腦！",
+      "visual_title": "關鍵設定：指向本機免雲端金鑰",
+      "visual_subtitle": "將推論端點指向 Ollama 預設埠口，資料全程不出這臺電腦",
+      "badge_text": "Step 3 設定檔配置",
+      "nodes": [
+        {
+          "label": "指向本機埠口",
+          "sub": "將 OpenAI 相容端點指向本地 Ollama",
+          "tag": "端點",
+          "metric": "localhost:11434",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "指定模型名稱",
+          "sub": "對齊剛剛透過 Ollama 拉下來的模型清",
+          "tag": "設定",
+          "metric": "57,665 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "免雲端金鑰",
+          "sub": "不需要填寫任何雲端廠商的付費 API",
+          "tag": "成本",
+          "metric": "7,631 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "資料不出機",
+          "sub": "合約內容與推論請求全程鎖死在本機端",
+          "tag": "隱私",
+          "metric": "100% 離線",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免填雲端 API Key",
+      "callout_body": "填妥本機 Ollama 位址與模型名稱，整套推論流程完全離線。",
+      "code_lines": [
+        "OPENAI_BASE_URL=http://localhost:11434/v1",
+        "MODEL_NAME=qwen2.5:14b # no cloud API key needed"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "啟動服務後，你在終端機看到健康檢查亮綠燈",
+        "就代表本地 API 層正式上線了",
+        "這時候先別急著狂問問題",
+        "我們先透過檔案匯入端點",
+        "把 3 份供應商年度合約 PDF 傳進去",
+        "讓系統自動完成切塊與向量化索引"
+      ],
+      "spoken_clauses": [
+        "啟動服務後，你在終端機看到健康檢查亮綠燈",
+        "就代表本地API層正式上線了",
+        "這時候先別急著狂問問題",
+        "我們先透過檔案匯入端點",
+        "把三份供應商年度合約PDF傳進去",
+        "讓系統自動完成切塊與向量化索引"
+      ],
+      "spoken_paragraph": "啟動服務後，你在終端機看到健康檢查亮綠燈，就代表本地API層正式上線了。這時候先別急著狂問問題，我們先透過檔案匯入端點，把三份供應商年度合約PDF傳進去，讓系統自動完成切塊與向量化索引。",
+      "visual_title": "服務亮綠燈！先匯入 3 份合約",
+      "visual_subtitle": "別急著提問，先走檔案匯入端點完成切塊與向量化索引",
+      "badge_text": "Step 4 啟動與建庫",
+      "nodes": [
+        {
+          "label": "健康檢查綠燈",
+          "sub": "終端機回傳正常狀態代表 API 層正式上",
+          "tag": "狀態",
+          "metric": "200 OK",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "檔案匯入端點",
+          "sub": "先透過攝取介面餵資料而非急著開始問",
+          "tag": "流程",
+          "metric": "7,631 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "上傳 3 份合約",
+          "sub": "將 3 份供應商年度合約 PDF 傳入本機",
+          "tag": "素材",
+          "metric": "3 份 PDF",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "切塊與向量化",
+          "sub": "系統在背景自動切分段落並完成向量索",
+          "tag": "建庫",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先建索引再開始提問",
+      "callout_body": "健康檢查亮綠燈後先上傳 3 份合約 PDF，讓系統自動建庫。",
+      "code_lines": [
+        "curl http://localhost:8001/health -> 200 OK",
+        "curl -F file=@vendor_A.pdf http://localhost:8001/v1/ingest/file"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "我自己跑完檔案匯入大約只花了 20 秒",
+        "接下來馬上測第一個真實稽核問題",
+        "請問甲供應商的付款天數、逾期違約金比例",
+        "以及單筆採購超過 50",
+        "萬元時有沒有額外折讓條款",
+        "請務必附上原始合約的頁碼跟段落"
+      ],
+      "spoken_clauses": [
+        "我自己跑完檔案匯入大約只花了二十秒",
+        "接下來馬上測第一個真實稽核問題",
+        "請問甲供應商的付款天數、逾期違約金比例",
+        "以及單筆採購超過五十",
+        "萬元時有沒有額外折讓條款",
+        "請務必附上原始合約的頁碼跟段落"
+      ],
+      "spoken_paragraph": "我自己跑完檔案匯入大約只花了二十秒，接下來馬上測第一個真實稽核問題：請問甲供應商的付款天數、逾期違約金比例，以及單筆採購超過五十萬元時有沒有額外折讓條款？請務必附上原始合約的頁碼跟段落！",
+      "visual_title": "20 秒建庫完畢！實測第一道稽核",
+      "visual_subtitle": "查甲供應商付款天數、違約金與 50 萬元折讓，必附頁碼",
+      "badge_text": "實測 20 秒匯入",
+      "nodes": [
+        {
+          "label": "極速完成匯入",
+          "sub": "實測 3 份年度合約本機向量化迅速完成",
+          "tag": "速度",
+          "metric": "僅花 20 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "付款與違約金",
+          "sub": "精準查核甲供應商付款天數與逾期罰則",
+          "tag": "查核 1",
+          "metric": "0 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "滿額折讓門檻",
+          "sub": "確認單筆採購超過 50 萬元的額外折讓",
+          "tag": "查核 2",
+          "metric": "50 萬元門檻",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "強制附頁碼",
+          "sub": "明確要求附上原始合約頁碼與對應段落",
+          "tag": "驗收",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "帶著證據條款直接驗收",
+      "callout_body": "20 秒完成 3 份合約建庫，立即丟出多條件稽核問題並強制溯源。",
+      "code_lines": [
+        "ingest_elapsed: 20s (3 supplier contracts indexed)",
+        "query: 甲供應商付款天數、違約金比例、滿 50 萬折讓 + 頁碼段落"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "結果一出來真的滿爽的",
+        "它不只把月結 60 天跟",
+        "3% 階梯折讓講得清清楚楚",
+        "底下還直接回傳了來源物件",
+        "標出合約檔名、第 7 頁第 3 條原文片段",
+        "你不用盲信它，點開對照 5 秒就能確認完全沒胡扯"
+      ],
+      "spoken_clauses": [
+        "結果一出來真的滿爽的",
+        "它不只把月結六十天跟",
+        "百分之三階梯折讓講得清清楚楚",
+        "底下還直接回傳了來源物件",
+        "標出合約檔名、第七頁第三條原文片段",
+        "你不用盲信它，點開對照五秒就能確認完全沒胡扯"
+      ],
+      "spoken_paragraph": "結果一出來真的滿爽的！它不只把月結六十天跟百分之三階梯折讓講得清清楚楚，底下還直接回傳了來源物件，標出合約檔名、第七頁第三條原文片段。你不用盲信它，點開對照五秒就能確認完全沒胡扯。",
+      "visual_title": "帶引用溯源的精準合約問答",
+      "visual_subtitle": "回傳檔名與頁碼原文，5 秒人工複核零胡扯",
+      "badge_text": "5 秒原文對照驗收",
+      "nodes": [
+        {
+          "label": "月結 60 天條款",
+          "sub": "精準抓出合約付款週期與條件",
+          "tag": "條款解析",
+          "metric": "60 天",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "3% 階梯折讓",
+          "sub": "完整拆解達標門檻與折讓比例",
+          "tag": "財務細節",
+          "metric": "3% 折讓",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "來源物件回傳",
+          "sub": "直接標記檔名與第 7 頁第 3",
+          "tag": "引用溯源",
+          "metric": "P.7 第3條",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "5 秒原文核對",
+          "sub": "點開原始段落確認完全沒亂編",
+          "tag": "人工複核",
+          "metric": "5 秒確認",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕盲信 AI",
+      "callout_body": "每句結論綁定頁碼與原文片段，稽核結果完全可追溯。",
+      "code_lines": [
+        "POST /v1/messages  # rag=true, citations=true",
+        "-> source: vendor_a_2026.pdf | page=7 | 第 3 條原文"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "PrivateGPT 安裝",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "跑通第一次帶引用的問答",
+        "只是把工具裝好而已",
+        "真正的挑戰在後面",
+        "當合約越塞越多、還要同時比對採購 CSV 時",
+        "怎麼避免它答非所問或亂改檔案",
+        "這就要靠下一章的四個 Agent 基本功來穩住"
+      ],
+      "spoken_clauses": [
+        "跑通第一次帶引用的問答",
+        "只是把工具裝好而已",
+        "真正的挑戰在後面",
+        "當合約越塞越多、還要同時比對採購CSV時",
+        "怎麼避免它答非所問或亂改檔案",
+        "這就要靠下一章的四個Agent基本功來穩住"
+      ],
+      "spoken_paragraph": "跑通第一次帶引用的問答，只是把工具裝好而已。真正的挑戰在後面：當合約越塞越多、還要同時比對採購CSV時，怎麼避免它答非所問或亂改檔案？這就要靠下一章的四個Agent基本功來穩住！",
+      "visual_title": "從單次問答邁向多檔稽核",
+      "visual_subtitle": "檔案暴增與跨表比對，必備四項 Agent 基本功",
+      "badge_text": "進入實戰控管期",
+      "nodes": [
+        {
+          "label": "首次引用問答",
+          "sub": "完成基礎安裝與單份合約驗證",
+          "tag": "起手式",
+          "metric": "Step 1",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "多檔合約暴增",
+          "sub": "檔案堆疊後檢索幹擾急劇上升",
+          "tag": "實戰痛點",
+          "metric": "57,665 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "跨表 CSV 比對",
+          "sub": "文字條款需同步核對採購金額",
+          "tag": "複合任務",
+          "metric": "PDF+CSV",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "四項基本功",
+          "sub": "防答非所問與防誤改的核心防線",
+          "tag": "下章預告",
+          "metric": "4 大原則",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "裝好只是起點",
+      "callout_body": "多份合約混雜 CSV 易出錯，得靠規則與邊界穩住準度。",
+      "code_lines": [
+        "./contracts/*.pdf + ./procurement/*.csv",
+        "# 下一步：資料夾邊界 / 精準 Context / 唯讀權限 / AGENTS.md"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人裝完本地 RAG",
+        "第一天覺得很神",
+        "第三天就開始嫌它變笨、答出來的東西前後矛盾",
+        "老實說，十之八九不是模型太弱",
+        "而是我們沒把工作邊界劃清楚",
+        "接下來我用合約稽核下半場",
+        "示範四個最實用的基本功"
+      ],
+      "spoken_clauses": [
+        "很多人裝完本地RAG",
+        "第一天覺得很神",
+        "第三天就開始嫌它變笨、答出來的東西前後矛盾",
+        "老實說，十之八九不是模型太弱",
+        "而是我們沒把工作邊界劃清楚",
+        "接下來我用合約稽核下半場",
+        "示範四個最實用的基本功"
+      ],
+      "spoken_paragraph": "很多人裝完本地RAG，第一天覺得很神，第三天就開始嫌它變笨、答出來的東西前後矛盾。老實說，十之八九不是模型太弱，而是我們沒把工作邊界劃清楚！接下來我用合約稽核下半場，示範四個最實用的基本功。",
+      "visual_title": "本地 RAG 變笨的真正元兇",
+      "visual_subtitle": "十之八九不是模型太弱，而是工作邊界沒劃清",
+      "badge_text": "合約稽核下半場",
+      "nodes": [
+        {
+          "label": "第一天體驗佳",
+          "sub": "檔案單純時本地模型表現亮眼",
+          "tag": "蜜月期",
+          "metric": "Day 1",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "第三天矛盾增",
+          "sub": "雜亂檔案塞入導致回答前後打架",
+          "tag": "常見翻車",
+          "metric": "Day 3",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "劃清工作邊界",
+          "sub": "透過結構化治理找回穩定輸出",
+          "tag": "核心解方",
+          "metric": "4 基本功",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邊界決定穩定度",
+      "callout_body": "別急著怪本地模型太小，先釐清資料區隔與作業邊界。",
+      "code_lines": [
+        "Day 1: 單份合約測試 -> 準確回答",
+        "Day 3: 雜檔全混入索引 -> 前後矛盾、答非所問"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個基本功叫資料夾邊界",
+        "千萬別把合約，草稿跟採購 CSV 全塞在同一個目錄",
+        "我會拆成 contracts",
+        "procurement 跟 reports 三區分開建索引",
+        "就像把不同客戶的卷宗放進各自鐵櫃，才不會查錯人"
+      ],
+      "spoken_clauses": [
+        "第一個基本功叫資料夾邊界",
+        "千萬別把合約，草稿跟採購CSV全塞在同一個目錄",
+        "我會拆成contracts",
+        "procurement跟reports三區分開建索引",
+        "就像把不同客戶的卷宗放進各自鐵櫃，才不會查錯人"
+      ],
+      "spoken_paragraph": "第一個基本功叫資料夾邊界。千萬別把合約、草稿跟採購CSV全塞在同一個目錄！我會拆成contracts、procurement跟reports三區分開建索引，就像把不同客戶的卷宗放進各自鐵櫃，才不會查錯人。",
+      "visual_title": "基本功一：建立資料夾邊界",
+      "visual_subtitle": "三區獨立建索引，避免合約草稿與報表互相干擾",
+      "badge_text": "基本功 1 / 4",
+      "nodes": [
+        {
+          "label": "合約檔案區",
+          "sub": "contracts 目錄專放正式 PDF 合約",
+          "tag": "contracts",
+          "metric": "7,631 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "採購明細區",
+          "sub": "procurement 專放結構化 CSV 表格",
+          "tag": "procurement",
+          "metric": "0 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "稽核報告區",
+          "sub": "reports 專放產出報表與異常摘要",
+          "tag": "reports",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "檔案分櫃防串味",
+      "callout_body": "依用途拆分三區獨立建索引，像鐵櫃分放客戶卷宗不查錯。",
+      "code_lines": [
+        "mkdir -p audit/{contracts,procurement,reports}",
+        "pgpt ingest --collection contracts ./audit/contracts"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "第二個基本功是精準 Context",
+        "什麼是 Context",
+        "你可以把它想成稽核桌上那塊有限的桌面",
+        "一次只擺這家供應商的合約跟當月採購表",
+        "桌面越乾淨，本地模型推理就越聚焦",
+        "不會把去年的過期條款混進來幹擾"
+      ],
+      "spoken_clauses": [
+        "第二個基本功是精準Context",
+        "什麼是Context",
+        "你可以把它想成稽核桌上那塊有限的桌面",
+        "一次只擺這家供應商的合約跟當月採購表",
+        "桌面越乾淨，本地模型推理就越聚焦",
+        "不會把去年的過期條款混進來幹擾"
+      ],
+      "spoken_paragraph": "第二個基本功是精準Context。什麼是Context？你可以把它想成稽核桌上那塊有限的桌面，一次只擺這家供應商的合約跟當月採購表。桌面越乾淨，本地模型推理就越聚焦，不會把去年的過期條款混進來幹擾！",
+      "visual_title": "基本功二：精準 Context",
+      "visual_subtitle": "清掉無關過期檔，讓模型桌面只留當次稽核資料",
+      "badge_text": "基本功 2 / 4",
+      "nodes": [
+        {
+          "label": "有限稽核桌面",
+          "sub": "Context 就像一次能攤開的桌面",
+          "tag": "白話比喻",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "鎖定單一供應商",
+          "sub": "只擺該廠商合約與當月採購明細",
+          "tag": "聚焦輸入",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "排除過期條款",
+          "sub": "阻絕去年舊約混入造成推理失準",
+          "tag": "降噪防錯",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "桌面越乾淨越準",
+      "callout_body": "嚴控送入模型的上下文範圍，排除過期條款幹擾推理。",
+      "code_lines": [
+        "context_scope = [vendor_a_2026.pdf, csv_2026_12.csv]",
+        "# 排除：2025 過期合約與其他供應商草稿"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "在實務操作上，我會在呼叫 PrivateGPT",
+        "查詢時帶入檔案過濾條件",
+        "先鎖定特定供應商編號與年度",
+        "再把採購 CSV 的欄位定義講清楚",
+        "這一步看似多花 30 秒",
+        "卻能讓檢索命中率跟答案",
+        "穩定度直接拉高一個檔次"
+      ],
+      "spoken_clauses": [
+        "在實務操作上，我會在呼叫PrivateGPT",
+        "查詢時帶入檔案過濾條件",
+        "先鎖定特定供應商編號與年度",
+        "再把採購CSV的欄位定義講清楚",
+        "這一步看似多花三十秒",
+        "卻能讓檢索命中率跟答案",
+        "穩定度直接拉高一個檔次"
+      ],
+      "spoken_paragraph": "在實務操作上，我會在呼叫PrivateGPT查詢時帶入檔案過濾條件，先鎖定特定供應商編號與年度，再把採購CSV的欄位定義講清楚。這一步看似多花三十秒，卻能讓檢索命中率跟答案穩定度直接拉高一個檔次。",
+      "visual_title": "查詢前鎖定過濾與欄位定義",
+      "visual_subtitle": "多花 30 秒設過濾，命中率與穩定度大幅拉高",
+      "badge_text": "多花 30 秒換高命中",
+      "nodes": [
+        {
+          "label": "檔案過濾條件",
+          "sub": "呼叫 PrivateGPT 查詢前先縮範圍",
+          "tag": "Metadata",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定廠商與年度",
+          "sub": "指定供應商編號與有效合約年度",
+          "tag": "精準定位",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "CSV 欄位定義",
+          "sub": "明確說明每個金額與折讓欄位意義",
+          "tag": "語意對齊",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "命中率拉高一檔",
+          "sub": "前期多花 30 秒換來極高答案穩定",
+          "tag": "實戰回報",
+          "metric": "+30 秒",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "前置過濾最省時",
+      "callout_body": "先用供應商編號與年度縮範圍，再補齊欄位定義更準。",
+      "code_lines": [
+        "filter = {vendor_id: 'V-1042', year: 2026}",
+        "csv_schema = 'col_amt=未稅請款額, col_disc=折讓率'"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功叫做唯讀權限控管",
+        "這在企業稽核裡超級重要",
+        "對原始合約 PDF 跟財務採購表",
+        "我們只給 Agent 讀取權限",
+        "絕不開寫入或刪除",
+        "它唯一能寫檔案的地方",
+        "只有專門放稽核結果的 reports 資料夾"
+      ],
+      "spoken_clauses": [
+        "第三個基本功叫做唯讀權限控管",
+        "這在企業稽核裡超級重要",
+        "對原始合約PDF跟財務採購表",
+        "我們只給Agent讀取權限",
+        "絕不開寫入或刪除",
+        "它唯一能寫檔案的地方",
+        "只有專門放稽核結果的reports資料夾"
+      ],
+      "spoken_paragraph": "第三個基本功叫做唯讀權限控管，這在企業稽核裡超級重要！對原始合約PDF跟財務採購表，我們只給Agent讀取權限，絕不開寫入或刪除。它唯一能寫檔案的地方，只有專門放稽核結果的reports資料夾。",
+      "visual_title": "基本功三：唯讀權限控管",
+      "visual_subtitle": "原始檔只讀不改，寫入限定 reports 專屬目錄",
+      "badge_text": "基本功 3 / 4",
+      "nodes": [
+        {
+          "label": "合約與帳表唯讀",
+          "sub": "原始 PDF 與財務表僅開放讀取權限",
+          "tag": "Read-Only",
+          "metric": "57,665 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "阻斷誤刪風險",
+          "sub": "從系統層封鎖 Agent 修改原檔可能",
+          "tag": "安全防線",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "限定報告寫入區",
+          "sub": "唯一允許產出檔案的 reports 目錄",
+          "tag": "Write-Only",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "讀寫分離保平安",
+      "callout_body": "嚴禁 Agent 動到原始合約與財報，輸出集中單一目錄。",
+      "code_lines": [
+        "chmod -R a-w ./audit/contracts ./audit/procurement",
+        "MOUNT ./audit/reports -> read-write (唯一寫入區)"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "你想想，如果沒鎖唯讀",
+        "哪天 Agent，在整理異常請款時手滑蓋掉原始 CSV",
+        "財務部門真的會當場翻臉",
+        "把讀取跟輸出徹底隔開",
+        "就像銀行查帳員只能看帳本、不能拿立可白塗改",
+        "安全感馬上不一樣"
+      ],
+      "spoken_clauses": [
+        "你想想，如果沒鎖唯讀",
+        "哪天Agent，在整理異常請款時手滑蓋掉原始CSV",
+        "財務部門真的會當場翻臉",
+        "把讀取跟輸出徹底隔開",
+        "就像銀行查帳員只能看帳本、不能拿立可白塗改",
+        "安全感馬上不一樣"
+      ],
+      "spoken_paragraph": "你想想，如果沒鎖唯讀，哪天Agent在整理異常請款時手滑蓋掉原始CSV，財務部門真的會當場翻臉！把讀取跟輸出徹底隔開，就像銀行查帳員只能看帳本、不能拿立可白塗改，安全感馬上不一樣。",
+      "visual_title": "避免手滑覆寫原始採購表",
+      "visual_subtitle": "如銀行查帳員只看帳本，絕不能拿立可白塗改",
+      "badge_text": "財務零事故防線",
+      "nodes": [
+        {
+          "label": "防手滑蓋原檔",
+          "sub": "杜絕整理異常時意外覆寫原始 CSV",
+          "tag": "風險防範",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "銀行查帳員比喻",
+          "sub": "只可翻閱原始帳本、嚴禁立可白塗改",
+          "tag": "安全心法",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "讀寫實體隔離",
+          "sub": "讀取來源與稽核產出分道揚鑣最安心",
+          "tag": "架構隔離",
+          "metric": "100% 保護",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "制度鎖死人為失誤",
+      "callout_body": "把讀取與輸出實體隔離，徹底免除原檔遭覆寫的風險。",
+      "code_lines": [
+        "READ  -> ./procurement/2026_12.csv (鎖定唯讀)",
+        "WRITE -> ./reports/anomaly_2026_12.md (獨立產出)"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "最後第四個基本功",
+        "就是寫一份清楚的 AGENTS.md 規則檔",
+        "這份檔案就像是稽核員的標準作業手冊",
+        "裡面明文規定：每筆異常金額必須附上合約頁碼",
+        "找不到條款就回答查無依據",
+        "嚴禁自己腦補，輸出統一用表格呈現"
+      ],
+      "spoken_clauses": [
+        "最後第四個基本功",
+        "就是寫一份清楚的Agents點MD規則檔",
+        "這份檔案就像是稽核員的標準作業手冊",
+        "裡面明文規定：每筆異常金額必須附上合約頁碼",
+        "找不到條款就回答查無依據",
+        "嚴禁自己腦補，輸出統一用表格呈現"
+      ],
+      "spoken_paragraph": "最後第四個基本功，就是寫一份清楚的Agents點MD規則檔。這份檔案就像是稽核員的標準作業手冊，裡面明文規定：每筆異常金額必須附上合約頁碼、找不到條款就回答查無依據，嚴禁自己腦補，輸出統一用表格呈現。",
+      "visual_title": "基本功四：寫好規則手冊",
+      "visual_subtitle": "用 AGENTS.md 明訂頁碼、禁腦補與表格格式",
+      "badge_text": "基本功 4 / 4",
+      "nodes": [
+        {
+          "label": "標準作業手冊",
+          "sub": "用 AGENTS.md 寫死稽核員行為規範",
+          "tag": "AGENTS.md",
+          "metric": "0 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "強制標註頁碼",
+          "sub": "每筆異常金額一律附上合約對應頁碼",
+          "tag": "證據導向",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "嚴禁自行腦補",
+          "sub": "找不到條款時明文規定回答查無依據",
+          "tag": "防幻覺",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "統一表格輸出",
+          "sub": "固定報表欄位結構方便後續批次抽查",
+          "tag": "格式一致",
+          "metric": "7,631 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白紙黑字立規矩",
+      "callout_body": "把稽核 SOP 寫成 AGENTS.md，強制附上依據絕不腦補。",
+      "code_lines": [
+        "# AGENTS.md - 供應商合約稽核 SOP",
+        "- 異常金額必附頁碼 | 無條款回查無依據 | 統一表格輸出"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "把資料夾邊界、精準 Context",
+        "唯讀權限跟 AGENTS.md 這四件事定好後",
+        "你會發現同一份供應商合約不管跑幾次",
+        "產出的稽核報告格式都穩得嚇人",
+        "接下來第 5 章，我們就要接上 MCP 跟排程",
+        "讓它每天自動幫你查帳"
+      ],
+      "spoken_clauses": [
+        "把資料夾邊界、精準Context",
+        "唯讀權限跟Agents點MD這四件事定好後",
+        "你會發現同一份供應商合約不管跑幾次",
+        "產出的稽核報告格式都穩得嚇人",
+        "接下來第五章，我們就要接上MCP跟排程",
+        "讓它每天自動幫你查帳"
+      ],
+      "spoken_paragraph": "把資料夾邊界、精準Context、唯讀權限跟Agents點MD這四件事定好後，你會發現同一份供應商合約不管跑幾次？產出的稽核報告格式都穩得嚇人！接下來第五章，我們就要接上MCP跟排程，讓它每天自動幫你查帳！",
+      "visual_title": "四大基本功鎖定高穩定輸出",
+      "visual_subtitle": "重複執行格式一致，準備接上 MCP 自動查帳",
+      "badge_text": "穩定度驗證完成",
+      "nodes": [
+        {
+          "label": "資料夾邊界",
+          "sub": "三區獨立索引避免合約與報表混雜",
+          "tag": "基本功 1",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "精準上下文",
+          "sub": "鎖定單一廠商與當期檔案減少雜訊",
+          "tag": "Context",
+          "metric": "57,665 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀權限控管",
+          "sub": "鎖死原始檔案只准讀不準修改覆寫",
+          "tag": "基本功 3",
+          "metric": "7,631 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "規則檔 SOP",
+          "sub": "AGENTS.md 確保每次報表格式極度穩定",
+          "tag": "AGENTS.md",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "穩住再談自動化",
+      "callout_body": "四項治理到位後輸出高度可預期，下章串接排程跑日結。",
+      "code_lines": [
+        "Run #1..#5 -> 稽核報告欄位、頁碼、結論 100% 一致",
+        "# Next: Ch.5 串接 MCP + Text-to-SQL + 排程自動查帳"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "上一章我們把合約資料夾跟",
+        "AGENTS.md 規矩立好了",
+        "單次查合約已經很穩",
+        "但採購部每天都會丟新的請款 CSV 進來",
+        "難道要你每天手動複製貼上嗎",
+        "這時候，PrivateGPT 的自動化串接就派上用場了"
+      ],
+      "spoken_clauses": [
+        "上一章我們把合約資料夾跟",
+        "Agents點MD規矩立好了",
+        "單次查合約已經很穩",
+        "但採購部每天都會丟新的請款CSV進來",
+        "難道要你每天手動複製貼上嗎",
+        "這時候，PrivateGPT的自動化串接就派上用場了"
+      ],
+      "spoken_paragraph": "上一章我們把合約資料夾跟Agents點MD規矩立好了，單次查合約已經很穩。但採購部每天都會丟新的請款CSV進來，難道要你每天手動複製貼上嗎？這時候，PrivateGPT的自動化串接就派上用場了！",
+      "visual_title": "告別每天手動貼上請款表",
+      "visual_subtitle": "從單次穩定查詢升級成自動稽核流程",
+      "badge_text": "每日進件自動化",
+      "nodes": [
+        {
+          "label": "單次稽核已穩",
+          "sub": "資料夾與 AGENTS.md 規矩全數到位",
+          "tag": "前置完成",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "每日新請款單",
+          "sub": "採購部天天丟進新 CSV 等著核對",
+          "tag": "高頻痛點",
+          "metric": "7,631 Forks",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "自動化串接",
+          "sub": "用 PrivateGPT 接管重複查帳流程",
+          "tag": "核心解法",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒當手動複製機",
+      "callout_body": "面對天天進件的新請款 CSV，直接用 API 串起自動稽核。",
+      "code_lines": [
+        "./procurement/daily_2026_12_08.csv -> 每日定時進件",
+        "pgpt-api --auto-audit --rules AGENTS.md"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "在供應商稽核裡",
+        "合約 PDF 是條文文字",
+        "但採購明細是幾千筆表格數字",
+        "如果你把整張 CSV 硬塞給模型用猜的",
+        "算錯金額根本是日常",
+        "PrivateGPT 內建 Text-to-SQL",
+        "就像幫檔案員配了一位查總帳的會計師"
+      ],
+      "spoken_clauses": [
+        "在供應商稽核裡",
+        "合約PDF是條文文字",
+        "但採購明細是幾千筆表格數字",
+        "如果你把整張CSV硬塞給模型用猜的",
+        "算錯金額根本是日常",
+        "PrivateGPT內建Text to SQL",
+        "就像幫檔案員配了一位查總帳的會計師"
+      ],
+      "spoken_paragraph": "在供應商稽核裡，合約PDF是條文文字，但採購明細是幾千筆表格數字。如果你把整張CSV硬塞給模型用猜的，算錯金額根本是日常！PrivateGPT內建Text to SQL，就像幫檔案員配了一位查總帳的會計師。",
+      "visual_title": "用 SQL 取代模型盲算金額",
+      "visual_subtitle": "合約條文交給檢索，數千筆表格交給會計師查帳",
+      "badge_text": "拒絕模型盲猜數字",
+      "nodes": [
+        {
+          "label": "合約條文檢索",
+          "sub": "非結構化 PDF 條款交給 RAG 精準翻找",
+          "tag": "非結構化",
+          "metric": "7,631 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "硬塞表格易錯",
+          "sub": "數千筆 CSV 若靠模型硬猜極易算錯",
+          "tag": "常見地雷",
+          "metric": "0 ★",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "Text-to-SQL",
+          "sub": "內建功能如會計師精準查核總帳",
+          "tag": "結構查詢",
+          "metric": "1 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別讓模型硬算帳",
+      "callout_body": "PrivateGPT 內建 Text-to-SQL，結構化算帳零誤差。",
+      "code_lines": [
+        "# 內建 Structured Access: 支援資料庫與 CSV 查詢",
+        "Natural Query -> Text-to-SQL -> 精準合計數千筆請款"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "它不會傻傻用嘴算加減乘除",
+        "而是把你的白話提問直接轉成精準的",
+        "資料庫查詢語法",
+        "把超額請款的廠商編號跟金額撈出來",
+        "接著再拿這些單號去翻合約 PDF 的付款條件",
+        "文字條款跟結構化數字雙向交叉比對，準度瞬間拉滿"
+      ],
+      "spoken_clauses": [
+        "它不會傻傻用嘴算加減乘除",
+        "而是把你的白話提問直接轉成精準的",
+        "資料庫查詢語法",
+        "把超額請款的廠商編號跟金額撈出來",
+        "接著再拿這些單號去翻合約PDF的付款條件",
+        "文字條款跟結構化數字雙向交叉比對，準度瞬間拉滿"
+      ],
+      "spoken_paragraph": "它不會傻傻用嘴算加減乘除，而是把你的白話提問直接轉成精準的資料庫查詢語法，把超額請款的廠商編號跟金額撈出來。接著再拿這些單號去翻合約PDF的付款條件，文字條款跟結構化數字雙向交叉比對，準度瞬間拉滿！",
+      "visual_title": "SQL 查帳加合約交叉比對",
+      "visual_subtitle": "先撈超額單號再翻合約，雙向比對超精準",
+      "badge_text": "文字與數字雙向驗證",
+      "nodes": [
+        {
+          "label": "白話轉查詢語法",
+          "sub": "自動轉譯為標準 SQL 杜絕心算失誤",
+          "tag": "SQL 轉譯",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準撈出超額單",
+          "sub": "直接篩出異常廠商編號與請款金額",
+          "tag": "異常篩選",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "回查合約付款",
+          "sub": "拿異常單號反查合約 PDF 付款條件",
+          "tag": "條文核對",
+          "metric": "57,665 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "文字數字互驗",
+          "sub": "條文規定與結構化帳目雙向交叉比對",
+          "tag": "雙軌稽核",
+          "metric": "7,631 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙軌比對零死角",
+      "callout_body": "SQL 抓出異常數字、RAG 核對付款條款，兩邊互驗最穩。",
+      "code_lines": [
+        "SELECT vendor_id, SUM(amount) FROM invoices GROUP BY vendor_id H",
+        "-> 異常單號 -> RAG 交叉比對合約 PDF 付款條件"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "光會查本地檔案還不夠",
+        "怎麼把公司內網的系統也接進來",
+        "這就要靠 MCP 連接器",
+        "你可以把 MCP 想成密室窗口旁的標準氣送管",
+        "不用拆牆重蓋，就能照規定向內網 ERP 調取指定資料",
+        "新版也修好了分頁讀取"
+      ],
+      "spoken_clauses": [
+        "光會查本地檔案還不夠",
+        "怎麼把公司內網的系統也接進來",
+        "這就要靠MCP連接器",
+        "你可以把MCP想成密室窗口旁的標準氣送管",
+        "不用拆牆重蓋，就能照規定向內網ERP調取指定資料",
+        "新版也修好了分頁讀取"
+      ],
+      "spoken_paragraph": "光會查本地檔案還不夠，怎麼把公司內網的系統也接進來？這就要靠MCP連接器。你可以把MCP想成密室窗口旁的標準氣送管，不用拆牆重蓋，就能照規定向內網ERP調取指定資料，新版也修好了分頁讀取。",
+      "visual_title": "用 MCP 串接公司內網系統",
+      "visual_subtitle": "如密室氣送管直連 ERP，新版已修復分頁讀取",
+      "badge_text": "PR #2516 修復 MCP 分頁",
+      "nodes": [
+        {
+          "label": "MCP 連接器",
+          "sub": "標準化協定把公司內網系統接進來",
+          "tag": "標準協定",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "密室標準氣送管",
+          "sub": "免拆牆重蓋就能依規傳遞指定資料",
+          "tag": "白話比喻",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "調取內網 ERP",
+          "sub": "直接向企業內部系統索取最新單據",
+          "tag": "內網串接",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "修復分頁讀取",
+          "sub": "PR #2516 完整跟隨 nextCursor 取檔",
+          "tag": "新版修正",
+          "metric": "PR #2516",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不用拆牆接內網",
+      "callout_body": "標準化 MCP 連接器直通內網 ERP，多頁資料完整拉取。",
+      "code_lines": [
+        "# PrivateGPT MCP Connector (PR #2516 fix nextCursor)",
+        "mcp.connect('internal-erp') -> list_records(follow_cursor=True)"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "接好工具之後，你一定不想每天重複打一長串指令吧",
+        "PrivateGPT 支援把稽核步驟打包成 Skills",
+        "簡單講，就是把讀合約、查 CSV",
+        "抓異常這 3 件事寫成標準作業卡",
+        "以後叫它跑日結稽核就按表操課"
+      ],
+      "spoken_clauses": [
+        "接好工具之後，你一定不想每天重複打一長串指令吧",
+        "PrivateGPT支援把稽核步驟打包成Skills",
+        "簡單講，就是把讀合約、查CSV",
+        "抓異常這三件事寫成標準作業卡",
+        "以後叫它跑日結稽核就按表操課"
+      ],
+      "spoken_paragraph": "接好工具之後，你一定不想每天重複打一長串指令吧？PrivateGPT支援把稽核步驟打包成Skills。簡單講，就是把讀合約、查CSV、抓異常這三件事寫成標準作業卡，以後叫它跑日結稽核就按表操課！",
+      "visual_title": "打包稽核流程成 Skills",
+      "visual_subtitle": "讀合約查表抓異常封裝成卡，日結按表操課",
+      "badge_text": "3 步驟標準作業卡",
+      "nodes": [
+        {
+          "label": "步驟打包成卡",
+          "sub": "用 Skills 取代每天重複打長串指令",
+          "tag": "Skills",
+          "metric": "57,665 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "自動讀取合約",
+          "sub": "步驟一依過濾條件載入對應條款",
+          "tag": "Step 1",
+          "metric": "7,631 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "結構化查 CSV",
+          "sub": "步驟二執行 SQL 撈出請款明細數字",
+          "tag": "Step 2",
+          "metric": "0 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "標記異常請款",
+          "sub": "步驟三交叉核對並輸出標準異常報告",
+          "tag": "Step 3",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕重複打指令",
+      "callout_body": "把多步稽核封裝成 Skills，每天呼叫同一份作業卡執行。",
+      "code_lines": [
+        "skill: daily_vendor_audit",
+        "steps: [1. read_contracts, 2. query_csv_sql, 3. flag_anomalies]"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著我在本機掛一個定時排程",
+        "設定每天清晨 6 點自動觸發",
+        "PrivateGPT 的 API",
+        "因為它本身支援非同步處理",
+        "我把 15 家供應商的帳單切開並行比對",
+        "不到 5 分鐘，就把異常明細跟合約頁碼整理好了"
+      ],
+      "spoken_clauses": [
+        "接著我在本機掛一個定時排程",
+        "設定每天清晨六點自動觸發",
+        "PrivateGPT的API",
+        "因為它本身支援非同步處理",
+        "我把十五家供應商的帳單切開並行比對",
+        "不到五分鐘，就把異常明細跟合約頁碼整理好了"
+      ],
+      "spoken_paragraph": "接著我在本機掛一個定時排程，設定每天清晨六點自動觸發PrivateGPT的API。因為它本身支援非同步處理，我把十五家供應商的帳單切開並行比對，不到五分鐘，就把異常明細跟合約頁碼整理好了！",
+      "visual_title": "清晨 6 點非同步並行查帳",
+      "visual_subtitle": "定時觸發 API，15 家帳單 5 分鐘並行跑完",
+      "badge_text": "15 家供應商 < 5 分鐘",
+      "nodes": [
+        {
+          "label": "清晨 6 點排程",
+          "sub": "本機定時自動觸發每日稽核任務",
+          "tag": "定時觸發",
+          "metric": "06:00 AM",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "呼叫原生 API",
+          "sub": "透過標準 Messages API 自動串接",
+          "tag": "API",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "15 家並行比對",
+          "sub": "善用非同步機制切開多廠帳單同時跑",
+          "tag": "並行處理",
+          "metric": "15 供應商",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "5 分鐘內產出",
+          "sub": "快速產出完整異常明細與合約頁碼",
+          "tag": "極速完成",
+          "metric": "< 5 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非同步切開加速",
+      "callout_body": "排程搭配非同步 Messages API，多廠帳單同時處理超快。",
+      "code_lines": [
+        "0 6 * * * /usr/local/bin/run_daily_audit.sh",
+        "async_gather(vendors[:15]) -> POST /v1/messages (< 5 min)"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "但我自己跑自動化有個硬規矩",
+        "結果絕不直接拿去發公文",
+        "我讓它把輸出固定存成異常請款摘要表",
+        "每筆強制附上合約檔名",
+        "頁碼、原文跟 CSV 列號",
+        "早上進辦公室只要花 3 分鐘抽查驗收",
+        "有錯一眼就抓出來"
+      ],
+      "spoken_clauses": [
+        "但我自己跑自動化有個硬規矩",
+        "結果絕不直接拿去發公文",
+        "我讓它把輸出固定存成異常請款摘要表",
+        "每筆強制附上合約檔名",
+        "頁碼、原文跟CSV列號",
+        "早上進辦公室只要花三分鐘抽查驗收",
+        "有錯一眼就抓出來"
+      ],
+      "spoken_paragraph": "但我自己跑自動化有個硬規矩，結果絕不直接拿去發公文。我讓它把輸出固定存成異常請款摘要表，每筆強制附上合約檔名、頁碼、原文跟CSV列號，早上進辦公室只要花三分鐘抽查驗收，有錯一眼就抓出來！",
+      "visual_title": "自動化鐵律：3 分鐘抽查",
+      "visual_subtitle": "不直接發公文，強制附頁碼原文與 CSV 列號",
+      "badge_text": "3 分鐘抽查把關",
+      "nodes": [
+        {
+          "label": "禁直接發公文",
+          "sub": "自動化產出只供審核絕不直接對外",
+          "tag": "硬規矩",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "異常請款摘要",
+          "sub": "統一彙整有落差的帳目省去翻全表",
+          "tag": "精簡報表",
+          "metric": "1 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "四項完整溯源",
+          "sub": "強制附合約檔名、頁碼、原文與列號",
+          "tag": "證據鏈",
+          "metric": "PDF+列號",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "3 分鐘抽查驗收",
+          "sub": "早上進辦公室一眼就能抓出任何誤判",
+          "tag": "高效複核",
+          "metric": "3 分鐘",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後一哩人把關",
+      "callout_body": "每筆異常綁定四項溯源證據，上班花 3 分鐘一眼驗收。",
+      "code_lines": [
+        "| 廠商 | 異常額 | 合約檔名 & 頁碼 | 原文片段 | CSV 列號 |",
+        "| V-1042 | +$18,500 | a_2026.pdf P.7 | 月結60天3% | Row #412 |"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與排程自動稽核",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "實測跑了一整週",
+        "原本財務跟採購對帳要耗掉半天的苦工",
+        "現在全離線就在自己主機默默跑完",
+        "聽到這你一定好奇",
+        "既然本地 PrivateGPT 這麼好用",
+        "那它跟 Claude Code 或 Codex 到底差在哪",
+        "又該怎麼選"
+      ],
+      "spoken_clauses": [
+        "實測跑了一整週",
+        "原本財務跟採購對帳要耗掉半天的苦工",
+        "現在全離線就在自己主機默默跑完",
+        "聽到這你一定好奇",
+        "既然本地PrivateGPT這麼好用",
+        "那它跟Claude Code或Codex到底差在哪",
+        "又該怎麼選"
+      ],
+      "spoken_paragraph": "實測跑了一整週，原本財務跟採購對帳要耗掉半天的苦工，現在全離線就在自己主機默默跑完。聽到這你一定好奇，既然本地PrivateGPT這麼好用，那它跟Claude Code或Codex到底差在哪？又該怎麼選？",
+      "visual_title": "實測一週：半天苦工全離線",
+      "visual_subtitle": "主機離線跑完對帳，下章對比主流寫碼工具",
+      "badge_text": "一週實測省下半天工",
+      "nodes": [
+        {
+          "label": "實測跑滿一週",
+          "sub": "連續七天驗證離線自動對帳穩定性",
+          "tag": "一手實測",
+          "metric": "7 天驗證",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "省下半天苦工",
+          "sub": "財務與採購跨表對帳改由主機代勞",
+          "tag": "效益量化",
+          "metric": "57,665 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "對比寫碼工具",
+          "sub": "釐清 PrivateGPT 與 Claude Code",
+          "tag": "下章焦點",
+          "metric": "7,631 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "對比主流寫碼工具",
+      "callout_body": "PrivateGPT 跟 Claude Code、Codex 差在哪？下章一次講清。",
+      "code_lines": [
+        "實測週期: 7 天全離線自動排程 | 耗時: 半天人工 -> 每日 3 分鐘抽查",
+        "# Next: PrivateGPT vs Claude Code vs Codex 生態位對比"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "很多新手看到免費開源又 57,665",
+        "顆星的 PrivateGPT",
+        "第一反應就是想用它取代所有付費工具",
+        "老實說，千萬別這樣想",
+        "我每天高頻混用這幾套工具",
+        "它們的生態位完全不衝突",
+        "硬拿來互打只會卡死"
+      ],
+      "spoken_clauses": [
+        "很多新手看到免費開源又五萬七千六百六十五",
+        "顆星的PrivateGPT",
+        "第一反應就是想用它取代所有付費工具",
+        "老實說，千萬別這樣想",
+        "我每天高頻混用這幾套工具",
+        "它們的生態位完全不衝突",
+        "硬拿來互打只會卡死"
+      ],
+      "spoken_paragraph": "很多新手看到免費開源又五萬七千六百六十五顆星的PrivateGPT，第一反應就是想用它取代所有付費工具。老實說，千萬別這樣想！我每天高頻混用這幾套工具，它們的生態位完全不衝突，硬拿來互打只會卡死。",
+      "visual_title": "開源與付費工具定位不衝突",
+      "visual_subtitle": "57,665 星開源很香，但硬拿來互打只會卡死",
+      "badge_text": "57,665 ★ 開源生態位",
+      "nodes": [
+        {
+          "label": "開源爆紅工具",
+          "sub": "PrivateGPT 累積 57,665 星免費開源",
+          "tag": "GitHub",
+          "metric": "57,665 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "新手常見誤區",
+          "sub": "想靠一套免費工具通吃取代全部付費",
+          "tag": "避坑提醒",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "高頻混用互補",
+          "sub": "各套工具生態位不同，搭配起來最順",
+          "tag": "實戰策略",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職才順手",
+      "callout_body": "免費本地與雲端付費工具互補不衝突，混用效率才最高。",
+      "code_lines": [
+        "zylon-ai/private-gpt: 57,665 Stars / 7,631 Forks (v1.0.1)",
+        "# 正確心法：各守生態位，高頻混用不互打"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先看 PrivateGPT 的本質",
+        "它不是寫程式的終端機助理",
+        "而是本地模型的 API 中介層",
+        "底層接上 Ollama 或 vLLM",
+        "就能搞定檔案檢索跟引用溯源",
+        "核心價值只有一個：資料 100% 不上雲"
+      ],
+      "spoken_clauses": [
+        "先看PrivateGPT的本質",
+        "它不是寫程式的終端機助理",
+        "而是本地模型的API中介層",
+        "底層接上Ollama或vLLM",
+        "就能搞定檔案檢索跟引用溯源",
+        "核心價值只有一個：資料百分之一百不上雲"
+      ],
+      "spoken_paragraph": "先看PrivateGPT的本質，它不是寫程式的終端機助理，而是本地模型的API中介層。底層接上Ollama或vLLM，就能搞定檔案檢索跟引用溯源，核心價值只有一個：資料百分之一百不上雲！",
+      "visual_title": "本質是本地模型 API",
+      "visual_subtitle": "接 Ollama 或 vLLM，資料 100% 不上雲",
+      "badge_text": "資料 100% 不上雲",
+      "nodes": [
+        {
+          "label": "本地 API",
+          "sub": "定位為應用中介層而非終端機寫碼器",
+          "tag": "核心定位",
+          "metric": "7,631 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "Ollama 引擎",
+          "sub": "底層相容 Ollama、llama.cpp 與 vLLM",
+          "tag": "推論底層",
+          "metric": "0 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "檔案檢索溯源",
+          "sub": "內建檔案攝取、RAG 檢索與引用標記",
+          "tag": "強項功能",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "資料零上雲",
+          "sub": "100% 離線運作守住企業機密底線",
+          "tag": "核心價值",
+          "metric": "100% 本地",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專攻隱私與檢索",
+      "callout_body": "它不是終端機寫碼助理，而是本地 RAG 與 API 基礎設施。",
+      "code_lines": [
+        "App / Agent -> PrivateGPT API Layer -> Ollama / vLLM",
+        "# 核心定位: RAG + Citations + 100% On-Prem Privacy"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那 Claude Code 跟 Codex 在幹嘛",
+        "它們才是真正的重度寫碼主力",
+        "像我一次要改 20 個檔案",
+        "重構架構或追深層 Bug",
+        "雲端頂尖模型的長脈絡推理",
+        "目前還是遠勝一般家用電腦跑得動的本地模型"
+      ],
+      "spoken_clauses": [
+        "那Claude Code跟Codex在幹嘛",
+        "它們才是真正的重度寫碼主力",
+        "像我一次要改二十個檔案",
+        "重構架構或追深層Bug",
+        "雲端頂尖模型的長脈絡推理",
+        "目前還是遠勝一般家用電腦跑得動的本地模型"
+      ],
+      "spoken_paragraph": "那Claude Code跟Codex在幹嘛？它們才是真正的重度寫碼主力！像我一次要改二十個檔案、重構架構或追深層Bug，雲端頂尖模型的長脈絡推理，目前還是遠勝一般家用電腦跑得動的本地模型。",
+      "visual_title": "雲端雙雄主攻重度寫碼開發",
+      "visual_subtitle": "跨 20 檔重構追 Bug，雲端長脈絡仍領先",
+      "badge_text": "跨 20 檔重度開發",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "主力擔當跨檔案重構與架構演進",
+          "tag": "寫碼主力",
+          "metric": "0 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex",
+          "sub": "並行處理寫碼任務與深度除錯",
+          "tag": "寫碼主力",
+          "metric": "1 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "跨 20 檔重構",
+          "sub": "一次修改多模組檔案與追查深層 Bug",
+          "tag": "重度場景",
+          "metric": "20 檔案",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "長脈絡推理優勢",
+          "sub": "遠勝一般家用電腦跑得動的本地模型",
+          "tag": "算力落差",
+          "metric": "7,631 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "複雜推理交給雲端",
+      "callout_body": "架構重構與深層除錯仰賴頂尖長脈絡，非家用本地強項。",
+      "code_lines": [
+        "claude '重構 20 個檔案並修復跨模組深層 Bug'",
+        "codex  '補齊整合測試並驗證重構後架構相容性'"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "至於大家常問的 Grok Bot",
+        "強項完全在另一頭",
+        "它主打即時連網跟社群輿情抓取",
+        "適合追今天剛發生的產業新聞或公開動態",
+        "你總不會把公司機密的",
+        "供應商底價合約丟去社群機器人問吧",
+        "那分分鐘出大事"
+      ],
+      "spoken_clauses": [
+        "至於大家常問的Grok Bot",
+        "強項完全在另一頭",
+        "它主打即時連網跟社群輿情抓取",
+        "適合追今天剛發生的產業新聞或公開動態",
+        "你總不會把公司機密的",
+        "供應商底價合約丟去社群機器人問吧",
+        "那分分鐘出大事"
+      ],
+      "spoken_paragraph": "至於大家常問的Grok Bot，強項完全在另一頭。它主打即時連網跟社群輿情抓取，適合追今天剛發生的產業新聞或公開動態。你總不會把公司機密的供應商底價合約丟去社群機器人問吧？那分分鐘出大事！",
+      "visual_title": "Grok Bot 與本地分工",
+      "visual_subtitle": "社群輿情靠連網，機密合約留本機",
+      "badge_text": "工具定位橫向對比",
+      "nodes": [
+        {
+          "label": "Grok Bot",
+          "sub": "專攻即時連網與社群動態抓取",
+          "tag": "公開資訊",
+          "metric": "1 Forks",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "產業輿情追蹤",
+          "sub": "掌握當日公開新聞與市場風向",
+          "tag": "適合場景",
+          "metric": "57,665 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "供應商底價合約",
+          "sub": "高機密文件絕不丟社群機器人",
+          "tag": "絕對紅線",
+          "metric": "100% 離線",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "資料邊界不可混用",
+      "callout_body": "公開新聞交給社群機器人，底價合約鎖在本地",
+      "code_lines": [
+        "# 公開輿情走連網工具，機密合約僅走本地 API",
+        "curl http://127.0.0.1:8001/v1/messages"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "再來算最現實的帳單",
+        "Claude Code 跟 Codex",
+        "月費落在 $20 到 $200 美金",
+        "吃的是訂閱或 Token 帳單",
+        "PrivateGPT 本身 $0",
+        "跑再多都不扣雲端費",
+        "代價是吃你自己的顯卡記憶體"
+      ],
+      "spoken_clauses": [
+        "再來算最現實的帳單",
+        "Claude Code跟Codex",
+        "月費落在二十到兩百美金",
+        "吃的是訂閱或Token帳單",
+        "PrivateGPT本身零元免費",
+        "跑再多都不扣雲端費",
+        "代價是吃你自己的顯卡記憶體"
+      ],
+      "spoken_paragraph": "再來算最現實的帳單。Claude Code跟Codex月費落在二十到兩百美金，吃的是訂閱或Token帳單。PrivateGPT本身零元免費，跑再多都不扣雲端費，代價是吃你自己的顯卡記憶體！",
+      "visual_title": "雲端月費對決本地算力",
+      "visual_subtitle": "每月美金帳單與本機顯卡記憶體的真實取捨",
+      "badge_text": "軟體 $0 vs $20-$200/",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "雲端重度寫碼按月費或用量計價",
+          "tag": "雲端訂閱",
+          "metric": "$20-$200",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 雲端",
+          "sub": "依賴高階雲端模型與 Token 額度",
+          "tag": "Token 計費",
+          "metric": "$20-$200",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "PrivateGPT",
+          "sub": "開源軟體零授權費且無雲端帳單",
+          "tag": "開源免費",
+          "metric": "$0 軟體費",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "顯卡記憶體",
+          "sub": "本地推論速度取決於本機硬體規格",
+          "tag": "真實成本",
+          "metric": "1 Forks",
+          "icon": "nvidia",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "免費背後的代價",
+      "callout_body": "PrivateGPT 零雲端費，成本轉移到本機顯卡",
+      "code_lines": [
+        "# 監控本地推論 GPU 記憶體即時用量",
+        "nvidia-smi --query-gpu=memory.used,memory.total --format=csv"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "如果要跑得順，本機建議至少 32GB",
+        "記憶體或蘋果 M 系列統一記憶體機器",
+        "硬體折舊跟電費才是真實成本",
+        "要是企業懶得自己架",
+        "官方 Zylon 也有插電即用的",
+        "Zylon in a Box 實體主機方案"
+      ],
+      "spoken_clauses": [
+        "如果要跑得順，本機建議至少三十二GB",
+        "記憶體或蘋果M系列統一記憶體機器",
+        "硬體折舊跟電費才是真實成本",
+        "要是企業懶得自己架",
+        "官方Zylon也有插電即用的",
+        "Zylon in a Box實體主機方案"
+      ],
+      "spoken_paragraph": "如果要跑得順，本機建議至少三十二GB記憶體或蘋果M系列統一記憶體機器，硬體折舊跟電費才是真實成本。要是企業懶得自己架，官方Zylon也有插電即用的Zylon in a Box實體主機方案。",
+      "visual_title": "本地部署硬體與企業方案",
+      "visual_subtitle": "從 32GB 個人主機到插電即用企業地端盒",
+      "badge_text": "建議 32GB 記憶體起跳",
+      "nodes": [
+        {
+          "label": "32GB 記憶體",
+          "sub": "順暢執行本地 RAG 與推論的門檻",
+          "tag": "個人門檻",
+          "metric": "32GB 起跳",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "蘋果 M 系列",
+          "sub": "統一記憶體架構適合跑大型本地模型",
+          "tag": "推薦硬體",
+          "metric": "0 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "折舊與電費",
+          "sub": "不繳雲端月費後的隱性硬體開銷",
+          "tag": "真實成本",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "Zylon 地端盒",
+          "sub": "官方插電即用主機免雲端與維運",
+          "tag": "企業方案",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "算清硬體與維運",
+      "callout_body": "個人吃記憶體與電費，企業可選官方地端主機",
+      "code_lines": [
+        "# 檢查本機記憶體與本地推論模型狀態",
+        "ollama ps && sysctl hw.memsize"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己的日常分工很乾淨",
+        "凡是客戶合約、財務報表這種不能外洩的檔案",
+        "一律丟本地 PrivateGPT 配 Ollama 跑查核",
+        "至於寫外部腳本跟產品開發",
+        "還是交給 Claude Code 跟 Codex 雙軌推進"
+      ],
+      "spoken_clauses": [
+        "所以我自己的日常分工很乾淨",
+        "凡是客戶合約、財務報表這種不能外洩的檔案",
+        "一律丟本地PrivateGPT配Ollama跑查核",
+        "至於寫外部腳本跟產品開發",
+        "還是交給Claude Code跟Codex雙軌推進"
+      ],
+      "spoken_paragraph": "所以我自己的日常分工很乾淨：凡是客戶合約、財務報表這種不能外洩的檔案，一律丟本地PrivateGPT配Ollama跑查核。至於寫外部腳本跟產品開發，還是交給Claude Code跟Codex雙軌推進！",
+      "visual_title": "本地查核與雲端開發分工",
+      "visual_subtitle": "依資料敏感度切分工具，日常分工最乾淨",
+      "badge_text": "雙軌實戰工作流",
+      "nodes": [
+        {
+          "label": "合約財務查核",
+          "sub": "嚴禁外洩的機密文件全留本機處理",
+          "tag": "高敏資料",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "Ollama 引擎",
+          "sub": "搭配 PrivateGPT 提供本地推論算力",
+          "tag": "本地算力",
+          "metric": "1 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "負責外部產品開發與複雜架構重構",
+          "tag": "雲端寫碼",
+          "metric": "57,665 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 雙軌",
+          "sub": "輔助撰寫外部腳本與多線程開發",
+          "tag": "雙軌推進",
+          "metric": "7,631 Forks",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最穩妥",
+      "callout_body": "合約財報全走本地查核，外部開發交雲端雙引擎",
+      "code_lines": [
+        "# 本地查核指定串接本機 Ollama OpenAI 相容端點",
+        "PRIVATEGPT_INFERENCE_BASE_URL=http://localhost:11434/v1"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與成本",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "把敏感資料鎖在本地",
+        "把重度開發交給雲端",
+        "這套混搭才是我實測下來最省心",
+        "睡得最安穩的做法",
+        "但在把 PrivateGPT 放進正式工作流前",
+        "我得先潑點冷水",
+        "因為有 3 個新手必踩的坑",
+        "踩中一個就夠你頭痛了"
+      ],
+      "spoken_clauses": [
+        "把敏感資料鎖在本地",
+        "把重度開發交給雲端",
+        "這套混搭才是我實測下來最省心",
+        "睡得最安穩的做法",
+        "但在把PrivateGPT放進正式工作流前",
+        "我得先潑點冷水",
+        "因為有三個新手必踩的坑",
+        "踩中一個就夠你頭痛了"
+      ],
+      "spoken_paragraph": "把敏感資料鎖在本地，把重度開發交給雲端，這套混搭才是我實測下來最省心、睡得最安穩的做法。但在把PrivateGPT放進正式工作流前，我得先潑點冷水，因為有三個新手必踩的坑，踩中一個就夠你頭痛了！",
+      "visual_title": "混搭架構與上線前預警",
+      "visual_subtitle": "正式導入工作流前必避開的三個新手地雷",
+      "badge_text": "實測總結＋3 大地雷預警",
+      "nodes": [
+        {
+          "label": "敏感資料本地鎖",
+          "sub": "機密檔案不離本機睡得最安穩",
+          "tag": "隱私防線",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "重度開發上雲端",
+          "sub": "外部程式與腳本交給頂尖雲端模型",
+          "tag": "效能優先",
+          "metric": "57,665 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "三大新手地雷",
+          "sub": "權限全開、髒資料與無審核失控風險",
+          "tag": "上線警告",
+          "metric": "3 個必踩坑",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先設防線再上線",
+      "callout_body": "混搭策略最安穩，但導入前必先防三個新手坑",
+      "code_lines": [
+        "# 導入正式流程前先檢查本地設定檔與隔離狀態",
+        "privategpt check --config settings-local.yaml"
+      ],
+      "pipeline_steps": [
+        "密室窗口看懂 RAG",
+        "PrivateGPT",
+        "駕馭 Agent 四",
+        "MCP 與排程自動稽",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Private Gpt, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "很多人有個致命錯覺",
+        "以為工具跑在自己電腦裡不上雲",
+        "就等於 100% 安全不會出包",
+        "大錯特錯，本地 AI 雖然不會把機密洩給外人",
+        "但如果沒設防線",
+        "它一樣能把你硬碟搞亂",
+        "甚至產出讓你背黑鍋的錯誤報告"
+      ],
+      "spoken_clauses": [
+        "很多人有個致命錯覺",
+        "以為工具跑在自己電腦裡不上雲",
+        "就等於百分之一百安全不會出包",
+        "大錯特錯，本地AI雖然不會把機密洩給外人",
+        "但如果沒設防線",
+        "它一樣能把你硬碟搞亂",
+        "甚至產出讓你背黑鍋的錯誤報告"
+      ],
+      "spoken_paragraph": "很多人有個致命錯覺，以為工具跑在自己電腦裡不上雲，就等於百分之一百安全不會出包。大錯特錯！本地AI雖然不會把機密洩給外人，但如果沒設防線，它一樣能把你硬碟搞亂，甚至產出讓你背黑鍋的錯誤報告。",
+      "visual_title": "打破不上雲就安全的錯覺",
+      "visual_subtitle": "不外洩不等於不出包，本地一樣有破壞力",
+      "badge_text": "資安核心觀念糾偏",
+      "nodes": [
+        {
+          "label": "離線安全迷思",
+          "sub": "以為資料不上雲就百分之百零風險",
+          "tag": "致命錯覺",
+          "metric": "非 100% 安全",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "硬碟誤操作風險",
+          "sub": "沒設邊界時本地模型一樣會搞亂檔案",
+          "tag": "內部破壞",
+          "metric": "7,631 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "錯誤報告背黑鍋",
+          "sub": "資料源混亂會導致幻覺與錯判數字",
+          "tag": "品質風險",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "本地仍需防線",
+      "callout_body": "離線只防資料外洩，防不了誤刪硬碟與錯誤報告",
+      "code_lines": [
+        "# 檢查本機專屬沙盒目錄與存取權限設定",
+        "ls -ld ~/privategpt-sandbox/"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個最常見的坑",
+        "就是嫌麻煩把資料夾跟 MCP 權限一次全開",
+        "我看過有人直接把整個工作硬碟掛給它讀寫",
+        "甚至填進資料庫最高權限帳號",
+        "只要本地模型一出現理解偏差",
+        "刪錯檔或改壞資料表",
+        "連復原鍵都來不及按"
+      ],
+      "spoken_clauses": [
+        "第一個最常見的坑",
+        "就是嫌麻煩把資料夾跟MCP權限一次全開",
+        "我看過有人直接把整個工作硬碟掛給它讀寫",
+        "甚至填進資料庫最高權限帳號",
+        "只要本地模型一出現理解偏差",
+        "刪錯檔或改壞資料表",
+        "連復原鍵都來不及按"
+      ],
+      "spoken_paragraph": "第一個最常見的坑，就是嫌麻煩把資料夾跟MCP權限一次全開！我看過有人直接把整個工作硬碟掛給它讀寫，甚至填進資料庫最高權限帳號。只要本地模型一出現理解偏差，刪錯檔或改壞資料表，連復原鍵都來不及按！",
+      "visual_title": "地雷一：權限一次全開",
+      "visual_subtitle": "整顆硬碟掛讀寫與最高權限帳號的慘劇",
+      "badge_text": "新手必踩第 1 坑",
+      "nodes": [
+        {
+          "label": "工作硬碟全掛載",
+          "sub": "貪圖方便把整顆硬碟開放讀寫權限",
+          "tag": "高危操作",
+          "metric": "7,631 Forks",
+          "icon": "docker",
+          "trend": "down"
+        },
+        {
+          "label": "MCP 權限全開",
+          "sub": "讓外部連接器無限制執行變更指令",
+          "tag": "介面失控",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫最高帳號",
+          "sub": "直接填入可刪改資料表的管理員帳密",
+          "tag": "資安破口",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "模型理解偏差",
+          "sub": "一句指令判錯就可能覆寫關鍵檔案",
+          "tag": "觸發災難",
+          "metric": "57,665 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "嚴禁裸奔授權",
+      "callout_body": "模型理解偏差時，高權限會直接刪檔改壞資料表",
+      "code_lines": [
+        "# 反面教材：切勿掛載整個硬碟或填入寫入管理員",
+        "# volumes: ['./workspace:/data:rw']  # 極度危險"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "這題的防線很簡單",
+        "叫最小權限原則",
+        "給 PrivateGPT 讀合約跟 CSV 的資料夾",
+        "一律在系統層鎖成唯讀",
+        "MCP 查資料庫也只發唯讀帳號",
+        "就像密室檔案員只能看影印本",
+        "永遠碰不到公司正本印章"
+      ],
+      "spoken_clauses": [
+        "這題的防線很簡單",
+        "叫最小權限原則",
+        "給PrivateGPT讀合約跟CSV的資料夾",
+        "一律在系統層鎖成唯讀",
+        "MCP查資料庫也只發唯讀帳號",
+        "就像密室檔案員只能看影印本",
+        "永遠碰不到公司正本印章"
+      ],
+      "spoken_paragraph": "這題的防線很簡單，叫最小權限原則。給PrivateGPT讀合約跟CSV的資料夾，一律在系統層鎖成唯讀，MCP查資料庫也只發唯讀帳號。就像密室檔案員只能看影印本，永遠碰不到公司正本印章！",
+      "visual_title": "防線一：最小權限唯讀鎖",
+      "visual_subtitle": "系統層鎖死唯讀，讓模型只看不改最安全",
+      "badge_text": "紅線 1：唯讀權限隔離",
+      "nodes": [
+        {
+          "label": "最小權限原則",
+          "sub": "只給完成查核所需的最低限度權限",
+          "tag": "核心規範",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "資料夾鎖唯讀",
+          "sub": "在系統層把合約與 CSV 目錄設為唯讀",
+          "tag": "檔案防護",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 唯讀帳號",
+          "sub": "資料庫查詢僅授權 SELECT 禁止異動",
+          "tag": "DB 隔離",
+          "metric": "57,665 ★",
+          "icon": "postgresql",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "像密室檔案員",
+      "callout_body": "系統掛載與資料庫皆限唯讀，永遠碰不到正本",
+      "code_lines": [
+        "# Docker 唯讀掛載與資料庫唯讀帳號授權",
+        "volumes: ['./contracts:/data/contracts:ro']",
+        "GRANT SELECT ON ALL TABLES IN SCHEMA public TO ai_readonly;"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個坑，是把 PrivateGPT 當萬能垃圾桶",
+        "什麼都往同個知識庫倒",
+        "我故意把 2023 年作廢合約",
+        "草稿跟 2026 年新版合約混著匯入",
+        "結果一問違約金",
+        "它就把 3 年前過期數字混進答案，直接降智"
+      ],
+      "spoken_clauses": [
+        "第二個坑，是把PrivateGPT當萬能垃圾桶",
+        "什麼都往同個知識庫倒",
+        "我故意把二零二三年作廢合約",
+        "草稿跟二零二六年新版合約混著匯入",
+        "結果一問違約金",
+        "它就把三年前過期數字混進答案，直接降智"
+      ],
+      "spoken_paragraph": "第二個坑，是把PrivateGPT當萬能垃圾桶，什麼都往同個知識庫倒！我故意把二零二三年作廢合約、草稿跟二零二六年新版合約混著匯入。結果一問違約金，它就把三年前過期數字混進答案，直接降智！",
+      "visual_title": "地雷二：新舊檔案全混倒",
+      "visual_subtitle": "作廢合約與新版混在同庫，查違約金直接出包",
+      "badge_text": "新手必踩第 2 坑",
+      "nodes": [
+        {
+          "label": "萬能垃圾桶誤區",
+          "sub": "把所有草稿與舊檔案全塞進同個知識庫",
+          "tag": "常見錯誤",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "2023 作廢合約",
+          "sub": "未移出的過期條款幹擾向量檢索排序",
+          "tag": "過期雜訊",
+          "metric": "3 年前舊數",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "違約金答非所問",
+          "sub": "新舊版本數字混在一起造成錯誤判斷",
+          "tag": "直接降智",
+          "metric": "7,631 Forks",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "髒資料會降智",
+      "callout_body": "把 2023 舊稿與 2026 新約混庫，檢索必答錯數字",
+      "code_lines": [
+        "# 實測災情：舊檔未清導致檢索混入過期違約金",
+        "Query: 供應商違約金 -> 誤命中 2023_expired_draft.pdf"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "所以千萬記住",
+        "RAG 的品質永遠取決於你餵進去的資料乾不乾淨",
+        "我的做法是按專案跟年度分庫隔離",
+        "供應商稽核只放當年度生效的合約 PDF",
+        "過期版本全部移出封存",
+        "並且強制開引用溯源",
+        "沒附頁碼的回答一律直接作廢"
+      ],
+      "spoken_clauses": [
+        "所以千萬記住",
+        "RAG的品質永遠取決於你餵進去的資料乾不乾淨",
+        "我的做法是按專案跟年度分庫隔離",
+        "供應商稽核只放當年度生效的合約PDF",
+        "過期版本全部移出封存",
+        "並且強制開引用溯源",
+        "沒附頁碼的回答一律直接作廢"
+      ],
+      "spoken_paragraph": "所以千萬記住，RAG的品質永遠取決於你餵進去的資料乾不乾淨！我的做法是按專案跟年度分庫隔離，供應商稽核只放當年度生效的合約PDF，過期版本全部移出封存，並且強制開引用溯源，沒附頁碼的回答一律直接作廢！",
+      "visual_title": "防線二：分庫隔離與引用",
+      "visual_subtitle": "按專案與年度切分知識庫，強制檢查頁碼出處",
+      "badge_text": "紅線 2：資料分庫＋強制溯源",
+      "nodes": [
+        {
+          "label": "專案年度分庫",
+          "sub": "不同業務與年份各自建立獨立知識庫",
+          "tag": "結構隔離",
+          "metric": "57,665 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "僅留生效 PDF",
+          "sub": "供應商稽核庫只收當年度正式合約",
+          "tag": "源頭把關",
+          "metric": "2026 現行版",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "過期版本封存",
+          "sub": "作廢條款與草稿定期移出檢索目錄",
+          "tag": "定期清理",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "強制引用溯源",
+          "sub": "要求每筆答案附原檔頁碼沒附就作廢",
+          "tag": "驗真機制",
+          "metric": "100% 附出處",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "無頁碼即作廢",
+      "callout_body": "僅留當年度生效合約並開引用溯源，徹底清雜訊",
+      "code_lines": [
+        "# 按專案與年度分庫並啟用 Citations 引用溯源",
+        "docs/2026_active_contracts/  # 舊版移至 archive/",
+        "require_citations: true      # 未附頁碼直接作廢"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個坑最隱蔽",
+        "是自動化寫太順手",
+        "忘記在關鍵動作前加人工確認",
+        "比如排程抓出異常後",
+        "自動發信通知供應商扣款",
+        "或直接改 ERP 付款狀態",
+        "只要碰上一次 OCR 掃描模糊判錯數字",
+        "商譽跟對帳就全毀了"
+      ],
+      "spoken_clauses": [
+        "第三個坑最隱蔽",
+        "是自動化寫太順手",
+        "忘記在關鍵動作前加人工確認",
+        "比如排程抓出異常後",
+        "自動發信通知供應商扣款",
+        "或直接改ERP付款狀態",
+        "只要碰上一次OCR掃描模糊判錯數字",
+        "商譽跟對帳就全毀了"
+      ],
+      "spoken_paragraph": "第三個坑最隱蔽，是自動化寫太順手，忘記在關鍵動作前加人工確認！比如排程抓出異常後，自動發信通知供應商扣款，或直接改ERP付款狀態。只要碰上一次OCR掃描模糊判錯數字，商譽跟對帳就全毀了！",
+      "visual_title": "地雷三：關鍵動作全自動",
+      "visual_subtitle": "跳過人工審核直接發信改帳，誤判代價極高",
+      "badge_text": "新手必踩第 3 坑",
+      "nodes": [
+        {
+          "label": "漏加人工確認",
+          "sub": "自動化順手後直接跳過最終審核節點",
+          "tag": "隱蔽地雷",
+          "metric": "7,631 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "自動發扣款信",
+          "sub": "未核對就通知供應商恐重創商業關係",
+          "tag": "對外風險",
+          "metric": "0 ★",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "直改 ERP 狀態",
+          "sub": "未確認就更動付款紀錄導致財務錯帳",
+          "tag": "帳務危機",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "OCR 模糊判錯",
+          "sub": "掃描檔清晰度不足易引發數字誤讀",
+          "tag": "常見誘因",
+          "metric": "57,665 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別讓 AI 獨斷",
+      "callout_body": "OCR 一旦看錯模糊數字，全自動執行會毀掉商譽",
+      "code_lines": [
+        "# 危險自動化：無人工審核直接執行對外與改帳動作",
+        "if anomaly: send_penalty_email() && update_erp_status()"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "破解方法其實很務實",
+        "把流程拆成草稿產出跟最終執行兩道關卡",
+        "PrivateGPT 每天自動跑完稽核",
+        "只准它把異常清單跟信件",
+        "存進待審資料夾並通知你",
+        "真正要寫入資料庫或寄出郵件",
+        "永遠留一個由真人按確認的開關"
+      ],
+      "spoken_clauses": [
+        "破解方法其實很務實",
+        "把流程拆成草稿產出跟最終執行兩道關卡",
+        "PrivateGPT每天自動跑完稽核",
+        "只准它把異常清單跟信件",
+        "存進待審資料夾並通知你",
+        "真正要寫入資料庫或寄出郵件",
+        "永遠留一個由真人按確認的開關"
+      ],
+      "spoken_paragraph": "破解方法其實很務實：把流程拆成草稿產出跟最終執行兩道關卡。PrivateGPT每天自動跑完稽核，只准它把異常清單跟信件存進待審資料夾並通知你。真正要寫入資料庫或寄出郵件，永遠留一個由真人按確認的開關！",
+      "visual_title": "防線三：草稿與執行兩段式",
+      "visual_subtitle": "AI 自動產出待審草稿，真人確認才執行",
+      "badge_text": "紅線 3：Human-in-the-",
+      "nodes": [
+        {
+          "label": "每日自動稽核",
+          "sub": "由 PrivateGPT 定時完成繁重比對作業",
+          "tag": "第一關卡",
+          "metric": "0 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "存進待審資料夾",
+          "sub": "異常清單與草稿信集中存放並推播通知",
+          "tag": "安全緩衝",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "真人確認開關",
+          "sub": "關鍵對外發信與改帳必由人工點擊放行",
+          "tag": "第二關卡",
+          "metric": "57,665 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "安全寫入執行",
+          "sub": "複核無誤後再更新資料庫或寄出信件",
+          "tag": "最終落地",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "留住最後開關",
+      "callout_body": "稽核清單先存待審夾，寫庫發信一律由真人核准",
+      "code_lines": [
+        "# 兩段式安全流程：先產草稿，真人核准後才執行",
+        "privategpt run audit-skill --output ./pending_review/"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必踩三大誤區防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warm",
+      "clauses": [
+        "只要守住唯讀隔離、資料分庫",
+        "人工把關這 3 條紅線",
+        "你就能安心享受本地離線自動化的紅利",
+        "不用整天提心吊膽",
+        "接下來最後一章",
+        "我把整套心法濃縮成明天就能照著走的",
+        "5 個步驟，帶你把這套系統真正養成你的隨身家教"
+      ],
+      "spoken_clauses": [
+        "只要守住唯讀隔離、資料分庫",
+        "人工把關這三條紅線",
+        "你就能安心享受本地離線自動化的紅利",
+        "不用整天提心吊膽",
+        "接下來最後一章",
+        "我把整套心法濃縮成明天就能照著走的",
+        "五個步驟，帶你把這套系統真正養成你的隨身家教"
+      ],
+      "spoken_paragraph": "只要守住唯讀隔離、資料分庫、人工把關這三條紅線，你就能安心享受本地離線自動化的紅利，不用整天提心吊膽。接下來最後一章，我把整套心法濃縮成明天就能照著走的五個步驟，帶你把這套系統真正養成你的隨身家教！",
+      "visual_title": "守住三條紅線邁向五步實戰",
+      "visual_subtitle": "三道安全防線到位，正式啟動隨身家教養成",
+      "badge_text": "3 條紅線總結 → 5 步落地",
+      "nodes": [
+        {
+          "label": "唯讀權限隔離",
+          "sub": "系統資料夾與資料庫一律鎖定只讀",
+          "tag": "紅線一",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "資料分庫管理",
+          "sub": "依專案與年度隔離並強制附引用頁碼",
+          "tag": "紅線二",
+          "metric": "57,665 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "關鍵人工把關",
+          "sub": "草稿與執行分流保留真人最終確認",
+          "tag": "紅線三",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "五步隨身家教",
+          "sub": "明天就能照做的實戰落地行動清單",
+          "tag": "壓軸章節",
+          "metric": "5 步驟",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "安心享受自動化",
+      "callout_body": "唯讀、分庫、人工把關三紅線到位，明天就能上手",
+      "code_lines": [
+        "# 三大防線檢核通過，準備進入 5 步落地行動",
+        "[OK] Read-Only | [OK] Isolated DB | [OK] Human Approval"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "很多人裝完 PrivateGPT",
+        "只把它當成偶爾查資料的搜尋框",
+        "那真的太可惜了",
+        "我自己用久了發現",
+        "當它讀透你的合約、會議紀錄跟複盤筆記",
+        "它不只幫你跑腿",
+        "更能變成點出盲點的隨身家教",
+        "明天起，照這 5 步走就對了"
+      ],
+      "spoken_clauses": [
+        "很多人裝完PrivateGPT",
+        "只把它當成偶爾查資料的搜尋框",
+        "那真的太可惜了",
+        "我自己用久了發現",
+        "當它讀透你的合約、會議紀錄跟複盤筆記",
+        "它不只幫你跑腿",
+        "更能變成點出盲點的隨身家教",
+        "明天起，照這五步走就對了"
+      ],
+      "spoken_paragraph": "很多人裝完PrivateGPT，只把它當成偶爾查資料的搜尋框，那真的太可惜了！我自己用久了發現，當它讀透你的合約、會議紀錄跟複盤筆記，它不只幫你跑腿，更能變成點出盲點的隨身家教。明天起，照這五步走就對了！",
+      "visual_title": "從搜尋框升級為隨身家教",
+      "visual_subtitle": "讀透合約與複盤筆記，主動幫你抓出思考盲點",
+      "badge_text": "AI 實戰進階心法",
+      "nodes": [
+        {
+          "label": "告別單純搜尋框",
+          "sub": "不只被動查文件更要參與日常審核",
+          "tag": "思維升級",
+          "metric": "57,665 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "合約與會議紀錄",
+          "sub": "讓本地模型吃透你的真實業務脈絡",
+          "tag": "核心素材",
+          "metric": "7,631 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "點出業務盲點",
+          "sub": "結合歷史複盤主動提醒潛在風險",
+          "tag": "家教價值",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "五步落地藍圖",
+          "sub": "從安裝到複盤循環的漸進實作路線",
+          "tag": "明天開跑",
+          "metric": "5 步實戰",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不只幫你跑腿",
+      "callout_body": "餵進會議紀錄與複盤筆記，養成專屬本地家教",
+      "code_lines": [
+        "# 建立個人專屬本地知識庫目錄架構",
+        "mkdir -p ~/ai-tutor/{contracts,meetings,postmortems}"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第 1 步，花 15 分鐘裝好 Ollama 跟",
+        "PrivateGPT v1.0.1",
+        "先挑 3 份舊 PDF 跑通引用問答建立手感",
+        "第 2 步，把檢查標準寫進 AGENTS.md",
+        "讓它固定按高標準審核"
+      ],
+      "spoken_clauses": [
+        "第一步，花十五分鐘裝好Ollama跟",
+        "PrivateGPT一點零點一版",
+        "先挑三份舊PDF跑通引用問答建立手感",
+        "第兩步，把檢查標準寫進Agents點MD",
+        "讓它固定按高標準審核"
+      ],
+      "spoken_paragraph": "第一步，花十五分鐘裝好Ollama跟PrivateGPT一點零點一版，先挑三份舊PDF跑通引用問答建立手感。第兩步，把檢查標準寫進Agents點MD，讓它固定按高標準審核。",
+      "visual_title": "步驟一二：裝機與寫標準",
+      "visual_subtitle": "15 分鐘跑通問答，寫好 AGENTS.md 審核標準",
+      "badge_text": "Step 1 & Step 2（15",
+      "nodes": [
+        {
+          "label": "安裝 Ollama",
+          "sub": "15 分鐘完成本地推論引擎基礎部署",
+          "tag": "Step 1",
+          "metric": "15 分鐘",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "PrivateGPT",
+          "sub": "安裝 v1.0.1 正式版接通本地 API",
+          "tag": "Step 1",
+          "metric": "v1.0.1",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "3 份 PDF 測試",
+          "sub": "先跑通附頁碼引用問答建立實戰手感",
+          "tag": "Step 1",
+          "metric": "3 份舊檔",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "AGENTS.md",
+          "sub": "將高標準審核清單寫死成固定行為規範",
+          "tag": "Step 2",
+          "metric": "57,665 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先建立手感規矩",
+      "callout_body": "挑 3 份舊 PDF 測通引用，再把審核標準寫死成規則",
+      "code_lines": [
+        "# Step 1: 啟動 Ollama 與 PrivateGPT v1.0.1",
+        "ollama pull llama3.1 && uv run privategpt",
+        "# Step 2: 建立高標準審核規則 AGENTS.md"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第 3 步，把表格數據接起來",
+        "找一張你每週都要對帳的 CSV",
+        "試跑一次 Text-to-SQL",
+        "體會不用寫公式就能精準查數字的感覺",
+        "記住這一步先鎖唯讀資料夾",
+        "拿複製出來的測試檔玩最安心",
+        "千萬別直接拿正式帳本當白老鼠"
+      ],
+      "spoken_clauses": [
+        "第三步，把表格數據接起來",
+        "找一張你每週都要對帳的CSV",
+        "試跑一次Text to SQL",
+        "體會不用寫公式就能精準查數字的感覺",
+        "記住這一步先鎖唯讀資料夾",
+        "拿複製出來的測試檔玩最安心",
+        "千萬別直接拿正式帳本當白老鼠"
+      ],
+      "spoken_paragraph": "第三步，把表格數據接起來！找一張你每週都要對帳的CSV，試跑一次Text to SQL，體會不用寫公式就能精準查數字的感覺。記住這一步先鎖唯讀資料夾，拿複製出來的測試檔玩最安心，千萬別直接拿正式帳本當白老鼠！",
+      "visual_title": "步驟三：接通 CSV 精準查帳",
+      "visual_subtitle": "免寫公式跑 Text-to-SQL，務必用唯讀測試檔",
+      "badge_text": "Step 3：結構化數據接入",
+      "nodes": [
+        {
+          "label": "每週對帳 CSV",
+          "sub": "挑選真實高頻使用的表格作為首份測試",
+          "tag": "Step 3",
+          "metric": "0 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Text-to-SQL",
+          "sub": "用白話提問轉成精準查詢不用手寫公式",
+          "tag": "結構化查詢",
+          "metric": "1 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀資料夾隔離",
+          "sub": "系統層鎖定唯讀避免查詢過程誤改欄位",
+          "tag": "安全守則",
+          "metric": "chmod 444",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "複製測試檔演練",
+          "sub": "用副本驗證準確率別拿正式帳本冒險",
+          "tag": "避坑操作",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "測試檔加唯讀鎖",
+      "callout_body": "先複製每週對帳 CSV 進唯讀夾，絕不拿正式帳本練手",
+      "code_lines": [
+        "# Step 3: 複製測試 CSV 並鎖唯讀執行 Text-to-SQL",
+        "cp weekly_ledger.csv ./sandbox_ro/ && chmod 444 ./sandbox_ro/*.c"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第 4 步，挑一個每週耗掉你超過 30 分鐘的例行檢查",
+        "打包成專屬 Skill 再掛上本機定時排程",
+        "記得一定要留人工確認開關",
+        "讓系統每天自動幫你備好附出處的異常清單",
+        "把你的腦力省下來做真正重要的商業判斷跟談判"
+      ],
+      "spoken_clauses": [
+        "第四步，挑一個每週耗掉你超過三十分鐘的例行檢查",
+        "打包成專屬Skill再掛上本機定時排程",
+        "記得一定要留人工確認開關",
+        "讓系統每天自動幫你備好附出處的異常清單",
+        "把你的腦力省下來做真正重要的商業判斷跟談判"
+      ],
+      "spoken_paragraph": "第四步，挑一個每週耗掉你超過三十分鐘的例行檢查，打包成專屬Skill再掛上本機定時排程。記得一定要留人工確認開關，讓系統每天自動幫你備好附出處的異常清單，把你的腦力省下來做真正重要的商業判斷跟談判！",
+      "visual_title": "步驟四：打包 Skill 定時排程",
+      "visual_subtitle": "自動化每週 30 分鐘例行工，保留人工確認開關",
+      "badge_text": "Step 4：省下 30+ 分鐘/週",
+      "nodes": [
+        {
+          "label": "專屬稽核 Skill",
+          "sub": "把每週耗時 30 分鐘的例行檢查打包複",
+          "tag": "Step 4",
+          "metric": ">30 分鐘/週",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "本機定時排程",
+          "sub": "每天固定自動跑完檢查產出異常清單",
+          "tag": "離線自動",
+          "metric": "57,665 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "人工確認開關",
+          "sub": "僅產草稿並附出處頁碼等待真人放行",
+          "tag": "安全煞車",
+          "metric": "7,631 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "專注商業談判",
+          "sub": "把寶貴腦力從繁瑣比對釋放到核心決策",
+          "tag": "最終目的",
+          "metric": "0 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省腦力做高價值",
+      "callout_body": "排程自動備妥附出處異常清單，精力留給判斷與談判",
+      "code_lines": [
+        "# Step 4: 掛載本機定時排程，僅產出待審異常清單",
+        "30 8 * * 1-5 privategpt skill run weekly-audit --draft-only"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "最後第 5 步，才是讓它升級成隨身家教的關鍵",
+        "每次你處理完棘手案件或抓到新漏洞",
+        "順手把複盤筆記存回專屬資料夾",
+        "下次再遇到類似合約",
+        "叫它主動提醒你上次踩過什麼雷",
+        "你的實戰經驗就會越積越厚",
+        "而且全留在自己硬碟裡"
+      ],
+      "spoken_clauses": [
+        "最後第五步，才是讓它升級成隨身家教的關鍵",
+        "每次你處理完棘手案件或抓到新漏洞",
+        "順手把複盤筆記存回專屬資料夾",
+        "下次再遇到類似合約",
+        "叫它主動提醒你上次踩過什麼雷",
+        "你的實戰經驗就會越積越厚",
+        "而且全留在自己硬碟裡"
+      ],
+      "spoken_paragraph": "最後第五步，才是讓它升級成隨身家教的關鍵！每次你處理完棘手案件或抓到新漏洞，順手把複盤筆記存回專屬資料夾。下次再遇到類似合約，叫它主動提醒你上次踩過什麼雷，你的實戰經驗就會越積越厚，而且全留在自己硬碟裡！",
+      "visual_title": "步驟五：複盤筆記複利循環",
+      "visual_subtitle": "把踩雷經驗存回專屬夾，讓本地模型越用越懂你",
+      "badge_text": "Step 5：經驗複利全留硬碟",
+      "nodes": [
+        {
+          "label": "棘手案件複盤",
+          "sub": "每次抓出新漏洞後順手寫下實戰筆記",
+          "tag": "Step 5",
+          "metric": "57,665 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "專屬資料夾入庫",
+          "sub": "把複盤心得存回本地專屬知識庫索引",
+          "tag": "知識更新",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "主動踩雷提醒",
+          "sub": "審核類似合約時自動比對過去教訓預警",
+          "tag": "家教模式",
+          "metric": "0 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "經驗全留本機",
+          "sub": "核心商業心法越積越厚且絕不外流",
+          "tag": "私有資產",
+          "metric": "100% 自有",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打造私有經驗庫",
+      "callout_body": "每次複盤存回專屬夾，下次遇類似合約主動預警",
+      "code_lines": [
+        "# Step 5: 案件結案後將複盤筆記存入本地專屬目錄",
+        "echo '## 2026-12 供應商條款漏洞複盤' >> ~/ai-tutor/postmortems/vendor.md"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "說實話，我每天重度用雲端模型",
+        "但也越來越看重本地 PrivateGPT 這種底層工具",
+        "因為 AI 時代真正的護城河",
+        "從來不是誰訂閱費付得多",
+        "而是你能不能把機密文件跟經驗",
+        "沉澱成安全又聽話的私有工作流"
+      ],
+      "spoken_clauses": [
+        "說實話，我每天重度用雲端模型",
+        "但也越來越看重本地PrivateGPT這種底層工具",
+        "因為AI時代真正的護城河",
+        "從來不是誰訂閱費付得多",
+        "而是你能不能把機密文件跟經驗",
+        "沉澱成安全又聽話的私有工作流"
+      ],
+      "spoken_paragraph": "說實話，我每天重度用雲端模型，但也越來越看重本地PrivateGPT這種底層工具。因為AI時代真正的護城河，從來不是誰訂閱費付得多，而是你能不能把機密文件跟經驗，沉澱成安全又聽話的私有工作流！",
+      "visual_title": "AI 時代真正的私有護城河",
+      "visual_subtitle": "拼的不是誰訂閱費高，而是誰把經驗沉澱成系統",
+      "badge_text": "核心洞察總結",
+      "nodes": [
+        {
+          "label": "重度雲端協作",
+          "sub": "善用頂尖雲端模型加速開發但不過度依",
+          "tag": "日常工具",
+          "metric": "7,631 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "本地底層工具",
+          "sub": "以 PrivateGPT 承接機密資料與離線運",
+          "tag": "核心底座",
+          "metric": "57,665 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "私有工作流資產",
+          "sub": "將文件與經驗沉澱成安全聽話的專屬系",
+          "tag": "真正護城河",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "私有工作流勝出",
+      "callout_body": "把機密文件與實戰經驗沉澱在本地，才是真護城河",
+      "code_lines": [
+        "# 雲端開發戰力 + 本地私有知識與工作流 = 長期複利",
+        "Cloud (Claude Code / Codex) + Local (PrivateGPT)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這裡，我想問問正在看影片的你",
+        "平常工作上遇到不能上雲端的機密 PDF",
+        "合約或報表時，你現在都怎麼處理",
+        "是咬牙自己一條一條肉眼比對",
+        "還是已經試過哪套本地模型",
+        "歡迎在底下留言",
+        "跟我聊聊你的真實做法"
+      ],
+      "spoken_clauses": [
+        "聊到這裡，我想問問正在看影片的你",
+        "平常工作上遇到不能上雲端的機密PDF",
+        "合約或報表時，你現在都怎麼處理",
+        "是咬牙自己一條一條肉眼比對",
+        "還是已經試過哪套本地模型",
+        "歡迎在底下留言",
+        "跟我聊聊你的真實做法"
+      ],
+      "spoken_paragraph": "聊到這裡，我想問問正在看影片的你：平常工作上遇到不能上雲端的機密PDF、合約或報表時，你現在都怎麼處理？是咬牙自己一條一條肉眼比對，還是已經試過哪套本地模型？歡迎在底下留言，跟我聊聊你的真實做法！",
+      "visual_title": "留言聊聊你的機密處理法",
+      "visual_subtitle": "遇到不能上雲的合約報表，你現在都怎麼解？",
+      "badge_text": "觀眾實戰交流提問",
+      "nodes": [
+        {
+          "label": "機密 PDF 痛點",
+          "sub": "無法上傳雲端的合約、帳本與敏感報表",
+          "tag": "日常難題",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "人工肉眼比對",
+          "sub": "傳統逐條核對耗時費力且容易視覺疲勞",
+          "tag": "現況選項",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "本地模型實測",
+          "sub": "留言分享你試過的開源工具與硬體心得",
+          "tag": "留言互動",
+          "metric": "57,665 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "歡迎留言分享",
+      "callout_body": "分享你怎麼處理機密 PDF，或正在用哪套本地模型",
+      "code_lines": [
+        "# 歡迎在影片底下留言分享你的真實做法",
+        "Comment: 機密 PDF 處理方式 + 本地硬體或開源模型"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Private Gpt, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "隨身家教五步行動",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想跟一群真正把",
+        "AI Agent 落地到工作裡的夥伴交流",
+        "或拿我這集的 AGENTS.md 設定範例",
+        "歡迎加入我的 Skool AI 實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想跟一群真正把",
+        "AI Agent落地到工作裡的夥伴交流",
+        "或拿我這集的Agents點MD設定範例",
+        "歡迎加入我的Skool AI實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想跟一群真正把AI Agent落地到工作裡的夥伴交流，或拿我這集的Agents點MD設定範例，歡迎加入我的Skool AI實戰營社群。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入實戰營與領取設定檔",
+      "visual_subtitle": "領取本集 AGENTS.md 範例，與同好落地交流",
+      "badge_text": "Skool AI 實戰營＋設定範例",
+      "nodes": [
+        {
+          "label": "AGENTS.md",
+          "sub": "領取本集可直接套用的合約審核規範範",
+          "tag": "免費資源",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與把 AI Agent 真正落地工作的夥伴交",
+          "tag": "專屬社群",
+          "metric": "57,665 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "AI 實戰落地",
+          "sub": "持續分享第一手工具實測與工作流拆解",
+          "tag": "核心主題",
+          "metric": "7,631 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "支援頻道持續推出深度實測與避坑指南",
+          "tag": "下次見",
+          "metric": "0 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "加入 Skool 領取 AGENTS.md，持續追蹤更多實戰",
+      "code_lines": [
+        "# 社群內領取本集完整設定檔與實戰模板",
+        "AGENTS.md + settings-local.yaml + audit-skill/"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "PrivateGPT 接 Ollama！全離線跑本地 RAG #Shorts",
+  "short_hook_banner": "本地私有AI",
+  "short_cta_target_title": "PrivateGPT 實戰教學：用 Ollama 跑本地 RAG",
+  "short_description": "機密合約與採購 CSV 不敢丟雲端？用開源 57,665 顆星的 PrivateGPT 串接本地 Ollama，全離線跑通附頁碼引用的 RAG、Text-to-SQL 與 MCP 排程稽核，省雲端費又保安全！",
+  "short_hashtags": [
+    "#PrivateGPT",
+    "#Ollama",
+    "#本地RAG",
+    "#AIAgent"
+  ],
+  "pinned_comment_question": "你手邊最不敢上雲端的檔案是什麼？會想用 PrivateGPT 建本機 AI 嗎？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "把設定指向本地 Ollama",
+        "原本半天的合約對帳 5 分鐘跑完"
+      ],
+      "spoken_clauses": [
+        "把設定指向本地Ollama",
+        "原本半天的合約對帳五分鐘跑完"
+      ],
+      "spoken_paragraph": "把設定指向本地Ollama，原本半天的合約對帳五分鐘跑完！",
+      "headline": "一行指向Ollama",
+      "sub_caption": "半天合約對帳縮成5分鐘離線跑",
+      "highlight_badge": "實戰直切",
+      "nodes": [
+        {
+          "label": "本地 Ollama",
+          "sub": "擔任完全不連外網的底層推論引擎",
+          "tag": "引擎",
+          "metric": "100% 離線",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "檔案檢索層",
+          "sub": "直接建立本機文件向量索引與查詢",
+          "tag": "RAG",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "引用溯源",
+          "sub": "每次回答都能回頭對應原始檔案出處",
+          "tag": "稽核",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "base_url: http://localhost:11434/v1",
+        "uv run private-gpt serve --port 8001"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "開源 57,665 星的 PrivateGPT",
+        "就像密室檔案窗口"
+      ],
+      "spoken_clauses": [
+        "開源五萬七千六百六十五星的PrivateGPT",
+        "就像密室檔案窗口"
+      ],
+      "spoken_paragraph": "開源五萬七千六百六十五星的PrivateGPT，就像密室檔案窗口！",
+      "headline": "密室檔案收發窗",
+      "sub_caption": "57,665星開源本地API層",
+      "highlight_badge": "100%離線",
+      "nodes": [
+        {
+          "label": "密室窗口看懂 RAG",
+          "sub": "動手安裝前，我們先花 2 分鐘把",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "PrivateGPT 安裝",
+          "sub": "好，現在正式進入我們的供應商合約",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭 Agent 四個",
+          "sub": "很多人裝完本地 RAG，第一天覺得很",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "01. Architecture -> 02. Setup & 4 Agent Skills",
+        "03. MCP & Cron -> 04. Codex Diff & 5 Steps"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "機密合約 PDF 不上雲",
+        "查完條款直接附上頁碼跟原文出處"
+      ],
+      "spoken_clauses": [
+        "機密合約PDF不上雲",
+        "查完條款直接附上頁碼跟原文出處"
+      ],
+      "spoken_paragraph": "機密合約PDF不上雲，查完條款直接附上頁碼跟原文出處！",
+      "headline": "查合約必附出處",
+      "sub_caption": "合約PDF本地檢索附頁碼",
+      "highlight_badge": "引用溯源",
+      "nodes": [
+        {
+          "label": "Messages API",
+          "sub": "內建串流輸出與非同步高效率訊息介面",
+          "tag": "介面",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Token 計量",
+          "sub": "完整追蹤每次推論的 Token 消耗數據",
+          "tag": "監控",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "自訂工具",
+          "sub": "彈性掛載團隊專屬腳本與內部業務指令",
+          "tag": "工具",
+          "metric": "57,665 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "POST /v1/messages (stream=true, async, token_count)",
+        "connectors: custom_tools + mcp_servers"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "採購 CSV 用 Text-to-SQL 查帳",
+        "不怕算錯金額"
+      ],
+      "spoken_clauses": [
+        "採購CSV用Text to SQL查帳",
+        "不怕算錯金額"
+      ],
+      "spoken_paragraph": "採購CSV用Text to SQL查帳，不怕算錯金額！",
+      "headline": "精準查表不算錯",
+      "sub_caption": "Text-to-SQL查CSV",
+      "highlight_badge": "結構查詢",
+      "nodes": [
+        {
+          "label": "極速完成匯入",
+          "sub": "實測 3 份年度合約本機向量化迅速完成",
+          "tag": "速度",
+          "metric": "僅花 20 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "付款與違約金",
+          "sub": "精準查核甲供應商付款天數與逾期罰則",
+          "tag": "查核 1",
+          "metric": "0 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "滿額折讓門檻",
+          "sub": "確認單筆採購超過 50 萬元的額外折讓",
+          "tag": "查核 2",
+          "metric": "50 萬元門檻",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "ingest_elapsed: 20s (3 supplier contracts indexed)",
+        "query: 甲供應商付款天數、違約金比例、滿 50 萬折讓 + 頁碼段落"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "把規矩寫進 AGENTS.md",
+        "鎖好唯讀資料夾，輸出超穩定"
+      ],
+      "spoken_clauses": [
+        "把規矩寫進Agents點MD",
+        "鎖好唯讀資料夾，輸出超穩定"
+      ],
+      "spoken_paragraph": "把規矩寫進Agents點MD，鎖好唯讀資料夾，輸出超穩定！",
+      "headline": "寫好規矩鎖唯讀",
+      "sub_caption": "AGENTS.md定標準防跑偏",
+      "highlight_badge": "穩定輸出",
+      "nodes": [
+        {
+          "label": "合約與帳表唯讀",
+          "sub": "原始 PDF 與財務表僅開放讀取權限",
+          "tag": "Read-Only",
+          "metric": "57,665 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "阻斷誤刪風險",
+          "sub": "從系統層封鎖 Agent 修改原檔可能",
+          "tag": "安全防線",
+          "metric": "7,631 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "限定報告寫入區",
+          "sub": "唯一允許產出檔案的 reports 目錄",
+          "tag": "Write-Only",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "chmod -R a-w ./audit/contracts ./audit/procurement",
+        "MOUNT ./audit/reports -> read-write (唯一寫入區)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "串接 MCP 打包成 Skill",
+        "每天清晨 6 點自動抓異常"
+      ],
+      "spoken_clauses": [
+        "串接MCP打包成Skill",
+        "每天清晨六點自動抓異常"
+      ],
+      "spoken_paragraph": "串接MCP打包成Skill，每天清晨六點自動抓異常！",
+      "headline": "排程自動抓異常",
+      "sub_caption": "MCP加Skill清晨定時跑",
+      "highlight_badge": "全自動",
+      "nodes": [
+        {
+          "label": "MCP 連接器",
+          "sub": "標準化協定把公司內網系統接進來",
+          "tag": "標準協定",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "密室標準氣送管",
+          "sub": "免拆牆重蓋就能依規傳遞指定資料",
+          "tag": "白話比喻",
+          "metric": "57,665 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "調取內網 ERP",
+          "sub": "直接向企業內部系統索取最新單據",
+          "tag": "內網串接",
+          "metric": "7,631 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# PrivateGPT MCP Connector (PR #2516 fix nextCursor)",
+        "mcp.connect('internal-erp') -> list_records(follow_cursor=True)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "機密檔交給 $0 雲端費本地跑",
+        "寫碼留給 Claude Code"
+      ],
+      "spoken_clauses": [
+        "機密檔交給零元免費雲端費本地跑",
+        "寫碼留給Claude Code"
+      ],
+      "spoken_paragraph": "機密檔交給零元免費雲端費本地跑，寫碼留給Claude Code！",
+      "headline": "敏感本地寫碼雲端",
+      "sub_caption": "寫碼配Claude Code",
+      "highlight_badge": "雙軌分工",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "主力擔當跨檔案重構與架構演進",
+          "tag": "寫碼主力",
+          "metric": "0 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex",
+          "sub": "並行處理寫碼任務與深度除錯",
+          "tag": "寫碼主力",
+          "metric": "1 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "跨 20 檔重構",
+          "sub": "一次修改多模組檔案與追查深層 Bug",
+          "tag": "重度場景",
+          "metric": "20 檔案",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "claude '重構 20 個檔案並修復跨模組深層 Bug'",
+        "codex  '補齊整合測試並驗證重構後架構相容性'"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "但 3 個坑別踩，權限別全開",
+        "舊檔別亂塞、寫入要人工確認"
+      ],
+      "spoken_clauses": [
+        "但三個坑別踩，權限別全開",
+        "舊檔別亂塞、寫入要人工確認"
+      ],
+      "spoken_paragraph": "但三個坑別踩：權限別全開、舊檔別亂塞、寫入要人工確認！",
+      "headline": "避開三大新手坑",
+      "sub_caption": "唯讀隔離加分庫加人工把關",
+      "highlight_badge": "安全紅線",
+      "nodes": [
+        {
+          "label": "工作硬碟全掛載",
+          "sub": "貪圖方便把整顆硬碟開放讀寫權限",
+          "tag": "高危操作",
+          "metric": "7,631 Forks",
+          "icon": "docker",
+          "trend": "down"
+        },
+        {
+          "label": "MCP 權限全開",
+          "sub": "讓外部連接器無限制執行變更指令",
+          "tag": "介面失控",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫最高帳號",
+          "sub": "直接填入可刪改資料表的管理員帳密",
+          "tag": "資安破口",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 反面教材：切勿掛載整個硬碟或填入寫入管理員",
+        "# volumes: ['./workspace:/data:rw']  # 極度危險"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "warm",
+      "clauses": [
+        "把複盤筆記存回專屬夾",
+        "本地 AI 馬上升級成隨身家教"
+      ],
+      "spoken_clauses": [
+        "把複盤筆記存回專屬夾",
+        "本地AI馬上升級成隨身家教"
+      ],
+      "spoken_paragraph": "把複盤筆記存回專屬夾，本地AI馬上升級成隨身家教！",
+      "headline": "養成私有隨身家教",
+      "sub_caption": "經驗沉澱在自己硬碟裡",
+      "highlight_badge": "長期複利",
+      "nodes": [
+        {
+          "label": "告別單純搜尋框",
+          "sub": "不只被動查文件更要參與日常審核",
+          "tag": "思維升級",
+          "metric": "57,665 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "合約與會議紀錄",
+          "sub": "讓本地模型吃透你的真實業務脈絡",
+          "tag": "核心素材",
+          "metric": "7,631 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "點出業務盲點",
+          "sub": "結合歷史複盤主動提醒潛在風險",
+          "tag": "家教價值",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 建立個人專屬本地知識庫目錄架構",
+        "mkdir -p ~/ai-tutor/{contracts,meetings,postmortems}"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想知道怎麼從零架設避坑",
+        "點左下角關聯影片看完整 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "想知道怎麼從零架設避坑",
+        "點左下角關聯影片看完整十五分鐘拆解"
+      ],
+      "spoken_paragraph": "想知道怎麼從零架設避坑？點左下角關聯影片看完整十五分鐘拆解！",
+      "headline": "看完整15分鐘教學",
+      "sub_caption": "點擊左下角看完整實戰拆解",
+      "highlight_badge": "完整拆解",
+      "nodes": [
+        {
+          "label": "AGENTS.md",
+          "sub": "領取本集可直接套用的合約審核規範範",
+          "tag": "免費資源",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與把 AI Agent 真正落地工作的夥伴交",
+          "tag": "專屬社群",
+          "metric": "57,665 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "AI 實戰落地",
+          "sub": "持續分享第一手工具實測與工作流拆解",
+          "tag": "核心主題",
+          "metric": "7,631 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 社群內領取本集完整設定檔與實戰模板",
+        "AGENTS.md + settings-local.yaml + audit-skill/"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Private Gpt",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
