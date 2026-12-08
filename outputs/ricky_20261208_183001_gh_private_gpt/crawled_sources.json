@@ -1,0 +1,111 @@
+[
+  {
+    "source_id": "S1",
+    "title": "zylon-ai/private-gpt (57,665 ★)",
+    "url": "https://github.com/zylon-ai/private-gpt",
+    "domain": "github.com",
+    "published_date": "2026-12-08",
+    "retrieved_at": "2026-12-08T10:30:09Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 zylon-ai/private-gpt：57,665 Stars、7,631 Forks（主要語言 Python）",
+      "官方定位：Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible infer",
+      "最新正式版本 v1.0.1（發布於 2026-06-18）",
+      "PrivateGPT is the open-source API layer that turns local models into production AI applications.",
+      "Your app / agent / workflow / UI",
+      "OpenAI-compatible inference server (Ollama, llama.cpp, vLLM, …)",
+      "PrivateGPT ships a built-in workbench UI for testing and demos, available at /ui. The API is the actual product."
+    ],
+    "metrics": [
+      "57,665 ★",
+      "7,631 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "- Standard messages API (streaming, async, token counting)",
+      "- File and artifact ingestion",
+      "- Retrieval with citations and agentic RAG",
+      "- Custom tools and MCP connectors",
+      "- Structured access to databases and CSVs",
+      "- Embeddings and orchestration",
+      "**1. Install PrivateGPT**",
+      "**2. Start your LLM server**"
+    ],
+    "pr_or_issue_items": [
+      "#2518 chore(deps): bump the all-python-pac",
+      "#2517 chore(deps): bump astral-sh/setup-uv",
+      "#2516 fix(mcp): follow nextCursor when lis",
+      "#2515 docs(providers): add Inference.net O",
+      "#2514 docs: add Impact Relay OpenAI-compat",
+      "#2512 chore: fix typos in comments"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 zylon-ai/private-gpt：57,665 Stars、7,631 Forks（主要語言 Python） | 官方定位：Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible infer | 最新正式版本 v1.0.1（發布於 2026-06-18） | PrivateGPT is the open-source API layer that turns local models into production AI applications."
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：PrivateGPT (Official Open-Source) – GitHub Repo & Docs | Zylon",
+    "url": "https://www.zylon.ai/private-gpt",
+    "domain": "zylon.ai",
+    "published_date": "2026-12-08",
+    "retrieved_at": "2026-12-08T10:30:10Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "PrivateGPT (Official Open-Source) – GitHub Repo & Docs | Zylon",
+      "Official PrivateGPT open-source project by the team behind Zylon. Get the GitHub repo, docs, and local/private RAG setup.",
+      "Zylon in a Box: Plug & Play Private AI. Get a pre-configured on-prem server ready to run locally, with zero cloud dependency.",
+      "Zylon in a Box: Plug & Play Private AI. Get a pre-configured on-prem server ready to run locally, with zero cloud dependency."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Zylon in a Box: Plug & Play Private AI. Get a pre-configured on-prem server ready to run locally, with zero cloud dependency. Zylon in a Box: Plug & Play Private AI. Get a pre-configured on-prem server ready to run locally, with zero cloud dependency. Zylon in a Box: Plug & Play Private AI. Get a pre-configured on-prem server ready to run locally, with zero cloud dependency. Z y l o n i s b u i l t b y t h e f o u n d e r s o f a n d o v e r P r "
+  },
+  {
+    "source_id": "S3",
+    "title": "kavia-common/private-gpt-335181 (0 ★)",
+    "url": "https://github.com/kavia-common/private-gpt-335181",
+    "domain": "github.com",
+    "published_date": "2026-03-20",
+    "retrieved_at": "2026-12-08T10:30:12Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261208_183001_gh_private_gpt/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 kavia-common/private-gpt-335181（0 Stars / 1 Forks）",
+      "Kavia repository created from https://github.com/zylon-ai/private-gpt.git",
+      "PrivateGPT -built by Zylon- is a production-ready AI project that allows you to ask questions about your documents using the power",
+      "of Large Language Models (LLMs), even in scenarios without an Internet connection. 100% private, no data leaves your"
+    ],
+    "metrics": [
+      "0 ★",
+      "1 Forks",
+      "Python"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 kavia-common/private-gpt-335181（0 Stars / 1 Forks） | Kavia repository created from https://github.com/zylon-ai/private-gpt.git | PrivateGPT -built by Zylon- is a production-ready AI project that allows you to ask questions about your documents using the power | of Large Language Models (LLMs), even in scenarios without an Internet connection. 100% private, no data leaves your"
+  }
+]
