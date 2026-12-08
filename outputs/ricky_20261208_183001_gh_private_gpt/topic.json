@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_private_gpt",
+  "title": "Private Gpt 深度拆解！5.8 萬星開源專案怎麼幫你全自動完成 AI 工作流？",
+  "primary_entity": "Private Gpt",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "最近 GitHub 上累積 57,665 顆星的 zylon-ai/private-gpt 引起不少討論（Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, t）；這支影片我用最白話的方式帶你看懂它的核心架構、實際跑一個真實工作案例，再分析它跟 Claude Code、Codex 各自適合怎麼搭配。",
+  "why_now": "GitHub 突破 57,665 Stars（近期更新 2026-12-08）：Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more",
+  "score": 91.07,
+  "seed_queries": [
+    "zylon-ai/private-gpt",
+    "private-gpt claude code workflow",
+    "private-gpt guide"
+  ],
+  "seed_urls": [
+    "https://github.com/zylon-ai/private-gpt"
+  ],
+  "tickers": []
+}
