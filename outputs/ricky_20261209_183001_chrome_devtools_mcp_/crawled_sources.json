@@ -1,0 +1,226 @@
+[
+  {
+    "source_id": "S1",
+    "title": "ChromeDevTools/chrome-devtools-mcp (62,519 ★)",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "domain": "github.com",
+    "published_date": "2026-12-09",
+    "retrieved_at": "2026-12-09T10:30:14Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 ChromeDevTools/chrome-devtools-mcp：62,519 Stars、5,270 Forks（主要語言 TypeScript）",
+      "官方定位：Chrome DevTools for coding agents",
+      "最新正式版本 chrome-devtools-mcp-v1.15.0（發布於 2026-12-02）",
+      "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)",
+      "control and inspect a live Chrome browser. It is available as a",
+      "Model-Context-Protocol (MCP) server and as a CLIcli. Both give your AI",
+      "coding assistant access to the full power of Chrome DevTools for reliable"
+    ],
+    "metrics": [
+      "62,519 ★",
+      "5,270 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "- [npm](https://www.npmjs.com/)",
+      "Add the following config to your MCP client:",
+      "> [!NOTE]",
+      "Your MCP client should open the browser and record a performance trace.",
+      "> [!NOTE]",
+      "See the [CLI guide][cli] for all commands and options.",
+      "> [!IMPORTANT]"
+    ],
+    "pr_or_issue_items": [
+      "#3715 chore(deps-dev): bump the dev-depend",
+      "#3714 chore(deps): bump the all group with",
+      "#3713 chore: remove .gitmodule for migrati",
+      "#3712 refactor: create timeout errors lazi",
+      "#3711 chore(main): release chrome-devtools",
+      "#3709 chore(deps): bump third_party/devtoo"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 ChromeDevTools/chrome-devtools-mcp：62,519 Stars、5,270 Forks（主要語言 TypeScript） | 官方定位：Chrome DevTools for coding agents | 最新正式版本 chrome-devtools-mcp-v1.15.0（發布於 2026-12-02） | Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：代理程式專用的 Chrome 開發人員工具 | Chrome DevTools | Chrome for Developers",
+    "url": "https://developer.chrome.com/docs/devtools/agents",
+    "domain": "developer.chrome.com",
+    "published_date": "2026-12-09",
+    "retrieved_at": "2026-12-09T10:30:18Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "代理程式專用的 Chrome 開發人員工具 | Chrome DevTools | Chrome for Developers",
+      "透過 MCP 或 CLI，讓代理程式使用開發人員工具。與實際 Chrome 執行個體互動、執行 Lighthouse 稽核等，驗證代理程式碼。",
+      "服務專員專用的 Chrome 開發人員工具已預先與 Antigravity 2.0 組合。您可以使用 瀏覽器子代理程式 立即開始使用。請嘗試使用斜線指令，例如：",
+      "如要存取專業代理程式技能，請在初始設定的「使用 Google 建構」 步驟中，或在應用程式設定中安裝 DevTools 外掛程式。"
+    ],
+    "metrics": [
+      "92%"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "服務專員專用的 Chrome 開發人員工具已預先與 Antigravity 2.0 組合。您可以使用 瀏覽器子代理程式 立即開始使用。請嘗試使用斜線指令，例如： 如要存取專業代理程式技能，請在初始設定的「使用 Google 建構」 步驟中，或在應用程式設定中安裝 DevTools 外掛程式。 如果您使用 Copilot 或 OpenCode 等其他程式設計代理，請按照 GitHub 存放區 中的操作說明操作。 想進一步瞭解 Chrome 的代理工具嗎？ 使用 Modern Web Guidance ，將 200 多項專家審查的網頁平台技能和基準相容性資料，直接嵌入程式設計代理。 使用 Modern Web Guidance 和開發人員工具開發代理網頁 將即時瀏覽器驗證與 Modern Web Guidance 搭配使用 將 Modern Web Guidance 與代理專用 Chrome 開發人員工具搭配使用，即可完成建構和驗證循環。 Modern Web Guidance 將 200 "
+  },
+  {
+    "source_id": "S3",
+    "title": "franco-bianco/ghostframe-mcp (7 ★)",
+    "url": "https://github.com/franco-bianco/ghostframe-mcp",
+    "domain": "github.com",
+    "published_date": "2026-12-06",
+    "retrieved_at": "2026-12-09T10:30:19Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 franco-bianco/ghostframe-mcp（7 Stars / 1 Forks）",
+      "Private stealth fork of ChromeDevTools/chrome-devtools-mcp",
+      "Ghostframe lets agents inspect website flows and investigate frontend APIs.",
+      "It combines browser actions, durable traffic capture, and direct access to JavaScript runtime objects."
+    ],
+    "metrics": [
+      "7 ★",
+      "1 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "git clone <fork-url> ~/Documents/ghostframe-mcp",
+      "cd ~/Documents/ghostframe-mcp",
+      "npm install",
+      "npm run build",
+      "For Claude Code:",
+      "Run `npm run build` after source changes.",
+      "The server path in your client configuration stays the same.",
+      "The `ghostframe` CLI uses the same server tools."
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 franco-bianco/ghostframe-mcp（7 Stars / 1 Forks） | Private stealth fork of ChromeDevTools/chrome-devtools-mcp | Ghostframe lets agents inspect website flows and investigate frontend APIs. | It combines browser actions, durable traffic capture, and direct access to JavaScript runtime objects."
+  },
+  {
+    "source_id": "S4",
+    "title": "cookjohn/cnki-skills (1,136 ★)",
+    "url": "https://github.com/cookjohn/cnki-skills",
+    "domain": "github.com",
+    "published_date": "2026-03-13",
+    "retrieved_at": "2026-12-09T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 cookjohn/cnki-skills（1,136 Stars / 95 Forks）",
+      "CNKI (中国知网) skills for Claude Code — search, browse journals, download PDFs, export to Zotero via Chrome DevTools MCP",
+      "| WeChat Official Account (公众号) | WeChat Group (微信群) | Discord |",
+      "| <img src=\"qrcode_for_gh_a1c14419b847_258.jpg\" width=\"200\" | <img src=\"0320.jpg\" width=\"200\" | Join Discord |"
+    ],
+    "metrics": [
+      "1,136 ★",
+      "95 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest",
+      "git clone https://github.com/cookjohn/cnki-skills.git",
+      "cd cnki-skills",
+      "cp -r skills/ agents/ .claude/",
+      "git clone https://github.com/cookjohn/cnki-skills.git /tmp/cnki-skills",
+      "cp -r /tmp/cnki-skills/skills/ your-project/.claude/skills/",
+      "cp -r /tmp/cnki-skills/agents/ your-project/.claude/agents/",
+      "google-chrome --remote-debugging-port=9222"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 cookjohn/cnki-skills（1,136 Stars / 95 Forks） | CNKI (中国知网) skills for Claude Code — search, browse journals, download PDFs, export to Zotero via Chrome DevTools MCP | | WeChat Official Account (公众号) | WeChat Group (微信群) | Discord | | | <img src=\"qrcode_for_gh_a1c14419b847_258.jpg\" width=\"200\" | <img src=\"0320.jpg\" width=\"200\" | Join Discord |"
+  },
+  {
+    "source_id": "S5",
+    "title": "cookjohn/gs-skills (555 ★)",
+    "url": "https://github.com/cookjohn/gs-skills",
+    "domain": "github.com",
+    "published_date": "2026-03-13",
+    "retrieved_at": "2026-12-09T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S5_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 cookjohn/gs-skills（555 Stars / 30 Forks）",
+      "Google Scholar skills for Claude Code — search, citation tracking, full-text access, and Zotero export via Chrome DevTools MCP",
+      "Google Scholar Skills for Claude Code",
+      "| WeChat Official Account (公众号) | WeChat Group (微信群) | Discord |"
+    ],
+    "metrics": [
+      "555 ★",
+      "30 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@latest",
+      "git clone https://github.com/cookjohn/gs-skills.git",
+      "cd gs-skills",
+      "cp -r skills/ agents/ .claude/",
+      "git clone https://github.com/cookjohn/gs-skills.git /tmp/gs-skills",
+      "cp -r /tmp/gs-skills/skills/ your-project/.claude/skills/",
+      "cp -r /tmp/gs-skills/agents/ your-project/.claude/agents/",
+      "google-chrome --remote-debugging-port=9222"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 cookjohn/gs-skills（555 Stars / 30 Forks） | Google Scholar skills for Claude Code — search, citation tracking, full-text access, and Zotero export via Chrome DevTools MCP | Google Scholar Skills for Claude Code | | WeChat Official Account (公众号) | WeChat Group (微信群) | Discord |"
+  },
+  {
+    "source_id": "S6",
+    "title": "Chrome DevTools MCP (2025)",
+    "url": "https://developer.chrome.com/blog/chrome-devtools-mcp-debug-your-browser-session",
+    "domain": "developer.chrome.com",
+    "published_date": "2026-03-15",
+    "retrieved_at": "2026-12-09T10:30:21Z",
+    "source_type": "hn_discussion",
+    "relevance_score": 0.9,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "媒體與社群焦點（604 Points / 234 則討論）：Chrome DevTools MCP (2025)",
+      "讓 Coding Agent 透過 Chrome 開發人員工具 MCP 偵錯瀏覽器工作階段 | Blog | Chrome for Developers",
+      "我們在 Chrome 開發人員工具 MCP 伺服器中推出新功能，讓程式碼代理程式更容易偵錯目前的瀏覽器工作階段。"
+    ],
+    "metrics": [
+      "604 HN pts"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "我們已推出 Chrome 開發人員工具 MCP 伺服器強化功能，許多使用者都要求這項功能：讓程式碼編寫代理程式直接連線至使用中的瀏覽器工作階段。 重複使用現有瀏覽器工作階段： 假設您想讓程式碼編寫代理程式修正登入後才能存取的問題，現在，編碼代理程式可以直接存取目前的瀏覽工作階段，不必額外登入。 存取進行中的偵錯工作階段： 現在，程式碼代理程式可以在開發人員工具使用者介面中存取進行中的偵錯工作階段。舉例來說，在 Chrome 開發人員工具的網路面板中發現失敗的網路要求時，請選取該要求，並要求程式碼代理程式進行調查。在「元素」面板中選取的元素也適用相同做法。我們很高興推出這項新功能，讓您能在手動和 AI 輔助偵錯之間順暢切換。 自動連線功能是 Chrome 開發人員工具 MCP 連線至 Chrome 執行個體的現有方式。請注意，您仍可： 使用 Chrome 開發人員工具 MCP 伺服器專屬的使用者設定檔 (目前預設) 執行 Chro"
+  }
+]
