@@ -1,0 +1,18 @@
+{
+  "topic_id": "chrome_devtools_mcp_guide",
+  "title": "Chrome DevTools MCP 實戰教學：讓 Claude Code 直接進瀏覽器抓錯與調效能！",
+  "primary_entity": "Chrome DevTools MCP",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "以前請 AI 除錯網頁，總是要手動開 F12 複製 Console 紅字、截圖網路請求再貼回去；接上 Google 官方推出的 Chrome DevTools MCP 之後，Claude Code 直接自己讀 Console、看 Network 與效能瓶頸一次修完。",
+  "why_now": "Chrome 官方推出 DevTools MCP Server，補齊 AI Agent 深度前端除錯與效能分析能力",
+  "score": 90.8,
+  "seed_queries": [
+    "ChromeDevTools/chrome-devtools-mcp",
+    "chrome devtools mcp claude code"
+  ],
+  "seed_urls": [
+    "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  ],
+  "tickers": []
+}
