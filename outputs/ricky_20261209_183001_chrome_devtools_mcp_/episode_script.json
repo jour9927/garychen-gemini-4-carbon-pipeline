@@ -1,0 +1,6327 @@
+{
+  "episode_id": "ricky_20261209_183001_chrome_devtools_mcp_",
+  "title": "Chrome DevTools MCP 實戰教學：瀏覽器除錯調效能",
+  "thumbnail_line1": "告別F12截圖",
+  "thumbnail_line2": "6.2萬星開源",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Chrome DevTools MCP",
+  "secondary_keywords": [
+    "chrome devtools mcp claude code",
+    "chrome devtools mcp codex",
+    "chrome devtools mcp vscode",
+    "chrome devtools mcp playwright",
+    "chrome devtools mcp tutorial",
+    "Claude Code 自動除錯",
+    "MCP 安裝教學",
+    "Lighthouse 效能優化",
+    "chrome devtools mcp"
+  ],
+  "seo_tags": [
+    "Chrome DevTools MCP",
+    "Chrome DevTools MCP 教學",
+    "Chrome DevTools MCP 實測",
+    "Chrome DevTools MCP 怎麼用",
+    "Chrome DevTools MCP 入門",
+    "chrome devtools mcp claude code",
+    "chrome devtools mcp codex",
+    "chrome devtools mcp vscode",
+    "chrome devtools mcp playwright",
+    "chrome devtools mcp tutorial",
+    "Claude Code 自動除錯",
+    "MCP 安裝教學",
+    "Lighthouse 效能優化",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "Playwright",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "AI教學",
+    "AI Agent 教學",
+    "Claude Code 教學"
+  ],
+  "youtube_description_summary": "用 Chrome DevTools MCP 省去手動開 F12 複製紅字與截圖的麻煩！這個 Google 官方 62,519 顆星開源工具已更新到 v1.15.0。本片從一行指令安裝出發，用 SaaS 結帳頁實測抓錯、Lighthouse 調效能與規則檔控管，最後對比 Playwright、Claude Code 與 Codex 分工。",
+  "hashtags": [
+    "#ChromeDevToolsMCP",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 一行指令直連瀏覽器",
+    "02 DevTools MCP 運作原理",
+    "03 Chrome DevTools MC",
+    "04 CLAUDE.md 與除錯基本功",
+    "05 Skills 自動化進階組合",
+    "06 跟 Claude Code 與 Co",
+    "07 三個實測誤區與安全防線",
+    "08 五步行動清單與學習建議"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "打開終端機，直接敲一行",
+        "claude mcp add chrome-devtools",
+        "你有想過這一行會怎麼改寫除錯流程嗎",
+        "我實測這週接上 Chrome DevTools MCP 後",
+        "直接省掉一半切視窗的時間"
+      ],
+      "spoken_clauses": [
+        "打開終端機，直接敲一行",
+        "claude mcp add chrome devtools",
+        "你有想過這一行會怎麼改寫除錯流程嗎",
+        "我實測這週接上Chrome DevTools MCP後",
+        "直接省掉一半切視窗的時間"
+      ],
+      "spoken_paragraph": "打開終端機，直接敲一行claude mcp add chrome devtools，你有想過這一行會怎麼改寫除錯流程嗎？我實測這週接上Chrome DevTools MCP後，直接省掉一半切視窗的時間！",
+      "visual_title": "一行指令直連瀏覽器",
+      "visual_subtitle": "終端機掛載 DevTools，除錯省一半切窗",
+      "badge_text": "實測省下 50% 切窗時間",
+      "nodes": [
+        {
+          "label": "終端機單行安裝",
+          "sub": "敲一行指令立刻完成掛載設定",
+          "tag": "步驟 1",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "DevTools MCP",
+          "sub": "標準協定打通終端與瀏覽器",
+          "tag": "核心",
+          "metric": "5,270 Forks",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "省半切窗時間",
+          "sub": "免手動來回複製畫面與報錯",
+          "tag": "實測",
+          "metric": "-50% 切換",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "單行指令改寫除錯",
+      "callout_body": "免反覆切視窗，Claude 直接接管瀏覽器除錯",
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat",
+        "MCP server chrome-devtools connected"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "以前網頁一跑版或按鈕沒反應",
+        "我們只能手動按 F12",
+        "把 Console 紅字跟截圖一張張貼給 AI 猜",
+        "現在透過 Chrome DevTools MCP",
+        "AI 能自己打開瀏覽器讀報錯、看網路請求",
+        "連效能瓶頸都幫你抓出來"
+      ],
+      "spoken_clauses": [
+        "以前網頁一跑版或按鈕沒反應",
+        "我們只能手動按F十二",
+        "把Console紅字跟截圖一張張貼給AI猜",
+        "現在透過Chrome DevTools MCP",
+        "AI能自己打開瀏覽器讀報錯、看網路請求",
+        "連效能瓶頸都幫你抓出來"
+      ],
+      "spoken_paragraph": "以前網頁一跑版或按鈕沒反應，我們只能手動按F十二，把Console紅字跟截圖一張張貼給AI猜。現在透過Chrome DevTools MCP，AI能自己打開瀏覽器讀報錯、看網路請求，連效能瓶頸都幫你抓出來！",
+      "visual_title": "告別手動 F12 貼截圖",
+      "visual_subtitle": "AI 自己開網頁讀紅字、查請求與效能",
+      "badge_text": "Console + Network ",
+      "nodes": [
+        {
+          "label": "自動開瀏覽器",
+          "sub": "AI 直接啟動真實網頁進行檢查",
+          "tag": "自動化",
+          "metric": "免按 F12",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "讀取 Console",
+          "sub": "即時抓取前端紅字與堆疊報錯",
+          "tag": "除錯",
+          "metric": "92%",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "監控網路請求",
+          "sub": "直接查看 API 回應與錯誤程式碼",
+          "tag": "網路",
+          "metric": "7 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "抓取效能瓶頸",
+          "sub": "自動分析頁面卡頓與載入耗時",
+          "tag": "效能",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從盲猜變實地抓錯",
+      "callout_body": "免手動複製貼上，AI 直接進開發者工具查案",
+      "code_lines": [
+        "/mcp chrome-devtools",
+        "Inspect console errors, network requests, and performance trace"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "這專案來頭不小",
+        "是 Google Chrome 官方團隊維護的開源工具",
+        "在 GitHub 已經衝上 62,519 顆星",
+        "5,270 個 Fork，最新 v1.15.0 剛更新",
+        "定位就是給寫程式的 AI 專用的瀏覽器工具"
+      ],
+      "spoken_clauses": [
+        "這專案來頭不小",
+        "是Google Chrome官方團隊維護的開源工具",
+        "在GitHub已經衝上六萬兩千五百一十九顆星",
+        "五千兩百七十個Fork，最新一點一五點零版剛更新",
+        "定位就是給寫程式的AI專用的瀏覽器工具"
+      ],
+      "spoken_paragraph": "這專案來頭不小，是Google Chrome官方團隊維護的開源工具，在GitHub已經衝上六萬兩千五百一十九顆星、五千兩百七十個Fork。最新一點一五點零版剛更新，定位就是給寫程式的AI專用的瀏覽器工具。",
+      "visual_title": "Chrome 官方開源專案",
+      "visual_subtitle": "GitHub 衝上 62,519 顆星，v1.15.0 剛更新",
+      "badge_text": "GitHub 62,519 ★",
+      "nodes": [
+        {
+          "label": "Chrome 官方維護",
+          "sub": "由 Google 瀏覽器團隊親自開發",
+          "tag": "官方",
+          "metric": "92%",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "62,519 顆星",
+          "sub": "開源社群高度採用的熱門專案",
+          "tag": "熱度",
+          "metric": "62,519 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "5,270 次 Fork",
+          "sub": "大量開發者衍伸客製化生態",
+          "tag": "社群",
+          "metric": "5,270 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "v1.15.0 新版",
+          "sub": "以 TypeScript 開發並持續迭代",
+          "tag": "版本",
+          "metric": "v1.15.0",
+          "icon": "typescript",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "Google 官方維護背書",
+      "callout_body": "專為寫程式 AI 打造的標準瀏覽器工具鏈",
+      "code_lines": [
+        "Repo: ChromeDevTools/chrome-devtools-mcp",
+        "Release: chrome-devtools-mcp-v1.15.0 (TypeScript)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "在 Hacker News 上",
+        "這工具也衝出 604 分與 234 則討論",
+        "不管你主力用 Claude Code、Cursor",
+        "Copilot 還是 Antigravity",
+        "接上去就能操控真實 Chrome"
+      ],
+      "spoken_clauses": [
+        "在Hacker News上",
+        "這工具也衝出六百零四分與兩百三十四則討論",
+        "不管你主力用Claude Code、Cursor",
+        "Copilot還是Antigravity",
+        "接上去就能操控真實Chrome"
+      ],
+      "spoken_paragraph": "在Hacker News上這工具也衝出六百零四分與兩百三十四則討論。不管你主力用Claude Code、Cursor、Copilot還是Antigravity，接上去就能操控真實Chrome！",
+      "visual_title": "主流 AI 工具全支援",
+      "visual_subtitle": "Hacker News 604 分熱議，跨工具直連 Chrome",
+      "badge_text": "HN 604 分 / 234 則討論",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "終端機主力代理一行指令接上",
+          "tag": "支援",
+          "metric": "7 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 編輯器",
+          "sub": "設定檔貼上即可跨視窗聯動",
+          "tag": "支援",
+          "metric": "1 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "Copilot 代理",
+          "sub": "主流開發環境同樣支援呼叫",
+          "tag": "支援",
+          "metric": "1,136 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "Antigravity",
+          "sub": "內建預裝開箱即可啟動除錯",
+          "tag": "預裝",
+          "metric": "2.0 內建",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨生態無縫接軌",
+      "callout_body": "不論你習慣哪套程式代理，都能即插即用",
+      "code_lines": [
+        "Clients: Claude Code, Cursor, Copilot, Antigravity",
+        "Target: Live Google Chrome browser instance"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "老實說，很多人用 AI 寫網頁卡關",
+        "根本不是模型變笨",
+        "而是它完全看不見瀏覽器畫面",
+        "按鈕被誰擋住它不知道",
+        "API 悄悄回傳 400 錯誤它也沒看到",
+        "只能閉著眼睛盲猜",
+        "改了 3 輪還是一樣卡死"
+      ],
+      "spoken_clauses": [
+        "老實說，很多人用AI寫網頁卡關",
+        "根本不是模型變笨",
+        "而是它完全看不見瀏覽器畫面",
+        "按鈕被誰擋住它不知道",
+        "API悄悄回傳四百錯誤它也沒看到",
+        "只能閉著眼睛盲猜",
+        "改了三輪還是一樣卡死"
+      ],
+      "spoken_paragraph": "老實說，很多人用AI寫網頁卡關，根本不是模型變笨，而是它完全看不見瀏覽器畫面！按鈕被誰擋住它不知道，API悄悄回傳四百錯誤它也沒看到，只能閉著眼睛盲猜，改了三輪還是一樣卡死。",
+      "visual_title": "AI 寫網頁卡關的真相",
+      "visual_subtitle": "不是模型變笨，是它完全看不見瀏覽器",
+      "badge_text": "盲猜 3 輪仍卡死",
+      "nodes": [
+        {
+          "label": "看不見網頁畫面",
+          "sub": "按鈕遭元素遮擋也無從察覺",
+          "tag": "痛點 1",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "漏看 400 報錯",
+          "sub": "後端 API 靜默失敗無法追蹤",
+          "tag": "痛點 2",
+          "metric": "HTTP 400",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "盲猜 3 輪卡死",
+          "sub": "缺乏現場資訊只能反覆亂改",
+          "tag": "後果",
+          "metric": "3 輪空轉",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "缺乏實地回饋盲區",
+      "callout_body": "看不見畫面遮擋與 400 報錯，改再多輪都白費",
+      "code_lines": [
+        "POST /api/checkout -> 400 Bad Request (unseen)",
+        "UI: pay button blocked by overlay element"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "為了不空談理論",
+        "這集我直接拿一個準備上線的",
+        "SaaS 訂閱結帳頁改版來做全程實戰",
+        "這頁面現在卡著 2 個要命的毛病",
+        "結帳按鈕點下去直接死當",
+        "整個畫面載入又慢到讓人想關分頁",
+        "不修好根本沒辦法安心上線"
+      ],
+      "spoken_clauses": [
+        "為了不空談理論",
+        "這集我直接拿一個準備上線的",
+        "SaaS軟體服務訂閱結帳頁改版來做全程實戰",
+        "這頁面現在卡著兩個要命的毛病",
+        "結帳按鈕點下去直接死當",
+        "整個畫面載入又慢到讓人想關分頁",
+        "不修好根本沒辦法安心上線"
+      ],
+      "spoken_paragraph": "為了不空談理論，這集我直接拿一個準備上線的SaaS軟體服務訂閱結帳頁改版來做全程實戰。這頁面現在卡著兩個要命的毛病：結帳按鈕點下去直接死當，整個畫面載入又慢到讓人想關分頁，不修好根本沒辦法安心上線！",
+      "visual_title": "實戰案例：SaaS 結帳頁",
+      "visual_subtitle": "上線前直擊 2 大致命毛病，全程實測排錯",
+      "badge_text": "2 大上線前阻礙",
+      "nodes": [
+        {
+          "label": "SaaS 結帳改版",
+          "sub": "準備正式上線的真實訂閱頁面",
+          "tag": "目標",
+          "metric": "1,136 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "結帳按鈕死當",
+          "sub": "點擊付款後轉圈卡死無回應",
+          "tag": "毛病 1",
+          "metric": "95 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "畫面載入過慢",
+          "sub": "首屏渲染拖延容易流失用戶",
+          "tag": "毛病 2",
+          "metric": "555 ★",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "真實商業場景開測",
+      "callout_body": "按鈕死當加載入卡慢，沒修好絕不能推上線",
+      "code_lines": [
+        "Case: SaaS Subscription Checkout Page v2",
+        "Issues: [1] Pay button freezes [2] Slow page load"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "等等我們就丟本機開發網址給 AI",
+        "讓它直接抓 Console 報錯",
+        "攔截 400 異常請求",
+        "再自己跑一輪 Lighthouse 體檢",
+        "修完之後不只當場驗證",
+        "還會吐出一份修改前後的數據驗收報告給你看"
+      ],
+      "spoken_clauses": [
+        "等等我們就丟本機開發網址給AI",
+        "讓它直接抓Console報錯",
+        "攔截四百異常請求",
+        "再自己跑一輪Lighthouse體檢",
+        "修完之後不只當場驗證",
+        "還會吐出一份修改前後的數據驗收報告給你看"
+      ],
+      "spoken_paragraph": "等等我們就丟本機開發網址給AI，讓它直接抓Console報錯、攔截四百異常請求，再自己跑一輪Lighthouse體檢。修完之後不只當場驗證，還會吐出一份修改前後的數據驗收報告給你看！",
+      "visual_title": "全自動除錯與驗收流程",
+      "visual_subtitle": "丟本機網址給 AI，抓錯、體檢到報告一條龍",
+      "badge_text": "修改前後數據驗收",
+      "nodes": [
+        {
+          "label": "抓 Console",
+          "sub": "自動收集執行期崩潰紅字訊息",
+          "tag": "階段 1",
+          "metric": "95 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "攔截 400 請求",
+          "sub": "鎖定結帳 API 傳參異常點",
+          "tag": "階段 2",
+          "metric": "HTTP 400",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "跑 Lighthouse",
+          "sub": "自動執行頁面效能與體驗稽核",
+          "tag": "階段 3",
+          "metric": "30 Forks",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "產出驗收報告",
+          "sub": "整理修復前後的實測數據對比",
+          "tag": "階段 4",
+          "metric": "604 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "有憑有據的驗收單",
+      "callout_body": "從抓報錯到跑完 Lighthouse，數據前後對照看",
+      "code_lines": [
+        "Target: localhost:3000/checkout",
+        "Pipeline: Console -> Network 400 -> Lighthouse -> Report"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令直連瀏覽器",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "接下來我們會先用白話拆解底層原理",
+        "再手把手完成安裝",
+        "把結帳頁修好並寫進 CLAUDE.md",
+        "後面還會分享 Skills 自動化",
+        "工具對比、3 個實測踩坑跟 5 步清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我們會先用白話拆解底層原理",
+        "再手把手完成安裝",
+        "把結帳頁修好並寫進Claude點MD",
+        "後面還會分享Skills自動化",
+        "工具對比、三個實測踩坑跟五步清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我們會先用白話拆解底層原理，再手把手完成安裝、把結帳頁修好並寫進Claude點MD，後面還會分享Skills自動化、工具對比、三個實測踩坑跟五步清單。準備好了嗎？那我們直接開始！",
+      "visual_title": "本集實戰路線總覽",
+      "visual_subtitle": "從白話原理、修頁實測到避坑與 5 步清單",
+      "badge_text": "4 大章節完整攻略",
+      "nodes": [
+        {
+          "label": "DevTools MCP",
+          "sub": "進終端機敲指令之前，先花 2 分鐘",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Chrome",
+          "sub": "好，動手安裝前先檢查 2 個基本條",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "CLAUDE.md 與除",
+          "sub": "跑通第一個除錯確實很有成就感，但",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "Skills 自動化進",
+          "sub": "前面我們寫好了 CLAUDE.md，讓 AI",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "循序漸進落地實操",
+      "callout_body": "看完馬上能照著 5 步清單接進你的開發流程",
+      "code_lines": [
+        "1. Principle & Setup  2. Checkout Fix & CLAUDE.md",
+        "3. Skills & Compare   4. 3 Pitfalls & 5-Step Checklist"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "進終端機敲指令之前",
+        "先花 2 分鐘把原理講清楚",
+        "這樣後面遇到怪狀況才不會慌",
+        "很多人看到 MCP 這 3 個字母就覺得很生硬",
+        "其實核心邏輯很直覺",
+        "我用日常修車的場景來比喻",
+        "你一聽馬上就懂"
+      ],
+      "spoken_clauses": [
+        "進終端機敲指令之前",
+        "先花兩分鐘把原理講清楚",
+        "這樣後面遇到怪狀況才不會慌",
+        "很多人看到MCP這三個字母就覺得很生硬",
+        "其實核心邏輯很直覺",
+        "我用日常修車的場景來比喻",
+        "你一聽馬上就懂"
+      ],
+      "spoken_paragraph": "進終端機敲指令之前，先花兩分鐘把原理講清楚，這樣後面遇到怪狀況才不會慌。很多人看到MCP這三個字母就覺得很生硬，其實核心邏輯很直覺，我用日常修車的場景來比喻，你一聽馬上就懂！",
+      "visual_title": "2 分鐘看懂 MCP 原理",
+      "visual_subtitle": "不講艱深術語，用日常修車場景一次秒懂",
+      "badge_text": "2 分鐘觀念打底",
+      "nodes": [
+        {
+          "label": "2 分鐘打底",
+          "sub": "敲指令前先把運作脈絡搞清楚",
+          "tag": "觀念",
+          "metric": "2 分鐘",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 協定",
+          "sub": "AI 與外部工具溝通的標準橋樑",
+          "tag": "核心",
+          "metric": "604 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "修車現場比喻",
+          "sub": "用生活情境對應網頁除錯流程",
+          "tag": "白話",
+          "metric": "62,519 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂原理排錯才不慌",
+      "callout_body": "先建立清楚心智模型，後續遇到異常秒排查",
+      "code_lines": [
+        "Concept: Model Context Protocol (MCP)",
+        "Analogy: Car Diagnostics Interface <-> Chrome DevTools"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前我們請 AI 除錯",
+        "就像車子發動有怪聲音",
+        "你只能打電話給修車師傅",
+        "用嘴巴形容哪裡叩叩響",
+        "再拍幾張引擎蓋照片傳過去",
+        "師傅隔著電話根本摸不到車",
+        "猜個半天叫你換零件",
+        "結果裝上去還是照樣熄火"
+      ],
+      "spoken_clauses": [
+        "以前我們請AI除錯",
+        "就像車子發動有怪聲音",
+        "你只能打電話給修車師傅",
+        "用嘴巴形容哪裡叩叩響",
+        "再拍幾張引擎蓋照片傳過去",
+        "師傅隔著電話根本摸不到車",
+        "猜個半天叫你換零件",
+        "結果裝上去還是照樣熄火"
+      ],
+      "spoken_paragraph": "以前我們請AI除錯，就像車子發動有怪聲音，你只能打電話給修車師傅，用嘴巴形容哪裡叩叩響，再拍幾張引擎蓋照片傳過去。師傅隔著電話根本摸不到車，猜個半天叫你換零件，結果裝上去還是照樣熄火！",
+      "visual_title": "傳統除錯：隔空問診",
+      "visual_subtitle": "靠嘴巴形容與截圖猜測，換零件還是熄火",
+      "badge_text": "無 MCP 傳統痛點",
+      "nodes": [
+        {
+          "label": "口述形容症狀",
+          "sub": "靠文字轉述錯誤細節容易遺漏",
+          "tag": "舊流程",
+          "metric": "604 HN pts",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "手動拍圖回傳",
+          "sub": "靜態截圖看不到動態網路變化",
+          "tag": "舊流程",
+          "metric": "62,519 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "盲猜照樣熄火",
+          "sub": "沒摸到真實環境容易改錯方向",
+          "tag": "結果",
+          "metric": "5,270 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "資訊失真導致白忙",
+      "callout_body": "師傅摸不到車只能盲猜，反覆修改仍抓錯病因",
+      "code_lines": [
+        "Old Flow: User describes bug -> Pastes screenshot -> AI guesses",
+        "Result: Wrong patch applied, issue persists"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那接上 Chrome DevTools MCP 之後呢",
+        "這就像直接把車廠那臺專",
+        "業診斷電腦插進車子的接口",
+        "師傅不用再聽你比手畫腳",
+        "直接自己讀行車電腦的故障碼、看即時油壓",
+        "邊動手修還能邊踩油門測試"
+      ],
+      "spoken_clauses": [
+        "那接上Chrome DevTools MCP之後呢",
+        "這就像直接把車廠那臺專",
+        "業診斷電腦插進車子的接口",
+        "師傅不用再聽你比手畫腳",
+        "直接自己讀行車電腦的故障碼、看即時油壓",
+        "邊動手修還能邊踩油門測試"
+      ],
+      "spoken_paragraph": "那接上Chrome DevTools MCP之後呢？這就像直接把車廠那臺專業診斷電腦插進車子的接口！師傅不用再聽你比手畫腳，直接自己讀行車電腦的故障碼、看即時油壓，邊動手修還能邊踩油門測試！",
+      "visual_title": "接上 MCP：直插診斷電腦",
+      "visual_subtitle": "免比手畫腳，AI 自己讀故障碼並即時測試",
+      "badge_text": "現場即時讀取狀態",
+      "nodes": [
+        {
+          "label": "直插診斷接口",
+          "sub": "透過標準協定連進運作中瀏覽器",
+          "tag": "連線",
+          "metric": "62,519 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "讀取真實故障碼",
+          "sub": "直接查看報錯與即時效能數據",
+          "tag": "診斷",
+          "metric": "5,270 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "邊修邊實地測試",
+          "sub": "改完立刻操作頁面確認修復結果",
+          "tag": "驗證",
+          "metric": "92%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從聽敘述變親手檢查",
+      "callout_body": "直接讀行車電腦數據，邊修程式邊實測驗證",
+      "code_lines": [
+        "New Flow: Agent -> MCP -> Live Chrome DevTools",
+        "Actions: Read error codes, inspect live state, test click"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "把這個比喻換回網頁開發",
+        "Chrome 內建的DevTools 就是那套精密的檢測儀表",
+        "而 MCP 就是中間那條標準傳輸線",
+        "它讓寫程式的 AI",
+        "代理程式能直接連進真實運作的 Chrome",
+        "看得到也按得到"
+      ],
+      "spoken_clauses": [
+        "把這個比喻換回網頁開發",
+        "Chrome內建的DevTools就是那套精密的檢測儀表",
+        "而MCP就是中間那條標準傳輸線",
+        "它讓寫程式的AI",
+        "代理程式能直接連進真實運作的Chrome",
+        "看得到也按得到"
+      ],
+      "spoken_paragraph": "把這個比喻換回網頁開發，Chrome內建的DevTools就是那套精密的檢測儀表，而MCP就是中間那條標準傳輸線。它讓寫程式的AI代理程式能直接連進真實運作的Chrome，看得到也按得到。",
+      "visual_title": "三層架構一次對應清楚",
+      "visual_subtitle": "AI 代理透過 MCP 傳輸線，直控 Chrome 檢測儀表",
+      "badge_text": "看得到也按得到",
+      "nodes": [
+        {
+          "label": "AI 寫程式代理",
+          "sub": "負責分析問題與修改前端程式碼",
+          "tag": "大腦",
+          "metric": "5,270 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 標準線",
+          "sub": "統一指令格式並傳遞網頁即時狀態",
+          "tag": "傳輸線",
+          "metric": "92%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Chrome 儀表",
+          "sub": "提供畫面檢視與互動操作的底層",
+          "tag": "檢測儀",
+          "metric": "7 ★",
+          "icon": "google",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "標準線接通眼與手",
+      "callout_body": "DevTools 當儀表、MCP 當傳輸線，直連真實 Chrome",
+      "code_lines": [
+        "[Coding Agent] <--(MCP Cable)--> [Chrome DevTools] --> [Live Pag"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "而且官方很貼心",
+        "同時提供 MCP 伺服器跟 CLI 命令列 2 種模式",
+        "平常在 Claude Code 裡對話除錯",
+        "掛 MCP 最省事",
+        "如果你想寫自動化腳本或讓代理直接下終端指令",
+        "切換成 CLI 一樣能跑"
+      ],
+      "spoken_clauses": [
+        "而且官方很貼心",
+        "同時提供MCP伺服器跟CLI命令列兩種模式",
+        "平常在Claude Code裡對話除錯",
+        "掛MCP最省事",
+        "如果你想寫自動化腳本或讓代理直接下終端指令",
+        "切換成CLI一樣能跑"
+      ],
+      "spoken_paragraph": "而且官方很貼心，同時提供MCP伺服器跟CLI命令列兩種模式。平常在Claude Code裡對話除錯，掛MCP最省事。如果你想寫自動化腳本或讓代理直接下終端指令，切換成CLI一樣能跑！",
+      "visual_title": "MCP 與 CLI 雙模式彈性",
+      "visual_subtitle": "對話除錯用 MCP 省事，寫自動化腳本切 CLI",
+      "badge_text": "雙模式官方支援",
+      "nodes": [
+        {
+          "label": "MCP 伺服器",
+          "sub": "在 Claude Code 對話中直接呼叫",
+          "tag": "模式 1",
+          "metric": "92%",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "CLI 命令列",
+          "sub": "適合撰寫批次自動化測試腳本",
+          "tag": "模式 2",
+          "metric": "7 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "雙軌自由切換",
+          "sub": "共用官方核心能力不需重複學習",
+          "tag": "彈性",
+          "metric": "2 種模式",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按情境挑選順手入口",
+      "callout_body": "日常互動靠 MCP，批次自動化流程無縫切 CLI",
+      "code_lines": [
+        "MCP: claude mcp add chrome-devtools -- npx -y chrome-devtools-mc",
+        "CLI: npx chrome-devtools-mcp [options]"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "連上之後，AI 手上到底多了哪些能力",
+        "它不只會點按鈕、填表單、讀網頁元件結構",
+        "還能即時撈 Console 紅字跟每一筆網路請求",
+        "連跑 Lighthouse 效能稽核",
+        "抓卡頓軌跡都能自己完成"
+      ],
+      "spoken_clauses": [
+        "連上之後，AI手上到底多了哪些能力",
+        "它不只會點按鈕、填表單、讀網頁元件結構",
+        "還能即時撈Console紅字跟每一筆網路請求",
+        "連跑Lighthouse效能稽核",
+        "抓卡頓軌跡都能自己完成"
+      ],
+      "spoken_paragraph": "連上之後，AI手上到底多了哪些能力？它不只會點按鈕、填表單、讀網頁元件結構，還能即時撈Console紅字跟每一筆網路請求，連跑Lighthouse效能稽核、抓卡頓軌跡都能自己完成！",
+      "visual_title": "連上後的 4 大實戰能力",
+      "visual_subtitle": "互動操作、讀結構、撈報錯到 Lighthouse 全包",
+      "badge_text": "4 合 1 瀏覽器工具箱",
+      "nodes": [
+        {
+          "label": "模擬互動操作",
+          "sub": "自動點擊按鈕、填寫表單測流程",
+          "tag": "互動",
+          "metric": "7 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "讀取網頁結構",
+          "sub": "精準檢視 DOM 元件與排版層級",
+          "tag": "結構",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "撈報錯與請求",
+          "sub": "即時擷取 Console 紅字與 API 紀錄",
+          "tag": "排錯",
+          "metric": "1,136 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Lighthouse 稽核",
+          "sub": "自動錄製效能軌跡並定位卡頓點",
+          "tag": "效能",
+          "metric": "95 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "完整接管前端檢測",
+      "callout_body": "從點擊表單到效能軌跡錄製，AI 全部獨立完成",
+      "code_lines": [
+        "Interact: click, fill_form, dom_snapshot",
+        "Inspect: console_logs, network_requests, lighthouse_trace"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "最關鍵的還不是讀資料而已",
+        "而是它打通了自我驗證的閉環",
+        "AI 改完一行程式碼",
+        "不用等你回來按重新整理",
+        "它會自己重整網頁、再點一次結帳按鈕",
+        "確認紅字真的消失才跟你回報完工",
+        "準確度完全不同檔次"
+      ],
+      "spoken_clauses": [
+        "最關鍵的還不是讀資料而已",
+        "而是它打通了自我驗證的閉環",
+        "AI改完一行程式碼",
+        "不用等你回來按重新整理",
+        "它會自己重整網頁、再點一次結帳按鈕",
+        "確認紅字真的消失才跟你回報完工",
+        "準確度完全不同檔次"
+      ],
+      "spoken_paragraph": "最關鍵的還不是讀資料而已，而是它打通了自我驗證的閉環！AI改完一行程式碼，不用等你回來按重新整理，它會自己重整網頁、再點一次結帳按鈕，確認紅字真的消失才跟你回報完工，準確度完全不同檔次。",
+      "visual_title": "打通自我驗證閉環",
+      "visual_subtitle": "改碼、重整、複測到確認紅字消失，一條龍完工",
+      "badge_text": "改完自測才回報",
+      "nodes": [
+        {
+          "label": "修改程式碼",
+          "sub": "根據實地報錯精準調整前端邏輯",
+          "tag": "Step 1",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動重整網頁",
+          "sub": "免等人工按 F5 立刻載入新版",
+          "tag": "Step 2",
+          "metric": "1,136 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "再點結帳複測",
+          "sub": "重新走一遍核心按鈕確認不死當",
+          "tag": "Step 3",
+          "metric": "95 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "零紅字才完工",
+          "sub": "確認錯誤完全消失才回報完成",
+          "tag": "Step 4",
+          "metric": "0 Errors",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "準確度跨檔次關鍵",
+      "callout_body": "不用人類當免費測試員，AI 確認修好才交卷",
+      "code_lines": [
+        "Loop: Edit Code -> Reload Page -> Click Checkout -> Verify 0 Err"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "DevTools MCP 運作原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "加上近期更新連現有的",
+        "瀏覽器工作階段都能直接掛載偵錯",
+        "甚至 Google 在",
+        "Antigravity 2.0 裡也直接預裝好這套工具",
+        "觀念通了之後，接下來我們進終端機",
+        "實際安裝並把那個問題結帳頁開起來測"
+      ],
+      "spoken_clauses": [
+        "加上近期更新連現有的",
+        "瀏覽器工作階段都能直接掛載偵錯",
+        "甚至Google在",
+        "Antigravity兩點零裡也直接預裝好這套工具",
+        "觀念通了之後，接下來我們進終端機",
+        "實際安裝並把那個問題結帳頁開起來測"
+      ],
+      "spoken_paragraph": "加上近期更新連現有的瀏覽器工作階段都能直接掛載偵錯，甚至Google在Antigravity兩點零裡也直接預裝好這套工具。觀念通了之後，接下來我們進終端機，實際安裝並把那個問題結帳頁開起來測！",
+      "visual_title": "現有工作階段直掛偵錯",
+      "visual_subtitle": "支援接管已開分頁，Antigravity 2.0 更直接預裝",
+      "badge_text": "準備進終端機實操",
+      "nodes": [
+        {
+          "label": "掛載現有分頁",
+          "sub": "免重新登入直接接手運作中階段",
+          "tag": "新能力",
+          "metric": "1,136 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "內建預裝支援",
+          "sub": "Antigravity 2.0 開箱預裝免折騰",
+          "tag": "生態",
+          "metric": "95 Forks",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "實戰結帳開測",
+          "sub": "進入終端機完成安裝並現場除錯",
+          "tag": "下一步",
+          "metric": "555 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "觀念通透即刻動手",
+      "callout_body": "生態全面原生整合，馬上安裝並實測問題結帳頁",
+      "code_lines": [
+        "Feature: Attach to existing Chrome session",
+        "Pre-bundled in Google Antigravity 2.0"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Chrome DevTools MCP, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "好，動手安裝前先檢查 2 個基本條件",
+        "才不會卡在環境問題",
+        "第一，你電腦裡要裝好一般版本的 Chrome 瀏覽器",
+        "第二，終端機要能跑 Node.js 跟 npm",
+        "建議 Node 版本至少在 20 以上最穩妥"
+      ],
+      "spoken_clauses": [
+        "好，動手安裝前先檢查兩個基本條件",
+        "才不會卡在環境問題",
+        "第一，你電腦裡要裝好一般版本的Chrome瀏覽器",
+        "第二，終端機要能跑Node JS跟NPM",
+        "建議Node版本至少在二十以上最穩妥"
+      ],
+      "spoken_paragraph": "好，動手安裝前先檢查兩個基本條件，才不會卡在環境問題。第一，你電腦裡要裝好一般版本的Chrome瀏覽器。第二，終端機要能跑Node JS跟NPM，建議Node版本至少在二十以上最穩妥。",
+      "visual_title": "安裝前檢查 2 大環境條件",
+      "visual_subtitle": "確認本機 Chrome 與 Node 20+，避免卡環境",
+      "badge_text": "Node.js 20+ 最穩妥",
+      "nodes": [
+        {
+          "label": "正式版 Chrome",
+          "sub": "電腦需先安裝一般穩定版瀏覽器",
+          "tag": "條件 1",
+          "metric": "95 Forks",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "Node.js 20+",
+          "sub": "建議版本在 20 以上相容度最穩",
+          "tag": "條件 2",
+          "metric": "v20+",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "npm 正常執行",
+          "sub": "確保終端機能透過 npx 拉取套件",
+          "tag": "驗證",
+          "metric": "30 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩步確認順利起跑",
+      "callout_body": "備齊正式版 Chrome 與新版 Node，安裝不踩雷",
+      "code_lines": [
+        "node -v   # 建議 v20.0.0 以上",
+        "npm -v    # 確認套件管理工具正常"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "主力用 Claude Code 的話",
+        "安裝只要 1 行，claude mcp add chrome-devtools",
+        "-- npx -y chrome-devtools-mcp@latest",
+        "敲完馬上就接好"
+      ],
+      "spoken_clauses": [
+        "主力用Claude Code的話",
+        "安裝只要一行，claude mcp add chrome devtools",
+        "，終端機安裝指令",
+        "敲完馬上就接好"
+      ],
+      "spoken_paragraph": "主力用Claude Code的話，安裝只要一行：claude mcp add chrome devtools，終端機安裝指令。",
+      "visual_title": "Claude Code 一行安裝指令",
+      "visual_subtitle": "終端機貼上單行指令，幾秒完成 MCP 掛載",
+      "badge_text": "1 行指令即刻接通",
+      "nodes": [
+        {
+          "label": "claude mcp add",
+          "sub": "使用官方內建子指令註冊工具",
+          "tag": "指令",
+          "metric": "555 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "npx -y 啟動",
+          "sub": "免全局預裝直接執行最新套件",
+          "tag": "執行",
+          "metric": "30 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "@latest 最新版",
+          "sub": "鎖定官方最新版本維持功能同步",
+          "tag": "版本",
+          "metric": "604 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零繁瑣設定直接啟用",
+      "callout_body": "直接複製貼上到終端機，立刻幫代理接上 Chrome",
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "用 npx 的好處是每次都會自動拉最新正式版",
+        "不用手動追更新",
+        "如果你是用 Cursor 或其他支援 MCP 的工具",
+        "也可以把這組指令貼進設定檔",
+        "重啟後輸入 /mcp 看到亮綠燈",
+        "就代表連線成功了"
+      ],
+      "spoken_clauses": [
+        "用NPX的好處是每次都會自動拉最新正式版",
+        "不用手動追更新",
+        "如果你是用Cursor或其他支援MCP的工具",
+        "也可以把這組指令貼進設定檔",
+        "重啟後輸入、mcp看到亮綠燈",
+        "就代表連線成功了"
+      ],
+      "spoken_paragraph": "用NPX的好處是每次都會自動拉最新正式版，不用手動追更新。如果你是用Cursor或其他支援MCP的工具，也可以把這組指令貼進設定檔，重啟後輸入、mcp看到亮綠燈，就代表連線成功了！",
+      "visual_title": "自動追新與連線驗收",
+      "visual_subtitle": "npx 自動更新，重啟後 /mcp 亮綠燈即就緒",
+      "badge_text": "/mcp 亮綠燈即成功",
+      "nodes": [
+        {
+          "label": "npx 自動追新",
+          "sub": "每次啟動自動抓取最新正式版本",
+          "tag": "優點",
+          "metric": "30 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 貼設定",
+          "sub": "其他支援 MCP 工具貼設定檔通用",
+          "tag": "跨工具",
+          "metric": "604 HN pts",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "mcp 亮綠燈",
+          "sub": "重啟後確認伺服器狀態正常連線",
+          "tag": "驗收",
+          "metric": "62,519 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "多工具設定一樣簡單",
+      "callout_body": "Cursor 貼設定檔重啟，確認綠燈就正式通車",
+      "code_lines": [
+        "/mcp",
+        "chrome-devtools  connected (npx -y chrome-devtools-mcp@latest)"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "連線亮綠燈後，馬上進入我們的實戰案例",
+        "我先把那個準備上線的 SaaS",
+        "訂閱結帳頁在本機 3000 埠口跑起來",
+        "接著不開 F12、也不截圖",
+        "直接請 Claude Code",
+        "打開這個本機頁面測一遍訂閱流程"
+      ],
+      "spoken_clauses": [
+        "連線亮綠燈後，馬上進入我們的實戰案例",
+        "我先把那個準備上線的SaaS軟體服務",
+        "訂閱結帳頁在本機三千埠口跑起來",
+        "接著不開F十二、也不截圖",
+        "直接請Claude Code",
+        "打開這個本機頁面測一遍訂閱流程"
+      ],
+      "spoken_paragraph": "連線亮綠燈後，馬上進入我們的實戰案例！我先把那個準備上線的SaaS軟體服務訂閱結帳頁在本機三千埠口跑起來，接著不開F十二、也不截圖，直接請Claude Code打開這個本機頁面測一遍訂閱流程。",
+      "visual_title": "本機 3000 埠口實戰開測",
+      "visual_subtitle": "不開 F12 也不截圖，直接交給 Claude Code 巡檢",
+      "badge_text": "localhost:3000 實測",
+      "nodes": [
+        {
+          "label": "啟動 3000 埠口",
+          "sub": "在本機開發伺服器跑起結帳頁面",
+          "tag": "環境",
+          "metric": "Port 3000",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "免 F12 免截圖",
+          "sub": "全程不靠人工開啟開發者工具",
+          "tag": "省事",
+          "metric": "62,519 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "派工實測流程",
+          "sub": "請 Claude Code 完整走一遍訂閱",
+          "tag": "指令",
+          "metric": "5,270 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "全交由代理接手測試",
+      "callout_body": "丟出本機網址與任務指令，看 AI 現場操作流程",
+      "code_lines": [
+        "npm run dev  # localhost:3000/checkout",
+        "Prompt: 打開 localhost:3000 實測一遍年繳訂閱結帳流程"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "你有看到剛剛那個瞬間嗎",
+        "畫面上 Chrome 視窗真的自己跳出來",
+        "模擬真人點選年繳方案再按立即結帳",
+        "果不其然，按鈕轉圈 2 秒就整個卡死沒反應",
+        "這時候 Claude Code 根本沒問我",
+        "直接去翻後台紀錄"
+      ],
+      "spoken_clauses": [
+        "你有看到剛剛那個瞬間嗎",
+        "畫面上Chrome視窗真的自己跳出來",
+        "模擬真人點選年繳方案再按立即結帳",
+        "果不其然，按鈕轉圈兩秒就整個卡死沒反應",
+        "這時候Claude Code根本沒問我",
+        "直接去翻後台紀錄"
+      ],
+      "spoken_paragraph": "你有看到剛剛那個瞬間嗎？畫面上Chrome視窗真的自己跳出來，模擬真人點選年繳方案再按立即結帳！果不其然，按鈕轉圈兩秒就整個卡死沒反應，這時候Claude Code根本沒問我，直接去翻後台紀錄。",
+      "visual_title": "AI 模擬真人實地復現卡死",
+      "visual_subtitle": "自動選年繳按結帳，按鈕轉圈 2 秒卡死立刻追查",
+      "badge_text": "轉圈 2 秒死當復現",
+      "nodes": [
+        {
+          "label": "自動彈出 Chrome",
+          "sub": "真實瀏覽器視窗啟動並載入頁面",
+          "tag": "步驟 1",
+          "metric": "62,519 ★",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "模擬選年繳結帳",
+          "sub": "依序點擊訂閱方案與付款按鈕",
+          "tag": "步驟 2",
+          "metric": "5,270 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "轉圈 2 秒卡死",
+          "sub": "現場精準復現上線前致命毛病",
+          "tag": "復現",
+          "metric": "2 秒死當",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "主動查後台紀錄",
+          "sub": "不問人類直接進 Console 與網路追查",
+          "tag": "自發",
+          "metric": "7 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "發現異常主動追根究柢",
+      "callout_body": "不用等人提示，按鈕一卡死馬上自動查後台紀錄",
+      "code_lines": [
+        "[Agent] Click 年繳方案 -> Click 立即結帳",
+        "[State] Button spinner stuck > 2s -> Inspecting DevTools logs"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "不到 10 秒鐘，它直接把 2 個罪魁禍首攤在終端機上",
+        "Console 裡抓到一行找不到屬性導致的紅字崩潰",
+        "同時網路面板也攔截到結帳 API 回傳 400 錯誤",
+        "因為前端把方案代號送成了空字串"
+      ],
+      "spoken_clauses": [
+        "不到十秒鐘，它直接把兩個罪魁禍首攤在終端機上",
+        "Console裡抓到一行找不到屬性導致的紅字崩潰",
+        "同時網路面板也攔截到結帳API回傳四百錯誤",
+        "因為前端把方案代號送成了空字串"
+      ],
+      "spoken_paragraph": "不到十秒鐘，它直接把兩個罪魁禍首攤在終端機上！Console裡抓到一行找不到屬性導致的紅字崩潰，同時網路面板也攔截到結帳API回傳四百錯誤，因為前端把方案代號送成了空字串！",
+      "visual_title": "10 秒鎖定 2 大罪魁禍首",
+      "visual_subtitle": "Console 屬性崩潰加 API 400 空字串，一針見血",
+      "badge_text": "不到 10 秒定位雙根因",
+      "nodes": [
+        {
+          "label": "10 秒快速破案",
+          "sub": "終端機直接列出完整錯誤定位",
+          "tag": "效率",
+          "metric": "< 10 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Console 崩潰",
+          "sub": "抓到讀取未定義屬性的紅字錯誤",
+          "tag": "真兇 1",
+          "metric": "92%",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "API 回傳 400",
+          "sub": "前端把方案代號錯送成空字串",
+          "tag": "真兇 2",
+          "metric": "HTTP 400",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雙證據交叉揪出真兇",
+      "callout_body": "紅字崩潰配對 400 傳參異常，元兇無所遁形",
+      "code_lines": [
+        "Console: TypeError: Cannot read properties of undefined",
+        "Network: POST /api/checkout -> 400 { planCode: '' }"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "以前光追這個 400 異常",
+        "我們得自己點開 Network 檢查傳出去的欄位",
+        "再切回編輯器搜程式碼",
+        "現在 AI 直接對照出錯元件",
+        "補上正確的方案欄位跟錯誤提示",
+        "改完還自己重整 Chrome 再按一次結帳"
+      ],
+      "spoken_clauses": [
+        "以前光追這個四百異常",
+        "我們得自己點開Network檢查傳出去的欄位",
+        "再切回編輯器搜程式碼",
+        "現在AI直接對照出錯元件",
+        "補上正確的方案欄位跟錯誤提示",
+        "改完還自己重整Chrome再按一次結帳"
+      ],
+      "spoken_paragraph": "以前光追這個四百異常，我們得自己點開Network檢查傳出去的欄位、再切回編輯器搜程式碼。現在AI直接對照出錯元件，補上正確的方案欄位跟錯誤提示，改完還自己重整Chrome再按一次結帳！",
+      "visual_title": "自動定位 400 結帳異常",
+      "visual_subtitle": "從人工翻封包進化成 AI 改碼自測閉環",
+      "badge_text": "自動重整複測",
+      "nodes": [
+        {
+          "label": "抓 400 異常",
+          "sub": "直接讀取 Network 失敗請求欄位",
+          "tag": "封包定位",
+          "metric": "HTTP 400",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "對照出錯元件",
+          "sub": "精準鎖定缺少方案欄位的前端元件",
+          "tag": "原碼追蹤",
+          "metric": "步驟 02",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "補欄位與提示",
+          "sub": "自動寫入正確參數並補上錯誤回饋",
+          "tag": "自動修復",
+          "metric": "步驟 03",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "重整重按結帳",
+          "sub": "操控 Chrome 重新載入並驗證按鈕",
+          "tag": "實機複測",
+          "metric": "1,136 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "閉環修完直接測",
+      "callout_body": "AI 補齊方案欄位與提示後，直接重整頁面點擊複測。",
+      "code_lines": [
+        "# Inspect failed 400 request and patch checkout component",
+        "claude 'Fix 400 plan field error and re-test checkout in Chrome'"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Chrome DevTools MC",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "看到結帳 API 順利回傳 200 成功",
+        "按鈕不再卡死，第一個大坑不到 3 分鐘就解掉了",
+        "不過先別急著收工",
+        "這頁載入還是慢到很誇張",
+        "下一步我們要讓它跑 Lighthouse 抓出效能元兇",
+        "並把規矩寫死"
+      ],
+      "spoken_clauses": [
+        "看到結帳API順利回傳兩百成功",
+        "按鈕不再卡死，第一個大坑不到三分鐘就解掉了",
+        "不過先別急著收工",
+        "這頁載入還是慢到很誇張",
+        "下一步我們要讓它跑Lighthouse抓出效能元兇",
+        "並把規矩寫死"
+      ],
+      "spoken_paragraph": "看到結帳API順利回傳兩百成功，按鈕不再卡死，第一個大坑不到三分鐘就解掉了！不過先別急著收工，這頁載入還是慢到很誇張，下一步我們要讓它跑Lighthouse抓出效能元兇，並把規矩寫死！",
+      "visual_title": "3 分鐘搞定 200 結帳",
+      "visual_subtitle": "修完異常直奔 Lighthouse 抓效能元兇",
+      "badge_text": "實測不到 3 分鐘",
+      "nodes": [
+        {
+          "label": "回傳 200 成功",
+          "sub": "結帳 API 正常回應，按鈕不再卡死",
+          "tag": "除錯通過",
+          "metric": "200 OK",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "不到 3 分鐘",
+          "sub": "從抓錯到實機驗證完成大幅縮短工時",
+          "tag": "實測耗時",
+          "metric": "< 3 min",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "跑效能稽核",
+          "sub": "呼叫 Lighthouse 掃描拖慢載入的元兇",
+          "tag": "Lighthouse",
+          "metric": "1,136 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "寫死開發規矩",
+          "sub": "把驗收底線固化，避免後續越改越亂",
+          "tag": "規範建立",
+          "metric": "95 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "功能通再追效能",
+      "callout_body": "API 回傳 200 只是起點，接著立規則壓低載入延遲。",
+      "code_lines": [
+        "POST /api/checkout -> 200 OK (button unlocked)",
+        "# Next: run Lighthouse audit via Chrome DevTools MCP"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "跑通第一個除錯確實很有成就感",
+        "但我這週實測下來發現",
+        "想讓它穩定調效能、產出能交差的報告",
+        "光靠嘴上指揮遠遠不夠",
+        "你得先把 4 個基本功打穩",
+        "否則 AI 很快就會改過頭",
+        "把好好的頁面越修越亂"
+      ],
+      "spoken_clauses": [
+        "跑通第一個除錯確實很有成就感",
+        "但我這週實測下來發現",
+        "想讓它穩定調效能、產出能交差的報告",
+        "光靠嘴上指揮遠遠不夠",
+        "你得先把四個基本功打穩",
+        "否則AI很快就會改過頭",
+        "把好好的頁面越修越亂"
+      ],
+      "spoken_paragraph": "跑通第一個除錯確實很有成就感，但我這週實測下來發現，想讓它穩定調效能、產出能交差的報告，光靠嘴上指揮遠遠不夠！你得先把四個基本功打穩，否則AI很快就會改過頭，把好好的頁面越修越亂。",
+      "visual_title": "穩定調校必備 4 個基本功",
+      "visual_subtitle": "光靠口頭指揮容易改過頭，先立好底線",
+      "badge_text": "一週實測總結",
+      "nodes": [
+        {
+          "label": "劃清專案邊界",
+          "sub": "鎖定結帳元件與本機網址，防誤動共用",
+          "tag": "基本功 1",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "精準餵給脈絡",
+          "sub": "只交出關鍵錯誤與指標，避免雜訊幹擾",
+          "tag": "Context",
+          "metric": "基本功 2",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "隔離測試權限",
+          "sub": "禁用日常帳號，以獨立設定檔安全執行",
+          "tag": "基本功 3",
+          "metric": "95 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "寫死驗收標準",
+          "sub": "將硬性規則寫入 CLAUDE.md 照表執行",
+          "tag": "CLAUDE.md",
+          "metric": "基本功 4",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先定規矩再放手",
+      "callout_body": "4 個基本功打穩，AI 才能穩定調效能並交出報告。",
+      "code_lines": [
+        "# 4 guardrails before autonomous perf tuning:",
+        "# 1. Scope  2. Context  3. Isolation  4. CLAUDE.md"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一個基本功是劃清專案邊界",
+        "拿剛才的 SaaS 結帳頁來說",
+        "我會明確規定 AI",
+        "只能動結帳元件跟本機測試網址",
+        "絕對不準去改共用金流模組或連上正式站",
+        "先把圍欄圍好，它再怎麼衝都不會踩爆生產環境"
+      ],
+      "spoken_clauses": [
+        "第一個基本功是劃清專案邊界",
+        "拿剛才的SaaS軟體服務結帳頁來說",
+        "我會明確規定AI",
+        "只能動結帳元件跟本機測試網址",
+        "絕對不準去改共用金流模組或連上正式站",
+        "先把圍欄圍好，它再怎麼衝都不會踩爆生產環境"
+      ],
+      "spoken_paragraph": "第一個基本功是劃清專案邊界！拿剛才的SaaS軟體服務結帳頁來說，我會明確規定AI只能動結帳元件跟本機測試網址，絕對不準去改共用金流模組或連上正式站。先把圍欄圍好，它再怎麼衝都不會踩爆生產環境！",
+      "visual_title": "基本功 1：劃清專案邊界",
+      "visual_subtitle": "只准動結帳元件與本機環境，守住正式站",
+      "badge_text": "防護圍欄設定",
+      "nodes": [
+        {
+          "label": "鎖定結帳元件",
+          "sub": "明確授權只修改 SaaS 結帳頁前端檔案",
+          "tag": "允許範圍",
+          "metric": "1,136 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "限定本機網址",
+          "sub": "強制 DevTools 只連線本機測試伺服器",
+          "tag": "環境鎖定",
+          "metric": "95 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "禁動共用金流",
+          "sub": "核心金流模組列為唯讀，避免連鎖故障",
+          "tag": "紅線保護",
+          "metric": "555 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "阻斷正式環境",
+          "sub": "嚴禁代理程式操作線上正式站與真交易",
+          "tag": "防爆護欄",
+          "metric": "30 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "圍欄圍好不踩雷",
+      "callout_body": "先鎖死可編輯元件與本機網址，正式金流絕不誤觸。",
+      "code_lines": [
+        "## Scope Rules",
+        "- Allowed: src/components/Checkout*, http://localhost:3000",
+        "- Forbidden: src/lib/payments/*, production URLs"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二個基本功是精準餵 Context",
+        "也就是 AI 當下的工作記憶",
+        "這就像看病時把關鍵抽血報告遞給醫生",
+        "而不是把 10 年份的超市發票全倒在診療桌上",
+        "如果把網頁所有圖檔紀錄全塞進去",
+        "AI 馬上就看花眼"
+      ],
+      "spoken_clauses": [
+        "第二個基本功是精準餵Context",
+        "也就是AI當下的工作記憶",
+        "這就像看病時把關鍵抽血報告遞給醫生",
+        "而不是把十年份的超市發票全倒在診療桌上",
+        "如果把網頁所有圖檔紀錄全塞進去",
+        "AI馬上就看花眼"
+      ],
+      "spoken_paragraph": "第二個基本功是精準餵Context，也就是AI當下的工作記憶！這就像看病時把關鍵抽血報告遞給醫生，而不是把十年份的超市發票全倒在診療桌上。如果把網頁所有圖檔紀錄全塞進去，AI馬上就看花眼！",
+      "visual_title": "基本功 2：精準聚焦脈絡",
+      "visual_subtitle": "只給關鍵報表，別拿雜訊塞爆 Context",
+      "badge_text": "工作記憶減噪",
+      "nodes": [
+        {
+          "label": "AI 工作記憶",
+          "sub": "Context 容量有限，雜訊過多會降判讀",
+          "tag": "Context",
+          "metric": "95 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "遞關鍵檢驗單",
+          "sub": "像看診只交抽血報告，直接聚焦異常點",
+          "tag": "精準輸入",
+          "metric": "555 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "過濾圖檔雜訊",
+          "sub": "別把整頁靜態圖檔與無關紀錄全數倒入",
+          "tag": "避雷重點",
+          "metric": "30 Forks",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "少雜訊才看得準",
+      "callout_body": "挑出關鍵錯誤給 AI，避免無關圖檔紀錄分散焦點。",
+      "code_lines": [
+        "# Filter DevTools output before feeding context",
+        "focus: [console.errors, status>=400, lighthouse.lcp]"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "實戰上我會縮小範圍",
+        "請它只看結帳頁的 Console 紅字",
+        "失敗的 400 請求",
+        "跟 Lighthouse 拖慢首屏的主因",
+        "資料一乾淨，它馬上揪出 1 張 4MB",
+        "沒壓縮的大圖跟 1 支阻塞腳本"
+      ],
+      "spoken_clauses": [
+        "實戰上我會縮小範圍",
+        "請它只看結帳頁的Console紅字",
+        "失敗的四百請求",
+        "跟Lighthouse拖慢首屏的主因",
+        "資料一乾淨，它馬上揪出一張四MB",
+        "沒壓縮的大圖跟一支阻塞腳本"
+      ],
+      "spoken_paragraph": "實戰上我會縮小範圍，請它只看結帳頁的Console紅字、失敗的四百請求，跟Lighthouse拖慢首屏的主因。資料一乾淨，它馬上揪出一張四MB沒壓縮的大圖跟一支阻塞腳本！",
+      "visual_title": "縮小範圍秒抓兩大元兇",
+      "visual_subtitle": "鎖定三項訊號，秒揪 4MB 大圖與阻塞腳本",
+      "badge_text": "揪出 4MB 效能兇手",
+      "nodes": [
+        {
+          "label": "鎖定紅字報錯",
+          "sub": "僅擷取結帳頁 Console 報錯訊息",
+          "tag": "Console",
+          "metric": "訊號 01",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "追蹤 400 請求",
+          "sub": "單獨撈出失敗的結帳 API 請求封包",
+          "tag": "Network",
+          "metric": "HTTP 400",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "揪出 4MB 大圖",
+          "sub": "Lighthouse 掃出 1 張未壓縮首屏大圖",
+          "tag": "首屏元兇",
+          "metric": "4MB 圖檔",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "抓出阻塞腳本",
+          "sub": "定位 1 支卡住畫面渲染的同步腳本",
+          "tag": "渲染阻塞",
+          "metric": "1 支腳本",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "資料乾淨一擊中",
+      "callout_body": "聚焦 Console、400 與首屏指標，立即鎖定兩大拖油瓶。",
+      "code_lines": [
+        "# Targeted prompt: console errors + 400 requests + LCP",
+        "Found: hero-banner.png (4MB) & blocking-analytics.js"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個基本功是瀏覽器權限控管",
+        "千萬別偷懶拿你日常登入的 Chrome 去跑測試",
+        "權限控管就像請裝潢師傅進家門",
+        "你只會給施工用的臨時鑰匙",
+        "不會把保險箱密碼一起交出去",
+        "一律開獨立測試帳號最安心"
+      ],
+      "spoken_clauses": [
+        "第三個基本功是瀏覽器權限控管",
+        "千萬別偷懶拿你日常登入的Chrome去跑測試",
+        "權限控管就像請裝潢師傅進家門",
+        "你只會給施工用的臨時鑰匙",
+        "不會把保險箱密碼一起交出去",
+        "一律開獨立測試帳號最安心"
+      ],
+      "spoken_paragraph": "第三個基本功是瀏覽器權限控管，千萬別偷懶拿你日常登入的Chrome去跑測試！權限控管就像請裝潢師傅進家門，你只會給施工用的臨時鑰匙，不會把保險箱密碼一起交出去。一律開獨立測試帳號最安心！",
+      "visual_title": "基本功 3：瀏覽器權限隔離",
+      "visual_subtitle": "只給臨時鑰匙，絕不交出日常 Chrome 帳號",
+      "badge_text": "獨立測試帳號",
+      "nodes": [
+        {
+          "label": "禁用日常帳號",
+          "sub": "切勿拿平時登入銀行與信箱的瀏覽器測",
+          "tag": "安全紅線",
+          "metric": "30 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "核發臨時鑰匙",
+          "sub": "只開放測試所需最小權限，不交保險箱",
+          "tag": "權限控管",
+          "metric": "604 HN pts",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "開獨立測試檔",
+          "sub": "專設測試用 Chrome 設定檔與虛擬帳號",
+          "tag": "環境隔離",
+          "metric": "62,519 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隔離環境最安心",
+      "callout_body": "把日常登入與測試瀏覽器切開，守住金鑰與帳密安全。",
+      "code_lines": [
+        "# Launch isolated Chrome profile for DevTools MCP",
+        "chrome --user-data-dir=/tmp/mcp-test-profile --remote-debugging-"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第四個基本功也是最容易被忽略的",
+        "就是把驗收標準寫死在專案的 CLAUDE.md 裡面",
+        "很多人每次除錯都重新打一大串要求",
+        "其實只要在 CLAUDE.md 設好固定規則",
+        "AI 每次進場就會照著檢查清單執行"
+      ],
+      "spoken_clauses": [
+        "第四個基本功也是最容易被忽略的",
+        "就是把驗收標準寫死在專案的Claude點MD裡面",
+        "很多人每次除錯都重新打一大串要求",
+        "其實只要在Claude點MD設好固定規則",
+        "AI每次進場就會照著檢查清單執行"
+      ],
+      "spoken_paragraph": "第四個基本功也是最容易被忽略的，就是把驗收標準寫死在專案的Claude點MD裡面！很多人每次除錯都重新打一大串要求，其實只要在Claude點MD設好固定規則，AI每次進場就會照著檢查清單執行。",
+      "visual_title": "基本功 4：標準寫死規範檔",
+      "visual_subtitle": "規則存進 CLAUDE.md，進場自動照單驗收",
+      "badge_text": "CLAUDE.md 檢查清單",
+      "nodes": [
+        {
+          "label": "別再重複打字",
+          "sub": "告別每次除錯都重新輸入一大串驗收條",
+          "tag": "痛點消除",
+          "metric": "604 HN pts",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "固化標準規範",
+          "sub": "將除錯底線與格式直接寫進 CLAUDE.md",
+          "tag": "CLAUDE.md",
+          "metric": "62,519 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "進場照單驗收",
+          "sub": "每次啟動代理程式都自動套用同一套清",
+          "tag": "穩定輸出",
+          "metric": "5,270 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次寫死重複用",
+      "callout_body": "規則放進 CLAUDE.md，AI 進場就自動照清單執行。",
+      "code_lines": [
+        "# Project root: ./CLAUDE.md",
+        "## Checkout Verification Checklist",
+        "- Run Chrome DevTools MCP before marking task done"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "我在這個結帳頁的 CLAUDE.md",
+        "寫了 3 條硬指標：第一",
+        "Console 紅字必須歸 0",
+        "第二，結帳流程實測要回傳 200",
+        "第三，Lighthouse 效能分數至少 90 分",
+        "而且修改前後都要附實測數據對照表"
+      ],
+      "spoken_clauses": [
+        "我在這個結帳頁的Claude點MD",
+        "寫了三條硬指標：第一",
+        "Console紅字必須歸零",
+        "第二，結帳流程實測要回傳兩百",
+        "第三，Lighthouse效能分數至少九十分",
+        "而且修改前後都要附實測數據對照表"
+      ],
+      "spoken_paragraph": "我在這個結帳頁的Claude點MD寫了三條硬指標：第一，Console紅字必須歸零。第二，結帳流程實測要回傳兩百。第三，Lighthouse效能分數至少九十分，而且修改前後都要附實測數據對照表。",
+      "visual_title": "結帳頁 3 條驗收硬指標",
+      "visual_subtitle": "紅字歸 0、200 過關、效能 90 分附數據表",
+      "badge_text": "3 條硬性驗收門檻",
+      "nodes": [
+        {
+          "label": "紅字必須歸零",
+          "sub": "Console 不可殘留任何未處理的報錯紅",
+          "tag": "指標 01",
+          "metric": "0 Errors",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "實測回傳 200",
+          "sub": "實際點擊結帳流程 API 必須回傳成功",
+          "tag": "指標 02",
+          "metric": "HTTP 200",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "效能破 90",
+          "sub": "Lighthouse 跑分至少達到 90 分門檻",
+          "tag": "指標 03",
+          "metric": ">= 90 分",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "前後數據對照",
+          "sub": "修改前後都必須附上完整實測對照表",
+          "tag": "交付格式",
+          "metric": "7 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "量化門檻可驗收",
+      "callout_body": "全部指標量化加上前後數據對照，交差標準一目瞭然。",
+      "code_lines": [
+        "## Hard Acceptance Criteria (CLAUDE.md)",
+        "1. Console errors == 0",
+        "2. Checkout flow HTTP == 200",
+        "3. Lighthouse Performance >= 90 + Before/After table"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 與除錯基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "照這份規則跑完一輪",
+        "AI 幫我把圖壓小、延遲載入非關鍵腳本",
+        "首屏時間從 4.8 秒降到 1.4 秒",
+        "分數直接拉上 94 分",
+        "還交出整齊的驗收報告",
+        "那這套流程能不能封裝成一鍵指令",
+        "我們進下一章聊 Skills"
+      ],
+      "spoken_clauses": [
+        "照這份規則跑完一輪",
+        "AI幫我把圖壓小、延遲載入非關鍵腳本",
+        "首屏時間從四點八秒降到一點四秒",
+        "分數直接拉上九十四分",
+        "還交出整齊的驗收報告",
+        "那這套流程能不能封裝成一鍵指令",
+        "我們進下一章聊Skills"
+      ],
+      "spoken_paragraph": "照這份規則跑完一輪，AI幫我把圖壓小、延遲載入非關鍵腳本，首屏時間從四點八秒降到一點四秒，分數直接拉上九十四分，還交出整齊的驗收報告！那這套流程能不能封裝成一鍵指令？我們進下一章聊Skills！",
+      "visual_title": "首屏降到 1.4 秒破 94",
+      "visual_subtitle": "壓圖與延遲載入見效，接著封裝一鍵 Skills",
+      "badge_text": "4.8s -> 1.4s / 94 ",
+      "nodes": [
+        {
+          "label": "壓縮首屏大圖",
+          "sub": "自動將 4MB 原始圖片壓縮並最佳化格式",
+          "tag": "圖片最佳化",
+          "metric": "5,270 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "延遲載入腳本",
+          "sub": "將非關鍵第三方腳本改為非同步延遲載",
+          "tag": "解開阻塞",
+          "metric": "92%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "首屏 1.4",
+          "sub": "首屏載入時間從 4.8 秒大幅壓低到 1.4",
+          "tag": "速度實測",
+          "metric": "4.8s -> 1.4s",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "效能達 94",
+          "sub": "Lighthouse 衝上 94 分並產出整齊驗",
+          "tag": "超標過關",
+          "metric": "94 / 100",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "照表跑完直接達標",
+      "callout_body": "首屏從 4.8 秒降到 1.4 秒，下一步收進一鍵 Skills。",
+      "code_lines": [
+        "# Before -> After Verification",
+        "LCP: 4.8s -> 1.4s (-70.8%) | Lighthouse: 94/100",
+        "# Next: Package workflow as reusable Skill"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "前面我們寫好了 CLAUDE.md",
+        "讓 AI 知道結帳頁的驗收底線",
+        "但如果每次改版都要重打一長串指令",
+        "其實還是很煩，這時候最聰明的做法",
+        "就是把整套巡檢流程封裝成專屬 Skills",
+        "以後只要敲一個斜線指令就自動開工"
+      ],
+      "spoken_clauses": [
+        "前面我們寫好了Claude點MD",
+        "讓AI知道結帳頁的驗收底線",
+        "但如果每次改版都要重打一長串指令",
+        "其實還是很煩，這時候最聰明的做法",
+        "就是把整套巡檢流程封裝成專屬Skills",
+        "以後只要敲一個斜線指令就自動開工"
+      ],
+      "spoken_paragraph": "前面我們寫好了Claude點MD，讓AI知道結帳頁的驗收底線。但如果每次改版都要重打一長串指令，其實還是很煩！這時候最聰明的做法，就是把整套巡檢流程封裝成專屬Skills，以後只要敲一個斜線指令就自動開工。",
+      "visual_title": "封裝專屬 Skills 一鍵巡檢",
+      "visual_subtitle": "告別重複長指令，敲下斜線指令自動開工",
+      "badge_text": "斜線指令觸發",
+      "nodes": [
+        {
+          "label": "承接驗收底線",
+          "sub": "延續 CLAUDE.md 設定好的專案檢查標",
+          "tag": "規則基礎",
+          "metric": "92%",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "封裝專屬技能",
+          "sub": "把繁瑣除錯與稽核步驟打包成專屬",
+          "tag": "Skills",
+          "metric": "7 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "斜線指令開工",
+          "sub": "往後改版只需敲一個指令即可全自動巡",
+          "tag": "一鍵觸發",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "重複流程一鍵化",
+      "callout_body": "把整套巡檢動作封裝進 Skills，每次改版秒開工。",
+      "code_lines": [
+        "# Place reusable workflow in .claude/skills/",
+        "/checkout-audit  # Trigger full DevTools MCP inspection"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "excited",
+      "clauses": [
+        "你可以把 Skills 想成廚房的標準食譜卡",
+        "換誰接手都不會做歪",
+        "開源社群的 cnki-skills 拿到 1,136 顆星",
+        "gs-skills 也有 555 顆星",
+        "都是把操作寫進 skills 資料夾",
+        "一鍵呼叫 MCP 跑完"
+      ],
+      "spoken_clauses": [
+        "你可以把Skills想成廚房的標準食譜卡",
+        "換誰接手都不會做歪",
+        "開源社群的cnki skills拿到一千一百三十六顆星",
+        "gs skills也有五百五十五顆星",
+        "都是把操作寫進skills資料夾",
+        "一鍵呼叫MCP跑完"
+      ],
+      "spoken_paragraph": "你可以把Skills想成廚房的標準食譜卡，換誰接手都不會做歪。開源社群的cnki skills拿到一千一百三十六顆星，gs skills也有五百五十五顆星，都是把操作寫進skills資料夾，一鍵呼叫MCP跑完。",
+      "visual_title": "開源 Skills 標準食譜卡",
+      "visual_subtitle": "兩大高星開源範例，寫進資料夾一鍵跑 MCP",
+      "badge_text": "1,136★ / 555★ 開源範例",
+      "nodes": [
+        {
+          "label": "廚房標準食譜",
+          "sub": "流程寫死成技能卡，換誰操作結果都一",
+          "tag": "白話比喻",
+          "metric": "7 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "知網開源技能",
+          "sub": "cnki-skills 封裝檢索下載並串接 MCP",
+          "tag": "cnki-skills",
+          "metric": "1,136 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "學術檢索技能",
+          "sub": "gs-skills 透過 Chrome DevTools",
+          "tag": "gs-skills",
+          "metric": "555 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "一鍵呼叫 MCP",
+          "sub": "放入 .claude/skills 資料夾即可自動",
+          "tag": "MCP 串接",
+          "metric": "95 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "換誰跑都不做歪",
+      "callout_body": "像標準食譜卡放進 skills 資料夾，團隊直接複製跑通。",
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat",
+        "cp -r skills/ agents/ .claude/"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "回到我們的 SaaS 訂閱結帳頁改版",
+        "我就照這套做法寫了一個結帳巡檢 Skill",
+        "一觸發，AI 就會自動打開本機網址",
+        "切換月繳年繳方案、緊盯有沒有跳 400 錯誤",
+        "最後再補跑一次 Lighthouse 效能評分"
+      ],
+      "spoken_clauses": [
+        "回到我們的SaaS軟體服務訂閱結帳頁改版",
+        "我就照這套做法寫了一個結帳巡檢Skill",
+        "一觸發，AI就會自動打開本機網址",
+        "切換月繳年繳方案、緊盯有沒有跳四百錯誤",
+        "最後再補跑一次Lighthouse效能評分"
+      ],
+      "spoken_paragraph": "回到我們的SaaS軟體服務訂閱結帳頁改版，我就照這套做法寫了一個結帳巡檢Skill。一觸發，AI就會自動打開本機網址、切換月繳年繳方案、緊盯有沒有跳四百錯誤。最後再補跑一次Lighthouse效能評分。",
+      "visual_title": "實作結帳巡檢專屬 Skill",
+      "visual_subtitle": "單一指令串起開頁、切方案、抓 400 與評分",
+      "badge_text": "四步驟全自動巡檢",
+      "nodes": [
+        {
+          "label": "開啟本機網頁",
+          "sub": "自動啟動 Chrome 連入結帳頁測試網址",
+          "tag": "步驟 01",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "切換月繳年繳",
+          "sub": "模擬真實用戶反覆切換不同訂閱方案",
+          "tag": "步驟 02",
+          "metric": "1,136 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "緊盯 400 報錯",
+          "sub": "即時監聽網路封包確認無任何 400 異常",
+          "tag": "步驟 03",
+          "metric": "0 異常",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "補跑效能評分",
+          "sub": "最後自動跑一次 Lighthouse 確認分數",
+          "tag": "步驟 04",
+          "metric": "555 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "單鍵跑完四關卡",
+      "callout_body": "從本機開頁、切方案到效能評分，全程零人工幹預。",
+      "code_lines": [
+        "# .claude/skills/checkout-audit/SKILL.md",
+        "1. Open localhost  2. Toggle monthly/yearly",
+        "3. Assert no HTTP 400  4. Run Lighthouse score"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更好玩的是，你還能搭配並行 Subagent 分工",
+        "我實測讓一號分身去修前端按鈕鎖死的程式碼",
+        "二號分身同時掛著 DevTools MCP 在旁待命",
+        "只要一存檔就馬上重測回報數據",
+        "修改跟驗證的等待時間直接砍半"
+      ],
+      "spoken_clauses": [
+        "更好玩的是，你還能搭配並行Subagent分工",
+        "我實測讓一號分身去修前端按鈕鎖死的程式碼",
+        "二號分身同時掛著DevTools MCP在旁待命",
+        "只要一存檔就馬上重測回報數據",
+        "修改跟驗證的等待時間直接砍半"
+      ],
+      "spoken_paragraph": "更好玩的是，你還能搭配並行Subagent分工！我實測讓一號分身去修前端按鈕鎖死的程式碼，二號分身同時掛著DevTools MCP在旁待命，只要一存檔就馬上重測回報數據，修改跟驗證的等待時間直接砍半。",
+      "visual_title": "雙 Subagent 並行分工實測",
+      "visual_subtitle": "一號專心改碼、二號待命重測，等待時間砍半",
+      "badge_text": "修碼驗證雙線並行",
+      "nodes": [
+        {
+          "label": "一號分身改碼",
+          "sub": "專注修復前端結帳按鈕鎖死的邏輯錯誤",
+          "tag": "Subagent 1",
+          "metric": "1,136 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "二號掛機待命",
+          "sub": "同步掛載 DevTools MCP 監看頁面變化",
+          "tag": "Subagent 2",
+          "metric": "95 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "存檔秒速重測",
+          "sub": "程式碼一存檔立刻重跑驗證並回傳數據",
+          "tag": "即時回饋",
+          "metric": "555 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "等待時間砍半",
+          "sub": "改寫與實機測試同步推進，效率大幅提",
+          "tag": "實測效益",
+          "metric": "-50% 耗時",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙線協作耗時砍半",
+      "callout_body": "存檔瞬間自動觸發複測回報，徹底省掉乾等時間。",
+      "code_lines": [
+        "# Parallel Subagent Workflow",
+        "Agent-1 (Coder): patch disabled checkout button",
+        "Agent-2 (QA/MCP): watch save -> re-run DevTools check"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "如果專案快上線了",
+        "你甚至可以加上定時排程",
+        "每天凌晨 2 點用 CLI 模式默默把結帳頁巡一輪",
+        "哪天隊友不小心多塞一張 5MB 的大圖",
+        "隔天早上你還沒泡好咖啡",
+        "系統早就把掉分截圖跟兇手檔案推到你眼前"
+      ],
+      "spoken_clauses": [
+        "如果專案快上線了",
+        "你甚至可以加上定時排程",
+        "每天凌晨兩點用CLI模式默默把結帳頁巡一輪",
+        "哪天隊友不小心多塞一張五MB的大圖",
+        "隔天早上你還沒泡好咖啡",
+        "系統早就把掉分截圖跟兇手檔案推到你眼前"
+      ],
+      "spoken_paragraph": "如果專案快上線了，你甚至可以加上定時排程，每天凌晨兩點用CLI模式默默把結帳頁巡一輪。哪天隊友不小心多塞一張五MB的大圖，隔天早上你還沒泡好咖啡，系統早就把掉分截圖跟兇手檔案推到你眼前！",
+      "visual_title": "凌晨 2 點 CLI 定時巡檢",
+      "visual_subtitle": "排程自動抓 5MB 大圖掉分，早上直接看兇手",
+      "badge_text": "02:00 CLI 無人巡檢",
+      "nodes": [
+        {
+          "label": "凌晨定時排程",
+          "sub": "設定每天凌晨 2 點自動啟動上線前巡檢",
+          "tag": "排程任務",
+          "metric": "02:00 AM",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "CLI 無頭巡檢",
+          "sub": "透過官方 CLI 模式背景靜默執行檢查",
+          "tag": "CLI 模式",
+          "metric": "555 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "抓出 5MB 大圖",
+          "sub": "第一時間揪出隊友誤塞拖慢頁面的肥大",
+          "tag": "回歸防禦",
+          "metric": "5MB 警報",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "推送截圖兇手",
+          "sub": "早上開工前就把掉分截圖與檔案路徑送",
+          "tag": "即時通報",
+          "metric": "604 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "泡咖啡前揪出兇手",
+      "callout_body": "定時排程搭配 CLI 模式，隊友誤塞大圖隔早立刻抓包。",
+      "code_lines": [
+        "# Cron: daily at 02:00 AM via CLI mode",
+        "0 2 * * * npx -y chrome-devtools-mcp@latest audit --url http://l"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且 Google 官方在 Antigravity 2.0 裡",
+        "已經把這套工具直接預先整合好了",
+        "你在設定或外掛選單裡啟用 DevTools 外掛程式",
+        "就能直接叫出內建的瀏覽器子代理程式",
+        "連手動敲設定檔的功夫都直接省下來"
+      ],
+      "spoken_clauses": [
+        "而且Google官方在Antigravity兩點零裡",
+        "已經把這套工具直接預先整合好了",
+        "你在設定或外掛選單裡啟用DevTools外掛程式",
+        "就能直接叫出內建的瀏覽器子代理程式",
+        "連手動敲設定檔的功夫都直接省下來"
+      ],
+      "spoken_paragraph": "而且Google官方在Antigravity兩點零裡，已經把這套工具直接預先整合好了！你在設定或外掛選單裡啟用DevTools外掛程式，就能直接叫出內建的瀏覽器子代理程式，連手動敲設定檔的功夫都直接省下來。",
+      "visual_title": "Google 預先整合免手配",
+      "visual_subtitle": "Antigravity 2.0 啟用外掛即叫出子代理",
+      "badge_text": "官方預先內建",
+      "nodes": [
+        {
+          "label": "官方預先整合",
+          "sub": "Google 已將工具直接預先整合進新版",
+          "tag": "Antigravity 2.0",
+          "metric": "555 ★",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "啟用外掛程式",
+          "sub": "在初始設定或選單一鍵安裝 DevTools",
+          "tag": "DevTools",
+          "metric": "30 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器子代理",
+          "sub": "直接喚起內建瀏覽器子代理程式操作頁",
+          "tag": "Subagent",
+          "metric": "604 HN pts",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "省去手敲設定",
+          "sub": "不用自己折騰 JSON 設定檔就能立刻開",
+          "tag": "免配設定",
+          "metric": "62,519 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省去手動寫設定檔",
+      "callout_body": "設定選單開啟 DevTools 外掛，立刻呼叫瀏覽器子代理。",
+      "code_lines": [
+        "# Antigravity 2.0 -> Settings -> Extensions",
+        "Enable: Chrome DevTools Plugin (Pre-bundled)",
+        "Invoke: Built-in Browser Subagent"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己在 Antigravity 2.0 測這頁結帳表單時",
+        "直接用斜線指令叫子代理程式錄一段效能追蹤",
+        "它跑完不只給你冷冰冰的毫秒數",
+        "還會點出是哪支第三方腳本拖慢了畫面",
+        "前後驗收對照一眼就看得清清楚楚"
+      ],
+      "spoken_clauses": [
+        "我自己在Antigravity兩點零測這頁結帳表單時",
+        "直接用斜線指令叫子代理程式錄一段效能追蹤",
+        "它跑完不只給你冷冰冰的毫秒數",
+        "還會點出是哪支第三方腳本拖慢了畫面",
+        "前後驗收對照一眼就看得清清楚楚"
+      ],
+      "spoken_paragraph": "我自己在Antigravity兩點零測這頁結帳表單時，直接用斜線指令叫子代理程式錄一段效能追蹤。它跑完不只給你冷冰冰的毫秒數，還會點出是哪支第三方腳本拖慢了畫面，前後驗收對照一眼就看得清清楚楚！",
+      "visual_title": "斜線指令錄製效能追蹤",
+      "visual_subtitle": "不只給毫秒數，直接點名拖慢的第三方腳本",
+      "badge_text": "效能追蹤直指元兇",
+      "nodes": [
+        {
+          "label": "斜線呼叫錄製",
+          "sub": "用斜線指令派瀏覽器子代理錄製效能追",
+          "tag": "斜線指令",
+          "metric": "30 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "跳脫冷冰數據",
+          "sub": "不只丟出難以判讀的毫秒數與原始時間",
+          "tag": "白話解讀",
+          "metric": "604 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "揪出三方腳本",
+          "sub": "直接點名是哪支第三方腳本卡住主執行",
+          "tag": "精準歸因",
+          "metric": "62,519 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "前後一眼對照",
+          "sub": "清楚並列最佳化前後數據，驗收成果一",
+          "tag": "驗收對照",
+          "metric": "5,270 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "點名腳本一眼看懂",
+      "callout_body": "錄完追蹤直接揪出第三方瓶頸，前後差異清楚呈現。",
+      "code_lines": [
+        "# Slash command in Antigravity 2.0",
+        "/devtools record-trace --target checkout-form",
+        "Bottleneck: third-party-widget.js (main-thread block)"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化進階組合",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "最後它幫我吐出一份前後驗收報告",
+        "按鈕卡死的 400 錯誤歸零",
+        "Lighthouse 效能從 61 分拉到 94 分",
+        "全程不到 10 分鐘",
+        "那這套工具這麼順手",
+        "跟其他主流工具該怎麼搭",
+        "接下來我們直接橫向比一比"
+      ],
+      "spoken_clauses": [
+        "最後它幫我吐出一份前後驗收報告",
+        "按鈕卡死的四百錯誤歸零",
+        "Lighthouse效能從六十一分拉到九十四分",
+        "全程不到十分鐘",
+        "那這套工具這麼順手",
+        "跟其他主流工具該怎麼搭",
+        "接下來我們直接橫向比一比"
+      ],
+      "spoken_paragraph": "最後它幫我吐出一份前後驗收報告：按鈕卡死的四百錯誤歸零，Lighthouse效能從六十一分拉到九十四分，全程不到十分鐘。那這套工具這麼順手，跟其他主流工具該怎麼搭？接下來我們直接橫向比一比！",
+      "visual_title": "不到 10 分鐘衝上 94",
+      "visual_subtitle": "400 歸零且效能大升，接著看生態分工",
+      "badge_text": "61 分 -> 94 分 (<10m",
+      "nodes": [
+        {
+          "label": "400 錯誤歸零",
+          "sub": "結帳按鈕卡死問題徹底排除不再復發",
+          "tag": "功能修復",
+          "metric": "0 Errors",
+          "icon": "check",
+          "trend": "down"
+        },
+        {
+          "label": "效能飆升 94",
+          "sub": "Lighthouse 分數從 61 分大幅拉昇至",
+          "tag": "效能飛躍",
+          "metric": "61 -> 94 分",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "全程不到十分",
+          "sub": "從除錯、最佳化到產出驗收報告 10",
+          "tag": "實測總時",
+          "metric": "< 10 min",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "主流工具對比",
+          "sub": "下章解析如何跟 Claude Code 與他牌",
+          "tag": "生態分工",
+          "metric": "92%",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "十分鐘交出成績單",
+      "callout_body": "錯誤歸零且效能大升 33 分，接著拆解主流工具搭配。",
+      "code_lines": [
+        "# Final Audit Summary (< 10 mins)",
+        "400 Checkout Errors: 0 | Lighthouse: 61 -> 94 (+33)"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "聊到工具選擇，很多人第一個會問",
+        "都已經訂了 Claude Code 或 Codex",
+        "幹嘛還多裝 Chrome DevTools MCP",
+        "其實它們不是競爭關係",
+        "這套 Google 開源工具完全免費",
+        "角色是幫 AI 接上瀏覽器的檢修橋樑"
+      ],
+      "spoken_clauses": [
+        "聊到工具選擇，很多人第一個會問",
+        "都已經訂了Claude Code或Codex",
+        "幹嘛還多裝Chrome DevTools MCP",
+        "其實它們不是競爭關係",
+        "這套Google開源工具完全免費",
+        "角色是幫AI接上瀏覽器的檢修橋樑"
+      ],
+      "spoken_paragraph": "聊到工具選擇，很多人第一個會問：都已經訂了Claude Code或Codex，幹嘛還多裝Chrome DevTools MCP？其實它們不是競爭關係，這套Google開源工具完全免費，角色是幫AI接上瀏覽器的檢修橋樑。",
+      "visual_title": "不是競爭而是免費檢修橋樑",
+      "visual_subtitle": "幫 Claude Code 與 Codex 免費接上瀏覽器",
+      "badge_text": "Google 開源完全免費",
+      "nodes": [
+        {
+          "label": "寫碼主力大腦",
+          "sub": "Claude Code 與 Codex 負責推理與改",
+          "tag": "AI 代理",
+          "metric": "62,519 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "完全免費開源",
+          "sub": "Google 官方開源 62,519 星，無額外",
+          "tag": "零成本",
+          "metric": "$0 開源",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "非競爭是互補",
+          "sub": "裝上 MCP 不取代現有訂閱，而是補強能",
+          "tag": "生態定位",
+          "metric": "92%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器檢修橋",
+          "sub": "讓任何支援 MCP 的工具直接操控",
+          "tag": "DevTools",
+          "metric": "7 ★",
+          "icon": "google",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "互補分工零成本",
+      "callout_body": "免費開源零訂閱費，專門幫現有代理連上真實瀏覽器。",
+      "code_lines": [
+        "# Compatible with Claude Code, Codex, Cursor, Copilot",
+        "npx -y chrome-devtools-mcp@latest  # Open Source ($0)"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "真正最常被拿來對比的",
+        "其實是 Playwright MCP",
+        "兩者到底差在哪",
+        "Playwright 像標準化品管產線",
+        "強項是跨瀏覽器跑自動化流程測試",
+        "Chrome DevTools MCP 則專精效能剖析",
+        "封包攔截跟即時除錯"
+      ],
+      "spoken_clauses": [
+        "真正最常被拿來對比的",
+        "其實是Playwright MCP",
+        "兩者到底差在哪",
+        "Playwright像標準化品管產線",
+        "強項是跨瀏覽器跑自動化流程測試",
+        "Chrome DevTools MCP則專精效能剖析",
+        "封包攔截跟即時除錯"
+      ],
+      "spoken_paragraph": "真正最常被拿來對比的，其實是Playwright MCP。兩者到底差在哪？Playwright像標準化品管產線，強項是跨瀏覽器跑自動化流程測試。Chrome DevTools MCP則專精效能剖析、封包攔截跟即時除錯！",
+      "visual_title": "兩大瀏覽器 MCP 定位差異",
+      "visual_subtitle": "一個管跨瀏覽器測試，一個專攻效能與除錯",
+      "badge_text": "Playwright vs DevT",
+      "nodes": [
+        {
+          "label": "品管測試產線",
+          "sub": "Playwright MCP 擅長標準化端對端流",
+          "tag": "Playwright",
+          "metric": "5,270 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "跨瀏覽器相容",
+          "sub": "一次覆蓋多款瀏覽器核心做回歸穩定測",
+          "tag": "多核測試",
+          "metric": "92%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "深度效能剖析",
+          "sub": "Chrome DevTools MCP 專精追蹤與",
+          "tag": "DevTools",
+          "metric": "7 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "封包即時除錯",
+          "sub": "深入攔截網路請求與 Console 異常查",
+          "tag": "底層診斷",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "品管除錯各司其職",
+      "callout_body": "回歸測試找 Playwright，效能封包找 DevTools。",
+      "code_lines": [
+        "# Playwright MCP -> Cross-browser E2E QA pipeline",
+        "# Chrome DevTools MCP -> Perf traces, network & live debug"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "尤其在 v1.15.0 之後",
+        "Chrome DevTools MCP",
+        "可以直接接管你手邊的瀏覽器分頁",
+        "抓偶發 Bug 時超級有感",
+        "社群甚至有人改出 ghostframe-mcp 這類分支",
+        "專門深挖前端 API 流量"
+      ],
+      "spoken_clauses": [
+        "尤其在一點一五點零版之後",
+        "Chrome DevTools MCP",
+        "可以直接接管你手邊的瀏覽器分頁",
+        "抓偶發Bug時超級有感",
+        "社群甚至有人改出ghostframe mcp這類分支",
+        "專門深挖前端API流量"
+      ],
+      "spoken_paragraph": "尤其在一點一五點零版之後，Chrome DevTools MCP可以直接接管你手邊的瀏覽器分頁，抓偶發Bug時超級有感。社群甚至有人改出ghostframe mcp這類分支，專門深挖前端API流量。",
+      "visual_title": "新版直接接管手邊分頁",
+      "visual_subtitle": "v1.15.0 抓偶發蟲有感，社群再改出流量分支",
+      "badge_text": "v1.15.0 / 62,519★",
+      "nodes": [
+        {
+          "label": "接管手邊分頁",
+          "sub": "v1.15.0 支援直接接手已開啟的",
+          "tag": "v1.15.0",
+          "metric": "2026-12",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "專治偶發異常",
+          "sub": "遇到難重現的偶發 Bug 直接現場進駐排",
+          "tag": "即時接手",
+          "metric": "7 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "社群衍生分支",
+          "sub": "開源生態長出 ghostframe-mcp 等特化",
+          "tag": "ghostframe",
+          "metric": "7 ★ Fork",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "深挖前端流量",
+          "sub": "結合封包捕獲與 JS 執行期深查前端",
+          "tag": "API 流量",
+          "metric": "1,136 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "現有分頁無縫接手",
+      "callout_body": "新版直接接管開啟中分頁，開源生態持續長出進階分支。",
+      "code_lines": [
+        "# Release chrome-devtools-mcp v1.15.0 (2026-12-02)",
+        "git clone <fork-url> ~/Documents/ghostframe-mcp",
+        "npm install && npm run build"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那日常開發我怎麼配對呢",
+        "前端除錯跟調效能",
+        "我首選 Claude Code 搭 DevTools MCP",
+        "月付 $20 美元的 Pro 方案就能起步",
+        "重度實戰像我會上 $100 美元方案",
+        "邊看紅字邊改扣",
+        "推理跟修復最細膩"
+      ],
+      "spoken_clauses": [
+        "那日常開發我怎麼配對呢",
+        "前端除錯跟調效能",
+        "我首選Claude Code搭DevTools MCP",
+        "月付二十美金的Pro方案就能起步",
+        "重度實戰像我會上一百美金方案",
+        "邊看紅字邊改扣",
+        "推理跟修復最細膩"
+      ],
+      "spoken_paragraph": "那日常開發我怎麼配對呢？前端除錯跟調效能，我首選Claude Code搭DevTools MCP。月付二十美金的Pro方案就能起步，重度實戰像我會上一百美金方案，邊看紅字邊改扣，推理跟修復最細膩。",
+      "visual_title": "前端除錯主力配置",
+      "visual_subtitle": "Claude Code 配對 DevTools MCP 即時抓錯調效能",
+      "badge_text": "月付 $20 起步 / 重度 $10",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "推理與修碼最細膩的主力引擎",
+          "tag": "核心主力",
+          "metric": "Pro $20 起",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "DevTools MCP",
+          "sub": "直接讀取真實瀏覽器紅字與效能",
+          "tag": "瀏覽器橋接",
+          "metric": "62,519 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Pro 入門方案",
+          "sub": "月付 $20 美元即可跑日常除錯",
+          "tag": "輕量起步",
+          "metric": "$20 / 月",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "重度實戰方案",
+          "sub": "高頻開發直上 $100 額度更充裕",
+          "tag": "高頻主力",
+          "metric": "$100 / 月",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邊看紅字邊修扣",
+      "callout_body": "即時讀懂報錯並精細修改程式碼，前端排查首選組合",
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat",
+        "claude --model claude-sonnet"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "至於牽涉到多檔連動的大規模重構",
+        "或是寫後端邏輯跟補單元測試",
+        "我就會直接交給 Codex 處理",
+        "Codex 搭每月 $20 美元訂閱就能用",
+        "跑批次改碼非常穩",
+        "改完再丟回給 DevTools MCP",
+        "做最後一次瀏覽器驗收"
+      ],
+      "spoken_clauses": [
+        "至於牽涉到多檔連動的大規模重構",
+        "或是寫後端邏輯跟補單元測試",
+        "我就會直接交給Codex處理",
+        "Codex搭每月二十美金訂閱就能用",
+        "跑批次改碼非常穩",
+        "改完再丟回給DevTools MCP",
+        "做最後一次瀏覽器驗收"
+      ],
+      "spoken_paragraph": "至於牽涉到多檔連動的大規模重構，或是寫後端邏輯跟補單元測試，我就會直接交給Codex處理。Codex搭每月二十美金訂閱就能用，跑批次改碼非常穩，改完再丟回給DevTools MCP做最後一次瀏覽器驗收。",
+      "visual_title": "批次重構與驗收分工",
+      "visual_subtitle": "Codex 扛多檔重構與測試，最後交回瀏覽器驗收",
+      "badge_text": "Codex 月付 $20 穩定改碼",
+      "nodes": [
+        {
+          "label": "Codex 引擎",
+          "sub": "多檔連動與批次修改穩定度高",
+          "tag": "重構主力",
+          "metric": "$20 / 月",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "後端邏輯實作",
+          "sub": "專心處理商業邏輯與資料流重構",
+          "tag": "後端開發",
+          "metric": "1,136 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "補齊單元測試",
+          "sub": "自動生成覆蓋率完整的測試腳本",
+          "tag": "品質防線",
+          "metric": "95 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器終端驗收",
+          "sub": "改完丟回 DevTools MCP 跑實機確認",
+          "tag": "最後把關",
+          "metric": "555 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "改碼驗收各司其職",
+      "callout_body": "Codex 負責多檔重構與單測，DevTools MCP 把關上線品質",
+      "code_lines": [
+        "codex 'refactor backend services and add unit tests'",
+        "npx chrome-devtools-mcp@latest --verify"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "那輕量監控跟查資料怎麼辦",
+        "我平常還會配一個 Grok Bot 掛在聊天室裡",
+        "專門接排程巡檢完的異常摘要",
+        "順手幫我查社群最新報錯解法",
+        "不想一直切視窗",
+        "也可以直接用 Antigravity 2.0 一條龍跑完"
+      ],
+      "spoken_clauses": [
+        "那輕量監控跟查資料怎麼辦",
+        "我平常還會配一個Grok Bot掛在聊天室裡",
+        "專門接排程巡檢完的異常摘要",
+        "順手幫我查社群最新報錯解法",
+        "不想一直切視窗",
+        "也可以直接用Antigravity兩點零一條龍跑完"
+      ],
+      "spoken_paragraph": "那輕量監控跟查資料怎麼辦？我平常還會配一個Grok Bot掛在聊天室裡，專門接排程巡檢完的異常摘要，順手幫我查社群最新報錯解法。不想一直切視窗，也可以直接用Antigravity兩點零一條龍跑完。",
+      "visual_title": "監控警報與一條龍環境",
+      "visual_subtitle": "Grok Bot 盯異常查解法，Antigravity 2.0 整合執行",
+      "badge_text": "Antigravity 2.0 內建",
+      "nodes": [
+        {
+          "label": "Grok Bot",
+          "sub": "常駐聊天室接收巡檢異常摘要",
+          "tag": "輕量監控",
+          "metric": "1,136 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "排程巡檢摘要",
+          "sub": "定時回報頁面錯誤省去人工盯盤",
+          "tag": "自動巡檢",
+          "metric": "95 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "社群報錯快查",
+          "sub": "順手搜尋最新開源討論與解法",
+          "tag": "情報輔助",
+          "metric": "555 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Antigravity 2",
+          "sub": "預載 DevTools 外掛一條龍跑完",
+          "tag": "整合工作流",
+          "metric": "30 Forks",
+          "icon": "google",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "減少視窗切換損耗",
+      "callout_body": "巡檢警報自動推送社群解法，或直接單一環境跑完全流程",
+      "code_lines": [
+        "# Antigravity 2.0 內建瀏覽器子代理",
+        "/devtools inspect-console --schedule"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "大家最關心的 Token 成本我也實算過",
+        "如果走 API 計費",
+        "跑完一輪結帳頁抓錯加 Lighthouse 剖析",
+        "大約耗掉 3 萬到 5 萬顆 Token",
+        "換算臺幣才 5 到 12 塊",
+        "跟手動查 40 分鐘比",
+        "這筆帳划算到不行"
+      ],
+      "spoken_clauses": [
+        "大家最關心的Token成本我也實算過",
+        "如果走API計費",
+        "跑完一輪結帳頁抓錯加Lighthouse剖析",
+        "大約耗掉三萬到五萬顆Token",
+        "換算臺幣才五到十二塊",
+        "跟手動查四十分鐘比",
+        "這筆帳划算到不行"
+      ],
+      "spoken_paragraph": "大家最關心的Token成本我也實算過。如果走API計費，跑完一輪結帳頁抓錯加Lighthouse剖析，大約耗掉三萬到五萬顆Token，換算臺幣才五到十二塊！跟手動查四十分鐘比，這筆帳划算到不行。",
+      "visual_title": "實測 API 除錯成本帳本",
+      "visual_subtitle": "結帳頁抓錯加 Lighthouse 僅花 5 至 12 元臺幣",
+      "badge_text": "3–5 萬 Token ≈ NT$5",
+      "nodes": [
+        {
+          "label": "API 計費實算",
+          "sub": "一輪抓錯加效能剖析耗 3–5 萬字元",
+          "tag": "用量透明",
+          "metric": "3–5 萬 Token",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "單次臺幣成本",
+          "sub": "換算下來僅約 5 到 12 元臺幣",
+          "tag": "超低花費",
+          "metric": "NT$5–12",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "Lighthouse 剖析",
+          "sub": "同步掃描效能瓶頸與頁面健康度",
+          "tag": "效能健檢",
+          "metric": "30 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "省下人工排查",
+          "sub": "直接取代 40 分鐘手動翻查日誌",
+          "tag": "時間紅利",
+          "metric": "省 40 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省下 40 分鐘排查",
+      "callout_body": "花十元上下換回四十分鐘人工查錯，時間報酬率極高",
+      "code_lines": [
+        "# 單輪結帳頁抓錯 + Lighthouse 實測",
+        "tokens_used: 30,000 - 50,000 (NT$5 - NT$12)"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我的分工很單純：Playwright 管跨頁回歸",
+        "DevTools MCP 配 Claude Code 抓錯調效能",
+        "Codex 扛重構，Grok Bot 盯警報",
+        "但工具再順手，實測還是有三個坑會翻車",
+        "馬上幫你排雷"
+      ],
+      "spoken_clauses": [
+        "所以我的分工很單純：Playwright管跨頁回歸",
+        "DevTools MCP配Claude Code抓錯調效能",
+        "Codex扛重構，Grok Bot盯警報",
+        "但工具再順手，實測還是有三個坑會翻車",
+        "馬上幫你排雷"
+      ],
+      "spoken_paragraph": "所以我的分工很單純：Playwright管跨頁回歸，DevTools MCP配Claude Code抓錯調效能，Codex扛重構，Grok Bot盯警報。但工具再順手，實測還是有三個坑會翻車，馬上幫你排雷！",
+      "visual_title": "四大工具黃金分工圖",
+      "visual_subtitle": "各司其職的實戰矩陣，接著揭露三個必避踩雷點",
+      "badge_text": "4 工具協作 + 3 大避坑預告",
+      "nodes": [
+        {
+          "label": "Playwright",
+          "sub": "專責跨頁流程與回歸自動化測試",
+          "tag": "跨頁回歸",
+          "metric": "E2E 測試",
+          "icon": "playwright",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude + MCP",
+          "sub": "即時抓瀏覽器紅字與效能調校",
+          "tag": "除錯效能",
+          "metric": "30 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 重構",
+          "sub": "承接多檔重構、後端邏輯與單測",
+          "tag": "批次重構",
+          "metric": "604 HN pts",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Grok Bot 警報",
+          "sub": "接收巡檢摘要並追蹤社群解法",
+          "tag": "異常監控",
+          "metric": "62,519 ★",
+          "icon": "x",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "順手更要懂排雷",
+      "callout_body": "分工明確讓效率倍增，但接管瀏覽器前必先看懂三個坑",
+      "code_lines": [
+        "# 日常工具鏈分工",
+        "Playwright -> DevTools MCP + Claude -> Codex -> Grok"
+      ],
+      "pipeline_steps": [
+        "DevTools M",
+        "Chrome Dev",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Chrome DevTools MCP, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "這套工具用起來真的會上癮",
+        "但我必須很誠實地提醒你",
+        "只要讓 AI 接管真實瀏覽器",
+        "安全防線絕不能偷懶",
+        "我這幾週高頻實測下來",
+        "自己親手踩過三個滿痛的坑",
+        "今天一次攤開講清楚",
+        "幫你省下自己繳學費的時間"
+      ],
+      "spoken_clauses": [
+        "這套工具用起來真的會上癮",
+        "但我必須很誠實地提醒你",
+        "只要讓AI接管真實瀏覽器",
+        "安全防線絕不能偷懶",
+        "我這幾週高頻實測下來",
+        "自己親手踩過三個滿痛的坑",
+        "今天一次攤開講清楚",
+        "幫你省下自己繳學費的時間"
+      ],
+      "spoken_paragraph": "這套工具用起來真的會上癮，但我必須很誠實地提醒你：只要讓AI接管真實瀏覽器，安全防線絕不能偷懶！我這幾週高頻實測下來，自己親手踩過三個滿痛的坑，今天一次攤開講清楚，幫你省下自己繳學費的時間。",
+      "visual_title": "瀏覽器接管三大安全地雷",
+      "visual_subtitle": "高頻實測踩過的痛點總整理，先築防線再開工",
+      "badge_text": "真實瀏覽器操作必守底線",
+      "nodes": [
+        {
+          "label": "主力環境裸奔",
+          "sub": "直連日常瀏覽器恐洩漏正式帳密",
+          "tag": "誤區一",
+          "metric": "30 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "雜訊塞爆脈絡",
+          "sub": "全量網路與 DOM 倒給模型害降智",
+          "tag": "誤區二",
+          "metric": "604 HN pts",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "寫入缺乏把關",
+          "sub": "付款刪資料前沒停頓恐誤觸事故",
+          "tag": "誤區三",
+          "metric": "62,519 ★",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "安全防線不能偷懶",
+      "callout_body": "讓 AI 操作真實瀏覽器前，務必先避開這三個高風險誤區",
+      "code_lines": [
+        "# 安全檢核三大面向",
+        "1. Profile Isolation  2. Context Filter  3. Human Gate"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個大誤區",
+        "就是貪方便直接把 MCP 接到你的主力 Chrome",
+        "還把所有權限全開",
+        "你平常瀏覽器裡登著雲端後台跟正式帳號",
+        "萬一 AI 誤讀網頁惡意提示或點錯鈕",
+        "等於直接把家裡大門鑰匙整串交給陌生人"
+      ],
+      "spoken_clauses": [
+        "第一個大誤區",
+        "就是貪方便直接把MCP接到你的主力Chrome",
+        "還把所有權限全開",
+        "你平常瀏覽器裡登著雲端後台跟正式帳號",
+        "萬一AI誤讀網頁惡意提示或點錯鈕",
+        "等於直接把家裡大門鑰匙整串交給陌生人"
+      ],
+      "spoken_paragraph": "第一個大誤區，就是貪方便直接把MCP接到你的主力Chrome，還把所有權限全開！你平常瀏覽器裡登著雲端後台跟正式帳號，萬一AI誤讀網頁惡意提示或點錯鈕，等於直接把家裡大門鑰匙整串交給陌生人。",
+      "visual_title": "誤區一：直連主力瀏覽器",
+      "visual_subtitle": "正式帳號與雲端後台裸奔，誤點或注入風險極高",
+      "badge_text": "大忌：主力 Chrome 權限全開",
+      "nodes": [
+        {
+          "label": "主力 Chrome",
+          "sub": "長期登入所有個人與工作正式帳號",
+          "tag": "高敏環境",
+          "metric": "604 HN pts",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "雲端正式後台",
+          "sub": "握有正式資料庫與帳務操作權限",
+          "tag": "核心資產",
+          "metric": "62,519 ★",
+          "icon": "aws",
+          "trend": "down"
+        },
+        {
+          "label": "網頁惡意提示",
+          "sub": "頁面隱藏指令恐誘騙 AI 亂操作",
+          "tag": "注入風險",
+          "metric": "5,270 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "權限全開失控",
+          "sub": "未做隔離等於整串鑰匙交給別人",
+          "tag": "爆炸半徑大",
+          "metric": "92%",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別交出大門鑰匙",
+      "callout_body": "網頁提示詞注入或手滑點擊，都可能直接危及正式後台",
+      "code_lines": [
+        "# 危險示範：切勿直接掛載日常個人 Profile",
+        "BAD: --user-data-dir=~/Chrome/Default"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實很簡單",
+        "只要守住環境隔離這條底線",
+        "啟動時一律開獨立的測試 Chrome 設定檔",
+        "裡面只登假資料跟測試帳號",
+        "目標網域也鎖死在 localhost 或測試站",
+        "就算 AI 手滑亂點",
+        "爆炸半徑也只留在沙盒裡"
+      ],
+      "spoken_clauses": [
+        "解法其實很簡單",
+        "只要守住環境隔離這條底線",
+        "啟動時一律開獨立的測試Chrome設定檔",
+        "裡面只登假資料跟測試帳號",
+        "目標網域也鎖死在localhost或測試站",
+        "就算AI手滑亂點",
+        "爆炸半徑也只留在沙盒裡"
+      ],
+      "spoken_paragraph": "解法其實很簡單，只要守住環境隔離這條底線。啟動時一律開獨立的測試Chrome設定檔，裡面只登假資料跟測試帳號，目標網域也鎖死在localhost或測試站。就算AI手滑亂點，爆炸半徑也只留在沙盒裡！",
+      "visual_title": "防線一：測試環境沙盒隔離",
+      "visual_subtitle": "獨立 Chrome 設定檔搭測試帳號，網域鎖死本機與測試站",
+      "badge_text": "只登假帳號 + 鎖定 localho",
+      "nodes": [
+        {
+          "label": "獨立設定檔",
+          "sub": "啟動專屬測試 Chrome 不碰主力資料",
+          "tag": "環境隔離",
+          "metric": "62,519 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "假資料測試帳",
+          "sub": "裡面僅登入專用測試帳號與假資料",
+          "tag": "憑證降級",
+          "metric": "5,270 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "網域鎖死本機",
+          "sub": "限制只能存取 localhost 與測試站",
+          "tag": "白名單",
+          "metric": "92%",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "沙盒安全邊界",
+          "sub": "就算誤操作也完全不影響線上服務",
+          "tag": "可控風險",
+          "metric": "7 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "鎖住爆炸半徑",
+      "callout_body": "環境完全隔離在測試沙盒，AI 手滑亂點也不傷及正式環境",
+      "code_lines": [
+        "chrome --user-data-dir=/tmp/chrome-test-profile",
+        "--allowed-origins=http://localhost:3000"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個坑，是把整包網路紀錄跟整頁 DOM 全倒給模型",
+        "瞬間塞爆 Context 直接降智",
+        "這就像你只想知道哪條水管漏水",
+        "卻把整棟大樓的監視器錄影全搬到師傅桌上",
+        "他看沒十分鐘就頭昏眼花",
+        "根本抓不到重點"
+      ],
+      "spoken_clauses": [
+        "第二個坑，是把整包網路紀錄跟整頁DOM全倒給模型",
+        "瞬間塞爆Context直接降智",
+        "這就像你只想知道哪條水管漏水",
+        "卻把整棟大樓的監視器錄影全搬到師傅桌上",
+        "他看沒十分鐘就頭昏眼花",
+        "根本抓不到重點"
+      ],
+      "spoken_paragraph": "第二個坑，是把整包網路紀錄跟整頁DOM全倒給模型，瞬間塞爆Context直接降智！這就像你只想知道哪條水管漏水，卻把整棟大樓的監視器錄影全搬到師傅桌上，他看沒十分鐘就頭昏眼花，根本抓不到重點。",
+      "visual_title": "誤區二：全量雜訊塞爆脈絡",
+      "visual_subtitle": "把整包網路與 DOM 倒給模型，抓不到重點直接降智",
+      "badge_text": "Context 過載導致除錯失準",
+      "nodes": [
+        {
+          "label": "整包網路紀錄",
+          "sub": "塞滿圖片字型與追蹤碼等無關請求",
+          "tag": "雜訊過多",
+          "metric": "5,270 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "全頁 DOM",
+          "sub": "數千行節點標籤直接灌爆脈絡視窗",
+          "tag": "體積龐大",
+          "metric": "塞爆 Context",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "模型判斷降智",
+          "sub": "關鍵報錯被雜訊淹沒導致修錯方向",
+          "tag": "品質下滑",
+          "metric": "7 ★",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "資訊過載反而降智",
+      "callout_body": "無差別餵入雜訊會淹沒真正報錯，徒增花費又抓不到元兇",
+      "code_lines": [
+        "# 反模式：無過濾直接傾倒整頁快照",
+        "BAD: dump_all_network() && dump_full_dom()"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "避開這個坑的訣竅",
+        "就是幫 AI 先做好資料過濾",
+        "我現在都會在指令裡明訂",
+        "只抓狀態碼 400 以上的失敗請求",
+        "略過圖片字型跟廣告雜訊",
+        "Lighthouse 也只留前 3 大瓶頸",
+        "直接省下超過 70% 的 Token"
+      ],
+      "spoken_clauses": [
+        "避開這個坑的訣竅",
+        "就是幫AI先做好資料過濾",
+        "我現在都會在指令裡明訂",
+        "只抓狀態碼四百以上的失敗請求",
+        "略過圖片字型跟廣告雜訊",
+        "Lighthouse也只留前三大瓶頸",
+        "直接省下超過百分之七十的Token"
+      ],
+      "spoken_paragraph": "避開這個坑的訣竅，就是幫AI先做好資料過濾。我現在都會在指令裡明訂，只抓狀態碼四百以上的失敗請求，略過圖片字型跟廣告雜訊，Lighthouse也只留前三大瓶頸，直接省下超過百分之七十的Token！",
+      "visual_title": "防線二：精準過濾除錯雜訊",
+      "visual_subtitle": "只抓 400 以上失敗請求與前 3 大瓶頸，省逾 70% Token",
+      "badge_text": "實測省下超過 70% Token",
+      "nodes": [
+        {
+          "label": "只抓 400 報錯",
+          "sub": "鎖定狀態碼 400 以上失敗 API 請求",
+          "tag": "精準鎖定",
+          "metric": "HTTP >= 400",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "略過靜態雜訊",
+          "sub": "直接忽略圖片、字型與廣告追蹤碼",
+          "tag": "過濾雜訊",
+          "metric": "7 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "留前 3 大瓶頸",
+          "sub": "Lighthouse 僅擷取最關鍵效能專案",
+          "tag": "聚焦核心",
+          "metric": "Top 3 瓶頸",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "省逾 70% 耗量",
+          "sub": "大幅壓縮脈絡體積同時降低費用",
+          "tag": "成本大減",
+          "metric": "-70% Token",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "減噪同時提升準度",
+      "callout_body": "幫 AI 先濾掉靜態資源與廣告，省錢又更快直指報錯元兇",
+      "code_lines": [
+        "# 指令過濾範本",
+        "filter: status>=400, ignore=[img,font,ads], lighthouse_top=3"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個最容易出大事的坑",
+        "是在送出表單、付款或刪除資料前",
+        "沒設人工確認關卡",
+        "像我們今天測的 SaaS 結帳頁",
+        "萬一誤連到真實金流又放任全自動點擊",
+        "它真的可能幫你連刷好幾筆真實訂單",
+        "到時候真的會哭笑不得"
+      ],
+      "spoken_clauses": [
+        "第三個最容易出大事的坑",
+        "是在送出表單、付款或刪除資料前",
+        "沒設人工確認關卡",
+        "像我們今天測的SaaS軟體服務結帳頁",
+        "萬一誤連到真實金流又放任全自動點擊",
+        "它真的可能幫你連刷好幾筆真實訂單",
+        "到時候真的會哭笑不得"
+      ],
+      "spoken_paragraph": "第三個最容易出大事的坑，是在送出表單、付款或刪除資料前，沒設人工確認關卡！像我們今天測的SaaS軟體服務結帳頁，萬一誤連到真實金流又放任全自動點擊，它真的可能幫你連刷好幾筆真實訂單，到時候真的會哭笑不得！",
+      "visual_title": "誤區三：高危寫入無把關",
+      "visual_subtitle": "放任全自動點擊結帳或刪資料，誤連真實金流恐釀災",
+      "badge_text": "嚴禁全自動觸發付款與刪除",
+      "nodes": [
+        {
+          "label": "自動送出表單",
+          "sub": "寫入資料庫或觸發外部通知不可逆",
+          "tag": "寫入風險",
+          "metric": "7 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "誤觸真實金流",
+          "sub": "測試環境設定失誤恐連刷正式訂單",
+          "tag": "財務風險",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪正式資料",
+          "sub": "點擊刪除鈕缺乏覆核恐釀資料滅失",
+          "tag": "資料風險",
+          "metric": "1,136 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "缺少人工關卡",
+          "sub": "全自動執行到底沒有煞車機制",
+          "tag": "流程缺口",
+          "metric": "95 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "不可逆操作必停頓",
+      "callout_body": "缺乏人工確認關卡，一旦誤接正式金流可能連刷真實訂單",
+      "code_lines": [
+        "# 高危動作清單（禁止無確認自動執行）",
+        "HIGH_RISK: submit_payment | delete_record | update_auth"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我強烈建議把動作分成兩級",
+        "看 Console、查網路",
+        "跑效能這類唯讀動作可以自動跑",
+        "只要牽涉送出表單、改帳密或付費 API",
+        "一律在 CLAUDE.md 寫死必須暫停",
+        "等你親口確認才能按下去"
+      ],
+      "spoken_clauses": [
+        "所以我強烈建議把動作分成兩級",
+        "看Console、查網路",
+        "跑效能這類唯讀動作可以自動跑",
+        "只要牽涉送出表單、改帳密或付費API",
+        "一律在Claude點MD寫死必須暫停",
+        "等你親口確認才能按下去"
+      ],
+      "spoken_paragraph": "所以我強烈建議把動作分成兩級：看Console、查網路、跑效能這類唯讀動作可以自動跑。只要牽涉送出表單、改帳密或付費API，一律在Claude點MD寫死必須暫停，等你親口確認才能按下去。",
+      "visual_title": "防線三：讀寫分級與人工確認",
+      "visual_subtitle": "唯讀診斷全自動，高危寫入於 CLAUDE.md 強制暫停",
+      "badge_text": "CLAUDE.md 寫死寫入確認鎖",
+      "nodes": [
+        {
+          "label": "唯讀自動放行",
+          "sub": "看 Console、查網路與跑效能全自動",
+          "tag": "第一級唯讀",
+          "metric": "1 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "高危寫入攔截",
+          "sub": "送表單、改帳密與付費 API 必停頓",
+          "tag": "第二級寫入",
+          "metric": "1,136 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "寫進規則檔",
+          "sub": "明文寫死在 CLAUDE.md 讓代理遵守",
+          "tag": "規範落地",
+          "metric": "95 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "親口確認執行",
+          "sub": "等你點頭授權後才真正按下送出",
+          "tag": "人工把關",
+          "metric": "555 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "唯讀放行寫入煞車",
+      "callout_body": "在專案規範裡劃清操作分級，兼顧排查速度與系統安全",
+      "code_lines": [
+        "# CLAUDE.md 安全規範",
+        "- Auto: console, network, lighthouse (read-only)",
+        "- Pause & Ask: submit, auth change, paid API"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "三個實測誤區與安全防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "把獨立設定檔、過濾雜訊跟寫入確認三道鎖扣好",
+        "Chrome DevTools MCP 就能用得又快又穩",
+        "最後一章我整理了",
+        "一套明天就能照著走的五步行動清單",
+        "順便跟你聊聊，怎麼把 AI 升級成你的隨身技術家教"
+      ],
+      "spoken_clauses": [
+        "把獨立設定檔、過濾雜訊跟寫入確認三道鎖扣好",
+        "Chrome DevTools MCP就能用得又快又穩",
+        "最後一章我整理了",
+        "一套明天就能照著走的五步行動清單",
+        "順便跟你聊聊，怎麼把AI升級成你的隨身技術家教"
+      ],
+      "spoken_paragraph": "把獨立設定檔、過濾雜訊跟寫入確認三道鎖扣好，Chrome DevTools MCP就能用得又快又穩。最後一章我整理了一套明天就能照著走的五步行動清單，順便跟你聊聊，怎麼把AI升級成你的隨身技術家教！",
+      "visual_title": "三道安全鎖與五步起手式",
+      "visual_subtitle": "扣好隔離、過濾與確認三把鎖，準備進入實戰清單",
+      "badge_text": "三鎖到位 → 明天立即上手",
+      "nodes": [
+        {
+          "label": "鎖一：獨立檔案",
+          "sub": "專屬測試 Chrome 與本機沙盒隔離",
+          "tag": "環境鎖",
+          "metric": "1,136 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "鎖二：過濾雜訊",
+          "sub": "只看 400 報錯與 Top 3 效能瓶頸",
+          "tag": "脈絡鎖",
+          "metric": "省 70%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "鎖三：寫入確認",
+          "sub": "高危動作寫死 CLAUDE.md 必先問你",
+          "tag": "權限鎖",
+          "metric": "555 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "五步行動清單",
+          "sub": "明天即可照表操作並養成技術家教",
+          "tag": "下一章節",
+          "metric": "5 步落地",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "安全落地再衝效率",
+      "callout_body": "三道防線扣穩後又快又安全，接著照五步清單直接上手",
+      "code_lines": [
+        "# 三道鎖總覽",
+        "1. 獨立設定檔  2. 過濾雜訊  3. 寫入確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想明天就上手",
+        "照這五步走最穩",
+        "第一步敲，claude mcp add chrome-devtools 裝好",
+        "並開一個獨立測試瀏覽器",
+        "第二步挑手邊最卡的本機網頁",
+        "先讓它唯讀抓一次 Console 紅字"
+      ],
+      "spoken_clauses": [
+        "如果你想明天就上手",
+        "照這五步走最穩",
+        "第一步敲，claude mcp add chrome devtools裝好",
+        "並開一個獨立測試瀏覽器",
+        "第二步挑手邊最卡的本機網頁",
+        "先讓它唯讀抓一次Console紅字"
+      ],
+      "spoken_paragraph": "如果你想明天就上手，照這五步走最穩！第一步敲claude mcp add chrome devtools裝好，並開一個獨立測試瀏覽器。第二步挑手邊最卡的本機網頁，先讓它唯讀抓一次Console紅字。",
+      "visual_title": "五步清單：步驟一與步驟二",
+      "visual_subtitle": "一行指令裝好 MCP 搭測試瀏覽器，先跑本機唯讀抓錯",
+      "badge_text": "Step 1–2：安裝隔離與首輪抓錯",
+      "nodes": [
+        {
+          "label": "裝好 MCP 套件",
+          "sub": "敲 claude mcp add 一行完成掛載",
+          "tag": "第一步",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "開啟測試瀏覽器",
+          "sub": "建立獨立測試設定檔隔離正式帳號",
+          "tag": "第一步",
+          "metric": "555 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "挑最卡本機頁",
+          "sub": "拿手邊正在開發的本機頁面實測",
+          "tag": "第二步",
+          "metric": "30 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "唯讀抓紅字",
+          "sub": "先不改碼只讓 AI 讀懂 Console 錯誤",
+          "tag": "第二步",
+          "metric": "604 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從唯讀紅字開始",
+      "callout_body": "先用本機測試頁唯讀掃一次紅字，零風險體會即時診斷",
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat",
+        "chrome --user-data-dir=/tmp/dev-test http://localhost:3000"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，把你剛測出來的除錯規則跟效能門檻寫進",
+        "CLAUDE.md，寫死送出表單前一定要先問你",
+        "第四步，等手動跑順 2 到 3 次後",
+        "再把常用驗收存成輕量 Skill",
+        "以後每次上線前只要 30 秒就能巡完"
+      ],
+      "spoken_clauses": [
+        "第三步，把你剛測出來的除錯規則跟效能門檻寫進",
+        "Claude點MD，寫死送出表單前一定要先問你",
+        "第四步，等手動跑順兩到三次後",
+        "再把常用驗收存成輕量Skill",
+        "以後每次上線前只要三十秒就能巡完"
+      ],
+      "spoken_paragraph": "第三步，把你剛測出來的除錯規則跟效能門檻寫進Claude點MD，寫死送出表單前一定要先問你。第四步，等手動跑順兩到三次後，再把常用驗收存成輕量Skill，以後每次上線前只要三十秒就能巡完！",
+      "visual_title": "五步清單：規則化與自動化",
+      "visual_subtitle": "除錯門檻寫入 CLAUDE.md，跑順後封裝成 30 秒巡檢 Skill",
+      "badge_text": "Step 3–4：規則沉澱 → 30",
+      "nodes": [
+        {
+          "label": "寫入專案規範",
+          "sub": "把除錯規則與效能門檻記進 CLAUDE.md",
+          "tag": "第三步",
+          "metric": "555 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "寫死送出確認",
+          "sub": "明訂送出表單與高危操作必先詢問",
+          "tag": "第三步",
+          "metric": "30 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "手動跑順驗證",
+          "sub": "重複實戰 2 到 3 次確認流程穩定",
+          "tag": "第四步",
+          "metric": "2–3 次實測",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "存成巡檢技能",
+          "sub": "封裝為輕量 Skill 上線前 30 秒巡完",
+          "tag": "第四步",
+          "metric": "30 秒巡檢",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先跑順再做封裝",
+      "callout_body": "手動驗證 2–3 次再存成輕量 Skill，每次上線 30 秒巡完",
+      "code_lines": [
+        "# 沉澱至專案設定與 Skill",
+        ".claude/CLAUDE.md -> 除錯規則與寫入確認",
+        ".claude/skills/pre-release-check/SKILL.md"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "第五步也是我最推薦的一步",
+        "千萬別只叫 AI 把 Bug 修完就關掉視窗",
+        "每次它用 DevTools MCP 找到元兇後",
+        "多追問一句為什麼會這樣、下次寫扣該怎麼避開",
+        "就能直接把它升級成你的隨身技術家教"
+      ],
+      "spoken_clauses": [
+        "第五步也是我最推薦的一步",
+        "千萬別只叫AI把Bug修完就關掉視窗",
+        "每次它用DevTools MCP找到元兇後",
+        "多追問一句為什麼會這樣、下次寫扣該怎麼避開",
+        "就能直接把它升級成你的隨身技術家教"
+      ],
+      "spoken_paragraph": "第五步也是我最推薦的一步：千萬別只叫AI把Bug修完就關掉視窗！每次它用DevTools MCP找到元兇後，多追問一句為什麼會這樣、下次寫扣該怎麼避開？就能直接把它升級成你的隨身技術家教。",
+      "visual_title": "五步清單：養成隨身技術家教",
+      "visual_subtitle": "修完 Bug 別急著關視窗，多問一句成因把經驗變實力",
+      "badge_text": "Step 5：除錯現場即最佳教材",
+      "nodes": [
+        {
+          "label": "鎖定報錯元兇",
+          "sub": "透過 DevTools MCP 抓出真實現場證據",
+          "tag": "實證基礎",
+          "metric": "30 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "追問根本原因",
+          "sub": "請 AI 用白話拆解為何會觸發這顆 Bug",
+          "tag": "第五步",
+          "metric": "604 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "總結預防寫法",
+          "sub": "問清楚下次寫碼該如何從源頭避開",
+          "tag": "隨身家教",
+          "metric": "62,519 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "多問一句換真功夫",
+      "callout_body": "追問報錯根因與預防寫法，讓每次除錯都累積個人功力",
+      "code_lines": [
+        "# 修完 Bug 後必加的追問提示",
+        "解釋剛剛的根因是什麼，以及下次寫程式該怎麼預防？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "尤其對剛入坑 Vibe Coding",
+        "的非技術背景朋友來說",
+        "這招的成長速度超級驚人",
+        "以前網頁一白屏或按鈕沒反應",
+        "連搜尋關鍵字都不知道怎麼打",
+        "現在有真實報錯當教材",
+        "每修好一次，你對網頁原理的理解就更扎實一分"
+      ],
+      "spoken_clauses": [
+        "尤其對剛入坑Vibe Coding",
+        "的非技術背景朋友來說",
+        "這招的成長速度超級驚人",
+        "以前網頁一白屏或按鈕沒反應",
+        "連搜尋關鍵字都不知道怎麼打",
+        "現在有真實報錯當教材",
+        "每修好一次，你對網頁原理的理解就更扎實一分"
+      ],
+      "spoken_paragraph": "尤其對剛入坑Vibe Coding的非技術背景朋友來說，這招的成長速度超級驚人！以前網頁一白屏或按鈕沒反應，連搜尋關鍵字都不知道怎麼打。現在有真實報錯當教材，每修好一次，你對網頁原理的理解就更扎實一分。",
+      "visual_title": "非技術人的實戰成長曲線",
+      "visual_subtitle": "從白屏不知如何發問，進化到看懂真實報錯建立觀念",
+      "badge_text": "Vibe Coding 新手躍升關鍵",
+      "nodes": [
+        {
+          "label": "白屏求助無門",
+          "sub": "以前按鈕沒反應連搜尋字都不會打",
+          "tag": "過去痛點",
+          "metric": "604 HN pts",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "現場報錯教材",
+          "sub": "直接用專案真實紅字與網路紀錄教學",
+          "tag": "實戰學習",
+          "metric": "62,519 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Vibe Coding",
+          "sub": "非工程背景也能邊做邊懂底層邏輯",
+          "tag": "新手友善",
+          "metric": "5,270 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "原理越修越穩",
+          "sub": "每解掉一顆 Bug 就累積一分系統觀",
+          "tag": "正向複利",
+          "metric": "92%",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實報錯最佳教材",
+      "callout_body": "不再卡在連關鍵字都不會查，每次修復都讓網頁觀念更扎實",
+      "code_lines": [
+        "Before: 網頁白屏 -> 不知怎麼查關鍵字 -> 卡死",
+        "After:  MCP 抓報錯 -> 白話解說根因 -> 理解網頁原理"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "我自己跑完這輪實測最大的感觸是",
+        "AI 寫扣正從盲猜階段跨進可驗證的閉環",
+        "以前常說 AI 寫得快但修 Bug 修到懷疑人生",
+        "現在把瀏覽器診斷權交給它",
+        "自己跑、自己量、自己驗收",
+        "整體品質真的穩很多"
+      ],
+      "spoken_clauses": [
+        "我自己跑完這輪實測最大的感觸是",
+        "AI寫扣正從盲猜階段跨進可驗證的閉環",
+        "以前常說AI寫得快但修Bug修到懷疑人生",
+        "現在把瀏覽器診斷權交給它",
+        "自己跑、自己量、自己驗收",
+        "整體品質真的穩很多"
+      ],
+      "spoken_paragraph": "我自己跑完這輪實測最大的感觸是，AI寫扣正從盲猜階段跨進可驗證的閉環。以前常說AI寫得快但修Bug修到懷疑人生，現在把瀏覽器診斷權交給它，自己跑、自己量、自己驗收，整體品質真的穩很多。",
+      "visual_title": "AI 開發跨進可驗證閉環",
+      "visual_subtitle": "交出瀏覽器診斷權，從寫快盲猜邁向自測自驗",
+      "badge_text": "自己跑・自己量・自己驗收",
+      "nodes": [
+        {
+          "label": "告別盲猜改碼",
+          "sub": "不再靠想像猜錯，改以實機證據決策",
+          "tag": "範式轉移",
+          "metric": "62,519 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "交出診斷權限",
+          "sub": "讓 AI 直接讀取 DevTools 與效能數據",
+          "tag": "關鍵拼圖",
+          "metric": "5,270 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自跑自量自驗",
+          "sub": "寫完即開頁面實測並驗證修復結果",
+          "tag": "完整閉環",
+          "metric": "92%",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "交付品質大穩",
+          "sub": "大幅減少改壞舊功能與反覆拉鋸時間",
+          "tag": "實測有感",
+          "metric": "7 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別盲猜修到崩潰",
+      "callout_body": "拿到真實瀏覽器回饋後，AI 產出程式碼的穩定度大幅提升",
+      "code_lines": [
+        "Loop: Write Code -> Run Chrome -> Inspect MCP -> Fix -> Verify"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "最後給你一個真心建議",
+        "AI 工具圈每週都有新東西",
+        "完全不用一次塞十幾個 MCP 進電腦",
+        "只要挑一個最常卡住你的網頁痛點",
+        "把 Chrome DevTools MCP 徹底用順手",
+        "光省下來的除錯時間就已經超有感"
+      ],
+      "spoken_clauses": [
+        "最後給你一個真心建議",
+        "AI工具圈每週都有新東西",
+        "完全不用一次塞十幾個MCP進電腦",
+        "只要挑一個最常卡住你的網頁痛點",
+        "把Chrome DevTools MCP徹底用順手",
+        "光省下來的除錯時間就已經超有感"
+      ],
+      "spoken_paragraph": "最後給你一個真心建議：AI工具圈每週都有新東西，完全不用一次塞十幾個MCP進電腦。只要挑一個最常卡住你的網頁痛點，把Chrome DevTools MCP徹底用順手，光省下來的除錯時間就已經超有感！",
+      "visual_title": "少即是多：先把一個用透",
+      "visual_subtitle": "別盲目追新塞滿十幾個 MCP，解決最大痛點最有感",
+      "badge_text": "聚焦 1 個高頻痛點就夠",
+      "nodes": [
+        {
+          "label": "拒塞滿工具箱",
+          "sub": "不必每週追新一次裝十幾個 MCP",
+          "tag": "剋制焦慮",
+          "metric": "5,270 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "鎖定單一痛點",
+          "sub": "先挑日常最常卡住你的網頁除錯點",
+          "tag": "精準切入",
+          "metric": "1 個痛點",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "徹底用順 MCP",
+          "sub": "熟用 Chrome DevTools MCP 省時超有",
+          "tag": "高回報",
+          "metric": "7 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "用順比裝多更重要",
+      "callout_body": "挑一個最常卡關的網頁問題，把 DevTools MCP 跑熟就值回票價",
+      "code_lines": [
+        "# 極簡主義 MCP 配置",
+        "active_mcp: [chrome-devtools]  # 先把這一個徹底用熟"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這裡我也很好奇",
+        "你平常做網頁或 Vibe Coding 時",
+        "最常被哪一種 Bug 折磨",
+        "是抓不到頭緒的 API 400 報錯、版面跑掉",
+        "還是效能分數拉不起來",
+        "歡迎在下面留言跟我分享",
+        "我都會看也會回"
+      ],
+      "spoken_clauses": [
+        "聊到這裡我也很好奇",
+        "你平常做網頁或Vibe Coding時",
+        "最常被哪一種Bug折磨",
+        "是抓不到頭緒的API四百報錯、版面跑掉",
+        "還是效能分數拉不起來",
+        "歡迎在下面留言跟我分享",
+        "我都會看也會回"
+      ],
+      "spoken_paragraph": "聊到這裡我也很好奇，你平常做網頁或Vibe Coding時，最常被哪一種Bug折磨？是抓不到頭緒的API四百報錯、版面跑掉，還是效能分數拉不起來？歡迎在下面留言跟我分享，我都會看也會回！",
+      "visual_title": "你最常被哪種 Bug 折磨？",
+      "visual_subtitle": "API 400、版面跑掉或效能卡關，歡迎留言一起討論",
+      "badge_text": "留言互動・每則必看必回",
+      "nodes": [
+        {
+          "label": "API 400 報錯",
+          "sub": "請求失敗卻抓不到參數與標頭頭緒",
+          "tag": "網路難題",
+          "metric": "HTTP 400",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "網頁版面跑掉",
+          "sub": "不同螢幕寬度破版或樣式意外覆蓋",
+          "tag": "切版痛點",
+          "metric": "7 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "效能分數卡關",
+          "sub": "載入緩慢但不知從哪砍肥大資源",
+          "tag": "效能瓶頸",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "留言分享你的痛點",
+      "callout_body": "告訴我你最常卡住的網頁狀況，下支實戰影片優先拆解",
+      "code_lines": [
+        "# 留言區三大常見苦主",
+        "A. API 400 報錯  |  B. 版面跑掉  |  C. 效能拉不起"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Chrome DevTools MCP, strictly no text or letters",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動清單與學習建議",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想拿這集用的 CLAUDE.md",
+        "範本跟巡檢 Skill",
+        "或是想跟一群在用 AI 實戰的夥伴交流",
+        "歡迎加入資訊欄裡的 Skool AI 實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想拿這集用的Claude點MD",
+        "範本跟巡檢Skill",
+        "或是想跟一群在用AI實戰的夥伴交流",
+        "歡迎加入資訊欄裡的Skool AI實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想拿這集用的Claude點MD範本跟巡檢Skill，或是想跟一群在用AI實戰的夥伴交流，歡迎加入資訊欄裡的Skool AI實戰營社群！記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "領取範本與加入實戰社群",
+      "visual_subtitle": "下載 CLAUDE.md 範本與巡檢 Skill，加入 Skool 實戰交流",
+      "badge_text": "Skool AI 實戰營 + 範本免",
+      "nodes": [
+        {
+          "label": "CLAUDE 範本",
+          "sub": "直接帶走本集寫死防線的專案規範",
+          "tag": "即拿即用",
+          "metric": "7 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "巡檢 Skill",
+          "sub": "複製貼上就能 30 秒跑完上線健檢",
+          "tag": "實戰腳本",
+          "metric": "30 秒巡檢",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與高頻用 AI 開發的實戰夥伴交流",
+          "tag": "實戰社群",
+          "metric": "1,136 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "支援頻道持續產出第一手硬核實測",
+          "tag": "下集再見",
+          "metric": "95 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱持續實戰",
+      "callout_body": "資訊欄直接拿本集範本並加入社群，我們下支影片見",
+      "code_lines": [
+        "# 資訊欄資源包",
+        "- CLAUDE.md 安全除錯範本",
+        "- pre-release 巡檢 Skill",
+        "- Skool AI 實戰營社群"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "一行指令直連 DevTools MCP！AI 自動除錯調效能 #Shorts",
+  "short_hook_banner": "一行除錯實測",
+  "short_cta_target_title": "Chrome DevTools MCP 實戰教學：瀏覽器除錯調效能",
+  "short_description": "實測 Google 官方開源 Chrome DevTools MCP！一行指令讓 Claude Code 直讀紅字、抓 400 請求並跑 Lighthouse，結帳頁 61 分拉到 94 分，附避坑防線。",
+  "short_hashtags": [
+    "#ChromeDevToolsMCP",
+    "#ClaudeCode",
+    "#VibeCoding",
+    "#AIAgent"
+  ],
+  "pinned_comment_question": "你平常請 AI 除錯網頁，目前都怎麼餵報錯資訊？有試過讓 MCP 直接進瀏覽器抓錯嗎？留言聊聊！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "一行指令裝好 DevTools MCP",
+        "每天省下半小時狂按 F12"
+      ],
+      "spoken_clauses": [
+        "一行指令裝好DevTools MCP",
+        "每天省下半小時狂按F十二"
+      ],
+      "spoken_paragraph": "一行指令裝好DevTools MCP，每天省下半小時狂按F十二！",
+      "headline": "一行直連瀏覽器",
+      "sub_caption": "免再手動按 F12 狂截圖報錯",
+      "highlight_badge": "省下 30 分鐘",
+      "nodes": [
+        {
+          "label": "終端機單行安裝",
+          "sub": "敲一行指令立刻完成掛載設定",
+          "tag": "步驟 1",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "DevTools MCP",
+          "sub": "標準協定打通終端與瀏覽器",
+          "tag": "核心",
+          "metric": "5,270 Forks",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "省半切窗時間",
+          "sub": "免手動來回複製畫面與報錯",
+          "tag": "實測",
+          "metric": "-50% 切換",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat",
+        "MCP server chrome-devtools connected"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "stocks",
+      "clauses": [
+        "Google 官方開源 62,519 顆星",
+        "像直插車廠診斷電腦"
+      ],
+      "spoken_clauses": [
+        "Google官方開源六萬兩千五百一十九顆星",
+        "像直插車廠診斷電腦"
+      ],
+      "spoken_paragraph": "Google官方開源六萬兩千五百一十九顆星，像直插車廠診斷電腦！",
+      "headline": "官方 6.2 萬星",
+      "sub_caption": "像車廠直插電腦自讀故障碼",
+      "highlight_badge": "62,519 顆星",
+      "nodes": [
+        {
+          "label": "DevTools MCP",
+          "sub": "進終端機敲指令之前，先花 2 分鐘",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Chrome",
+          "sub": "好，動手安裝前先檢查 2 個基本條",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "CLAUDE.md 與除",
+          "sub": "跑通第一個除錯確實很有成就感，但",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "1. Principle & Setup  2. Checkout Fix & CLAUDE.md",
+        "3. Skills & Compare   4. 3 Pitfalls & 5-Step Checklist"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "我實測 SaaS 結帳頁改版",
+        "AI 直接抓出 400 報錯原因"
+      ],
+      "spoken_clauses": [
+        "我實測SaaS軟體服務結帳頁改版",
+        "AI直接抓出四百報錯原因"
+      ],
+      "spoken_paragraph": "我實測SaaS軟體服務結帳頁改版，AI直接抓出四百報錯原因。",
+      "headline": "直讀 400 報錯",
+      "sub_caption": "自動抓出結帳按鈕卡死元兇",
+      "highlight_badge": "實戰直擊",
+      "nodes": [
+        {
+          "label": "修改程式碼",
+          "sub": "根據實地報錯精準調整前端邏輯",
+          "tag": "Step 1",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動重整網頁",
+          "sub": "免等人工按 F5 立刻載入新版",
+          "tag": "Step 2",
+          "metric": "1,136 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "再點結帳複測",
+          "sub": "重新走一遍核心按鈕確認不死當",
+          "tag": "Step 3",
+          "metric": "95 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Loop: Edit Code -> Reload Page -> Click Checkout -> Verify 0 Err"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "再自動跑 Lighthouse",
+        "效能從 61 分拉到 94 分"
+      ],
+      "spoken_clauses": [
+        "再自動跑Lighthouse",
+        "效能從六十一分拉到九十四分"
+      ],
+      "spoken_paragraph": "再自動跑Lighthouse，效能從六十一分拉到九十四分！",
+      "headline": "效能飆到 94",
+      "sub_caption": "自動跑完前後驗收效能報表",
+      "highlight_badge": "61 → 94",
+      "nodes": [
+        {
+          "label": "10 秒快速破案",
+          "sub": "終端機直接列出完整錯誤定位",
+          "tag": "效率",
+          "metric": "< 10 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Console 崩潰",
+          "sub": "抓到讀取未定義屬性的紅字錯誤",
+          "tag": "真兇 1",
+          "metric": "92%",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "API 回傳 400",
+          "sub": "前端把方案代號錯送成空字串",
+          "tag": "真兇 2",
+          "metric": "HTTP 400",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "Console: TypeError: Cannot read properties of undefined",
+        "Network: POST /api/checkout -> 400 { planCode: '' }"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "包成 Skills 或用 Antigravity 2.0",
+        "一鍵巡檢"
+      ],
+      "spoken_clauses": [
+        "包成Skills或用Antigravity兩點零",
+        "一鍵巡檢"
+      ],
+      "spoken_paragraph": "包成Skills或用Antigravity兩點零，一鍵巡檢！",
+      "headline": "一鍵自動巡檢",
+      "sub_caption": "支援 Skills 與預載外掛組合",
+      "highlight_badge": "自動化",
+      "nodes": [
+        {
+          "label": "禁用日常帳號",
+          "sub": "切勿拿平時登入銀行與信箱的瀏覽器測",
+          "tag": "安全紅線",
+          "metric": "30 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "核發臨時鑰匙",
+          "sub": "只開放測試所需最小權限，不交保險箱",
+          "tag": "權限控管",
+          "metric": "604 HN pts",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "開獨立測試檔",
+          "sub": "專設測試用 Chrome 設定檔與虛擬帳號",
+          "tag": "環境隔離",
+          "metric": "62,519 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Launch isolated Chrome profile for DevTools MCP",
+        "chrome --user-data-dir=/tmp/mcp-test-profile --remote-debugging-"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "除錯用 Claude Code 配它",
+        "重構交給 Codex 最順手"
+      ],
+      "spoken_clauses": [
+        "除錯用Claude Code配它",
+        "重構交給Codex最順手"
+      ],
+      "spoken_paragraph": "除錯用Claude Code配它，重構交給Codex最順手！",
+      "headline": "工具黃金分工",
+      "sub_caption": "Claude 除錯加 Codex 重構",
+      "highlight_badge": "生態搭配",
+      "nodes": [
+        {
+          "label": "一號分身改碼",
+          "sub": "專注修復前端結帳按鈕鎖死的邏輯錯誤",
+          "tag": "Subagent 1",
+          "metric": "1,136 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "二號掛機待命",
+          "sub": "同步掛載 DevTools MCP 監看頁面變化",
+          "tag": "Subagent 2",
+          "metric": "95 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "存檔秒速重測",
+          "sub": "程式碼一存檔立刻重跑驗證並回傳數據",
+          "tag": "即時回饋",
+          "metric": "555 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Parallel Subagent Workflow",
+        "Agent-1 (Coder): patch disabled checkout button",
+        "Agent-2 (QA/MCP): watch save -> re-run DevTools check"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "但千萬別接主力瀏覽器",
+        "一定要開獨立測試檔，鎖死本機環境"
+      ],
+      "spoken_clauses": [
+        "但千萬別接主力瀏覽器",
+        "一定要開獨立測試檔，鎖死本機環境"
+      ],
+      "spoken_paragraph": "但千萬別接主力瀏覽器！一定要開獨立測試檔，鎖死本機環境。",
+      "headline": "避坑一：環境隔離",
+      "sub_caption": "絕不用正式帳號開全權限",
+      "highlight_badge": "安全防線",
+      "nodes": [
+        {
+          "label": "接管手邊分頁",
+          "sub": "v1.15.0 支援直接接手已開啟的",
+          "tag": "v1.15.0",
+          "metric": "2026-12",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "專治偶發異常",
+          "sub": "遇到難重現的偶發 Bug 直接現場進駐排",
+          "tag": "即時接手",
+          "metric": "7 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "社群衍生分支",
+          "sub": "開源生態長出 ghostframe-mcp 等特化",
+          "tag": "ghostframe",
+          "metric": "7 ★ Fork",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Release chrome-devtools-mcp v1.15.0 (2026-12-02)",
+        "git clone <fork-url> ~/Documents/ghostframe-mcp",
+        "npm install && npm run build"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "第二坑別餵整包封包",
+        "只留 400 錯誤能省 70% Token"
+      ],
+      "spoken_clauses": [
+        "第二坑別餵整包封包",
+        "只留四百錯誤能省百分之七十Token"
+      ],
+      "spoken_paragraph": "第二坑別餵整包封包，只留四百錯誤能省百分之七十Token！",
+      "headline": "避坑二：過濾雜訊",
+      "sub_caption": "避免塞爆 Context 導致降智",
+      "highlight_badge": "省 70%",
+      "nodes": [
+        {
+          "label": "主力 Chrome",
+          "sub": "長期登入所有個人與工作正式帳號",
+          "tag": "高敏環境",
+          "metric": "604 HN pts",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "雲端正式後台",
+          "sub": "握有正式資料庫與帳務操作權限",
+          "tag": "核心資產",
+          "metric": "62,519 ★",
+          "icon": "aws",
+          "trend": "down"
+        },
+        {
+          "label": "網頁惡意提示",
+          "sub": "頁面隱藏指令恐誘騙 AI 亂操作",
+          "tag": "注入風險",
+          "metric": "5,270 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範：切勿直接掛載日常個人 Profile",
+        "BAD: --user-data-dir=~/Chrome/Default"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "第三坑最關鍵：送出或付款前",
+        "必須寫死人工確認才能按下去"
+      ],
+      "spoken_clauses": [
+        "第三坑最關鍵：送出或付款前",
+        "必須寫死人工確認才能按下去"
+      ],
+      "spoken_paragraph": "第三坑最關鍵：送出或付款前，必須寫死人工確認才能按下去！",
+      "headline": "避坑三：人工確認",
+      "sub_caption": "送出表單與付費動作一律先暫停",
+      "highlight_badge": "最後防線",
+      "nodes": [
+        {
+          "label": "裝好 MCP 套件",
+          "sub": "敲 claude mcp add 一行完成掛載",
+          "tag": "第一步",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "開啟測試瀏覽器",
+          "sub": "建立獨立測試設定檔隔離正式帳號",
+          "tag": "第一步",
+          "metric": "555 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "挑最卡本機頁",
+          "sub": "拿手邊正在開發的本機頁面實測",
+          "tag": "第二步",
+          "metric": "30 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "claude mcp add chrome-devtools -- npx -y chrome-devtools-mcp@lat",
+        "chrome --user-data-dir=/tmp/dev-test http://localhost:3000"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想拿完整設定與實測模板",
+        "點擊左下角關聯影片，看 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "想拿完整設定與實測模板",
+        "點擊左下角關聯影片，看十五分鐘拆解"
+      ],
+      "spoken_paragraph": "想拿完整設定與實測模板？點擊左下角關聯影片，看十五分鐘拆解！",
+      "headline": "看完整 15 分鐘",
+      "sub_caption": "點擊左下角看安裝與避坑全攻略",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "CLAUDE 範本",
+          "sub": "直接帶走本集寫死防線的專案規範",
+          "tag": "即拿即用",
+          "metric": "7 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "巡檢 Skill",
+          "sub": "複製貼上就能 30 秒跑完上線健檢",
+          "tag": "實戰腳本",
+          "metric": "30 秒巡檢",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與高頻用 AI 開發的實戰夥伴交流",
+          "tag": "實戰社群",
+          "metric": "1,136 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 資訊欄資源包",
+        "- CLAUDE.md 安全除錯範本",
+        "- pre-release 巡檢 Skill"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Chrome",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
