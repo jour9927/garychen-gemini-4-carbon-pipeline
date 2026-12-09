@@ -1,0 +1,61 @@
+{
+  "episode_id": "ricky_20261209_183001_chrome_devtools_mcp_",
+  "uploaded_at": "2026-12-09T11:33:44.458403+00:00",
+  "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+  "channel_title": "Ricky Huang",
+  "channel_custom_url": "@rickyhuang-g9l",
+  "long": {
+    "video_id": "kdyn5twmhVs",
+    "url": "https://www.youtube.com/watch?v=kdyn5twmhVs",
+    "title": "Chrome DevTools MCP 實戰教學：瀏覽器除錯調效能",
+    "category_id": "27",
+    "tags_count": 24,
+    "privacy_status": "private",
+    "publish_at": "2026-12-10T02:45:00Z",
+    "thumbnail_applied": true,
+    "thumbnail_status": "applied",
+    "caption": {
+      "status": "applied",
+      "caption_id": "AUieDaa8xAmx4hd2C6Op9a-wpMhalpLj8U8-Ru-wTuggMpeztxG4tfmZVvYfdIemph8",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/long_subtitles.vtt"
+    },
+    "sha256": "ad2c3f3f7310472f52edda07b40b8bb8a21a5770bae86ce1f718487fe66545e8",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/rickyhuang_long.mp4",
+    "playlist": {
+      "status": "added",
+      "playlist_id": "PLThTdsRqheQ8",
+      "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+    },
+    "engagement_comment": {
+      "status": "deferred_private",
+      "comment_text": "💬 你平常請 AI 除錯網頁，目前都怎麼餵報錯資訊？有試過讓 MCP 直接進瀏覽器抓錯嗎？留言聊聊！\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "short": {
+    "video_id": "lZM_EAdvygk",
+    "url": "https://www.youtube.com/watch?v=lZM_EAdvygk",
+    "title": "一行指令直連 DevTools MCP！AI 自動除錯調效能 #Shorts",
+    "category_id": "27",
+    "tags_count": 25,
+    "privacy_status": "private",
+    "publish_at": "2026-12-10T02:45:00Z",
+    "thumbnail_applied": false,
+    "thumbnail_status": "none",
+    "caption": {
+      "status": "applied",
+      "caption_id": "AUieDaapr0aHHOv85EJSdoKgoCRbIw-9Cfpnl2s1mYfNKsBpsPT5BVd3kzqFlvTUtMg",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/short_subtitles.vtt"
+    },
+    "sha256": "b4d0dba0e7f3cd9dd825e72ac5394663a6608ccbadb49938724574b8cc4225b7",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261209_183001_chrome_devtools_mcp_/rickyhuang_short_funnel.mp4",
+    "funnel_comment": {
+      "status": "deferred_private",
+      "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=kdyn5twmhVs\n《Chrome DevTools MCP 實戰教學：瀏覽器除錯調效能》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "extras_checked_at": "2026-12-09T11:34:36.393971+00:00"
+}
