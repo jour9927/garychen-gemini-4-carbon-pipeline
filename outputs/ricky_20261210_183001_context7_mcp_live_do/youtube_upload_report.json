@@ -44,9 +44,18 @@
     "thumbnail_applied": false,
     "thumbnail_status": "none",
     "caption": {
-      "status": "pending"
+      "status": "applied",
+      "caption_id": "AUieDaYAj0UN9k5_JwAhqDQs5TFuG8Tr1sobmwUKkp8jBOZP-VPEVht_5dDmrSAAkfw",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/short_subtitles.vtt"
     },
     "sha256": "b12be636b37a261e2df498001d293e2f9359ed6375c771dda187165761c41385",
-    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/rickyhuang_short_funnel.mp4"
-  }
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/rickyhuang_short_funnel.mp4",
+    "funnel_comment": {
+      "status": "deferred_private",
+      "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=RZC_8_zlslo\n《Context7 MCP 新手教學：自動查最新文件不寫過時程式》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "extras_checked_at": "2026-12-10T11:24:39.241234+00:00"
 }
