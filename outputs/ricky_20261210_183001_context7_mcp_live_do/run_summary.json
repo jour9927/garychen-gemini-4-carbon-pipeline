@@ -1,0 +1,81 @@
+{
+  "episode_id": "ricky_20261210_183001_context7_mcp_live_do",
+  "episode_dir": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do",
+  "created_at": "2026-12-10T11:23:48.048174+00:00",
+  "pipeline_version": "v8_daily_new_only",
+  "upload_policy": "new_only",
+  "long_title": "Context7 MCP 新手教學：自動查最新文件不寫過時程式",
+  "short_title": "一行指令接 Context7 MCP，AI 不再寫過時程式 #Shorts",
+  "primary_keyword": "Context7 MCP",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "AI Agent 實戰教學｜Claude Code / MCP / 自動化",
+  "seo_score": 94,
+  "seo_grade": "A",
+  "long_mp4": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/rickyhuang_long.mp4",
+  "short_mp4": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/rickyhuang_short_funnel.mp4",
+  "thumbnail_png": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/thumbnail.png",
+  "publish_pack_md": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/youtube_publish_pack.md",
+  "long_duration_sec": 877.621,
+  "short_duration_sec": 42.005,
+  "beats_count": 64,
+  "cues_count": 380,
+  "sources_count": 5,
+  "live_screenshots_count": 18,
+  "llm_model": "gemini-4-neon-high",
+  "tts_backend": "b850_local:cuda:cosyvoice3_0.5b_zero_shot",
+  "image_backend": "b850_local:cuda:sdxl_base",
+  "compute_node": "b850_rtx_5070_ti_16gb",
+  "youtube_upload": {
+    "episode_id": "ricky_20261210_183001_context7_mcp_live_do",
+    "uploaded_at": "2026-12-10T11:23:48.200511+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "RZC_8_zlslo",
+      "url": "https://www.youtube.com/watch?v=RZC_8_zlslo",
+      "title": "Context7 MCP 新手教學：自動查最新文件不寫過時程式",
+      "category_id": "27",
+      "tags_count": 24,
+      "privacy_status": "private",
+      "publish_at": "2026-12-11T02:45:00Z",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaYDf3yNHp-PE_yo27kZiNrsF_DBa7Tl5o4KxYAeV8j2W85dQSvN2anMhzOe0cs",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/long_subtitles.vtt"
+      },
+      "sha256": "855abf28c1357deb901237650ee198e9d6e643b4f40103489c8c8eba5772e263",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/rickyhuang_long.mp4",
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      },
+      "engagement_comment": {
+        "status": "deferred_private",
+        "comment_text": "💬 你平常寫程式最常遇到哪個套件被 AI 寫成過時語法？留言分享你最想用 Context7 救的專案！\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "short": {
+      "video_id": "Ptp5_4kHYdY",
+      "url": "https://www.youtube.com/watch?v=Ptp5_4kHYdY",
+      "title": "一行指令接 Context7 MCP，AI 不再寫過時程式 #Shorts",
+      "category_id": "27",
+      "tags_count": 25,
+      "privacy_status": "private",
+      "publish_at": "2026-12-11T02:45:00Z",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "pending"
+      },
+      "sha256": "b12be636b37a261e2df498001d293e2f9359ed6375c771dda187165761c41385",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/rickyhuang_short_funnel.mp4"
+    }
+  }
+}
