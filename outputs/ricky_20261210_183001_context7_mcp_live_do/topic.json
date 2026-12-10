@@ -1,0 +1,18 @@
+{
+  "topic_id": "context7_mcp_live_docs",
+  "title": "Context7 MCP 新手教學：終結 AI 寫出過時 API 程式碼的最強外掛！",
+  "primary_entity": "Context7",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "用 Vibe Coding 寫專案最常遇到 AI 滿口胡言，寫出一堆兩年前早就改版的套件寫法，跑起來全是報錯；裝上開源爆紅的 Context7 MCP 後，每次寫程式前自動抓取最新官方文件，一次把幻覺降到最低。",
+  "why_now": "Context7 成為 Claude Code 與 Cursor 開發者解決過時文件幻覺的必裝 MCP 工具",
+  "score": 90.4,
+  "seed_queries": [
+    "upstash/context7",
+    "context7 mcp claude code docs"
+  ],
+  "seed_urls": [
+    "https://github.com/upstash/context7"
+  ],
+  "tickers": []
+}

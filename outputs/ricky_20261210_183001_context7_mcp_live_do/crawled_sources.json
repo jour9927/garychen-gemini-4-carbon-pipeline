@@ -1,0 +1,184 @@
+[
+  {
+    "source_id": "S1",
+    "title": "upstash/context7 (66,199 ★)",
+    "url": "https://github.com/upstash/context7",
+    "domain": "github.com",
+    "published_date": "2026-12-10",
+    "retrieved_at": "2026-12-10T10:30:07Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 upstash/context7：66,199 Stars、3,335 Forks（主要語言 TypeScript）",
+      "官方定位：Context7 Platform -- Up-to-date docs for AI agents",
+      "最新正式版本 ctx7@0.13.3（發布於 2026-12-09）",
+      "Context7 - Up-to-date Docs for AI Agents",
+      "LLMs rely on outdated or generic information about the libraries you use. You get:",
+      "- ❌ Code examples are outdated and based on year-old training data",
+      "- ❌ Hallucinated APIs that don't even exist"
+    ],
+    "metrics": [
+      "66,199 ★",
+      "3,335 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "Works in two modes:",
+      "> [!NOTE]",
+      "The slash syntax tells Context7 exactly which library to load docs for.",
+      "Context7 will automatically match the appropriate version.",
+      "- **Cursor**: `Cursor Settings > Rules`",
+      "- **Claude Code**: `CLAUDE.md`",
+      "- Or the equivalent in your coding agent",
+      "**Example rule:**"
+    ],
+    "pr_or_issue_items": [
+      "#4111 docs: document the MCP feedback tab ",
+      "#4110 CTX7-4470: Docs after the Library Ow",
+      "#4109 CTX7-4468: Document AD FS group clai",
+      "#4105 CTX7-4459: Simplify the on-prem 2.1.",
+      "#4104 docs: document the llms.txt fallback",
+      "#4103 docs: 1 review fix for #4094 (gramma"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 upstash/context7：66,199 Stars、3,335 Forks（主要語言 TypeScript） | 官方定位：Context7 Platform -- Up-to-date docs for AI agents | 最新正式版本 ctx7@0.13.3（發布於 2026-12-09） | Context7 - Up-to-date Docs for AI Agents"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Context7 - Up-to-date docs for AI agents",
+    "url": "https://context7.com",
+    "domain": "context7.com",
+    "published_date": "2026-12-10",
+    "retrieved_at": "2026-12-10T10:30:07Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Context7 - Up-to-date docs for AI agents",
+      "Get the latest docs into Claude, Codex, Cursor and other agents. Context7 serves current, version-specific docs and code examples for any library.",
+      "Get the latest docs into Claude, Codex, Cursor and other agents",
+      "Explore all Libraries. Find Exactly What You Need."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Get the latest docs into Claude, Codex, Cursor and other agents Explore all Libraries. Find Exactly What You Need."
+  },
+  {
+    "source_id": "S3",
+    "title": "upstash/context7-vscode-extension (40 ★)",
+    "url": "https://github.com/upstash/context7-vscode-extension",
+    "domain": "github.com",
+    "published_date": "2026-06-12",
+    "retrieved_at": "2026-12-10T10:30:08Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 upstash/context7-vscode-extension（40 Stars / 12 Forks）",
+      "Context7 MCP Server for VS Code",
+      "- Up-to-date Documentation: Pulls version-specific documentation and code examples straight from the source into your AI assistant's context"
+    ],
+    "metrics": [
+      "40 ★",
+      "12 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "| Setting | Description |",
+      "|---------|-------------|"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 upstash/context7-vscode-extension（40 Stars / 12 Forks） | Context7 MCP Server for VS Code | - Up-to-date Documentation: Pulls version-specific documentation and code examples straight from the source into your AI assistant's context"
+  },
+  {
+    "source_id": "S4",
+    "title": "marckrenn/rtfmbro-mcp (93 ★)",
+    "url": "https://github.com/marckrenn/rtfmbro-mcp",
+    "domain": "github.com",
+    "published_date": "2025-06-19",
+    "retrieved_at": "2026-12-10T10:30:12Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 marckrenn/rtfmbro-mcp（93 Stars / 10 Forks）",
+      "rtfmbro provides always-up-to-date, version-specific package documentation as context for coding agents. An alternative to context7",
+      "rtfmbro provides always-up-to-date, version-specific package documentation as context for coding agents. An alternative to context7.",
+      "Demonstration of rtfmbro in use, fetching a specific version (3.1.1) of Flask's readme and docs."
+    ],
+    "metrics": [
+      "93 ★",
+      "10 Forks",
+      "Python"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 marckrenn/rtfmbro-mcp（93 Stars / 10 Forks） | rtfmbro provides always-up-to-date, version-specific package documentation as context for coding agents. An alternative to context7 | rtfmbro provides always-up-to-date, version-specific package documentation as context for coding agents. An alternative to context7. | Demonstration of rtfmbro in use, fetching a specific version (3.1.1) of Flask's readme and docs."
+  },
+  {
+    "source_id": "S5",
+    "title": "jamesarslan/local-ai-coding-setup (22 ★)",
+    "url": "https://github.com/jamesarslan/local-ai-coding-setup",
+    "domain": "github.com",
+    "published_date": "2026-10-31",
+    "retrieved_at": "2026-12-10T10:30:13Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S5_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 jamesarslan/local-ai-coding-setup（22 Stars / 4 Forks）",
+      "Local AI coding pipeline on an RTX 5090: llama.cpp, Qwen3.5/3.6 MoE, Gemma 4, TurboQuant KV, OpenCode, Claude Code, MCP. 188 t/s (Qwen3.5-35",
+      "Local AI Coding Pipeline — RTX 5090 + Cloud GPU + Qwen3.6 + TurboQuant",
+      "An AI coding setup spanning two machines:"
+    ],
+    "metrics": [
+      "22 ★",
+      "4 Forks",
+      "Shell"
+    ],
+    "code_or_commands": [
+      "bash scripts/setup.sh",
+      "cd your-project && opencode",
+      "┌─────────────────────────────────────────────────────┐",
+      "│   Prompt Processing (tokens/s)                      │",
+      "│                                                     │",
+      "│   Qwen3.5 TurboQuant ██████████████   5,623         │",
+      "│   Qwen3.5 Mainline   ███████████     4,291          │",
+      "│   Gemma 4 Mainline   ████████        1,954          │"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 jamesarslan/local-ai-coding-setup（22 Stars / 4 Forks） | Local AI coding pipeline on an RTX 5090: llama.cpp, Qwen3.5/3.6 MoE, Gemma 4, TurboQuant KV, OpenCode, Claude Code, MCP. 188 t/s (Qwen3.5-35 | Local AI Coding Pipeline — RTX 5090 + Cloud GPU + Qwen3.6 + TurboQuant | An AI coding setup spanning two machines:"
+  }
+]
