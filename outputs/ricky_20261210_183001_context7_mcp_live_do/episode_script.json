@@ -1,0 +1,6344 @@
+{
+  "episode_id": "ricky_20261210_183001_context7_mcp_live_do",
+  "title": "Context7 MCP 新手教學：自動查最新文件不寫過時程式",
+  "thumbnail_line1": "6.6萬星外掛",
+  "thumbnail_line2": "告別舊版報錯",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Context7 MCP",
+  "secondary_keywords": [
+    "context7",
+    "context7 claude code",
+    "context7 codex",
+    "context7 mcp claude code",
+    "context7 mcp vscode",
+    "Context7 安裝教學",
+    "Claude Code MCP 設定",
+    "Vibe Coding 減少幻覺",
+    "context7 mcp"
+  ],
+  "seo_tags": [
+    "Context7 MCP",
+    "Context7 MCP 教學",
+    "Context7 MCP 實測",
+    "Context7 MCP 怎麼用",
+    "Context7 MCP 入門",
+    "context7",
+    "context7 claude code",
+    "context7 codex",
+    "context7 mcp claude code",
+    "context7 mcp vscode",
+    "Context7 安裝教學",
+    "Claude Code MCP 設定",
+    "Vibe Coding 減少幻覺",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "API",
+    "Token 優化",
+    "Vibe Coding",
+    "GitHub",
+    "RickyHuang",
+    "AIAgent",
+    "AI Agent 教學"
+  ],
+  "youtube_description_summary": "裝上 Context7 MCP，徹底解決 Vibe Coding 時 AI 寫出過時 API 滿頁報錯的痛點！這支影片帶你實測 GitHub 66,199 顆星的開源外掛，從終端機設定、原理拆解、SaaS 升級實戰到避坑指南，最後實測比較 Claude Code、Codex、VS Code 與 rtfmbro-mcp 怎麼搭配最省 Token。",
+  "hashtags": [
+    "#Context7MCP",
+    "#Context7",
+    "#ClaudeCode",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 一行接通 Context7",
+    "02 Context7 運作原理",
+    "03 MCP 安裝與升級實戰",
+    "04 CLAUDE.md 基本功",
+    "05 Skills 自動化組合",
+    "06 對比 Codex 與費用",
+    "07 新手三大誤區與防線",
+    "08 五步上手與實戰營"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "終端機打一行指令接上 Context7 MCP",
+        "再在 CLAUDE.md 補一條查文件規則",
+        "整個寫程式的體感就完全變了",
+        "昨天我升級新版金流套件",
+        "沒裝之前跑測試直接炸出滿頁紅字",
+        "裝完重跑一次居然直接綠燈通過"
+      ],
+      "spoken_clauses": [
+        "終端機打一行指令接上Context七MCP",
+        "再在Claude點MD補一條查文件規則",
+        "整個寫程式的體感就完全變了",
+        "昨天我升級新版金流套件",
+        "沒裝之前跑測試直接炸出滿頁紅字",
+        "裝完重跑一次居然直接綠燈通過"
+      ],
+      "spoken_paragraph": "終端機打一行指令接上Context七MCP，再在Claude點MD補一條查文件規則，整個寫程式的體感就完全變了！昨天我升級新版金流套件，沒裝之前跑測試直接炸出滿頁紅字，裝完重跑一次居然直接綠燈通過。",
+      "visual_title": "一行指令接通 Context7 MCP",
+      "visual_subtitle": "補上 CLAUDE.md 查文件規則，金流升級測試直接綠燈",
+      "badge_text": "實測前後對照",
+      "nodes": [
+        {
+          "label": "終端機註冊",
+          "sub": "一行指令把 Context7 接入代理",
+          "tag": "步驟 1",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "寫入查詢規範防止 AI 盲猜寫法",
+          "tag": "步驟 2",
+          "metric": "3,335 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "新版金流升級",
+          "sub": "實測升級跨版本金流套件 API",
+          "tag": "案例",
+          "metric": "40 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "測試綠燈通過",
+          "sub": "揮別滿頁紅字，重跑一次直接過關",
+          "tag": "結果",
+          "metric": "12 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開發體感徹底翻轉",
+      "callout_body": "裝前滿頁紅字報錯，裝完接上最新文件重跑一次就過。",
+      "code_lines": [
+        "claude mcp add context7 -- npx -y @upstash/context7-mcp",
+        "# CLAUDE.md: 升級或呼叫套件前先用 Context7 查官方文件"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "很多人用 Claude Code 或 Codex 寫專案",
+        "最常卡住的其實不是模型變笨",
+        "而是它腦袋裡的套件知識早過期了",
+        "你明明裝的是今年最新版",
+        "它卻自信滿滿寫出 1 年前早就被砍掉的舊函式",
+        "越修越亂"
+      ],
+      "spoken_clauses": [
+        "很多人用Claude Code或Codex寫專案",
+        "最常卡住的其實不是模型變笨",
+        "而是它腦袋裡的套件知識早過期了",
+        "你明明裝的是今年最新版",
+        "它卻自信滿滿寫出一年前早就被砍掉的舊函式",
+        "越修越亂"
+      ],
+      "spoken_paragraph": "很多人用Claude Code或Codex寫專案，最常卡住的其實不是模型變笨，而是它腦袋裡的套件知識早過期了。你明明裝的是今年最新版，它卻自信滿滿寫出一年前早就被砍掉的舊函式，越修越亂！",
+      "visual_title": "寫程式卡關的真正元兇",
+      "visual_subtitle": "不是模型變笨，而是腦中套件知識早就過期",
+      "badge_text": "訓練資料過期痛點",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "高頻寫專案卻常被舊記憶拖累",
+          "tag": "代理",
+          "metric": "3,335 Forks",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "同樣受限於靜態訓練資料截止日",
+          "tag": "代理",
+          "metric": "40 ★",
+          "icon": "openai",
+          "trend": "down"
+        },
+        {
+          "label": "套件知識過期",
+          "sub": "最新套件改版來不及進模型腦袋",
+          "tag": "根因",
+          "metric": "落後 1 年",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "已淘汰舊函式",
+          "sub": "越修越亂，反覆踩進廢棄介面坑",
+          "tag": "後果",
+          "metric": "93 ★",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "自信寫出淘汰函式",
+      "callout_body": "專案裝今年最新版，AI 卻硬寫 1 年前被砍掉的舊 API。",
+      "code_lines": [
+        "// AI 憑 1 年前記憶寫出已淘汰 API",
+        "TypeError: payment.createLegacyCharge is not a function"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "每次遇到這種報錯",
+        "我們就得自己切回瀏覽器翻官方文件",
+        "複製貼上 3 輪範例回去餵它",
+        "整個開發節奏直接斷掉",
+        "這也是為什麼 Context7 MCP 這套開源工具",
+        "能在 GitHub 一路衝上 66,199 顆星"
+      ],
+      "spoken_clauses": [
+        "每次遇到這種報錯",
+        "我們就得自己切回瀏覽器翻官方文件",
+        "複製貼上三輪範例回去餵它",
+        "整個開發節奏直接斷掉",
+        "這也是為什麼Context七MCP這套開源工具",
+        "能在GitHub一路衝上六萬六千一百九十九顆星"
+      ],
+      "spoken_paragraph": "每次遇到這種報錯，我們就得自己切回瀏覽器翻官方文件，複製貼上三輪範例回去餵它，整個開發節奏直接斷掉。這也是為什麼Context七MCP這套開源工具，能在GitHub一路衝上六萬六千一百九十九顆星！",
+      "visual_title": "告別手動翻文件貼範例",
+      "visual_subtitle": "不再中斷開發節奏，開源專案直衝 66,199 顆星",
+      "badge_text": "66,199 ★ GitHub",
+      "nodes": [
+        {
+          "label": "手動查文件",
+          "sub": "遇錯就切回瀏覽器翻官方頁面",
+          "tag": "舊痛點",
+          "metric": "40 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "複製貼上 3",
+          "sub": "來回搬運範例餵給 AI 耗時費力",
+          "tag": "低效",
+          "metric": "重複 3 輪",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "Context7",
+          "sub": "開源即時文件引擎直接補齊上下文",
+          "tag": "解法",
+          "metric": "93 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "66,199 顆星",
+          "sub": "開發者真實剛需推升超高星標數",
+          "tag": "實證",
+          "metric": "66,199 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "解決最痛的切窗斷裂",
+      "callout_body": "省去切瀏覽器複製貼上 3 輪範例，讓代理自己讀新版文件。",
+      "code_lines": [
+        "# 舊流程：報錯 -> 切瀏覽器 -> 查文件 -> 複製貼上 3 輪",
+        "# 新流程：upstash/context7 即時回傳最新版程式碼範例"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這可不是什麼曇花一現的小玩具",
+        "它背後由 Upstash 團隊用",
+        "TypeScript 長期維護",
+        "目前累積 3,335 個 Forks",
+        "最新正式版也更新到了 ctx7@0.13.3",
+        "幾乎成了各家代理必裝標配"
+      ],
+      "spoken_clauses": [
+        "這可不是什麼曇花一現的小玩具",
+        "它背後由Upstash團隊用",
+        "TypeScript長期維護",
+        "目前累積三千三百三十五個Forks",
+        "最新正式版也更新到了ctx七零點一三點三版",
+        "幾乎成了各家代理必裝標配"
+      ],
+      "spoken_paragraph": "這可不是什麼曇花一現的小玩具。它背後由Upstash團隊用TypeScript長期維護，目前累積三千三百三十五個Forks，最新正式版也更新到了ctx七零點一三點三版，幾乎成了各家代理必裝標配。",
+      "visual_title": "Upstash 團隊長期維護標配",
+      "visual_subtitle": "TypeScript 打造並持續迭代至最新 ctx7@0.13.3",
+      "badge_text": "ctx7@0.13.3 正式版",
+      "nodes": [
+        {
+          "label": "Upstash 維護",
+          "sub": "雲端基礎設施團隊長期投入維運",
+          "tag": "團隊",
+          "metric": "12 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "TypeScript",
+          "sub": "完整型別與現代化工具鏈架構",
+          "tag": "語言",
+          "metric": "93 ★",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "3,335 Forks",
+          "sub": "龐大開源社群參與貢獻與整合",
+          "tag": "社群",
+          "metric": "3,335 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "ctx7@0.13.3",
+          "sub": "最新正式版本持續補齊代理體驗",
+          "tag": "版本",
+          "metric": "2026-12-09",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不是曇花一現玩具",
+      "callout_body": "累積 3,335 Forks 穩定更新，成為各家寫程式代理標配。",
+      "code_lines": [
+        "repo: upstash/context7 (TypeScript)",
+        "release: ctx7@0.13.3 | 66,199 Stars | 3,335 Forks"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "不過我這週密集實測下來發現一個關鍵",
+        "光是把它裝進終端機還遠遠不夠",
+        "如果你沒把查詢規則和版本邊界寫清楚",
+        "AI 還是會偷懶憑舊記憶盲寫",
+        "或者反過來把整本文件全塞進對話",
+        "結果上下文超載直接降智"
+      ],
+      "spoken_clauses": [
+        "不過我這週密集實測下來發現一個關鍵",
+        "光是把它裝進終端機還遠遠不夠",
+        "如果你沒把查詢規則和版本邊界寫清楚",
+        "AI還是會偷懶憑舊記憶盲寫",
+        "或者反過來把整本文件全塞進對話",
+        "結果上下文超載直接降智"
+      ],
+      "spoken_paragraph": "不過我這週密集實測下來發現一個關鍵，光是把它裝進終端機還遠遠不夠！如果你沒把查詢規則和版本邊界寫清楚，AI還是會偷懶憑舊記憶盲寫，或者反過來把整本文件全塞進對話，結果上下文超載直接降智。",
+      "visual_title": "裝上終端機其實還遠不夠",
+      "visual_subtitle": "沒寫清楚查詢規則與版本邊界，AI 照樣偷懶或過載",
+      "badge_text": "密集實測關鍵發現",
+      "nodes": [
+        {
+          "label": "單純安裝不夠",
+          "sub": "只註冊 MCP 不代表代理會乖乖查",
+          "tag": "盲點",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "明定查詢規則",
+          "sub": "寫清楚觸發時機避免 AI 偷懶盲寫",
+          "tag": "解法",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定版本邊界",
+          "sub": "只拉對應版本與關鍵段落省 Token",
+          "tag": "關鍵",
+          "metric": "22 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "避免脈絡超載",
+          "sub": "防止整本手冊倒進對話反而變笨",
+          "tag": "保護",
+          "metric": "4 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規則決定查證品質",
+      "callout_body": "沒設邊界不是偷懶憑記憶盲寫，就是塞爆上下文降智。",
+      "code_lines": [
+        "風險 A：未設強制規則 -> AI 偷懶跳過查詢繼續盲寫",
+        "風險 B：未鎖版本邊界 -> 整本文件塞滿對話導致降智"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "question",
+      "clauses": [
+        "怎麼讓它該查的時候自動查",
+        "而且只抓對的那一版官方範例",
+        "這中間的設定差別",
+        "直接決定你今天是在 10 分鐘內收工",
+        "還是繼續對著終端機的紅字乾瞪眼",
+        "我自己做過前後對照測試",
+        "報錯率真的幾乎歸零"
+      ],
+      "spoken_clauses": [
+        "怎麼讓它該查的時候自動查",
+        "而且只抓對的那一版官方範例",
+        "這中間的設定差別",
+        "直接決定你今天是在十分鐘內收工",
+        "還是繼續對著終端機的紅字乾瞪眼",
+        "我自己做過前後對照測試",
+        "報錯率真的幾乎歸零"
+      ],
+      "spoken_paragraph": "怎麼讓它該查的時候自動查、而且只抓對的那一版官方範例？這中間的設定差別，直接決定你今天是在十分鐘內收工，還是繼續對著終端機的紅字乾瞪眼。我自己做過前後對照測試，報錯率真的幾乎歸零！",
+      "visual_title": "正確設定讓報錯率近歸零",
+      "visual_subtitle": "該查就自動查且只抓對的版本，10 分鐘俐落收工",
+      "badge_text": "10 分鐘收工實測",
+      "nodes": [
+        {
+          "label": "觸發自動查證",
+          "sub": "偵測套件與新版需求主動呼叫文件",
+          "tag": "自動化",
+          "metric": "10 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "精準抓取範例",
+          "sub": "只抓符合當前專案版本的正確寫法",
+          "tag": "準度",
+          "metric": "22 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "10 分鐘收工",
+          "sub": "大幅壓縮除錯與改版對照時間",
+          "tag": "效率",
+          "metric": "10 分鐘",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "報錯率近歸零",
+          "sub": "前後對照測試顯著降低語法踩雷",
+          "tag": "驗證",
+          "metric": "66,199 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "設定差別決定工時",
+      "callout_body": "精準觸發查詢與版本過濾，對照測試報錯率幾乎歸零。",
+      "code_lines": [
+        "設定前：反覆報錯、對著終端機紅字乾瞪眼",
+        "設定後：自動查對版本範例 -> 10 分鐘內收工"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以這支 15 分鐘的新手實戰教學",
+        "我不會只帶你照念安裝指令",
+        "我會拿一套真實的 SaaS",
+        "訂閱金流後台改版案例貫穿全片",
+        "從套件大升級一路做到跑過自動化測試",
+        "每一步都讓你直接看得懂、帶得走"
+      ],
+      "spoken_clauses": [
+        "所以這支十五分鐘的新手實戰教學",
+        "我不會只帶你照念安裝指令",
+        "我會拿一套真實的SaaS軟體服務",
+        "訂閱金流後台改版案例貫穿全片",
+        "從套件大升級一路做到跑過自動化測試",
+        "每一步都讓你直接看得懂、帶得走"
+      ],
+      "spoken_paragraph": "所以這支十五分鐘的新手實戰教學，我不會只帶你照念安裝指令。我會拿一套真實的SaaS軟體服務訂閱金流後台改版案例貫穿全片，從套件大升級一路做到跑過自動化測試，每一步都讓你直接看得懂、帶得走。",
+      "visual_title": "SaaS 訂閱金流後台全實戰",
+      "visual_subtitle": "15 分鐘貫穿真實改版案例，從大升級做到自動化測試",
+      "badge_text": "15 分鐘實戰教學",
+      "nodes": [
+        {
+          "label": "SaaS 訂閱後台",
+          "sub": "以真實商業金流系統作為實戰標的",
+          "tag": "案例",
+          "metric": "22 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "金流套件升級",
+          "sub": "直面跨版本相容性與 API 異動",
+          "tag": "核心",
+          "metric": "4 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自動化測試",
+          "sub": "不只寫完程式更要完整跑過驗收",
+          "tag": "驗收",
+          "metric": "66,199 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "15 分鐘實戰",
+          "sub": "節奏緊湊讓新手看得懂也帶得走",
+          "tag": "教學",
+          "metric": "15 分鐘",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不只照念安裝指令",
+      "callout_body": "拿真實金流訂閱系統貫穿全片，每一步都能直接帶走。",
+      "code_lines": [
+        "實戰標的：SaaS 訂閱金流後台（扣款 / 續訂 / 發票）",
+        "完整路線：套件大升級 -> API 修正 -> 自動化測試綠燈"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行接通 Context7",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "接下來我們會先用白話搞懂 Context7 底層原理",
+        "再手把手安裝並跑通金流升級",
+        "寫好 CLAUDE.md 基本功",
+        "後面還會聊自動化封裝、工具對比",
+        "費用跟 3 個新手必避的雷",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我們會先用白話搞懂Context七底層原理",
+        "再手把手安裝並跑通金流升級",
+        "寫好Claude點MD基本功",
+        "後面還會聊自動化封裝、工具對比",
+        "費用跟三個新手必避的雷",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我們會先用白話搞懂Context七底層原理，再手把手安裝並跑通金流升級、寫好Claude點MD基本功，後面還會聊自動化封裝、工具對比、費用跟三個新手必避的雷。那我們直接開始！",
+      "visual_title": "本集 4 大實戰路線總覽",
+      "visual_subtitle": "從原理、安裝升級、寫規則到工具對比與 3 個避雷點",
+      "badge_text": "全片架構導覽",
+      "nodes": [
+        {
+          "label": "Context7 運作原",
+          "sub": "先別急著背技術名詞，我們先搞懂",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 安裝與升級實",
+          "sub": "我們先看這次的實戰標的：這是一套",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "CLAUDE.md 基本",
+          "sub": "上半場只改 1 支檔案當然輕鬆，但",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "Skills 自動化組",
+          "sub": "前面我們已經用 CLAUDE.md 跑通金",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "一步步建立完整手感",
+      "callout_body": "搞懂底層原理再上手安裝與避雷，馬上直接開始實戰。",
+      "code_lines": [
+        "Step 1: 白話拆解原理   | Step 2: 安裝與金流升級",
+        "Step 3: CLAUDE.md 規範 | Step 4: 封裝、對比與 3 大雷區"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "先別急著背技術名詞",
+        "我們先搞懂 Context7 到底在解決什麼事",
+        "AI 模型每次訓練完成後",
+        "它的知識就像被封存起來一樣",
+        "遇到剛改版的開源框架或金流套件",
+        "腦袋裡記的永遠都是過時的舊寫法"
+      ],
+      "spoken_clauses": [
+        "先別急著背技術名詞",
+        "我們先搞懂Context七到底在解決什麼事",
+        "AI模型每次訓練完成後",
+        "它的知識就像被封存起來一樣",
+        "遇到剛改版的開源框架或金流套件",
+        "腦袋裡記的永遠都是過時的舊寫法"
+      ],
+      "spoken_paragraph": "先別急著背技術名詞，我們先搞懂Context七到底在解決什麼事。AI模型每次訓練完成後，它的知識就像被封存起來一樣，遇到剛改版的開源框架或金流套件，腦袋裡記的永遠都是過時的舊寫法。",
+      "visual_title": "為什麼模型總記住舊寫法",
+      "visual_subtitle": "訓練完成後知識就像被封存，追不上開源套件改版速度",
+      "badge_text": "模型靜態知識瓶頸",
+      "nodes": [
+        {
+          "label": "模型知識封存",
+          "sub": "訓練一結束就無法自動更新內部記憶",
+          "tag": "限制",
+          "metric": "66,199 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "框架頻繁改版",
+          "sub": "主流開源框架數月就有破壞性更新",
+          "tag": "現實",
+          "metric": "3,335 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "金流 API 異動",
+          "sub": "欄位改名與驗簽升級極易觸發故障",
+          "tag": "高風險",
+          "metric": "40 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "過時舊寫法",
+          "sub": "沒有外援時模型只能搬出舊範例",
+          "tag": "結果",
+          "metric": "12 Forks",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "知識停在訓練截止日",
+      "callout_body": "框架與金流套件年年更新，模型腦中永遠只剩舊記憶。",
+      "code_lines": [
+        "LLM 訓練截止日 [靜態封存]  =/=  開源套件最新版本 [持續更新]"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "講白話一點，這就像請了一位只背過 2",
+        "年前舊稅法的會計師幫你申報",
+        "他能力再強，免稅額跟扣除條文早就改了啊",
+        "而 Context7 做的事",
+        "就是在桌邊放上即時更新的今年最新法條活頁夾",
+        "報稅前先翻對再下筆"
+      ],
+      "spoken_clauses": [
+        "講白話一點，這就像請了一位只背過兩",
+        "年前舊稅法的會計師幫你申報",
+        "他能力再強，免稅額跟扣除條文早就改了啊",
+        "而Context七做的事",
+        "就是在桌邊放上即時更新的今年最新法條活頁夾",
+        "報稅前先翻對再下筆"
+      ],
+      "spoken_paragraph": "講白話一點，這就像請了一位只背過兩年前舊稅法的會計師幫你申報，他能力再強，免稅額跟扣除條文早就改了啊！而Context七做的事，就是在桌邊放上即時更新的今年最新法條活頁夾，報稅前先翻對再下筆。",
+      "visual_title": "白話比喻：桌邊最新稅法活頁夾",
+      "visual_subtitle": "不靠 2 年前舊記憶硬算，報稅前先翻最新法條再下筆",
+      "badge_text": "白話原理拆解",
+      "nodes": [
+        {
+          "label": "2 年前舊稅法",
+          "sub": "免稅額與條文早已改動，照背必算錯",
+          "tag": "比喻",
+          "metric": "3,335 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "即時法條活頁夾",
+          "sub": "隨時翻到今年最新官方規定與範例",
+          "tag": "核心",
+          "metric": "40 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "先查證再下筆",
+          "sub": "確認正確 API 規格後再產生程式碼",
+          "tag": "做法",
+          "metric": "12 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先翻對法條再動筆",
+      "callout_body": "會計師能力再強也要看今年新法，AI 寫程式道理相同。",
+      "code_lines": [
+        "舊模型 = 只背 2 年前舊稅法的資深會計師",
+        "Context7 = 桌邊即時更新的今年最新法條活頁夾"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那這本活頁夾怎麼遞到 AI 手上",
+        "靠的就是 MCP 這套標準協定",
+        "你不用管背後複雜規格",
+        "把它想成所有寫程式代理通用的檔案調閱窗口",
+        "只要接上這扇窗口",
+        "Claude Code，Codex 或 Cursor 都能隨時去領資料"
+      ],
+      "spoken_clauses": [
+        "那這本活頁夾怎麼遞到AI手上",
+        "靠的就是MCP這套標準協定",
+        "你不用管背後複雜規格",
+        "把它想成所有寫程式代理通用的檔案調閱窗口",
+        "只要接上這扇窗口",
+        "Claude Code，Codex或Cursor都能隨時去領資料"
+      ],
+      "spoken_paragraph": "那這本活頁夾怎麼遞到AI手上？靠的就是MCP這套標準協定。你不用管背後複雜規格，把它想成所有寫程式代理通用的檔案調閱窗口，只要接上這扇窗口，Claude Code、Codex或Cursor都能隨時去領資料。",
+      "visual_title": "MCP：所有代理通用的調閱窗口",
+      "visual_subtitle": "接上同一套標準協定，Claude Code、Codex、Cursor 全能領資料",
+      "badge_text": "跨代理通用標準",
+      "nodes": [
+        {
+          "label": "MCP 調閱窗口",
+          "sub": "標準化介面把最新文件遞到 AI 手上",
+          "tag": "協定",
+          "metric": "40 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "終端機主力代理直接透過 MCP 查詢",
+          "tag": "支援",
+          "metric": "12 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "同樣可無縫對接同一套官方文件庫",
+          "tag": "支援",
+          "metric": "93 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 編輯器",
+          "sub": "搭配 Cursor Rules 隨時呼叫最新範例",
+          "tag": "支援",
+          "metric": "10 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "接一次就全工具通用",
+      "callout_body": "不用管底層複雜協定，想成各家代理都能用的檔案窗口。",
+      "code_lines": [
+        "Claude Code / Codex / Cursor ---> [MCP 調閱窗口] ---> Context7"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "你可能好奇，我直接叫 AI 上網搜尋網頁不就好了嗎",
+        "差非常多，一般網頁搜尋抓回來滿是廣告",
+        "選單和過期論壇迴文",
+        "AI 讀半天還被雜訊誤導",
+        "Context7 則是直接對接官方文件庫",
+        "只抽乾淨的程式碼範例"
+      ],
+      "spoken_clauses": [
+        "你可能好奇，我直接叫AI上網搜尋網頁不就好了嗎",
+        "差非常多，一般網頁搜尋抓回來滿是廣告",
+        "選單和過期論壇迴文",
+        "AI讀半天還被雜訊誤導",
+        "Context七則是直接對接官方文件庫",
+        "只抽乾淨的程式碼範例"
+      ],
+      "spoken_paragraph": "你可能好奇，我直接叫AI上網搜尋網頁不就好了嗎？差非常多！一般網頁搜尋抓回來滿是廣告、選單和過期論壇迴文，AI讀半天還被雜訊誤導。Context七則是直接對接官方文件庫，只抽乾淨的程式碼範例。",
+      "visual_title": "為什麼不直接叫 AI 上網搜尋",
+      "visual_subtitle": "一般網頁塞滿廣告與過期討論，Context7 只抽乾淨官方範例",
+      "badge_text": "純淨度大比拚",
+      "nodes": [
+        {
+          "label": "網頁雜訊過多",
+          "sub": "廣告、選單與無關排版浪費大量上下文",
+          "tag": "一般搜尋",
+          "metric": "12 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "過期論壇幹擾",
+          "sub": "舊版討論串常把 AI 帶往錯誤解法",
+          "tag": "風險",
+          "metric": "93 ★",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "直連官方文件",
+          "sub": "直接對接套件官方維護的權威來源",
+          "tag": "Context7",
+          "metric": "10 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "純淨程式範例",
+          "sub": "只抽取關鍵函式說明與可用程式碼",
+          "tag": "優勢",
+          "metric": "22 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "濾掉雜訊只留精華",
+      "callout_body": "直連官方文件庫抽取程式碼範例，不再被過期論壇誤導。",
+      "code_lines": [
+        "一般搜尋：廣告 + 導覽列 + 3 年前論壇過期迴文（雜訊爆表）",
+        "Context7：直連官方文件庫 -> 乾淨可執行的最新版範例"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "更細膩的是，它還支援對應版本的精準對齊",
+        "不管你專案裡鎖定的是哪一個主版本或小版本",
+        "Context7 會順著你的",
+        "需求自動比對該版本的說明文件",
+        "不會拿 4.0 的",
+        "新寫法硬塞進你還在跑 3.0 的老專案裡"
+      ],
+      "spoken_clauses": [
+        "更細膩的是，它還支援對應版本的精準對齊",
+        "不管你專案裡鎖定的是哪一個主版本或小版本",
+        "Context七會順著你的",
+        "需求自動比對該版本的說明文件",
+        "不會拿四點零的",
+        "新寫法硬塞進你還在跑三點零的老專案裡"
+      ],
+      "spoken_paragraph": "更細膩的是，它還支援對應版本的精準對齊。不管你專案裡鎖定的是哪一個主版本或小版本，Context七會順著你的需求自動比對該版本的說明文件，不會拿四點零的新寫法硬塞進你還在跑三點零的老專案裡。",
+      "visual_title": "版本精準對齊不張冠李戴",
+      "visual_subtitle": "自動比對專案鎖定的主次版本，絕不拿 4.0 硬塞進 3.0",
+      "badge_text": "版本精準匹配",
+      "nodes": [
+        {
+          "label": "版本精準對齊",
+          "sub": "依照專案實際安裝版本抓對應說明",
+          "tag": "核心能力",
+          "metric": "93 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "主次版本比對",
+          "sub": "無論大版本或小版本異動都能區分",
+          "tag": "粒度",
+          "metric": "3.0 vs 4.0",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "杜絕跨版錯置",
+          "sub": "防止最新 4.0 語法破壞 3.0 舊系統",
+          "tag": "保護",
+          "metric": "22 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "對應版本才是真準確",
+      "callout_body": "依據專案需求鎖定對應版本說明，避免新舊寫法互相打架。",
+      "code_lines": [
+        "專案鎖定 v3.x -> Context7 自動比對 v3.x 對應文件",
+        "絕不誤塞 v4.0 破壞性改版寫法進老專案"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且我翻了官方最新更新紀錄",
+        "他們連 llms.txt 的備援抓取機制都補齊了",
+        "簡單說，就算某些冷門套件還沒完整建檔",
+        "只要官網有提供給 AI 專讀的 llms.txt 清單",
+        "它照樣能順手撈出重點段落回來用"
+      ],
+      "spoken_clauses": [
+        "而且我翻了官方最新更新紀錄",
+        "他們連llms.txt的備援抓取機制都補齊了",
+        "簡單說，就算某些冷門套件還沒完整建檔",
+        "只要官網有提供給AI專讀的llms.txt清單",
+        "它照樣能順手撈出重點段落回來用"
+      ],
+      "spoken_paragraph": "而且我翻了官方最新更新紀錄，他們連llms.txt的備援抓取機制都補齊了！簡單說，就算某些冷門套件還沒完整建檔，只要官網有提供給AI專讀的llms.txt清單，它照樣能順手撈出重點段落回來用。",
+      "visual_title": "補齊 llms.txt 備援抓取機制",
+      "visual_subtitle": "就算冷門套件還沒建檔，有官網 llms.txt 照樣撈出重點",
+      "badge_text": "PR #4104 官方更新",
+      "nodes": [
+        {
+          "label": "PR #4104 更新",
+          "sub": "官方最新提交補齊備援讀取文件",
+          "tag": "新功能",
+          "metric": "#4104",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "llms.txt 備援",
+          "sub": "讀取官網專為 AI 準備的精簡索引檔",
+          "tag": "機制",
+          "metric": "22 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "冷門套件相容",
+          "sub": "尚未完整建檔的小眾工具也能支援",
+          "tag": "覆蓋",
+          "metric": "4 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自動抽取重點",
+          "sub": "順手整理關鍵語法段落直接回傳代理",
+          "tag": "效率",
+          "metric": "66,199 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "冷門套件也能接住",
+      "callout_body": "官方補上 llms.txt 備援機制，大幅擴大可查套件覆蓋率。",
+      "code_lines": [
+        "PR #4104: docs: document the llms.txt fallback",
+        "建檔未涵蓋 -> 自動回退抓取官網 /llms.txt 重點段落"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "實際呼叫時，它提供 2 種順手模式",
+        "第一種靠 AI 自己判斷需要時自動查詢",
+        "第二種則是我們直接用斜線",
+        "slash 語法點名套件名稱",
+        "就像報出法條編號請助理精準翻頁",
+        "省去一來一回猜錯套件的溝通時間"
+      ],
+      "spoken_clauses": [
+        "實際呼叫時，它提供兩種順手模式",
+        "第一種靠AI自己判斷需要時自動查詢",
+        "第二種則是我們直接用斜線",
+        "slash語法點名套件名稱",
+        "就像報出法條編號請助理精準翻頁",
+        "省去一來一回猜錯套件的溝通時間"
+      ],
+      "spoken_paragraph": "實際呼叫時，它提供兩種順手模式。第一種靠AI自己判斷需要時自動查詢，第二種則是我們直接用斜線slash語法點名套件名稱，就像報出法條編號請助理精準翻頁，省去一來一回猜錯套件的溝通時間。",
+      "visual_title": "雙模式呼叫：自動查與斜線點名",
+      "visual_subtitle": "讓 AI 自動判斷或用 slash 語法指定套件，省去來回猜錯",
+      "badge_text": "2 種順手呼叫模式",
+      "nodes": [
+        {
+          "label": "雙模式呼叫",
+          "sub": "兼顧全自動省事與手動精準指定",
+          "tag": "彈性",
+          "metric": "2 種模式",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "AI 自動判斷",
+          "sub": "代理遇到不確定語法時主動查文件",
+          "tag": "模式 1",
+          "metric": "4 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "斜線點名套件",
+          "sub": "用 slash 語法直接指名要查的套件",
+          "tag": "模式 2",
+          "metric": "66,199 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "減少溝通來回",
+          "sub": "像報法條編號翻頁，不再猜錯套件",
+          "tag": "省時",
+          "metric": "3,335 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "報出編號精準翻頁",
+      "callout_body": "斜線語法直接指定目標套件，省去一來一回猜錯的時間。",
+      "code_lines": [
+        "模式 1：AI 偵測到新版 API 需求 -> 自動觸發查詢",
+        "模式 2：使用 /library-name 斜線語法精準點名載入"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Context7 運作原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "講到這裡你會發現",
+        "Context7 本身並不寫程式",
+        "它是一個專門替代理即時補資料的外接文件引擎",
+        "觀念搞懂之後，下一步我們馬上進真實專案",
+        "親手把最新版裝起來",
+        "直接拿一套 SaaS 訂閱金流後台開刀"
+      ],
+      "spoken_clauses": [
+        "講到這裡你會發現",
+        "Context七本身並不寫程式",
+        "它是一個專門替代理即時補資料的外接文件引擎",
+        "觀念搞懂之後，下一步我們馬上進真實專案",
+        "親手把最新版裝起來",
+        "直接拿一套SaaS軟體服務訂閱金流後台開刀"
+      ],
+      "spoken_paragraph": "講到這裡你會發現，Context七本身並不寫程式，它是一個專門替代理即時補資料的外接文件引擎。觀念搞懂之後，下一步我們馬上進真實專案，親手把最新版裝起來，直接拿一套SaaS軟體服務訂閱金流後台開刀！",
+      "visual_title": "外接文件引擎：替代理即時補血",
+      "visual_subtitle": "Context7 不替你寫程式，而是讓寫程式代理永遠讀最新資料",
+      "badge_text": "核心定位總結",
+      "nodes": [
+        {
+          "label": "外接文件引擎",
+          "sub": "專職檢索最新官方文件，本身不寫碼",
+          "tag": "定位",
+          "metric": "4 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "即時補給代理",
+          "sub": "讓代理在動手前永遠握有正確規格",
+          "tag": "協作",
+          "metric": "66,199 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "實戰金流後台",
+          "sub": "下一步立刻安裝最新版並開改專案",
+          "tag": "下章預告",
+          "metric": "3,335 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "觀念通了直接開刀",
+      "callout_body": "把外接文件引擎裝起來，馬上進 SaaS 金流後台實戰升級。",
+      "code_lines": [
+        "[Context7 外接文件引擎] ===即時供彈===> [Claude Code 寫程式代理]"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Context7, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "stocks",
+      "clauses": [
+        "我們先看這次的實戰標的",
+        "這是一套線上的 SaaS 訂閱金流後台",
+        "負責處理月費扣款、續訂通知與發票同步",
+        "因為底層金流套件跨了 2 個大版本",
+        "原本的 API 寫法一大半都被官方標記淘汰",
+        "隨時可能停擺"
+      ],
+      "spoken_clauses": [
+        "我們先看這次的實戰標的",
+        "這是一套線上的SaaS軟體服務訂閱金流後台",
+        "負責處理月費扣款、續訂通知與發票同步",
+        "因為底層金流套件跨了兩個大版本",
+        "原本的API寫法一大半都被官方標記淘汰",
+        "隨時可能停擺"
+      ],
+      "spoken_paragraph": "我們先看這次的實戰標的：這是一套線上的SaaS軟體服務訂閱金流後台，負責處理月費扣款、續訂通知與發票同步。因為底層金流套件跨了兩個大版本，原本的API寫法一大半都被官方標記淘汰，隨時可能停擺！",
+      "visual_title": "實戰標的：SaaS 訂閱金流後台",
+      "visual_subtitle": "負責月費扣款、續訂通知與發票同步，底層跨越 2 個大版本",
+      "badge_text": "跨 2 個大版本升級",
+      "nodes": [
+        {
+          "label": "月費自動扣款",
+          "sub": "SaaS 核心收款流程不容許任何中斷",
+          "tag": "模組 1",
+          "metric": "66,199 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "續訂事件通知",
+          "sub": "依賴金流 Webhook 推播更新會員權限",
+          "tag": "模組 2",
+          "metric": "3,335 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "發票資料同步",
+          "sub": "扣款成功後自動開立並同步帳務紀錄",
+          "tag": "模組 3",
+          "metric": "40 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "跨 2 個大版本",
+          "sub": "原寫法過半遭淘汰，升級風險極高",
+          "tag": "挑戰",
+          "metric": "跨 2 大版",
+          "icon": "git",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "舊寫法隨時可能停擺",
+      "callout_body": "一半以上金流 API 已被標記淘汰，必須精準完成遷移。",
+      "code_lines": [
+        "核心模組：billing/charge | webhooks/renewal | invoices/sync",
+        "現況警告：底層金流 SDK 跨越 2 個大版本，大量 API 已淘汰"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前遇到這種大改版",
+        "光對照遷移清單就得耗掉一整天",
+        "今天我們先在終端機把 Context7",
+        "接進 Claude Code",
+        "直接鎖定最新正式版 ctx7@0.13.3 來啟動",
+        "不用自己編譯，跑完一行註冊指令就接通"
+      ],
+      "spoken_clauses": [
+        "以前遇到這種大改版",
+        "光對照遷移清單就得耗掉一整天",
+        "今天我們先在終端機把Context七",
+        "接進Claude Code",
+        "直接鎖定最新正式版ctx七零點一三點三版來啟動",
+        "不用自己編譯，跑完一行註冊指令就接通"
+      ],
+      "spoken_paragraph": "以前遇到這種大改版，光對照遷移清單就得耗掉一整天。今天我們先在終端機把Context七接進Claude Code，直接鎖定最新正式版ctx七零點一三點三版來啟動，不用自己編譯，跑完一行註冊指令就接通。",
+      "visual_title": "一行指令安裝 ctx7@0.13.3",
+      "visual_subtitle": "終端機鎖定最新正式版接入 Claude Code，免編譯立即接通",
+      "badge_text": "ctx7@0.13.3 鎖版啟動",
+      "nodes": [
+        {
+          "label": "免手動編譯",
+          "sub": "透過 npx 直接拉起執行環境超省事",
+          "tag": "零負擔",
+          "metric": "3,335 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定 0.13.3",
+          "sub": "指定最新正式版本確保行為一致穩定",
+          "tag": "版控",
+          "metric": "ctx7@0.13.3",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "一行註冊接通",
+          "sub": "終端機敲完指令立刻完成 MCP 綁定",
+          "tag": "安裝",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "接入 Claude",
+          "sub": "讓 Claude Code 具備即時官方查證力",
+          "tag": "整合",
+          "metric": "93 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "揮別耗時整天對照表",
+      "callout_body": "不用自己手動編譯環境，跑完一行註冊指令馬上能查。",
+      "code_lines": [
+        "claude mcp add context7 -- npx -y @upstash/context7-mcp@0.13.3",
+        "# 免編譯直接鎖定最新正式版 ctx7@0.13.3"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "平常習慣在 VS Code 開發的朋友怎麼辦",
+        "官方也維護了",
+        "context7-vscode-extension 擴充套件",
+        "目前累積 40 顆星與 12 個 Forks",
+        "裝完就能在編輯器裡直接呼叫最新版官方文件"
+      ],
+      "spoken_clauses": [
+        "平常習慣在VS Code開發的朋友怎麼辦",
+        "官方也維護了",
+        "context七-vscode extension擴充套件",
+        "目前累積四十顆星與十二個Forks",
+        "裝完就能在編輯器裡直接呼叫最新版官方文件"
+      ],
+      "spoken_paragraph": "平常習慣在VS Code開發的朋友怎麼辦？官方也維護了context七-vscode extension擴充套件，目前累積四十顆星與十二個Forks，裝完就能在編輯器裡直接呼叫最新版官方文件。",
+      "visual_title": "VS Code 也能官方擴充直連",
+      "visual_subtitle": "官方維護 context7-vscode-extension，在編輯器直接查新版",
+      "badge_text": "40 ★ / 12 Forks",
+      "nodes": [
+        {
+          "label": "VS Code 擴充",
+          "sub": "習慣圖形編輯器的開發者一鍵安裝",
+          "tag": "編輯器",
+          "metric": "40 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "Upstash 官方",
+          "sub": "原廠同團隊維護，與主線規範同步",
+          "tag": "來源",
+          "metric": "12 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "40 顆星開源",
+          "sub": "開源透明可檢視設定項與擴充實作",
+          "tag": "指標",
+          "metric": "40 ★ / 12 Fork",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "編輯器直連文件",
+          "sub": "直接在開發畫面拉取對應版本範例",
+          "tag": "體驗",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "編輯器派也能無痛上車",
+      "callout_body": "安裝官方 VS Code 擴充套件，免切終端機照樣呼叫最新文件。",
+      "code_lines": [
+        "repo: upstash/context7-vscode-extension (40 Stars / 12 Forks)",
+        "功能：Context7 MCP Server for VS Code"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝好後第一步別急著改扣款程式",
+        "先驗收連線有沒有真的活著",
+        "我在 Claude Code 裡下一個簡單的查詢指令",
+        "請它列出目前註冊的 MCP 工具",
+        "確認看到 Context7 的",
+        "文件檢索與解析工具都顯示綠燈就緒"
+      ],
+      "spoken_clauses": [
+        "裝好後第一步別急著改扣款程式",
+        "先驗收連線有沒有真的活著",
+        "我在Claude Code裡下一個簡單的查詢指令",
+        "請它列出目前註冊的MCP工具",
+        "確認看到Context七的",
+        "文件檢索與解析工具都顯示綠燈就緒"
+      ],
+      "spoken_paragraph": "裝好後第一步別急著改扣款程式，先驗收連線有沒有真的活著！我在Claude Code裡下一個簡單的查詢指令，請它列出目前註冊的MCP工具，確認看到Context七的文件檢索與解析工具都顯示綠燈就緒。",
+      "visual_title": "改程式前先驗收 MCP 綠燈",
+      "visual_subtitle": "在 Claude Code 列出已註冊工具，確認文件檢索與解析就緒",
+      "badge_text": "連線健康檢查",
+      "nodes": [
+        {
+          "label": "先驗收連線",
+          "sub": "動扣款核心程式前先確認工具活著",
+          "tag": "安全第一",
+          "metric": "12 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "列出 MCP 工具",
+          "sub": "在對話下指令盤點所有已掛載能力",
+          "tag": "指令",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "檢索工具綠燈",
+          "sub": "確認解析套件與查詢文件雙雙就緒",
+          "tag": "驗收",
+          "metric": "10 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別急著直接改扣款",
+      "callout_body": "先確認 Context7 工具真的活著亮綠燈，再動核心金流碼。",
+      "code_lines": [
+        "> 請列出目前已註冊且可用的 MCP 工具清單",
+        "[OK] context7: resolve-library-id / query-docs (就緒)"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "接著重頭戲來了",
+        "我把這套訂閱後台的 package.json",
+        "加上一份整理好的升級遷移清單一起丟給代理",
+        "請它先盤點哪些金流 SDK",
+        "函式已經跟新版不相容",
+        "重點是要求它一定要透過 Context7 查證",
+        "嚴禁憑印象猜"
+      ],
+      "spoken_clauses": [
+        "接著重頭戲來了",
+        "我把這套訂閱後台的package.json",
+        "加上一份整理好的升級遷移清單一起丟給代理",
+        "請它先盤點哪些金流SDK",
+        "函式已經跟新版不相容",
+        "重點是要求它一定要透過Context七查證",
+        "嚴禁憑印象猜"
+      ],
+      "spoken_paragraph": "接著重頭戲來了！我把這套訂閱後台的package.json加上一份整理好的升級遷移清單一起丟給代理，請它先盤點哪些金流SDK函式已經跟新版不相容，重點是要求它一定要透過Context七查證。嚴禁憑印象猜。",
+      "visual_title": "餵入套件清單並嚴禁盲猜",
+      "visual_subtitle": "把 package.json 與遷移清單交給代理，強制透過 Context7 查",
+      "badge_text": "盤點不相容 API",
+      "nodes": [
+        {
+          "label": "餵入套件清單",
+          "sub": "提供 package.json 讓代理精準讀取版",
+          "tag": "輸入 1",
+          "metric": "93 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "比對遷移文件",
+          "sub": "附上整理好的升級範圍聚焦檢查重點",
+          "tag": "輸入 2",
+          "metric": "10 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "強制查證規範",
+          "sub": "明確要求一律透過 Context7 核對原文",
+          "tag": "紀律",
+          "metric": "22 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "盤點舊版 API",
+          "sub": "先列不相容清單再改碼，降低爆炸風險",
+          "tag": "策略",
+          "metric": "4 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "明確下達強制查證令",
+      "callout_body": "請代理先盤點不相容金流 SDK 函式，嚴禁憑舊印象亂猜。",
+      "code_lines": [
+        "> 讀取 package.json 與遷移清單，盤點不相容的金流 SDK 函式",
+        "> 規則：所有 API 規格必須透過 Context7 查證，嚴禁憑印象猜"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "馬上就看出差別了",
+        "代理先讀出 package.json 裡的新版本號",
+        "主動去拉對應版本的官方範例",
+        "立刻揪出我們訂閱建立與 Webhook",
+        "簽章驗證這 2 處舊參數已經改名",
+        "還順手把新舊對照表條列出來"
+      ],
+      "spoken_clauses": [
+        "馬上就看出差別了",
+        "代理先讀出package.json裡的新版本號",
+        "主動去拉對應版本的官方範例",
+        "立刻揪出我們訂閱建立與Webhook",
+        "簽章驗證這兩處舊參數已經改名",
+        "還順手把新舊對照表條列出來"
+      ],
+      "spoken_paragraph": "馬上就看出差別了！代理先讀出package.json裡的新版本號，主動去拉對應版本的官方範例，立刻揪出我們訂閱建立與Webhook簽章驗證這兩處舊參數已經改名，還順手把新舊對照表條列出來。",
+      "visual_title": "瞬間揪出 2 處關鍵參數改名",
+      "visual_subtitle": "主動讀版本號拉官方範例，抓出訂閱建立與 Webhook 驗簽異動",
+      "badge_text": "精準抓出 2 大破口",
+      "nodes": [
+        {
+          "label": "讀取新版本號",
+          "sub": "從 package.json 鎖定正確 SDK 版本",
+          "tag": "動作",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "訂閱建立參數",
+          "sub": "第一時間抓出已更名的扣款建立欄位",
+          "tag": "破口 1",
+          "metric": "22 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 驗簽",
+          "sub": "即時揪出簽章驗證參數異動防漏單",
+          "tag": "破口 2",
+          "metric": "4 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "新舊參數對照",
+          "sub": "自動條列修改前後差異一目瞭然",
+          "tag": "產出",
+          "metric": "2 處修正",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "新舊對照表一次給齊",
+      "callout_body": "代理主動拉新版官方範例，把改名參數整理成清晰對照表。",
+      "code_lines": [
+        "[檢出 1] 訂閱建立 API 舊參數已更名 -> 已對照新版欄位",
+        "[檢出 2] Webhook 簽章驗證參數改名 -> 產出新舊對照表"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "對非技術朋友補充一下",
+        "Webhook，就像金流商扣款成功後主動回傳的收據通知",
+        "簽章寫錯整筆訂單就會漏單",
+        "我們先拿這支最核心的續訂扣款 API 動手改寫",
+        "讓它照著剛抓回來的官方寫法替換參數跟型別"
+      ],
+      "spoken_clauses": [
+        "對非技術朋友補充一下",
+        "Webhook，就像金流商扣款成功後主動回傳的收據通知",
+        "簽章寫錯整筆訂單就會漏單",
+        "我們先拿這支最核心的續訂扣款API動手改寫",
+        "讓它照著剛抓回來的官方寫法替換參數跟型別"
+      ],
+      "spoken_paragraph": "對非技術朋友補充一下，Webhook就像金流商扣款成功後主動回傳的收據通知，簽章寫錯整筆訂單就會漏單。我們先拿這支最核心的續訂扣款API動手改寫，讓它照著剛抓回來的官方寫法替換參數跟型別。",
+      "visual_title": "續訂扣款 API 動手改寫",
+      "visual_subtitle": "先理解 Webhook 驗簽邏輯，再照新版官方文件替換型別",
+      "badge_text": "實戰首戰：核心扣款 API",
+      "nodes": [
+        {
+          "label": "簽章防漏單",
+          "sub": "扣款收據驗證不能寫錯",
+          "tag": "核心",
+          "metric": "0 漏單目標",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "續訂扣款 API",
+          "sub": "挑選最關鍵金流檔案先改",
+          "tag": "起手",
+          "metric": "第 1 支檔案",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "官方參數型別",
+          "sub": "直接套用剛抓回的最新規範",
+          "tag": "對齊",
+          "metric": "66,199 ★",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "精準替換寫法",
+          "sub": "拒絕過期範例造成的報錯",
+          "tag": "落地",
+          "metric": "3,335 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "簽章防漏單",
+      "callout_body": "Webhook 如同扣款收據，照最新文件寫準參數才不會漏單。",
+      "code_lines": [
+        "/upstash/context7 查詢最新訂閱 Webhook 驗簽寫法",
+        "改寫 src/billing/subscription-webhook.ts 參數與型別"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與升級實戰",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "改完按下測試執行",
+        "短短幾秒內 12 個金流單元測試全數綠燈",
+        "第一支新版金流改寫順利跑通",
+        "但別高興太早",
+        "要讓整個後台幾十支檔案都穩穩升級不走鐘",
+        "接下來 4 個 CLAUDE.md 基本功才是關鍵"
+      ],
+      "spoken_clauses": [
+        "改完按下測試執行",
+        "短短幾秒內十二個金流單元測試全數綠燈",
+        "第一支新版金流改寫順利跑通",
+        "但別高興太早",
+        "要讓整個後台幾十支檔案都穩穩升級不走鐘",
+        "接下來四個Claude點MD基本功才是關鍵"
+      ],
+      "spoken_paragraph": "改完按下測試執行，短短幾秒內十二個金流單元測試全數綠燈！第一支新版金流改寫順利跑通，但別高興太早，要讓整個後台幾十支檔案都穩穩升級不走鐘。接下來四個Claude點MD基本功才是關鍵。",
+      "visual_title": "12 項金流測試秒速全綠",
+      "visual_subtitle": "單檔改寫幾秒內跑通，接著靠 4 個基本功守住整個後台",
+      "badge_text": "12/12 單元測試全綠燈",
+      "nodes": [
+        {
+          "label": "執行單元測試",
+          "sub": "改完立刻跑本地金流驗證",
+          "tag": "驗證",
+          "metric": "4 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "12 項全綠燈",
+          "sub": "核心扣款測試全數一次通過",
+          "tag": "實證",
+          "metric": "12 / 12 過",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "單檔升版過關",
+          "sub": "首支新版金流 API 順利跑通",
+          "tag": "里程碑",
+          "metric": "第 1 關完成",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "4 個必學基本功",
+          "sub": "擴展到幾十支檔案的關鍵規則",
+          "tag": "進階",
+          "metric": "40 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "單檔只是起點",
+      "callout_body": "幾十支檔案要穩穩升級不走鐘，靠的是 4 個 CLAUDE.md 基本功。",
+      "code_lines": [
+        "npm test src/billing/subscription-webhook.test.ts",
+        "PASS 12 passed, 0 failed (2.4s)"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Context7",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "上半場只改 1 支檔案當然輕鬆",
+        "但實務上這套 SaaS 金流後台還有退款",
+        "發票和權限模組",
+        "如果每次開新對話都要重唸一次記得去查",
+        "Context7，你唸到第 3 次一定煩死",
+        "AI 也隨時會忘記照辦"
+      ],
+      "spoken_clauses": [
+        "上半場只改一支檔案當然輕鬆",
+        "但實務上這套SaaS軟體服務金流後台還有退款",
+        "發票和權限模組",
+        "如果每次開新對話都要重唸一次記得去查",
+        "Context七，你唸到第三次一定煩死",
+        "AI也隨時會忘記照辦"
+      ],
+      "spoken_paragraph": "上半場只改一支檔案當然輕鬆，但實務上這套SaaS軟體服務金流後台還有退款、發票和權限模組。如果每次開新對話都要重唸一次記得去查Context七，你唸到第三次一定煩死，AI也隨時會忘記照辦！",
+      "visual_title": "多模組後台的重複痛點",
+      "visual_subtitle": "退款、發票與權限並行，每次開新對話重唸指令一定會漏",
+      "badge_text": "SaaS 金流 3 大周邊模組",
+      "nodes": [
+        {
+          "label": "退款發票模組",
+          "sub": "後台除了扣款還有帳務核心",
+          "tag": "範圍",
+          "metric": "66,199 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "權限控管模組",
+          "sub": "牽動會員資格與安全邊界",
+          "tag": "敏感",
+          "metric": "3,335 Forks",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "重複提醒查檔",
+          "sub": "開新對話唸到第 3 次就煩死",
+          "tag": "痛點",
+          "metric": "40 ★",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "跨對話易遺忘",
+          "sub": "沒寫進規則 AI 隨時會漏查",
+          "tag": "風險",
+          "metric": "12 Forks",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別靠人工重複唸",
+      "callout_body": "每次新對話提醒查 Context7 不只煩，AI 也隨時會忘記。",
+      "code_lines": [
+        "src/billing/refunds/  # 退款模組",
+        "src/billing/invoices/ # 發票與權限模組"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "這就是我實戰一定會練好的 4 個基本功",
+        "第一個基本功是劃清目錄邊界",
+        "我會明講這次升級只准動金流與訂閱資料夾",
+        "會員登入跟資料庫核心表一律唯讀不准碰",
+        "先把整包專案的修改半徑牢牢鎖在安全範圍內"
+      ],
+      "spoken_clauses": [
+        "這就是我實戰一定會練好的四個基本功",
+        "第一個基本功是劃清目錄邊界",
+        "我會明講這次升級只准動金流與訂閱資料夾",
+        "會員登入跟資料庫核心表一律唯讀不准碰",
+        "先把整包專案的修改半徑牢牢鎖在安全範圍內"
+      ],
+      "spoken_paragraph": "這就是我實戰一定會練好的四個基本功。第一個基本功是劃清目錄邊界：我會明講這次升級只准動金流與訂閱資料夾，會員登入跟資料庫核心表一律唯讀不准碰，先把整包專案的修改半徑牢牢鎖在安全範圍內。",
+      "visual_title": "基本功一：劃清目錄邊界",
+      "visual_subtitle": "只准修改金流與訂閱資料夾，登入與核心資料表一律唯讀",
+      "badge_text": "基本功 1/4：鎖定修改半徑",
+      "nodes": [
+        {
+          "label": "鎖定金流目錄",
+          "sub": "限定 AI 只能修改金流資料夾",
+          "tag": "可寫",
+          "metric": "3,335 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "訂閱模組可改",
+          "sub": "聚焦本次升級相關的訂閱程式",
+          "tag": "可寫",
+          "metric": "40 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "會員登入唯讀",
+          "sub": "驗證邏輯嚴禁在升版時亂動",
+          "tag": "唯讀",
+          "metric": "12 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "核心資料唯讀",
+          "sub": "資料庫核心表一律不准碰觸",
+          "tag": "防護",
+          "metric": "93 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先鎖安全半徑",
+      "callout_body": "明確切分可寫與唯讀目錄，防止升版誤傷登入與資料庫。",
+      "code_lines": [
+        "ALLOW_EDIT: src/billing/**, src/subscriptions/**",
+        "READ_ONLY:  src/auth/**, prisma/core-schema.prisma"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二個基本功",
+        "是用 slash 語法精準指定套件與版本餵法",
+        "很多新手只打一句幫我查文件",
+        "Context7 還得猜是哪個 SDK",
+        "你直接寫出 slash 路徑加上",
+        "package.json 版本號",
+        "一次就精準對位"
+      ],
+      "spoken_clauses": [
+        "第二個基本功",
+        "是用slash語法精準指定套件與版本餵法",
+        "很多新手只打一句幫我查文件",
+        "Context七還得猜是哪個SDK",
+        "你直接寫出slash路徑加上",
+        "package.json版本號",
+        "一次就精準對位"
+      ],
+      "spoken_paragraph": "第二個基本功，是用slash語法精準指定套件與版本餵法！很多新手只打一句幫我查文件，Context七還得猜是哪個SDK。你直接寫出slash路徑加上package.json版本號，一次就精準對位。",
+      "visual_title": "基本功二：Slash 精準餵版本",
+      "visual_subtitle": "別只打幫我查文件，直接給 slash 路徑加 package.json 版本號",
+      "badge_text": "基本功 2/4：Slash 語法對位",
+      "nodes": [
+        {
+          "label": "斜線語法指定",
+          "sub": "明確指出要載入的目標套件庫",
+          "tag": "語法",
+          "metric": "40 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "對照套件版本",
+          "sub": "讀取 package.json 鎖定版本號",
+          "tag": "版本",
+          "metric": "12 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準抓官方檔",
+          "sub": "Context7 直接回傳對應新版範例",
+          "tag": "查詢",
+          "metric": "93 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "免除模型盲猜",
+          "sub": "省去來回猜測 SDK 的時間浪費",
+          "tag": "提效",
+          "metric": "10 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次精準對位",
+      "callout_body": "帶出 slash 路徑與實際版本號，Context7 不用猜直接命中。",
+      "code_lines": [
+        "use context7 /stripe/stripe-node (package.json 版本)",
+        "對照本地 package.json 精準載入對應 API 文件"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "再來是第三個基本功：權限控管",
+        "這就像給新來的實習生發門禁卡",
+        "檔案室跟測試區他能自由進出",
+        "但公司金庫大門一定要主管刷卡放行",
+        "我只放行 Context7 查文件和本地跑測試",
+        "碰到正式金鑰或推送分支一定攔下確認"
+      ],
+      "spoken_clauses": [
+        "再來是第三個基本功：權限控管",
+        "這就像給新來的實習生發門禁卡",
+        "檔案室跟測試區他能自由進出",
+        "但公司金庫大門一定要主管刷卡放行",
+        "我只放行Context七查文件和本地跑測試",
+        "碰到正式金鑰或推送分支一定攔下確認"
+      ],
+      "spoken_paragraph": "再來是第三個基本功：權限控管。這就像給新來的實習生發門禁卡，檔案室跟測試區他能自由進出。但公司金庫大門一定要主管刷卡放行！我只放行Context七查文件和本地跑測試，碰到正式金鑰或推送分支一定攔下確認。",
+      "visual_title": "基本功三：分級門禁權限控管",
+      "visual_subtitle": "放行查文件與本地跑測試，碰到正式金鑰與推分支一律攔截",
+      "badge_text": "基本功 3/4：實習生門禁卡",
+      "nodes": [
+        {
+          "label": "放行文件查詢",
+          "sub": "允許 Context7 自由查閱最新文件",
+          "tag": "自動",
+          "metric": "12 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "放行本地測試",
+          "sub": "測試區讓代理隨時跑驗證腳本",
+          "tag": "自動",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "攔截正式金鑰",
+          "sub": "碰到正式環境密鑰立刻停下",
+          "tag": "攔截",
+          "metric": "10 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "審核推送分支",
+          "sub": "任何遠端推送必經人工點頭",
+          "tag": "把關",
+          "metric": "22 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "金庫必須主管刷卡",
+      "callout_body": "把查文件與測試放行，正式金鑰與遠端推送永遠人工確認。",
+      "code_lines": [
+        "allow: mcp__context7__*, npm test",
+        "ask:   git push, read .env.production"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第四個基本功，把這 3 條規矩寫進 CLAUDE.md",
+        "對 Claude Code 來說",
+        "它就像貼在桌前的作業手冊",
+        "如果你平常是用 Cursor",
+        "對應位置就在 Cursor Settings 裡的 Rules",
+        "寫一次永久生效"
+      ],
+      "spoken_clauses": [
+        "第四個基本功，把這三條規矩寫進Claude點MD",
+        "對Claude Code來說",
+        "它就像貼在桌前的作業手冊",
+        "如果你平常是用Cursor",
+        "對應位置就在Cursor Settings裡的Rules",
+        "寫一次永久生效"
+      ],
+      "spoken_paragraph": "第四個基本功，把這三條規矩寫進Claude點MD！對Claude Code來說它就像貼在桌前的作業手冊，如果你平常是用Cursor，對應位置就在Cursor Settings裡的Rules，寫一次永久生效。",
+      "visual_title": "基本功四：規矩寫進 CLAUDE.md",
+      "visual_subtitle": "Claude Code 貼桌前手冊，Cursor 寫進 Rules 一次永久生效",
+      "badge_text": "基本功 4/4：規則持久化",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "Claude Code 專屬的專案作業手冊",
+          "tag": "主力",
+          "metric": "93 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 規則",
+          "sub": "Cursor Settings 裡的 Rules 同步適",
+          "tag": "跨工具",
+          "metric": "10 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "三條鐵律入冊",
+          "sub": "目錄邊界、版本語法與權限一次收",
+          "tag": "規範",
+          "metric": "3 條規則",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "一次寫入長效",
+          "sub": "不用每個新對話再重複口頭叮嚀",
+          "tag": "省心",
+          "metric": "4 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "寫一次永久生效",
+      "callout_body": "把 3 條紀律固化成專案手冊，開再多新對話都能自動遵守。",
+      "code_lines": [
+        "# Claude Code -> ./CLAUDE.md",
+        "# Cursor      -> Cursor Settings > Rules"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己的寫法其實非常短",
+        "總共不到 8 行：只要修改到套件相依介面",
+        "改動前一律先對照 package.json",
+        "版本呼叫 Context7 查最新範例",
+        "改完再自動跑完單元測試",
+        "沒有綠燈絕不準回報完工"
+      ],
+      "spoken_clauses": [
+        "我自己的寫法其實非常短",
+        "總共不到八行：只要修改到套件相依介面",
+        "改動前一律先對照package.json",
+        "版本呼叫Context七查最新範例",
+        "改完再自動跑完單元測試",
+        "沒有綠燈絕不準回報完工"
+      ],
+      "spoken_paragraph": "我自己的寫法其實非常短，總共不到八行：只要修改到套件相依介面，改動前一律先對照package.json版本呼叫Context七查最新範例，改完再自動跑完單元測試。沒有綠燈絕不準回報完工。",
+      "visual_title": "不到 8 行的黃金規則範本",
+      "visual_subtitle": "改依賴前先查 Context7、改完必跑單元測試，沒綠燈不準完工",
+      "badge_text": "實戰精簡版：< 8 行規則",
+      "nodes": [
+        {
+          "label": "8 行精簡規則",
+          "sub": "條列簡短明確，避免規則過度膨脹",
+          "tag": "極簡",
+          "metric": "< 8 行",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "先查官方範例",
+          "sub": "動到套件介面必先對照版本查檔",
+          "tag": "前置",
+          "metric": "Context7",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動跑完測試",
+          "sub": "改完程式碼立刻觸發單元測試套件",
+          "tag": "驗證",
+          "metric": "4 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "綠燈才準完工",
+          "sub": "測試未過嚴禁向你宣告任務結束",
+          "tag": "鐵律",
+          "metric": "100% 通過",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "短而硬的驗收紀律",
+      "callout_body": "不用寫長篇大論，不到 8 行就能讓代理查證並測過才回報。",
+      "code_lines": [
+        "1. 修改套件相依前，必先依 package.json 呼叫 Context7",
+        "2. 修改後必跑單元測試，全數綠燈前禁止回報完工"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "這 4 招配齊後",
+        "我們直接把這套 SaaS 訂閱金流後台剩下",
+        "的 6 支退款與發票 API 一次交給它處理",
+        "你可以看到它自己切出乾淨的驗收分支",
+        "逐支查完文件再改寫",
+        "全部 38 項整合測試一次跑完通通通過"
+      ],
+      "spoken_clauses": [
+        "這四招配齊後",
+        "我們直接把這套SaaS軟體服務訂閱金流後台剩下",
+        "的六支退款與發票API一次交給它處理",
+        "你可以看到它自己切出乾淨的驗收分支",
+        "逐支查完文件再改寫",
+        "全部三十八項整合測試一次跑完通通通過"
+      ],
+      "spoken_paragraph": "這四招配齊後，我們直接把這套SaaS軟體服務訂閱金流後台剩下的六支退款與發票API一次交給它處理！你可以看到它自己切出乾淨的驗收分支，逐支查完文件再改寫，全部三十八項整合測試一次跑完通通通過。",
+      "visual_title": "6 支 API 一次跑完 38 項全過",
+      "visual_subtitle": "4 招配齊後自動切驗收分支，退款與發票整合測試通通綠燈",
+      "badge_text": "6 支 API / 38 項整合測試",
+      "nodes": [
+        {
+          "label": "切出驗收分支",
+          "sub": "動工前主動開乾淨分支保護主線",
+          "tag": "安全",
+          "metric": "22 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "改寫6支API",
+          "sub": "一次處理剩餘退款與發票介面",
+          "tag": "批量",
+          "metric": "6 支檔案",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "逐支核對文件",
+          "sub": "每支檔案都先查過最新官方寫法",
+          "tag": "嚴謹",
+          "metric": "0 憑空編造",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "38 項全數通過",
+          "sub": "整合測試一口氣全部跑完綠燈",
+          "tag": "實證",
+          "metric": "38 / 38 過",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "成批升版依然穩健",
+      "callout_body": "規則鎖好後一次交辦 6 支檔案，38 項測試一次過關不走鐘。",
+      "code_lines": [
+        "git checkout -b chore/upgrade-billing-apis",
+        "PASS 38 integration tests across 6 refund & invoice APIs"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "CLAUDE.md 基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "做到這裡",
+        "你已經能靠這套流程把單次改版做得又快又穩",
+        "但問題來了，以後每隔 2 個月又有新套件釋出",
+        "難道每次都要自己手動啟動嗎",
+        "下一章我就帶你把它封裝成自動化 Skill",
+        "讓它定時幫你巡邏"
+      ],
+      "spoken_clauses": [
+        "做到這裡",
+        "你已經能靠這套流程把單次改版做得又快又穩",
+        "但問題來了，以後每隔兩個月又有新套件釋出",
+        "難道每次都要自己手動啟動嗎",
+        "下一章我就帶你把它封裝成自動化Skill",
+        "讓它定時幫你巡邏"
+      ],
+      "spoken_paragraph": "做到這裡，你已經能靠這套流程把單次改版做得又快又穩。但問題來了，以後每隔兩個月又有新套件釋出，難道每次都要自己手動啟動嗎？下一章我就帶你把它封裝成自動化Skill，讓它定時幫你巡邏！",
+      "visual_title": "下一步：從單次改版到定時巡邏",
+      "visual_subtitle": "每 2 個月又有新套件釋出，別再手動啟動，打包成自動化 Skill",
+      "badge_text": "進階轉折：封裝自動化 Skill",
+      "nodes": [
+        {
+          "label": "單次改版過關",
+          "sub": "靠基本功把一次性升級做到又快又穩",
+          "tag": "已達成",
+          "metric": "4 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "每 2 月出新版",
+          "sub": "相依套件持續迭代不會停在今天",
+          "tag": "現實",
+          "metric": "66,199 ★",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "告別手動重跑",
+          "sub": "不必每次出新版都靠人工盯場啟動",
+          "tag": "升級",
+          "metric": "3,335 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "封裝 Skill",
+          "sub": "將完整流程打包讓代理定時自動巡邏",
+          "tag": "預告",
+          "metric": "40 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別每季手動苦工",
+      "callout_body": "單次升版跑穩後，下一章直接封裝成定時自動巡邏流程。",
+      "code_lines": [
+        "# 每 2 個月重複手動升版 -> 封裝為可重用 Skill",
+        "claude /upgrade-billing-deps"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前面我們已經用 CLAUDE.md",
+        "跑通金流後台的單次升版了",
+        "對吧，但你想一想",
+        "套件每個月都在更新",
+        "難道每次都要手動下指令重跑一遍嗎",
+        "這時候把流程打包成 Skill",
+        "事情就完全不一樣了"
+      ],
+      "spoken_clauses": [
+        "前面我們已經用Claude點MD",
+        "跑通金流後台的單次升版了",
+        "對吧，但你想一想",
+        "套件每個月都在更新",
+        "難道每次都要手動下指令重跑一遍嗎",
+        "這時候把流程打包成Skill",
+        "事情就完全不一樣了"
+      ],
+      "spoken_paragraph": "前面我們已經用Claude點MD跑通金流後台的單次升版了，對吧？但你想一想，套件每個月都在更新，難道每次都要手動下指令重跑一遍嗎？這時候把流程打包成Skill，事情就完全不一樣了！",
+      "visual_title": "把升版流程打包成自動 Skill",
+      "visual_subtitle": "套件每月都在改版，寫成 Skill 就不必再手動下指令重跑",
+      "badge_text": "Skills 自動化組合起手式",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "先確保單次金流升版流程已驗證跑通",
+          "tag": "地基",
+          "metric": "66,199 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "每月套件更新",
+          "sub": "高頻率套件變動靠人工追太耗神",
+          "tag": "常態",
+          "metric": "3,335 Forks",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "打包成 Skill",
+          "sub": "把成功經驗固化成可一鍵呼叫模組",
+          "tag": "封裝",
+          "metric": "40 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "免再手動指令",
+          "sub": "不再每次從頭下達冗長操作步驟",
+          "tag": "釋放",
+          "metric": "12 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從手動跨進自動化",
+      "callout_body": "把跑通的 CLAUDE.md 流程打包成 Skill，每月升級徹底省力。",
+      "code_lines": [
+        ".claude/skills/dep-upgrade/SKILL.md",
+        "# 封裝：讀版本 -> 查 Context7 -> 改寫 -> 跑測試"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "什麼是 Skill",
+        "你可以把它想成餐廳廚房的標準食譜卡",
+        "以前你每次出菜都要在旁邊盯著廚師講步驟",
+        "現在你把讀 package.json",
+        "用 Context7 查新版語法",
+        "跑測試這三步寫死成一張卡，喊一聲就照做"
+      ],
+      "spoken_clauses": [
+        "什麼是Skill",
+        "你可以把它想成餐廳廚房的標準食譜卡",
+        "以前你每次出菜都要在旁邊盯著廚師講步驟",
+        "現在你把讀package.json",
+        "用Context七查新版語法",
+        "跑測試這三步寫死成一張卡，喊一聲就照做"
+      ],
+      "spoken_paragraph": "什麼是Skill？你可以把它想成餐廳廚房的標準食譜卡。以前你每次出菜都要在旁邊盯著廚師講步驟，現在你把讀package.json、用Context七查新版語法、跑測試這三步寫死成一張卡，喊一聲就照做。",
+      "visual_title": "什麼是 Skill？廚房標準食譜卡",
+      "visual_subtitle": "把讀版本、查 Context7、跑測試寫死成卡片，喊一聲就照做",
+      "badge_text": "白話拆解：標準食譜卡",
+      "nodes": [
+        {
+          "label": "標準食譜卡",
+          "sub": "把重複作業寫成固定不走樣的流程",
+          "tag": "比喻",
+          "metric": "3,335 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "讀取版本清單",
+          "sub": "第一步先掃描 package.json 現況",
+          "tag": "步驟 1",
+          "metric": "40 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Context7",
+          "sub": "第二步即時拉取新版官方語法範例",
+          "tag": "步驟 2",
+          "metric": "12 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動跑測試",
+          "sub": "第三步驗證所有測試綠燈才交差",
+          "tag": "步驟 3",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三步驟寫死成 SOP",
+      "callout_body": "不用在旁邊盯著廚師講步驟，給一張食譜卡就能穩定出菜。",
+      "code_lines": [
+        "step 1: 讀取 package.json 確認套件版號",
+        "step 2: 呼叫 Context7 查新版語法",
+        "step 3: 改寫並執行單元測試"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己在金流後台專案裡",
+        "是把這張升版食譜再接上 Routines 排程",
+        "每週一早上 8 點",
+        "它自動掃一遍 package.json",
+        "比對哪幾個訂閱扣款套件出了大版本",
+        "先幫我把差異清單整理好"
+      ],
+      "spoken_clauses": [
+        "我自己在金流後台專案裡",
+        "是把這張升版食譜再接上Routines排程",
+        "每週一早上八點",
+        "它自動掃一遍package.json",
+        "比對哪幾個訂閱扣款套件出了大版本",
+        "先幫我把差異清單整理好"
+      ],
+      "spoken_paragraph": "我自己在金流後台專案裡，是把這張升版食譜再接上Routines排程。每週一早上八點，它自動掃一遍package.json，比對哪幾個訂閱扣款套件出了大版本，先幫我把差異清單整理好。",
+      "visual_title": "接上 Routines 排程每週巡檢",
+      "visual_subtitle": "每週一早上 8 點自動掃 package.json，大版本差異先整理好",
+      "badge_text": "排程：每週一 08:00 自動跑",
+      "nodes": [
+        {
+          "label": "週一 8 點排程",
+          "sub": "透過 Routines 定時啟動免人值守",
+          "tag": "排程",
+          "metric": "每週一 8:00",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "自動掃描清單",
+          "sub": "定時讀取 package.json 追蹤版號",
+          "tag": "掃描",
+          "metric": "12 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "比對新版差異",
+          "sub": "揪出訂閱扣款套件的大版本更新",
+          "tag": "比對",
+          "metric": "93 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "整理升版清單",
+          "sub": "開工前先幫你整理好改動清單",
+          "tag": "產出",
+          "metric": "10 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "上班前清單已就緒",
+      "callout_body": "Skill 串接排程後，每週一自動盤點大版本並列出差異清單。",
+      "code_lines": [
+        "schedule: '0 8 * * 1' # 每週一早上 8 點",
+        "task: 掃描 package.json 並輸出訂閱扣款套件差異清單"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "有趣的地方來了",
+        "如果這次同時要升金流 SDK 跟資料庫套件",
+        "我不會讓 AI 擠在同一個資料夾裡硬改",
+        "我會直接開兩個獨立的 Worktree",
+        "就像給兩位水電師傅各發一間樣品屋",
+        "互不幹擾同時開工"
+      ],
+      "spoken_clauses": [
+        "有趣的地方來了",
+        "如果這次同時要升金流SDK跟資料庫套件",
+        "我不會讓AI擠在同一個資料夾裡硬改",
+        "我會直接開兩個獨立的Worktree",
+        "就像給兩位水電師傅各發一間樣品屋",
+        "互不幹擾同時開工"
+      ],
+      "spoken_paragraph": "有趣的地方來了！如果這次同時要升金流SDK跟資料庫套件，我不會讓AI擠在同一個資料夾裡硬改。我會直接開兩個獨立的Worktree，就像給兩位水電師傅各發一間樣品屋，互不幹擾同時開工！",
+      "visual_title": "雙 Worktree 隔離同步開工",
+      "visual_subtitle": "同時升金流 SDK 與資料庫套件，就像分發兩間樣品屋互不幹擾",
+      "badge_text": "多線並行：獨立 Worktree",
+      "nodes": [
+        {
+          "label": "Worktree",
+          "sub": "同一專案切出兩份獨立工作目錄",
+          "tag": "隔離",
+          "metric": "2 個工作區",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "金流 SDK",
+          "sub": "專心處理扣款與訂閱套件升版",
+          "tag": "路線 A",
+          "metric": "93 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "資料庫套件線",
+          "sub": "同步升級 ORM 與資料庫連線介面",
+          "tag": "路線 B",
+          "metric": "10 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "並行互不幹擾",
+          "sub": "兩組改動完全隔離不會互相覆蓋",
+          "tag": "並發",
+          "metric": "0 衝突風險",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩間樣品屋不打架",
+      "callout_body": "開兩個獨立 Worktree 同時升級，徹底避開檔案衝突與混改。",
+      "code_lines": [
+        "git worktree add ../wt-billing chore/upgrade-billing-sdk",
+        "git worktree add ../wt-db      chore/upgrade-db-client"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "兩條線各自，透過 Context7 抓對應版本的官方範例",
+        "改完所有失效 API 之後",
+        "馬上觸發自動化單元測試",
+        "以前人工查文件加除錯",
+        "一個下午 4 小時跑不掉",
+        "現在大概 15 分鐘就看到整排綠燈報告"
+      ],
+      "spoken_clauses": [
+        "兩條線各自，透過Context七抓對應版本的官方範例",
+        "改完所有失效API之後",
+        "馬上觸發自動化單元測試",
+        "以前人工查文件加除錯",
+        "一個下午四小時跑不掉",
+        "現在大概十五分鐘就看到整排綠燈報告"
+      ],
+      "spoken_paragraph": "兩條線各自透過Context七抓對應版本的官方範例，改完所有失效API之後，馬上觸發自動化單元測試。以前人工查文件加除錯，一個下午四小時跑不掉，現在大概十五分鐘就看到整排綠燈報告！",
+      "visual_title": "4 小時除錯縮短成 15 分鐘",
+      "visual_subtitle": "雙線各自查 Context7 改寫失效 API 並跑測，快速產出綠燈報告",
+      "badge_text": "實測效率：4 小時 -> 15 分鐘",
+      "nodes": [
+        {
+          "label": "雙線查官方檔",
+          "sub": "各自用 Context7 抓取對應版本範例",
+          "tag": "同步",
+          "metric": "93 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "修正失效 API",
+          "sub": "一次替換兩邊所有棄用的舊語法",
+          "tag": "改寫",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "15 分鐘綠燈",
+          "sub": "自動觸發單元測試快速吐出報告",
+          "tag": "速度",
+          "metric": "約 15 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "省下 4 小時",
+          "sub": "過去人工翻文件除錯一整個下午",
+          "tag": "對比",
+          "metric": "省 3.75 小時",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省下整個下午工時",
+      "callout_body": "兩條線平行查官方範例再跑單元測試，15 分鐘拿到整排綠燈。",
+      "code_lines": [
+        "[wt-billing] Context7 查檔 -> 改寫 API -> 單元測試 PASS",
+        "[wt-db]      Context7 查檔 -> 改寫 API -> 單元測試 PASS (15m)"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "等測試全數通過",
+        "Skill 的最後一步絕對不會直接覆蓋主線",
+        "而是自動切出一條全新的驗收分支",
+        "順便寫好清楚的 PR 摘要",
+        "裡面會逐條標註改了哪幾支扣款函式",
+        "參考了哪份新版文件",
+        "打開就能一眼看懂"
+      ],
+      "spoken_clauses": [
+        "等測試全數通過",
+        "Skill的最後一步絕對不會直接覆蓋主線",
+        "而是自動切出一條全新的驗收分支",
+        "順便寫好清楚的PR摘要",
+        "裡面會逐條標註改了哪幾支扣款函式",
+        "參考了哪份新版文件",
+        "打開就能一眼看懂"
+      ],
+      "spoken_paragraph": "等測試全數通過，Skill的最後一步絕對不會直接覆蓋主線，而是自動切出一條全新的驗收分支，順便寫好清楚的PR摘要。裡面會逐條標註改了哪幾支扣款函式、參考了哪份新版文件，打開就能一眼看懂。",
+      "visual_title": "絕不蓋主線：自動開驗收 PR",
+      "visual_subtitle": "測試全過自動切分支並寫好 PR 摘要，標註改動函式與參考文件",
+      "badge_text": "安全交付：PR 變更與來源全透明",
+      "nodes": [
+        {
+          "label": "不覆蓋主線",
+          "sub": "正式程式碼主分支全程受到保護",
+          "tag": "紅線",
+          "metric": "0 直接推送",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "切新驗收分支",
+          "sub": "測試全過後才自動產出乾淨分支",
+          "tag": "交付",
+          "metric": "22 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "自動寫PR摘要",
+          "sub": "逐條列明改動了哪幾支扣款函式",
+          "tag": "透明",
+          "metric": "4 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "逐條標註文件",
+          "sub": "附上參考的新版文件方便快速複核",
+          "tag": "可追溯",
+          "metric": "66,199 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "改動來源一眼看懂",
+      "callout_body": "Skill 絕不直接覆蓋主線，而是附上完整 PR 摘要與文件出處。",
+      "code_lines": [
+        "gh pr create --title 'chore: upgrade billing & db SDKs'",
+        "# PR 摘要：逐條列出修改函式 + 對應新版官方文件出處"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "你週一早上喝著咖啡打開電腦",
+        "根本不用從零開始翻幾百頁英文文件",
+        "只要像主管審公文一樣",
+        "針對這條驗收分支做最後的程式碼審查",
+        "確認扣款與帳務邏輯沒跑偏",
+        "點一下合併就收工",
+        "這才是真的把時間拿回來"
+      ],
+      "spoken_clauses": [
+        "你週一早上喝著咖啡打開電腦",
+        "根本不用從零開始翻幾百頁英文文件",
+        "只要像主管審公文一樣",
+        "針對這條驗收分支做最後的程式碼審查",
+        "確認扣款與帳務邏輯沒跑偏",
+        "點一下合併就收工",
+        "這才是真的把時間拿回來"
+      ],
+      "spoken_paragraph": "你週一早上喝著咖啡打開電腦，根本不用從零開始翻幾百頁英文文件，只要像主管審公文一樣，針對這條驗收分支做最後的程式碼審查。確認扣款與帳務邏輯沒跑偏，點一下合併就收工，這才是真的把時間拿回來。",
+      "visual_title": "週一喝咖啡主管式審碼收工",
+      "visual_subtitle": "免翻幾百頁英文文件，確認扣款與帳務邏輯沒偏就點合併",
+      "badge_text": "人類角色：最終把關與決策",
+      "nodes": [
+        {
+          "label": "免翻英文長文",
+          "sub": "不必從零啃完幾百頁套件遷移指南",
+          "tag": "減負",
+          "metric": "22 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "最後碼審把關",
+          "sub": "聚焦驗收分支像主管批閱重點公文",
+          "tag": "角色",
+          "metric": "4 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "確認帳務邏輯",
+          "sub": "親自核對扣款與帳務核心沒有跑偏",
+          "tag": "風控",
+          "metric": "66,199 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "一鍵合併收工",
+          "sub": "檢核無誤按下合併輕鬆完成升版",
+          "tag": "收尾",
+          "metric": "3,335 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "把時間真正拿回來",
+      "callout_body": "AI 扛完查檔改寫與測試，你只需像審公文一樣核對後合併。",
+      "code_lines": [
+        "gh pr diff 412 -- src/billing/",
+        "gh pr merge 412 --squash # 確認帳務無誤一鍵合併"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動化組合",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "講到這裡你一定會好奇",
+        "那這套組合拳到底要搭",
+        "Claude Code 還是 Codex",
+        "市面上的同類工具這麼多",
+        "Context7 的位置到底在哪裡",
+        "一個月又要花多少錢",
+        "下一章我們直接攤開來比"
+      ],
+      "spoken_clauses": [
+        "講到這裡你一定會好奇",
+        "那這套組合拳到底要搭",
+        "Claude Code還是Codex",
+        "市面上的同類工具這麼多",
+        "Context七的位置到底在哪裡",
+        "一個月又要花多少錢",
+        "下一章我們直接攤開來比"
+      ],
+      "spoken_paragraph": "講到這裡你一定會好奇，那這套組合拳到底要搭Claude Code還是Codex？市面上的同類工具這麼多，Context七的位置到底在哪裡、一個月又要花多少錢？下一章我們直接攤開來比！",
+      "visual_title": "生態定位與費用直接攤開比",
+      "visual_subtitle": "搭 Claude Code 還是 Codex？Context7 位置在哪、月費花",
+      "badge_text": "下一章：工具分工與真實成本",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "重度架構重構與多步執行的主力",
+          "tag": "選手 A",
+          "metric": "4 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "適合背景非同步與獨立小任務",
+          "tag": "選手 B",
+          "metric": "66,199 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Context7",
+          "sub": "同類工具中專攻即時官方文件供給",
+          "tag": "核心層",
+          "metric": "66,199 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "月費成本拆解",
+          "sub": "算清楚一個月到底要花多少預算",
+          "tag": "預算",
+          "metric": "40 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "配對與帳單一次講清",
+      "callout_body": "把 Claude Code、Codex 與 Context7 的定位與費用全部攤開比。",
+      "code_lines": [
+        "比較維度：生態位差異 | 日常分工 | 每月實際花費",
+        "主角組合：Claude Code + Codex + Context7 MCP"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "很多人剛接觸 MCP 會有一個誤解",
+        "以為 Context7 是要拿來取代",
+        "Claude Code 或 Codex 的新工具",
+        "完全不是，它不是獨立幹活的代理",
+        "而是外掛在這些主力工具旁邊的即時文件引擎"
+      ],
+      "spoken_clauses": [
+        "很多人剛接觸MCP會有一個誤解",
+        "以為Context七是要拿來取代",
+        "Claude Code或Codex的新工具",
+        "完全不是，它不是獨立幹活的代理",
+        "而是外掛在這些主力工具旁邊的即時文件引擎"
+      ],
+      "spoken_paragraph": "很多人剛接觸MCP會有一個誤解，以為Context七是要拿來取代Claude Code或Codex的新工具。完全不是！它不是獨立幹活的代理，而是外掛在這些主力工具旁邊的即時文件引擎。",
+      "visual_title": "破除誤解：外掛文件引擎非取代品",
+      "visual_subtitle": "Context7 不取代 Claude Code 或 Codex，而是外掛即時文",
+      "badge_text": "定位澄清：MCP 外掛文件引擎",
+      "nodes": [
+        {
+          "label": "非獨立型代理",
+          "sub": "不會拿來取代你手上的寫碼主力",
+          "tag": "釐清",
+          "metric": "66,199 ★",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "即時文件引擎",
+          "sub": "專門提供最新、對準版本的官方文件",
+          "tag": "本質",
+          "metric": "ctx7@0.13.3",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 外掛協定",
+          "sub": "直接掛在主力工具旁邊隨呼隨查",
+          "tag": "架構",
+          "metric": "40 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "跨工具通用",
+          "sub": "Claude、Codex、Cursor 全部能接",
+          "tag": "生態",
+          "metric": "12 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "它是外掛不是對手",
+      "callout_body": "Context7 不獨立寫程式，而是替主力代理即時餵新版文件。",
+      "code_lines": [
+        "[Claude Code / Codex / Cursor] <-- MCP --> [Context7]",
+        "# ctx7@0.13.3: Up-to-date docs for AI agents"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先講我自己每天怎麼分工",
+        "重度跨檔案重構、像剛剛那套金流後台大升級",
+        "我主力用 Claude Code 搭 Context7",
+        "因為它讀取 CLAUDE.md 規則跟多步執行最穩",
+        "配對最新文件失誤率最低"
+      ],
+      "spoken_clauses": [
+        "先講我自己每天怎麼分工",
+        "重度跨檔案重構、像剛剛那套金流後台大升級",
+        "我主力用Claude Code搭Context七",
+        "因為它讀取Claude點MD規則跟多步執行最穩",
+        "配對最新文件失誤率最低"
+      ],
+      "spoken_paragraph": "先講我自己每天怎麼分工。重度跨檔案重構、像剛剛那套金流後台大升級，我主力用Claude Code搭Context七，因為它讀取Claude點MD規則跟多步執行最穩，配對最新文件失誤率最低。",
+      "visual_title": "日常分工一：重度重構靠 Claude Code",
+      "visual_subtitle": "跨檔案金流大升級主力用 Claude Code，讀規則與多步最穩",
+      "badge_text": "分工 1：重度跨檔重構首選",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "承擔高風險大型專案升級的主戰力",
+          "tag": "主力",
+          "metric": "3,335 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "跨檔重度重構",
+          "sub": "像整套 SaaS 金流後台一次動多檔",
+          "tag": "場景",
+          "metric": "40 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "多步執行最穩",
+          "sub": "精準遵循 CLAUDE.md 邊界不亂跳步",
+          "tag": "強項",
+          "metric": "12 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "最低改寫失誤",
+          "sub": "配對 Context7 最新範例報錯最少",
+          "tag": "實測",
+          "metric": "93 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "大型升級失誤率最低",
+      "callout_body": "需要嚴格遵守 CLAUDE.md 與長鏈路修改時，主力交給它最穩。",
+      "code_lines": [
+        "主力場景：跨檔案金流大升級 / 複雜依賴重構",
+        "優勢組合：Claude Code + CLAUDE.md + Context7"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Context7",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那 Codex 呢，當我手上同時有三個獨立小需求",
+        "或是想丟去背景非同步補單元測試",
+        "我就會把 Context7 一起掛給 Codex 跑",
+        "同一份官方文件源跨工具共用",
+        "不用在每套軟體裡重新設定一遍"
+      ],
+      "spoken_clauses": [
+        "那Codex呢，當我手上同時有三個獨立小需求",
+        "或是想丟去背景非同步補單元測試",
+        "我就會把Context七一起掛給Codex跑",
+        "同一份官方文件源跨工具共用",
+        "不用在每套軟體裡重新設定一遍"
+      ],
+      "spoken_paragraph": "那Codex呢？當我手上同時有三個獨立小需求，或是想丟去背景非同步補單元測試，我就會把Context七一起掛給Codex跑。同一份官方文件源跨工具共用，不用在每套軟體裡重新設定一遍。",
+      "visual_title": "日常分工二：多工背景交給 Codex",
+      "visual_subtitle": "3 個小需求或背景補測試掛 Context7 給 Codex，文件源跨工具共用",
+      "badge_text": "分工 2：背景多工與補測試",
+      "nodes": [
+        {
+          "label": "Codex 背景",
+          "sub": "適合把獨立任務丟背景非同步處理",
+          "tag": "搭配",
+          "metric": "40 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "並行 3 小需求",
+          "sub": "手上同時有多個小改動分流處理",
+          "tag": "場景",
+          "metric": "3 線並跑",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "背景補單元測",
+          "sub": "讓代理在背景默默把測試覆蓋補齊",
+          "tag": "提效",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "共用同文件源",
+          "sub": "一份 Context7 跨工具通用免重設",
+          "tag": "省事",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "同一文件源跨工具共用",
+      "callout_body": "Codex 負責背景小任務與補測試，共用 Context7 免重複設定。",
+      "code_lines": [
+        "適用場景：同時跑 3 個獨立小需求 / 背景非同步補單元測試",
+        "共享設定：Claude Code 與 Codex 共用同一個 Context7 MCP"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "平常在 VS Code 寫程式的話",
+        "官方也有 context7-vscode-extension",
+        "至於社群常聊的 Grok Bot",
+        "它偏向即時問答查新聞",
+        "沒辦法像 MCP 直接接進專案改檔跟跑測試"
+      ],
+      "spoken_clauses": [
+        "平常在VS Code寫程式的話",
+        "官方也有context七-vscode extension",
+        "至於社群常聊的Grok Bot",
+        "它偏向即時問答查新聞",
+        "沒辦法像MCP直接接進專案改檔跟跑測試"
+      ],
+      "spoken_paragraph": "平常在VS Code寫程式的話，官方也有context七-vscode extension。至於社群常聊的Grok Bot，它偏向即時問答查新聞，沒辦法像MCP直接接進專案改檔跟跑測試。",
+      "visual_title": "VS Code 擴充與工具定位",
+      "visual_subtitle": "專案直接整合與即時問答的邊界差異",
+      "badge_text": "VS Code 40 ★ 官方延伸",
+      "nodes": [
+        {
+          "label": "VS Code 擴充",
+          "sub": "官方開源延伸，直接把最新文件帶進編",
+          "tag": "編輯器",
+          "metric": "40 ★ / 12 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Grok Bot",
+          "sub": "擅長即時問答查新聞，未掛載本地專案",
+          "tag": "問答型",
+          "metric": "93 ★",
+          "icon": "x",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 協定",
+          "sub": "打通代理與程式碼庫，直接改檔並執行",
+          "tag": "工程整合",
+          "metric": "10 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直接進專案",
+      "callout_body": "MCP 能讀檔改碼跑測試，和純問答機器人定位不同",
+      "code_lines": [
+        "code --install-extension upstash.context7-vscode-extension",
+        "Context7 MCP Server -> VS Code Workspace"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "再來比一下同類競品 rtfmbro-mcp",
+        "這個 Python 專案目前 93 顆星",
+        "抓 Flask 3.1.1 這類單一套件很輕巧",
+        "但支援庫廣度跟跨工具整合",
+        "還是 66,199 顆星的 Context7 穩很多"
+      ],
+      "spoken_clauses": [
+        "再來比一下同類競品rtfmbro mcp",
+        "這個Python專案目前九十三顆星",
+        "抓Flask三點一點一版這類單一套件很輕巧",
+        "但支援庫廣度跟跨工具整合",
+        "還是六萬六千一百九十九顆星的Context七穩很多"
+      ],
+      "spoken_paragraph": "再來比一下同類競品rtfmbro mcp。這個Python專案目前九十三顆星，抓Flask三點一點一版這類單一套件很輕巧。但支援庫廣度跟跨工具整合，還是六萬六千一百九十九顆星的Context七穩很多。",
+      "visual_title": "競品對比 Context7 與 rtfmbro",
+      "visual_subtitle": "單一套件輕量方案與全生態整合的差異",
+      "badge_text": "66,199 ★ vs 93 ★",
+      "nodes": [
+        {
+          "label": "rtfmbro-mcp",
+          "sub": "Python 輕量開源工具，主打單一套件",
+          "tag": "同類競品",
+          "metric": "93 ★ / 10 Forks",
+          "icon": "python",
+          "trend": "neutral"
+        },
+        {
+          "label": "Flask 3.1.1",
+          "sub": "實測抓取單一指定版本說明書輕巧且快",
+          "tag": "單庫場景",
+          "metric": "v3.1.1",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "Context7",
+          "sub": "支援庫廣度高，跨 Claude 與 Codex",
+          "tag": "主力方案",
+          "metric": "66,199 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "廣度與穩定",
+      "callout_body": "輕量工具適合單套件，跨代理主力仍首選 Context7",
+      "code_lines": [
+        "# marckrenn/rtfmbro-mcp (Python): Flask 3.1.1 docs",
+        "# upstash/context7 (TypeScript): 66,199 Stars"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "那如果你手邊有高階顯卡想跑地端呢",
+        "像 GitHub 上有開發者用 RTX 5090",
+        "搭 OpenCode 跟 Qwen 模型自建工作流",
+        "一樣能接 Context7",
+        "只要你的代理支援 MCP 協定",
+        "這塊文件外掛都能無縫帶著走"
+      ],
+      "spoken_clauses": [
+        "那如果你手邊有高階顯卡想跑地端呢",
+        "像GitHub上有開發者用RTX五千零九十",
+        "搭OpenCode跟Qwen模型自建工作流",
+        "一樣能接Context七",
+        "只要你的代理支援MCP協定",
+        "這塊文件外掛都能無縫帶著走"
+      ],
+      "spoken_paragraph": "那如果你手邊有高階顯卡想跑地端呢？像GitHub上有開發者用RTX五千零九十搭OpenCode跟Qwen模型自建工作流，一樣能接Context七。只要你的代理支援MCP協定，這塊文件外掛都能無縫帶著走。",
+      "visual_title": "地端顯卡一樣無縫接 MCP",
+      "visual_subtitle": "不綁雲端平台，任何支援協定代理都通用",
+      "badge_text": "RTX 5090 地端工作流",
+      "nodes": [
+        {
+          "label": "RTX 5090",
+          "sub": "高階顯卡本地推論，打造完全自主地端",
+          "tag": "地端算力",
+          "metric": "188 t/s",
+          "icon": "nvidia",
+          "trend": "up"
+        },
+        {
+          "label": "OpenCode",
+          "sub": "開源終端開發代理，支援自建模型工作",
+          "tag": "本地代理",
+          "metric": "22 ★ 範例",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Qwen 模型",
+          "sub": "搭 TurboQuant 加速，高效處理專案長",
+          "tag": "開源模型",
+          "metric": "5,623 t/s",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 文件外掛",
+          "sub": "跨雲端與地端代理通用，換工具也能帶",
+          "tag": "標準協定",
+          "metric": "66,199 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "協定可攜性",
+      "callout_body": "只要代理支援 MCP，文件外掛隨時跨環境帶著走",
+      "code_lines": [
+        "bash scripts/setup.sh",
+        "cd your-project && opencode"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5",
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "大家最關心的費用我也算過了",
+        "Context7 本身有免費額度",
+        "真正花錢的其實是模型 Token",
+        "你如果原本就有月費 $20 的",
+        "Claude 或 Codex 訂閱",
+        "接上去幾乎不用額外多花錢"
+      ],
+      "spoken_clauses": [
+        "大家最關心的費用我也算過了",
+        "Context七本身有免費額度",
+        "真正花錢的其實是模型Token",
+        "你如果原本就有月費二十美金的",
+        "Claude或Codex訂閱",
+        "接上去幾乎不用額外多花錢"
+      ],
+      "spoken_paragraph": "大家最關心的費用我也算過了！Context七本身有免費額度，真正花錢的其實是模型Token。你如果原本就有月費二十美金的Claude或Codex訂閱，接上去幾乎不用額外多花錢。",
+      "visual_title": "導入成本與訂閱費用試算",
+      "visual_subtitle": "文件外掛有免費額度，主要花費在模型額度",
+      "badge_text": "既有 $20 訂閱即可接",
+      "nodes": [
+        {
+          "label": "免費額度",
+          "sub": "Context7 本身提供免費層級，無須另",
+          "tag": "文件端",
+          "metric": "$0 起步",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "模型 Token",
+          "sub": "真正產生費用的是推論額度，與輸入長",
+          "tag": "核心開銷",
+          "metric": "4 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "月費 $20 訂閱",
+          "sub": "原本就有 Claude 或 Codex 即可直接無",
+          "tag": "既有方案",
+          "metric": "$20 / 月",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零額外負擔",
+      "callout_body": "原本就有月費 $20 訂閱，接上幾乎不用再多花錢",
+      "code_lines": [
+        "Context7: Free Tier Available",
+        "Subscription: Claude / Codex $20/mo"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Codex 與費用",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "warning",
+      "clauses": [
+        "甚至反過來講，因為它幫你把過時",
+        "寫法跟來回除錯重試的輪數砍掉一大半",
+        "實際燒掉的 Token 反而比裸跑還省",
+        "不過省錢有個重要前提",
+        "就是設定千萬不能亂開",
+        "下一章我直接公開實測踩過的三個大坑"
+      ],
+      "spoken_clauses": [
+        "甚至反過來講，因為它幫你把過時",
+        "寫法跟來回除錯重試的輪數砍掉一大半",
+        "實際燒掉的Token反而比裸跑還省",
+        "不過省錢有個重要前提",
+        "就是設定千萬不能亂開",
+        "下一章我直接公開實測踩過的三個大坑"
+      ],
+      "spoken_paragraph": "甚至反過來講，因為它幫你把過時寫法跟來回除錯重試的輪數砍掉一大半，實際燒掉的Token反而比裸跑還省！不過省錢有個重要前提，就是設定千萬不能亂開。下一章我直接公開實測踩過的三個大坑！",
+      "visual_title": "反降 Token 消耗的關鍵",
+      "visual_subtitle": "砍掉過時語法與重試輪數，比裸跑還更省",
+      "badge_text": "除錯重試輪數砍半",
+      "nodes": [
+        {
+          "label": "砍掉過時語法",
+          "sub": "避免模型照舊記憶瞎寫，直接輸出新版",
+          "tag": "精準命中",
+          "metric": "4 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "除錯輪數減半",
+          "sub": "省去反覆貼錯誤訊息與來回修正的無效",
+          "tag": "減少重試",
+          "metric": "66,199 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "Token 反而更省",
+          "sub": "總消耗低於裸跑，前提是規則與權限別",
+          "tag": "省錢前提",
+          "metric": "3,335 Forks",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先設防再省",
+      "callout_body": "一次寫對最省額度，但設定亂開反而容易踩大坑",
+      "code_lines": [
+        "# Before: 過時語法報錯 -> 多輪重試狂燒 Token",
+        "# After: 最新官方範例 -> 一次命中反而更省"
+      ],
+      "pipeline_steps": [
+        "Context7 運",
+        "MCP 安裝與升級實",
+        "CLAUDE.md ",
+        "Skills 自動化",
+        "對比 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Context7, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具再好用，用錯方式一樣會出大事",
+        "我這幾週拿那套訂閱金流後台反覆壓測",
+        "Context7，真心整理出新手最常踩的三個大地雷",
+        "如果你準備明天就搬進公司正式專案裡跑",
+        "這幾條安全防線千萬要先設好"
+      ],
+      "spoken_clauses": [
+        "工具再好用，用錯方式一樣會出大事",
+        "我這幾週拿那套訂閱金流後台反覆壓測",
+        "Context七，真心整理出新手最常踩的三個大地雷",
+        "如果你準備明天就搬進公司正式專案裡跑",
+        "這幾條安全防線千萬要先設好"
+      ],
+      "spoken_paragraph": "工具再好用，用錯方式一樣會出大事。我這幾週拿那套訂閱金流後台反覆壓測Context七，真心整理出新手最常踩的三個大地雷。如果你準備明天就搬進公司正式專案裡跑，這幾條安全防線千萬要先設好！",
+      "visual_title": "實戰壓測新手三大安全地雷",
+      "visual_subtitle": "進公司正式金流專案前必設的三條安全防線",
+      "badge_text": "金流後台壓測總結",
+      "nodes": [
+        {
+          "label": "終端權限控管",
+          "sub": "防線一：禁止一鍵全開，避免誤跑破壞",
+          "tag": "防線一",
+          "metric": "66,199 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "桌面容量管理",
+          "sub": "防線二：控管每次抓取量，不讓上下文",
+          "tag": "防線二",
+          "metric": "3,335 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "改版人工關卡",
+          "sub": "防線三：關鍵商業邏輯改動前強制由人",
+          "tag": "防線三",
+          "metric": "40 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先防護再上",
+      "callout_body": "搬進公司正式專案前，先把三條安全防線徹底設好",
+      "code_lines": [
+        "# 安全上線三防線：",
+        "# 1. 讀寫權限分級  2. 精準載入清桌  3. 高危人工關卡"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "第一個誤區，就是嫌每次跳視窗確認太麻煩",
+        "乾脆把代理的終端機權限全部打開",
+        "你想過沒有，這就像把公司金庫鑰匙跟大",
+        "小章整串交給剛報到的實習生",
+        "萬一新版套件改了資料庫遷移指令",
+        "一鍵跑下去就慘了"
+      ],
+      "spoken_clauses": [
+        "第一個誤區，就是嫌每次跳視窗確認太麻煩",
+        "乾脆把代理的終端機權限全部打開",
+        "你想過沒有，這就像把公司金庫鑰匙跟大",
+        "小章整串交給剛報到的實習生",
+        "萬一新版套件改了資料庫遷移指令",
+        "一鍵跑下去就慘了"
+      ],
+      "spoken_paragraph": "第一個誤區，就是嫌每次跳視窗確認太麻煩，乾脆把代理的終端機權限全部打開。你想過沒有？這就像把公司金庫鑰匙跟大小章整串交給剛報到的實習生，萬一新版套件改了資料庫遷移指令，一鍵跑下去就慘了！",
+      "visual_title": "誤區一 終端機權限全開",
+      "visual_subtitle": "嫌確認視窗麻煩，等於把金庫鑰匙整串交出",
+      "badge_text": "地雷 1：過度授權風險",
+      "nodes": [
+        {
+          "label": "權限全開風險",
+          "sub": "省去點擊確認視窗，卻放任代理執行任",
+          "tag": "高危習慣",
+          "metric": "3,335 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "金庫鑰匙比喻",
+          "sub": "如同把公司金庫鑰匙與大小章交給新進",
+          "tag": "白話拆解",
+          "metric": "40 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫遷移",
+          "sub": "遇上新版遷移語法異動，一鍵誤跑直接",
+          "tag": "事故場景",
+          "metric": "12 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "切忌全自動",
+      "callout_body": "新版資料庫遷移指令若一鍵誤跑，後果將不堪設想",
+      "code_lines": [
+        "# DANGER: 全開終端機自動執行權限",
+        "# RISK: 新版套件異動資料庫遷移指令直接執行"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "我的安全做法很簡單",
+        "在設定裡，只允許自動執行讀取文件",
+        "跟跑本地測試這類唯讀動作",
+        "但凡碰到刪除檔案",
+        "安裝未知套件或動到線上環境變數",
+        "一律強制停下來等我按同意",
+        "寧可平常多點兩下",
+        "也不要半夜爬起來救火"
+      ],
+      "spoken_clauses": [
+        "我的安全做法很簡單",
+        "在設定裡，只允許自動執行讀取文件",
+        "跟跑本地測試這類唯讀動作",
+        "但凡碰到刪除檔案",
+        "安裝未知套件或動到線上環境變數",
+        "一律強制停下來等我按同意",
+        "寧可平常多點兩下",
+        "也不要半夜爬起來救火"
+      ],
+      "spoken_paragraph": "我的安全做法很簡單：在設定裡只允許自動執行讀取文件跟跑本地測試這類唯讀動作。但凡碰到刪除檔案、安裝未知套件或動到線上環境變數，一律強制停下來等我按同意。寧可平常多點兩下，也不要半夜爬起來救火。",
+      "visual_title": "讀寫分離的最小權限防線",
+      "visual_subtitle": "唯讀動作放行，刪檔裝套件與環境檔強制確認",
+      "badge_text": "安全解法：讀寫分級",
+      "nodes": [
+        {
+          "label": "唯讀自動放行",
+          "sub": "讀取文件與跑本地測試自動執行，不拖",
+          "tag": "低風險",
+          "metric": "40 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "刪除與裝套件",
+          "sub": "碰到刪檔或安裝未知依賴，一律停下等",
+          "tag": "高風險",
+          "metric": "12 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "線上環境變數",
+          "sub": "嚴禁代理自行改動正式環境金鑰與設定",
+          "tag": "紅線禁區",
+          "metric": "93 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "人工同意機制",
+          "sub": "保留最後按鈕開關，徹底杜絕半夜系統",
+          "tag": "最後防線",
+          "metric": "10 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "多點免救火",
+      "callout_body": "寧可平常多點兩下同意，也不要半夜爬起來救火",
+      "code_lines": [
+        "Allow Auto: read_docs, run_local_tests",
+        "Require Approval: delete_file, install_pkg, edit_prod_env"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261210_183001_context7_mcp_live_do/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個誤區更隱蔽",
+        "叫做文件拉太滿",
+        "直接把 Context 塞爆害模型降智",
+        "很多人以為既然 Context7 查文件免費又快",
+        "不如把整個框架 20 份說明書一次全餵進去",
+        "結果 AI 反而越寫越亂"
+      ],
+      "spoken_clauses": [
+        "第二個誤區更隱蔽",
+        "叫做文件拉太滿",
+        "直接把Context塞爆害模型降智",
+        "很多人以為既然Context七查文件免費又快",
+        "不如把整個框架二十份說明書一次全餵進去",
+        "結果AI反而越寫越亂"
+      ],
+      "spoken_paragraph": "第二個誤區更隱蔽，叫做文件拉太滿，直接把Context塞爆害模型降智！很多人以為既然Context七查文件免費又快，不如把整個框架二十份說明書一次全餵進去。結果AI反而越寫越亂。",
+      "visual_title": "誤區二 文件拉滿害模型降智",
+      "visual_subtitle": "把整套框架 20 份說明書全塞進去反越寫越亂",
+      "badge_text": "地雷 2：Context 過載",
+      "nodes": [
+        {
+          "label": "一次拉 20",
+          "sub": "貪圖免費又快，把整個框架所有文件一",
+          "tag": "常見誤區",
+          "metric": "20 份全載",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "Context 塞爆",
+          "sub": "海量無關範例淹沒核心任務，嚴重稀釋",
+          "tag": "效能瓶頸",
+          "metric": "93 ★",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "模型降智亂寫",
+          "sub": "輸出品質不升反降，開始產出前後矛盾",
+          "tag": "直接後果",
+          "metric": "10 Forks",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "貪多反降智",
+      "callout_body": "免費查文件不該全部塞入，過量雜訊會害模型降智",
+      "code_lines": [
+        "# BAD: 一次匯入整個框架 20 份完整說明書",
+        "# RESULT: Context 塞爆 -> AI 邏輯混亂越寫越糟"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "你可以把模型的 Context 想成一張書桌的桌面",
+        "容量天生有限",
+        "當你一口氣堆滿 5 萬個 Token 的無關範例",
+        "它連你原本的金流程式碼都快看不見了",
+        "不只帳單暴衝，還會開始忘記你前面下的規則"
+      ],
+      "spoken_clauses": [
+        "你可以把模型的Context想成一張書桌的桌面",
+        "容量天生有限",
+        "當你一口氣堆滿五萬個Token的無關範例",
+        "它連你原本的金流程式碼都快看不見了",
+        "不只帳單暴衝，還會開始忘記你前面下的規則"
+      ],
+      "spoken_paragraph": "你可以把模型的Context想成一張書桌的桌面，容量天生有限。當你一口氣堆滿五萬個Token的無關範例，它連你原本的金流程式碼都快看不見了，不只帳單暴衝，還會開始忘記你前面下的規則！",
+      "visual_title": "書桌容量比喻與 Token 失憶",
+      "visual_subtitle": "堆滿 5 萬個無關範例，擠掉原碼又讓帳單暴衝",
+      "badge_text": "5 萬 Token 爆桌警示",
+      "nodes": [
+        {
+          "label": "書桌桌面容量",
+          "sub": "模型上下文空間天生有限，禁不起雜物",
+          "tag": "生活比喻",
+          "metric": "93 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "5 萬雜訊範例",
+          "sub": "大量無關範例遮蔽原本金流程式碼，徒",
+          "tag": "帳單暴衝",
+          "metric": "50,000 Tokens",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "規則開始失憶",
+          "sub": "前面交代的專案限制被擠出視野，寫法",
+          "tag": "連鎖災難",
+          "metric": "22 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "桌面有限度",
+      "callout_body": "堆滿 5 萬雜訊不只帳單暴衝，還會忘記前面下的規則",
+      "code_lines": [
+        "Context Window = 有限的書桌桌面",
+        "50,000 無關 Token -> 原碼被擠掉 + 規則遺忘 + 帳單暴衝"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實不難，但很多人忍不住貪多",
+        "每次查詢務必用斜線精準指定單一套件跟版本",
+        "只抓這次要改的 Webhook 驗簽或訂閱扣款章節",
+        "一個小任務一收尾",
+        "立刻清空對話開新視窗",
+        "讓桌面隨時保持乾淨"
+      ],
+      "spoken_clauses": [
+        "解法其實不難，但很多人忍不住貪多",
+        "每次查詢務必用斜線精準指定單一套件跟版本",
+        "只抓這次要改的Webhook驗簽或訂閱扣款章節",
+        "一個小任務一收尾",
+        "立刻清空對話開新視窗",
+        "讓桌面隨時保持乾淨"
+      ],
+      "spoken_paragraph": "解法其實不難，但很多人忍不住貪多：每次查詢務必用斜線精準指定單一套件跟版本，只抓這次要改的Webhook驗簽或訂閱扣款章節。一個小任務一收尾，立刻清空對話開新視窗，讓桌面隨時保持乾淨。",
+      "visual_title": "斜線精準查詢與任務清桌面",
+      "visual_subtitle": "鎖定單一套件與章節，收尾立刻開新視窗",
+      "badge_text": "解法：斜線精準 + 清桌",
+      "nodes": [
+        {
+          "label": "斜線指定版本",
+          "sub": "用 slash 語法精準指定單一套件與正確",
+          "tag": "精準指令",
+          "metric": "10 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "只抓目標章節",
+          "sub": "僅載入 Webhook 驗簽或訂閱扣款段落",
+          "tag": "按需載入",
+          "metric": "22 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "小任務一收尾",
+          "sub": "把需求拆成獨立小步，完成驗證立即結",
+          "tag": "工作節奏",
+          "metric": "4 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "立刻開新視窗",
+          "sub": "清空舊對話重置桌面空間，維持模型最",
+          "tag": "核心習慣",
+          "metric": "66,199 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隨手清桌面",
+      "callout_body": "斜線鎖定單庫單章節，每收尾一任務就清空對話",
+      "code_lines": [
+        "# 斜線指定單一套件與版本，只抓 Webhook 驗簽章節",
+        "/clear  # 小任務收尾立刻清空開新視窗"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個誤區，就是碰到套件大改版卻沒設人工確認關卡",
+        "像金流系統最怕遇到退費欄位改名",
+        "或是手續費小數點進位規則微調",
+        "這種商業邏輯就算程式全數跑過語法檢查",
+        "AI 也未必知道哪裡會害你默默虧錢"
+      ],
+      "spoken_clauses": [
+        "第三個誤區，就是碰到套件大改版卻沒設人工確認關卡",
+        "像金流系統最怕遇到退費欄位改名",
+        "或是手續費小數點進位規則微調",
+        "這種商業邏輯就算程式全數跑過語法檢查",
+        "AI也未必知道哪裡會害你默默虧錢"
+      ],
+      "spoken_paragraph": "第三個誤區，就是碰到套件大改版卻沒設人工確認關卡！像金流系統最怕遇到退費欄位改名、或是手續費小數點進位規則微調，這種商業邏輯就算程式全數跑過語法檢查，AI也未必知道哪裡會害你默默虧錢。",
+      "visual_title": "誤區三 大改版無人工關卡",
+      "visual_subtitle": "語法全過不代表邏輯無誤，恐讓金流默默虧錢",
+      "badge_text": "地雷 3：盲信語法檢查",
+      "nodes": [
+        {
+          "label": "退費欄位改名",
+          "sub": "套件大改版欄位更動，未核對恐致帳務",
+          "tag": "金流痛點",
+          "metric": "22 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "手續費進位規則",
+          "sub": "小數點進位微調日積月累，恐害系統默",
+          "tag": "商業邏輯",
+          "metric": "4 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "語法檢查盲區",
+          "sub": "編譯與測試全綠燈，仍無法取代商業規",
+          "tag": "驗收死角",
+          "metric": "66,199 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "語法過仍險",
+      "callout_body": "退費欄位改名與進位微調，AI 未必知道會讓你虧錢",
+      "code_lines": [
+        "npm run typecheck  # Passed (但商業邏輯已偏移)",
+        "# 隱性風險: 退費欄位改名 / 手續費小數點進位規則微調"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我在 CLAUDE.md 裡一定多加一條硬規定",
+        "只要改動牽涉到資料庫結構",
+        "Webhook 金鑰或扣款金額計算",
+        "AI 必須先列出修改前後對照表讓我點頭",
+        "才能寫檔，把這三道防線守住",
+        "你才敢安心放手讓它跑"
+      ],
+      "spoken_clauses": [
+        "所以我在Claude點MD裡一定多加一條硬規定",
+        "只要改動牽涉到資料庫結構",
+        "Webhook金鑰或扣款金額計算",
+        "AI必須先列出修改前後對照表讓我點頭",
+        "才能寫檔，把這三道防線守住",
+        "你才敢安心放手讓它跑"
+      ],
+      "spoken_paragraph": "所以我在Claude點MD裡一定多加一條硬規定：只要改動牽涉到資料庫結構、Webhook金鑰或扣款金額計算，AI必須先列出修改前後對照表讓我點頭，才能寫檔。把這三道防線守住，你才敢安心放手讓它跑！",
+      "visual_title": "CLAUDE.md 寫死高風險審核",
+      "visual_subtitle": "關鍵改動必先列前後對照表，點頭後才能寫檔",
+      "badge_text": "CLAUDE.md 硬規定",
+      "nodes": [
+        {
+          "label": "資料庫結構",
+          "sub": "所有 Schema 與遷移欄位異動強制進入",
+          "tag": "高危紅線",
+          "metric": "4 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 金鑰",
+          "sub": "驗簽密鑰與安全設定改動必須經人工逐",
+          "tag": "資安核心",
+          "metric": "66,199 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "扣款金額計算",
+          "sub": "收款、退費與進位計算邏輯零容錯強制",
+          "tag": "金流命脈",
+          "metric": "3,335 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "修改前後對照",
+          "sub": "要求 AI 先輸出前後差異清單，點頭才",
+          "tag": "核准流程",
+          "metric": "40 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "點頭再寫檔",
+      "callout_body": "守住這三道安全防線，才敢真正安心放手讓它跑",
+      "code_lines": [
+        "# CLAUDE.md 硬規定：",
+        "凡涉資料庫結構 / Webhook 金鑰 / 扣款計算 -> 先列修改前後對照表，同意再寫檔"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "聽到這邊，我知道資訊量有點紮實",
+        "所以我幫你濃縮成明天就能照著走的五步清單",
+        "第一步，先挑一個你手邊最常報錯的小專案",
+        "用終端機一行指令把 ctx7@0.13.3 接上",
+        "不用急著動正式系統"
+      ],
+      "spoken_clauses": [
+        "聽到這邊，我知道資訊量有點紮實",
+        "所以我幫你濃縮成明天就能照著走的五步清單",
+        "第一步，先挑一個你手邊最常報錯的小專案",
+        "用終端機一行指令把ctx七零點一三點三版接上",
+        "不用急著動正式系統"
+      ],
+      "spoken_paragraph": "聽到這邊，我知道資訊量有點紮實，所以我幫你濃縮成明天就能照著走的五步清單。第一步，先挑一個你手邊最常報錯的小專案，用終端機一行指令把ctx七零點一三點三版接上，不用急著動正式系統。",
+      "visual_title": "明天就能執行的五步上手清單",
+      "visual_subtitle": "從常報錯小專案起步，一行接上 ctx7@0.13.3",
+      "badge_text": "Step 1：ctx7@0.13.3",
+      "nodes": [
+        {
+          "label": "挑選小專案",
+          "sub": "鎖定手邊最常報錯的小專案，零壓力開",
+          "tag": "Step 1a",
+          "metric": "66,199 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "ctx7@0.13.3",
+          "sub": "在終端機用一行指令接上最新正式版文",
+          "tag": "Step 1b",
+          "metric": "v0.13.3",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "暫不動正式網",
+          "sub": "先在隔離環境驗證效果，穩定後再進公",
+          "tag": "安全節奏",
+          "metric": "40 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "小專案先跑",
+      "callout_body": "不用急著動正式系統，拿常報錯小專案一行指令接上",
+      "code_lines": [
+        "npx ctx7@0.13.3 setup",
+        "# Step 1: 挑選最常報錯的小專案優先接上實測"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，立刻打開專案根目錄的 CLAUDE.md",
+        "把寫新套件或升版前一律先查",
+        "Context7 這句規矩寫死",
+        "第三步，實際挑一支舊 API",
+        "練習用斜線指定套件名稱跟版本",
+        "親眼感受零幻覺改寫有多順"
+      ],
+      "spoken_clauses": [
+        "第二步，立刻打開專案根目錄的Claude點MD",
+        "把寫新套件或升版前一律先查",
+        "Context七這句規矩寫死",
+        "第三步，實際挑一支舊API",
+        "練習用斜線指定套件名稱跟版本",
+        "親眼感受零幻覺改寫有多順"
+      ],
+      "spoken_paragraph": "第二步，立刻打開專案根目錄的Claude點MD，把寫新套件或升版前一律先查Context七這句規矩寫死。第三步，實際挑一支舊API，練習用斜線指定套件名稱跟版本，親眼感受零幻覺改寫有多順！",
+      "visual_title": "寫死規範與實測斜線改寫",
+      "visual_subtitle": "在根目錄寫死查詢規矩，挑舊 API 親測手感",
+      "badge_text": "Step 2 & 3：定規矩 + 實",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "立刻打開專案根目錄規範檔，建立專案",
+          "tag": "Step 2a",
+          "metric": "3,335 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "強制先查文件",
+          "sub": "寫死新套件或升版前一律先查",
+          "tag": "Step 2b",
+          "metric": "40 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "斜線改寫舊碼",
+          "sub": "挑一支舊 API 指定套件與版本，親測零",
+          "tag": "Step 3",
+          "metric": "12 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "親測零幻覺",
+      "callout_body": "規矩寫死後拿舊 API 實測，親眼感受零幻覺有多順",
+      "code_lines": [
+        "# Step 2: CLAUDE.md -> 寫新套件或升版前一律先查 Context7",
+        "# Step 3: 用斜線指定套件名稱與版本，改寫一支舊 API"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Context7",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，幫你的流程加上剛剛講的三道防線",
+        "把讀取跟寫入權限分開",
+        "記得每次改完小功能就開新對話清桌面",
+        "第五步",
+        "把每週檢查 package.json 的動作寫成 Skill",
+        "讓 AI 定時幫你產出驗收分支"
+      ],
+      "spoken_clauses": [
+        "第四步，幫你的流程加上剛剛講的三道防線",
+        "把讀取跟寫入權限分開",
+        "記得每次改完小功能就開新對話清桌面",
+        "第五步",
+        "把每週檢查package.json的動作寫成Skill",
+        "讓AI定時幫你產出驗收分支"
+      ],
+      "spoken_paragraph": "第四步，幫你的流程加上剛剛講的三道防線，把讀取跟寫入權限分開，記得每次改完小功能就開新對話清桌面。第五步，把每週檢查package.json的動作寫成Skill，讓AI定時幫你產出驗收分支。",
+      "visual_title": "補齊防線與自動化巡檢 Skill",
+      "visual_subtitle": "讀寫分權隨手清桌，把每週升版檢查寫成 Skill",
+      "badge_text": "Step 4 & 5：防線 + Sk",
+      "nodes": [
+        {
+          "label": "讀寫權限分開",
+          "sub": "為工作流加上三道防線，嚴格區分讀取",
+          "tag": "Step 4a",
+          "metric": "40 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "開新對話清桌",
+          "sub": "每次完成小功能立刻重開視窗，維持乾",
+          "tag": "Step 4b",
+          "metric": "12 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "每週檢查 Skill",
+          "sub": "把掃描 package.json 過時依賴封裝成",
+          "tag": "Step 5a",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "產出驗收分支",
+          "sub": "讓代理定時建立獨立分支供人工檢閱",
+          "tag": "Step 5b",
+          "metric": "10 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "定時產分支",
+      "callout_body": "套用防線並固化檢查 Skill，讓 AI 定時產出驗收分支",
+      "code_lines": [
+        "# Step 4: 讀寫權限分離 + 改完小功能立刻開新對話",
+        "# Step 5: Weekly Skill -> 檢查 package.json -> 開驗收分支"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "做到這五步之後",
+        "你會發現一個非常有感的轉變",
+        "以前我們只把 AI 當成幫你代打程式的執行助理",
+        "它寫錯你還得氣急敗壞幫它收爛攤子",
+        "現在接上即時官方文件",
+        "它瞬間變成隨時翻著最新課本的隨身家教"
+      ],
+      "spoken_clauses": [
+        "做到這五步之後",
+        "你會發現一個非常有感的轉變",
+        "以前我們只把AI當成幫你代打程式的執行助理",
+        "它寫錯你還得氣急敗壞幫它收爛攤子",
+        "現在接上即時官方文件",
+        "它瞬間變成隨時翻著最新課本的隨身家教"
+      ],
+      "spoken_paragraph": "做到這五步之後，你會發現一個非常有感的轉變。以前我們只把AI當成幫你代打程式的執行助理，它寫錯你還得氣急敗壞幫它收爛攤子。現在接上即時官方文件，它瞬間變成隨時翻著最新課本的隨身家教！",
+      "visual_title": "從代打助理蛻變為隨身家教",
+      "visual_subtitle": "告別幫幻覺收爛攤子，翻著最新課本同步協作",
+      "badge_text": "人機協作角色升級",
+      "nodes": [
+        {
+          "label": "過往代打助理",
+          "sub": "以前只讓 AI 代打，寫錯還得氣急敗壞",
+          "tag": "導入前",
+          "metric": "12 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "即時官方文件",
+          "sub": "每一次改寫皆對齊最新版本規範與官方",
+          "tag": "核心引擎",
+          "metric": "93 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "隨身技術家教",
+          "sub": "隨時翻著最新課本帶你寫碼，品質與信",
+          "tag": "導入後",
+          "metric": "10 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最新課本在手",
+      "callout_body": "接上即時官方文件後，AI 瞬間變成隨時翻課本的家教",
+      "code_lines": [
+        "Before: 代打執行助理 -> 憑舊記憶亂寫、開發者收爛攤子",
+        "After: 隨身技術家教 -> 隨時翻最新官方課本精準協作"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "每次它幫我改完金流後台的程式碼",
+        "我都會順口多問一句",
+        "為什麼新版官方建議換成這個寫法",
+        "跟舊版到底差在哪裡",
+        "它直接對照抓回來的最新版範例講給我聽",
+        "邊做專案邊就把新架構學起來了，這點真的很棒"
+      ],
+      "spoken_clauses": [
+        "每次它幫我改完金流後台的程式碼",
+        "我都會順口多問一句",
+        "為什麼新版官方建議換成這個寫法",
+        "跟舊版到底差在哪裡",
+        "它直接對照抓回來的最新版範例講給我聽",
+        "邊做專案邊就把新架構學起來了，這點真的很棒"
+      ],
+      "spoken_paragraph": "每次它幫我改完金流後台的程式碼，我都會順口多問一句：為什麼新版官方建議換成這個寫法、跟舊版到底差在哪裡？它直接對照抓回來的最新版範例講給我聽，邊做專案邊就把新架構學起來了，這點真的很棒！",
+      "visual_title": "邊做實戰專案邊學最新架構",
+      "visual_subtitle": "改完多問一句為什麼，對照官方新版範例拆解",
+      "badge_text": "實戰學習正循環",
+      "nodes": [
+        {
+          "label": "金流後台改寫",
+          "sub": "在真實專案改動中直接落地新版套件最",
+          "tag": "實戰場景",
+          "metric": "93 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "多問一句原因",
+          "sub": "改完順口追問官方換寫法的理由與舊版",
+          "tag": "學習心法",
+          "metric": "10 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "對照新版範例",
+          "sub": "直接拿剛抓回的官方範例白話講解，現",
+          "tag": "知識內化",
+          "metric": "22 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "做中學新架構",
+      "callout_body": "順口追問新舊寫法差異，邊改專案邊把新架構學起來",
+      "code_lines": [
+        "Q: 為什麼新版官方建議換成這個寫法？",
+        "Q: 跟舊版寫法的核心差異在哪裡？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "老實說，寫程式這件事在 2026",
+        "年早就不是比誰背的語法多",
+        "而是比誰懂得幫工具餵對最新情報",
+        "設好檢驗邊界，把 Context7 這塊拼圖補齊",
+        "你會少掉八成無謂的紅字內耗",
+        "把精力留給真正重要的產品設計"
+      ],
+      "spoken_clauses": [
+        "老實說，寫程式這件事在二零二六",
+        "年早就不是比誰背的語法多",
+        "而是比誰懂得幫工具餵對最新情報",
+        "設好檢驗邊界，把Context七這塊拼圖補齊",
+        "你會少掉八成無謂的紅字內耗",
+        "把精力留給真正重要的產品設計"
+      ],
+      "spoken_paragraph": "老實說，寫程式這件事在二零二六年早就不是比誰背的語法多，而是比誰懂得幫工具餵對最新情報、設好檢驗邊界。把Context七這塊拼圖補齊，你會少掉八成無謂的紅字內耗，把精力留給真正重要的產品設計。",
+      "visual_title": "2026 寫程式的真正核心能力",
+      "visual_subtitle": "不比背語法多，比餵對最新情報與設好邊界",
+      "badge_text": "少掉 80% 紅字內耗",
+      "nodes": [
+        {
+          "label": "不比背語法多",
+          "sub": "在 2026 年死背冷門語法早已不是開發",
+          "tag": "思維轉折",
+          "metric": "2026 趨勢",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "餵對最新情報",
+          "sub": "補齊 Context7 這塊拼圖，確保代理永",
+          "tag": "情報供應",
+          "metric": "22 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "設好檢驗邊界",
+          "sub": "用權限隔離與人工審核守住正式系統穩",
+          "tag": "工程紀律",
+          "metric": "4 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "專注產品設計",
+          "sub": "甩開八成無謂紅字除錯，把心神留給真",
+          "tag": "終極回報",
+          "metric": "-80% 內耗",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專注產品設計",
+      "callout_body": "補齊情報拼圖省下八成內耗，把精力留給產品設計",
+      "code_lines": [
+        "2026 核心競爭力 = 餵對最新情報 + 設好檢驗邊界",
+        "成效: 減少 80% 紅字內耗 -> 專注產品設計"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後我想問問大家",
+        "你最近用 AI 寫程式的時候",
+        "被哪一個套件的過時語法坑得最慘",
+        "或是你都怎麼逼模型不要亂編舊 API",
+        "歡迎直接到下面留言區跟我分享",
+        "我每一則都會認真看",
+        "順便幫你看看有沒有更好用的解法"
+      ],
+      "spoken_clauses": [
+        "最後我想問問大家",
+        "你最近用AI寫程式的時候",
+        "被哪一個套件的過時語法坑得最慘",
+        "或是你都怎麼逼模型不要亂編舊API",
+        "歡迎直接到下面留言區跟我分享",
+        "我每一則都會認真看",
+        "順便幫你看看有沒有更好用的解法"
+      ],
+      "spoken_paragraph": "最後我想問問大家，你最近用AI寫程式的時候，被哪一個套件的過時語法坑得最慘？或是你都怎麼逼模型不要亂編舊API？歡迎直接到下面留言區跟我分享，我每一則都會認真看，順便幫你看看有沒有更好用的解法！",
+      "visual_title": "留言分享你踩過的過時語法坑",
+      "visual_subtitle": "被哪個套件坑最慘？留言區一起找更順手解法",
+      "badge_text": "留言區互動交流",
+      "nodes": [
+        {
+          "label": "最慘過時語法",
+          "sub": "分享你最近寫程式時踩過最痛的套件版",
+          "tag": "互動題一",
+          "metric": "22 ★",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "防呆實戰技巧",
+          "sub": "交流你平常怎麼約束模型不亂編舊版",
+          "tag": "互動題二",
+          "metric": "4 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "留言區一起解",
+          "sub": "每一則留言都會認真看，幫你評估更順",
+          "tag": "頻道互動",
+          "metric": "66,199 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "每則都會看",
+      "callout_body": "到留言區分享踩坑經驗，一起看看有沒有更好解法",
+      "code_lines": [
+        "提問 1: 最近被哪個套件的過時語法坑得最慘？",
+        "提問 2: 你都怎麼逼模型不要亂編舊 API？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Context7, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰營",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "想拿這集 CLAUDE.md 範本跟升版 Skill",
+        "或跟大家一起切磋實戰專案",
+        "歡迎加入我 Skool 的 AI 實戰營",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "想拿這集Claude點MD範本跟升版Skill",
+        "或跟大家一起切磋實戰專案",
+        "歡迎加入我Skool的AI實戰營",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "想拿這集Claude點MD範本跟升版Skill，或跟大家一起切磋實戰專案，歡迎加入我Skool的AI實戰營，連結在資訊欄。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "領取範本與加入 AI 實戰營",
+      "visual_subtitle": "CLAUDE.md 範本、升版 Skill 與實戰切磋在社群",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "CLAUDE.md 範本",
+          "sub": "直接拿走本集完整防線規則與先查文件",
+          "tag": "本集資源",
+          "metric": "4 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "套件升版 Skill",
+          "sub": "取得每週自動掃描依賴並開分支的實戰",
+          "tag": "自動巡檢",
+          "metric": "66,199 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與大家一起切磋實戰專案落地，連結在",
+          "tag": "實戰社群",
+          "metric": "3,335 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "支援頻道持續第一手實測創作，我們下",
+          "tag": "創作動力",
+          "metric": "40 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "連結在資訊欄",
+      "callout_body": "記得按讚訂閱加分享，加入社群一起打磨實戰專案",
+      "code_lines": [
+        "本集附贈: CLAUDE.md 安全範本 + 每週升版 Skill",
+        "加入社群: Skool AI 實戰營（連結置於資訊欄）"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "一行指令接 Context7 MCP，AI 不再寫過時程式 #Shorts",
+  "short_hook_banner": "最新文件外掛",
+  "short_cta_target_title": "Context7 MCP 新手教學：自動查最新文件不寫過時程式",
+  "short_description": "AI 寫程式老是噴過時語法跟紅字報錯？這支短片帶你用一行指令接通 Context7 MCP，搭配 CLAUDE.md 與 Codex 實戰，即時抓取最新官方文件，把 4 小時除錯縮短到 15 分鐘內一次跑通。",
+  "short_hashtags": [
+    "#Context7",
+    "#MCP",
+    "#ClaudeCode",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你平常寫程式最常遇到哪個套件被 AI 寫成過時語法？留言分享你最想用 Context7 救的專案！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "終端機一行指令接上 Context7",
+        "直接省掉 4 小時翻文件除錯"
+      ],
+      "spoken_clauses": [
+        "終端機一行指令接上Context七",
+        "直接省掉四小時翻文件除錯"
+      ],
+      "spoken_paragraph": "終端機一行指令接上Context七，直接省掉四小時翻文件除錯！",
+      "headline": "一行省 4 小時",
+      "sub_caption": "終端機直接接通 Context7",
+      "highlight_badge": "實戰提速",
+      "nodes": [
+        {
+          "label": "終端機註冊",
+          "sub": "一行指令把 Context7 接入代理",
+          "tag": "步驟 1",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "寫入查詢規範防止 AI 盲猜寫法",
+          "tag": "步驟 2",
+          "metric": "3,335 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "新版金流升級",
+          "sub": "實測升級跨版本金流套件 API",
+          "tag": "案例",
+          "metric": "40 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "claude mcp add context7 -- npx -y @upstash/context7-mcp",
+        "# CLAUDE.md: 升級或呼叫套件前先用 Context7 查官方文件"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼 AI 寫新版套件老是滿頁紅字",
+        "因為它背的是兩年前舊語法"
+      ],
+      "spoken_clauses": [
+        "為什麼AI寫新版套件老是滿頁紅字",
+        "因為它背的是兩年前舊語法"
+      ],
+      "spoken_paragraph": "為什麼AI寫新版套件老是滿頁紅字？因為它背的是兩年前舊語法。",
+      "headline": "紅字報錯真相",
+      "sub_caption": "模型停在過時訓練資料",
+      "highlight_badge": "痛點拆解",
+      "nodes": [
+        {
+          "label": "Context7 運作原",
+          "sub": "先別急著背技術名詞，我們先搞懂",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 安裝與升級實",
+          "sub": "我們先看這次的實戰標的：這是一套",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "CLAUDE.md 基本",
+          "sub": "上半場只改 1 支檔案當然輕鬆，但",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Step 1: 白話拆解原理   | Step 2: 安裝與金流升級",
+        "Step 3: CLAUDE.md 規範 | Step 4: 封裝、對比與 3 大雷區"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "Context7 就像幫會計師放即時法條夾",
+        "寫程式前先翻對今年版本"
+      ],
+      "spoken_clauses": [
+        "Context七就像幫會計師放即時法條夾",
+        "寫程式前先翻對今年版本"
+      ],
+      "spoken_paragraph": "Context七就像幫會計師放即時法條夾，寫程式前先翻對今年版本。",
+      "headline": "即時最新法條夾",
+      "sub_caption": "先查正確版本再動手寫碼",
+      "highlight_badge": "白話原理",
+      "nodes": [
+        {
+          "label": "雙模式呼叫",
+          "sub": "兼顧全自動省事與手動精準指定",
+          "tag": "彈性",
+          "metric": "2 種模式",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "AI 自動判斷",
+          "sub": "代理遇到不確定語法時主動查文件",
+          "tag": "模式 1",
+          "metric": "4 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "斜線點名套件",
+          "sub": "用 slash 語法直接指名要查的套件",
+          "tag": "模式 2",
+          "metric": "66,199 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "模式 1：AI 偵測到新版 API 需求 -> 自動觸發查詢",
+        "模式 2：使用 /library-name 斜線語法精準點名載入"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "關鍵第二招，在 CLAUDE.md 寫死規矩",
+        "升版前一律先查文件"
+      ],
+      "spoken_clauses": [
+        "關鍵第二招，在Claude點MD寫死規矩",
+        "升版前一律先查文件"
+      ],
+      "spoken_paragraph": "關鍵第二招，在Claude點MD寫死規矩：升版前一律先查文件。",
+      "headline": "寫死規則防走偏",
+      "sub_caption": "寫進 CLAUDE.md 自動觸發",
+      "highlight_badge": "核心設定",
+      "nodes": [
+        {
+          "label": "讀取新版本號",
+          "sub": "從 package.json 鎖定正確 SDK 版本",
+          "tag": "動作",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "訂閱建立參數",
+          "sub": "第一時間抓出已更名的扣款建立欄位",
+          "tag": "破口 1",
+          "metric": "22 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 驗簽",
+          "sub": "即時揪出簽章驗證參數異動防漏單",
+          "tag": "破口 2",
+          "metric": "4 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "[檢出 1] 訂閱建立 API 舊參數已更名 -> 已對照新版欄位",
+        "[檢出 2] Webhook 簽章驗證參數改名 -> 產出新舊對照表"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "我拿金流後台大升級實測",
+        "用斜線鎖定單一版本",
+        "改完一次就跑通測試"
+      ],
+      "spoken_clauses": [
+        "我拿金流後台大升級實測",
+        "用斜線鎖定單一版本",
+        "改完一次就跑通測試"
+      ],
+      "spoken_paragraph": "我拿金流後台大升級實測，用斜線鎖定單一版本，改完一次就跑通測試！",
+      "headline": "金流升版實測",
+      "sub_caption": "斜線鎖定版本一次過測試",
+      "highlight_badge": "零幻覺",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "Claude Code 專屬的專案作業手冊",
+          "tag": "主力",
+          "metric": "93 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 規則",
+          "sub": "Cursor Settings 裡的 Rules 同步適",
+          "tag": "跨工具",
+          "metric": "10 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "三條鐵律入冊",
+          "sub": "目錄邊界、版本語法與權限一次收",
+          "tag": "規範",
+          "metric": "3 條規則",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Claude Code -> ./CLAUDE.md",
+        "# Cursor      -> Cursor Settings > Rules"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "進階還能包成 Skill 定時掃套件",
+        "自動開獨立分支寫好變更報告"
+      ],
+      "spoken_clauses": [
+        "進階還能包成Skill定時掃套件",
+        "自動開獨立分支寫好變更報告"
+      ],
+      "spoken_paragraph": "進階還能包成Skill定時掃套件，自動開獨立分支寫好變更報告。",
+      "headline": "自動產出驗收分支",
+      "sub_caption": "Skill 排程自動巡檢升版",
+      "highlight_badge": "自動化",
+      "nodes": [
+        {
+          "label": "Worktree",
+          "sub": "同一專案切出兩份獨立工作目錄",
+          "tag": "隔離",
+          "metric": "2 個工作區",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "金流 SDK",
+          "sub": "專心處理扣款與訂閱套件升版",
+          "tag": "路線 A",
+          "metric": "93 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "資料庫套件線",
+          "sub": "同步升級 ORM 與資料庫連線介面",
+          "tag": "路線 B",
+          "metric": "10 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "git worktree add ../wt-billing chore/upgrade-billing-sdk",
+        "git worktree add ../wt-db      chore/upgrade-db-client"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "Claude 跟 Codex 都能掛",
+        "少踩重試反而更省 Token"
+      ],
+      "spoken_clauses": [
+        "Claude跟Codex都能掛",
+        "少踩重試反而更省Token"
+      ],
+      "spoken_paragraph": "Claude跟Codex都能掛，少踩重試反而更省Token！",
+      "headline": "跨工具省 Token",
+      "sub_caption": "跨多款代理共用文件引擎",
+      "highlight_badge": "生態對比",
+      "nodes": [
+        {
+          "label": "Codex 背景",
+          "sub": "適合把獨立任務丟背景非同步處理",
+          "tag": "搭配",
+          "metric": "40 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "並行 3 小需求",
+          "sub": "手上同時有多個小改動分流處理",
+          "tag": "場景",
+          "metric": "3 線並跑",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "背景補單元測",
+          "sub": "讓代理在背景默默把測試覆蓋補齊",
+          "tag": "提效",
+          "metric": "93 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "適用場景：同時跑 3 個獨立小需求 / 背景非同步補單元測試",
+        "共享設定：Claude Code 與 Codex 共用同一個 Context7 MCP"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "warning",
+      "clauses": [
+        "但千萬別貪多一次拉整套說明書",
+        "塞爆桌面反而會害模型變笨降智"
+      ],
+      "spoken_clauses": [
+        "但千萬別貪多一次拉整套說明書",
+        "塞爆桌面反而會害模型變笨降智"
+      ],
+      "spoken_paragraph": "但千萬別貪多一次拉整套說明書，塞爆桌面反而會害模型變笨降智！",
+      "headline": "避開塞爆降智坑",
+      "sub_caption": "只查目標章節用完清對話",
+      "highlight_badge": "避坑指南",
+      "nodes": [
+        {
+          "label": "權限全開風險",
+          "sub": "省去點擊確認視窗，卻放任代理執行任",
+          "tag": "高危習慣",
+          "metric": "3,335 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "金庫鑰匙比喻",
+          "sub": "如同把公司金庫鑰匙與大小章交給新進",
+          "tag": "白話拆解",
+          "metric": "40 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫遷移",
+          "sub": "遇上新版遷移語法異動，一鍵誤跑直接",
+          "tag": "事故場景",
+          "metric": "12 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# DANGER: 全開終端機自動執行權限",
+        "# RISK: 新版套件異動資料庫遷移指令直接執行"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "記住權限別全開",
+        "碰到金流或資料庫改動",
+        "一定要先設人工確認關卡"
+      ],
+      "spoken_clauses": [
+        "記住權限別全開",
+        "碰到金流或資料庫改動",
+        "一定要先設人工確認關卡"
+      ],
+      "spoken_paragraph": "記住權限別全開，碰到金流或資料庫改動，一定要先設人工確認關卡。",
+      "headline": "守住人工確認線",
+      "sub_caption": "關鍵改動前先看對照表",
+      "highlight_badge": "安全防線",
+      "nodes": [
+        {
+          "label": "挑選小專案",
+          "sub": "鎖定手邊最常報錯的小專案，零壓力開",
+          "tag": "Step 1a",
+          "metric": "66,199 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "ctx7@0.13.3",
+          "sub": "在終端機用一行指令接上最新正式版文",
+          "tag": "Step 1b",
+          "metric": "v0.13.3",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "暫不動正式網",
+          "sub": "先在隔離環境驗證效果，穩定後再進公",
+          "tag": "安全節奏",
+          "metric": "40 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "npx ctx7@0.13.3 setup",
+        "# Step 1: 挑選最常報錯的小專案優先接上實測"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "點左下角關聯影片",
+        "15 分鐘完整帶你從安裝到實戰一次走通"
+      ],
+      "spoken_clauses": [
+        "點左下角關聯影片",
+        "十五分鐘完整帶你從安裝到實戰一次走通"
+      ],
+      "spoken_paragraph": "點左下角關聯影片，十五分鐘完整帶你從安裝到實戰一次走通！",
+      "headline": "15分鐘完整拆解",
+      "sub_caption": "點擊左下角關聯影片一次學會",
+      "highlight_badge": "完整實戰",
+      "nodes": [
+        {
+          "label": "CLAUDE.md 範本",
+          "sub": "直接拿走本集完整防線規則與先查文件",
+          "tag": "本集資源",
+          "metric": "4 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "套件升版 Skill",
+          "sub": "取得每週自動掃描依賴並開分支的實戰",
+          "tag": "自動巡檢",
+          "metric": "66,199 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與大家一起切磋實戰專案落地，連結在",
+          "tag": "實戰社群",
+          "metric": "3,335 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "本集附贈: CLAUDE.md 安全範本 + 每週升版 Skill",
+        "加入社群: Skool AI 實戰營（連結置於資訊欄）"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Context7",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
