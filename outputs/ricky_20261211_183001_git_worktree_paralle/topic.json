@@ -1,0 +1,19 @@
+{
+  "topic_id": "git_worktree_parallel_agents",
+  "title": "Git Worktree 平行開發工作流：一次開 3 個 Claude Code 不打架的實戰心法",
+  "primary_entity": "Git Worktree",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "很多人在同一個資料夾同時跑兩個 AI 寫功能，結果檔案互相覆蓋、Git 衝突解到崩潰；用 Git 內建的 Worktree 搭配平行 Agent 工作流，讓不同任務在獨立分身資料夾同時推進，開發速度直接翻倍。",
+  "why_now": "Anthropic 與一線工程團隊全面採用 Git Worktree 作為多 Agent 平行開發標準姿勢",
+  "score": 89.8,
+  "seed_queries": [
+    "git worktree claude code parallel agents",
+    "anthropic claude code worktree workflow"
+  ],
+  "seed_urls": [
+    "https://git-scm.com/docs/git-worktree",
+    "https://docs.anthropic.com/en/docs/claude-code/common-workflows"
+  ],
+  "tickers": []
+}

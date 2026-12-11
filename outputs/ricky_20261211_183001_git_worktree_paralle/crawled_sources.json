@@ -1,0 +1,197 @@
+[
+  {
+    "source_id": "S1",
+    "title": "Git - git-worktree Documentation",
+    "url": "https://git-scm.com/docs/git-worktree",
+    "domain": "git-scm.com",
+    "published_date": "2026-12-11",
+    "retrieved_at": "2026-12-11T10:30:13Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "Git - git-worktree Documentation",
+      "Command-line interface conventions",
+      "Frequently Asked Questions (FAQ)",
+      "git-worktree - Manage multiple working trees"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Command-line interface conventions Frequently Asked Questions (FAQ) git-worktree - Manage multiple working trees Manage multiple working trees attached to the same repository. Repair worktree administrative files, if possible, if they have become corrupted or outdated due to external factors. Unlock a worktree, allowing it to be pruned, moved or deleted. remove refuses to remove an unclean worktree unless --force is used. To remove a locked workt"
+  },
+  {
+    "source_id": "S2",
+    "title": "Common workflows - Claude Code Docs",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/common-workflows",
+    "domain": "docs.anthropic.com",
+    "published_date": "2026-12-11",
+    "retrieved_at": "2026-12-11T10:30:13Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Common workflows - Claude Code Docs",
+      "Step-by-step guides for exploring codebases, fixing bugs, refactoring, testing, and other everyday tasks with Claude Code.",
+      "Fetch the complete documentation index at: /docs/llms.txt",
+      "Use this file to discover all available pages before exploring further."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Fetch the complete documentation index at: /docs/llms.txt Use this file to discover all available pages before exploring further. Step-by-step guides for exploring codebases, fixing bugs, refactoring, testing, and other everyday tasks with Claude Code. Prompt recipes for exploring code, fixing bugs, refactoring, testing, PRs, and documentation Resume previous conversations so a task can span multiple sittings Run parallel sessions with worktrees "
+  },
+  {
+    "source_id": "S3",
+    "title": "savannahfeder/agentbox (490 ★)",
+    "url": "https://github.com/savannahfeder/agentbox",
+    "domain": "github.com",
+    "published_date": "2026-12-08",
+    "retrieved_at": "2026-12-11T10:30:14Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 savannahfeder/agentbox（490 Stars / 50 Forks）",
+      "A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use t",
+      "Run dozens of Claude Code and Codex agents in parallel, each in its own git worktree,<br",
+      "and only hear from the ones that need you."
+    ],
+    "metrics": [
+      "490 ★",
+      "50 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "git clone https://github.com/savannahfeder/agentbox.git",
+      "cd agentbox",
+      "npm install",
+      "npm start",
+      "winget install --id Git.Git -e",
+      "winget install --id OpenJS.NodeJS.LTS -e",
+      "git clone https://github.com/savannahfeder/agentbox.git",
+      "cd agentbox"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 savannahfeder/agentbox（490 Stars / 50 Forks） | A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use t | Run dozens of Claude Code and Codex agents in parallel, each in its own git worktree,<br | and only hear from the ones that need you."
+  },
+  {
+    "source_id": "S4",
+    "title": "h0x91b/dev-3.0 (337 ★)",
+    "url": "https://github.com/h0x91b/dev-3.0",
+    "domain": "github.com",
+    "published_date": "2026-12-10",
+    "retrieved_at": "2026-12-11T10:30:14Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 h0x91b/dev-3.0（337 Stars / 48 Forks）",
+      "Mission control for the One Person Studio — run a fleet of AI coding agents in parallel without losing your mind. Kanban + git worktrees + t",
+      "Each task gets its own git worktree, its own terminal and its own agent — so a dozen of them",
+      "can run at the same time without ever touching each other's files."
+    ],
+    "metrics": [
+      "337 ★",
+      "48 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "dev3 remote",
+      "dev3 show-image before.png --caption \"the bug\"    # in-app image viewer",
+      "**macOS**, by hand:",
+      "is a broad, optional troubleshooting step, not an install requirement.",
+      "**Linux** (headless box, full UI in your browser):",
+      "**Windows** — download",
+      "SmartScreen warning.",
+      "Details: **[Install guide](docs/install.md#windows--zip-download)**."
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 h0x91b/dev-3.0（337 Stars / 48 Forks） | Mission control for the One Person Studio — run a fleet of AI coding agents in parallel without losing your mind. Kanban + git worktrees + t | Each task gets its own git worktree, its own terminal and its own agent — so a dozen of them | can run at the same time without ever touching each other's files."
+  },
+  {
+    "source_id": "S5",
+    "title": "stravu/crystal (3,132 ★)",
+    "url": "https://github.com/stravu/crystal",
+    "domain": "github.com",
+    "published_date": "2026-02-26",
+    "retrieved_at": "2026-12-11T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S5_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 stravu/crystal（3,132 Stars / 194 Forks）",
+      "(Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches & manage AI-as",
+      "- Download Nimbalyst: https://nimbalyst.com/",
+      "- Documentation: https://docs.nimbalyst.com/"
+    ],
+    "metrics": [
+      "3,132 ★",
+      "194 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 stravu/crystal（3,132 Stars / 194 Forks） | (Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches & manage AI-as | - Download Nimbalyst: https://nimbalyst.com/ | - Documentation: https://docs.nimbalyst.com/"
+  },
+  {
+    "source_id": "S6",
+    "title": "augmentedmike/helloam-agentic-kanban (16 ★)",
+    "url": "https://github.com/augmentedmike/helloam-agentic-kanban",
+    "domain": "github.com",
+    "published_date": "2026-11-05",
+    "retrieved_at": "2026-12-11T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "",
+    "extra_screenshots": [],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 augmentedmike/helloam-agentic-kanban（16 Stars / 1 Forks）",
+      "Agentic software factory: a Kanban platform that runs AI coding agents through gated workflows in isolated Git worktrees, with a full audit ",
+      "AM — AI agent with a gated Kanban board",
+      "- What it actually does(what-it-actually-does)"
+    ],
+    "metrics": [
+      "16 ★",
+      "1 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "You use Claude Code to bootstrap the first few steps:"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 augmentedmike/helloam-agentic-kanban（16 Stars / 1 Forks） | Agentic software factory: a Kanban platform that runs AI coding agents through gated workflows in isolated Git worktrees, with a full audit  | AM — AI agent with a gated Kanban board | - What it actually does(what-it-actually-does)"
+  }
+]
