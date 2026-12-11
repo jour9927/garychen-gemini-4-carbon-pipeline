@@ -72,10 +72,19 @@
       "thumbnail_applied": false,
       "thumbnail_status": "none",
       "caption": {
-        "status": "pending"
+        "status": "applied",
+        "caption_id": "AUieDaa5xFZHGi8PiEvikZgKp7oom2-VdAJRBau_XBq2V0WmgSCojvJ_vni418HGST8",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/short_subtitles.vtt"
       },
       "sha256": "5e9fae4c9abaf36fe899c52fdb51727e35afe3f61c97220463b5fea153d4f8a5",
-      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/rickyhuang_short_funnel.mp4"
-    }
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=0ZMcs7tj3M4\n《Git Worktree 實戰：Claude Code 平行開發》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-11T11:11:51.479461+00:00"
   }
 }
