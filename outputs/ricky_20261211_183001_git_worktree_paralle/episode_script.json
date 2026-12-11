@@ -1,0 +1,6190 @@
+{
+  "episode_id": "ricky_20261211_183001_git_worktree_paralle",
+  "title": "Git Worktree 實戰：Claude Code 平行開發",
+  "thumbnail_line1": "3個AI不打架",
+  "thumbnail_line2": "告別檔案互蓋",
+  "category": "vibe_coding",
+  "avatar_mode": false,
+  "primary_keyword": "Git Worktree",
+  "secondary_keywords": [
+    "Git Worktree Claude Code",
+    "Git Worktree Codex",
+    "Git Worktree vs Branch",
+    "Git Worktree VSCode",
+    "Git Worktree 教學",
+    "Claude Code 平行開發",
+    "AI Agent 多開工作流",
+    "Git Worktree 衝突解決",
+    "git worktree claude code",
+    "git worktree codex",
+    "git worktree vs branch",
+    "git worktrees"
+  ],
+  "seo_tags": [
+    "Git Worktree",
+    "Git Worktree 教學",
+    "Git Worktree 實測",
+    "Git Worktree 怎麼用",
+    "Git Worktree 入門",
+    "Git Worktree Claude Code",
+    "Git Worktree Codex",
+    "Git Worktree vs Branch",
+    "Git Worktree VSCode",
+    "Claude Code 平行開發",
+    "AI Agent 多開工作流",
+    "Git Worktree 衝突解決",
+    "git worktrees",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "AI開發",
+    "Vibe Coding 教學",
+    "Claude Code 教學",
+    "AI 寫程式",
+    "AI 開發工作流"
+  ],
+  "youtube_description_summary": "在同一個資料夾多開 AI 寫程式，檔案互相覆蓋又滿地衝突？這集實戰拆解 Git Worktree 平行開發工作流，帶你用一行指令建出獨立分身，一次穩定跑 3 個 Claude Code 不打架！從規格拆解、平行實作、驗收復盤到新手避坑，最後對比 Codex、VS Code 與 Crystal、Agentbox 等開源工具，找出最適合你的分工搭配。",
+  "hashtags": [
+    "#GitWorktree",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 一行指令解開多工卡點",
+    "02 Worktree 原理拆解",
+    "03 規格拆解與依賴排序",
+    "04 Worktree 多開實作",
+    "05 PR 驗收證據與復盤閉環",
+    "06 Codex 與開源工具對比",
+    "07 平行開發 3 大踩坑誤區",
+    "08 AI 信任階梯與行動清單"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "直接在終端機敲下 git worktree add",
+        "5 秒鐘就能長出 3 個獨立資料夾",
+        "把這行指令接進工作流後",
+        "我馬上就能同時開 3 個",
+        "Claude Code 平行改程式",
+        "零檔案互蓋，整套開發節奏立刻大翻轉"
+      ],
+      "spoken_clauses": [
+        "直接在終端機敲下git worktree add",
+        "五秒鐘就能長出三個獨立資料夾",
+        "把這行指令接進工作流後",
+        "我馬上就能同時開三個",
+        "Claude Code平行改程式",
+        "零檔案互蓋，整套開發節奏立刻大翻轉"
+      ],
+      "spoken_paragraph": "直接在終端機敲下git worktree add，五秒鐘就能長出三個獨立資料夾！把這行指令接進工作流後，我馬上就能同時開三個Claude Code平行改程式，零檔案互蓋，整套開發節奏立刻大翻轉。",
+      "visual_title": "一行指令三開獨立工作區",
+      "visual_subtitle": "5 秒長出 3 個隔離目錄，平行開發不互蓋",
+      "badge_text": "5 秒建立 3 組獨立目錄",
+      "nodes": [
+        {
+          "label": "Worktree 指令",
+          "sub": "終端機一行建立多組隔離目錄",
+          "tag": "原生指令",
+          "metric": "5 秒完成",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "3 個獨立資料夾",
+          "sub": "各分支擁有專屬檔案不互相覆蓋",
+          "tag": "實體隔離",
+          "metric": "3 組目錄",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "同時啟動 3 個代理並行改程式",
+          "tag": "平行代理",
+          "metric": "3 開並進",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "零檔案互蓋衝突",
+          "sub": "修改流程彼此隔離節奏大翻轉",
+          "tag": "安全隔離",
+          "metric": "0 互蓋",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三開零互蓋關鍵",
+      "callout_body": "用原生指令拉出獨立目錄，3 個 AI 同步改扣不打架",
+      "code_lines": [
+        "git worktree add ../wt-api -b feat/rbac-api",
+        "git worktree add ../wt-ui -b feat/report-ui",
+        "git worktree add ../wt-test -b test/e2e-suite"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這就是今天的主角 Git Worktree",
+        "說真的很多人用 Claude Code 覺得卡",
+        "根本不是模型不夠強",
+        "而是同時間只敢跑 1 個任務",
+        "光乾等它讀檔跟跑測試",
+        "一個下午的專注力就被切成碎片"
+      ],
+      "spoken_clauses": [
+        "這就是今天的主角Git Worktree",
+        "說真的很多人用Claude Code覺得卡",
+        "根本不是模型不夠強",
+        "而是同時間只敢跑一個任務",
+        "光乾等它讀檔跟跑測試",
+        "一個下午的專注力就被切成碎片"
+      ],
+      "spoken_paragraph": "這就是今天的主角Git Worktree。說真的，很多人用Claude Code覺得卡，根本不是模型不夠強，而是同時間只敢跑一個任務！光乾等它讀檔跟跑測試，一個下午的專注力就被切成碎片。",
+      "visual_title": "單線乾等切碎專注力",
+      "visual_subtitle": "卡住效率的不是模型智商，而是單線排隊",
+      "badge_text": "本集主角：Git Worktree",
+      "nodes": [
+        {
+          "label": "Git Worktree",
+          "sub": "Git 內建原生工具解開單線卡點",
+          "tag": "本集主角",
+          "metric": "50 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "單線排隊乾等",
+          "sub": "同時間只敢跑 1 個任務拖慢節奏",
+          "tag": "常見痛點",
+          "metric": "僅跑 1 條",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "讀檔與跑測試",
+          "sub": "漫長等待空窗打斷整個下午思路",
+          "tag": "專注碎片",
+          "metric": "48 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "瓶頸不在模型強弱",
+      "callout_body": "只敢跑 1 個任務光等讀檔與測試，專注力全被切碎",
+      "code_lines": [
+        "claude '讀完權限模組並跑完所有單元測試'",
+        "# 狀態：等待讀檔 -> 等待測試 -> 開發者原地乾等"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那你可能會問，直接多開 2 個終端機一起跑不就好了",
+        "我以前真的硬幹過",
+        "結果不到 5 分鐘災難就爆發",
+        "左邊才改完權限邏輯",
+        "右邊為了修版面順手切分支",
+        "兩邊程式碼互蓋到全壞掉",
+        "最後多花 30 分鐘救火"
+      ],
+      "spoken_clauses": [
+        "那你可能會問，直接多開兩個終端機一起跑不就好了",
+        "我以前真的硬幹過",
+        "結果不到五分鐘災難就爆發",
+        "左邊才改完權限邏輯",
+        "右邊為了修版面順手切分支",
+        "兩邊程式碼互蓋到全壞掉",
+        "最後多花三十分鐘救火"
+      ],
+      "spoken_paragraph": "那你可能會問，直接多開兩個終端機一起跑不就好了？我以前真的硬幹過，結果不到五分鐘災難就爆發！左邊才改完權限邏輯，右邊為了修版面順手切分支，兩邊程式碼互蓋到全壞掉。最後多花三十分鐘救火。",
+      "visual_title": "硬開雙終端 5 分鐘翻車",
+      "visual_subtitle": "共用同目錄直接切分支，程式碼互蓋全毀",
+      "badge_text": "實測踩坑：多花 30 分鐘救火",
+      "nodes": [
+        {
+          "label": "硬開雙終端機",
+          "sub": "兩個代理直接塞進同一個資料夾",
+          "tag": "錯誤做法",
+          "metric": "337 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "修改權限邏輯",
+          "sub": "左邊剛寫完後端權限驗證邏輯",
+          "tag": "左側進度",
+          "metric": "48 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "順手切換分支",
+          "sub": "右邊修版面切換分支直接互蓋",
+          "tag": "右側操作",
+          "metric": "5 分鐘爆",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "被迫救火復原",
+          "sub": "兩邊程式全毀得花半小時收拾",
+          "tag": "慘痛代價",
+          "metric": "多花 30 分",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "同目錄硬開必撞車",
+      "callout_body": "左右共用工作區又切分支，不到 5 分鐘立刻互蓋全壞",
+      "code_lines": [
+        "# Terminal A: 正在修改 backend/auth/rbac.ts",
+        "# Terminal B: git checkout fix/layout-ui",
+        "error: Your local changes would be overwritten"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "更煩的是，就算 2 個 AI 剛好改到不同檔案",
+        "它們一起跑測試照樣打架",
+        "一邊產出暫存檔",
+        "另一邊的 Git 狀態直接變髒",
+        "Claude Code 還會誤以為自己寫錯",
+        "開始瘋狂亂修原本正常的程式碼"
+      ],
+      "spoken_clauses": [
+        "更煩的是，就算兩個AI剛好改到不同檔案",
+        "它們一起跑測試照樣打架",
+        "一邊產出暫存檔",
+        "另一邊的Git狀態直接變髒",
+        "Claude Code還會誤以為自己寫錯",
+        "開始瘋狂亂修原本正常的程式碼"
+      ],
+      "spoken_paragraph": "更煩的是，就算兩個AI剛好改到不同檔案，它們一起跑測試照樣打架！一邊產出暫存檔，另一邊的Git狀態直接變髒，Claude Code還會誤以為自己寫錯，開始瘋狂亂修原本正常的程式碼。",
+      "visual_title": "不同檔案跑測試照樣打架",
+      "visual_subtitle": "暫存檔弄髒 Git 狀態，誘發 AI 誤判亂改",
+      "badge_text": "隱形地雷：Git 狀態汙染",
+      "nodes": [
+        {
+          "label": "同時執行測試",
+          "sub": "就算改不同檔案跑測試照樣撞車",
+          "tag": "並行幹擾",
+          "metric": "2 組代理",
+          "icon": "play",
+          "trend": "down"
+        },
+        {
+          "label": "產出測試暫存檔",
+          "sub": "測試過程寫入快取與暫存輸出",
+          "tag": "副作用",
+          "metric": "3,132 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "Git 狀態變髒",
+          "sub": "另一邊讀到非預期檔案變更紀錄",
+          "tag": "狀態汙染",
+          "metric": "194 Forks",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "Claude 誤判",
+          "sub": "誤認自己寫錯開始亂修正常模組",
+          "tag": "連鎖崩壞",
+          "metric": "16 ★",
+          "icon": "claude",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "狀態變髒連鎖誤判",
+      "callout_body": "暫存檔汙染共用狀態，Claude Code 會誤修正常程式",
+      "code_lines": [
+        "git status --short",
+        " M src/auth/rbac.ts",
+        "?? .test-cache/  # 另一代理跑測試產出的暫存檔"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "這時候 Git Worktree 的價值就出來了",
+        "它不是叫你把整個專案硬複製 3 份",
+        "佔滿硬碟又難同步",
+        "而是 Git 內建的原生指令",
+        "直接幫同一個倉庫拉出",
+        "3 個乾淨獨立的工作目錄，彼此互不幹擾"
+      ],
+      "spoken_clauses": [
+        "這時候Git Worktree的價值就出來了",
+        "它不是叫你把整個專案硬複製三份",
+        "佔滿硬碟又難同步",
+        "而是Git內建的原生指令",
+        "直接幫同一個倉庫拉出",
+        "三個乾淨獨立的工作目錄，彼此互不幹擾"
+      ],
+      "spoken_paragraph": "這時候Git Worktree的價值就出來了。它不是叫你把整個專案硬複製三份，佔滿硬碟又難同步，而是Git內建的原生指令，直接幫同一個倉庫拉出三個乾淨獨立的工作目錄，彼此互不幹擾。",
+      "visual_title": "原生指令免硬複製專案",
+      "visual_subtitle": "單一倉庫長出 3 組獨立目錄，省硬碟又好同步",
+      "badge_text": "Git 內建原生機制",
+      "nodes": [
+        {
+          "label": "免硬複製專案",
+          "sub": "避免重複複製整包佔硬碟難同步",
+          "tag": "省空間",
+          "metric": "免建 3 份",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Git 原生指令",
+          "sub": "Git 內建功能無需安裝複雜工具",
+          "tag": "開箱即用",
+          "metric": "194 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "3 組獨立目錄",
+          "sub": "同倉庫拉出三個乾淨獨立工作區",
+          "tag": "乾淨隔離",
+          "metric": "16 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輕量隔離不佔空間",
+      "callout_body": "不必複製 3 份倉庫，原生拉出 3 個乾淨目錄互不幹擾",
+      "code_lines": [
+        "git worktree list",
+        "/repo/main     a1b2c3d [main]",
+        "/repo/wt-api   e4f5g6h [feat/rbac-api]",
+        "/repo/wt-ui    i7j8k9l [feat/report-ui]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己每天混用 Claude Code",
+        "跟 Codex 跑專案",
+        "把這套多工流程跑順之後",
+        "最有感的其實不是程式寫得更快",
+        "而是人的大腦終於不用一直切換等待",
+        "我可以同時盯 3 條進度",
+        "審核節奏穩非常多"
+      ],
+      "spoken_clauses": [
+        "我自己每天混用Claude Code",
+        "跟Codex跑專案",
+        "把這套多工流程跑順之後",
+        "最有感的其實不是程式寫得更快",
+        "而是人的大腦終於不用一直切換等待",
+        "我可以同時盯三條進度",
+        "審核節奏穩非常多"
+      ],
+      "spoken_paragraph": "我自己每天混用Claude Code跟Codex跑專案，把這套多工流程跑順之後，最有感的其實不是程式寫得更快，而是人的大腦終於不用一直切換等待。我可以同時盯三條進度，審核節奏穩非常多！",
+      "visual_title": "大腦免切換審核更穩",
+      "visual_subtitle": "混用 Claude Code 與 Codex，同盯 3 條進度",
+      "badge_text": "第一手實測體感",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "負責複雜架構修改與跨檔開發",
+          "tag": "主力代理",
+          "metric": "194 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "分擔獨立模組任務加速平行產出",
+          "tag": "平行搭配",
+          "metric": "16 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "同步盯 3 條線",
+          "sub": "大腦免反覆切換等待推進更順",
+          "tag": "多工視角",
+          "metric": "3 線並進",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "穩定審核節奏",
+          "sub": "依序驗收各線成果掌控開發品質",
+          "tag": "品質控管",
+          "metric": "490 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "心智負擔大幅下降",
+      "callout_body": "不用苦等單線卡死，同時盯住 3 條進度審核節奏更穩",
+      "code_lines": [
+        "# Pane 1: Claude Code -> feat/rbac-api",
+        "# Pane 2: Codex       -> feat/report-ui",
+        "# Pane 3: Claude Code -> test/e2e-suite"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "為了不講空話，今天整集我會直接拿一個真實的",
+        "SaaS 會員後台改版來示範",
+        "我們會把跨模組規格拆成權限 API",
+        "報表 UI 跟自動化測試 3 條獨立戰線",
+        "各配 1 個 Worktree 平行開工並產出 3 份 PR"
+      ],
+      "spoken_clauses": [
+        "為了不講空話，今天整集我會直接拿一個真實的",
+        "SaaS軟體服務會員後台改版來示範",
+        "我們會把跨模組規格拆成權限API",
+        "報表UI跟自動化測試三條獨立戰線",
+        "各配一個Worktree平行開工並產出三份PR"
+      ],
+      "spoken_paragraph": "為了不講空話，今天整集我會直接拿一個真實的SaaS軟體服務會員後台改版來示範。我們會把跨模組規格拆成權限API、報表UI跟自動化測試三條獨立戰線，各配一個Worktree平行開工並產出三份PR。",
+      "visual_title": "SaaS 會員後台三線實戰",
+      "visual_subtitle": "跨模組拆成 3 條獨立戰線，平行產出 3 份 PR",
+      "badge_text": "實戰案例：3 條戰線 3 份 PR",
+      "nodes": [
+        {
+          "label": "權限 API 戰線",
+          "sub": "獨立開發後端角色權限控制路由",
+          "tag": "Worktree 1",
+          "metric": "PR #1",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "報表 UI 戰線",
+          "sub": "獨立重做數據報表儀錶板介面",
+          "tag": "Worktree 2",
+          "metric": "PR #2",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動化測試線",
+          "sub": "同步撰寫驗收腳本與回歸檢查",
+          "tag": "Worktree 3",
+          "metric": "PR #3",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "產出 3 份 PR",
+          "sub": "三條戰線各自提交乾淨獨立 PR",
+          "tag": "交付成果",
+          "metric": "50 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一條戰線對一份 PR",
+      "callout_body": "權限、報表與測試各配專屬 Worktree，平行交付 3 份 PR",
+      "code_lines": [
+        "wt-api  -> PR #101 feat: role-based access API",
+        "wt-ui   -> PR #102 feat: analytics dashboard UI",
+        "wt-test -> PR #103 test: e2e & contract checks"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令解開多工卡點",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "後面我會先用生活比喻講透原理",
+        "再帶你拆規格、3 開實作與驗收復盤",
+        "最後橫向比較 Codex、Crystal 跟 Agentbox",
+        "並盤點 3 個踩坑誤區和行動清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "後面我會先用生活比喻講透原理",
+        "再帶你拆規格、三開實作與驗收復盤",
+        "最後橫向比較Codex、Crystal跟Agentbox",
+        "並盤點三個踩坑誤區和行動清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "後面我會先用生活比喻講透原理，再帶你拆規格、三開實作與驗收復盤。最後橫向比較Codex、Crystal跟Agentbox，並盤點三個踩坑誤區和行動清單。準備好了嗎？那我們直接開始！",
+      "visual_title": "本集完整實戰路線圖",
+      "visual_subtitle": "從底層原理、三開實戰到工具比較與避坑",
+      "badge_text": "4 大階段一次打通",
+      "nodes": [
+        {
+          "label": "Worktree 原理拆",
+          "sub": "很多非工程背景的朋友一聽到 Git",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "規格拆解與依賴排",
+          "sub": "我們直接拿一個真實的 SaaS 會員後",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Worktree 多開實",
+          "sub": "進到專案根目錄後，我連續敲 3",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "PR 驗收證據與復",
+          "sub": "當 3 個 Worktree 同時把權限 API",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "原理實戰避坑全包",
+      "callout_body": "先懂原理再跑 3 開實戰，最後比對主流工具與避坑清單",
+      "code_lines": [
+        "01. Worktree 原理與生活比喻",
+        "02. 拆規格、3 開實作與驗收復盤",
+        "03. Codex / Crystal (3,132 ★) / Agentbox (490 ★)",
+        "04. 3 個踩坑誤區與行動清單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "很多非工程背景的朋友一聽到",
+        "Git Worktree 就想關影片",
+        "先別慌，你可以把它想成餐廳備料",
+        "所有人都共用同一座食材倉庫",
+        "但桌上擺出 3 張獨立砧板",
+        "讓 3 位主廚同時切菜",
+        "互不搶刀具也不弄亂菜單"
+      ],
+      "spoken_clauses": [
+        "很多非工程背景的朋友一聽到",
+        "Git Worktree就想關影片",
+        "先別慌，你可以把它想成餐廳備料",
+        "所有人都共用同一座食材倉庫",
+        "但桌上擺出三張獨立砧板",
+        "讓三位主廚同時切菜",
+        "互不搶刀具也不弄亂菜單"
+      ],
+      "spoken_paragraph": "很多非工程背景的朋友一聽到Git Worktree就想關影片，先別慌！你可以把它想成餐廳備料：所有人都共用同一座食材倉庫。但桌上擺出三張獨立砧板，讓三位主廚同時切菜，互不搶刀具也不弄亂菜單。",
+      "visual_title": "一倉庫配三砧板平行切菜",
+      "visual_subtitle": "共用食材倉庫卻有 3 張獨立砧板，互不幹擾",
+      "badge_text": "生活比喻：餐廳備料",
+      "nodes": [
+        {
+          "label": "共用食材倉庫",
+          "sub": "所有工作區都連回同一個儲存庫",
+          "tag": "單一真相",
+          "metric": "490 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "3 張獨立砧板",
+          "sub": "桌上擺出三份獨立作業空間切菜",
+          "tag": "實體工作區",
+          "metric": "3 組目錄",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "3 位 AI 主廚",
+          "sub": "多位代理各守一張砧板專心工作",
+          "tag": "平行代理",
+          "metric": "337 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "互不搶刀亂單",
+          "sub": "刀具與菜單完全分開不怕弄亂",
+          "tag": "零幹擾",
+          "metric": "48 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "共享底層獨立桌面",
+      "callout_body": "倉庫共用但工作臺完全拆開，3 位主廚切菜互不搶刀",
+      "code_lines": [
+        "食材倉庫 (.git)  ──┬── 砧板 1 (wt-api  / 主廚 A)",
+        "                  ├── 砧板 2 (wt-ui   / 主廚 B)",
+        "                  └── 砧板 3 (wt-test / 主廚 C)"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "那一般的 Git Branch 又是什麼概念",
+        "它比較像廚房裡只有 1 張砧板",
+        "你剛剛在切生魚片",
+        "突然要改切牛排",
+        "就得把生魚片全部收進冰箱、清完桌面才能動刀",
+        "只有 1 個人作業還行",
+        "叫 3 個 AI 擠同張桌子必撞車"
+      ],
+      "spoken_clauses": [
+        "那一般的Git Branch又是什麼概念",
+        "它比較像廚房裡只有一張砧板",
+        "你剛剛在切生魚片",
+        "突然要改切牛排",
+        "就得把生魚片全部收進冰箱、清完桌面才能動刀",
+        "只有一個人作業還行",
+        "叫三個AI擠同張桌子必撞車"
+      ],
+      "spoken_paragraph": "那一般的Git Branch又是什麼概念？它比較像廚房裡只有一張砧板，你剛剛在切生魚片，突然要改切牛排，就得把生魚片全部收進冰箱、清完桌面才能動刀。只有一個人作業還行，叫三個AI擠同張桌子必撞車！",
+      "visual_title": "傳統 Branch 只有一張砧板",
+      "visual_subtitle": "切換任務得先清空桌面，3 個 AI 擠一起必撞車",
+      "badge_text": "對比：單一工作區極限",
+      "nodes": [
+        {
+          "label": "傳統單一分支",
+          "sub": "整個廚房只配一張砧板輪流作業",
+          "tag": "僅 1 張桌",
+          "metric": "50 Forks",
+          "icon": "git",
+          "trend": "neutral"
+        },
+        {
+          "label": "切換得清桌面",
+          "sub": "改切牛排前得先把生魚片收起來",
+          "tag": "切換成本",
+          "metric": "337 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "三代理擠同桌",
+          "sub": "叫 3 個代理共用同張桌子必撞車",
+          "tag": "必然衝突",
+          "metric": "3 AI 搶桌",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "單砧板撐不住多工",
+      "callout_body": "一般分支只適合一人輪流切菜，叫 3 個 AI 同桌必撞車",
+      "code_lines": [
+        "git stash push -m '先把生魚片收進冰箱'",
+        "git checkout feat/steak-task",
+        "# 同一時間只有一個分支能佔用工作目錄"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "拆到底層來看，Git Worktree 之所以又輕又快",
+        "是因為這 3 個資料夾背後",
+        "共用同一個隱藏的 .git 歷史紀錄庫",
+        "它們不用重複下載整包幾百 MB 的歷史版本",
+        "卻各自擁有完全獨立的檔案目錄跟當前分支"
+      ],
+      "spoken_clauses": [
+        "拆到底層來看，Git Worktree之所以又輕又快",
+        "是因為這三個資料夾背後",
+        "共用同一個隱藏的.git歷史紀錄庫",
+        "它們不用重複下載整包幾百MB的歷史版本",
+        "卻各自擁有完全獨立的檔案目錄跟當前分支"
+      ],
+      "spoken_paragraph": "拆到底層來看，Git Worktree之所以又輕又快，是因為這三個資料夾背後共用同一個隱藏的.git歷史紀錄庫。它們不用重複下載整包幾百MB的歷史版本，卻各自擁有完全獨立的檔案目錄跟當前分支。",
+      "visual_title": "共用 .git 歷史庫又輕又快",
+      "visual_subtitle": "免重複下載幾百 MB 歷史，卻享獨立目錄與分支",
+      "badge_text": "底層機制：極輕量設計",
+      "nodes": [
+        {
+          "label": "共用 .git 倉庫",
+          "sub": "三個資料夾共用同一座隱藏歷史庫",
+          "tag": "底層核心",
+          "metric": "僅存 1 份",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "免重下百 MB",
+          "sub": "不必重複抓完整歷史版本又輕又快",
+          "tag": "極速建立",
+          "metric": "48 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "獨立目錄與分支",
+          "sub": "每個資料夾保有專屬檔案與分支",
+          "tag": "完全隔離",
+          "metric": "3,132 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省空間又各自獨立",
+      "callout_body": "歷史紀錄只存一份不佔硬碟，各目錄檔案與分支全獨立",
+      "code_lines": [
+        "repo-main/.git/worktrees/wt-api/HEAD",
+        "wt-api/.git -> gitdir: ../repo-main/.git/worktrees/wt-api",
+        "# 不複製完整物件庫，只建立極小指標檔"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "而且因為大家連著同一座食材倉庫",
+        "你在第 1 個資料夾剛提交完一個 Commit",
+        "另外 2 個資料夾馬上就看得到紀錄",
+        "Git 還會自動幫你鎖住防呆",
+        "不讓 2 個 Worktree 同時掛上同一個分支",
+        "避免你手滑"
+      ],
+      "spoken_clauses": [
+        "而且因為大家連著同一座食材倉庫",
+        "你在第一個資料夾剛提交完一個Commit",
+        "另外兩個資料夾馬上就看得到紀錄",
+        "Git還會自動幫你鎖住防呆",
+        "不讓兩個Worktree同時掛上同一個分支",
+        "避免你手滑"
+      ],
+      "spoken_paragraph": "而且因為大家連著同一座食材倉庫，你在第一個資料夾剛提交完一個Commit。另外兩個資料夾馬上就看得到紀錄！Git還會自動幫你鎖住防呆，不讓兩個Worktree同時掛上同一個分支，避免你手滑。",
+      "visual_title": "即時同步加上內建防呆鎖",
+      "visual_subtitle": "提交 Commit 即時互通，自動禁止重複掛同分支",
+      "badge_text": "即時同步＋防手滑鎖定",
+      "nodes": [
+        {
+          "label": "Commit 秒同步",
+          "sub": "第 1 區剛提交另外 2 區立刻看到",
+          "tag": "即時互通",
+          "metric": "48 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "內建分支防呆鎖",
+          "sub": "禁止兩個工作區同時掛同一分支",
+          "tag": "安全保護",
+          "metric": "3,132 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "徹底防止手滑",
+          "sub": "從底層擋掉重複改同一分支風險",
+          "tag": "避免覆蓋",
+          "metric": "0 誤操作",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "共享紀錄又防手滑",
+      "callout_body": "剛送出的 Commit 全區立即可見，且自動鎖住重複分支",
+      "code_lines": [
+        "git worktree add ../wt-dup feat/rbac-api",
+        "fatal: 'feat/rbac-api' is already checked out at '/repo/wt-api'"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "但懂了砧板怎麼擺",
+        "還只是做到一半",
+        "我實測下來發現",
+        "平行開發會翻車",
+        "8 成原因根本不是指令下錯",
+        "而是還沒把需求講清楚",
+        "就急著把 3 位 AI 主廚全部放進去自由發揮",
+        "最後端出 3 道完全兜不起來的菜"
+      ],
+      "spoken_clauses": [
+        "但懂了砧板怎麼擺",
+        "還只是做到一半",
+        "我實測下來發現",
+        "平行開發會翻車",
+        "八成原因根本不是指令下錯",
+        "而是還沒把需求講清楚",
+        "就急著把三位AI主廚全部放進去自由發揮",
+        "最後端出三道完全兜不起來的菜"
+      ],
+      "spoken_paragraph": "但懂了砧板怎麼擺，還只是做到一半！我實測下來發現，平行開發會翻車，八成原因根本不是指令下錯，而是還沒把需求講清楚，就急著把三位AI主廚全部放進去自由發揮。最後端出三道完全兜不起來的菜。",
+      "visual_title": "平行開發 8 成翻車在需求",
+      "visual_subtitle": "沒定規格就放 3 個 AI 亂寫，成品全兜不攏",
+      "badge_text": "實測血淚：8 成翻車主因",
+      "nodes": [
+        {
+          "label": "8 成翻車主因",
+          "sub": "翻車多半不是指令錯而是規格模糊",
+          "tag": "實測觀察",
+          "metric": "80% 歸因",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "放任自由發揮",
+          "sub": "沒講清需求就急著讓三主廚動工",
+          "tag": "致命錯誤",
+          "metric": "3 AI 各寫",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "成品完全兜不攏",
+          "sub": "介面與邏輯全對不上整合大災難",
+          "tag": "整合失敗",
+          "metric": "3 菜撞味",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先定規格再放 AI",
+      "callout_body": "工具會用只是做到一半，需求沒講清 3 條線最後兜不攏",
+      "code_lines": [
+        "# 反模式：需求模糊直接三開",
+        "wt-api -> role_id | wt-ui -> userRole | wt-test -> roles[]"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以在建立 Worktree 之前",
+        "第 1 步一定要先讓 Claude Code",
+        "讀懂專案的 Context",
+        "白話講",
+        "Context 就是這間廚房現有的備料規則跟動線圖",
+        "像是 CLAUDE.md、目錄架構與既有寫法"
+      ],
+      "spoken_clauses": [
+        "所以在建立Worktree之前",
+        "第一步一定要先讓Claude Code",
+        "讀懂專案的Context",
+        "白話講",
+        "Context就是這間廚房現有的備料規則跟動線圖",
+        "像是Claude點MD、目錄架構與既有寫法"
+      ],
+      "spoken_paragraph": "所以在建立Worktree之前，第一步一定要先讓Claude Code讀懂專案的Context。白話講，Context就是這間廚房現有的備料規則跟動線圖，像是Claude點MD、目錄架構與既有寫法。",
+      "visual_title": "開工前先讀懂專案 Context",
+      "visual_subtitle": "建立 Worktree 前先摸清廚房動線與 CLAUDE.md",
+      "badge_text": "前置第 1 步：對齊脈絡",
+      "nodes": [
+        {
+          "label": "讀取專案脈絡",
+          "sub": "開工作區前先讓代理熟悉專案全局",
+          "tag": "Step 1",
+          "metric": "194 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "載入專案備料規則與開發紅線約束",
+          "tag": "廚房規則",
+          "metric": "16 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "目錄架構動線",
+          "sub": "看懂前後端資料夾劃分與檔案位置",
+          "tag": "全局地圖",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "對齊既有寫法",
+          "sub": "確保後續產出的程式符合團隊風格",
+          "tag": "風格一致",
+          "metric": "490 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先摸清廚房規則",
+      "callout_body": "先讓 Claude Code 讀懂 CLAUDE.md、架構與既有寫法",
+      "code_lines": [
+        "claude '先完整閱讀 CLAUDE.md 與目錄架構，整理既有慣例，先別寫程式'"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warning",
+      "clauses": [
+        "讀完脈絡之後，千萬別急著叫它寫程式",
+        "我現在必做的一個動作",
+        "是要求 Claude Code",
+        "先反過來拷問我 5 個關鍵問題",
+        "把沒想到的權限邊界",
+        "錯誤狀態跟資料格式全部逼出來",
+        "再定稿成一份乾淨的規格檔"
+      ],
+      "spoken_clauses": [
+        "讀完脈絡之後，千萬別急著叫它寫程式",
+        "我現在必做的一個動作",
+        "是要求Claude Code",
+        "先反過來拷問我五個關鍵問題",
+        "把沒想到的權限邊界",
+        "錯誤狀態跟資料格式全部逼出來",
+        "再定稿成一份乾淨的規格檔"
+      ],
+      "spoken_paragraph": "讀完脈絡之後，千萬別急著叫它寫程式！我現在必做的一個動作，是要求Claude Code先反過來拷問我五個關鍵問題，把沒想到的權限邊界、錯誤狀態跟資料格式全部逼出來，再定稿成一份乾淨的規格檔。",
+      "visual_title": "讓 AI 先拷問 5 個關鍵問題",
+      "visual_subtitle": "動手寫扣前逼出權限邊界與錯誤狀態，定稿規格",
+      "badge_text": "必做動作：反向訪談 5 題",
+      "nodes": [
+        {
+          "label": "反向拷問 5",
+          "sub": "要求代理針對盲點主動提出 5",
+          "tag": "核心技巧",
+          "metric": "16 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "釐清權限邊界",
+          "sub": "把不同身分的存取限制提前講死",
+          "tag": "防漏思考",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "定義錯誤狀態",
+          "sub": "確認無權限與異常狀況的標準回應",
+          "tag": "異常處理",
+          "metric": "401 / 403",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "定稿乾淨規格檔",
+          "sub": "統一資料格式寫成清晰規格供三線用",
+          "tag": "唯一依據",
+          "metric": "50 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先拷問再定稿規格",
+      "callout_body": "讓 Claude Code 反向追問 5 題，把漏想的邊界全補齊",
+      "code_lines": [
+        "claude '讀完脈絡後先反問我 5 個關鍵問題，確認完再產出 SPEC.md'",
+        "# 涵蓋：權限邊界 / 錯誤狀態碼 / JSON 資料格式"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 原理拆解",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "你前期多花這 10 分鐘跟 AI 對齊規格",
+        "看起來好像變慢了",
+        "對吧，但只要後面一次開 3 個 Worktree 平行開工",
+        "你少掉的返工時間是 3 倍起跳",
+        "接下來我們就直接進實戰",
+        "看這份規格怎麼拆"
+      ],
+      "spoken_clauses": [
+        "你前期多花這十分鐘跟AI對齊規格",
+        "看起來好像變慢了",
+        "對吧，但只要後面一次開三個Worktree平行開工",
+        "你少掉的返工時間是三倍起跳",
+        "接下來我們就直接進實戰",
+        "看這份規格怎麼拆"
+      ],
+      "spoken_paragraph": "你前期多花這十分鐘跟AI對齊規格，看起來好像變慢了，對吧？但只要後面一次開三個Worktree平行開工，你少掉的返工時間是三倍起跳！接下來我們就直接進實戰，看這份規格怎麼拆。",
+      "visual_title": "前期 10 分鐘換 3 倍省工",
+      "visual_subtitle": "多花一點時間對齊規格，三開後返工時間大減",
+      "badge_text": "投入 10 分鐘 → 省 3 倍返工",
+      "nodes": [
+        {
+          "label": "對齊規格 10",
+          "sub": "把需求與介面先講透避免盲目開寫",
+          "tag": "前期投資",
+          "metric": "10 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "三開平行開工",
+          "sub": "三條戰線照同一份定稿規格並進",
+          "tag": "全速推進",
+          "metric": "3 Worktree",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "返工省 3 倍起",
+          "sub": "大幅減少合併衝突與重改的浪費",
+          "tag": "實測回報",
+          "metric": "3x+ 省時",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先慢後快效益翻倍",
+      "callout_body": "前期對齊 10 分鐘看似變慢，三開後少掉 3 倍以上返工",
+      "code_lines": [
+        "# 前期投入：10 分鐘對齊 SPEC.md",
+        "# 後續回報：3 個 Worktree 平行開工 -> 返工時間省 3x+"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Git Worktree, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "我們直接拿一個真實的",
+        "SaaS 會員後台改版來跑實戰",
+        "這次需求橫跨 3 個模組",
+        "要新增角色權限控制 API",
+        "重做數據報表儀錶板 UI",
+        "最後還得補齊整合測試",
+        "確保原本的會員登入跟計費流程完全不會壞掉"
+      ],
+      "spoken_clauses": [
+        "我們直接拿一個真實的",
+        "SaaS軟體服務會員後台改版來跑實戰",
+        "這次需求橫跨三個模組",
+        "要新增角色權限控制API",
+        "重做數據報表儀錶板UI",
+        "最後還得補齊整合測試",
+        "確保原本的會員登入跟計費流程完全不會壞掉"
+      ],
+      "spoken_paragraph": "我們直接拿一個真實的SaaS軟體服務會員後台改版來跑實戰。這次需求橫跨三個模組：要新增角色權限控制API、重做數據報表儀錶板UI。最後還得補齊整合測試，確保原本的會員登入跟計費流程完全不會壞掉。",
+      "visual_title": "真實 SaaS 後台三大改版",
+      "visual_subtitle": "橫跨權限、報表與測試，守住登入計費",
+      "badge_text": "實戰標的：橫跨 3 大模組",
+      "nodes": [
+        {
+          "label": "角色權限 API",
+          "sub": "建立完整角色權限控制與驗證端點",
+          "tag": "模組 1",
+          "metric": "490 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "報表儀錶板 UI",
+          "sub": "全面翻新數據報表視覺與互動介面",
+          "tag": "模組 2",
+          "metric": "50 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "補齊整合測試",
+          "sub": "建立跨模組驗證確保改版穩定上線",
+          "tag": "模組 3",
+          "metric": "337 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "保護登入與計費",
+          "sub": "確保原本會員登入與付費流程完好",
+          "tag": "核心底線",
+          "metric": "48 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "改版同時守住核心",
+      "callout_body": "三大模組同步翻修，必須確保既有登入與計費零回歸",
+      "code_lines": [
+        "Module 1: backend/auth/rbac   (角色權限控制 API)",
+        "Module 2: frontend/dashboard  (數據報表儀錶板 UI)",
+        "Module 3: tests/integration   (登入與計費回歸測試)"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "如果你把這整包需求直接丟給單一個",
+        "Claude Code，它改到第 20 個檔案時",
+        "Context 早就塞爆失憶了",
+        "但反過來",
+        "如果你沒想清楚依賴關係就硬拆成 3 份同時跑",
+        "合併時衝突照樣會多到讓你懷疑人生"
+      ],
+      "spoken_clauses": [
+        "如果你把這整包需求直接丟給單一個",
+        "Claude Code，它改到第二十個檔案時",
+        "Context早就塞爆失憶了",
+        "但反過來",
+        "如果你沒想清楚依賴關係就硬拆成三份同時跑",
+        "合併時衝突照樣會多到讓你懷疑人生"
+      ],
+      "spoken_paragraph": "如果你把這整包需求直接丟給單一個Claude Code，它改到第二十個檔案時，Context早就塞爆失憶了。但反過來，如果你沒想清楚依賴關係就硬拆成三份同時跑，合併時衝突照樣會多到讓你懷疑人生！",
+      "visual_title": "單丟塞爆硬拆又瘋狂衝突",
+      "visual_subtitle": "20 檔塞爆 Context，無序硬拆則面臨合併地獄",
+      "badge_text": "兩難陷阱：失憶 vs 衝突",
+      "nodes": [
+        {
+          "label": "單跑塞爆失憶",
+          "sub": "整包丟給單一代理改到 20 檔失憶",
+          "tag": "過載痛點",
+          "metric": "20 檔塞爆",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "無序硬拆三份",
+          "sub": "沒先釐清模組依賴就急著平行開發",
+          "tag": "依賴打結",
+          "metric": "3 線互撞",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "合併衝突地獄",
+          "sub": "各自修改共用檔案合併時衝突滿天",
+          "tag": "慘烈後果",
+          "metric": "48 Forks",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "拆解必須看依賴序",
+      "callout_body": "單跑易塞爆脈絡，不理依賴硬拆 3 份合併照樣爆衝突",
+      "code_lines": [
+        "# 單跑：改到第 20 檔 -> Context 塞爆開始失憶",
+        "# 硬拆：3 分支同時改 shared/types.ts -> 合併大衝突"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "拆任務的第 1 條鐵律",
+        "叫做先鎖定介面契約",
+        "再切開平行開發",
+        "在這個改版裡",
+        "前後端跟測試都會用到權限欄位的 JSON 格式",
+        "所以我會先在主分支把型別定義檔定死",
+        "只要這張合約不變",
+        "3 條線就能完全脫鉤"
+      ],
+      "spoken_clauses": [
+        "拆任務的第一條鐵律",
+        "叫做先鎖定介面契約",
+        "再切開平行開發",
+        "在這個改版裡",
+        "前後端跟測試都會用到權限欄位的JSON格式",
+        "所以我會先在主分支把型別定義檔定死",
+        "只要這張合約不變",
+        "三條線就能完全脫鉤"
+      ],
+      "spoken_paragraph": "拆任務的第一條鐵律，叫做先鎖定介面契約，再切開平行開發。在這個改版裡，前後端跟測試都會用到權限欄位的JSON格式。所以我會先在主分支把型別定義檔定死，只要這張合約不變，三條線就能完全脫鉤。",
+      "visual_title": "先鎖介面契約再三線脫鉤",
+      "visual_subtitle": "主分支定死權限 JSON 型別，3 條戰線各自獨立",
+      "badge_text": "拆解鐵律 1：契約先行",
+      "nodes": [
+        {
+          "label": "鎖定介面契約",
+          "sub": "平行開工前先凍結共用資料結構",
+          "tag": "第 1 鐵律",
+          "metric": "337 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "權限 JSON 格式",
+          "sub": "統一前後端與測試共讀的欄位規格",
+          "tag": "共用介面",
+          "metric": "48 Forks",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "主分支先定案",
+          "sub": "先提交型別定義檔再拉出三組目錄",
+          "tag": "共用基底",
+          "metric": "3,132 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "三條線全脫鉤",
+          "sub": "只要合約不變三組代理互不等待",
+          "tag": "真正平行",
+          "metric": "194 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "合約不變即可脫鉤",
+      "callout_body": "先在主分支鎖死權限型別檔，前後端與測試就能平行跑",
+      "code_lines": [
+        "// shared/types/rbac.ts (先在 main 分支定死)",
+        "export interface PermissionRes { role: 'admin' | 'member'; scope"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "契約鎖好後，第 1 條任務就是權限 API",
+        "我會明確劃出邊界：這個 Worktree",
+        "只能動 backend 目錄裡的權限路由與中介層",
+        "絕不碰前端檔案",
+        "完成標準則是跑過所有權限狀態碼的單元測試"
+      ],
+      "spoken_clauses": [
+        "契約鎖好後，第一條任務就是權限API",
+        "我會明確劃出邊界：這個Worktree",
+        "只能動backend目錄裡的權限路由與中介層",
+        "絕不碰前端檔案",
+        "完成標準則是跑過所有權限狀態碼的單元測試"
+      ],
+      "spoken_paragraph": "契約鎖好後，第一條任務就是權限API。我會明確劃出邊界：這個Worktree只能動backend目錄裡的權限路由與中介層，絕不碰前端檔案，完成標準則是跑過所有權限狀態碼的單元測試。",
+      "visual_title": "任務 1 權限 API 嚴格劃界",
+      "visual_subtitle": "限定只改 backend 權限路由，以狀態碼單測驗收",
+      "badge_text": "Worktree 1：後端權限線",
+      "nodes": [
+        {
+          "label": "鎖定 backend",
+          "sub": "明確限制只能修改後端資料夾檔案",
+          "tag": "目錄邊界",
+          "metric": "48 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "權限路由中介層",
+          "sub": "聚焦開發權限驗證路由與攔截層",
+          "tag": "實作範圍",
+          "metric": "3,132 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "絕不越界改檔",
+          "sub": "嚴禁碰觸前端與測試目錄避免衝突",
+          "tag": "防衝突",
+          "metric": "194 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "狀態碼單元測試",
+          "sub": "跑過所有權限狀態碼單測即達標",
+          "tag": "完成標準",
+          "metric": "16 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "目錄鎖死驗收明確",
+      "callout_body": "只准動 backend 路由與中介層，跑過狀態碼單測才算過",
+      "code_lines": [
+        "git worktree add ../wt-api -b feat/rbac-api",
+        "# Scope: 僅限 backend/routes/rbac 與 middleware",
+        "npm test -- backend/rbac.unit.test.ts"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第 2 條任務交給報表 UI",
+        "因為欄位合約已經定好了",
+        "前端這組完全不用苦等後端完工",
+        "它只要照著契約先串假資料",
+        "把圖表元件、日期篩選跟無權限提示畫面刻出來",
+        "並且限制只改 frontend 資料夾就行"
+      ],
+      "spoken_clauses": [
+        "第兩條任務交給報表UI",
+        "因為欄位合約已經定好了",
+        "前端這組完全不用苦等後端完工",
+        "它只要照著契約先串假資料",
+        "把圖表元件、日期篩選跟無權限提示畫面刻出來",
+        "並且限制只改frontend資料夾就行"
+      ],
+      "spoken_paragraph": "第兩條任務交給報表UI。因為欄位合約已經定好了，前端這組完全不用苦等後端完工！它只要照著契約先串假資料，把圖表元件、日期篩選跟無權限提示畫面刻出來，並且限制只改frontend資料夾就行。",
+      "visual_title": "任務 2 報表 UI 免等後端",
+      "visual_subtitle": "照契約先串假資料刻圖表，只改 frontend",
+      "badge_text": "Worktree 2：前端報表線",
+      "nodes": [
+        {
+          "label": "免等後端先開工",
+          "sub": "憑定死合約直接啟動不必苦等 API",
+          "tag": "平行紅利",
+          "metric": "3,132 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "依契約串假資料",
+          "sub": "照共用欄位格式先模擬真實回應",
+          "tag": "Mock 開發",
+          "metric": "194 Forks",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "圖表篩選與提示",
+          "sub": "刻出報表圖表、日期篩選與無權限頁",
+          "tag": "UI 元件",
+          "metric": "3 大畫面",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "限定 frontend",
+          "sub": "限制只修改前端目錄杜絕跨區衝突",
+          "tag": "目錄邊界",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "前端免苦等後端",
+      "callout_body": "照合約先接假資料刻完元件與權限提示，只動前端目錄",
+      "code_lines": [
+        "git worktree add ../wt-ui -b feat/report-ui",
+        "# Scope: 僅限 frontend/ 圖表、日期篩選與無權限提示",
+        "# Mock:  依 shared/types/rbac.ts 先接假資料"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那第 3 條任務呢",
+        "我會獨立開一條給測試套件",
+        "專門針對 tests",
+        "資料夾寫端對端驗收腳本與 API 契約檢查",
+        "很多人習慣最後才補測試",
+        "結果上線前才發現漏洞",
+        "現在讓 AI 同步先把考卷出好，品質穩太多"
+      ],
+      "spoken_clauses": [
+        "那第三條任務呢",
+        "我會獨立開一條給測試套件",
+        "專門針對tests",
+        "資料夾寫端對端驗收腳本與API契約檢查",
+        "很多人習慣最後才補測試",
+        "結果上線前才發現漏洞",
+        "現在讓AI同步先把考卷出好，品質穩太多"
+      ],
+      "spoken_paragraph": "那第三條任務呢？我會獨立開一條給測試套件，專門針對tests資料夾寫端對端驗收腳本與API契約檢查。很多人習慣最後才補測試，結果上線前才發現漏洞，現在讓AI同步先把考卷出好，品質穩太多！",
+      "visual_title": "任務 3 同步先出驗收考卷",
+      "visual_subtitle": "專攻 tests 寫端對端與契約檢查，品質超前部署",
+      "badge_text": "Worktree 3：同步測試線",
+      "nodes": [
+        {
+          "label": "獨立測試工作區",
+          "sub": "不再拖到最後直接配專屬線寫測試",
+          "tag": "Worktree 3",
+          "metric": "194 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定 tests",
+          "sub": "只編輯測試資料夾不幹擾主程式線",
+          "tag": "目錄邊界",
+          "metric": "16 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "端對端驗收腳本",
+          "sub": "覆蓋登入、權限與報表核心使用路徑",
+          "tag": "E2E 驗證",
+          "metric": "1 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "API 契約檢查",
+          "sub": "自動驗證前後端欄位吻合提早抓漏",
+          "tag": "先出考卷",
+          "metric": "490 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先出考卷品質更穩",
+      "callout_body": "不再等到上線前才補測，讓 AI 同步寫好端對端與契約檢查",
+      "code_lines": [
+        "git worktree add ../wt-test -b test/e2e-suite",
+        "# Scope: 僅限 tests/ 端對端驗收與 API 契約檢查",
+        "npx playwright test tests/rbac-e2e.spec.ts"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "我習慣把這 3 條任務各存成 1",
+        "份簡短的 Markdown 任務卡",
+        "裡面一定寫死 3 件事",
+        "要改的目標檔案、絕對禁止觸碰的禁區",
+        "以及最後要執行的驗證指令",
+        "把邊界講得像軍令一樣清楚",
+        "AI 才不會越界亂幫你重構"
+      ],
+      "spoken_clauses": [
+        "我習慣把這三條任務各存成一",
+        "份簡短的Markdown任務卡",
+        "裡面一定寫死三件事",
+        "要改的目標檔案、絕對禁止觸碰的禁區",
+        "以及最後要執行的驗證指令",
+        "把邊界講得像軍令一樣清楚",
+        "AI才不會越界亂幫你重構"
+      ],
+      "spoken_paragraph": "我習慣把這三條任務各存成一份簡短的Markdown任務卡，裡面一定寫死三件事：要改的目標檔案、絕對禁止觸碰的禁區，以及最後要執行的驗證指令。把邊界講得像軍令一樣清楚，AI才不會越界亂幫你重構。",
+      "visual_title": "任務卡寫死 3 大開發邊界",
+      "visual_subtitle": "明定目標檔案、禁區與驗證指令，防止 AI 亂重構",
+      "badge_text": "3 份 Markdown 任務卡",
+      "nodes": [
+        {
+          "label": "目標檔案清單",
+          "sub": "鎖定這條分支唯一允許異動的檔案範圍",
+          "tag": "範圍鎖定",
+          "metric": "邊界 1",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "禁止觸碰禁區",
+          "sub": "明定不可改動的共用模組避免後續衝突",
+          "tag": "防線保護",
+          "metric": "邊界 2",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "驗收驗證指令",
+          "sub": "寫死完工前必須跑通的終端機測試命令",
+          "tag": "自動把關",
+          "metric": "邊界 3",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邊界像軍令",
+      "callout_body": "把範圍與禁區講清楚，AI 才不會擅自越界亂改程式。",
+      "code_lines": [
+        "# task-auth.md",
+        "Target: src/api/auth/*",
+        "Forbidden: src/ui/*, prisma/schema.prisma",
+        "Verify: npm test -- auth.spec.ts"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "規格拆解與依賴排序",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "至於最後的合併順序也很直覺：先合權限 API",
+        "再把報表 UI 接上真實介面",
+        "最後跑第 3 條的驗收測試收尾",
+        "藍圖跟邊界都畫得乾乾淨淨了",
+        "接下來我們直接切進終端機",
+        "實際開出 3 個 Worktree 跑起來"
+      ],
+      "spoken_clauses": [
+        "至於最後的合併順序也很直覺：先合權限API",
+        "再把報表UI接上真實介面",
+        "最後跑第三條的驗收測試收尾",
+        "藍圖跟邊界都畫得乾乾淨淨了",
+        "接下來我們直接切進終端機",
+        "實際開出三個Worktree跑起來"
+      ],
+      "spoken_paragraph": "至於最後的合併順序也很直覺：先合權限API，再把報表UI接上真實介面。最後跑第三條的驗收測試收尾。藍圖跟邊界都畫得乾乾淨淨了，接下來我們直接切進終端機，實際開出三個Worktree跑起來！",
+      "visual_title": "三條分支直覺合併排序",
+      "visual_subtitle": "先合後端再接前端，最後跑驗收測試收尾",
+      "badge_text": "3 階段合併依賴順序",
+      "nodes": [
+        {
+          "label": "先合權限 API",
+          "sub": "優先把後端路由與權限控管合進主幹",
+          "tag": "Step 1",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "再接報表 UI",
+          "sub": "報表前端畫面直接對接已合併的真實介",
+          "tag": "Step 2",
+          "metric": "490 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "驗收測試收尾",
+          "sub": "最後用第 3 條測試分支做全流程把關",
+          "tag": "Step 3",
+          "metric": "50 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先定序再並行",
+      "callout_body": "藍圖與合併順序先畫乾淨，多開 Worktree 才不會打架。",
+      "code_lines": [
+        "1. git merge feat/auth-api",
+        "2. git merge feat/report-ui",
+        "3. git merge test/e2e-verify"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "進到專案根目錄後",
+        "我連續敲 3 行 git worktree add",
+        "在上一層建出 wt-auth",
+        "wt-ui 跟 wt-test 3 個資料夾",
+        "並順手各自切好分支",
+        "不到 10 秒鐘，3 張獨立工作臺就全數就位"
+      ],
+      "spoken_clauses": [
+        "進到專案根目錄後",
+        "我連續敲三行git worktree add",
+        "在上一層建出wt auth",
+        "wt ui跟wt test三個資料夾",
+        "並順手各自切好分支",
+        "不到十秒鐘，三張獨立工作臺就全數就位"
+      ],
+      "spoken_paragraph": "進到專案根目錄後，我連續敲三行git worktree add，在上一層建出wt auth、wt ui跟wt test三個資料夾，並順手各自切好分支。不到十秒鐘，三張獨立工作臺就全數就位！",
+      "visual_title": "10 秒建出 3 座獨立工作臺",
+      "visual_subtitle": "連續 3 行 git worktree add 建目錄並切好分支",
+      "badge_text": "實測不到 10 秒就位",
+      "nodes": [
+        {
+          "label": "wt-auth 分支",
+          "sub": "專責後端權限 API 開發的獨立工作樹",
+          "tag": "工作臺 1",
+          "metric": "490 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "wt-ui 分支",
+          "sub": "專責報表 UI 介面實作的獨立工作樹",
+          "tag": "工作臺 2",
+          "metric": "50 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "wt-test 分支",
+          "sub": "專責規格驗收與整合測試的獨立工作樹",
+          "tag": "工作臺 3",
+          "metric": "test/e2e",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "秒開三座工作臺",
+      "callout_body": "在根目錄連敲 3 行指令，三個獨立資料夾立刻就緒。",
+      "code_lines": [
+        "git worktree add ../wt-auth -b feat/auth",
+        "git worktree add ../wt-ui -b feat/ui",
+        "git worktree add ../wt-test -b test/e2e"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "這邊有個新手第 1 次實作幾乎必踩的小細節",
+        "因為 .env 設定檔跟安裝套件通常不會進",
+        "Git 版本控制，新拉出來的資料夾預設是空的",
+        "我會寫個小腳本自動補齊環境變數跟套件安裝",
+        "省得 3 個視窗同時噴錯"
+      ],
+      "spoken_clauses": [
+        "這邊有個新手第一次實作幾乎必踩的小細節",
+        "因為.env設定檔跟安裝套件通常不會進",
+        "Git版本控制，新拉出來的資料夾預設是空的",
+        "我會寫個小腳本自動補齊環境變數跟套件安裝",
+        "省得三個視窗同時噴錯"
+      ],
+      "spoken_paragraph": "這邊有個新手第一次實作幾乎必踩的小細節！因為.env設定檔跟安裝套件通常不會進Git版本控制，新拉出來的資料夾預設是空的。我會寫個小腳本自動補齊環境變數跟套件安裝，省得三個視窗同時噴錯。",
+      "visual_title": "自動腳本補齊環境防踩雷",
+      "visual_subtitle": "新目錄缺 .env 與相依套件，先跑腳本免同時噴錯",
+      "badge_text": "新手第 1 次必踩避坑",
+      "nodes": [
+        {
+          "label": "補齊 .env",
+          "sub": "設定檔不進 Git 版本控制需自動複製補",
+          "tag": "環境變數",
+          "metric": "避坑 1",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "自動安裝套件",
+          "sub": "新拉出的工作樹預設沒裝依賴須先補齊",
+          "tag": "相依模組",
+          "metric": "避坑 2",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "環境補齊腳本",
+          "sub": "寫成小腳本一鍵同步省去三次重複手工",
+          "tag": "自動化",
+          "metric": "3 格同步",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一鍵補齊環境",
+      "callout_body": "自動複製設定檔並安裝套件，省得三個視窗同時報錯。",
+      "code_lines": [
+        "cp .env ../wt-auth/.env",
+        "cd ../wt-auth && npm ci",
+        "./scripts/setup-worktrees.sh wt-auth wt-ui wt-test"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "環境補齊後，我會把螢幕切成 3 格終端機",
+        "分別切進這 3 個資料夾啟動 Claude Code",
+        "再把剛剛寫好的 3 份任務卡各自餵給它們",
+        "你會親眼看到 3 個 AI 同步開始讀檔、改程式",
+        "互不幹擾的畫面真的超療癒"
+      ],
+      "spoken_clauses": [
+        "環境補齊後，我會把螢幕切成三格終端機",
+        "分別切進這三個資料夾啟動Claude Code",
+        "再把剛剛寫好的三份任務卡各自餵給它們",
+        "你會親眼看到三個AI同步開始讀檔、改程式",
+        "互不幹擾的畫面真的超療癒"
+      ],
+      "spoken_paragraph": "環境補齊後，我會把螢幕切成三格終端機，分別切進這三個資料夾啟動Claude Code，再把剛剛寫好的三份任務卡各自餵給它們。你會親眼看到三個AI同步開始讀檔、改程式，互不幹擾的畫面真的超療癒！",
+      "visual_title": "三格終端機同步啟動 AI",
+      "visual_subtitle": "三份任務卡分頭餵進 Claude Code，並行改碼不幹擾",
+      "badge_text": "3x 並行開發實況",
+      "nodes": [
+        {
+          "label": "三格終端視窗",
+          "sub": "螢幕切出三格分別進入三個獨立資料夾",
+          "tag": "多工畫面",
+          "metric": "3 視窗",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "跑 Claude Code",
+          "sub": "三個工作樹各自啟動獨立 AI 代理實例",
+          "tag": "獨立代理",
+          "metric": "3 代理",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "分派任務卡",
+          "sub": "將三份規格卡片精準餵給對應終端視窗",
+          "tag": "精準派工",
+          "metric": "0 幹擾",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三線齊發不打架",
+      "callout_body": "三格終端機各自載入任務卡，同步讀檔改碼互不幹擾。",
+      "code_lines": [
+        "# Pane 1: cd ../wt-auth && claude < task-auth.md",
+        "# Pane 2: cd ../wt-ui && claude < task-ui.md",
+        "# Pane 3: cd ../wt-test && claude < task-test.md"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "在每個 Worktree 裡",
+        "我還會善用 Claude Code 的 Subagents",
+        "白話來說",
+        "Subagents 就像幫主廚配幾個專屬跑腿助手",
+        "專門去翻舊程式或查報錯日誌",
+        "才不會把主廚的記憶空間塞爆"
+      ],
+      "spoken_clauses": [
+        "在每個Worktree裡",
+        "我還會善用Claude Code的Subagents",
+        "白話來說",
+        "Subagents就像幫主廚配幾個專屬跑腿助手",
+        "專門去翻舊程式或查報錯日誌",
+        "才不會把主廚的記憶空間塞爆"
+      ],
+      "spoken_paragraph": "在每個Worktree裡，我還會善用Claude Code的Subagents。白話來說，Subagents就像幫主廚配幾個專屬跑腿助手，專門去翻舊程式或查報錯日誌，才不會把主廚的記憶空間塞爆。",
+      "visual_title": "Subagents 替主廚分擔雜務",
+      "visual_subtitle": "派跑腿助手翻舊碼與查日誌，不把主記憶塞爆",
+      "badge_text": "Context 防爆核心技巧",
+      "nodes": [
+        {
+          "label": "主視窗寫核心",
+          "sub": "就像主廚守住核心實作不被雜訊拖慢",
+          "tag": "主代理",
+          "metric": "48 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Subagent 查舊碼",
+          "sub": "專職跑腿助手去翻找歷史程式與慣例",
+          "tag": "跑腿助手",
+          "metric": "3,132 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "獨立消化日誌",
+          "sub": "龐大報錯日誌交給助手消化只回傳重點",
+          "tag": "除錯分流",
+          "metric": "194 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "守住主記憶空間",
+      "callout_body": "把翻舊碼與查報錯外包給 Subagents，主視窗更專注。",
+      "code_lines": [
+        "claude> Spawn a subagent to search legacy code",
+        "claude> Summarize error logs without polluting main context"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "像這次改權限 API 時",
+        "我就讓主視窗專心寫新路由",
+        "同時派 1 個 Subagent",
+        "去掃描整個後台還有哪些舊介面沒加權限檢查",
+        "兩邊各司其職，最後再把清單收回來統一補洞",
+        "準確度比單線硬幹高出一截"
+      ],
+      "spoken_clauses": [
+        "像這次改權限API時",
+        "我就讓主視窗專心寫新路由",
+        "同時派一個Subagent",
+        "去掃描整個後台還有哪些舊介面沒加權限檢查",
+        "兩邊各司其職，最後再把清單收回來統一補洞",
+        "準確度比單線硬幹高出一截"
+      ],
+      "spoken_paragraph": "像這次改權限API時，我就讓主視窗專心寫新路由，同時派一個Subagent去掃描整個後台還有哪些舊介面沒加權限檢查。兩邊各司其職，最後再把清單收回來統一補洞，準確度比單線硬幹高出一截。",
+      "visual_title": "寫新路由與掃舊洞雙線並行",
+      "visual_subtitle": "主代理寫權限 API，子代理全站掃描後統一補洞",
+      "badge_text": "主從雙線協作實例",
+      "nodes": [
+        {
+          "label": "主線寫新路由",
+          "sub": "主視窗專心實作新版權限 API 與驗證邏",
+          "tag": "主力開發",
+          "metric": "3,132 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "子代理掃舊洞",
+          "sub": "同步清查後台還有哪些舊介面沒加權限",
+          "tag": "全站稽核",
+          "metric": "1 Subagent",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "收回清單補洞",
+          "sub": "依據掃描清單一次補齊比單線硬幹更準",
+          "tag": "精準收斂",
+          "metric": "16 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職準度高",
+      "callout_body": "新開發與舊介面稽核分頭進行，收回清單補洞不遺漏。",
+      "code_lines": [
+        "Main Agent -> Build new /api/admin/permissions",
+        "Subagent   -> Scan all routes missing authMiddleware"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過 3 個 Worktree 同時開跑",
+        "最容易翻車的防線其實在測試環境",
+        "檔案雖然隔開了",
+        "但如果 3 個視窗都去搶同一個 3000 埠號",
+        "或是連到同一顆本地資料庫",
+        "左邊一清測試資料",
+        "右邊測試馬上全紅"
+      ],
+      "spoken_clauses": [
+        "不過三個Worktree同時開跑",
+        "最容易翻車的防線其實在測試環境",
+        "檔案雖然隔開了",
+        "但如果三個視窗都去搶同一個三千埠號",
+        "或是連到同一顆本地資料庫",
+        "左邊一清測試資料",
+        "右邊測試馬上全紅"
+      ],
+      "spoken_paragraph": "不過三個Worktree同時開跑，最容易翻車的防線其實在測試環境！檔案雖然隔開了，但如果三個視窗都去搶同一個三千埠號，或是連到同一顆本地資料庫，左邊一清測試資料，右邊測試馬上全紅。",
+      "visual_title": "多開最常翻車：搶埠與撞庫",
+      "visual_subtitle": "檔案隔開了但共用 3000 埠與本地資料庫照樣互炸",
+      "badge_text": "多開測試最大防線",
+      "nodes": [
+        {
+          "label": "目錄隔離盲區",
+          "sub": "Worktree 只隔開檔案未隔離本地執行",
+          "tag": "隱藏雷區",
+          "metric": "194 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "互搶 3000",
+          "sub": "三個開發伺服器同時啟動搶同一埠號報",
+          "tag": "Port 衝突",
+          "metric": "3000 撞車",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "撞同顆資料庫",
+          "sub": "左邊一清測試資料右邊測試馬上全部飄",
+          "tag": "DB 互炸",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "執行期資源會互踩",
+      "callout_body": "三個視窗搶同一個埠或同顆資料庫，測試馬上全紅。",
+      "code_lines": [
+        "Error: listen EADDRINUSE: address already in use :::3000",
+        "FAIL test/report.spec.ts (local DB wiped mid-run)"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "解法其實很簡單",
+        "我會幫 3 個 Worktree 各自配獨立埠號",
+        "像 3001、3002 跟 3003",
+        "資料庫也拆成 3 個獨立測試空間",
+        "這樣就算 3 個 Claude Code 同秒跑測試",
+        "也絕不會互相踩腳"
+      ],
+      "spoken_clauses": [
+        "解法其實很簡單",
+        "我會幫三個Worktree各自配獨立埠號",
+        "像三千零一、三千零兩跟三千零三",
+        "資料庫也拆成三個獨立測試空間",
+        "這樣就算三個Claude Code同秒跑測試",
+        "也絕不會互相踩腳"
+      ],
+      "spoken_paragraph": "解法其實很簡單，我會幫三個Worktree各自配獨立埠號，像三千零一、三千零兩跟三千零三，資料庫也拆成三個獨立測試空間。這樣就算三個Claude Code同秒跑測試，也絕不會互相踩腳。",
+      "visual_title": "獨立埠號配三座測試資料庫",
+      "visual_subtitle": "3001 到 3003 分流加上獨立 DB，同秒開跑不踩腳",
+      "badge_text": "Port 3001 / 3002 /",
+      "nodes": [
+        {
+          "label": "權限配 3001",
+          "sub": "wt-auth 專屬本地服務埠獨立跑權限驗",
+          "tag": "wt-auth",
+          "metric": "Port 3001",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "報表配 3002",
+          "sub": "wt-ui 專屬預覽服務埠不與後端互搶資",
+          "tag": "wt-ui",
+          "metric": "Port 3002",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "測試配 3003",
+          "sub": "wt-test 獨立驗收埠隨時反覆執行測試",
+          "tag": "wt-test",
+          "metric": "Port 3003",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "三座獨立 DB",
+          "sub": "資料庫拆成三個獨立測試空間絕不互踩",
+          "tag": "DB 分流",
+          "metric": "3x 空間",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "測試環境完全隔離",
+      "callout_body": "各自配獨立埠號與測試資料庫，同秒跑測試也穩穩過。",
+      "code_lines": [
+        "wt-auth: PORT=3001 DATABASE_URL=postgres://localhost/test_auth",
+        "wt-ui:   PORT=3002 DATABASE_URL=postgres://localhost/test_ui",
+        "wt-test: PORT=3003 DATABASE_URL=postgres://localhost/test_e2e"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 多開實作",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "跑完這一輪，原本要磨一整天的會員後台改版",
+        "不到 40 分鐘 3 條分支就陸續亮綠燈了",
+        "但先別高興太早",
+        "產出突然快了 3 倍",
+        "下一個卡關點馬上就會變成你根本審不完程式碼",
+        "這就是下個章節要解的難題"
+      ],
+      "spoken_clauses": [
+        "跑完這一輪，原本要磨一整天的會員後台改版",
+        "不到四十分鐘三條分支就陸續亮綠燈了",
+        "但先別高興太早",
+        "產出突然快了三倍",
+        "下一個卡關點馬上就會變成你根本審不完程式碼",
+        "這就是下個章節要解的難題"
+      ],
+      "spoken_paragraph": "跑完這一輪，原本要磨一整天的會員後台改版，不到四十分鐘三條分支就陸續亮綠燈了！但先別高興太早，產出突然快了三倍，下一個卡關點馬上就會變成你根本審不完程式碼，這就是下個章節要解的難題。",
+      "visual_title": "一整天改版縮短為 40 分鐘",
+      "visual_subtitle": "產出快 3 倍很爽，但下個卡關點變成審不完程式",
+      "badge_text": "1 天 -> 40 分鐘・3x 產出",
+      "nodes": [
+        {
+          "label": "原耗時一整天",
+          "sub": "傳統單線輪流改後台、報表與測試極耗",
+          "tag": "改版前",
+          "metric": "1 天",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "40 分鐘亮綠燈",
+          "sub": "三條 Worktree 並行推進不到 40 分鐘",
+          "tag": "改版後",
+          "metric": "< 40 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "審核跟不上",
+          "sub": "產出快 3 倍後人工審碼馬上成為新瓶頸",
+          "tag": "下一難題",
+          "metric": "3x 產出",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "新瓶頸在審核",
+      "callout_body": "三條分支 40 分鐘亮綠燈，但人腦審查速度將立刻卡關。",
+      "code_lines": [
+        "Before: 1 full day sequential backend + frontend + tests",
+        "After:  < 40 mins (3 worktree branches green)",
+        "Next:   Human Code Review bottleneck"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "當 3 個 Worktree 同時把權限 API",
+        "報表 UI 跟測試都寫完",
+        "真正的瓶頸才剛開始",
+        "AI 寫程式變快 3 倍",
+        "但人腦審核的速度沒有變快啊",
+        "如果 3 份 PR 一次砸過來",
+        "你光逐行看改動就會看到眼花"
+      ],
+      "spoken_clauses": [
+        "當三個Worktree同時把權限API",
+        "報表UI跟測試都寫完",
+        "真正的瓶頸才剛開始",
+        "AI寫程式變快三倍",
+        "但人腦審核的速度沒有變快啊",
+        "如果三份PR一次砸過來",
+        "你光逐行看改動就會看到眼花"
+      ],
+      "spoken_paragraph": "當三個Worktree同時把權限API、報表UI跟測試都寫完，真正的瓶頸才剛開始。AI寫程式變快三倍，但人腦審核的速度沒有變快啊！如果三份PR一次砸過來，你光逐行看改動就會看到眼花。",
+      "visual_title": "AI 快 3 倍，人腦審核跟不上",
+      "visual_subtitle": "3 份 PR 同時砸過來，靠肉眼逐行讀改動直接眼花",
+      "badge_text": "並行開發真正瓶頸",
+      "nodes": [
+        {
+          "label": "權限改動 PR",
+          "sub": "大量路由與權限檢查改動需嚴謹把關",
+          "tag": "PR #1",
+          "metric": "490 ★",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "報表改動 PR",
+          "sub": "前端介面與資料串接光看程式難驗排版",
+          "tag": "PR #2",
+          "metric": "50 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "人腦審核塞車",
+          "sub": "三份 PR 一次砸來逐行看改動極易漏錯",
+          "tag": "核心瓶頸",
+          "metric": "3x PR 量",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "人腦審查沒變快",
+      "callout_body": "AI 寫碼加速 3 倍，硬啃三份 PR 改動只會看到眼花。",
+      "code_lines": [
+        "PR #101: feat/auth-api (+420 -85)",
+        "PR #102: feat/report-ui (+610 -120)",
+        "PR #103: test/e2e-suite (+350 -10)"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以我現在給 Claude Code 下了一條硬規定",
+        "送出 PR 前，不準只跟我說我改好了",
+        "一定要附上可驗證的測試證據",
+        "這就像外送員把餐點放到門口",
+        "一定要拍一張照回傳一樣",
+        "你不用開門就能先確認東西沒送錯"
+      ],
+      "spoken_clauses": [
+        "所以我現在給Claude Code下了一條硬規定",
+        "送出PR前，不準只跟我說我改好了",
+        "一定要附上可驗證的測試證據",
+        "這就像外送員把餐點放到門口",
+        "一定要拍一張照回傳一樣",
+        "你不用開門就能先確認東西沒送錯"
+      ],
+      "spoken_paragraph": "所以我現在給Claude Code下了一條硬規定：送出PR前，不準只跟我說我改好了，一定要附上可驗證的測試證據！這就像外送員把餐點放到門口，一定要拍一張照回傳一樣，你不用開門就能先確認東西沒送錯。",
+      "visual_title": "PR 必附證據如外送拍照",
+      "visual_subtitle": "不準只喊改好了，先交可驗證測試證據才準開 PR",
+      "badge_text": "證據導向 PR 硬規定",
+      "nodes": [
+        {
+          "label": "拒絕口頭回報",
+          "sub": "禁止 AI 只回報改好了卻不附任何驗證",
+          "tag": "硬規定",
+          "metric": "50 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "外送拍照比喻",
+          "sub": "如同外送放門口拍照先證明餐點沒送錯",
+          "tag": "白話理解",
+          "metric": "337 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "PR 必附實證",
+          "sub": "把測試紀錄與截圖塞進 PR 說明直接驗",
+          "tag": "審查減負",
+          "metric": "48 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先看證據再審碼",
+      "callout_body": "像外送放門口拍照回傳，不用盲開也能先確認沒做錯。",
+      "code_lines": [
+        "CLAUDE.md Rule:",
+        "Never open a PR without verifiable test evidence",
+        "Attach terminal output, diff list, and screenshots"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "具體怎麼做呢，拿權限 API 這條 Worktree 來說",
+        "我會要求 AI 在 PR 說明裡貼上",
+        "單元測試全過的終端機截錄、修改到的檔案清單",
+        "以及它自己實測過的 3 個邊界情境",
+        "像是未登入存取或權限不足的回傳結果"
+      ],
+      "spoken_clauses": [
+        "具體怎麼做呢，拿權限API這條Worktree來說",
+        "我會要求AI在PR說明裡貼上",
+        "單元測試全過的終端機截錄、修改到的檔案清單",
+        "以及它自己實測過的三個邊界情境",
+        "像是未登入存取或權限不足的回傳結果"
+      ],
+      "spoken_paragraph": "具體怎麼做呢？拿權限API這條Worktree來說，我會要求AI在PR說明裡貼上單元測試全過的終端機截錄、修改到的檔案清單，以及它自己實測過的三個邊界情境。像是未登入存取或權限不足的回傳結果。",
+      "visual_title": "權限 PR 必備三大實測證據",
+      "visual_subtitle": "貼上單測全過紀錄、改檔清單與 3 種邊界實測",
+      "badge_text": "後端 PR 證據清單",
+      "nodes": [
+        {
+          "label": "單測全過截錄",
+          "sub": "PR 說明內直接貼上單元測試通過的終端",
+          "tag": "證據 1",
+          "metric": "337 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "修改檔案清單",
+          "sub": "快速核對異動檔案是否嚴格遵守任務卡",
+          "tag": "證據 2",
+          "metric": "48 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "3 個邊界實測",
+          "sub": "列出未登入存取與權限不足等實測回傳",
+          "tag": "證據 3",
+          "metric": "3 情境",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三證齊全才準送",
+      "callout_body": "單測截錄、檔案清單加 3 個邊界情境，進 PR 一目瞭然。",
+      "code_lines": [
+        "## Unit Tests: 18/18 PASS (auth.spec.ts)",
+        "## Modified: src/api/auth.ts, src/middleware/rbac.ts",
+        "## Edge Cases: 401 Unauth, 403 Forbidden, 200 Admin"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "至於負責報表 UI 的那一個 Worktree",
+        "文字說得再好聽都沒用",
+        "我會讓它跑完前端檢查跟畫面截圖",
+        "確認數字對齊沒跑版才準開 PR",
+        "這樣一來，我打開 GitHub 審核時",
+        "90% 的低級錯誤早就被這套機制擋掉了"
+      ],
+      "spoken_clauses": [
+        "至於負責報表UI的那一個Worktree",
+        "文字說得再好聽都沒用",
+        "我會讓它跑完前端檢查跟畫面截圖",
+        "確認數字對齊沒跑版才準開PR",
+        "這樣一來，我打開GitHub審核時",
+        "百分之九十的低級錯誤早就被這套機制擋掉了"
+      ],
+      "spoken_paragraph": "至於負責報表UI的那一個Worktree，文字說得再好聽都沒用，我會讓它跑完前端檢查跟畫面截圖，確認數字對齊沒跑版才準開PR。這樣一來，我打開GitHub審核時，百分之九十的低級錯誤早就被這套機制擋掉了！",
+      "visual_title": "UI 截圖把關擋掉 90% 錯",
+      "visual_subtitle": "跑完前端檢查加畫面截圖，確認沒跑版才準開 PR",
+      "badge_text": "預先攔截 90% 低級錯誤",
+      "nodes": [
+        {
+          "label": "自動前端檢查",
+          "sub": "先跑型別與語法檢查把基本錯誤全數攔",
+          "tag": "靜態檢核",
+          "metric": "0 報錯",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "報表畫面截圖",
+          "sub": "直接附圖確認數字對齊與版面結構沒跑",
+          "tag": "視覺實證",
+          "metric": "3,132 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "擋 90% 低級錯",
+          "sub": "打開 GitHub 審查前絕大多數低級錯已",
+          "tag": "把關成效",
+          "metric": "-90% 錯誤",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "有圖才準開 PR",
+      "callout_body": "前端檢查配畫面截圖先過篩，進 GitHub 前就濾掉九成雷。",
+      "code_lines": [
+        "npm run lint && npm run typecheck",
+        "npx playwright screenshot http://localhost:3002 report.png",
+        "gh pr create --title feat/report-ui --body-file pr.md"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_scroll1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "那第 3 個專門寫測試的 Worktree 呢",
+        "它的任務就是當黑臉",
+        "專門拿規格書去打前面兩邊的接口",
+        "當這 3 份獨立 PR 都帶著證據進來",
+        "我只要花 5 分鐘核對關鍵邏輯跟邊界條件",
+        "就能安心按下合併按鈕"
+      ],
+      "spoken_clauses": [
+        "那第三個專門寫測試的Worktree呢",
+        "它的任務就是當黑臉",
+        "專門拿規格書去打前面兩邊的接口",
+        "當這三份獨立PR都帶著證據進來",
+        "我只要花五分鐘核對關鍵邏輯跟邊界條件",
+        "就能安心按下合併按鈕"
+      ],
+      "spoken_paragraph": "那第三個專門寫測試的Worktree呢？它的任務就是當黑臉，專門拿規格書去打前面兩邊的接口。當這三份獨立PR都帶著證據進來，我只要花五分鐘核對關鍵邏輯跟邊界條件，就能安心按下合併按鈕。",
+      "visual_title": "黑臉測試把關 5 分鐘合併",
+      "visual_subtitle": "第 3 條分支拿規格打接口，證據齊全快速點合併",
+      "badge_text": "人工審核縮短至 5 分鐘",
+      "nodes": [
+        {
+          "label": "測試代理黑臉",
+          "sub": "第 3 座工作臺專拿規格書檢驗前後端接",
+          "tag": "獨立驗收",
+          "metric": "3,132 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "三份證據齊備",
+          "sub": "權限、報表與測試 PR 各自附上完整實",
+          "tag": "三線匯流",
+          "metric": "3 份 PR",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "5 分鐘點合併",
+          "sub": "人腦只需核對關鍵邏輯與邊界即可安心",
+          "tag": "極速合併",
+          "metric": "5 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "5 分鐘安心合併",
+      "callout_body": "三份 PR 帶著黑臉測試實證進來，核完關鍵邏輯就合併。",
+      "code_lines": [
+        "wt-test -> hit wt-auth API + wt-ui endpoints",
+        "Review focus: core business logic & edge cases (5 mins)",
+        "gh pr merge 101 102 103 --squash"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過很多人的流程做到合併就結束了",
+        "我覺得最值錢的其實是下一步：自動復盤閉環",
+        "每次這輪改版合併完",
+        "我都會花 2 分鐘叫 Claude Code",
+        "回頭掃一遍剛剛 3 份",
+        "PR 的對話紀錄跟修改過程"
+      ],
+      "spoken_clauses": [
+        "不過很多人的流程做到合併就結束了",
+        "我覺得最值錢的其實是下一步：自動復盤閉環",
+        "每次這輪改版合併完",
+        "我都會花兩分鐘叫Claude Code",
+        "回頭掃一遍剛剛三份",
+        "PR的對話紀錄跟修改過程"
+      ],
+      "spoken_paragraph": "不過很多人的流程做到合併就結束了，我覺得最值錢的其實是下一步：自動復盤閉環！每次這輪改版合併完，我都會花兩分鐘叫Claude Code回頭掃一遍剛剛三份PR的對話紀錄跟修改過程。",
+      "visual_title": "合併後 2 分鐘自動復盤",
+      "visual_subtitle": "合併不是終點，叫 Claude Code 回掃 3 份 PR 紀錄",
+      "badge_text": "2 分鐘高報酬復盤閉環",
+      "nodes": [
+        {
+          "label": "合併非終點",
+          "sub": "多數流程在合併就結束卻錯過最值錢一",
+          "tag": "流程升級",
+          "metric": "194 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "回掃 3 份 PR",
+          "sub": "請 Claude Code 掃描剛剛三條分支的",
+          "tag": "自動回顧",
+          "metric": "3 份 PR",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "2 分鐘做復盤",
+          "sub": "只花 2 分鐘從對話紀錄中挖掘隱藏盲點",
+          "tag": "輕量高回報",
+          "metric": "2 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最值錢在合併後",
+      "callout_body": "多花 2 分鐘讓 AI 回掃三份 PR 對話與修改，啟動復盤。",
+      "code_lines": [
+        "claude> Audit PR #101 #102 #103 conversation & diff logs",
+        "claude> Identify friction points and repeated rework"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "question",
+      "clauses": [
+        "我會問它，剛剛在權限 API 或報表 UI 裡",
+        "哪些地方我們來回改了 2 次以上",
+        "是不是哪個專案慣例你一開始不知道",
+        "接著直接讓它把這些踩坑經驗",
+        "精煉成 2 到 3 條規則寫回專案的",
+        "CLAUDE.md 裡面"
+      ],
+      "spoken_clauses": [
+        "我會問它，剛剛在權限API或報表UI裡",
+        "哪些地方我們來回改了兩次以上",
+        "是不是哪個專案慣例你一開始不知道",
+        "接著直接讓它把這些踩坑經驗",
+        "精煉成兩到三條規則寫回專案的",
+        "Claude點MD裡面"
+      ],
+      "spoken_paragraph": "我會問它，剛剛在權限API或報表UI裡，哪些地方我們來回改了兩次以上？是不是哪個專案慣例你一開始不知道？接著直接讓它把這些踩坑經驗，精煉成兩到三條規則寫回專案的Claude點MD裡面。",
+      "visual_title": "把踩坑經驗寫回 CLAUDE.md",
+      "visual_subtitle": "抓出來回改 2 次以上的盲點，精煉成 2-3 條規則",
+      "badge_text": "CLAUDE.md 規則自我進化",
+      "nodes": [
+        {
+          "label": "抓來回改熱點",
+          "sub": "盤點權限與報表中來回修改 2 次以上的",
+          "tag": "痛點定位",
+          "metric": ">= 2 次",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "補齊專案慣例",
+          "sub": "找出 AI 一開始不知道的團隊寫法與潛",
+          "tag": "知識補洞",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "寫進 CLAUDE.md",
+          "sub": "精煉成 2 到 3 條規則永久存入專案設定",
+          "tag": "規則固化",
+          "metric": "2-3 條規則",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "踩一次坑就免疫",
+      "callout_body": "反覆改超過 2 次的慣例直接精煉寫進 CLAUDE.md 固化。",
+      "code_lines": [
+        "# Updated CLAUDE.md rules",
+        "- All admin APIs require requireRole middleware",
+        "- Format report numbers via shared utils/format.ts"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "PR 驗收證據與復盤閉環",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這個習慣我堅持了 3 個月",
+        "體感差異非常明顯",
+        "以前每次開新 Worktree 都要重新叮嚀同一堆事",
+        "現在 AI 越跑越懂這套系統的脾氣",
+        "不只返工率大幅下降",
+        "每個月省下來的冤枉 Token 也是實打實的"
+      ],
+      "spoken_clauses": [
+        "這個習慣我堅持了三個月",
+        "體感差異非常明顯",
+        "以前每次開新Worktree都要重新叮嚀同一堆事",
+        "現在AI越跑越懂這套系統的脾氣",
+        "不只返工率大幅下降",
+        "每個月省下來的冤枉Token也是實打實的"
+      ],
+      "spoken_paragraph": "這個習慣我堅持了三個月，體感差異非常明顯。以前每次開新Worktree都要重新叮嚀同一堆事，現在AI越跑越懂這套系統的脾氣，不只返工率大幅下降，每個月省下來的冤枉Token也是實打實的。",
+      "visual_title": "堅持 3 個月：越跑越省 Token",
+      "visual_subtitle": "免再重複叮嚀，AI 懂系統脾氣且返工率大幅下降",
+      "badge_text": "3 個月實戰複利體感",
+      "nodes": [
+        {
+          "label": "免再重複叮嚀",
+          "sub": "新開 Worktree 自動繼承專案規則開局",
+          "tag": "省溝通",
+          "metric": "3 個月實測",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "返工率大下降",
+          "sub": "AI 越跑越熟系統脾氣大幅減少來回修改",
+          "tag": "品質複利",
+          "metric": "490 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "省下冤枉 Token",
+          "sub": "少走試錯彎路每個月實打實省下運算費",
+          "tag": "成本最佳化",
+          "metric": "50 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規則累積出複利",
+      "callout_body": "堅持 3 個月後返工率大降，每月實打實省下冤枉 Token。",
+      "code_lines": [
+        "Before: Re-explain rules in every new worktree",
+        "After 3 months: CLAUDE.md auto-loaded -> less rework & tokens"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這邊，你一定會問：除了自己在終端機敲指令配",
+        "Claude Code，現在市面上還有 Codex 雲端並行",
+        "跟一堆開源管理介面",
+        "到底該怎麼選，我這陣子把主流方案全都實測過一輪",
+        "直接幫大家把定位講清楚"
+      ],
+      "spoken_clauses": [
+        "聊到這邊，你一定會問：除了自己在終端機敲指令配",
+        "Claude Code，現在市面上還有Codex雲端並行",
+        "跟一堆開源管理介面",
+        "到底該怎麼選，我這陣子把主流方案全都實測過一輪",
+        "直接幫大家把定位講清楚"
+      ],
+      "spoken_paragraph": "聊到這邊，你一定會問：除了自己在終端機敲指令配Claude Code，現在市面上還有Codex雲端並行，跟一堆開源管理介面，到底該怎麼選？我這陣子把主流方案全都實測過一輪，直接幫大家把定位講清楚。",
+      "visual_title": "三大 AI 並行方案定位總覽",
+      "visual_subtitle": "原生終端機、Codex 雲端與開源介面實測橫評",
+      "badge_text": "3 大主流流派定位拆解",
+      "nodes": [
+        {
+          "label": "原生終端機流",
+          "sub": "自己敲指令配 Claude Code，最輕量彈",
+          "tag": "本機 CLI",
+          "metric": "方案 1",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 雲端流",
+          "sub": "網頁端派發多任務由雲端沙盒自動並行",
+          "tag": "雲端託管",
+          "metric": "方案 2",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "開源管理介面",
+          "sub": "如 Agentbox、Dev 3.0 等桌面面板集",
+          "tag": "開源 GUI",
+          "metric": "方案 3",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看場景選流派",
+      "callout_body": "原生終端機、雲端並行與開源介面各有擅長，逐一對比。",
+      "code_lines": [
+        "1. Native Git Worktree + Claude Code (CLI)",
+        "2. OpenAI Codex Cloud Parallel Sandboxes",
+        "3. Open-Source GUI (Agentbox / Dev 3.0 / Nimbalyst)"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先看原生 Git Worktree 配 Claude Code",
+        "它最大的優點就是極度輕量、零額外工具依賴",
+        "而且跑在你自己的電腦上",
+        "本機資料庫、環境變數跟除錯工具全部現成",
+        "適合需要高頻率互動、隨時微調的複雜任務"
+      ],
+      "spoken_clauses": [
+        "先看原生Git Worktree配Claude Code",
+        "它最大的優點就是極度輕量、零額外工具依賴",
+        "而且跑在你自己的電腦上",
+        "本機資料庫、環境變數跟除錯工具全部現成",
+        "適合需要高頻率互動、隨時微調的複雜任務"
+      ],
+      "spoken_paragraph": "先看原生Git Worktree配Claude Code。它最大的優點就是極度輕量、零額外工具依賴，而且跑在你自己的電腦上，本機資料庫、環境變數跟除錯工具全部現成，適合需要高頻率互動、隨時微調的複雜任務。",
+      "visual_title": "原生 Worktree 配 Claude Code",
+      "visual_subtitle": "輕量零依賴直連本機環境，最適合高頻複雜任務",
+      "badge_text": "原生 CLI 流・零額外依賴",
+      "nodes": [
+        {
+          "label": "極輕量零依賴",
+          "sub": "免裝任何第三方管理殼只用原生指令就",
+          "tag": "零門檻",
+          "metric": "0 額外工具",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "本機環境現成",
+          "sub": "直接共用本機資料庫、環境變數與除錯",
+          "tag": "環境直通",
+          "metric": "337 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "高頻複雜任務",
+          "sub": "適合需要高頻率互動與隨時微調的深度",
+          "tag": "最佳場景",
+          "metric": "48 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "複雜任務首選",
+      "callout_body": "本機資料庫與除錯工具全現成，高頻微調最順手無阻礙。",
+      "code_lines": [
+        "git worktree list",
+        "claude",
+        "# Full access to local DB, .env, and native debugger"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來是 OpenAI 的 Codex 雲端並行模式",
+        "它的定位比較像把任務丟給遠端外包",
+        "你在網頁上開 3 個任務",
+        "它就在雲端沙盒各自跑起來",
+        "完全不吃你本機的電量跟記憶體",
+        "月費從 $20 起跳就能開始體驗"
+      ],
+      "spoken_clauses": [
+        "再來是OpenAI的Codex雲端並行模式",
+        "它的定位比較像把任務丟給遠端外包",
+        "你在網頁上開三個任務",
+        "它就在雲端沙盒各自跑起來",
+        "完全不吃你本機的電量跟記憶體",
+        "月費從二十美金起跳就能開始體驗"
+      ],
+      "spoken_paragraph": "再來是OpenAI的Codex雲端並行模式。它的定位比較像把任務丟給遠端外包，你在網頁上開三個任務，它就在雲端沙盒各自跑起來，完全不吃你本機的電量跟記憶體，月費從二十美金起跳就能開始體驗。",
+      "visual_title": "Codex 雲端並行像遠端外包",
+      "visual_subtitle": "網頁開 3 個任務進雲端沙盒，不吃本機電量記憶體",
+      "badge_text": "OpenAI Codex・月費 $2",
+      "nodes": [
+        {
+          "label": "遠端外包定位",
+          "sub": "像把任務發包出去在網頁開 3 個任務就",
+          "tag": "使用心智",
+          "metric": "3 任務並行",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "雲端沙盒並行",
+          "sub": "全在遠端獨立沙盒執行不吃本機電量記",
+          "tag": "零本機負擔",
+          "metric": "48 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "月費 $20 起跳",
+          "sub": "基本訂閱方案即可開啟雲端並行開發體",
+          "tag": "入門成本",
+          "metric": "$20 / 月起",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不吃本機硬體",
+      "callout_body": "任務交給雲端沙盒各自跑，省電省記憶體且 $20 起跳。",
+      "code_lines": [
+        "Codex Web -> Start 3 parallel cloud tasks",
+        "Sandbox: Isolated remote runtime (0% local RAM)",
+        "Pricing: Starts from $20 / month"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "不過 Codex 雲端的短板也很真實",
+        "如果你的專案依賴複雜的本機服務、內網 API",
+        "或是需要反覆看畫面微調",
+        "在雲端環境配置起來就會綁手綁腳",
+        "它最擅長的反而是規格明確",
+        "丟著就能獨立跑完的補測試或修 Bug"
+      ],
+      "spoken_clauses": [
+        "不過Codex雲端的短板也很真實",
+        "如果你的專案依賴複雜的本機服務、內網API",
+        "或是需要反覆看畫面微調",
+        "在雲端環境配置起來就會綁手綁腳",
+        "它最擅長的反而是規格明確",
+        "丟著就能獨立跑完的補測試或修Bug"
+      ],
+      "spoken_paragraph": "不過Codex雲端的短板也很真實。如果你的專案依賴複雜的本機服務、內網API，或是需要反覆看畫面微調，在雲端環境配置起來就會綁手綁腳。它最擅長的反而是規格明確、丟著就能獨立跑完的補測試或修Bug。",
+      "visual_title": "Codex 雲端短板與適配場景",
+      "visual_subtitle": "本機依賴與內網受限，最擅長規格明確任務",
+      "badge_text": "雲端沙盒限制",
+      "nodes": [
+        {
+          "label": "本機服務依賴",
+          "sub": "本地資料庫與服務難在雲端重現",
+          "tag": "短板",
+          "metric": "48 Forks",
+          "icon": "docker",
+          "trend": "down"
+        },
+        {
+          "label": "內網 API",
+          "sub": "雲端沙盒無法直連公司私有端點",
+          "tag": "受限",
+          "metric": "3,132 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "畫面反覆微調",
+          "sub": "高頻視覺回饋在本地端更流暢",
+          "tag": "高互動",
+          "metric": "194 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "補測試修 Bug",
+          "sub": "規格明確丟著非同步獨立跑完",
+          "tag": "強項",
+          "metric": "16 ★",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "任務分流原則",
+      "callout_body": "本機微調留本地跑，獨立補測試修 Bug 再交給雲端",
+      "code_lines": [
+        "# 適合 Codex 雲端：規格明確且無內網依賴",
+        "npm test -- --runInBand"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_scroll2.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "那如果你跟我一樣主力還是留在本地端",
+        "卻覺得開一堆終端機視窗很亂",
+        "開源圈最近冒出幾個很實用的外掛介面",
+        "像是 GitHub 上拿到 3,132 顆星的 Crystal",
+        "現在已經升級改名叫 Nimbalyst"
+      ],
+      "spoken_clauses": [
+        "那如果你跟我一樣主力還是留在本地端",
+        "卻覺得開一堆終端機視窗很亂",
+        "開源圈最近冒出幾個很實用的外掛介面",
+        "像是GitHub上拿到三千一百三十二顆星的Crystal",
+        "現在已經升級改名叫Nimbalyst"
+      ],
+      "spoken_paragraph": "那如果你跟我一樣主力還是留在本地端，卻覺得開一堆終端機視窗很亂，開源圈最近冒出幾個很實用的外掛介面。像是GitHub上拿到三千一百三十二顆星的Crystal，現在已經升級改名叫Nimbalyst。",
+      "visual_title": "本地多視窗混亂與開源介面",
+      "visual_subtitle": "開源外掛整合終端機，Crystal 升級改名 Nimbalyst",
+      "badge_text": "GitHub 3,132 ★",
+      "nodes": [
+        {
+          "label": "本地終端機海",
+          "sub": "開太多視窗來回切換容易混亂",
+          "tag": "痛點",
+          "metric": "3,132 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "開源外掛介面",
+          "sub": "用桌面 GUI 統一管理本地任務",
+          "tag": "解法",
+          "metric": "194 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Nimbalyst",
+          "sub": "原 Crystal 專案升級專注多工管理",
+          "tag": "3,132★",
+          "metric": "194 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "視覺化接管",
+      "callout_body": "主力留本地端也能告別散落終端機，統一總控多任務",
+      "code_lines": [
+        "# stravu/crystal 現已升級改名為 Nimbalyst",
+        "# 3,132 Stars / 194 Forks / TypeScript"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "它主打用視覺化介面",
+        "讓你同時管理多條 Claude Code 跟",
+        "Codex 的 Worktree 工作階段",
+        "甚至能拿不同 AI 的解法並排比較",
+        "另外還有 490 顆星的 Agentbox",
+        "設計思路我個人超喜歡"
+      ],
+      "spoken_clauses": [
+        "它主打用視覺化介面",
+        "讓你同時管理多條Claude Code跟",
+        "Codex的Worktree工作階段",
+        "甚至能拿不同AI的解法並排比較",
+        "另外還有四百九十顆星的Agentbox",
+        "設計思路我個人超喜歡"
+      ],
+      "spoken_paragraph": "它主打用視覺化介面，讓你同時管理多條Claude Code跟Codex的Worktree工作階段，甚至能拿不同AI的解法並排比較。另外還有四百九十顆星的Agentbox，設計思路我個人超喜歡！",
+      "visual_title": "多 AI 解法並排比較與 Agentbox",
+      "visual_subtitle": "同時管理多條 Worktree 階段並引入 490 星新工具",
+      "badge_text": "490 ★ Agentbox",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "在獨立 Worktree 內同步執行實作",
+          "tag": "主力",
+          "metric": "194 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 階段",
+          "sub": "同一介面並排啟動第二套 AI 解法",
+          "tag": "對照",
+          "metric": "16 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "解法並排比較",
+          "sub": "直觀檢視不同方案的程式碼差異",
+          "tag": "優勢",
+          "metric": "1 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "Agentbox",
+          "sub": "設計思路俐落的輕量桌面調度工具",
+          "tag": "490★",
+          "metric": "50 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "並排擇優思路",
+      "callout_body": "同時讓不同模型在隔離分支實作，直接比對挑選最佳解法",
+      "code_lines": [
+        "git clone https://github.com/savannahfeder/agentbox.git",
+        "cd agentbox && npm install && npm start"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "Agentbox 把平行跑的幾十個",
+        "Agent 做成像電子郵件收件匣",
+        "平時安靜在背景幹活",
+        "只有需要你拍板決策時才跳通知",
+        "如果你偏好看板管理",
+        "也可以看看 337 顆星的 dev-3.0",
+        "把任務卡片跟 Worktree 綁在一起"
+      ],
+      "spoken_clauses": [
+        "Agentbox把平行跑的幾十個",
+        "Agent做成像電子郵件收件匣",
+        "平時安靜在背景幹活",
+        "只有需要你拍板決策時才跳通知",
+        "如果你偏好看板管理",
+        "也可以看看三百三十七顆星的dev-三點零",
+        "把任務卡片跟Worktree綁在一起"
+      ],
+      "spoken_paragraph": "Agentbox把平行跑的幾十個Agent做成像電子郵件收件匣，平時安靜在背景幹活，只有需要你拍板決策時才跳通知。如果你偏好看板管理，也可以看看三百三十七顆星的dev-三點零，把任務卡片跟Worktree綁在一起。",
+      "visual_title": "收件匣降噪與看板綁定 Worktree",
+      "visual_subtitle": "Agentbox 像信箱按需通知，dev-3.0 結合任務看板",
+      "badge_text": "Agentbox vs dev-3.",
+      "nodes": [
+        {
+          "label": "收件匣式調度",
+          "sub": "數十個 Agent 像郵件清單集中呈現",
+          "tag": "Agentbox",
+          "metric": "490 ★",
+          "icon": "gmail",
+          "trend": "up"
+        },
+        {
+          "label": "拍板時才通知",
+          "sub": "背景安靜跑完，需人工決策才提醒",
+          "tag": "降噪",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "dev-3.0 看板",
+          "sub": "一人工作室任務控制中心與視覺看板",
+          "tag": "337★",
+          "metric": "48 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "卡片綁分支",
+          "sub": "每張卡片對應獨立 Worktree 與終端",
+          "tag": "隔離",
+          "metric": "50 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "依習慣挑介面",
+      "callout_body": "想降低打擾選收件匣模式，偏愛視覺化進度選看板工具",
+      "code_lines": [
+        "dev3 remote",
+        "dev3 show-image before.png"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與開源工具對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "講講我自己的日常混搭吧",
+        "核心架構與高風險改動",
+        "我一定用原生終端機配 Claude Code 盯著跑",
+        "瑣碎的單點修復就丟給 Codex 雲端非同步處理",
+        "等同時開超過 3 條線",
+        "我才會打開 Agentbox 幫我顧場"
+      ],
+      "spoken_clauses": [
+        "講講我自己的日常混搭吧",
+        "核心架構與高風險改動",
+        "我一定用原生終端機配Claude Code盯著跑",
+        "瑣碎的單點修復就丟給Codex雲端非同步處理",
+        "等同時開超過三條線",
+        "我才會打開Agentbox幫我顧場"
+      ],
+      "spoken_paragraph": "講講我自己的日常混搭吧！核心架構與高風險改動，我一定用原生終端機配Claude Code盯著跑。瑣碎的單點修復就丟給Codex雲端非同步處理。等同時開超過三條線，我才會打開Agentbox幫我顧場。",
+      "visual_title": "實戰派日常工具混搭策略",
+      "visual_subtitle": "依風險與平行線數分流，不靠單一工具硬扛全部",
+      "badge_text": "3 層日常分工",
+      "nodes": [
+        {
+          "label": "原生終端機",
+          "sub": "核心架構與高風險改動配 Claude Code",
+          "tag": "高掌控",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 雲端",
+          "sub": "瑣碎單點修復丟去背景非同步處理",
+          "tag": "非同步",
+          "metric": "490 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Agentbox 顧場",
+          "sub": "同時開啟超過 3 條線時切換總控臺",
+          "tag": ">3 條線",
+          "metric": "50 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按複雜度分流",
+      "callout_body": "高風險留終端機緊盯，單點修補丟雲端，3 線以上開總控",
+      "code_lines": [
+        "git worktree list",
+        "claude # 核心架構與高風險改動親自緊盯"
+      ],
+      "pipeline_steps": [
+        "Worktree 原",
+        "規格拆解與依賴排序",
+        "Worktree 多",
+        "PR 驗收證據與復盤",
+        "Codex 與開源工"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Git Worktree, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具看起來都很帥",
+        "但我要潑一點冷水",
+        "我看過太多人看完平行開發教學",
+        "當天就想照抄整套流程",
+        "結果跑不到 2 小時就崩潰放棄",
+        "我自己也踩過不少坑",
+        "今天幫大家總結新手最容易中招的 3 大誤區"
+      ],
+      "spoken_clauses": [
+        "工具看起來都很帥",
+        "但我要潑一點冷水",
+        "我看過太多人看完平行開發教學",
+        "當天就想照抄整套流程",
+        "結果跑不到兩小時就崩潰放棄",
+        "我自己也踩過不少坑",
+        "今天幫大家總結新手最容易中招的三大誤區"
+      ],
+      "spoken_paragraph": "工具看起來都很帥，但我要潑一點冷水。我看過太多人看完平行開發教學，當天就想照抄整套流程。結果跑不到兩小時就崩潰放棄。我自己也踩過不少坑，今天幫大家總結新手最容易中招的三大誤區！",
+      "visual_title": "平行開發最常中招的 3 大誤區",
+      "visual_subtitle": "照抄全套多工流程，新手常在 2 小時內崩潰放棄",
+      "badge_text": "避坑總覽",
+      "nodes": [
+        {
+          "label": "流程一次過重",
+          "sub": "單開未穩就急著堆滿多工工具鏈",
+          "tag": "誤區 1",
+          "metric": "2 小時崩潰",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "地基同時互改",
+          "sub": "沒對齊規格就讓多線改同一底層",
+          "tag": "誤區 2",
+          "metric": "50 Forks",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "權限全開裸奔",
+          "sub": "沒建測試防線就讓 AI 全自動執行",
+          "tag": "誤區 3",
+          "metric": "337 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先避坑再加速",
+      "callout_body": "工具很強但節奏錯了會反噬，先避開三個常見盲區",
+      "code_lines": [
+        "# 新手三大崩潰點：流程過重 / 地基衝突 / 權限裸奔",
+        "git worktree prune"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個坑，是一開始就把流程搞得太重",
+        "很多人還沒把單開 Claude Code 跑順",
+        "就一口氣建 8 個 Worktree",
+        "還硬裝看板、接自動化腳本",
+        "結果還沒寫到幾行程式",
+        "光切換視窗跟回訊息就把精力耗光了"
+      ],
+      "spoken_clauses": [
+        "第一個坑，是一開始就把流程搞得太重",
+        "很多人還沒把單開Claude Code跑順",
+        "就一口氣建八個Worktree",
+        "還硬裝看板、接自動化腳本",
+        "結果還沒寫到幾行程式",
+        "光切換視窗跟回訊息就把精力耗光了"
+      ],
+      "spoken_paragraph": "第一個坑，是一開始就把流程搞得太重。很多人還沒把單開Claude Code跑順，就一口氣建八個Worktree，還硬裝看板、接自動化腳本。結果還沒寫到幾行程式，光切換視窗跟回訊息就把精力耗光了。",
+      "visual_title": "誤區一：一開始就把流程搞太重",
+      "visual_subtitle": "單開還沒順就硬開 8 個 Worktree，精力全耗在切換",
+      "badge_text": "踩坑 1 / 3",
+      "nodes": [
+        {
+          "label": "強開 8 條線",
+          "sub": "單開 Claude Code 未熟就盲目擴張",
+          "tag": "貪多",
+          "metric": "8 Worktrees",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "硬塞重工具",
+          "sub": "還沒跑順就疊加看板與自動化腳本",
+          "tag": "過載",
+          "metric": "337 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "切視窗耗精力",
+          "sub": "光回覆確認訊息就把專注力榨乾",
+          "tag": "內耗",
+          "metric": "48 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "避免工具過載",
+      "callout_body": "還沒寫幾行程式就被視窗與通知淹沒，效率不升反降",
+      "code_lines": [
+        "# 反面教材：一口氣開 8 個 Worktree 卻無力消化",
+        "git worktree list | wc -l"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "你要記得，平行開發的瓶頸通常不在 AI 夠不夠快",
+        "而在你的大腦同時能顧幾條上下文",
+        "對絕大多數人來說",
+        "同時跑 2 到 3 個任務就是黃金甜蜜點",
+        "超過這個數量，你的決策品質會斷崖式下降",
+        "反而比單開還慢"
+      ],
+      "spoken_clauses": [
+        "你要記得，平行開發的瓶頸通常不在AI夠不夠快",
+        "而在你的大腦同時能顧幾條上下文",
+        "對絕大多數人來說",
+        "同時跑兩到三個任務就是黃金甜蜜點",
+        "超過這個數量，你的決策品質會斷崖式下降",
+        "反而比單開還慢"
+      ],
+      "spoken_paragraph": "你要記得，平行開發的瓶頸通常不在AI夠不夠快，而在你的大腦同時能顧幾條上下文！對絕大多數人來說，同時跑兩到三個任務就是黃金甜蜜點，超過這個數量，你的決策品質會斷崖式下降，反而比單開還慢。",
+      "visual_title": "平行開發的黃金甜蜜點：2 到 3",
+      "visual_subtitle": "真正的瓶頸不在 AI 速度，而是人類大腦的上下文負荷",
+      "badge_text": "2～3 任務上限",
+      "nodes": [
+        {
+          "label": "大腦上下文",
+          "sub": "人類切換規格與狀態才是真正瓶頸",
+          "tag": "核心瓶頸",
+          "metric": "337 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "2 到 3 條線",
+          "sub": "多數開發者兼顧速度與品質的甜蜜點",
+          "tag": "黃金區",
+          "metric": "48 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "過載品質驟降",
+          "sub": "超量併行導致審核敷衍反而更慢",
+          "tag": "警戒線",
+          "metric": "3,132 ★",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "守住決策品質",
+      "callout_body": "超過 3 條上下文同步切換，判斷失誤率上升反而更慢",
+      "code_lines": [
+        "# 黃金配置：同時維持 2 到 3 個活躍 Worktree",
+        "git worktree list"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S3.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個坑，是沒先對齊規格",
+        "讓多個 Worktree 去改同一塊地基",
+        "就像我們前面 SaaS 後台改版",
+        "如果權限 API 跟報表 UI",
+        "同時去改同一份共用設定檔或資料庫結構",
+        "合併時解衝突真的會解到懷疑人生"
+      ],
+      "spoken_clauses": [
+        "第二個坑，是沒先對齊規格",
+        "讓多個Worktree去改同一塊地基",
+        "就像我們前面SaaS軟體服務後台改版",
+        "如果權限API跟報表UI",
+        "同時去改同一份共用設定檔或資料庫結構",
+        "合併時解衝突真的會解到懷疑人生"
+      ],
+      "spoken_paragraph": "第二個坑，是沒先對齊規格，讓多個Worktree去改同一塊地基。就像我們前面SaaS軟體服務後台改版，如果權限API跟報表UI同時去改同一份共用設定檔或資料庫結構，合併時解衝突真的會解到懷疑人生！",
+      "visual_title": "誤區二：多線同改同一塊底層地基",
+      "visual_subtitle": "權限 API 與報表 UI 同動共用設定或資料庫必爆衝突",
+      "badge_text": "踩坑 2 / 3",
+      "nodes": [
+        {
+          "label": "權限 API",
+          "sub": "後端修改角色驗證邏輯並更動設定",
+          "tag": "分支 A",
+          "metric": "48 Forks",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "報表 UI",
+          "sub": "前端為查報表同步修改欄位定義",
+          "tag": "分支 B",
+          "metric": "3,132 ★",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "共用資料庫",
+          "sub": "Schema 與設定檔成為兩條線衝突點",
+          "tag": "地雷區",
+          "metric": "194 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "合併衝突地獄",
+          "sub": "兩邊結構打架導致人工解衝突崩潰",
+          "tag": "後果",
+          "metric": "16 ★",
+          "icon": "git",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "衝突放大器",
+      "callout_body": "規格沒對齊就並行改動共用層，合併解衝突比手寫還痛",
+      "code_lines": [
+        "git merge feat/report-ui",
+        "# CONFLICT: Merge conflict in prisma/schema.prisma"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實很單純：開工前一定要先劃清檔案邊界",
+        "只要會動到底層共用架構的任務",
+        "就乖乖排在前面單獨做完合併",
+        "等主幹穩了，再把各自獨立的功能拆出去平行跑",
+        "千萬不要為了炫技硬拆成多線"
+      ],
+      "spoken_clauses": [
+        "解法其實很單純：開工前一定要先劃清檔案邊界",
+        "只要會動到底層共用架構的任務",
+        "就乖乖排在前面單獨做完合併",
+        "等主幹穩了，再把各自獨立的功能拆出去平行跑",
+        "千萬不要為了炫技硬拆成多線"
+      ],
+      "spoken_paragraph": "解法其實很單純：開工前一定要先劃清檔案邊界。只要會動到底層共用架構的任務，就乖乖排在前面單獨做完合併，等主幹穩了，再把各自獨立的功能拆出去平行跑，千萬不要為了炫技硬拆成多線！",
+      "visual_title": "解法：先穩固主幹再劃界平行跑",
+      "visual_subtitle": "共用架構排前面單獨合併，獨立功能才拆出多線開發",
+      "badge_text": "檔案零重疊法則",
+      "nodes": [
+        {
+          "label": "劃清檔案邊界",
+          "sub": "開工前明確切分每條線負責的目錄",
+          "tag": "步驟 1",
+          "metric": "3,132 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "共用架構先行",
+          "sub": "底層設定與資料庫單獨做完並合併",
+          "tag": "步驟 2",
+          "metric": "194 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "獨立功能平行",
+          "sub": "等主幹穩固後再拆出多條獨立支線",
+          "tag": "步驟 3",
+          "metric": "16 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先單線後多線",
+      "callout_body": "別為了炫技硬拆多線，先鎖定底層介面再平行展開最穩",
+      "code_lines": [
+        "git checkout main && git merge feat/shared-schema",
+        "git worktree add ../wt-api feat/api && git worktree add ../wt-ui"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個坑最危險",
+        "就是還沒建好驗證防線",
+        "就直接把權限開成全自動",
+        "很多朋友嫌一直按確認很煩",
+        "乾脆讓 AI 免詢問直接跑指令",
+        "改檔案甚至推送程式碼",
+        "這在多個 Worktree",
+        "同時執行時風險會直接放大好幾倍"
+      ],
+      "spoken_clauses": [
+        "第三個坑最危險",
+        "就是還沒建好驗證防線",
+        "就直接把權限開成全自動",
+        "很多朋友嫌一直按確認很煩",
+        "乾脆讓AI免詢問直接跑指令",
+        "改檔案甚至推送程式碼",
+        "這在多個Worktree",
+        "同時執行時風險會直接放大好幾倍"
+      ],
+      "spoken_paragraph": "第三個坑最危險，就是還沒建好驗證防線，就直接把權限開成全自動。很多朋友嫌一直按確認很煩，乾脆讓AI免詢問直接跑指令、改檔案甚至推送程式碼，這在多個Worktree同時執行時風險會直接放大好幾倍。",
+      "visual_title": "誤區三：無驗證防線就開全自動",
+      "visual_subtitle": "嫌按確認煩直接免詢問跑指令，多線並行風險放大數倍",
+      "badge_text": "踩坑 3 / 3",
+      "nodes": [
+        {
+          "label": "免詢問執行",
+          "sub": "為了省下按確認直接放行所有指令",
+          "tag": "高危",
+          "metric": "194 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "自動推送程式碼",
+          "sub": "未經檢視就允許 AI 直接改檔推送",
+          "tag": "失控",
+          "metric": "16 ★",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "多線風險倍增",
+          "sub": "多個 Worktree 同時出包難以即時止血",
+          "tag": "放大",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "最高危陷阱",
+      "callout_body": "單線出錯還能急煞，多線全自動同時失控會瞬間擴大災情",
+      "code_lines": [
+        "# 危險示範：缺測試護欄就放行全部指令與自動推送",
+        "# 多個 Worktree 同時執行時破壞半徑成倍擴大"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "這就像你請了 3 個剛報到的實習生",
+        "沒給檢核表也沒鎖保險箱",
+        "就直接把公司大小章交給他們自己蓋一樣",
+        "萬一其中一個誤刪測試資料庫",
+        "或是把本機環境變數跟金鑰推上公開倉庫",
+        "收尾的代價遠比你省下的時間高"
+      ],
+      "spoken_clauses": [
+        "這就像你請了三個剛報到的實習生",
+        "沒給檢核表也沒鎖保險箱",
+        "就直接把公司大小章交給他們自己蓋一樣",
+        "萬一其中一個誤刪測試資料庫",
+        "或是把本機環境變數跟金鑰推上公開倉庫",
+        "收尾的代價遠比你省下的時間高"
+      ],
+      "spoken_paragraph": "這就像你請了三個剛報到的實習生，沒給檢核表也沒鎖保險箱，就直接把公司大小章交給他們自己蓋一樣！萬一其中一個誤刪測試資料庫，或是把本機環境變數跟金鑰推上公開倉庫，收尾的代價遠比你省下的時間高。",
+      "visual_title": "別把公司大小章直接交給新實習生",
+      "visual_subtitle": "沒檢核表又沒上鎖，誤刪資料庫或外洩金鑰代價極高",
+      "badge_text": "真實災難場景",
+      "nodes": [
+        {
+          "label": "無檢核表放行",
+          "sub": "像讓 3 個新實習生自由蓋公司大小章",
+          "tag": "比喻",
+          "metric": "16 ★",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪測試庫",
+          "sub": "錯誤遷移腳本一口氣清空測試資料",
+          "tag": "災情 1",
+          "metric": "1 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "外洩環境金鑰",
+          "sub": "誤將 .env 與私密金鑰推上公開倉庫",
+          "tag": "災情 2",
+          "metric": "490 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "高昂善後成本",
+          "sub": "輪換金鑰與救資料遠比多按確認耗時",
+          "tag": "代價",
+          "metric": "50 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "收尾代價更高",
+      "callout_body": "一次誤刪或金鑰外洩的善後時間，遠超全自動省下的分鐘",
+      "code_lines": [
+        "# 嚴禁把 .env 金鑰或破壞性資料庫指令放進自動核准",
+        "git status --ignored"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "平行開發 3 大踩坑誤區",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我自己的安全底線很明確：第一",
+        "自動化測試跟型別檢查沒跑通前",
+        "絕不開全自動核准",
+        "第二",
+        "永遠禁止 AI 自己執行強制推送或刪除遠端分支",
+        "把護欄先架好，你才敢放心讓它們加速狂奔"
+      ],
+      "spoken_clauses": [
+        "所以我自己的安全底線很明確：第一",
+        "自動化測試跟型別檢查沒跑通前",
+        "絕不開全自動核准",
+        "第二",
+        "永遠禁止AI自己執行強制推送或刪除遠端分支",
+        "把護欄先架好，你才敢放心讓它們加速狂奔"
+      ],
+      "spoken_paragraph": "所以我自己的安全底線很明確：第一，自動化測試跟型別檢查沒跑通前，絕不開全自動核准。第二，永遠禁止AI自己執行強制推送或刪除遠端分支。把護欄先架好，你才敢放心讓它們加速狂奔！",
+      "visual_title": "實戰安全底線：先架護欄再加速",
+      "visual_subtitle": "測試型別先跑通，並永久封鎖強制推送與刪遠端分支",
+      "badge_text": "2 條鐵律底線",
+      "nodes": [
+        {
+          "label": "測試型別把關",
+          "sub": "自動化測試與型別檢查跑通才談提速",
+          "tag": "底線 1",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "禁用強制推送",
+          "sub": "永遠禁止 AI 自行 force push 覆寫歷",
+          "tag": "底線 2",
+          "metric": "490 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "禁刪遠端分支",
+          "sub": "封鎖刪除遠端分支指令保護團隊主幹",
+          "tag": "底線 2",
+          "metric": "50 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "有護欄才敢快",
+      "callout_body": "把自動化驗證與危險指令黑名單鎖死，才能安心放手並行",
+      "code_lines": [
+        "npm run typecheck && npm test",
+        "# 權限黑名單：git push --force / git push --delete"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "講了這麼多實戰細節",
+        "最後我幫大家整理成一張明天上",
+        "班就能直接照著走的 AI 信任階梯清單",
+        "你完全不需要一口氣跳到最高階",
+        "順著這 3 個階段慢慢疊上去",
+        "你會發現自己的開發節奏跟掌控感都越來越穩"
+      ],
+      "spoken_clauses": [
+        "講了這麼多實戰細節",
+        "最後我幫大家整理成一張明天上",
+        "班就能直接照著走的AI信任階梯清單",
+        "你完全不需要一口氣跳到最高階",
+        "順著這三個階段慢慢疊上去",
+        "你會發現自己的開發節奏跟掌控感都越來越穩"
+      ],
+      "spoken_paragraph": "講了這麼多實戰細節，最後我幫大家整理成一張明天上班就能直接照著走的AI信任階梯清單。你完全不需要一口氣跳到最高階，順著這三個階段慢慢疊上去，你會發現自己的開發節奏跟掌控感都越來越穩！",
+      "visual_title": "明天就能照做的 AI 信任階梯",
+      "visual_subtitle": "不必一步登天，順著 3 個階段穩紮穩打建立掌控感",
+      "badge_text": "3 階段行動清單",
+      "nodes": [
+        {
+          "label": "一階單開練功",
+          "sub": "寫好專案規範並跑通問答與測試流程",
+          "tag": "Stage 1",
+          "metric": "490 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "二階雙開隔離",
+          "sub": "用 git worktree add 體驗雙線零打架",
+          "tag": "Stage 2",
+          "metric": "50 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "三階多工閉環",
+          "sub": "3 線並行合併復盤並視需求引入外掛",
+          "tag": "Stage 3",
+          "metric": "337 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "循序漸進疊加",
+      "callout_body": "先跑順單線規範，再跨到雙開隔離，最後進入三線復盤閉環",
+      "code_lines": [
+        "# Stage 1 單開標準 -> Stage 2 雙開隔離 -> Stage 3 三線復盤"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一階，先練好單開配標準流程",
+        "這週你只要先在一個專案裡寫好 CLAUDE.md",
+        "練習每次動手前先讓 AI 反問釐清規格",
+        "做完一定附上測試證據再開 PR",
+        "只要單條線跑順了",
+        "後面放大才不會把混亂一起放大"
+      ],
+      "spoken_clauses": [
+        "第一階，先練好單開配標準流程",
+        "這週你只要先在一個專案裡寫好Claude點MD",
+        "練習每次動手前先讓AI反問釐清規格",
+        "做完一定附上測試證據再開PR",
+        "只要單條線跑順了",
+        "後面放大才不會把混亂一起放大"
+      ],
+      "spoken_paragraph": "第一階，先練好單開配標準流程。這週你只要先在一個專案裡寫好Claude點MD，練習每次動手前先讓AI反問釐清規格，做完一定附上測試證據再開PR。只要單條線跑順了，後面放大才不會把混亂一起放大。",
+      "visual_title": "第一階：先練好單開標準流程",
+      "visual_subtitle": "寫好 CLAUDE.md、反問清規格並附測試證據再開 PR",
+      "badge_text": "Stage 1 本週行動",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "先在單一專案沉澱架構與協作規範",
+          "tag": "記憶",
+          "metric": "50 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "先反問清規格",
+          "sub": "動手寫程式前要求 AI 追問模糊細節",
+          "tag": "對齊",
+          "metric": "337 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "附上測試證據",
+          "sub": "所有改動必須跑完測試並保留結果",
+          "tag": "驗證",
+          "metric": "48 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "規範化開 PR",
+          "sub": "驗收完畢再送出乾淨聚焦的合併請求",
+          "tag": "交付",
+          "metric": "3,132 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別把混亂放大",
+      "callout_body": "單條線先建立清晰紀律，未來平行擴張才會放大產出",
+      "code_lines": [
+        "claude /init # 建立專案 CLAUDE.md 規範",
+        "npm test && gh pr create --fill"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二階，正式跨出雙開 Worktree 的第一步",
+        "挑一個有前後端分離或需要補測試的小需求",
+        "在終端機敲一行 git worktree add",
+        "讓 2 個 Claude Code",
+        "各自負責互不重疊的資料夾",
+        "親身體驗檔案零打架的爽感"
+      ],
+      "spoken_clauses": [
+        "第二階，正式跨出雙開Worktree的第一步",
+        "挑一個有前後端分離或需要補測試的小需求",
+        "在終端機敲一行git worktree add",
+        "讓兩個Claude Code",
+        "各自負責互不重疊的資料夾",
+        "親身體驗檔案零打架的爽感"
+      ],
+      "spoken_paragraph": "第二階，正式跨出雙開Worktree的第一步。挑一個有前後端分離或需要補測試的小需求，在終端機敲一行git worktree add，讓兩個Claude Code各自負責互不重疊的資料夾。親身體驗檔案零打架的爽感。",
+      "visual_title": "第二階：跨出雙開 Worktree 第一步",
+      "visual_subtitle": "挑前後端分離或補測試小需求，體驗檔案零打架快感",
+      "badge_text": "Stage 2 實作體驗",
+      "nodes": [
+        {
+          "label": "挑低耦合需求",
+          "sub": "選擇前後端分離或補寫測試的小任務",
+          "tag": "選題",
+          "metric": "337 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "雙開 Worktree",
+          "sub": "終端機一行指令建立獨立工作資料夾",
+          "tag": "指令",
+          "metric": "48 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "檔案零打架",
+          "sub": "2 個 Claude Code 各跑各的不互覆蓋",
+          "tag": "體感",
+          "metric": "2x 平行",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "低風險初體驗",
+      "callout_body": "用一行指令拆出兩個獨立資料夾，親手感受平行開發順暢感",
+      "code_lines": [
+        "git worktree add ../wt-fe feat/ui",
+        "git worktree add ../wt-test feat/tests"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三階，進階到 3 開平行加復盤閉環",
+        "就像我們這集跑的 SaaS 後台改版",
+        "把任務拆成 API、UI 跟測試 3 條線",
+        "合併後把踩坑規則寫回專案記憶",
+        "等雙手忙不過來時",
+        "再視需求引入 Agentbox 或 Codex 輔助"
+      ],
+      "spoken_clauses": [
+        "第三階，進階到三開平行加復盤閉環",
+        "就像我們這集跑的SaaS軟體服務後台改版",
+        "把任務拆成API、UI跟測試三條線",
+        "合併後把踩坑規則寫回專案記憶",
+        "等雙手忙不過來時",
+        "再視需求引入Agentbox或Codex輔助"
+      ],
+      "spoken_paragraph": "第三階，進階到三開平行加復盤閉環。就像我們這集跑的SaaS軟體服務後台改版，把任務拆成API、UI跟測試三條線，合併後把踩坑規則寫回專案記憶。等雙手忙不過來時，再視需求引入Agentbox或Codex輔助。",
+      "visual_title": "第三階：3 線平行加復盤閉環",
+      "visual_subtitle": "拆出 API、UI 與測試三線，踩坑寫回記憶再擴充工具",
+      "badge_text": "Stage 3 進階閉環",
+      "nodes": [
+        {
+          "label": "API 與 UI",
+          "sub": "SaaS 改版拆成前後端獨立支線並行",
+          "tag": "開發線",
+          "metric": "2 條主線",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "獨立測試線",
+          "sub": "第 3 條線同步補齊自動化驗收測試",
+          "tag": "驗證線",
+          "metric": "3 線到位",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "踩坑寫回記憶",
+          "sub": "合併復盤後把新規則寫進專案記憶檔",
+          "tag": "閉環",
+          "metric": "194 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "外掛擴充輔助",
+          "sub": "雙手忙不過來再引入 Agentbox",
+          "tag": "按需",
+          "metric": "16 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "越跑越聰明",
+      "callout_body": "每次合併都沉澱成專案記憶，忙不過來再加 Agentbox 輔助",
+      "code_lines": [
+        "git worktree add ../wt-api feat/api",
+        "# 合併復盤後將新規則更新回 CLAUDE.md"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "說句實話，我這陣子深度用下來最大的體悟是",
+        "Git Worktree 看起來只是個老牌 Git 指令",
+        "但它真正改變的是我們跟 AI 協作的角色",
+        "你不再是盯著單一視窗敲鍵盤的執行者",
+        "而是開始學會當派工與驗收的技術主管"
+      ],
+      "spoken_clauses": [
+        "說句實話，我這陣子深度用下來最大的體悟是",
+        "Git Worktree看起來只是個老牌Git指令",
+        "但它真正改變的是我們跟AI協作的角色",
+        "你不再是盯著單一視窗敲鍵盤的執行者",
+        "而是開始學會當派工與驗收的技術主管"
+      ],
+      "spoken_paragraph": "說句實話，我這陣子深度用下來最大的體悟是：Git Worktree看起來只是個老牌Git指令。但它真正改變的是我們跟AI協作的角色。你不再是盯著單一視窗敲鍵盤的執行者，而是開始學會當派工與驗收的技術主管。",
+      "visual_title": "角色升級：從執行者到技術主管",
+      "visual_subtitle": "老牌 Git Worktree 指令重塑了我們與 AI 協作的關係",
+      "badge_text": "核心心法轉變",
+      "nodes": [
+        {
+          "label": "Git Worktree",
+          "sub": "老牌內建指令成為多線隔離穩定地基",
+          "tag": "底座",
+          "metric": "3,132 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "告別單窗執行",
+          "sub": "不再被綁死在單一視窗等待逐行輸出",
+          "tag": "過去",
+          "metric": "194 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "派工驗收主管",
+          "sub": "升級成負責架構拆解與結果審核的主管",
+          "tag": "現在",
+          "metric": "16 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "思維躍遷關鍵",
+      "callout_body": "不再死盯單一視窗手敲程式碼，專注拆解任務與嚴格驗收",
+      "code_lines": [
+        "git worktree --help # 老牌指令成為多 Agent 協作底座"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "當你把規格拆乾淨、把測試護欄架穩",
+        "把每個任務隔離在獨立空間裡",
+        "AI 的真正實力才會被釋放出來",
+        "別再盲目追逐每天冒出來的新名詞",
+        "把這套基本功踏實練熟",
+        "就足以拉開你跟大多數人的效率差距"
+      ],
+      "spoken_clauses": [
+        "當你把規格拆乾淨、把測試護欄架穩",
+        "把每個任務隔離在獨立空間裡",
+        "AI的真正實力才會被釋放出來",
+        "別再盲目追逐每天冒出來的新名詞",
+        "把這套基本功踏實練熟",
+        "就足以拉開你跟大多數人的效率差距"
+      ],
+      "spoken_paragraph": "當你把規格拆乾淨、把測試護欄架穩、把每個任務隔離在獨立空間裡，AI的真正實力才會被釋放出來。別再盲目追逐每天冒出來的新名詞，把這套基本功踏實練熟，就足以拉開你跟大多數人的效率差距！",
+      "visual_title": "練熟三大基本功拉開效率差距",
+      "visual_subtitle": "別盲追每天冒出的新名詞，把核心工程紀律打扎實",
+      "badge_text": "長期護城河",
+      "nodes": [
+        {
+          "label": "規格拆解乾淨",
+          "sub": "把需求切分成邊界清楚的獨立子任務",
+          "tag": "基本功 1",
+          "metric": "194 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "測試護欄架穩",
+          "sub": "靠自動化測試與權限規則兜底品質",
+          "tag": "基本功 2",
+          "metric": "16 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "獨立空間隔離",
+          "sub": "每個任務專屬目錄徹底避免互相干擾",
+          "tag": "基本功 3",
+          "metric": "1 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "基本功決定上限",
+      "callout_body": "拆規格、架護欄、做隔離，這三件事做好才能釋放 AI 實力",
+      "code_lines": [
+        "# 規格拆清 + 測試護欄 + 獨立空間 = 穩定平行產出"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "看到這邊，我想在留言區問大家一個問題",
+        "你目前在用 Claude Code",
+        "或 Codex 多工開發時",
+        "最常卡在哪一關",
+        "是拆規格拆不乾淨、合併一直爆衝突",
+        "還是審核 PR 審到懷疑人生",
+        "歡迎留言跟我分享你的真實卡點"
+      ],
+      "spoken_clauses": [
+        "看到這邊，我想在留言區問大家一個問題",
+        "你目前在用Claude Code",
+        "或Codex多工開發時",
+        "最常卡在哪一關",
+        "是拆規格拆不乾淨、合併一直爆衝突",
+        "還是審核PR審到懷疑人生",
+        "歡迎留言跟我分享你的真實卡點"
+      ],
+      "spoken_paragraph": "看到這邊，我想在留言區問大家一個問題：你目前在用Claude Code或Codex多工開發時，最常卡在哪一關？是拆規格拆不乾淨、合併一直爆衝突，還是審核PR審到懷疑人生？歡迎留言跟我分享你的真實卡點！",
+      "visual_title": "多工開發你最常卡在哪一關？",
+      "visual_subtitle": "歡迎在留言區分享你的 Claude Code 或 Codex 真實卡點",
+      "badge_text": "留言互動提問",
+      "nodes": [
+        {
+          "label": "拆規格卡關",
+          "sub": "不確定怎麼把大需求切成獨立子任務",
+          "tag": "卡點 A",
+          "metric": "16 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "合併爆衝突",
+          "sub": "多條分支改到重疊檔案解衝突好累",
+          "tag": "卡點 B",
+          "metric": "1 Forks",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "審 PR 審到累",
+          "sub": "AI 產出太快反而看程式碼看到眼花",
+          "tag": "卡點 C",
+          "metric": "490 ★",
+          "icon": "github",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "留言聊聊卡點",
+      "callout_body": "告訴我你卡在拆規格、解衝突還是審 PR，下集對症拆解",
+      "code_lines": [
+        "# 留言分享：A 拆規格 / B 解衝突 / C 審核 PR"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Git Worktree, strictly no text or letters",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯與行動清單",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想跟一群每天真槍實彈用",
+        "AI 做專案的夥伴交流",
+        "我也在 Skool 建了 AI 實戰營社群",
+        "裡面有我整理好的指令模板跟案例拆解",
+        "連結放在資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想跟一群每天真槍實彈用",
+        "AI做專案的夥伴交流",
+        "我也在Skool建了AI實戰營社群",
+        "裡面有我整理好的指令模板跟案例拆解",
+        "連結放在資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想跟一群每天真槍實彈用AI做專案的夥伴交流，我也在Skool建了AI實戰營社群，裡面有我整理好的指令模板跟案例拆解，連結放在資訊欄。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 AI 實戰營與下集再見",
+      "visual_subtitle": "Skool 社群提供完整指令模板與實戰案例拆解，連結在資訊欄",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "AI 實戰營",
+          "sub": "與每天真槍實彈做專案的夥伴交流",
+          "tag": "Skool",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "指令與案例庫",
+          "sub": "整理好的實戰指令模板與完整拆解",
+          "tag": "資源",
+          "metric": "490 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "持續創作實測內容的最大動力來源",
+          "tag": "支援",
+          "metric": "50 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "持續交流進化",
+      "callout_body": "記得按讚訂閱加分享，來社群跟實戰夥伴一起用 AI 做專案",
+      "code_lines": [
+        "# 資訊欄領取：Skool AI 實戰營指令模板與案例拆解"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "一行指令同時跑 3 個 Claude Code 不衝突！ #Shorts",
+  "short_hook_banner": "平行開發實戰",
+  "short_cta_target_title": "Git Worktree 實戰：Claude Code 平行開發",
+  "short_description": "多開 Claude Code 老是互相蓋檔案？用一行 git worktree add 切出獨立資料夾，把權限 API、UI 與測試分開平行開發，再配 PR 測試證據驗收，效率直接翻倍！",
+  "short_hashtags": [
+    "#GitWorktree",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你現在平常一次都開幾個 AI Agent 同時寫程式？最常卡在拆任務還是合併衝突？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "用 git worktree add",
+        "省掉切分支時間，3 個 AI 齊跑"
+      ],
+      "spoken_clauses": [
+        "用git worktree add",
+        "省掉切分支時間，三個AI齊跑"
+      ],
+      "spoken_paragraph": "用git worktree add，省掉切分支時間，三個AI齊跑！",
+      "headline": "一行指令解鎖多工",
+      "sub_caption": "告別反覆切換分支的痛苦",
+      "highlight_badge": "核心指令",
+      "nodes": [
+        {
+          "label": "Worktree 指令",
+          "sub": "終端機一行建立多組隔離目錄",
+          "tag": "原生指令",
+          "metric": "5 秒完成",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "3 個獨立資料夾",
+          "sub": "各分支擁有專屬檔案不互相覆蓋",
+          "tag": "實體隔離",
+          "metric": "3 組目錄",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "同時啟動 3 個代理並行改程式",
+          "tag": "平行代理",
+          "metric": "3 開並進",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "git worktree add ../wt-api -b feat/rbac-api",
+        "git worktree add ../wt-ui -b feat/report-ui",
+        "git worktree add ../wt-test -b test/e2e-suite"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "以前同資料夾開多個 Claude Code",
+        "檔案互蓋超崩潰"
+      ],
+      "spoken_clauses": [
+        "以前同資料夾開多個Claude Code",
+        "檔案互蓋超崩潰"
+      ],
+      "spoken_paragraph": "以前同資料夾開多個Claude Code，檔案互蓋超崩潰！",
+      "headline": "多開 AI 互蓋痛點",
+      "sub_caption": "共用目錄導致改動打架",
+      "highlight_badge": "常見卡點",
+      "nodes": [
+        {
+          "label": "Worktree 原理拆",
+          "sub": "很多非工程背景的朋友一聽到 Git",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "規格拆解與依賴排",
+          "sub": "我們直接拿一個真實的 SaaS 會員後",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Worktree 多開實",
+          "sub": "進到專案根目錄後，我連續敲 3",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "01. Worktree 原理與生活比喻",
+        "02. 拆規格、3 開實作與驗收復盤",
+        "03. Codex / Crystal (3,132 ★) / Agentbox (490 ★)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "Worktree 像共用大倉庫",
+        "擺出 3 張獨立砧板各自備料"
+      ],
+      "spoken_clauses": [
+        "Worktree像共用大倉庫",
+        "擺出三張獨立砧板各自備料"
+      ],
+      "spoken_paragraph": "Worktree像共用大倉庫，擺出三張獨立砧板各自備料！",
+      "headline": "倉庫配砧板原理",
+      "sub_caption": "共用歷史但隔離工作區",
+      "highlight_badge": "白話拆解",
+      "nodes": [
+        {
+          "label": "共用倉庫",
+          "sub": "同一份 Git 專案紀錄",
+          "tag": "底層",
+          "metric": "337 ★",
+          "icon": "git",
+          "trend": "neutral"
+        },
+        {
+          "label": "3 張砧板",
+          "sub": "各自獨立互不搶刀具",
+          "tag": "隔離",
+          "metric": "337 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "claude '讀完脈絡後先反問我 5 個關鍵問題，確認完再產出 SPEC.md'",
+        "# 涵蓋：權限邊界 / 錯誤狀態碼 / JSON 資料格式"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "像 SaaS 後台改版",
+        "拆成 API、UI 跟測試 3 條線跑"
+      ],
+      "spoken_clauses": [
+        "像SaaS軟體服務後台改版",
+        "拆成API、UI跟測試三條線跑"
+      ],
+      "spoken_paragraph": "像SaaS軟體服務後台改版，拆成API、UI跟測試三條線跑。",
+      "headline": "SaaS 後台拆任務",
+      "sub_caption": "劃清邊界才能平行推進",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "權限 API",
+          "sub": "獨立處理後端接口",
+          "tag": "線 1",
+          "metric": "線 1",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "報表 UI",
+          "sub": "同步開發前端畫面",
+          "tag": "線 2",
+          "metric": "線 2",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "git worktree add ../wt-test -b test/e2e-suite",
+        "# Scope: 僅限 tests/ 端對端驗收與 API 契約檢查",
+        "npx playwright test tests/rbac-e2e.spec.ts"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "每條線配一個獨立資料夾",
+        "互不搶刀具，改壞也不會弄髒主幹"
+      ],
+      "spoken_clauses": [
+        "每條線配一個獨立資料夾",
+        "互不搶刀具，改壞也不會弄髒主幹"
+      ],
+      "spoken_paragraph": "每條線配一個獨立資料夾，互不搶刀具，改壞也不會弄髒主幹！",
+      "headline": "零幹擾安全隔離",
+      "sub_caption": "各跑各的完全不汙染主幹",
+      "highlight_badge": "安全隔離",
+      "nodes": [
+        {
+          "label": "主線寫新路由",
+          "sub": "主視窗專心實作新版權限 API 與驗證邏",
+          "tag": "主力開發",
+          "metric": "3,132 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "子代理掃舊洞",
+          "sub": "同步清查後台還有哪些舊介面沒加權限",
+          "tag": "全站稽核",
+          "metric": "1 Subagent",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "收回清單補洞",
+          "sub": "依據掃描清單一次補齊比單線硬幹更準",
+          "tag": "精準收斂",
+          "metric": "16 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Main Agent -> Build new /api/admin/permissions",
+        "Subagent   -> Scan all routes missing authMiddleware"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "但 AI 寫太快會害你審不完",
+        "記得要求開 PR 一定要附測試證據"
+      ],
+      "spoken_clauses": [
+        "但AI寫太快會害你審不完",
+        "記得要求開PR一定要附測試證據"
+      ],
+      "spoken_paragraph": "但AI寫太快會害你審不完，記得要求開PR一定要附測試證據！",
+      "headline": "PR 強制附證據",
+      "sub_caption": "別讓人工審核變成新瓶頸",
+      "highlight_badge": "驗收鐵律",
+      "nodes": [
+        {
+          "label": "自動前端檢查",
+          "sub": "先跑型別與語法檢查把基本錯誤全數攔",
+          "tag": "靜態檢核",
+          "metric": "0 報錯",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "報表畫面截圖",
+          "sub": "直接附圖確認數字對齊與版面結構沒跑",
+          "tag": "視覺實證",
+          "metric": "3,132 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "擋 90% 低級錯",
+          "sub": "打開 GitHub 審查前絕大多數低級錯已",
+          "tag": "把關成效",
+          "metric": "-90% 錯誤",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "npm run lint && npm run typecheck",
+        "npx playwright screenshot http://localhost:3002 report.png",
+        "gh pr create --title feat/report-ui --body-file pr.md"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "像外送員送餐必拍照",
+        "先過單元測試跟截圖",
+        "90% 低級錯誤直接擋掉"
+      ],
+      "spoken_clauses": [
+        "像外送員送餐必拍照",
+        "先過單元測試跟截圖",
+        "百分之九十低級錯誤直接擋掉"
+      ],
+      "spoken_paragraph": "像外送員送餐必拍照，先過單元測試跟截圖，百分之九十低級錯誤直接擋掉！",
+      "headline": "90% 錯誤先擋掉",
+      "sub_caption": "測試截錄加畫面確認過關",
+      "highlight_badge": "品質把關",
+      "nodes": [
+        {
+          "label": "遠端外包定位",
+          "sub": "像把任務發包出去在網頁開 3 個任務就",
+          "tag": "使用心智",
+          "metric": "3 任務並行",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "雲端沙盒並行",
+          "sub": "全在遠端獨立沙盒執行不吃本機電量記",
+          "tag": "零本機負擔",
+          "metric": "48 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "月費 $20 起跳",
+          "sub": "基本訂閱方案即可開啟雲端並行開發體",
+          "tag": "入門成本",
+          "metric": "$20 / 月起",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Codex Web -> Start 3 parallel cloud tasks",
+        "Sandbox: Isolated remote runtime (0% local RAM)",
+        "Pricing: Starts from $20 / month"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "合併後花 2 分鐘復盤",
+        "寫進 CLAUDE.md 下次更省 Token"
+      ],
+      "spoken_clauses": [
+        "合併後花兩分鐘復盤",
+        "寫進Claude點MD下次更省Token"
+      ],
+      "spoken_paragraph": "合併後花兩分鐘復盤，寫進Claude點MD下次更省Token！",
+      "headline": "合併後自動復盤",
+      "sub_caption": "把踩坑規則寫進專案記憶",
+      "highlight_badge": "省 Token",
+      "nodes": [
+        {
+          "label": "強開 8 條線",
+          "sub": "單開 Claude Code 未熟就盲目擴張",
+          "tag": "貪多",
+          "metric": "8 Worktrees",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "硬塞重工具",
+          "sub": "還沒跑順就疊加看板與自動化腳本",
+          "tag": "過載",
+          "metric": "337 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "切視窗耗精力",
+          "sub": "光回覆確認訊息就把專注力榨乾",
+          "tag": "內耗",
+          "metric": "48 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 反面教材：一口氣開 8 個 Worktree 卻無力消化",
+        "git worktree list | wc -l"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "新手別一次開 10 個",
+        "先練順 2 到 3 條線",
+        "並鎖好權限防線才安全"
+      ],
+      "spoken_clauses": [
+        "新手別一次開十個",
+        "先練順兩到三條線",
+        "並鎖好權限防線才安全"
+      ],
+      "spoken_paragraph": "新手別一次開十個，先練順兩到三條線，並鎖好權限防線才安全！",
+      "headline": "3 開黃金甜蜜點",
+      "sub_caption": "先架好測試護欄再開加速",
+      "highlight_badge": "避坑指南",
+      "nodes": [
+        {
+          "label": "一階單開練功",
+          "sub": "寫好專案規範並跑通問答與測試流程",
+          "tag": "Stage 1",
+          "metric": "490 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "二階雙開隔離",
+          "sub": "用 git worktree add 體驗雙線零打架",
+          "tag": "Stage 2",
+          "metric": "50 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "三階多工閉環",
+          "sub": "3 線並行合併復盤並視需求引入外掛",
+          "tag": "Stage 3",
+          "metric": "337 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Stage 1 單開標準 -> Stage 2 雙開隔離 -> Stage 3 三線復盤"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想學完整指令與工具對比",
+        "點擊左下角關聯影片看完整 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "想學完整指令與工具對比",
+        "點擊左下角關聯影片看完整十五分鐘拆解"
+      ],
+      "spoken_paragraph": "想學完整指令與工具對比？點擊左下角關聯影片看完整十五分鐘拆解！",
+      "headline": "看完整 15 分鐘實戰",
+      "sub_caption": "點擊左下角關聯影片解鎖全流程",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "AI 實戰營",
+          "sub": "與每天真槍實彈做專案的夥伴交流",
+          "tag": "Skool",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "指令與案例庫",
+          "sub": "整理好的實戰指令模板與完整拆解",
+          "tag": "資源",
+          "metric": "490 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "持續創作實測內容的最大動力來源",
+          "tag": "支援",
+          "metric": "50 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 資訊欄領取：Skool AI 實戰營指令模板與案例拆解"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Git Worktree",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
