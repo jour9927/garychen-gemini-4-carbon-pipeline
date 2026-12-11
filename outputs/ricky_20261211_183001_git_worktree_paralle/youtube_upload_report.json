@@ -1,0 +1,52 @@
+{
+  "episode_id": "ricky_20261211_183001_git_worktree_paralle",
+  "uploaded_at": "2026-12-11T11:10:07.985697+00:00",
+  "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+  "channel_title": "Ricky Huang",
+  "channel_custom_url": "@rickyhuang-g9l",
+  "long": {
+    "video_id": "0ZMcs7tj3M4",
+    "url": "https://www.youtube.com/watch?v=0ZMcs7tj3M4",
+    "title": "Git Worktree 實戰：Claude Code 平行開發",
+    "category_id": "27",
+    "tags_count": 24,
+    "privacy_status": "private",
+    "publish_at": "2026-12-12T02:45:00Z",
+    "thumbnail_applied": true,
+    "thumbnail_status": "applied",
+    "caption": {
+      "status": "applied",
+      "caption_id": "AUieDabfX1uNRq63g434aD0LTdMa_-5zkMCYl4wn3Da4NDz669NfgW3poH6unjgFiUY",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/long_subtitles.vtt"
+    },
+    "sha256": "bff961208cbd08b0a96b7ad5fa3010bf83e252a6ee28b14869f79269821f064f",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/rickyhuang_long.mp4",
+    "playlist": {
+      "status": "added",
+      "playlist_id": "PLYYcvVYy8ZXs",
+      "playlist_title": "Vibe Coding 實戰工作流｜AI 寫程式提效拆解"
+    },
+    "engagement_comment": {
+      "status": "deferred_private",
+      "comment_text": "💬 你現在平常一次都開幾個 AI Agent 同時寫程式？最常卡在拆任務還是合併衝突？\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "short": {
+    "video_id": "AZ0a0tbh2EA",
+    "url": "https://www.youtube.com/watch?v=AZ0a0tbh2EA",
+    "title": "一行指令同時跑 3 個 Claude Code 不衝突！ #Shorts",
+    "category_id": "27",
+    "tags_count": 25,
+    "privacy_status": "private",
+    "publish_at": "2026-12-12T02:45:00Z",
+    "thumbnail_applied": false,
+    "thumbnail_status": "none",
+    "caption": {
+      "status": "pending"
+    },
+    "sha256": "5e9fae4c9abaf36fe899c52fdb51727e35afe3f61c97220463b5fea153d4f8a5",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261211_183001_git_worktree_paralle/rickyhuang_short_funnel.mp4"
+  }
+}
