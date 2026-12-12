@@ -1,0 +1,19 @@
+{
+  "topic_id": "vibe_coding_auth_oauth",
+  "title": "給非技術人員的登入與權限教學：Vibe Coding 做出真正安全的會員系統",
+  "primary_entity": "OAuth & JWT",
+  "category": "ai_fundamentals",
+  "archetype": "vibe_fundamentals",
+  "hook_angle": "用 AI 做出網站之後，一旦要讓客戶登入帳號、付費開通功能，馬上就會冒出 OAuth、JWT、Cookie、Session 一堆名詞；今天用飯店房卡跟護照的白話比喻，帶你一次搞懂現代網站的登入與權限安全底層邏輯。",
+  "why_now": "非技術人把 Vibe Coding 作品推向收費產品時，帳號登入與權限隔離是最常踩雷的資安痛點",
+  "score": 89.2,
+  "seed_queries": [
+    "oauth 2.0 jwt session authentication guide",
+    "better-auth github"
+  ],
+  "seed_urls": [
+    "https://github.com/better-auth/better-auth",
+    "https://oauth.net/2/"
+  ],
+  "tickers": []
+}

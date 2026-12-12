@@ -1,0 +1,98 @@
+[
+  {
+    "source_id": "S1",
+    "title": "better-auth/better-auth (31,076 ★)",
+    "url": "https://github.com/better-auth/better-auth",
+    "domain": "github.com",
+    "published_date": "2026-12-11",
+    "retrieved_at": "2026-12-12T10:30:06Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 better-auth/better-auth：31,076 Stars、3,168 Forks（主要語言 TypeScript）",
+      "官方定位：The most comprehensive authentication framework",
+      "最新正式版本 v1.7.30（發布於 2026-12-07）",
+      "Better Auth is a free and open source project licensed under the MIT License(./LICENSE.md). You are free to do whatever you want with it.",
+      "You could help continuing its development by:",
+      "- Contribute to the source code(./CONTRIBUTING.md)",
+      "- Suggest new features and report issues"
+    ],
+    "metrics": [
+      "31,076 ★",
+      "3,168 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [
+      "#13357 fix(oauth2): stop returning email_no",
+      "#13356 fix(cookies): decide Secure and the ",
+      "#13355 fix(api-key): guard deletion and ver",
+      "#13354 fix(session): preserve unrelated ent",
+      "#13353 docs: add Loops email provider guide",
+      "#13351 fix(oauth-provider): require the URL"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 better-auth/better-auth：31,076 Stars、3,168 Forks（主要語言 TypeScript） | 官方定位：The most comprehensive authentication framework | 最新正式版本 v1.7.30（發布於 2026-12-07） | Better Auth is a free and open source project licensed under the MIT License(./LICENSE.md). You are free to do whatever you want with it."
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Better Auth",
+    "url": "https://better-auth.com",
+    "domain": "better-auth.com",
+    "published_date": "2026-12-12",
+    "retrieved_at": "2026-12-12T10:30:07Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Better Auth",
+      "The Most Comprehensive Authentication Framework",
+      "Auth that lives inside your app . Composable, plugin-based, and built to scale — powering from weekend projects to the biggest consumer and enterprise apps on t",
+      "The most comprehensive authentication framework for TypeScript."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Auth that lives inside your app . Composable, plugin-based, and built to scale — powering from weekend projects to the biggest consumer and enterprise apps on the planet. The most comprehensive authentication framework for TypeScript. No dashboard clicks. Your auth lives in code — version controlled, type-safe, and reviewable in PRs. Connect to our infrastructure and power your self-hosted Better Auth with a dashboard, audit logs, security detect"
+  },
+  {
+    "source_id": "S3",
+    "title": "OAuth 2.0 — OAuth",
+    "url": "https://oauth.net/2/",
+    "domain": "oauth.net",
+    "published_date": "2026-12-12",
+    "retrieved_at": "2026-12-12T10:30:08Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261212_183001_vibe_coding_auth_oau/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "OAuth 2.0 — OAuth",
+      "OAuth 2.1 is an in-progress effort to consolidate OAuth 2.0 and many common extensions under a new name.",
+      "Questions, suggestions and protocol changes should be discussed on the mailing list .",
+      "OAuth 2.0 Framework RFC 6749 Access Tokens Refresh Tokens OAuth Scope"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "OAuth 2.1 is an in-progress effort to consolidate OAuth 2.0 and many common extensions under a new name. Questions, suggestions and protocol changes should be discussed on the mailing list . OAuth 2.0 Framework RFC 6749 Access Tokens Refresh Tokens OAuth Scope OAuth Grant Types Authorization Code PKCE Client Credentials Device Code Refresh Token Legacy: Implicit Flow Legacy: Password Grant Client Types - Confidential and Public Applications Threa"
+  }
+]
