@@ -1,0 +1,123 @@
+[
+  {
+    "source_id": "S1",
+    "title": "Docker Learn",
+    "url": "https://docs.docker.com/get-started/",
+    "domain": "docs.docker.com",
+    "published_date": "2026-12-13",
+    "retrieved_at": "2026-12-13T10:30:10Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.95,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "Docker Learn",
+      "Guided learning paths, videos, and hands-on guides for Docker.",
+      "Search learning paths, guides, and videos.",
+      "Concept videos, hands-on guides with terminals that run entirely in your browser, and guides that help you apply the work to your own projects."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Search learning paths, guides, and videos. Concept videos, hands-on guides with terminals that run entirely in your browser, and guides that help you apply the work to your own projects. Explore learning paths → View all content Get Started with Docker Sandboxes Learn what a Docker Sandbox is, run an AI coding agent inside one, customize it with kits, and capture the whole setup in a file you can share. 2 Video Why AI agents need a new trust boun"
+  },
+  {
+    "source_id": "S2",
+    "title": "gaelgthomas/client-server-docker-compose-example (44 ★)",
+    "url": "https://github.com/gaelgthomas/client-server-docker-compose-example",
+    "domain": "github.com",
+    "published_date": "2021-08-07",
+    "retrieved_at": "2026-12-13T10:30:11Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "生態系開源專案 gaelgthomas/client-server-docker-compose-example（44 Stars / 36 Forks）",
+      "Docker-Compose Client/Server example. Created for \"A beginner's guide to Docker - how to create a client/server side with docker-compose\" ar",
+      "Client/Server docker-compose example",
+      "This project was realized as part of my article \"A beginner's guide to Docker - how to create a client/server side with Docker-Compose\"."
+    ],
+    "metrics": [
+      "44 ★",
+      "36 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "$ docker-compose build",
+      "$ docker-compose up"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 gaelgthomas/client-server-docker-compose-example（44 Stars / 36 Forks） | Docker-Compose Client/Server example. Created for \"A beginner's guide to Docker - how to create a client/server side with docker-compose\" ar | Client/Server docker-compose example | This project was realized as part of my article \"A beginner's guide to Docker - how to create a client/server side with Docker-Compose\"."
+  },
+  {
+    "source_id": "S3",
+    "title": "inikhilkedia/CS612Assignment5 (5 ★)",
+    "url": "https://github.com/inikhilkedia/CS612Assignment5",
+    "domain": "github.com",
+    "published_date": "2017-04-27",
+    "retrieved_at": "2026-12-13T10:30:12Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 inikhilkedia/CS612Assignment5（5 Stars / 5 Forks）",
+      "** This assignment will combine a few things that you have learned in this class and will require a little learning on your own. Do your bes"
+    ],
+    "metrics": [
+      "5 ★",
+      "5 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 inikhilkedia/CS612Assignment5（5 Stars / 5 Forks） | ** This assignment will combine a few things that you have learned in this class and will require a little learning on your own. Do your bes"
+  },
+  {
+    "source_id": "S4",
+    "title": "PopoTeaTree/challenge_phoenix (0 ★)",
+    "url": "https://github.com/PopoTeaTree/challenge_phoenix",
+    "domain": "github.com",
+    "published_date": "2021-04-20",
+    "retrieved_at": "2026-12-13T10:30:16Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 PopoTeaTree/challenge_phoenix（0 Stars / 0 Forks）",
+      "# Introduction This is OPN challenges web application using a Phoenix Framework. At root, it should display the Phoenix Live Dashboard. The ",
+      "This project cannot use Docker, but it can run follow the below instruction.",
+      "Created by Thitiporn Sukpartcharoen"
+    ],
+    "metrics": [
+      "0 ★",
+      "0 Forks",
+      "Elixir"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 PopoTeaTree/challenge_phoenix（0 Stars / 0 Forks） | # Introduction This is OPN challenges web application using a Phoenix Framework. At root, it should display the Phoenix Live Dashboard. The  | This project cannot use Docker, but it can run follow the below instruction. | Created by Thitiporn Sukpartcharoen"
+  }
+]
