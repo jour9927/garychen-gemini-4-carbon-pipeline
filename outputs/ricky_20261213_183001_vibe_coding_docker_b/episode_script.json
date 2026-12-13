@@ -1,0 +1,6314 @@
+{
+  "episode_id": "ricky_20261213_183001_vibe_coding_docker_b",
+  "title": "Docker 教學：為什麼 AI 寫的程式本機能跑、上線就壞？",
+  "thumbnail_line1": "15分鐘懂容器",
+  "thumbnail_line2": "一行指令啟動",
+  "category": "ai_fundamentals",
+  "avatar_mode": false,
+  "primary_keyword": "Docker",
+  "secondary_keywords": [
+    "Docker 教學",
+    "Docker 介紹",
+    "Docker Compose 教學",
+    "Docker n8n",
+    "Dockerfile 教學",
+    "Vibe Coding 部署",
+    "Claude Code Docker",
+    "非技術人學 Docker",
+    "docker",
+    "docker 教學",
+    "docker 介紹",
+    "docker n8n"
+  ],
+  "seo_tags": [
+    "Docker",
+    "Docker 教學",
+    "Docker 實測",
+    "Docker 怎麼用",
+    "Docker 入門",
+    "Docker 介紹",
+    "Docker Compose 教學",
+    "Docker n8n",
+    "Dockerfile 教學",
+    "Vibe Coding 部署",
+    "Claude Code Docker",
+    "非技術人學 Docker",
+    "Claude Code",
+    "Claude",
+    "VibeCoding",
+    "DockerCompose",
+    "RickyHuang",
+    "AIAgent",
+    "Vibe Coding 基本功",
+    "非技術人員 AI 教學",
+    "AI 寫程式",
+    "AI 入門",
+    "AI 工具",
+    "AI 教學"
+  ],
+  "youtube_description_summary": "用 AI 寫好的工具在本機跑很順，丟上雲端卻狂報缺套件或版本不合？這支 Docker 教學用 15 分鐘白話拆解貨櫃比喻，從 Dockerfile、Docker Compose 多服務串接到指揮 Claude Code 自動打包電商對帳與 n8n 系統，最後客觀比較 Vercel、Railway 與自租主機差異及上線防呆檢查，讓專案換電腦也能一鍵啟動。",
+  "hashtags": [
+    "#Docker",
+    "#ClaudeCode",
+    "#VibeCoding",
+    "#DockerCompose",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 本機能跑為何上線就壞",
+    "02 用貨櫃秒懂 Docker",
+    "03 電商對帳工具上線災難",
+    "04 Docker 安裝與設定",
+    "05 n8n 多容器自動協作",
+    "06 Docker 與雲端對比",
+    "07 上線前 3 個安全防呆",
+    "08 AI 開發地圖與行動收尾"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "我在終端機直接敲下 docker compose up",
+        "才過 10 秒",
+        "整套系統就在一臺全新的雲端主機穩穩跑起來了",
+        "這就是 Docker 改變我整個開發流程的關鍵一步",
+        "以前上線前光調環境就要耗掉大半天",
+        "現在一行指令搞定"
+      ],
+      "spoken_clauses": [
+        "我在終端機直接敲下docker compose up",
+        "才過十秒",
+        "整套系統就在一臺全新的雲端主機穩穩跑起來了",
+        "這就是Docker改變我整個開發流程的關鍵一步",
+        "以前上線前光調環境就要耗掉大半天",
+        "現在一行指令搞定"
+      ],
+      "spoken_paragraph": "我在終端機直接敲下docker compose up，才過十秒，整套系統就在一臺全新的雲端主機穩穩跑起來了！這就是Docker改變我整個開發流程的關鍵一步。以前上線前光調環境就要耗掉大半天，現在一行指令搞定。",
+      "visual_title": "一行指令 10 秒雲端上線",
+      "visual_subtitle": "告別耗時半天調環境，Docker 讓部署秒速啟動",
+      "badge_text": "10 秒完成部署",
+      "nodes": [
+        {
+          "label": "終端機敲指令",
+          "sub": "輸入 docker compose up 觸發啟動",
+          "tag": "Step 1",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "容器自動建置",
+          "sub": "底層套件與服務於新主機一次備齊",
+          "tag": "Step 2",
+          "metric": "10 秒內",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "雲端主機上線",
+          "sub": "全新伺服器無痛接手整套系統運作",
+          "tag": "Step 3",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開發流程關鍵轉折",
+      "callout_body": "把大半天環境除錯濃縮成單一指令，新主機照樣穩跑",
+      "code_lines": [
+        "$ docker compose build",
+        "$ docker compose up -d",
+        "Container app-api Started 10.0s"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "先打聲招呼，我是 Ricky",
+        "沒用 Docker 時，AI 寫的程式本機跑超順",
+        "換一臺主機就紅字狂跳、各種套件相依全炸開",
+        "今天給我 15 分鐘",
+        "我不用死板名詞轟炸你",
+        "直接用白話把 Docker 講透"
+      ],
+      "spoken_clauses": [
+        "先打聲招呼，我是Ricky",
+        "沒用Docker時，AI寫的程式本機跑超順",
+        "換一臺主機就紅字狂跳、各種套件相依全炸開",
+        "今天給我十五分鐘",
+        "我不用死板名詞轟炸你",
+        "直接用白話把Docker講透"
+      ],
+      "spoken_paragraph": "先打聲招呼，我是Ricky。沒用Docker時，AI寫的程式本機跑超順，換一臺主機就紅字狂跳、各種套件相依全炸開！今天給我十五分鐘，我不用死板名詞轟炸你，直接用白話把Docker講透。",
+      "visual_title": "15 分鐘白話講透 Docker",
+      "visual_subtitle": "解決 AI 寫完程式換主機就相依炸開的痛點",
+      "badge_text": "15 分鐘實戰入門",
+      "nodes": [
+        {
+          "label": "本機執行超順",
+          "sub": "AI 在開發電腦跑起來毫無報錯",
+          "tag": "本機端",
+          "metric": "36 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "換機相依炸開",
+          "sub": "移到新主機立刻缺套件紅字狂跳",
+          "tag": "上線端",
+          "metric": "5 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "白話拆解核心",
+          "sub": "15 分鐘建立部署觀念不再迷路",
+          "tag": "本集目標",
+          "metric": "15 分鐘",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕硬背術語",
+      "callout_body": "不丟死板名詞，用最直覺的白話拆解環境打包邏輯",
+      "code_lines": [
+        "$ python app.py",
+        "ModuleNotFoundError: No module named 'reportlab'",
+        "# 換主機執行立刻紅字狂跳"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "其實我這陣子每天混用 Claude Code",
+        "跟 Codex 幫自己做自動化工具",
+        "深刻體會到一件事",
+        "寫程式的門檻真的降到超低了",
+        "30 分鐘就能生出能動的原型",
+        "但真正把工具交給同事或客戶用",
+        "才是考驗的開始"
+      ],
+      "spoken_clauses": [
+        "其實我這陣子每天混用Claude Code",
+        "跟Codex幫自己做自動化工具",
+        "深刻體會到一件事",
+        "寫程式的門檻真的降到超低了",
+        "三十分鐘就能生出能動的原型",
+        "但真正把工具交給同事或客戶用",
+        "才是考驗的開始"
+      ],
+      "spoken_paragraph": "其實我這陣子每天混用Claude Code跟Codex幫自己做自動化工具，深刻體會到一件事。寫程式的門檻真的降到超低了，三十分鐘就能生出能動的原型！但真正把工具交給同事或客戶用，才是考驗的開始。",
+      "visual_title": "原型好寫，交付才是考驗",
+      "visual_subtitle": "AI 工具讓 30 分鐘寫完原型成為日常，上線卻卡關",
+      "badge_text": "30 分鐘生出原型",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "高頻率協作撰寫自動化核心流程",
+          "tag": "AI 開發",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 輔助",
+          "sub": "快速補齊腳本細節與資料處理模組",
+          "tag": "AI 開發",
+          "metric": "30 分鐘",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "交付同事客戶",
+          "sub": "跨出個人電腦運作才是真正考驗",
+          "tag": "交付門檻",
+          "metric": "0 ★",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "寫完不等於上線",
+      "callout_body": "寫程式門檻驟降後，真正拉開差距的是穩定交付能力",
+      "code_lines": [
+        "$ claude 建立自動對帳工具原型",
+        "$ codex 補上匯出報表模組",
+        "# 30 分鐘產出原型，準備交付團隊"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼每次一換電腦就出事",
+        "因為你的程式從來不是單獨活著的",
+        "你本機裡裝好的 Python 3.12",
+        "系統字型、隱藏套件",
+        "AI 在你電腦上默默幫你配好了一切",
+        "但遠端那臺乾淨的伺服器根本一無所有啊"
+      ],
+      "spoken_clauses": [
+        "為什麼每次一換電腦就出事",
+        "因為你的程式從來不是單獨活著的",
+        "你本機裡裝好的Python三點一二",
+        "系統字型、隱藏套件",
+        "AI在你電腦上默默幫你配好了一切",
+        "但遠端那臺乾淨的伺服器根本一無所有啊"
+      ],
+      "spoken_paragraph": "為什麼每次一換電腦就出事？因為你的程式從來不是單獨活著的。你本機裡裝好的Python三點一二、系統字型、隱藏套件，AI在你電腦上默默幫你配好了一切。但遠端那臺乾淨的伺服器根本一無所有啊！",
+      "visual_title": "程式從來不是單獨活著",
+      "visual_subtitle": "本機暗藏完整依賴環境，乾淨伺服器卻一無所有",
+      "badge_text": "本機 vs 遠端落差",
+      "nodes": [
+        {
+          "label": "Python 3.12",
+          "sub": "本機早已配妥的指定執行環境版本",
+          "tag": "語言版本",
+          "metric": "5 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "本機系統字型",
+          "sub": "產檔時默默呼叫的作業系統字體",
+          "tag": "系統資源",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "隱藏相依套件",
+          "sub": "AI 開發途中順手補裝的底層函式庫",
+          "tag": "隱藏設定",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "乾淨雲端主機",
+          "sub": "剛開機的伺服器缺少所有執行依賴",
+          "tag": "遠端現況",
+          "metric": "Elixir",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "隱藏依賴全缺席",
+      "callout_body": "只丟程式碼上雲端，少了底層版本與字型照樣罷工",
+      "code_lines": [
+        "# 本機: Python 3.12 + 系統字型 + 隱藏套件",
+        "# 遠端: 乾淨 Linux 系統 (零預裝依賴)",
+        "$ ssh server 'python3 --version' # 3.10"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "最折磨人的是",
+        "這類環境錯誤通常不會老實告訴你到底缺了",
+        "什麼底層設定，它只會噴出一整頁紅字堆疊訊息",
+        "讓你貼回給 AI 一直瞎修",
+        "改完一個又冒出下一個",
+        "搞到半夜 2 點還在原地打轉，心態直接崩潰"
+      ],
+      "spoken_clauses": [
+        "最折磨人的是",
+        "這類環境錯誤通常不會老實告訴你到底缺了",
+        "什麼底層設定，它只會噴出一整頁紅字堆疊訊息",
+        "讓你貼回給AI一直瞎修",
+        "改完一個又冒出下一個",
+        "搞到半夜兩點還在原地打轉，心態直接崩潰"
+      ],
+      "spoken_paragraph": "最折磨人的是，這類環境錯誤通常不會老實告訴你到底缺了什麼底層設定。它只會噴出一整頁紅字堆疊訊息，讓你貼回給AI一直瞎修，改完一個又冒出下一個，搞到半夜兩點還在原地打轉，心態直接崩潰。",
+      "visual_title": "半夜 2 點的紅字無窮迴圈",
+      "visual_subtitle": "錯誤訊息藏起真正缺口，貼給 AI 反覆瞎修原地打轉",
+      "badge_text": "熬夜到凌晨 2 點",
+      "nodes": [
+        {
+          "label": "整頁紅字堆疊",
+          "sub": "系統只拋晦澀報錯不說明缺何設定",
+          "tag": "報錯現象",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "丟回 AI 瞎修",
+          "sub": "複製錯誤請模型修改卻一直繞圈子",
+          "tag": "無效除錯",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "半夜 2 點卡死",
+          "sub": "改完一個炸下一個耗光開發耐心",
+          "tag": "時間成本",
+          "metric": "02:00 AM",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "治標不治本陷阱",
+      "callout_body": "沒對齊底層環境，只靠貼紅字給 AI 修只會越補越亂",
+      "code_lines": [
+        "Traceback (most recent call last):",
+        "  OSError: libgobject-2.0.so.0: cannot open",
+        "# 補完一個又炸下一個，凌晨 2:00 仍在迴圈"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己剛開始把 AI 專案丟上主機時",
+        "也是這樣一路踩坑過來的",
+        "後來才發現，問題根本不在你程式碼寫太爛",
+        "也不是 AI 不夠聰明",
+        "而是我們少做了一件工程界早就當成標配的事",
+        "把整個執行環境一起打包"
+      ],
+      "spoken_clauses": [
+        "我自己剛開始把AI專案丟上主機時",
+        "也是這樣一路踩坑過來的",
+        "後來才發現，問題根本不在你程式碼寫太爛",
+        "也不是AI不夠聰明",
+        "而是我們少做了一件工程界早就當成標配的事",
+        "把整個執行環境一起打包"
+      ],
+      "spoken_paragraph": "我自己剛開始把AI專案丟上主機時，也是這樣一路踩坑過來的。後來才發現，問題根本不在你程式碼寫太爛，也不是AI不夠聰明，而是我們少做了一件工程界早就當成標配的事：把整個執行環境一起打包。",
+      "visual_title": "不是寫太爛，是少了打包",
+      "visual_subtitle": "將程式碼連同執行環境一起打包，才是工程界標配",
+      "badge_text": "工程界部署標配",
+      "nodes": [
+        {
+          "label": "跳出自我懷疑",
+          "sub": "踩坑不是程式爛也不是 AI 不夠聰明",
+          "tag": "釐清真相",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "打包執行環境",
+          "sub": "把系統版本與套件跟程式碼綁一起",
+          "tag": "工程標配",
+          "metric": "Elixir",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "專案穩定移轉",
+          "sub": "不管搬到哪臺主機都能照常運作",
+          "tag": "最終結果",
+          "metric": "44 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "問題出在交付方式",
+      "callout_body": "別再懷疑程式或 AI 能力，關鍵是連環境一起帶著走",
+      "code_lines": [
+        "# 舊做法: 只上傳 source_code/",
+        "# 標配做法: 打包 source_code + OS + Runtime + Libs",
+        "$ docker build -t my-ai-app:v1 ."
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "很多人一聽到 Docker 就先卻步",
+        "覺得那是資深後端工程師才碰的硬核工具",
+        "真的嗎，在 2026 年有 AI 輔助的現在",
+        "你根本不必死背指令",
+        "只要聽懂底層邏輯",
+        "剩下的設定檔直接交給 AI 寫就好"
+      ],
+      "spoken_clauses": [
+        "很多人一聽到Docker就先卻步",
+        "覺得那是資深後端工程師才碰的硬核工具",
+        "真的嗎，在二零二六年有AI輔助的現在",
+        "你根本不必死背指令",
+        "只要聽懂底層邏輯",
+        "剩下的設定檔直接交給AI寫就好"
+      ],
+      "spoken_paragraph": "很多人一聽到Docker就先卻步，覺得那是資深後端工程師才碰的硬核工具。真的嗎？在二零二六年有AI輔助的現在，你根本不必死背指令，只要聽懂底層邏輯，剩下的設定檔直接交給AI寫就好！",
+      "visual_title": "2026 年學 Docker 不用背指令",
+      "visual_subtitle": "聽懂底層打包邏輯，繁瑣設定檔直接交給 AI 撰寫",
+      "badge_text": "2026 AI 協作分工",
+      "nodes": [
+        {
+          "label": "破除硬核迷思",
+          "sub": "非後端工程師也能輕鬆上手容器化",
+          "tag": "心態轉換",
+          "metric": "Elixir",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "掌握底層邏輯",
+          "sub": "人類專注看懂環境架構與執行流程",
+          "tag": "人類負責",
+          "metric": "44 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "AI 代寫設定檔",
+          "sub": "不必死背語法讓 AI 直接產出設定",
+          "tag": "AI 負責",
+          "metric": "2026 標配",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂邏輯就能駕馭",
+      "callout_body": "Docker 不再是資深工程師專利，懂原理就能指揮 AI",
+      "code_lines": [
+        "# 人類負責: 確認環境需求與架構邊界",
+        "# AI 負責: 生成 Dockerfile 與 docker-compose.yml",
+        "$ claude 幫我寫好這套專案的 Dockerfile"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "本機能跑為何上線就壞",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "接下來的 8 個章節路線很清楚",
+        "我會先用標準貨櫃幫你建立核心觀念",
+        "再拿一套電商退換貨對帳",
+        "系統手把手實測打包與串接",
+        "n8n，最後橫向比對雲端平台成本跟",
+        "3 個上線前安全防呆",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來的八個章節路線很清楚",
+        "我會先用標準貨櫃幫你建立核心觀念",
+        "再拿一套電商退換貨對帳",
+        "系統手把手實測打包與串接",
+        "N eight N，最後橫向比對雲端平台成本跟",
+        "三個上線前安全防呆",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來的八個章節路線很清楚：我會先用標準貨櫃幫你建立核心觀念，再拿一套電商退換貨對帳系統手把手實測打包與串接N eight N。最後橫向比對雲端平台成本跟三個上線前安全防呆。準備好了嗎？那我們直接開始！",
+      "visual_title": "全片 8 章節實戰學習路線",
+      "visual_subtitle": "從貨櫃觀念、電商系統打包到雲端比價與安全防呆",
+      "badge_text": "8 章節完整攻略",
+      "nodes": [
+        {
+          "label": "用貨櫃秒懂",
+          "sub": "好，先把所有教科書上的虛擬化術語",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "電商對帳工具上線",
+          "sub": "聽完貨櫃觀念，我們直接進真實戰場",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Docker 安裝與設",
+          "sub": "動手前先搞定安裝。不管你用 Mac",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "n8n 多容器自動協",
+          "sub": "前面我們把 Python 轉檔包進了貨櫃",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "學完直接能上線",
+      "callout_body": "觀念建立、實戰打包、成本對比與安全檢查一次帶走",
+      "code_lines": [
+        "01-02 標準貨櫃建立 Docker 核心觀念",
+        "03-05 電商對帳系統打包與串接 n8n",
+        "06-08 雲端平台比價與 3 個安全防呆"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "好，先把所有教科書上的虛擬化術語通通丟一邊",
+        "要搞懂 Docker，你只要想像海運碼頭上的標準貨櫃",
+        "在貨櫃發明以前",
+        "每批貨物大小形狀都不同",
+        "每換一艘船或一輛卡車",
+        "工人就得全部重新搬運、重新固定，超容易出包"
+      ],
+      "spoken_clauses": [
+        "好，先把所有教科書上的虛擬化術語通通丟一邊",
+        "要搞懂Docker，你只要想像海運碼頭上的標準貨櫃",
+        "在貨櫃發明以前",
+        "每批貨物大小形狀都不同",
+        "每換一艘船或一輛卡車",
+        "工人就得全部重新搬運、重新固定，超容易出包"
+      ],
+      "spoken_paragraph": "好，先把所有教科書上的虛擬化術語通通丟一邊！要搞懂Docker，你只要想像海運碼頭上的標準貨櫃。在貨櫃發明以前，每批貨物大小形狀都不同，每換一艘船或一輛卡車，工人就得全部重新搬運、重新固定，超容易出包。",
+      "visual_title": "丟開術語：想像海運碼頭",
+      "visual_subtitle": "沒有標準貨櫃前，每次轉運都得重搬重綁極易出包",
+      "badge_text": "散裝搬運痛點",
+      "nodes": [
+        {
+          "label": "丟開虛擬化術語",
+          "sub": "不背艱澀定義直接從生活場景理解",
+          "tag": "白話切入",
+          "metric": "36 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "散裝貨物難搬",
+          "sub": "每批貨物形狀不同無法統一裝載",
+          "tag": "舊時代",
+          "metric": "5 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "換車換船出包",
+          "sub": "每次轉運都需重新固定耗時易錯",
+          "tag": "高風險",
+          "metric": "5 Forks",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "換載具就得重來",
+      "callout_body": "傳統手動部署就像散裝貨，每換一臺主機就得重裝環境",
+      "code_lines": [
+        "# 無貨櫃時代: 貨物形狀各異 -> 換船重綁 -> 頻頻出包",
+        "# 傳統部署: 套件版本各異 -> 換機重裝 -> 頻頻報錯"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "有了標準貨櫃之後發生什麼事",
+        "不管裡面裝的是生鮮蔬果",
+        "精密儀器還是整套廚房設備",
+        "外面尺寸跟鎖孔全部統一",
+        "只要把貨物跟溫控設備一起封進貨櫃",
+        "不管吊到高雄港還是鹿特丹碼頭",
+        "開箱運作的狀態都一模一樣"
+      ],
+      "spoken_clauses": [
+        "有了標準貨櫃之後發生什麼事",
+        "不管裡面裝的是生鮮蔬果",
+        "精密儀器還是整套廚房設備",
+        "外面尺寸跟鎖孔全部統一",
+        "只要把貨物跟溫控設備一起封進貨櫃",
+        "不管吊到高雄港還是鹿特丹碼頭",
+        "開箱運作的狀態都一模一樣"
+      ],
+      "spoken_paragraph": "有了標準貨櫃之後發生什麼事？不管裡面裝的是生鮮蔬果、精密儀器還是整套廚房設備，外面尺寸跟鎖孔全部統一。只要把貨物跟溫控設備一起封進貨櫃，不管吊到高雄港還是鹿特丹碼頭，開箱運作的狀態都一模一樣！",
+      "visual_title": "標準貨櫃：跨港開箱如一",
+      "visual_subtitle": "外框尺寸與鎖孔統一，連溫控一起封箱隨處無痛吊掛",
+      "badge_text": "跨國跨港一致",
+      "nodes": [
+        {
+          "label": "統一尺寸鎖孔",
+          "sub": "無論內部裝什麼外部介面完全標準化",
+          "tag": "標準規格",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "連溫控一起封",
+          "sub": "生鮮儀器與所需環境全部打包封箱",
+          "tag": "完整封裝",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "跨港狀態一致",
+          "sub": "高雄港到鹿特丹碼頭開箱運作如一",
+          "tag": "零水土不服",
+          "metric": "100% 相同",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "封裝後到哪都穩",
+      "callout_body": "高雄港到鹿特丹碼頭規格相同，開箱狀態 100% 一致",
+      "code_lines": [
+        "# 標準貨櫃規格: 統一外框尺寸 + 統一鎖孔",
+        "# 內部封裝: 貨物 + 專屬溫控設備",
+        "# 結果: 高雄港 === 鹿特丹碼頭"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "Docker 幹的事情跟這個 100% 相同",
+        "它不是隻搬運你的程式碼而已",
+        "而是把你的程式、專屬作業系統層",
+        "Python 版本、中文字型跟所有相依套件",
+        "全部塞進同一個標準貨櫃",
+        "這樣換臺雲端主機才不會水土不服"
+      ],
+      "spoken_clauses": [
+        "Docker幹的事情跟這個百分之一百相同",
+        "它不是隻搬運你的程式碼而已",
+        "而是把你的程式、專屬作業系統層",
+        "Python版本、中文字型跟所有相依套件",
+        "全部塞進同一個標準貨櫃",
+        "這樣換臺雲端主機才不會水土不服"
+      ],
+      "spoken_paragraph": "Docker幹的事情跟這個百分之一百相同。它不是隻搬運你的程式碼而已，而是把你的程式、專屬作業系統層、Python版本、中文字型跟所有相依套件，全部塞進同一個標準貨櫃。這樣換臺雲端主機才不會水土不服！",
+      "visual_title": "Docker 就是軟體標準貨櫃",
+      "visual_subtitle": "不只搬程式碼，連系統層、Python 與字型一併打包",
+      "badge_text": "100% 環境同步",
+      "nodes": [
+        {
+          "label": "核心專案程式",
+          "sub": "自己或 AI 寫好的應用程式原始碼",
+          "tag": "應用層",
+          "metric": "5 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "專屬系統底層",
+          "sub": "打包輕量作業系統層統一執行環境",
+          "tag": "系統層",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "指定 Python",
+          "sub": "鎖定開發時的語言版本與相依套件",
+          "tag": "執行環境",
+          "metric": "0 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "內建中文字型",
+          "sub": "連系統字型與轉檔資源一併封箱",
+          "tag": "系統資源",
+          "metric": "Elixir",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "徹底消除水土不服",
+      "callout_body": "把整套執行條件裝進同一個貨櫃，換主機照樣原樣運行",
+      "code_lines": [
+        "[ Docker 標準貨櫃內部清單 ]",
+        "+ 專案程式碼 + 專屬 Linux 系統層",
+        "+ Python 3.12 + 中文字型 + 全部相依套件"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "順著這個畫面，你就能一口氣分清 Docker",
+        "最常讓人搞混的 3 個名詞",
+        "Dockerfile、Image 映像檔",
+        "還有 Container 容器",
+        "很多人卡關都是把這 3 個混在一起看",
+        "拆開來看其實直覺到不行"
+      ],
+      "spoken_clauses": [
+        "順著這個畫面，你就能一口氣分清Docker",
+        "最常讓人搞混的三個名詞",
+        "Dockerfile、Image映像檔",
+        "還有Container容器",
+        "很多人卡關都是把這三個混在一起看",
+        "拆開來看其實直覺到不行"
+      ],
+      "spoken_paragraph": "順著這個畫面，你就能一口氣分清Docker最常讓人搞混的三個名詞：Dockerfile、Image映像檔，還有Container容器。很多人卡關都是把這三個混在一起看，拆開來看其實直覺到不行。",
+      "visual_title": "一次分清 Docker 3 大名詞",
+      "visual_subtitle": "拆開 Dockerfile、Image 與 Container，觀念立刻變直覺",
+      "badge_text": "3 個核心名詞",
+      "nodes": [
+        {
+          "label": "Dockerfile",
+          "sub": "記錄系統與套件安裝步驟的裝箱清單",
+          "tag": "名詞 1",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Image 映像檔",
+          "sub": "照清單打包完成並封條凍結的模板",
+          "tag": "名詞 2",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Container 容器",
+          "sub": "吊上碼頭插電開門實際運作的活體",
+          "tag": "名詞 3",
+          "metric": "Elixir",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆開看超直覺",
+      "callout_body": "不再把清單、模板與活體混為一談，看懂就能流暢操作",
+      "code_lines": [
+        "Dockerfile  --(docker build)-->  Image 映像檔",
+        "Image 映像檔 --(docker run)--->  Container 容器"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第 1 個叫 Dockerfile",
+        "它就是一張純文字的裝箱清單",
+        "上面白紙黑字寫清楚",
+        "底層先鋪哪一版 Linux 系統",
+        "接著裝哪些中文字型",
+        "再把程式碼放進哪個資料夾",
+        "最後開機要執行哪一行啟動指令"
+      ],
+      "spoken_clauses": [
+        "第一個叫Dockerfile",
+        "它就是一張純文字的裝箱清單",
+        "上面白紙黑字寫清楚",
+        "底層先鋪哪一版Linux系統",
+        "接著裝哪些中文字型",
+        "再把程式碼放進哪個資料夾",
+        "最後開機要執行哪一行啟動指令"
+      ],
+      "spoken_paragraph": "第一個叫Dockerfile，它就是一張純文字的裝箱清單。上面白紙黑字寫清楚：底層先鋪哪一版Linux系統、接著裝哪些中文字型、再把程式碼放進哪個資料夾。最後開機要執行哪一行啟動指令。",
+      "visual_title": "Dockerfile：純文字裝箱清單",
+      "visual_subtitle": "白紙黑字寫明底層系統、字型、檔案路徑與啟動指令",
+      "badge_text": "名詞 1 / 裝箱清單",
+      "nodes": [
+        {
+          "label": "指定底層系統",
+          "sub": "用 FROM 決定先鋪哪一版 Linux 系統",
+          "tag": "第 1",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "安裝中文字型",
+          "sub": "寫明所需字型與所有相依套件清單",
+          "tag": "第 2",
+          "metric": "Elixir",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "複製專案程式",
+          "sub": "將本機程式碼放進貨櫃指定資料夾",
+          "tag": "第 3",
+          "metric": "44 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "設定啟動指令",
+          "sub": "定義容器開機後要執行的啟動命令",
+          "tag": "第 4",
+          "metric": "36 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "步驟全部透明化",
+      "callout_body": "把手動敲過的安裝步驟寫成清單，以後全自動照表施工",
+      "code_lines": [
+        "FROM python:3.12-slim",
+        "RUN apt-get update && apt-get install -y fonts-noto-cjk",
+        "COPY . /app",
+        "CMD python /app/main.py"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "當你照著這張清單跑一次打包指令",
+        "就會產出第 2 個主角：Image 映像檔",
+        "你可以把它想成已經封箱貼好封條",
+        "隨時準備出海的標準貨櫃模板",
+        "這個模板是唯讀的",
+        "裡面每一顆螺絲跟套件版本都被永久凍結起來了"
+      ],
+      "spoken_clauses": [
+        "當你照著這張清單跑一次打包指令",
+        "就會產出第兩個主角：Image映像檔",
+        "你可以把它想成已經封箱貼好封條",
+        "隨時準備出海的標準貨櫃模板",
+        "這個模板是唯讀的",
+        "裡面每一顆螺絲跟套件版本都被永久凍結起來了"
+      ],
+      "spoken_paragraph": "當你照著這張清單跑一次打包指令，就會產出第兩個主角：Image映像檔。你可以把它想成已經封箱貼好封條、隨時準備出海的標準貨櫃模板。這個模板是唯讀的，裡面每一顆螺絲跟套件版本都被永久凍結起來了！",
+      "visual_title": "Image 映像檔：唯讀貨櫃模板",
+      "visual_subtitle": "照清單打包後貼上封條，所有套件版本永久凍結",
+      "badge_text": "名詞 2 / 唯讀模板",
+      "nodes": [
+        {
+          "label": "執行打包指令",
+          "sub": "照著 Dockerfile 清單自動組裝環境",
+          "tag": "Build",
+          "metric": "Elixir",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "產出唯讀模板",
+          "sub": "封箱貼封條隨時準備出海的標準件",
+          "tag": "Image",
+          "metric": "44 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "凍結套件版本",
+          "sub": "每顆螺絲與版本鎖定不再意外漂移",
+          "tag": "零漂移",
+          "metric": "36 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "版本永久凍結封存",
+      "callout_body": "產出唯讀貨櫃模板，確保每次出海的環境一顆螺絲不差",
+      "code_lines": [
+        "$ docker build -t reconcile-app:1.0 .",
+        "=> exporting to image",
+        "=> naming to docker.io/library/reconcile-app:1.0"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "那第 3 個 Container 容器又是什麼",
+        "很簡單，就是把那個封好的貨櫃真正吊到雲端碼頭",
+        "插上電源開門運作的活體狀態",
+        "同一份 Image 映像檔",
+        "你想在本機開 1 個容器測試",
+        "或上線時同時開 5 個容器分流都行"
+      ],
+      "spoken_clauses": [
+        "那第三個Container容器又是什麼",
+        "很簡單，就是把那個封好的貨櫃真正吊到雲端碼頭",
+        "插上電源開門運作的活體狀態",
+        "同一份Image映像檔",
+        "你想在本機開一個容器測試",
+        "或上線時同時開五個容器分流都行"
+      ],
+      "spoken_paragraph": "那第三個Container容器又是什麼？很簡單，就是把那個封好的貨櫃真正吊到雲端碼頭、插上電源開門運作的活體狀態！同一份Image映像檔，你想在本機開一個容器測試，或上線時同時開五個容器分流都行。",
+      "visual_title": "Container 容器：通電運作活體",
+      "visual_subtitle": "同一份映像檔可本機單開測試，也能雲端 5 開分流",
+      "badge_text": "名詞 3 / 運作活體",
+      "nodes": [
+        {
+          "label": "吊上碼頭通電",
+          "sub": "啟動映像檔進入實際運作的活體狀態",
+          "tag": "Container",
+          "metric": "44 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "本機單開測試",
+          "sub": "在自己電腦開 1 個容器安心驗證功能",
+          "tag": "開發測試",
+          "metric": "1 個容器",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "雲端多開分流",
+          "sub": "上線後用同份模板同時開 5 個分流",
+          "tag": "彈性擴展",
+          "metric": "5 個容器",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一份模板彈性多開",
+      "callout_body": "映像檔是靜態模板，容器則是插電開門接流量的活體",
+      "code_lines": [
+        "$ docker run -d --name test-1 reconcile-app:1.0",
+        "$ docker compose up -d --scale app=5",
+        "# 1 份映像檔可彈性開啟 1~5 個容器"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "用貨櫃秒懂 Docker",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "warning",
+      "clauses": [
+        "還有一點對 AI 寫程式超級友善",
+        "每個容器彼此都是徹底隔離的",
+        "就算你在測試時不小心把某個容器整個玩爛了",
+        "直接刪掉，3 秒鐘就能拿同份映像檔再開一個全新的",
+        "完全不會把你的本機電腦搞得一團亂"
+      ],
+      "spoken_clauses": [
+        "還有一點對AI寫程式超級友善",
+        "每個容器彼此都是徹底隔離的",
+        "就算你在測試時不小心把某個容器整個玩爛了",
+        "直接刪掉，三秒鐘就能拿同份映像檔再開一個全新的",
+        "完全不會把你的本機電腦搞得一團亂"
+      ],
+      "spoken_paragraph": "還有一點對AI寫程式超級友善：每個容器彼此都是徹底隔離的。就算你在測試時不小心把某個容器整個玩爛了，直接刪掉、三秒鐘就能拿同份映像檔再開一個全新的，完全不會把你的本機電腦搞得一團亂！",
+      "visual_title": "徹底隔離：玩爛 3 秒重開",
+      "visual_subtitle": "容器互不幹擾也不汙染本機，AI 實驗最安心的安全網",
+      "badge_text": "3 秒重建全新容器",
+      "nodes": [
+        {
+          "label": "容器徹底隔離",
+          "sub": "每個容器獨立運作彼此不互相汙染",
+          "tag": "環境隔離",
+          "metric": "36 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "玩爛直接刪掉",
+          "sub": "測試把套件改壞不用苦苦手動還原",
+          "tag": "零負擔",
+          "metric": "5 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "3 秒重開全新",
+          "sub": "拿同份唯讀映像檔瞬間長出乾淨環境",
+          "tag": "極速重建",
+          "metric": "3 秒重啟",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零汙染安心試錯",
+      "callout_body": "環境玩壞直接砍掉重開，本機電腦永遠維持乾乾淨淨",
+      "code_lines": [
+        "$ docker rm -f broken-container",
+        "$ docker run -d --name fresh-app reconcile-app:1.0",
+        "# 3 秒原地重建，本機零殘留"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Docker, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "聽完貨櫃觀念，我們直接進真實戰場",
+        "這次貫穿全片的實測案例",
+        "是我幫電商情境打造的",
+        "一套退換貨自動對帳與中文 PDF 折讓單系統",
+        "只要每天匯入訂單 CSV 跟退貨表單",
+        "系統就會自動核對金額並產出正式單據"
+      ],
+      "spoken_clauses": [
+        "聽完貨櫃觀念，我們直接進真實戰場",
+        "這次貫穿全片的實測案例",
+        "是我幫電商情境打造的",
+        "一套退換貨自動對帳與中文PDF折讓單系統",
+        "只要每天匯入訂單CSV跟退貨表單",
+        "系統就會自動核對金額並產出正式單據"
+      ],
+      "spoken_paragraph": "聽完貨櫃觀念，我們直接進真實戰場！這次貫穿全片的實測案例，是我幫電商情境打造的一套退換貨自動對帳與中文PDF折讓單系統。只要每天匯入訂單CSV跟退貨表單，系統就會自動核對金額並產出正式單據。",
+      "visual_title": "實測案例：電商對帳折讓系統",
+      "visual_subtitle": "匯入訂單 CSV 與退貨表單，自動核對並產出中文 PDF",
+      "badge_text": "貫穿全片實測案例",
+      "nodes": [
+        {
+          "label": "匯入訂單 CSV",
+          "sub": "每天讀入電商訂單與退貨表單資料",
+          "tag": "Step 1",
+          "metric": "5 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自動核對金額",
+          "sub": "比對原訂單與退貨明細計算折讓額",
+          "tag": "Step 2",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "產出中文 PDF",
+          "sub": "自動排版生成正式繁體中文折讓單",
+          "tag": "Step 3",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實商業流程拆解",
+      "callout_body": "從日常電商對帳與開立折讓單出發，完整還原上線挑戰",
+      "code_lines": [
+        "# 每日自動化流程",
+        "orders.csv + returns.csv -> 自動核對金額",
+        "-> 產出繁體中文 PDF 折讓單"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "這套系統的架構其實很貼近大家日常想做的專案",
+        "中間是 Python 後端負責讀檔轉成 PDF",
+        "底下連著 PostgreSQL 資料庫存對帳紀錄",
+        "最外面還會",
+        "透過 n8n 把結果自動發通知給會計跟客服確認"
+      ],
+      "spoken_clauses": [
+        "這套系統的架構其實很貼近大家日常想做的專案",
+        "中間是Python後端負責讀檔轉成PDF",
+        "底下連著PostgreSQL資料庫存對帳紀錄",
+        "最外面還會",
+        "透過N eight N把結果自動發通知給會計跟客服確認"
+      ],
+      "spoken_paragraph": "這套系統的架構其實很貼近大家日常想做的專案：中間是Python後端負責讀檔轉成PDF，底下連著PostgreSQL資料庫存對帳紀錄，最外面還會透過N eight N把結果自動發通知給會計跟客服確認。",
+      "visual_title": "三層實戰架構一次看懂",
+      "visual_subtitle": "Python 轉檔、PostgreSQL 存紀錄，串接 n8n 發通知",
+      "badge_text": "典型三層自動化架構",
+      "nodes": [
+        {
+          "label": "Python 後端",
+          "sub": "負責讀取表單、核對金額與轉出 PDF",
+          "tag": "運算核心",
+          "metric": "5 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "PostgreSQL",
+          "sub": "保存每筆退換貨對帳明細與歷史紀錄",
+          "tag": "資料庫",
+          "metric": "0 ★",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "n8n 自動通知",
+          "sub": "完成後主動推送單據給會計與客服",
+          "tag": "流程串接",
+          "metric": "0 Forks",
+          "icon": "n8n",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "貼近日常真實需求",
+      "callout_body": "後端處理、資料庫儲存加上自動化通知，標準多服務組合",
+      "code_lines": [
+        "[Python 後端] 讀檔計算 + 生成中文 PDF",
+        "  |-- 寫入對帳紀錄 --> [PostgreSQL]",
+        "  |-- 觸發通知確認 --> [n8n] -> 會計/客服"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "老實說，我在自己的 Mac 上用 Claude Code",
+        "寫完這整套程式只花了 40 分鐘",
+        "本機丟進 500 筆模擬退貨資料",
+        "不到 2 秒就生出排版超漂亮的繁體中文折讓單",
+        "資料庫寫入也完全沒問題"
+      ],
+      "spoken_clauses": [
+        "老實說，我在自己的Mac上用Claude Code",
+        "寫完這整套程式只花了四十分鐘",
+        "本機丟進五百筆模擬退貨資料",
+        "不到兩秒就生出排版超漂亮的繁體中文折讓單",
+        "資料庫寫入也完全沒問題"
+      ],
+      "spoken_paragraph": "老實說，我在自己的Mac上用Claude Code寫完這整套程式只花了四十分鐘！本機丟進五百筆模擬退貨資料，不到兩秒就生出排版超漂亮的繁體中文折讓單，資料庫寫入也完全沒問題。",
+      "visual_title": "Mac 本機實測：40 分鐘搞定",
+      "visual_subtitle": "Claude Code 快速開發，500 筆資料不到 2 秒跑完",
+      "badge_text": "40 分鐘完成開發",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "在 Mac 本機花 40 分鐘寫完整套系統",
+          "tag": "極速開發",
+          "metric": "40 分鐘",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "500 筆 2 秒完",
+          "sub": "匯入模擬退貨單瞬間生出中文 PDF",
+          "tag": "本機效能",
+          "metric": "< 2 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "寫入資料庫正常",
+          "sub": "對帳明細在 Mac 本機寫入零報錯",
+          "tag": "驗證通過",
+          "metric": "100% 成功",
+          "icon": "postgresql",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "本機表現近乎完美",
+      "callout_body": "排版漂亮、速度飛快、寫庫順利，讓人誤以為能直接上線",
+      "code_lines": [
+        "$ python reconcile.py --input mock_500_returns.csv",
+        "Processed 500 records in 1.84s",
+        "Generated PDF & saved to PostgreSQL OK"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "結果我故意不用 Docker",
+        "直接把程式碼上傳到一臺剛開好的",
+        "Ubuntu 雲端主機試跑",
+        "精彩的事就來了",
+        "第 1 個翻車現場：程式雖然成功轉出 PDF",
+        "但點開一看",
+        "上面所有的品名跟買家姓名竟然全變成空心方塊"
+      ],
+      "spoken_clauses": [
+        "結果我故意不用Docker",
+        "直接把程式碼上傳到一臺剛開好的",
+        "Ubuntu雲端主機試跑",
+        "精彩的事就來了",
+        "第一個翻車現場：程式雖然成功轉出PDF",
+        "但點開一看",
+        "上面所有的品名跟買家姓名竟然全變成空心方塊"
+      ],
+      "spoken_paragraph": "結果我故意不用Docker，直接把程式碼上傳到一臺剛開好的Ubuntu雲端主機試跑，精彩的事就來了！第一個翻車現場：程式雖然成功轉出PDF，但點開一看，上面所有的品名跟買家姓名竟然全變成空心方塊！",
+      "visual_title": "翻車現場 1：中文全變方塊",
+      "visual_subtitle": "裸傳程式碼到全新 Ubuntu 主機，PDF 品名姓名變亂碼",
+      "badge_text": "翻車現場 #1",
+      "nodes": [
+        {
+          "label": "裸傳雲端主機",
+          "sub": "跳過 Docker 直接上傳程式碼到",
+          "tag": "無容器化",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "表面成功轉檔",
+          "sub": "腳本順利跑完並輸出 PDF 檔案",
+          "tag": "假性成功",
+          "metric": "Elixir",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "中文全變方塊",
+          "sub": "品名與買家姓名全變成空心豆腐塊",
+          "tag": "災難 1",
+          "metric": "44 ★",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "有產檔卻完全不能用",
+      "callout_body": "程式沒當機卻印出滿頁空心方塊，上線交付直接出大包",
+      "code_lines": [
+        "$ scp -r ./app ubuntu@cloud-vm:/srv/app",
+        "$ ssh ubuntu@cloud-vm 'python3 /srv/app/reconcile.py'",
+        "# 結果 PDF 顯示: 品名 □□□□  買家 □□□"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼變成一堆豆腐塊",
+        "因為我的 Mac 內建早就裝好繁體中文字型",
+        "Python 轉檔工具順手就抓來用了",
+        "但雲端這臺精簡版 Linux",
+        "主機根本連一顆中文字型都沒裝",
+        "而且它連轉檔用的系統繪圖函式庫都少了好幾個"
+      ],
+      "spoken_clauses": [
+        "為什麼變成一堆豆腐塊",
+        "因為我的Mac內建早就裝好繁體中文字型",
+        "Python轉檔工具順手就抓來用了",
+        "但雲端這臺精簡版Linux",
+        "主機根本連一顆中文字型都沒裝",
+        "而且它連轉檔用的系統繪圖函式庫都少了好幾個"
+      ],
+      "spoken_paragraph": "為什麼變成一堆豆腐塊？因為我的Mac內建早就裝好繁體中文字型，Python轉檔工具順手就抓來用了。但雲端這臺精簡版Linux主機根本連一顆中文字型都沒裝，而且它連轉檔用的系統繪圖函式庫都少了好幾個！",
+      "visual_title": "豆腐塊元兇：本機雲端差異",
+      "visual_subtitle": "Mac 內建繁中字型與繪圖庫，精簡 Linux 主機全數缺席",
+      "badge_text": "系統資源嚴重缺漏",
+      "nodes": [
+        {
+          "label": "Mac 內建字型",
+          "sub": "Python 轉檔時直接呼叫本機繁中字體",
+          "tag": "本機環境",
+          "metric": "Elixir",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "Linux 零字型",
+          "sub": "精簡版雲端主機連一顆中文字型都無",
+          "tag": "雲端缺口",
+          "metric": "0 顆字型",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "缺少繪圖函式庫",
+          "sub": "連 PDF 轉檔依賴的底層系統庫都漏裝",
+          "tag": "隱藏依賴",
+          "metric": "36 Forks",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "本機暗藏免費福利",
+      "callout_body": "Mac 早就幫你裝好字型與函式庫，精簡伺服器卻一片空白",
+      "code_lines": [
+        "# Mac 本機: 內建繁中字型 + 完整系統繪圖庫",
+        "# Ubuntu 精簡版: 0 顆中文字型 + 缺繪圖函式庫",
+        "$ fc-list :lang=zh   # 輸出完全空白"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "好，我手動補裝完字型",
+        "以為過關了吧，馬上迎來第 2 個雷",
+        "程式一嘗試寫入對帳明細就直接當機",
+        "噴出資料庫連線驅動跟",
+        "PostgreSQL 版本不合的錯誤",
+        "原來我本機跑的是 16 版",
+        "雲端主機預設卻裝了舊版 14"
+      ],
+      "spoken_clauses": [
+        "好，我手動補裝完字型",
+        "以為過關了吧，馬上迎來第兩個雷",
+        "程式一嘗試寫入對帳明細就直接當機",
+        "噴出資料庫連線驅動跟",
+        "PostgreSQL版本不合的錯誤",
+        "原來我本機跑的是十六版",
+        "雲端主機預設卻裝了舊版十四"
+      ],
+      "spoken_paragraph": "好，我手動補裝完字型，以為過關了吧？馬上迎來第兩個雷！程式一嘗試寫入對帳明細就直接當機，噴出資料庫連線驅動跟PostgreSQL版本不合的錯誤。原來我本機跑的是十六版，雲端主機預設卻裝了舊版十四！",
+      "visual_title": "翻車現場 2：資料庫版本炸裂",
+      "visual_subtitle": "補完字型再爆新雷，本機 PostgreSQL 16 對撞雲端 14",
+      "badge_text": "翻車現場 #2",
+      "nodes": [
+        {
+          "label": "補完字型遇新雷",
+          "sub": "剛修好 PDF 亂碼，寫庫立刻直接當機",
+          "tag": "連鎖翻車",
+          "metric": "第 2 個雷",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "本機 16",
+          "sub": "開發環境安裝最新版 PostgreSQL 16",
+          "tag": "開發端",
+          "metric": "PG 16",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "雲端預設 14",
+          "sub": "伺服器預設舊版導致驅動不相容噴錯",
+          "tag": "上線端",
+          "metric": "PG 14",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "版本對撞立刻當機",
+      "callout_body": "手動補環境永遠補不完，資料庫差兩個大版直接噴錯罷工",
+      "code_lines": [
+        "psycopg.errors.FeatureNotSupported: version mismatch",
+        "# 本機 PostgreSQL: v16.x",
+        "# 雲端預設安裝: PostgreSQL v14.x"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這還沒完喔",
+        "更坑的是這臺雲端主機上同時掛了另一個舊專案",
+        "我如果硬把系統裡的 Python 跟資料庫升級",
+        "舊服務說不定跟著一起掛掉",
+        "這種牽一髮動全身的依賴地獄",
+        "正是沒用容器隔離時最可怕的日常"
+      ],
+      "spoken_clauses": [
+        "這還沒完喔",
+        "更坑的是這臺雲端主機上同時掛了另一個舊專案",
+        "我如果硬把系統裡的Python跟資料庫升級",
+        "舊服務說不定跟著一起掛掉",
+        "這種牽一髮動全身的依賴地獄",
+        "正是沒用容器隔離時最可怕的日常"
+      ],
+      "spoken_paragraph": "這還沒完喔！更坑的是這臺雲端主機上同時掛了另一個舊專案，我如果硬把系統裡的Python跟資料庫升級，舊服務說不定跟著一起掛掉。這種牽一髮動全身的依賴地獄，正是沒用容器隔離時最可怕的日常。",
+      "visual_title": "共用主機引發的依賴地獄",
+      "visual_subtitle": "升級系統套件恐牽連同臺主機舊服務崩潰",
+      "badge_text": "上線痛點實錄",
+      "nodes": [
+        {
+          "label": "共用雲端主機",
+          "sub": "新對帳工具與舊專案擠同臺機器",
+          "tag": "架構風險",
+          "metric": "36 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "Python版本衝突",
+          "sub": "硬升系統版本恐讓舊程式碼報錯",
+          "tag": "依賴打架",
+          "metric": "5 ★",
+          "icon": "python",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫連動風險",
+          "sub": "共用資料庫升級可能影響既有服務",
+          "tag": "高危操作",
+          "metric": "5 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏容器隔離",
+          "sub": "少了獨立沙盒導致日常維運踩雷",
+          "tag": "根本病因",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "牽一髮動全身",
+      "callout_body": "缺乏容器隔離時，共用環境升級隨時拖垮舊專案。",
+      "code_lines": [
+        "$ python3 --version  # 舊服務綁定舊版系統環境",
+        "$ sudo apt upgrade python3  # 恐引發舊專案連鎖異常"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "電商對帳工具上線災難",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "看到這裡你就完全懂了吧",
+        "本機能跑、上線就壞",
+        "從來不是什麼運氣或玄學",
+        "純粹是兩臺機器在字型",
+        "底層套件跟資料庫版本上根本對不上",
+        "接下來，我們就把這套電商對帳系統正式裝進",
+        "Docker 貨櫃吧"
+      ],
+      "spoken_clauses": [
+        "看到這裡你就完全懂了吧",
+        "本機能跑、上線就壞",
+        "從來不是什麼運氣或玄學",
+        "純粹是兩臺機器在字型",
+        "底層套件跟資料庫版本上根本對不上",
+        "接下來，我們就把這套電商對帳系統正式裝進",
+        "Docker貨櫃吧"
+      ],
+      "spoken_paragraph": "看到這裡你就完全懂了吧？本機能跑、上線就壞，從來不是什麼運氣或玄學，純粹是兩臺機器在字型、底層套件跟資料庫版本上根本對不上。接下來，我們就把這套電商對帳系統正式裝進Docker貨櫃吧！",
+      "visual_title": "本機正常上線壞的真相",
+      "visual_subtitle": "不是玄學，純粹是兩臺機器底層環境對不上",
+      "badge_text": "環境差異拆解",
+      "nodes": [
+        {
+          "label": "繁中字型缺失",
+          "sub": "雲端主機缺少本機預裝中文字體",
+          "tag": "差異1",
+          "metric": "5 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "底層套件落差",
+          "sub": "兩端作業系統轉檔函式庫不一致",
+          "tag": "差異2",
+          "metric": "5 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "資料庫版本不同",
+          "sub": "本機與雲端資料庫規格無法對齊",
+          "tag": "差異3",
+          "metric": "0 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "Docker貨櫃封裝",
+          "sub": "打包一致執行環境徹底告別玄學",
+          "tag": "解方啟動",
+          "metric": "0 Forks",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "正式裝箱上貨櫃",
+      "callout_body": "把對帳系統與依賴一起封進 Docker，根治環境落差。",
+      "code_lines": [
+        "# 本機環境：Python 3.12 + 繁中字型 + 對應資料庫",
+        "# 雲端主機：字型缺失 + 套件舊版 -> 轉檔直接報錯"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Docker",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "動手前先搞定安裝",
+        "不管你用 Mac 還是 Windows",
+        "直接下載 Docker Desktop",
+        "點幾下 3 分鐘就裝好",
+        "如果你還在猶豫",
+        "官方 Docker Learn 甚至內建瀏覽器終端機",
+        "不用裝軟體也能先線上試玩"
+      ],
+      "spoken_clauses": [
+        "動手前先搞定安裝",
+        "不管你用Mac還是Windows",
+        "直接下載Docker Desktop",
+        "點幾下三分鐘就裝好",
+        "如果你還在猶豫",
+        "官方Docker Learn甚至內建瀏覽器終端機",
+        "不用裝軟體也能先線上試玩"
+      ],
+      "spoken_paragraph": "動手前先搞定安裝。不管你用Mac還是Windows，直接下載Docker Desktop，點幾下三分鐘就裝好！如果你還在猶豫，官方Docker Learn甚至內建瀏覽器終端機，不用裝軟體也能先線上試玩。",
+      "visual_title": "3分鐘搞定Docker安裝",
+      "visual_subtitle": "雙平台桌面版快速裝好，也能免安裝線上試玩",
+      "badge_text": "新手零門檻起步",
+      "nodes": [
+        {
+          "label": "Docker桌面版",
+          "sub": "圖形化介面點幾下 3 分鐘安裝完成",
+          "tag": "本機安裝",
+          "metric": "3分鐘",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "Mac與Win支援",
+          "sub": "兩大常見作業系統皆可直接下載",
+          "tag": "跨平台",
+          "metric": "0 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "Docker Learn",
+          "sub": "官方內建瀏覽器終端機免裝軟體",
+          "tag": "線上沙盒",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "官方實作指南",
+          "sub": "搭配概念影片與互動步驟無痛上手",
+          "tag": "學習資源",
+          "metric": "Elixir",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先試玩再安裝",
+      "callout_body": "桌面版點幾下就好，官方瀏覽器終端機也能馬上體驗。",
+      "code_lines": [
+        "# 方式 1：下載 Docker Desktop（Mac / Windows 3 分鐘裝好）",
+        "# 方式 2：開啟官方 Docker Learn 瀏覽器終端機線上試玩"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝好之後打開終端機",
+        "輸入 docker version 看到版本號碼跳出來",
+        "就代表貨櫃碼頭已經在你電腦上準備就緒了",
+        "記住喔",
+        "接下來你完全不需要自己從零手刻 Dockerfile",
+        "我們直接叫 AI 幫我們寫"
+      ],
+      "spoken_clauses": [
+        "裝好之後打開終端機",
+        "輸入docker version看到版本號碼跳出來",
+        "就代表貨櫃碼頭已經在你電腦上準備就緒了",
+        "記住喔",
+        "接下來你完全不需要自己從零手刻Dockerfile",
+        "我們直接叫AI幫我們寫"
+      ],
+      "spoken_paragraph": "裝好之後打開終端機，輸入docker version看到版本號碼跳出來，就代表貨櫃碼頭已經在你電腦上準備就緒了。記住喔，接下來你完全不需要自己從零手刻Dockerfile，我們直接叫AI幫我們寫！",
+      "visual_title": "驗證環境並交給AI寫檔",
+      "visual_subtitle": "跑完版本指令即就緒，不必從零手刻Dockerfile",
+      "badge_text": "終端機驗收就緒",
+      "nodes": [
+        {
+          "label": "docker version",
+          "sub": "打開終端機確認引擎版本號碼跳出",
+          "tag": "步驟1",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "貨櫃碼頭就緒",
+          "sub": "確認本機已具備建立與跑容器能力",
+          "tag": "步驟2",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "免手刻設定檔",
+          "sub": "不用死背語法從空白檔慢慢敲字",
+          "tag": "省時心法",
+          "metric": "Elixir",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "AI代寫清單",
+          "sub": "直接交由 AI 依專案需求產出設定",
+          "tag": "實戰流程",
+          "metric": "44 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕從零手刻",
+      "callout_body": "碼頭建好後，裝箱清單直接交給 AI 精準代寫。",
+      "code_lines": [
+        "$ docker version",
+        "Client: Docker Engine - Community",
+        "Server: Docker Desktop (Ready)"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "但這裡有個超關鍵的心法",
+        "千萬不要只丟一句幫我寫",
+        "Dockerfile 給 Claude Code 或 Codex",
+        "你要當的是裝箱監工",
+        "把剛剛我們踩過的坑用 3",
+        "句精準白話直接寫進指令裡",
+        "AI 產出的品質才會一次到位"
+      ],
+      "spoken_clauses": [
+        "但這裡有個超關鍵的心法",
+        "千萬不要只丟一句幫我寫",
+        "Dockerfile給Claude Code或Codex",
+        "你要當的是裝箱監工",
+        "把剛剛我們踩過的坑用三",
+        "句精準白話直接寫進指令裡",
+        "AI產出的品質才會一次到位"
+      ],
+      "spoken_paragraph": "但這裡有個超關鍵的心法：千萬不要只丟一句幫我寫Dockerfile給Claude Code或Codex！你要當的是裝箱監工，把剛剛我們踩過的坑用三句精準白話直接寫進指令裡，AI產出的品質才會一次到位。",
+      "visual_title": "化身監工下3句精準指令",
+      "visual_subtitle": "把踩過的坑轉成白話規格，AI一次就寫到位",
+      "badge_text": "AI協作核心心法",
+      "nodes": [
+        {
+          "label": "拒丟模糊指令",
+          "sub": "別只說幫我寫 Dockerfile 讓 AI 亂猜",
+          "tag": "避坑重點",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "適合掃描整個專案結構產出設定檔",
+          "tag": "主力工具",
+          "metric": "Elixir",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex協作",
+          "sub": "同樣吃明確規格，給足條件才精準",
+          "tag": "協作工具",
+          "metric": "44 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "3句白話規格",
+          "sub": "把剛剛踩過的環境坑直接寫進提示詞",
+          "tag": "關鍵技法",
+          "metric": "3句到位",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "當好裝箱監工",
+      "callout_body": "不丟一句空泛指令，寫明限制條件品質立刻翻倍。",
+      "code_lines": [
+        "# NG 指令：幫我寫一個 Dockerfile",
+        "# OK 指令：用 3 句白話寫明 Python 版本、字型與依賴"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "實際怎麼下指令",
+        "我就直接對著電商對帳專案開 Claude Code 說",
+        "請幫這個 Python 3.12 專案產生 Dockerfile",
+        "裡面必須安裝繁體中文字型與 PDF 轉檔依賴",
+        "還要順便寫好啟動設定檔"
+      ],
+      "spoken_clauses": [
+        "實際怎麼下指令",
+        "我就直接對著電商對帳專案開Claude Code說",
+        "請幫這個Python三點一二專案產生Dockerfile",
+        "裡面必須安裝繁體中文字型與PDF轉檔依賴",
+        "還要順便寫好啟動設定檔"
+      ],
+      "spoken_paragraph": "實際怎麼下指令？我就直接對著電商對帳專案開Claude Code說：請幫這個Python三點一二專案產生Dockerfile，裡面必須安裝繁體中文字型與PDF轉檔依賴，還要順便寫好啟動設定檔。",
+      "visual_title": "對帳專案實戰指令示範",
+      "visual_subtitle": "一次交代Python 3.12、繁中字型與PDF轉檔依賴",
+      "badge_text": "Claude Code實戰",
+      "nodes": [
+        {
+          "label": "Python 3.12",
+          "sub": "明確鎖定專案執行所需的程式版本",
+          "tag": "條件1",
+          "metric": "Elixir",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "繁體中文字型",
+          "sub": "指定容器內必裝字體避免 PDF 亂碼",
+          "tag": "條件2",
+          "metric": "44 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "PDF轉檔依賴",
+          "sub": "將底層轉檔函式庫一併寫入清單",
+          "tag": "條件3",
+          "metric": "36 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "順寫啟動設定",
+          "sub": "要求 Claude Code 同步補齊測試設定",
+          "tag": "一步到位",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "條件一次寫滿",
+      "callout_body": "把語言版本、字型與啟動檔要求打包在同一段指令。",
+      "code_lines": [
+        "$ claude",
+        "> 請幫這個 Python 3.12 專案產生 Dockerfile",
+        "> 必裝繁體中文字型與 PDF 轉檔依賴，並附啟動設定檔"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "不到 15 秒",
+        "Claude Code 就把整個專案資料夾掃描完畢",
+        "自動幫我建好了 3 個關鍵檔案",
+        "Dockerfile 裝箱清單",
+        "過濾垃圾檔用的 .dockerignore",
+        "還有一份給單機測試用的啟動設定檔"
+      ],
+      "spoken_clauses": [
+        "不到十五秒",
+        "Claude Code就把整個專案資料夾掃描完畢",
+        "自動幫我建好了三個關鍵檔案",
+        "Dockerfile裝箱清單",
+        "過濾垃圾檔用的.dockerignore",
+        "還有一份給單機測試用的啟動設定檔"
+      ],
+      "spoken_paragraph": "不到十五秒，Claude Code就把整個專案資料夾掃描完畢，自動幫我建好了三個關鍵檔案：Dockerfile裝箱清單、過濾垃圾檔用的.dockerignore，還有一份給單機測試用的啟動設定檔！",
+      "visual_title": "15秒自動生出3個關鍵檔",
+      "visual_subtitle": "掃完專案資料夾，裝箱清單與過濾設定一次齊全",
+      "badge_text": "15秒極速產出",
+      "nodes": [
+        {
+          "label": "15秒掃描專案",
+          "sub": "Claude Code 自動讀懂資料夾架構",
+          "tag": "實測速度",
+          "metric": "15秒內",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Dockerfile",
+          "sub": "完整記錄環境版本與字型裝箱清單",
+          "tag": "檔案1",
+          "metric": "36 Forks",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": ".dockerignore",
+          "sub": "打包前自動濾掉垃圾檔與多餘快取",
+          "tag": "檔案2",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "單機啟動設定",
+          "sub": "一鍵啟動本機測試用的組態設定檔",
+          "tag": "檔案3",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三檔自動就位",
+      "callout_body": "不到 15 秒完成掃描與建檔，省去繁瑣手動配置。",
+      "code_lines": [
+        "├── Dockerfile          # 裝箱與依賴安裝清單",
+        "├── .dockerignore       # 過濾垃圾與暫存檔",
+        "└── docker-compose.yml  # 單機測試啟動設定檔"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "雖然是 AI 寫的但我們還是要會用肉眼驗收 3 個重點",
+        "第 1，看底層有沒有鎖定輕量版 Python 3.12",
+        "第 2，確認指令裡有把繁中字型寫進去",
+        "第 3，確認暫存檔跟密碼檔都有被排除掉"
+      ],
+      "spoken_clauses": [
+        "雖然是AI寫的但我們還是要會用肉眼驗收三個重點",
+        "第一，看底層有沒有鎖定輕量版Python三點一二",
+        "第兩，確認指令裡有把繁中字型寫進去",
+        "第三，確認暫存檔跟密碼檔都有被排除掉"
+      ],
+      "spoken_paragraph": "雖然是AI寫的，但我們還是要會用肉眼驗收三個重點！第一，看底層有沒有鎖定輕量版Python三點一二。第兩，確認指令裡有把繁中字型寫進去。第三，確認暫存檔跟密碼檔都有被排除掉。",
+      "visual_title": "AI寫完必做3大肉眼驗收",
+      "visual_subtitle": "驗收基底版本、字型安裝與敏感密碼檔排除",
+      "badge_text": "上線前安全檢查",
+      "nodes": [
+        {
+          "label": "輕量Python基底",
+          "sub": "確認底層鎖定輕量版 Python 3.12",
+          "tag": "驗收1",
+          "metric": "3.12-slim",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "繁中字型指令",
+          "sub": "核對建置步驟確實有安裝中文字型",
+          "tag": "驗收2",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "排除密碼暫存",
+          "sub": "檢查暫存檔與機敏密碼檔不被包進去",
+          "tag": "驗收3",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "監工必看三項",
+      "callout_body": "不盲信 AI 輸出，30 秒核對 3 重點就能避開大雷。",
+      "code_lines": [
+        "FROM python:3.12-slim",
+        "RUN apt-get update && apt-get install -y fonts-noto-cjk",
+        "# .dockerignore 確認排除 .env 密碼檔與暫存檔"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "驗收完沒問題，我們就在終端機跑",
+        "docker compose build 封箱",
+        "接著敲 docker compose up 啟動",
+        "這次丟進同樣 500 筆退貨表單",
+        "轉出的中文 PDF 折讓單一個亂碼都沒有"
+      ],
+      "spoken_clauses": [
+        "驗收完沒問題，我們就在終端機跑",
+        "docker compose build封箱",
+        "接著敲docker compose up啟動",
+        "這次丟進同樣五百筆退貨表單",
+        "轉出的中文PDF折讓單一個亂碼都沒有"
+      ],
+      "spoken_paragraph": "驗收完沒問題，我們就在終端機跑docker compose build封箱，接著敲docker compose up啟動！這次丟進同樣五百筆退貨表單，轉出的中文PDF折讓單一個亂碼都沒有！",
+      "visual_title": "封箱啟動實測500筆零亂碼",
+      "visual_subtitle": "兩行指令建置啟動，中文PDF折讓單完美產出",
+      "badge_text": "500筆表單實測",
+      "nodes": [
+        {
+          "label": "Build封箱建置",
+          "sub": "跑 docker compose build 把環境打包",
+          "tag": "步驟1",
+          "metric": "5 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "Up一鍵啟動",
+          "sub": "敲 docker compose up 立刻拉起服務",
+          "tag": "步驟2",
+          "metric": "5 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "500筆退貨實測",
+          "sub": "丟入原本出錯的 500 筆表單壓測",
+          "tag": "壓力測試",
+          "metric": "500筆",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "中文PDF零亂碼",
+          "sub": "所有折讓單繁中排版清晰完全無誤",
+          "tag": "驗收結果",
+          "metric": "0亂碼",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實測一次過關",
+      "callout_body": "500 筆退貨表單全數轉出清晰中文 PDF，一個亂碼都沒。",
+      "code_lines": [
+        "$ docker compose build",
+        "$ docker compose up",
+        "[OK] 500 筆退貨表單轉檔完成：中文折讓單零亂碼"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Docker 安裝與設定",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "單一程式裝進貨櫃搞定了",
+        "但你一定會問：這套對帳系統還有",
+        "PostgreSQL 跟負責發通知的 n8n 呀",
+        "總不能每次手動開 3 個容器吧",
+        "下一章",
+        "我帶你看 Docker Compose 怎麼一次串起它們"
+      ],
+      "spoken_clauses": [
+        "單一程式裝進貨櫃搞定了",
+        "但你一定會問：這套對帳系統還有",
+        "PostgreSQL跟負責發通知的N eight N呀",
+        "總不能每次手動開三個容器吧",
+        "下一章",
+        "我帶你看Docker Compose怎麼一次串起它們"
+      ],
+      "spoken_paragraph": "單一程式裝進貨櫃搞定了，但你一定會問：這套對帳系統還有PostgreSQL跟負責發通知的N eight N呀！總不能每次手動開三個容器吧？下一章，我帶你看Docker Compose怎麼一次串起它們！",
+      "visual_title": "單容器升級多容器協作",
+      "visual_subtitle": "加上PostgreSQL與n8n，不用每次手動開3個貨櫃",
+      "badge_text": "架構進階轉場",
+      "nodes": [
+        {
+          "label": "Python對帳程式",
+          "sub": "已完成封箱的核心轉檔計算貨櫃",
+          "tag": "服務1",
+          "metric": "5 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "PostgreSQL",
+          "sub": "負責長期儲存對帳與退貨歷史紀錄",
+          "tag": "服務2",
+          "metric": "0 ★",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "n8n自動通知",
+          "sub": "負責接手後續推播與寄信通知流程",
+          "tag": "服務3",
+          "metric": "0 Forks",
+          "icon": "n8n",
+          "trend": "up"
+        },
+        {
+          "label": "Docker Compose",
+          "sub": "下章示範如何用一份設定檔統一串聯",
+          "tag": "下一章重點",
+          "metric": "3合1啟動",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "進入多容器調度",
+      "callout_body": "單機轉檔搞定後，靠 Docker Compose 一次串起三個服務。",
+      "code_lines": [
+        "# 拒絕手動開 3 個容器",
+        "services: [reconcile-python, postgres, n8n]"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前面我們把 Python 轉檔包進了貨櫃",
+        "但真實的電商對帳哪有這麼單純",
+        "除了處理訂單 CSV 與中文 PDF 折讓單",
+        "還得接資料庫存紀錄",
+        "再由 n8n 發出通知",
+        "這 3 個服務到底要怎麼一起啟動"
+      ],
+      "spoken_clauses": [
+        "前面我們把Python轉檔包進了貨櫃",
+        "但真實的電商對帳哪有這麼單純",
+        "除了處理訂單CSV與中文PDF折讓單",
+        "還得接資料庫存紀錄",
+        "再由N eight N發出通知",
+        "這三個服務到底要怎麼一起啟動"
+      ],
+      "spoken_paragraph": "前面我們把Python轉檔包進了貨櫃，但真實的電商對帳哪有這麼單純？除了處理訂單CSV與中文PDF折讓單，還得接資料庫存紀錄，再由N eight N發出通知，這三個服務到底要怎麼一起啟動？",
+      "visual_title": "真實電商對帳的3大服務",
+      "visual_subtitle": "轉檔、存資料庫與發通知缺一不可，如何同步起跑",
+      "badge_text": "多服務協作拆解",
+      "nodes": [
+        {
+          "label": "CSV與PDF轉檔",
+          "sub": "Python 處理訂單 CSV 並產出中文折讓",
+          "tag": "核心運算",
+          "metric": "服務1",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "資料庫存紀錄",
+          "sub": "將每日退換貨與對帳結果寫入保存",
+          "tag": "資料落地",
+          "metric": "服務2",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "n8n發送通知",
+          "sub": "對帳完成後自動觸發團隊告警與回報",
+          "tag": "流程串接",
+          "metric": "服務3",
+          "icon": "n8n",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三方聯動挑戰",
+      "callout_body": "CSV 轉 PDF、資料庫存檔與 n8n 通知必須緊密串聯。",
+      "code_lines": [
+        "# 真實電商對帳流程",
+        "CSV 訂單 -> Python 轉 PDF -> PostgreSQL -> n8n 通知"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前你得開 3 個視窗",
+        "手動先開資料庫、再啟動後端、最後跑 n8n",
+        "順序一錯就連線失敗",
+        "現在只要一份 docker-compose.yml",
+        "就能像船隊調度表一樣",
+        "把 3 個貨櫃的啟動順序一次定死"
+      ],
+      "spoken_clauses": [
+        "以前你得開三個視窗",
+        "手動先開資料庫、再啟動後端、最後跑N eight N",
+        "順序一錯就連線失敗",
+        "現在只要一份docker compose.yml",
+        "就能像船隊調度表一樣",
+        "把三個貨櫃的啟動順序一次定死"
+      ],
+      "spoken_paragraph": "以前你得開三個視窗，手動先開資料庫、再啟動後端、最後跑N eight N，順序一錯就連線失敗！現在只要一份docker compose.yml，就能像船隊調度表一樣，把三個貨櫃的啟動順序一次定死。",
+      "visual_title": "一份調度表定死啟動順序",
+      "visual_subtitle": "告別開3個視窗手動依序啟動，不怕順序錯連不上",
+      "badge_text": "船隊調度概念",
+      "nodes": [
+        {
+          "label": "告別手開3視窗",
+          "sub": "不再手動輪流起資料庫、後端與 n8n",
+          "tag": "擺脫繁瑣",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Compose調度表",
+          "sub": "一份設定檔像船隊排程統一指揮全局",
+          "tag": "核心檔案",
+          "metric": "1檔統管",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定先後順序",
+          "sub": "強制先啟資料庫再起後端與自動化層",
+          "tag": "依賴控制",
+          "metric": "44 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "杜絕連線失敗",
+          "sub": "避免後端太早啟動找不到資料庫報錯",
+          "tag": "穩定上線",
+          "metric": "36 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "船隊自動排班",
+      "callout_body": "docker-compose.yml 一次管好 3 個貨櫃的先後順序。",
+      "code_lines": [
+        "services:",
+        "  db: { image: postgres:16 }",
+        "  app: { depends_on: [db] }",
+        "  n8n: { image: n8nio/n8n, depends_on: [app] }"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "更省心的是內部網路設計",
+        "你完全不用去記複雜的 IP 位址",
+        "在同一個 Compose 檔案裡",
+        "每個容器就像住在同棟大樓的鄰居",
+        "Python 後端只要直接呼叫資料庫的服務名稱",
+        "就能把退貨對帳資料安全寫進去"
+      ],
+      "spoken_clauses": [
+        "更省心的是內部網路設計",
+        "你完全不用去記複雜的IP位址",
+        "在同一個Compose檔案裡",
+        "每個容器就像住在同棟大樓的鄰居",
+        "Python後端只要直接呼叫資料庫的服務名稱",
+        "就能把退貨對帳資料安全寫進去"
+      ],
+      "spoken_paragraph": "更省心的是內部網路設計，你完全不用去記複雜的IP位址！在同一個Compose檔案裡，每個容器就像住在同棟大樓的鄰居，Python後端只要直接呼叫資料庫的服務名稱，就能把退貨對帳資料安全寫進去。",
+      "visual_title": "內網鄰居直呼服務名連線",
+      "visual_subtitle": "同個Compose裡免背IP，Python直接寫入資料庫",
+      "badge_text": "容器內部網路",
+      "nodes": [
+        {
+          "label": "免記複雜IP",
+          "sub": "容器自動配好私網，完全不用硬背 IP",
+          "tag": "內網紅利",
+          "metric": "Elixir",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "服務名稱直連",
+          "sub": "像同棟鄰居，直接呼叫資料庫名稱互通",
+          "tag": "簡潔串接",
+          "metric": "44 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "安全寫入資料",
+          "sub": "Python 後端把退貨紀錄穩穩寫進資料",
+          "tag": "內網傳輸",
+          "metric": "36 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "同棟大樓當鄰居",
+      "callout_body": "免記複雜 IP 位址，直接叫服務名稱就能安全溝通。",
+      "code_lines": [
+        "# 同網段免查 IP，直接以服務名稱 db 連線",
+        "DATABASE_URL=postgresql://user:pass@db:5432/reconcile"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "不過這裡有個新手超容易踩的坑",
+        "資料庫容器如果重啟",
+        "裡面的歷史訂單資料會不會全部蒸發",
+        "答案是會的",
+        "所以我一定會在設定檔裡掛載 Volume 資料卷",
+        "概念就像在貨櫃外接一顆隨身硬碟",
+        "程式更新重開，資料照樣穩穩留著"
+      ],
+      "spoken_clauses": [
+        "不過這裡有個新手超容易踩的坑",
+        "資料庫容器如果重啟",
+        "裡面的歷史訂單資料會不會全部蒸發",
+        "答案是會的",
+        "所以我一定會在設定檔裡掛載Volume資料卷",
+        "概念就像在貨櫃外接一顆隨身硬碟",
+        "程式更新重開，資料照樣穩穩留著"
+      ],
+      "spoken_paragraph": "不過這裡有個新手超容易踩的坑，資料庫容器如果重啟，裡面的歷史訂單資料會不會全部蒸發？答案是會的！所以我一定會在設定檔裡掛載Volume資料卷，概念就像在貨櫃外接一顆隨身硬碟，程式更新重開，資料照樣穩穩留著。",
+      "visual_title": "掛載Volume防止資料蒸發",
+      "visual_subtitle": "像貨櫃外接隨身硬碟，重開更新歷史訂單照樣留著",
+      "badge_text": "新手必避大坑",
+      "nodes": [
+        {
+          "label": "重啟蒸發陷阱",
+          "sub": "沒掛資料卷一旦重啟歷史訂單全消失",
+          "tag": "新手雷區",
+          "metric": "44 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "Volume資料卷",
+          "sub": "概念如貨櫃外接硬碟，資料與程式分離",
+          "tag": "標準解法",
+          "metric": "36 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "更新穩穩留存",
+          "sub": "日後更新程式碼重開容器，紀錄毫髮無",
+          "tag": "永續保存",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "外接硬碟保命",
+      "callout_body": "資料庫一定要掛 Volume 資料卷，容器重啟紀錄才不會歸零。",
+      "code_lines": [
+        "services:",
+        "  db:",
+        "    volumes:",
+        "      - orders_pg_data:/var/lib/postgresql/data"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_scroll1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著看 n8n 怎麼接手",
+        "當 Python，算完當天退換貨表單並產出折讓單 PDF",
+        "就直接透過內網打 Webhook 給 n8n 容器",
+        "自動觸發推播或寄信",
+        "全程不繞公網，速度既快",
+        "也省下開放一堆外部埠口的風險"
+      ],
+      "spoken_clauses": [
+        "接著看N eight N怎麼接手",
+        "當Python，算完當天退換貨表單並產出折讓單PDF",
+        "就直接透過內網打Webhook給N eight N容器",
+        "自動觸發推播或寄信",
+        "全程不繞公網，速度既快",
+        "也省下開放一堆外部埠口的風險"
+      ],
+      "spoken_paragraph": "接著看N eight N怎麼接手。當Python算完當天退換貨表單並產出折讓單PDF，就直接透過內網打Webhook給N eight N容器，自動觸發推播或寄信！全程不繞公網，速度既快，也省下開放一堆外部埠口的風險。",
+      "visual_title": "Python內網打Webhook給n8n",
+      "visual_subtitle": "不繞公網直接觸發推播寄信，速度快又省開埠口風險",
+      "badge_text": "內網安全自動化",
+      "nodes": [
+        {
+          "label": "產出折讓單PDF",
+          "sub": "Python 算完當日退換貨表單立刻交棒",
+          "tag": "步驟1",
+          "metric": "36 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "內網Webhook",
+          "sub": "直呼 n8n 容器內網位址不繞外部網路",
+          "tag": "步驟2",
+          "metric": "5 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "n8n推播寄信",
+          "sub": "收到訊號立刻自動發出通知信或推播",
+          "tag": "步驟3",
+          "metric": "5 Forks",
+          "icon": "n8n",
+          "trend": "up"
+        },
+        {
+          "label": "免開外部埠口",
+          "sub": "大幅降低對外暴露服務的資安攻擊面",
+          "tag": "安全優勢",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "內網直連又快又穩",
+      "callout_body": "全程不經過公網，免暴露多餘外部埠口更安全。",
+      "code_lines": [
+        "# 轉檔完成直接走容器內網觸發 n8n",
+        "POST http://n8n:5678/webhook/refund-pdf-ready"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "我實測時會請 Claude Code 順手加上健康檢查",
+        "簡單說，就是等資料庫確認能讀寫了",
+        "才準 Python 後端啟動",
+        "這樣就算半夜主機重開機",
+        "3 個服務也能照順序自己爬起來",
+        "完全不用你熬夜救火"
+      ],
+      "spoken_clauses": [
+        "我實測時會請Claude Code順手加上健康檢查",
+        "簡單說，就是等資料庫確認能讀寫了",
+        "才準Python後端啟動",
+        "這樣就算半夜主機重開機",
+        "三個服務也能照順序自己爬起來",
+        "完全不用你熬夜救火"
+      ],
+      "spoken_paragraph": "我實測時會請Claude Code順手加上健康檢查。簡單說，就是等資料庫確認能讀寫了，才準Python後端啟動！這樣就算半夜主機重開機，三個服務也能照順序自己爬起來，完全不用你熬夜救火。",
+      "visual_title": "加上健康檢查半夜免救火",
+      "visual_subtitle": "等資料庫可讀寫才準後端啟動，重開機自動爬起",
+      "badge_text": "無人值守高可用",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "實測順手請 AI 補上完整健康檢查規則",
+          "tag": "實戰加碼",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "資料庫讀寫驗",
+          "sub": "不只看容器活著，更確認真的能讀寫",
+          "tag": "精準判定",
+          "metric": "5 Forks",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "照序啟動後端",
+          "sub": "資料庫就緒後才放行 Python 服務啟動",
+          "tag": "防呆機制",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "半夜自動復原",
+          "sub": "主機重開機 3 服務照序自啟免熬夜救火",
+          "tag": "維運安心",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "主機重開自己爬起",
+      "callout_body": "請 Claude Code 加上健康檢查，半夜斷電重開免熬夜。",
+      "code_lines": [
+        "healthcheck:",
+        "  test: [CMD-SHELL, pg_isready -U postgres]",
+        "depends_on:",
+        "  db: { condition: service_healthy }"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "等到下個月老闆突然說想多加",
+        "一個自動抓取物流狀態的功能",
+        "你也不用擔心把原本穩穩在跑的對帳系統弄壞",
+        "只要在設定檔裡多加一個獨立容器",
+        "或先在測試分支跑一次 docker compose up",
+        "確認沒問題再切換過去"
+      ],
+      "spoken_clauses": [
+        "等到下個月老闆突然說想多加",
+        "一個自動抓取物流狀態的功能",
+        "你也不用擔心把原本穩穩在跑的對帳系統弄壞",
+        "只要在設定檔裡多加一個獨立容器",
+        "或先在測試分支跑一次docker compose up",
+        "確認沒問題再切換過去"
+      ],
+      "spoken_paragraph": "等到下個月老闆突然說想多加一個自動抓取物流狀態的功能，你也不用擔心把原本穩穩在跑的對帳系統弄壞！只要在設定檔裡多加一個獨立容器，或先在測試分支跑一次docker compose up，確認沒問題再切換過去。",
+      "visual_title": "新功能獨立加容器不弄壞舊系統",
+      "visual_subtitle": "新增物流抓取先在測試分支跑驗證，沒問題再切換",
+      "badge_text": "低風險擴充架構",
+      "nodes": [
+        {
+          "label": "物流追蹤新需求",
+          "sub": "老闆臨時想加自動抓物流狀態新功能",
+          "tag": "業務演進",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "新增獨立容器",
+          "sub": "設定檔多開一個貨櫃不碰原本對帳碼",
+          "tag": "架構隔離",
+          "metric": "0 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "測試分支驗證",
+          "sub": "先在獨立分支跑 docker compose up",
+          "tag": "安全驗收",
+          "metric": "0 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "原系統零幹擾",
+          "sub": "穩穩在跑的電商對帳完全不受波及",
+          "tag": "穩定護城河",
+          "metric": "0中斷",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "擴充不怕拆壞",
+      "callout_body": "新需求開獨立容器配測試分支驗證，主線穩如泰山。",
+      "code_lines": [
+        "$ git checkout -b feat/logistics-tracker",
+        "$ docker compose up --build",
+        "# 獨立容器驗證完畢，再合併切換上線"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "n8n 多容器自動協作",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "像開源社群裡經典的 client-server 範例專案",
+        "核心都離不開 docker compose build",
+        "配上 up 這兩步",
+        "當你在本機把多容器串順、驗收完畢",
+        "下一個最現實的問題來了",
+        "到底該花多少錢部署上雲"
+      ],
+      "spoken_clauses": [
+        "像開源社群裡經典的client server範例專案",
+        "核心都離不開docker compose build",
+        "配上up這兩步",
+        "當你在本機把多容器串順、驗收完畢",
+        "下一個最現實的問題來了",
+        "到底該花多少錢部署上雲"
+      ],
+      "spoken_paragraph": "像開源社群裡經典的client server範例專案，核心都離不開docker compose build配上up這兩步！當你在本機把多容器串順、驗收完畢，下一個最現實的問題來了，到底該花多少錢部署上雲？",
+      "visual_title": "從開源兩步法走向雲端部署",
+      "visual_subtitle": "本機build配up串順驗收後，接著精算上雲花費",
+      "badge_text": "社群標準實踐",
+      "nodes": [
+        {
+          "label": "開源經典範例",
+          "sub": "社群 client-server 多容器範例 44",
+          "tag": "開源佐證",
+          "metric": "44 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Build配Up兩步",
+          "sub": "所有多容器專案核心都離不開這兩指令",
+          "tag": "通用流程",
+          "metric": "2行搞定",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "本機多容器驗收",
+          "sub": "確認所有服務在本機串接流暢無報錯",
+          "tag": "階段達標",
+          "metric": "Elixir",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "評估上雲費用",
+          "sub": "進入最現實問題：到底該花多少錢上雲",
+          "tag": "下章焦點",
+          "metric": "44 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "準備評估上雲預算",
+      "callout_body": "本機多容器跑通後，下一關就是挑對雲端平台與算帳。",
+      "code_lines": [
+        "$ docker-compose build",
+        "$ docker-compose up",
+        "# 經典 client-server 範例核心兩步 -> 進軍上雲"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "很多剛開始用 AI 寫程式的朋友",
+        "第一個上線平台一定聽過 Vercel",
+        "Vercel 確實超方便",
+        "連上 GitHub 就能自動部署前端網站",
+        "而且免費方案很佛心",
+        "但我必須說清楚",
+        "它跟 Docker 其實站在完全不同的生態位"
+      ],
+      "spoken_clauses": [
+        "很多剛開始用AI寫程式的朋友",
+        "第一個上線平台一定聽過Vercel",
+        "Vercel確實超方便",
+        "連上GitHub就能自動部署前端網站",
+        "而且免費方案很佛心",
+        "但我必須說清楚",
+        "它跟Docker其實站在完全不同的生態位"
+      ],
+      "spoken_paragraph": "很多剛開始用AI寫程式的朋友，第一個上線平台一定聽過Vercel。Vercel確實超方便，連上GitHub就能自動部署前端網站，而且免費方案很佛心。但我必須說清楚，它跟Docker其實站在完全不同的生態位！",
+      "visual_title": "Vercel與Docker生態位大不同",
+      "visual_subtitle": "Vercel部署前端超方便免費，但跟容器解的問題不同",
+      "badge_text": "雲端平台橫向比較",
+      "nodes": [
+        {
+          "label": "Vercel前端首選",
+          "sub": "AI 寫程式新手最常聽過的前端上線平台",
+          "tag": "前端強項",
+          "metric": "0 Forks",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub自動佈",
+          "sub": "連上程式庫推送程式碼就能自動部署",
+          "tag": "極致便利",
+          "metric": "Elixir",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "免費方案佛心",
+          "sub": "展示靜態網站與個人作品幾乎零花費",
+          "tag": "入門門檻",
+          "metric": "$0起",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "生態定位不同",
+          "sub": "兩者各有所長，並不是誰取代誰的關係",
+          "tag": "客觀對比",
+          "metric": "36 Forks",
+          "icon": "layers",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "認清工具生態位",
+      "callout_body": "Vercel 強在前端自動部署，跟 Docker 解決的場景完全不同。",
+      "code_lines": [
+        "# Vercel：連 GitHub 自動佈前端，免費方案友善",
+        "# Docker：打包完整系統依賴與多服務常駐運行"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "Vercel 主打無伺服器架構",
+        "跑網頁或輕量 API 很順",
+        "但今天我們要做的是電商退換貨對帳",
+        "要裝繁體中文字型、要轉大容量 PDF",
+        "還要 24 小時掛著 n8n 排程",
+        "Vercel 馬上就會碰到執行時間上限跟套件限制"
+      ],
+      "spoken_clauses": [
+        "Vercel主打無伺服器架構",
+        "跑網頁或輕量API很順",
+        "但今天我們要做的是電商退換貨對帳",
+        "要裝繁體中文字型、要轉大容量PDF",
+        "還要二十四小時掛著N eight N排程",
+        "Vercel馬上就會碰到執行時間上限跟套件限制"
+      ],
+      "spoken_paragraph": "Vercel主打無伺服器架構，跑網頁或輕量API很順。但今天我們要做的是電商退換貨對帳，要裝繁體中文字型、要轉大容量PDF、還要二十四小時掛著N eight N排程，Vercel馬上就會碰到執行時間上限跟套件限制！",
+      "visual_title": "無伺服器架構為何撐不住對帳",
+      "visual_subtitle": "裝字型、轉大檔PDF與24小時掛n8n立刻撞上限",
+      "badge_text": "Serverless邊界實測",
+      "nodes": [
+        {
+          "label": "無伺服器架構",
+          "sub": "Vercel 跑網頁與輕量 API 非常滑順",
+          "tag": "適用場景",
+          "metric": "Elixir",
+          "icon": "vercel",
+          "trend": "neutral"
+        },
+        {
+          "label": "大檔PDF卡關",
+          "sub": "裝繁中字型與大量轉檔容易碰套件限制",
+          "tag": "限制1",
+          "metric": "44 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "24小時n8n排程",
+          "sub": "對帳自動化需要全天候常駐背景運作",
+          "tag": "限制2",
+          "metric": "需24H常駐",
+          "icon": "n8n",
+          "trend": "down"
+        },
+        {
+          "label": "執行時間上限",
+          "sub": "單次運算時間太長會被平台強制中斷",
+          "tag": "限制3",
+          "metric": "5 ★",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "看清無伺服器極限",
+      "callout_body": "長任務、重套件與 24 小時排程會直接踩中平台限制。",
+      "code_lines": [
+        "[LIMIT] Serverless 執行時間上限 -> 大容量 PDF 轉檔逾時",
+        "[LIMIT] 無法常駐 24 小時 n8n 排程與系統級繁中字型"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Docker",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "這時候支援 Docker 的 Railway 就很方便",
+        "你把程式推上 GitHub",
+        "它看到 Dockerfile 就會自動打包部署",
+        "試用額度加上每月 $5 起跳的用量計費",
+        "對剛起步的團隊來說",
+        "幾乎沒有維運壓力"
+      ],
+      "spoken_clauses": [
+        "這時候支援Docker的Railway就很方便",
+        "你把程式推上GitHub",
+        "它看到Dockerfile就會自動打包部署",
+        "試用額度加上每月五美金起跳的用量計費",
+        "對剛起步的團隊來說",
+        "幾乎沒有維運壓力"
+      ],
+      "spoken_paragraph": "這時候支援Docker的Railway就很方便！你把程式推上GitHub，它看到Dockerfile就會自動打包部署。試用額度加上每月五美金起跳的用量計費，對剛起步的團隊來說，幾乎沒有維運壓力。",
+      "visual_title": "Railway自動打包每月$5起上雲",
+      "visual_subtitle": "推上GitHub偵測Dockerfile就上線，新手零維運壓力",
+      "badge_text": "高性價比上雲方案",
+      "nodes": [
+        {
+          "label": "原生Docker支援",
+          "sub": "Railway 看到 Dockerfile 直接自動建",
+          "tag": "無縫銜接",
+          "metric": "44 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub推送上線",
+          "sub": "推完程式碼免手動管主機就自動部署",
+          "tag": "自動化流程",
+          "metric": "36 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "每月$5起計費",
+          "sub": "附試用額度且按實際用量彈性付費",
+          "tag": "透明成本",
+          "metric": "$5/月起",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "幾乎無維運壓力",
+          "sub": "剛起步的小團隊不用專人熬夜顧伺服器",
+          "tag": "團隊友善",
+          "metric": "5 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "起步團隊無痛上雲",
+      "callout_body": "試用額度配每月 $5 起用量計費，自動打包省心省力。",
+      "code_lines": [
+        "$ git push origin main",
+        "# Railway 偵測 Dockerfile -> 自動封箱部署上線",
+        "# 試用額度 + 每月 $5 起跳用量計費"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那如果未來你的工具越來越多",
+        "除了對帳系統，還想加開 3 個內部網站跟機器人呢",
+        "這時直接租一臺每個月 $5 到",
+        "$10 的雲端主機 VPS 最划算",
+        "只要裝好 Docker",
+        "整臺主機任你切貨櫃",
+        "流量跟硬碟都掌控在自己手裡"
+      ],
+      "spoken_clauses": [
+        "那如果未來你的工具越來越多",
+        "除了對帳系統，還想加開三個內部網站跟機器人呢",
+        "這時直接租一臺每個月五美金到",
+        "十美金的雲端主機VPS最划算",
+        "只要裝好Docker",
+        "整臺主機任你切貨櫃",
+        "流量跟硬碟都掌控在自己手裡"
+      ],
+      "spoken_paragraph": "那如果未來你的工具越來越多，除了對帳系統，還想加開三個內部網站跟機器人呢？這時直接租一臺每個月五到十美金的雲端主機VPS最划算！只要裝好Docker，整臺主機任你切貨櫃，流量跟硬碟都掌控在自己手裡。",
+      "visual_title": "多服務整合首選自租 VPS",
+      "visual_subtitle": "月租 $5 到 $10 掌控整臺雲端主機資源",
+      "badge_text": "VPS 每月 $5 - $10",
+      "nodes": [
+        {
+          "label": "月租 $5 VPS",
+          "sub": "每月 $5 到 $10 租用獨立主機",
+          "tag": "高性價比",
+          "metric": "$5 - $10/月",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Docker 多容器",
+          "sub": "單一主機自由切分多個貨櫃",
+          "tag": "資源隔離",
+          "metric": "5 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "加開 3 網站",
+          "sub": "同時掛載對帳、內部站與機器人",
+          "tag": "多工整合",
+          "metric": "3+ 服務",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自主控硬碟",
+          "sub": "流量與儲存空間完全掌握在手",
+          "tag": "完全掌控",
+          "metric": "100% 自主",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "彈性切分貨櫃",
+      "callout_body": "裝好 Docker 就能同時跑網站、對帳系統與機器人",
+      "code_lines": [
+        "$ ssh root@vps-host",
+        "$ docker compose up -d",
+        "$ docker ps --format table"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_scroll2.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "講完主機選擇，更關鍵的是日常寫設定檔",
+        "我怎麼搭配 AI 工具分工",
+        "我現在每天都在混用 Claude Code 跟 Codex",
+        "兩邊訂閱大概都是每月 $20 起跳",
+        "但它們在處理 Docker",
+        "部署上的強項其實很不一樣"
+      ],
+      "spoken_clauses": [
+        "講完主機選擇，更關鍵的是日常寫設定檔",
+        "我怎麼搭配AI工具分工",
+        "我現在每天都在混用Claude Code跟Codex",
+        "兩邊訂閱大概都是每月二十美金起跳",
+        "但它們在處理Docker",
+        "部署上的強項其實很不一樣"
+      ],
+      "spoken_paragraph": "講完主機選擇，更關鍵的是日常寫設定檔，我怎麼搭配AI工具分工？我現在每天都在混用Claude Code跟Codex，兩邊訂閱大概都是每月二十美金起跳。但它們在處理Docker部署上的強項其實很不一樣！",
+      "visual_title": "雙 AI 工具部署分工策略",
+      "visual_subtitle": "同為每月 $20 訂閱但實戰強項截然不同",
+      "badge_text": "訂閱皆 $20/月 起跳",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "主打即時互動架構規劃與查錯",
+          "tag": "互動主力",
+          "metric": "$20/月起",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 搭檔",
+          "sub": "擅長背景批次補檔與嚴格審查",
+          "tag": "背景交付",
+          "metric": "$20/月起",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "撰寫設定檔",
+          "sub": "自動產出 Dockerfile 與 compose",
+          "tag": "日常實測",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "混用發揮強項",
+      "callout_body": "日常同時搭配 Claude Code 與 Codex 寫設定檔",
+      "code_lines": [
+        "$ claude",
+        "$ codex",
+        "# 按任務特性切換實戰搭檔"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "當我要從零規劃這套電商對帳的架構",
+        "決定哪些套件要裝進貨櫃",
+        "或是半夜遇到容器網路互連失敗要查錯時",
+        "我會優先開 Claude Code",
+        "它直接在終端機裡讀 log",
+        "改完設定馬上幫我重跑驗證",
+        "整個互動節奏非常流暢"
+      ],
+      "spoken_clauses": [
+        "當我要從零規劃這套電商對帳的架構",
+        "決定哪些套件要裝進貨櫃",
+        "或是半夜遇到容器網路互連失敗要查錯時",
+        "我會優先開Claude Code",
+        "它直接在終端機裡讀log",
+        "改完設定馬上幫我重跑驗證",
+        "整個互動節奏非常流暢"
+      ],
+      "spoken_paragraph": "當我要從零規劃這套電商對帳的架構、決定哪些套件要裝進貨櫃，或是半夜遇到容器網路互連失敗要查錯時，我會優先開Claude Code。它直接在終端機裡讀log、改完設定馬上幫我重跑驗證，整個互動節奏非常流暢。",
+      "visual_title": "Claude Code 即時架構與查錯",
+      "visual_subtitle": "終端機直讀 Log 改完設定立刻重跑驗證",
+      "badge_text": "從零規劃與半夜排錯",
+      "nodes": [
+        {
+          "label": "從零規劃架構",
+          "sub": "設計電商對帳系統的整體配置",
+          "tag": "0 到 1",
+          "metric": "5 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "挑選貨櫃套件",
+          "sub": "決定哪些相依套件要包進容器",
+          "tag": "環境配置",
+          "metric": "0 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "終端機讀 Log",
+          "sub": "容器網路互連失敗直接判讀紀錄",
+          "tag": "快速排錯",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "改完即時重跑",
+          "sub": "修改設定後馬上重啟驗證結果",
+          "tag": "閉環驗證",
+          "metric": "Elixir",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "互動節奏流暢",
+      "callout_body": "遇上容器網路互連失敗直接看 Log 邊修邊測",
+      "code_lines": [
+        "$ docker compose logs -f app",
+        "$ docker network inspect app_net",
+        "$ docker compose up -d --build"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "那 Codex 呢，當系統穩定後",
+        "我需要批次幫舊專案補寫 Dockerfile",
+        "補齊測試腳本",
+        "或請它用嚴格眼光複查設定檔有沒有漏洞",
+        "丟給 Codex 在背景靜靜跑完再讓我驗收",
+        "省下的時間非常可觀"
+      ],
+      "spoken_clauses": [
+        "那Codex呢，當系統穩定後",
+        "我需要批次幫舊專案補寫Dockerfile",
+        "補齊測試腳本",
+        "或請它用嚴格眼光複查設定檔有沒有漏洞",
+        "丟給Codex在背景靜靜跑完再讓我驗收",
+        "省下的時間非常可觀"
+      ],
+      "spoken_paragraph": "那Codex呢？當系統穩定後，我需要批次幫舊專案補寫Dockerfile、補齊測試腳本，或請它用嚴格眼光複查設定檔有沒有漏洞，丟給Codex在背景靜靜跑完再讓我驗收。省下的時間非常可觀！",
+      "visual_title": "Codex 背景批次補檔與複查",
+      "visual_subtitle": "系統穩定後交給背景代理補齊腳本與抓漏",
+      "badge_text": "背景靜默交付驗收",
+      "nodes": [
+        {
+          "label": "批次補設定檔",
+          "sub": "替既有舊專案統一補上 Dockerfile",
+          "tag": "批量整理",
+          "metric": "0 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "補齊測試腳本",
+          "sub": "補強自動化驗證確保改動不崩壞",
+          "tag": "品質補強",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "嚴格複查漏洞",
+          "sub": "逐行檢視設定檔有無安全疏漏",
+          "tag": "資安把關",
+          "metric": "Elixir",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "背景跑完驗收",
+          "sub": "丟在背景靜靜執行完再回頭檢視",
+          "tag": "非同步",
+          "metric": "44 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省時又把關",
+      "callout_body": "批次清理舊專案並嚴格檢查設定檔潛在漏洞",
+      "code_lines": [
+        "$ codex \"替舊專案補寫 Dockerfile 與測試腳本\"",
+        "$ codex \"嚴格審查 docker-compose.yml 安全漏洞\""
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Docker 與雲端對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以別再糾結工具二選一了",
+        "前端網頁交給 Vercel",
+        "Docker 小專案丟給 Railway",
+        "多服務整合搬去自租 VPS",
+        "平常開 Claude Code 衝開發除錯",
+        "配 Codex 做把關與清理",
+        "這才是最穩的實戰組合"
+      ],
+      "spoken_clauses": [
+        "所以別再糾結工具二選一了",
+        "前端網頁交給Vercel",
+        "Docker小專案丟給Railway",
+        "多服務整合搬去自租VPS",
+        "平常開Claude Code衝開發除錯",
+        "配Codex做把關與清理",
+        "這才是最穩的實戰組合"
+      ],
+      "spoken_paragraph": "所以別再糾結工具二選一了！前端網頁交給Vercel，Docker小專案丟給Railway，多服務整合搬去自租VPS。平常開Claude Code衝開發除錯，配Codex做把關與清理，這才是最穩的實戰組合。",
+      "visual_title": "全棧雲端與雙 AI 黃金組合",
+      "visual_subtitle": "別再糾結二選一按場景分配最穩實戰工具鏈",
+      "badge_text": "部署與開發分工總表",
+      "nodes": [
+        {
+          "label": "前端交 Vercel",
+          "sub": "靜態頁面與前端專案快速託管",
+          "tag": "前端部署",
+          "metric": "0 Forks",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "小專案 Railway",
+          "sub": "單一 Docker 小工具省心代管",
+          "tag": "輕量容器",
+          "metric": "Elixir",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "多服務用 VPS",
+          "sub": "整合多套系統與機器人最划算",
+          "tag": "整合主機",
+          "metric": "44 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "雙 AI 協作",
+          "sub": "Claude Code 衝開發搭 Codex 把關",
+          "tag": "開發閉環",
+          "metric": "36 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最穩",
+      "callout_body": "依服務規模選主機並用雙 AI 兼顧衝刺與把關",
+      "code_lines": [
+        "# 前端: Vercel | 單一 Docker: Railway | 多服務: VPS",
+        "# 衝刺開發: Claude Code | 審查清理: Codex"
+      ],
+      "pipeline_steps": [
+        "用貨櫃秒懂 Dock",
+        "電商對帳工具上線災難",
+        "Docker 安裝與",
+        "n8n 多容器自動協",
+        "Docker 與雲端"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Docker, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "好，現在你的電商對帳系統在雲端跑起來了",
+        "PDF 折讓單也能正常產出",
+        "千萬別急著馬上把網址發給全公司",
+        "我實測看過太多 Vibe Coding 新手",
+        "程式跑通就立刻公開上線",
+        "結果 3 天內就踩到資安地雷"
+      ],
+      "spoken_clauses": [
+        "好，現在你的電商對帳系統在雲端跑起來了",
+        "PDF折讓單也能正常產出",
+        "千萬別急著馬上把網址發給全公司",
+        "我實測看過太多Vibe Coding新手",
+        "程式跑通就立刻公開上線",
+        "結果三天內就踩到資安地雷"
+      ],
+      "spoken_paragraph": "好，現在你的電商對帳系統在雲端跑起來了，PDF折讓單也能正常產出，千萬別急著馬上把網址發給全公司！我實測看過太多Vibe Coding新手，程式跑通就立刻公開上線。結果三天內就踩到資安地雷。",
+      "visual_title": "上線前必做 3 關安全防呆",
+      "visual_subtitle": "跑通程式別急著公開避免 3 天內踩資安地雷",
+      "badge_text": "上線防呆 3 大紅線",
+      "nodes": [
+        {
+          "label": "對帳系統跑通",
+          "sub": "雲端環境已能正常產出 PDF 折讓單",
+          "tag": "功能完成",
+          "metric": "Elixir",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "別急著發網址",
+          "sub": "跑通立刻公開最容易埋下隱患",
+          "tag": "新手通病",
+          "metric": "3 天內踩雷",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "3 關安全防呆",
+          "sub": "逐項排查金鑰權限與版本退路",
+          "tag": "資安底線",
+          "metric": "必做 3 關",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先防呆再公開",
+      "callout_body": "確認金鑰、權限與版號沒問題再把網址給全公司",
+      "code_lines": [
+        "# 上線前檢核清單:",
+        "# 1. 隔離 .env  2. 非 root 執行  3. 明確版本標籤"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一關防呆，就是隔離 API 金鑰與資料庫密碼",
+        "千萬別貪方便把密碼寫死在程式或",
+        "Dockerfile 裡，只要你把映像檔推上雲端",
+        "或同步到 GitHub",
+        "就等於把保險箱密碼直接印在貨櫃外殼上，給路人看"
+      ],
+      "spoken_clauses": [
+        "第一關防呆，就是隔離API金鑰與資料庫密碼",
+        "千萬別貪方便把密碼寫死在程式或",
+        "Dockerfile裡，只要你把映像檔推上雲端",
+        "或同步到GitHub",
+        "就等於把保險箱密碼直接印在貨櫃外殼上，給路人看"
+      ],
+      "spoken_paragraph": "第一關防呆，就是隔離API金鑰與資料庫密碼。千萬別貪方便把密碼寫死在程式或Dockerfile裡！只要你把映像檔推上雲端，或同步到GitHub，就等於把保險箱密碼直接印在貨櫃外殼上給路人看。",
+      "visual_title": "防呆第一關：嚴禁寫死金鑰",
+      "visual_subtitle": "密碼寫進程式或 Dockerfile 等於印在貨櫃外殼",
+      "badge_text": "防呆 1/3：金鑰隔離",
+      "nodes": [
+        {
+          "label": "隔離 API 金鑰",
+          "sub": "第三方服務金鑰絕不放進程式碼",
+          "tag": "核心機密",
+          "metric": "44 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "隔離資料庫密碼",
+          "sub": "帳密寫進映像檔等於公開保險箱",
+          "tag": "資料防護",
+          "metric": "36 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "慎防推上雲端",
+          "sub": "映像檔推送或同步 GitHub 易曝光",
+          "tag": "外洩途徑",
+          "metric": "5 ★",
+          "icon": "github",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "絕不硬編密碼",
+      "callout_body": "一旦推上雲端或同步 GitHub 敏感金鑰就會外流",
+      "code_lines": [
+        "# 錯誤示範：切勿寫死在 Dockerfile",
+        "# ENV OPENAI_API_KEY=sk-proj-xxxx (危險!)",
+        "# ENV DB_PASSWORD=mysecretpassword (危險!)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "正確做法超簡單",
+        "把所有敏感資訊集中放進 .env 環境變數檔",
+        "再確定 .gitignore 有把它排除掉",
+        "不要追蹤進版本控制",
+        "等貨櫃真正開到雲端主機啟動時",
+        "再由主機把密碼動態塞進去",
+        "安全又好換鑰匙"
+      ],
+      "spoken_clauses": [
+        "正確做法超簡單",
+        "把所有敏感資訊集中放進.env環境變數檔",
+        "再確定.gitignore有把它排除掉",
+        "不要追蹤進版本控制",
+        "等貨櫃真正開到雲端主機啟動時",
+        "再由主機把密碼動態塞進去",
+        "安全又好換鑰匙"
+      ],
+      "spoken_paragraph": "正確做法超簡單：把所有敏感資訊集中放進.env環境變數檔，再確定.gitignore有把它排除掉，不要追蹤進版本控制。等貨櫃真正開到雲端主機啟動時，再由主機把密碼動態塞進去，安全又好換鑰匙！",
+      "visual_title": "正確解：.env 與動態注入",
+      "visual_subtitle": "搭配 .gitignore 排除追蹤啟動時再由主機塞入",
+      "badge_text": "安全又好換鑰匙",
+      "nodes": [
+        {
+          "label": "集中放 .env",
+          "sub": "所有 API 金鑰與密碼統一收進檔案",
+          "tag": "集中管理",
+          "metric": "36 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "排除版本追蹤",
+          "sub": "確認 .gitignore 已把 .env 列為排除",
+          "tag": "防誤推",
+          "metric": "5 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "主機動態注入",
+          "sub": "貨櫃開到雲端啟動時才動態塞密碼",
+          "tag": "執行期載入",
+          "metric": "5 Forks",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "隨時換新鑰匙",
+          "sub": "輪替密碼不需改程式也不用重打包",
+          "tag": "維運便利",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "動態注入最穩",
+      "callout_body": "敏感變數留在主機端隨時更換金鑰不必重包映像檔",
+      "code_lines": [
+        "$ echo \".env\" >> .gitignore",
+        "$ docker run --env-file .env myapp:v1.1",
+        "# docker-compose.yml 使用 env_file: .env"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S3.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_183001_vibe_coding_docker_b/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "第二關防呆，很多人完全沒注意過：Docker",
+        "容器預設是用 root 最高管理員權限在跑的",
+        "聽起來沒什麼對吧",
+        "但你想想，萬一哪天你用的 PDF",
+        "轉檔套件爆出漏洞被駭客鑽進來",
+        "對方一進門就拿著整臺機器的最高權限"
+      ],
+      "spoken_clauses": [
+        "第二關防呆，很多人完全沒注意過：Docker",
+        "容器預設是用root最高管理員權限在跑的",
+        "聽起來沒什麼對吧",
+        "但你想想，萬一哪天你用的PDF",
+        "轉檔套件爆出漏洞被駭客鑽進來",
+        "對方一進門就拿著整臺機器的最高權限"
+      ],
+      "spoken_paragraph": "第二關防呆，很多人完全沒注意過：Docker容器預設是用root最高管理員權限在跑的！聽起來沒什麼對吧？但你想想，萬一哪天你用的PDF轉檔套件爆出漏洞被駭客鑽進來，對方一進門就拿著整臺機器的最高權限。",
+      "visual_title": "防呆第二關：預設 root 陷阱",
+      "visual_subtitle": "容器預設跑最高管理員權限套件爆漏洞就整機淪陷",
+      "badge_text": "防呆 2/3：權限降級",
+      "nodes": [
+        {
+          "label": "預設 root 權限",
+          "sub": "未額外設定時容器都用最高權限跑",
+          "tag": "隱藏風險",
+          "metric": "5 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "PDF 套件漏洞",
+          "sub": "第三方轉檔套件若爆出安全弱點",
+          "tag": "攻擊入口",
+          "metric": "5 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "整機門戶大開",
+          "sub": "駭客鑽入容器就能掌握最高控制權",
+          "tag": "權限外溢",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "莫給最高權限",
+      "callout_body": "若 PDF 套件遭駭客突破預設 root 會直接拿到整機權限",
+      "code_lines": [
+        "$ docker exec app whoami",
+        "root   # 預設最高權限，風險極高！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "這就像請外送員進倉庫放貨",
+        "卻順手把整棟大樓總控室的門禁卡交給他",
+        "解法其實只要 2 行設定",
+        "直接叫 Claude Code 在",
+        "Dockerfile 建立一般權限帳號來跑服務",
+        "就能把風險鎖在貨櫃裡"
+      ],
+      "spoken_clauses": [
+        "這就像請外送員進倉庫放貨",
+        "卻順手把整棟大樓總控室的門禁卡交給他",
+        "解法其實只要兩行設定",
+        "直接叫Claude Code在",
+        "Dockerfile建立一般權限帳號來跑服務",
+        "就能把風險鎖在貨櫃裡"
+      ],
+      "spoken_paragraph": "這就像請外送員進倉庫放貨，卻順手把整棟大樓總控室的門禁卡交給他！解法其實只要兩行設定，直接叫Claude Code在Dockerfile建立一般權限帳號來跑服務，就能把風險鎖在貨櫃裡。",
+      "visual_title": "2 行設定把風險鎖在貨櫃裡",
+      "visual_subtitle": "別把總控室門禁卡交給外送員改用一般帳號跑服務",
+      "badge_text": "Dockerfile 只要 2 行",
+      "nodes": [
+        {
+          "label": "收回總控門禁",
+          "sub": "放貨進倉庫不該交出整棟大樓門禁卡",
+          "tag": "權限隔離",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "只要 2 行設定",
+          "sub": "在 Dockerfile 加上建帳與切換指令",
+          "tag": "極低成本",
+          "metric": "2 行搞定",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "建立一般帳號",
+          "sub": "直接請 Claude Code 幫容器降權執行",
+          "tag": "AI 代寫",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "風險鎖進貨櫃",
+          "sub": "就算套件出包也無法影響宿主主機",
+          "tag": "傷害止血",
+          "metric": "Elixir",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最小權限原則",
+      "callout_body": "請 Claude Code 建立一般帳號即可有效封鎖入侵影響",
+      "code_lines": [
+        "RUN useradd -m appuser",
+        "USER appuser",
+        "CMD [\"python\", \"app.py\"]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三關防呆，是救過我好幾次的映像檔版本標籤",
+        "新手每次改完程式打包",
+        "都習慣無腦覆蓋成 latest 最新版",
+        "結果某天改壞了折讓單格式、線上全線報錯",
+        "這才發現舊版被蓋掉了",
+        "當場卡死進退兩難"
+      ],
+      "spoken_clauses": [
+        "第三關防呆，是救過我好幾次的映像檔版本標籤",
+        "新手每次改完程式打包",
+        "都習慣無腦覆蓋成latest最新版",
+        "結果某天改壞了折讓單格式、線上全線報錯",
+        "這才發現舊版被蓋掉了",
+        "當場卡死進退兩難"
+      ],
+      "spoken_paragraph": "第三關防呆，是救過我好幾次的映像檔版本標籤。新手每次改完程式打包，都習慣無腦覆蓋成latest最新版。結果某天改壞了折讓單格式、線上全線報錯，這才發現舊版被蓋掉了，當場卡死進退兩難！",
+      "visual_title": "防呆第三關：別覆蓋 latest",
+      "visual_subtitle": "每次打包都無腦貼 latest 出包時連舊版都找不到",
+      "badge_text": "防呆 3/3：映像檔版號",
+      "nodes": [
+        {
+          "label": "拒用 latest",
+          "sub": "無腦覆蓋最新版會抹除歷史紀錄",
+          "tag": "常見地雷",
+          "metric": "0 ★",
+          "icon": "docker",
+          "trend": "down"
+        },
+        {
+          "label": "改壞折讓格式",
+          "sub": "新版程式碼上線後意外引發報錯",
+          "tag": "線上事故",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "舊版被覆蓋",
+          "sub": "想切回上個正常版本卻找不到映像檔",
+          "tag": "卡死僵局",
+          "metric": "Elixir",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "覆蓋就沒退路",
+      "callout_body": "一旦折讓單格式改壞線上全線報錯就會進退兩難",
+      "code_lines": [
+        "# 危險習慣：每次都蓋掉 latest",
+        "$ docker build -t billing-app:latest .",
+        "# 新版壞掉時舊版映像檔已被覆蓋！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "養成習慣",
+        "每次發布都清楚貼上 v1.1、v1.2 這種版本號",
+        "或是對應 Git 的提交編號",
+        "一旦新上線的對帳規則出包",
+        "你只要把設定檔裡的版本改回 v1.1 再重啟",
+        "10 秒內就能優雅退回上一個穩定版本"
+      ],
+      "spoken_clauses": [
+        "養成習慣",
+        "每次發布都清楚貼上一點一版、一點二版這種版本號",
+        "或是對應Git的提交編號",
+        "一旦新上線的對帳規則出包",
+        "你只要把設定檔裡的版本改回一點一版再重啟",
+        "十秒內就能優雅退回上一個穩定版本"
+      ],
+      "spoken_paragraph": "養成習慣，每次發布都清楚貼上一點一版、一點二版這種版本號，或是對應Git的提交編號。一旦新上線的對帳規則出包，你只要把設定檔裡的版本改回一點一版再重啟，十秒內就能優雅退回上一個穩定版本！",
+      "visual_title": "明確貼版號 10 秒優雅回滾",
+      "visual_subtitle": "發布標註 v1.1、v1.2 或 Git 提交碼隨時退回穩定版",
+      "badge_text": "10 秒快速救火",
+      "nodes": [
+        {
+          "label": "標註 v1.1 版號",
+          "sub": "每次發布清楚貼上 v1.1 與 v1.2",
+          "tag": "語意版號",
+          "metric": "v1.1 / v1.2",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "對應 Git 提交",
+          "sub": "也可綁定提交編號精準追溯程式碼",
+          "tag": "版本對應",
+          "metric": "Elixir",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "改回穩定版本",
+          "sub": "把設定檔版號改回前版立刻重啟",
+          "tag": "一鍵還原",
+          "metric": "44 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "10 秒優雅回滾",
+          "sub": "無需重寫程式瞬間恢復線上服務",
+          "tag": "秒級復原",
+          "metric": "10 秒內",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "留好穩定退路",
+      "callout_body": "新規則出包只需改回 v1.1 重啟 10 秒內恢復正常",
+      "code_lines": [
+        "$ docker build -t billing-app:v1.2 .",
+        "# 出包時改回 image: billing-app:v1.1",
+        "$ docker compose up -d"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "上線前 3 個安全防呆",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "另外順手提醒一個隱藏雷區",
+        "資料庫跟 n8n 的管理後台埠口",
+        "千萬別隨便對外網全部打開",
+        "在 docker-compose.yml",
+        "裡只開放真正需要對外接客的入口",
+        "其他全部留在內網",
+        "這 3 關檢查完，你才算真正能安心睡覺"
+      ],
+      "spoken_clauses": [
+        "另外順手提醒一個隱藏雷區",
+        "資料庫跟N eight N的管理後台埠口",
+        "千萬別隨便對外網全部打開",
+        "在docker compose.yml",
+        "裡只開放真正需要對外接客的入口",
+        "其他全部留在內網",
+        "這三關檢查完，你才算真正能安心睡覺"
+      ],
+      "spoken_paragraph": "另外順手提醒一個隱藏雷區：資料庫跟N eight N的管理後台埠口，千萬別隨便對外網全部打開！在docker compose.yml裡只開放真正需要對外接客的入口，其他全部留在內網，這三關檢查完，你才算真正能安心睡覺。",
+      "visual_title": "隱藏雷區：收緊對外埠口",
+      "visual_subtitle": "資料庫與 n8n 管理後台留在內網只開接客入口",
+      "badge_text": "網路暴露面最小化",
+      "nodes": [
+        {
+          "label": "鎖緊資料庫埠口",
+          "sub": "資料庫絕對不要對公開外網打開",
+          "tag": "核心保護",
+          "metric": "Elixir",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "關閉 n8n 外網",
+          "sub": "自動化管理後台避免直接裸奔暴露",
+          "tag": "後台防護",
+          "metric": "44 ★",
+          "icon": "n8n",
+          "trend": "up"
+        },
+        {
+          "label": "只開接客入口",
+          "sub": "docker-compose 僅開放必要前端埠口",
+          "tag": "最小暴露",
+          "metric": "36 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "過完 3 關安心睡",
+          "sub": "防呆與內網隔離全數檢查完畢",
+          "tag": "安心上線",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "內外網要分明",
+      "callout_body": "3 關防呆加上埠口控管檢查完才能安心睡覺",
+      "code_lines": [
+        "# docker-compose.yml 只對外開放必要入口",
+        "services:",
+        "  postgres: # 不設定 ports 對外暴露",
+        "  n8n:      # 僅限內網或加密通道存取"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "看到這裡，其實你已經把 AI 時",
+        "代獨立開發的最後一塊拼圖補齊了",
+        "我們回頭看整張地圖",
+        "GitHub 幫你管程式版本與退路",
+        "資安防線守住金鑰與權限",
+        "Docker 確保環境走到哪都一致",
+        "而 CI/CD 負責自動測試打包"
+      ],
+      "spoken_clauses": [
+        "看到這裡，其實你已經把AI時",
+        "代獨立開發的最後一塊拼圖補齊了",
+        "我們回頭看整張地圖",
+        "GitHub幫你管程式版本與退路",
+        "資安防線守住金鑰與權限",
+        "Docker確保環境走到哪都一致",
+        "而CI CD負責自動測試打包"
+      ],
+      "spoken_paragraph": "看到這裡，其實你已經把AI時代獨立開發的最後一塊拼圖補齊了！我們回頭看整張地圖：GitHub幫你管程式版本與退路，資安防線守住金鑰與權限，Docker確保環境走到哪都一致，而CI CD負責自動測試打包。",
+      "visual_title": "AI 獨立開發完整四大拼圖",
+      "visual_subtitle": "從版本控管、資安防線到環境封裝與自動部署全串通",
+      "badge_text": "獨立開發完整地圖",
+      "nodes": [
+        {
+          "label": "GitHub 管版本",
+          "sub": "完整留存程式碼歷史與回滾退路",
+          "tag": "版本管理",
+          "metric": "拼圖 1",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "資安守金鑰",
+          "sub": "守住環境變數密碼、權限與埠口",
+          "tag": "安全防線",
+          "metric": "拼圖 2",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Docker 穩環境",
+          "sub": "確保工具搬到哪臺機器都一致運行",
+          "tag": "環境一致",
+          "metric": "拼圖 3",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "CI/CD 自動跑",
+          "sub": "自動化完成測試驗證與映像檔打包",
+          "tag": "自動交付",
+          "metric": "拼圖 4",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "補齊最後拼圖",
+      "callout_body": "四大支柱到位就能穩健交付生產級 AI 應用",
+      "code_lines": [
+        "GitHub (版本) -> Security (防呆) -> Docker (封裝) -> CI/CD (自動部署)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "以前很多人聽到這些名詞就想關掉視窗",
+        "覺得那是資深維運工程師才碰得起的高牆",
+        "但現在有 Claude Code",
+        "跟 Codex 在旁邊當你的實戰搭檔",
+        "你真的不需要死背幾十條指令",
+        "你只需要搞懂概念跟驗收標準"
+      ],
+      "spoken_clauses": [
+        "以前很多人聽到這些名詞就想關掉視窗",
+        "覺得那是資深維運工程師才碰得起的高牆",
+        "但現在有Claude Code",
+        "跟Codex在旁邊當你的實戰搭檔",
+        "你真的不需要死背幾十條指令",
+        "你只需要搞懂概念跟驗收標準"
+      ],
+      "spoken_paragraph": "以前很多人聽到這些名詞就想關掉視窗，覺得那是資深維運工程師才碰得起的高牆。但現在有Claude Code跟Codex在旁邊當你的實戰搭檔，你真的不需要死背幾十條指令，你只需要搞懂概念跟驗收標準！",
+      "visual_title": "懂概念與驗收不必死背指令",
+      "visual_subtitle": "以前像資深維運高牆現在有 AI 搭檔隨時並肩執行",
+      "badge_text": "思維升級勝過死背",
+      "nodes": [
+        {
+          "label": "打破維運高牆",
+          "sub": "不再看到部署名詞就想關掉視窗",
+          "tag": "門檻大幅降低",
+          "metric": "36 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "陪你即時寫設定、排錯並跑通環境",
+          "tag": "即時戰友",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 搭檔",
+          "sub": "協助批次補齊檔案與把關設定漏洞",
+          "tag": "複查戰友",
+          "metric": "5 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "搞懂驗收標準",
+          "sub": "專注理解底層概念與上線檢查底線",
+          "tag": "核心競爭力",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "掌握驗收標準",
+      "callout_body": "指令交給 Claude Code 與 Codex 你負責掌舵驗收",
+      "code_lines": [
+        "# 不必背數十條 CLI 參數",
+        "# 核心能力 = 理解架構概念 + 嚴格驗收清單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Docker",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那明天起床，你具體可以照哪 3 步動手",
+        "第一步，先去裝好 Docker Desktop",
+        "打開終端機確認輸入 docker",
+        "--version 能正常跳出版本號",
+        "跨出這一步",
+        "你就已經贏過 80% 只收藏影片沒動手的人了"
+      ],
+      "spoken_clauses": [
+        "那明天起床，你具體可以照哪三步動手",
+        "第一步，先去裝好Docker Desktop",
+        "打開終端機確認輸入docker",
+        "，version能正常跳出版本號",
+        "跨出這一步",
+        "你就已經贏過百分之八十只收藏影片沒動手的人了"
+      ],
+      "spoken_paragraph": "那明天起床，你具體可以照哪三步動手？第一步，先去裝好Docker Desktop，打開終端機確認輸入docker，version能正常跳出版本號，跨出這一步，你就已經贏過百分之八十只收藏影片沒動手的人了。",
+      "visual_title": "明天動手第一步：裝好環境",
+      "visual_subtitle": "安裝 Docker Desktop 並在終端機跑出版本號就贏過 80% 人",
+      "badge_text": "行動步驟 1/3",
+      "nodes": [
+        {
+          "label": "裝 Docker 桌面版",
+          "sub": "下載並安裝 Docker Desktop 本機環境",
+          "tag": "環境準備",
+          "metric": "Step 1",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "打開終端機",
+          "sub": "輸入 docker --version 測試運作",
+          "tag": "驗證安裝",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "贏過 80% 觀眾",
+          "sub": "動手執行立刻超越只收藏影片的人",
+          "tag": "行動紅利",
+          "metric": "前 20%",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨出啟動第一步",
+      "callout_body": "只要終端機成功跳出版本號你就已經領先只收藏的人",
+      "code_lines": [
+        "$ docker --version",
+        "Docker version 27.x.x, build xxxxxxx"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，挑一個你之前用 AI 寫好",
+        "但一直只敢放在本機跑的小工具",
+        "不管是自動整理報表還是爬蟲腳本都行",
+        "打開 Claude Code",
+        "請它幫你生出 Dockerfile 跟 .dockerignore",
+        "再自己跑一次建置"
+      ],
+      "spoken_clauses": [
+        "第二步，挑一個你之前用AI寫好",
+        "但一直只敢放在本機跑的小工具",
+        "不管是自動整理報表還是爬蟲腳本都行",
+        "打開Claude Code",
+        "請它幫你生出Dockerfile跟.dockerignore",
+        "再自己跑一次建置"
+      ],
+      "spoken_paragraph": "第二步，挑一個你之前用AI寫好、但一直只敢放在本機跑的小工具，不管是自動整理報表還是爬蟲腳本都行！打開Claude Code，請它幫你生出Dockerfile跟.dockerignore，再自己跑一次建置。",
+      "visual_title": "第二步：打包手邊 AI 小工具",
+      "visual_subtitle": "挑個本機報表或爬蟲請 Claude Code 生設定並實測建置",
+      "badge_text": "行動步驟 2/3",
+      "nodes": [
+        {
+          "label": "挑選本機工具",
+          "sub": "找出以前寫好只敢放本機跑的專案",
+          "tag": "實戰題材",
+          "metric": "Step 2",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "報表或爬蟲",
+          "sub": "自動整理報表或小型爬蟲腳本皆可",
+          "tag": "輕量起手",
+          "metric": "0 ★",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "生設定與忽略檔",
+          "sub": "請 Claude Code 產出建置與忽略檔",
+          "tag": "AI 生成",
+          "metric": "2 個關鍵檔",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "實跑首次建置",
+          "sub": "在本機親自執行一次映像檔打包",
+          "tag": "動手驗證",
+          "metric": "Elixir",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拿舊工具練手",
+      "callout_body": "讓 AI 生成 Dockerfile 與 .dockerignore 並親手建置",
+      "code_lines": [
+        "$ claude \"幫這個專案生成 Dockerfile 與 .dockerignore\"",
+        "$ docker build -t my-tool:v1.0 ."
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，用這集教你的 3 個防呆清單親自驗收",
+        "確認 .env 沒有外流",
+        "容器不是用 root 權限在跑",
+        "映像檔有乖乖貼上版本標籤",
+        "接著花個 10 分鐘丟上 Railway 試跑",
+        "親眼看到網址活起來的感覺真的很爽"
+      ],
+      "spoken_clauses": [
+        "第三步，用這集教你的三個防呆清單親自驗收",
+        "確認.env沒有外流",
+        "容器不是用root權限在跑",
+        "映像檔有乖乖貼上版本標籤",
+        "接著花個十分鐘丟上Railway試跑",
+        "親眼看到網址活起來的感覺真的很爽"
+      ],
+      "spoken_paragraph": "第三步，用這集教你的三個防呆清單親自驗收：確認.env沒有外流、容器不是用root權限在跑、映像檔有乖乖貼上版本標籤。接著花個十分鐘丟上Railway試跑，親眼看到網址活起來的感覺真的很爽！",
+      "visual_title": "第三步：驗收防呆並上雲端",
+      "visual_subtitle": "逐項核對 3 防呆再花 10 分鐘丟上 Railway 親眼見證上線",
+      "badge_text": "行動步驟 3/3：10 分鐘上線",
+      "nodes": [
+        {
+          "label": "檢查 .env 隔離",
+          "sub": "確認敏感金鑰與密碼沒有外流進版控",
+          "tag": "防呆 1",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "確認非 root",
+          "sub": "檢查容器是以一般權限帳號啟動服務",
+          "tag": "防呆 2",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "貼上版本標籤",
+          "sub": "映像檔清楚標上版號而非 latest",
+          "tag": "防呆 3",
+          "metric": "Elixir",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "10 分鐘上線",
+          "sub": "部署至 Railway 親眼看到網址活起來",
+          "tag": "正式交付",
+          "metric": "10 分鐘",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看到網址活起來",
+      "callout_body": "走完防呆驗收再推上 Railway 體驗正式上線的成就感",
+      "code_lines": [
+        "# 1. 確認 .env 未入庫  2. 確認非 root 執行  3. 貼上 v1.0 標籤",
+        "# 推送至 Railway -> 10 分鐘內取得正式 HTTPS 網址"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "說真的寫出能跑的程式現在門檻越來越低",
+        "真正拉開差距的",
+        "是你能不能把 AI 產出的",
+        "作品穩定交到真實使用者手上",
+        "把 Docker 變成你的標準交貨流程",
+        "你的每個靈感才不會永遠只停在自己電腦的",
+        "本機視窗裡"
+      ],
+      "spoken_clauses": [
+        "說真的寫出能跑的程式現在門檻越來越低",
+        "真正拉開差距的",
+        "是你能不能把AI產出的",
+        "作品穩定交到真實使用者手上",
+        "把Docker變成你的標準交貨流程",
+        "你的每個靈感才不會永遠只停在自己電腦的",
+        "本機視窗裡"
+      ],
+      "spoken_paragraph": "說真的，寫出能跑的程式現在門檻越來越低，真正拉開差距的，是你能不能把AI產出的作品穩定交到真實使用者手上。把Docker變成你的標準交貨流程，你的每個靈感才不會永遠只停在自己電腦的本機視窗裡。",
+      "visual_title": "穩定交貨才是真正拉開差距",
+      "visual_subtitle": "把 Docker 變成標準交貨流程別讓靈感困在本機視窗",
+      "badge_text": "從本機玩具到線上產品",
+      "nodes": [
+        {
+          "label": "寫程式門檻低",
+          "sub": "AI 讓產出能跑的程式碼越來越容易",
+          "tag": "時代現況",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "穩定交付用戶",
+          "sub": "把作品穩穩送到真實使用者手上",
+          "tag": "真正差距",
+          "metric": "Elixir",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "標準交貨流程",
+          "sub": "將 Docker 納為每個專案的標準收尾",
+          "tag": "流程固化",
+          "metric": "44 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "跨出本機視窗",
+          "sub": "讓每個靈感都能在雲端真實運轉",
+          "tag": "作品落地",
+          "metric": "36 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "交付決定價值",
+      "callout_body": "寫出程式門檻變低能否穩定交給用戶才是分水嶺",
+      "code_lines": [
+        "Local Prototype  --->  Docker Standard Delivery  --->  Real User"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "看到這邊，我想在留言區問大家一個問題",
+        "你手邊現在有沒有哪一個用 AI 寫好的小工具",
+        "一直卡在部署上線這一關",
+        "或者你打算先拿哪一套服務來練手打包進",
+        "Docker，歡迎在底下留言跟我分享",
+        "我都會親自看過"
+      ],
+      "spoken_clauses": [
+        "看到這邊，我想在留言區問大家一個問題",
+        "你手邊現在有沒有哪一個用AI寫好的小工具",
+        "一直卡在部署上線這一關",
+        "或者你打算先拿哪一套服務來練手打包進",
+        "Docker，歡迎在底下留言跟我分享",
+        "我都會親自看過"
+      ],
+      "spoken_paragraph": "看到這邊，我想在留言區問大家一個問題：你手邊現在有沒有哪一個用AI寫好的小工具，一直卡在部署上線這一關？或者你打算先拿哪一套服務來練手打包進Docker？歡迎在底下留言跟我分享，我都會親自看過！",
+      "visual_title": "留言分享你的部署練手目標",
+      "visual_subtitle": "你手邊哪個 AI 小工具卡在部署？打算先打包哪套服務？",
+      "badge_text": "留言區實戰交流",
+      "nodes": [
+        {
+          "label": "現有 AI 工具",
+          "sub": "手邊已用 AI 寫好卻還沒上線的專案",
+          "tag": "清點庫存",
+          "metric": "Elixir",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "卡關部署環節",
+          "sub": "目前卡在設定檔、金鑰還是主機選擇",
+          "tag": "痛點分享",
+          "metric": "44 ★",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "首個打包目標",
+          "sub": "決定明天要拿哪一套服務來練手",
+          "tag": "公開承諾",
+          "metric": "36 Forks",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "留言區互動",
+          "sub": "底下留言分享我每一則都會親自看過",
+          "tag": "社群互動",
+          "metric": "5 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "每則都會親看",
+      "callout_body": "留言寫下卡關點或練手目標一起把它送上雲端",
+      "code_lines": [
+        "# 留言格式參考：我想把 [AI 小工具名稱] 打包進 Docker 上線！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Docker, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 開發地圖與行動收尾",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想把這整套 AI",
+        "實戰工作流跟更多同好一起切磋",
+        "也歡迎加入我在 Skool 經營的 AI 實戰營社群",
+        "裡面有完整範本跟每週交流",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想把這整套AI",
+        "實戰工作流跟更多同好一起切磋",
+        "也歡迎加入我在Skool經營的AI實戰營社群",
+        "裡面有完整範本跟每週交流",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想把這整套AI實戰工作流跟更多同好一起切磋，也歡迎加入我在Skool經營的AI實戰營社群，裡面有完整範本跟每週交流。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營社群",
+      "visual_subtitle": "取得完整範本與每週交流記得按讚訂閱加分享支援",
+      "badge_text": "Skool 實戰營 × 訂閱支援",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "聚集 AI 實戰開發者一同切磋工作流",
+          "tag": "專屬社群",
+          "metric": "44 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "完整實戰範本",
+          "sub": "直接取用整理好的設定檔與開發範本",
+          "tag": "即拿即用",
+          "metric": "36 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "每週固定交流",
+          "sub": "每週同步最新工具實測與踩坑經驗",
+          "tag": "持續進化",
+          "metric": "5 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是頻道持續實測創作的動力",
+          "tag": "下集再見",
+          "metric": "5 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "感謝收看下次見",
+      "callout_body": "和實戰同好一起打磨工作流把每個點子穩定上線",
+      "code_lines": [
+        "# Skool AI 實戰營：完整範本 + 每週實戰交流",
+        "# 按讚 + 訂閱 + 分享 = 持續創作的動力"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "一行 Docker 指令，終結 AI 程式上線就壞！ #Shorts",
+  "short_hook_banner": "一行搞定部署",
+  "short_cta_target_title": "Docker 教學：為什麼 AI 寫的程式本機能跑、上線就壞？",
+  "short_description": "用 AI 寫好的程式本機都能跑，一丟上雲端就報錯？這支短片帶你秒懂 Docker 貨櫃打包、Compose 多容器串接與上線必檢 3 個安全防呆，搭配 Claude Code 一次搞定部署！",
+  "short_hashtags": [
+    "#Docker",
+    "#ClaudeCode",
+    "#VibeCoding",
+    "#AIAgent"
+  ],
+  "pinned_comment_question": "你把 AI 寫好的工具搬上雲端時最常遇到哪種環境報錯？下集最想補課哪個工程觀念？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "敲一行 docker compose up",
+        "省下 3 小時環境設定"
+      ],
+      "spoken_clauses": [
+        "敲一行docker compose up",
+        "省下三小時環境設定"
+      ],
+      "spoken_paragraph": "敲一行docker compose up，省下三小時環境設定！",
+      "headline": "一行 10 秒啟動",
+      "sub_caption": "告別換主機就狂報錯的惡夢",
+      "highlight_badge": "10 秒啟動",
+      "nodes": [
+        {
+          "label": "終端機敲指令",
+          "sub": "輸入 docker compose up 觸發啟動",
+          "tag": "Step 1",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "容器自動建置",
+          "sub": "底層套件與服務於新主機一次備齊",
+          "tag": "Step 2",
+          "metric": "10 秒內",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "雲端主機上線",
+          "sub": "全新伺服器無痛接手整套系統運作",
+          "tag": "Step 3",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "$ docker compose build",
+        "$ docker compose up -d",
+        "Container app-api Started 10.0s"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "AI 寫的電商對帳本機能跑",
+        "一上雲端就缺中文字型狂報錯"
+      ],
+      "spoken_clauses": [
+        "AI寫的電商對帳本機能跑",
+        "一上雲端就缺中文字型狂報錯"
+      ],
+      "spoken_paragraph": "AI寫的電商對帳本機能跑，一上雲端就缺中文字型狂報錯！",
+      "headline": "本機正常上線崩潰",
+      "sub_caption": "缺套件與版本衝突最常見",
+      "highlight_badge": "環境落差",
+      "nodes": [
+        {
+          "label": "用貨櫃秒懂",
+          "sub": "好，先把所有教科書上的虛擬化術語",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "電商對帳工具上線",
+          "sub": "聽完貨櫃觀念，我們直接進真實戰場",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Docker 安裝與設",
+          "sub": "動手前先搞定安裝。不管你用 Mac",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "01-02 標準貨櫃建立 Docker 核心觀念",
+        "03-05 電商對帳系統打包與串接 n8n",
+        "06-08 雲端平台比價與 3 個安全防呆"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "Docker 就像標準貨櫃",
+        "把程式跟系統整組打包直接吊上雲"
+      ],
+      "spoken_clauses": [
+        "Docker就像標準貨櫃",
+        "把程式跟系統整組打包直接吊上雲"
+      ],
+      "spoken_paragraph": "Docker就像標準貨櫃，把程式跟系統整組打包直接吊上雲！",
+      "headline": "標準貨櫃原封搬家",
+      "sub_caption": "Dockerfile 就是裝箱清單",
+      "highlight_badge": "核心概念",
+      "nodes": [
+        {
+          "label": "吊上碼頭通電",
+          "sub": "啟動映像檔進入實際運作的活體狀態",
+          "tag": "Container",
+          "metric": "44 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "本機單開測試",
+          "sub": "在自己電腦開 1 個容器安心驗證功能",
+          "tag": "開發測試",
+          "metric": "1 個容器",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "雲端多開分流",
+          "sub": "上線後用同份模板同時開 5 個分流",
+          "tag": "彈性擴展",
+          "metric": "5 個容器",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "$ docker run -d --name test-1 reconcile-app:1.0",
+        "$ docker compose up -d --scale app=5",
+        "# 1 份映像檔可彈性開啟 1~5 個容器"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "不用背指令",
+        "請 Claude Code 寫好裝箱設定檔就行"
+      ],
+      "spoken_clauses": [
+        "不用背指令",
+        "請Claude Code寫好裝箱設定檔就行"
+      ],
+      "spoken_paragraph": "不用背指令，請Claude Code寫好裝箱設定檔就行！",
+      "headline": "AI 直接寫設定檔",
+      "sub_caption": "白話描述需求即可產出",
+      "highlight_badge": "免背指令",
+      "nodes": [
+        {
+          "label": "補完字型遇新雷",
+          "sub": "剛修好 PDF 亂碼，寫庫立刻直接當機",
+          "tag": "連鎖翻車",
+          "metric": "第 2 個雷",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "本機 16",
+          "sub": "開發環境安裝最新版 PostgreSQL 16",
+          "tag": "開發端",
+          "metric": "PG 16",
+          "icon": "postgresql",
+          "trend": "up"
+        },
+        {
+          "label": "雲端預設 14",
+          "sub": "伺服器預設舊版導致驅動不相容噴錯",
+          "tag": "上線端",
+          "metric": "PG 14",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "psycopg.errors.FeatureNotSupported: version mismatch",
+        "# 本機 PostgreSQL: v16.x",
+        "# 雲端預設安裝: PostgreSQL v14.x"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "再用 Compose 把後端",
+        "資料庫跟 n8n 通知串進同一張表"
+      ],
+      "spoken_clauses": [
+        "再用Compose把後端",
+        "資料庫跟N eight N通知串進同一張表"
+      ],
+      "spoken_paragraph": "再用Compose把後端、資料庫跟N eight N通知串進同一張表！",
+      "headline": "多容器一鍵串接",
+      "sub_caption": "Python 與 n8n 內網互通",
+      "highlight_badge": "自動化",
+      "nodes": [
+        {
+          "label": "15秒掃描專案",
+          "sub": "Claude Code 自動讀懂資料夾架構",
+          "tag": "實測速度",
+          "metric": "15秒內",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Dockerfile",
+          "sub": "完整記錄環境版本與字型裝箱清單",
+          "tag": "檔案1",
+          "metric": "36 Forks",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": ".dockerignore",
+          "sub": "打包前自動濾掉垃圾檔與多餘快取",
+          "tag": "檔案2",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "├── Dockerfile          # 裝箱與依賴安裝清單",
+        "├── .dockerignore       # 過濾垃圾與暫存檔",
+        "└── docker-compose.yml  # 單機測試啟動設定檔"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "前端找 Vercel",
+        "重度自動化就放 Railway 或自租主機"
+      ],
+      "spoken_clauses": [
+        "前端找Vercel",
+        "重度自動化就放Railway或自租主機"
+      ],
+      "spoken_paragraph": "前端找Vercel，重度自動化就放Railway或自租主機！",
+      "headline": "雲端平台怎麼挑",
+      "sub_caption": "依負載選託管或自租 VPS",
+      "highlight_badge": "成本對比",
+      "nodes": [
+        {
+          "label": "重啟蒸發陷阱",
+          "sub": "沒掛資料卷一旦重啟歷史訂單全消失",
+          "tag": "新手雷區",
+          "metric": "44 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "Volume資料卷",
+          "sub": "概念如貨櫃外接硬碟，資料與程式分離",
+          "tag": "標準解法",
+          "metric": "36 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "更新穩穩留存",
+          "sub": "日後更新程式碼重開容器，紀錄毫髮無",
+          "tag": "永續保存",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "services:",
+        "  db:",
+        "    volumes:"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "上線前第一關防呆：金鑰一定要放 .env",
+        "絕對別寫死在程式"
+      ],
+      "spoken_clauses": [
+        "上線前第一關防呆：金鑰一定要放.env",
+        "絕對別寫死在程式"
+      ],
+      "spoken_paragraph": "上線前第一關防呆：金鑰一定要放.env，絕對別寫死在程式！",
+      "headline": "隔離金鑰防外洩",
+      "sub_caption": "用 .env 避免密碼外洩",
+      "highlight_badge": "資安防呆",
+      "nodes": [
+        {
+          "label": "原生Docker支援",
+          "sub": "Railway 看到 Dockerfile 直接自動建",
+          "tag": "無縫銜接",
+          "metric": "44 ★",
+          "icon": "docker",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub推送上線",
+          "sub": "推完程式碼免手動管主機就自動部署",
+          "tag": "自動化流程",
+          "metric": "36 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "每月$5起計費",
+          "sub": "附試用額度且按實際用量彈性付費",
+          "tag": "透明成本",
+          "metric": "$5/月起",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "$ git push origin main",
+        "# Railway 偵測 Dockerfile -> 自動封箱部署上線",
+        "# 試用額度 + 每月 $5 起跳用量計費"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "第二關別讓容器用 root 裸奔",
+        "切一般權限才不會整臺被端走"
+      ],
+      "spoken_clauses": [
+        "第二關別讓容器用root裸奔",
+        "切一般權限才不會整臺被端走"
+      ],
+      "spoken_paragraph": "第二關別讓容器用root裸奔，切一般權限才不會整臺被端走！",
+      "headline": "拒用最高權限裸奔",
+      "sub_caption": "建一般帳號鎖死風險範圍",
+      "highlight_badge": "權限控管",
+      "nodes": [
+        {
+          "label": "隔離 API 金鑰",
+          "sub": "第三方服務金鑰絕不放進程式碼",
+          "tag": "核心機密",
+          "metric": "44 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "隔離資料庫密碼",
+          "sub": "帳密寫進映像檔等於公開保險箱",
+          "tag": "資料防護",
+          "metric": "36 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "慎防推上雲端",
+          "sub": "映像檔推送或同步 GitHub 易曝光",
+          "tag": "外洩途徑",
+          "metric": "5 ★",
+          "icon": "github",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 錯誤示範：切勿寫死在 Dockerfile",
+        "# ENV OPENAI_API_KEY=sk-proj-xxxx (危險!)",
+        "# ENV DB_PASSWORD=mysecretpassword (危險!)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "第三關記得貼 v1.1 版本標籤",
+        "改壞上線 10 秒就能一鍵退回"
+      ],
+      "spoken_clauses": [
+        "第三關記得貼一點一版本標籤",
+        "改壞上線十秒就能一鍵退回"
+      ],
+      "spoken_paragraph": "第三關記得貼一點一版本標籤，改壞上線十秒就能一鍵退回！",
+      "headline": "貼標籤一鍵退回",
+      "sub_caption": "別無腦覆蓋 latest 版",
+      "highlight_badge": "快速回滾",
+      "nodes": [
+        {
+          "label": "GitHub 管版本",
+          "sub": "完整留存程式碼歷史與回滾退路",
+          "tag": "版本管理",
+          "metric": "拼圖 1",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "資安守金鑰",
+          "sub": "守住環境變數密碼、權限與埠口",
+          "tag": "安全防線",
+          "metric": "拼圖 2",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Docker 穩環境",
+          "sub": "確保工具搬到哪臺機器都一致運行",
+          "tag": "環境一致",
+          "metric": "拼圖 3",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "GitHub (版本) -> Security (防呆) -> Docker (封裝) -> CI/CD (自動部署)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整 15 分鐘實戰與安全設定",
+        "點左下角關聯影片看全片"
+      ],
+      "spoken_clauses": [
+        "想看完整十五分鐘實戰與安全設定",
+        "點左下角關聯影片看全片"
+      ],
+      "spoken_paragraph": "想看完整十五分鐘實戰與安全設定，點左下角關聯影片看全片！",
+      "headline": "點左下角看完整版",
+      "sub_caption": "15 分鐘從零打包上線",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "聚集 AI 實戰開發者一同切磋工作流",
+          "tag": "專屬社群",
+          "metric": "44 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "完整實戰範本",
+          "sub": "直接取用整理好的設定檔與開發範本",
+          "tag": "即拿即用",
+          "metric": "36 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "每週固定交流",
+          "sub": "每週同步最新工具實測與踩坑經驗",
+          "tag": "持續進化",
+          "metric": "5 ★",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Skool AI 實戰營：完整範本 + 每週實戰交流",
+        "# 按讚 + 訂閱 + 分享 = 持續創作的動力"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Docker",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
