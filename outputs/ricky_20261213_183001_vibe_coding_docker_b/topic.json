@@ -1,0 +1,18 @@
+{
+  "topic_id": "vibe_coding_docker_basics",
+  "title": "給非技術人員的 Docker 教學：為什麼 AI 寫的程式在我電腦能跑、上線就壞？",
+  "primary_entity": "Docker",
+  "category": "ai_fundamentals",
+  "archetype": "vibe_fundamentals",
+  "hook_angle": "明明在自己電腦測試都正常，一丟上雲端伺服器就狂報缺套件、版本不合；這支影片用貨櫃船的白話概念，帶你 15 分鐘看懂 Docker 容器與 Dockerfile，讓 AI 幫你把環境打包到哪都能一鍵啟動。",
+  "why_now": "AI 自架開源工具與 MCP Server 普及，搞懂 Docker 成為非技術人穩定部署的必學基本功",
+  "score": 88.8,
+  "seed_queries": [
+    "docker compose beginner guide",
+    "docker official docs overview"
+  ],
+  "seed_urls": [
+    "https://docs.docker.com/get-started/"
+  ],
+  "tickers": []
+}
