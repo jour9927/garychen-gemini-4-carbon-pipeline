@@ -1,0 +1,6366 @@
+{
+  "episode_id": "ricky_20261213_130127_gh_agent_browser",
+  "title": "Agent Browser 新手教學：非技術人瀏覽器代理實戰",
+  "thumbnail_line1": "5.6萬顆星",
+  "thumbnail_line2": "AI自己點網頁",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Agent Browser",
+  "secondary_keywords": [
+    "Agent Browser CLI 教學",
+    "Agent Browser Claude Code",
+    "Agent Browser Skill 設定",
+    "Agent Browser 安裝",
+    "Agent Browser Use 比較",
+    "Agent Browser Hermes",
+    "瀏覽器 AI Agent 教學",
+    "Vercel Agent Browser 實測",
+    "agent browser",
+    "agent browser skill",
+    "agent browser hermes",
+    "agent browser cli"
+  ],
+  "seo_tags": [
+    "Agent Browser",
+    "Agent Browser 教學",
+    "Agent Browser 實測",
+    "Agent Browser 怎麼用",
+    "Agent Browser 入門",
+    "Agent Browser CLI 教學",
+    "Agent Browser Claude Code",
+    "Agent Browser Skill 設定",
+    "Agent Browser 安裝",
+    "Agent Browser Use 比較",
+    "Agent Browser Hermes",
+    "瀏覽器 AI Agent 教學",
+    "Vercel Agent Browser 實測",
+    "agent browser skill",
+    "agent browser cli",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AI 自動化",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "AI教學",
+    "AI Agent 教學"
+  ],
+  "youtube_description_summary": "每天卡在網頁表單、跨站查價與後台整理？這支影片實測 56,193 顆星的開源工具 Agent Browser，用白話帶非技術人看懂它如何免截圖精準操作網頁。內容涵蓋一鍵安裝、競品查價填表實戰、規則檔與權限四個基本功、Skill 自動化排程，最後直接對比 Claude Code、Codex 與 Grok Bot 的成本與日常分工。",
+  "hashtags": [
+    "#AgentBrowser",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 終端機一行指令實測",
+    "02 Agent Browser 運作原理",
+    "03 Agent Browser 安裝實戰",
+    "04 權限與 Context 四大基本功",
+    "05 搭配 Skill 自動排程",
+    "06 Claude Code 與同類對比",
+    "07 新手三大誤區與防線",
+    "08 五步上手清單與總結"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "今天不廢話，直接看終端機這一行指令",
+        "agent-browser snapshot -i",
+        "只要敲下去",
+        "Agent Browser 會把整個網頁壓成乾淨的 @e1",
+        "@e2 編號清單，AI 完全不用截圖",
+        "就能精準點擊跟填表"
+      ],
+      "spoken_clauses": [
+        "今天不廢話，直接看終端機這一行指令",
+        "agent browser snapshot -i",
+        "只要敲下去",
+        "Agent Browser會把整個網頁壓成乾淨的e一",
+        "e兩編號清單，AI完全不用截圖",
+        "就能精準點擊跟填表"
+      ],
+      "spoken_paragraph": "今天不廢話，直接看終端機這一行指令：agent browser snapshot -i。只要敲下去，Agent Browser會把整個網頁壓成乾淨的e一、e兩編號清單，AI完全不用截圖，就能精準點擊跟填表！",
+      "visual_title": "終端機一行指令精準操控",
+      "visual_subtitle": "網頁轉 @e1 編號清單，免截圖直接點擊填表",
+      "badge_text": "CLI 指令實測",
+      "nodes": [
+        {
+          "label": "終端機快照",
+          "sub": "一行指令擷取網頁互動元件清單",
+          "tag": "CLI",
+          "metric": "56,193 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "元件專屬編號",
+          "sub": "每個按鈕欄位標註 @e1 編號",
+          "tag": "Ref",
+          "metric": "@e1 / @e2",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準點擊填表",
+          "sub": "完全免截圖直接完成表單操作",
+          "tag": "執行",
+          "metric": "0 截圖",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免截圖精準點擊",
+      "callout_body": "用編號清單取代截圖猜座標，AI 操作穩定度大增",
+      "code_lines": [
+        "agent-browser snapshot -i",
+        "agent-browser click @e1"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "把這一步接進你的日常工作流",
+        "最大的改變是什麼",
+        "以前讓 AI 操作瀏覽器",
+        "動不動就截整張大圖還常常點歪",
+        "現在換上 Agent Browser",
+        "跨站查資料、自動比價到預填後台草稿",
+        "整套流程終於穩穩跑起來了"
+      ],
+      "spoken_clauses": [
+        "把這一步接進你的日常工作流",
+        "最大的改變是什麼",
+        "以前讓AI操作瀏覽器",
+        "動不動就截整張大圖還常常點歪",
+        "現在換上Agent Browser",
+        "跨站查資料、自動比價到預填後台草稿",
+        "整套流程終於穩穩跑起來了"
+      ],
+      "spoken_paragraph": "把這一步接進你的日常工作流，最大的改變是什麼？以前讓AI操作瀏覽器，動不動就截整張大圖還常常點歪，現在換上Agent Browser，跨站查資料、自動比價到預填後台草稿，整套流程終於穩穩跑起來了。",
+      "visual_title": "告別截圖點歪的日常自動化",
+      "visual_subtitle": "跨站查資料到預填後台草稿，流程穩定跑通",
+      "badge_text": "日常工作流升級",
+      "nodes": [
+        {
+          "label": "跨站查資料",
+          "sub": "自動切換多個網站擷取關鍵資訊",
+          "tag": "蒐集",
+          "metric": "3,922 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動競品比價",
+          "sub": "精準抓取商品售價與促銷文案",
+          "tag": "比價",
+          "metric": "188 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "預填後台草稿",
+          "sub": "將比對結果自動填入表單欄位",
+          "tag": "寫入",
+          "metric": "12 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "告別截圖點歪",
+          "sub": "省去整頁截圖與座標對齊失誤",
+          "tag": "痛點",
+          "metric": "109 HN pts",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "穩定跑通跨站任務",
+      "callout_body": "不再受截圖誤判困擾，重複性網頁作業一次串通",
+      "code_lines": [
+        "agent-browser open example.com",
+        "agent-browser snapshot -i"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "這套工具是 Vercel Labs 開源的專案",
+        "寫這支影片前我看了一下 GitHub",
+        "已經衝到 56,193 顆星、3,922 個 Fork",
+        "版本也更新到 v0.45.0",
+        "重點是它底層用 Rust 寫的",
+        "跑起來非常輕快"
+      ],
+      "spoken_clauses": [
+        "這套工具是Vercel Labs開源的專案",
+        "寫這支影片前我看了一下GitHub",
+        "已經衝到五萬六千一百九十三顆星、三千九百二十二個Fork",
+        "版本也更新到零點四五點零版",
+        "重點是它底層用Rust寫的",
+        "跑起來非常輕快"
+      ],
+      "spoken_paragraph": "這套工具是Vercel Labs開源的專案，寫這支影片前我看了一下GitHub，已經衝到五萬六千一百九十三顆星、三千九百二十二個Fork，版本也更新到零點四五點零版。重點是它底層用Rust寫的，跑起來非常輕快。",
+      "visual_title": "Vercel 開源高星輕量專案",
+      "visual_subtitle": "56,193 顆星、Rust 底層，執行輕快穩定",
+      "badge_text": "56,193 ★ · v0.45.0",
+      "nodes": [
+        {
+          "label": "Vercel 開源",
+          "sub": "Vercel Labs 官方維護的專案",
+          "tag": "官方",
+          "metric": "188 ★",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 高星",
+          "sub": "全球開發者高度關注與採用",
+          "tag": "熱度",
+          "metric": "56,193 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "社群分支數",
+          "sub": "大量開發者參與延伸與實作",
+          "tag": "生態",
+          "metric": "3,922 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "Rust 輕量底層",
+          "sub": "編譯為輕量 CLI 啟動反應極快",
+          "tag": "效能",
+          "metric": "v0.45.0",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開源熱度與效能",
+      "callout_body": "社群驗證高成熟度，Rust 底層讓終端啟動極度輕快",
+      "code_lines": [
+        "vercel-labs/agent-browser",
+        "Release: v0.45.0 (Rust)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "很多非技術背景的朋友",
+        "一看到黑底白字的終端機就想關視窗",
+        "心想我又不是工程師",
+        "這跟我有什麼關係",
+        "其實剛好相反，只要你每天都得開好幾個分頁複製貼上",
+        "比對資料，今天這套做法絕對能幫你省下大把時間"
+      ],
+      "spoken_clauses": [
+        "很多非技術背景的朋友",
+        "一看到黑底白字的終端機就想關視窗",
+        "心想我又不是工程師",
+        "這跟我有什麼關係",
+        "其實剛好相反，只要你每天都得開好幾個分頁複製貼上",
+        "比對資料，今天這套做法絕對能幫你省下大把時間"
+      ],
+      "spoken_paragraph": "很多非技術背景的朋友，一看到黑底白字的終端機就想關視窗，心想我又不是工程師，這跟我有什麼關係？其實剛好相反！只要你每天都得開好幾個分頁複製貼上、比對資料，今天這套做法絕對能幫你省下大把時間。",
+      "visual_title": "營運與行銷也能用的自動化",
+      "visual_subtitle": "擺脫多分頁複製貼上，把重複比對交給 AI",
+      "badge_text": "非技術人友善",
+      "nodes": [
+        {
+          "label": "破除終端機恐懼",
+          "sub": "不需寫程式也能交給 AI 執行",
+          "tag": "門檻",
+          "metric": "12 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "告別分頁海",
+          "sub": "取代每天反覆切換分頁複製貼上",
+          "tag": "痛點",
+          "metric": "109 HN pts",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "營運效率升級",
+          "sub": "行銷營運人員直接拿來處理雜事",
+          "tag": "對象",
+          "metric": "0 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "終結手動複製貼上",
+      "callout_body": "只要日常需要跨分頁查對資料，就能立刻享受省時紅利",
+      "code_lines": [
+        "# 不必懂程式，用白話驅動終端機",
+        "agent-browser open example.com"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "今天我們不講空泛理論",
+        "直接拿一個超真實的電商工作場景跑給你看",
+        "假設你是品牌電商行銷",
+        "每天早上都要巡檢 3 家競品官網",
+        "共 10 款主打商品的售價跟促銷活動",
+        "光是人工開分頁比對表格就要花 40 分鐘"
+      ],
+      "spoken_clauses": [
+        "今天我們不講空泛理論",
+        "直接拿一個超真實的電商工作場景跑給你看",
+        "假設你是品牌電商行銷",
+        "每天早上都要巡檢三家競品官網",
+        "共十款主打商品的售價跟促銷活動",
+        "光是人工開分頁比對表格就要花四十分鐘"
+      ],
+      "spoken_paragraph": "今天我們不講空泛理論，直接拿一個超真實的電商工作場景跑給你看。假設你是品牌電商行銷，每天早上都要巡檢三家競品官網、共十款主打商品的售價跟促銷活動，光是人工開分頁比對表格就要花四十分鐘！",
+      "visual_title": "電商每日競品巡檢真實痛點",
+      "visual_subtitle": "3 家競品、10 款商品，人工比對耗時 40 分鐘",
+      "badge_text": "每日耗時 40 分鐘",
+      "nodes": [
+        {
+          "label": "品牌電商行銷",
+          "sub": "每日上班第一件事就是巡檢市況",
+          "tag": "角色",
+          "metric": "109 HN pts",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "巡檢三家競品",
+          "sub": "逐一開啟 3 個競品官網確認頁面",
+          "tag": "範圍",
+          "metric": "3 家官網",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "追蹤十款商品",
+          "sub": "記錄 10 款主力品項售價與促銷",
+          "tag": "標的",
+          "metric": "10 款商品",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "人工耗時過長",
+          "sub": "純靠手動開分頁比對表格太費時",
+          "tag": "成本",
+          "metric": "40 分鐘/天",
+          "icon": "calendar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "高重複耗時作業",
+      "callout_body": "每天早上開分頁查價填表，耗掉大量高價值工作時間",
+      "code_lines": [
+        "# 實戰場景：3 家競品 x 10 款主打商品",
+        "# 任務：巡檢每日售價與促銷活動"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且比對完還沒結束",
+        "你還得登入自家電商後台",
+        "一筆一筆把需要跟進調價的商品先預填成草稿",
+        "這種高重複、跨網站、又怕手滑出錯的苦工",
+        "以前靠傳統截圖式 AI 去跑常常卡住",
+        "不然就是 Token 燒到很心痛"
+      ],
+      "spoken_clauses": [
+        "而且比對完還沒結束",
+        "你還得登入自家電商後台",
+        "一筆一筆把需要跟進調價的商品先預填成草稿",
+        "這種高重複、跨網站、又怕手滑出錯的苦工",
+        "以前靠傳統截圖式AI去跑常常卡住",
+        "不然就是Token燒到很心痛"
+      ],
+      "spoken_paragraph": "而且比對完還沒結束，你還得登入自家電商後台，一筆一筆把需要跟進調價的商品先預填成草稿。這種高重複、跨網站、又怕手滑出錯的苦工，以前靠傳統截圖式AI去跑常常卡住，不然就是Token燒到很心痛。",
+      "visual_title": "查價到後台調價的雙重瓶頸",
+      "visual_subtitle": "跨站登入填表怕手滑，截圖式 AI 又貴又易卡",
+      "badge_text": "高重複 · 高 Token 成本",
+      "nodes": [
+        {
+          "label": "登入自家後台",
+          "sub": "查完價格還得切換回電商後台",
+          "tag": "跨站",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "預填調價草稿",
+          "sub": "逐筆修改需跟進的售價成草稿",
+          "tag": "風險",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "截圖方案易卡",
+          "sub": "傳統視覺點擊常因版面變動失敗",
+          "tag": "瓶頸",
+          "metric": "7 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "視覺費用過高",
+          "sub": "狂傳整頁截圖讓 Token 帳單暴增",
+          "tag": "成本",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "傳統方案兩大硬傷",
+      "callout_body": "截圖式 AI 不但容易點錯卡住，Token 帳單更是驚人",
+      "code_lines": [
+        "# 痛點 1：跨站登入並逐筆預填調價草稿",
+        "# 痛點 2：傳統截圖式 AI 易卡住且燒 Token"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以我自己這陣子反覆實測了 Agent Browser",
+        "發現它不只適合工程師拿來測網頁",
+        "搭配 Claude Code 或 Codex 之後",
+        "連不懂程式的營運跟行銷人員",
+        "也能用白話把這條自動比價加填草稿的流程串起來"
+      ],
+      "spoken_clauses": [
+        "所以我自己這陣子反覆實測了Agent Browser",
+        "發現它不只適合工程師拿來測網頁",
+        "搭配Claude Code或Codex之後",
+        "連不懂程式的營運跟行銷人員",
+        "也能用白話把這條自動比價加填草稿的流程串起來"
+      ],
+      "spoken_paragraph": "所以我自己這陣子反覆實測了Agent Browser，發現它不只適合工程師拿來測網頁，搭配Claude Code或Codex之後，連不懂程式的營運跟行銷人員，也能用白話把這條自動比價加填草稿的流程串起來。",
+      "visual_title": "用白話串聯跨站工作流",
+      "visual_subtitle": "結合 Claude Code、Codex，白話驅動比價流程",
+      "badge_text": "Claude Code + Code",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "理解中文需求並自動規劃瀏覽步驟",
+          "tag": "大腦",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "同樣可直接呼叫終端機操控網頁",
+          "tag": "大腦",
+          "metric": "7 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器手腳",
+          "sub": "Agent Browser 負責精準點擊讀取",
+          "tag": "執行",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "營運比價流",
+          "sub": "不懂程式也能串起查價與填草稿",
+          "tag": "成果",
+          "metric": "5 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白話指揮瀏覽器",
+      "callout_body": "不寫腳本也能由 AI 代理自動呼叫 Agent Browser 幹活",
+      "code_lines": [
+        "# Claude Code / Codex 直接呼叫 CLI",
+        "agent-browser open example.com && agent-browser snapshot -i"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "終端機一行指令實測",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "接下來我會先用白話拆解底層原理",
+        "再手把手帶你安裝",
+        "跑通 3 家競品查價跟預填後台草稿",
+        "後面還會講權限控管",
+        "自動排程、跟同類工具的成本對比",
+        "還有我實測踩過的 3 個大坑跟 5 步上手清單",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我會先用白話拆解底層原理",
+        "再手把手帶你安裝",
+        "跑通三家競品查價跟預填後台草稿",
+        "後面還會講權限控管",
+        "自動排程、跟同類工具的成本對比",
+        "還有我實測踩過的三個大坑跟五步上手清單",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我會先用白話拆解底層原理，再手把手帶你安裝、跑通三家競品查價跟預填後台草稿，後面還會講權限控管、自動排程、跟同類工具的成本對比，還有我實測踩過的三個大坑跟五步上手清單，那我們直接開始！",
+      "visual_title": "本集全流程實戰路線圖",
+      "visual_subtitle": "從原理安裝、實戰巡檢到權限避坑完整攻略",
+      "badge_text": "四大實戰階段",
+      "nodes": [
+        {
+          "label": "Agent Browser",
+          "sub": "先別急著敲指令，花 2 分鐘搞懂原",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent Browser",
+          "sub": "原理聽懂了，我們馬上動手裝起來！",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "權限與 Context",
+          "sub": "剛剛查競品只是讀取公開網頁，但下",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "搭配 Skill 自動",
+          "sub": "前半部我們已經把 CLAUDE.md 規則",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "照著做就能上手",
+      "callout_body": "從原理到避坑與 5 步清單，帶你完整跑通真實工作流",
+      "code_lines": [
+        "1. 原理拆解   2. 安裝與實戰查價",
+        "3. 權限排程   4. 成本對比與 3 大避坑"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "先別急著敲指令",
+        "花 2 分鐘搞懂原理",
+        "你後面用起來會順手 10 倍",
+        "為什麼一般 AI 看網頁這麼吃力",
+        "因為現在的電商網站塞滿動畫、廣告跟複雜排版",
+        "你丟一張截圖給 AI",
+        "它就像站在吵雜夜市裡找攤位一樣眼花撩亂"
+      ],
+      "spoken_clauses": [
+        "先別急著敲指令",
+        "花兩分鐘搞懂原理",
+        "你後面用起來會順手十倍",
+        "為什麼一般AI看網頁這麼吃力",
+        "因為現在的電商網站塞滿動畫、廣告跟複雜排版",
+        "你丟一張截圖給AI",
+        "它就像站在吵雜夜市裡找攤位一樣眼花撩亂"
+      ],
+      "spoken_paragraph": "先別急著敲指令，花兩分鐘搞懂原理，你後面用起來會順手十倍！為什麼一般AI看網頁這麼吃力？因為現在的電商網站塞滿動畫、廣告跟複雜排版，你丟一張截圖給AI，它就像站在吵雜夜市裡找攤位一樣眼花撩亂。",
+      "visual_title": "截圖式 AI 看網頁的困境",
+      "visual_subtitle": "電商塞滿動畫廣告，丟截圖就像進夜市找攤位",
+      "badge_text": "2 分鐘搞懂原理",
+      "nodes": [
+        {
+          "label": "動畫廣告幹擾",
+          "sub": "電商頁充斥橫幅與促銷彈窗",
+          "tag": "雜訊",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "排版結構複雜",
+          "sub": "多層嵌套區塊讓模型難以定位",
+          "tag": "難點",
+          "metric": "5 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "如夜市找攤位",
+          "sub": "靠截圖辨識費力又容易誤判",
+          "tag": "比喻",
+          "metric": "56,193 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "視覺雜訊太乾擾",
+      "callout_body": "現代網頁塞滿動畫與廣告排版，直接截圖極度幹擾判斷",
+      "code_lines": [
+        "# 傳統做法：傳送整張網頁截圖給多模態模型",
+        "# 問題：動畫廣告干擾大、辨識極度吃力"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "那 Agent Browser 怎麼解決這個問題",
+        "你可以把它想成現場點餐機",
+        "把花俏複雜的網頁直接轉成一張乾淨的餐廳點菜單",
+        "頁面上每個能按的按鈕、能打字的欄位",
+        "全都標好 @e1、@e2 這種專屬編號"
+      ],
+      "spoken_clauses": [
+        "那Agent Browser怎麼解決這個問題",
+        "你可以把它想成現場點餐機",
+        "把花俏複雜的網頁直接轉成一張乾淨的餐廳點菜單",
+        "頁面上每個能按的按鈕、能打字的欄位",
+        "全都標好e一、e兩這種專屬編號"
+      ],
+      "spoken_paragraph": "那Agent Browser怎麼解決這個問題？你可以把它想成現場點餐機，把花俏複雜的網頁直接轉成一張乾淨的餐廳點菜單！頁面上每個能按的按鈕、能打字的欄位，全都標好e一、e兩這種專屬編號。",
+      "visual_title": "把花俏網頁轉成乾淨點菜單",
+      "visual_subtitle": "互動按鈕與欄位全轉成 @e1、@e2 編號清單",
+      "badge_text": "點菜單轉譯機制",
+      "nodes": [
+        {
+          "label": "網頁轉點菜單",
+          "sub": "將複雜視覺介面轉成純文字清單",
+          "tag": "轉譯",
+          "metric": "5 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "按鈕欄位標號",
+          "sub": "所有可互動元件自動配上編號",
+          "tag": "索引",
+          "metric": "@e1 ~ @eN",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "AI 秒懂介面",
+          "sub": "不用解析畫面也能看懂操作選項",
+          "tag": "理解",
+          "metric": "3,922 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "結構化編號對應",
+      "callout_body": "像點餐機列出清晰品項，AI 一眼看懂頁面能做什麼",
+      "code_lines": [
+        "agent-browser snapshot -i",
+        "@e1 [button] 搜尋商品  @e2 [input] 關鍵字"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "這招厲害在哪裡",
+        "以前 AI 要看截圖去猜按鈕在座標哪個角落",
+        "螢幕尺寸一換就點歪",
+        "現在根本不用瞎猜",
+        "AI 只要看這份編號點菜單",
+        "直接報號說我要點 @e1",
+        "系統就會精準幫它下單",
+        "失誤率直接降到超低"
+      ],
+      "spoken_clauses": [
+        "這招厲害在哪裡",
+        "以前AI要看截圖去猜按鈕在座標哪個角落",
+        "螢幕尺寸一換就點歪",
+        "現在根本不用瞎猜",
+        "AI只要看這份編號點菜單",
+        "直接報號說我要點e一",
+        "系統就會精準幫它下單",
+        "失誤率直接降到超低"
+      ],
+      "spoken_paragraph": "這招厲害在哪裡？以前AI要看截圖去猜按鈕在座標哪個角落，螢幕尺寸一換就點歪，現在根本不用瞎猜，AI只要看這份編號點菜單，直接報號說我要點e一，系統就會精準幫它下單。失誤率直接降到超低。",
+      "visual_title": "告別猜座標，直接報號精準點",
+      "visual_subtitle": "不再怕螢幕尺寸跑版，喊出 @e1 就能準確觸發",
+      "badge_text": "報號點擊機制",
+      "nodes": [
+        {
+          "label": "舊法盲猜座標",
+          "sub": "螢幕解析度一換按鈕位置就偏移",
+          "tag": "舊痛點",
+          "metric": "56,193 ★",
+          "icon": "maps",
+          "trend": "down"
+        },
+        {
+          "label": "直接報號點擊",
+          "sub": "AI 直接指定 @e1 元件執行操作",
+          "tag": "新做法",
+          "metric": "click @e1",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "穩定度大提升",
+          "sub": "不受視窗縮放影響，失誤率極低",
+          "tag": "結果",
+          "metric": "188 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "失誤率大幅下降",
+      "callout_body": "徹底擺脫解析度與排版變動幹擾，每次點擊都命中目標",
+      "code_lines": [
+        "# 舊法：click(x=412, y=688) 螢幕縮放就點歪",
+        "# 新法：agent-browser click @e1 直接命中"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "背後的技術名詞叫做無障礙樹",
+        "聽起來很硬，但概念其實超簡單",
+        "所有現代瀏覽器本來就會幫視",
+        "障朋友整理一份純文字結構清單",
+        "拿來朗讀畫面內容",
+        "Agent Browser，就是直接去讀這份瀏覽器原生清單"
+      ],
+      "spoken_clauses": [
+        "背後的技術名詞叫做無障礙樹",
+        "聽起來很硬，但概念其實超簡單",
+        "所有現代瀏覽器本來就會幫視",
+        "障朋友整理一份純文字結構清單",
+        "拿來朗讀畫面內容",
+        "Agent Browser，就是直接去讀這份瀏覽器原生清單"
+      ],
+      "spoken_paragraph": "背後的技術名詞叫做無障礙樹，聽起來很硬，但概念其實超簡單。所有現代瀏覽器本來就會幫視障朋友整理一份純文字結構清單，拿來朗讀畫面內容，Agent Browser就是直接去讀這份瀏覽器原生清單。",
+      "visual_title": "無障礙樹的極簡白話原理",
+      "visual_subtitle": "借力瀏覽器原生純文字結構，直接讀出操作介面",
+      "badge_text": "Accessibility Tree",
+      "nodes": [
+        {
+          "label": "無障礙樹架構",
+          "sub": "瀏覽器原生整理好的語意節點",
+          "tag": "原理",
+          "metric": "3,922 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "純文字結構表",
+          "sub": "原本供視障輔具朗讀畫面使用",
+          "tag": "由來",
+          "metric": "188 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "直接讀取清單",
+          "sub": "Agent Browser 借力取得乾淨介面",
+          "tag": "應用",
+          "metric": "12 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "善用瀏覽器原生力",
+      "callout_body": "不用硬爬雜亂網頁原始碼，直接取用乾淨語意結構清單",
+      "code_lines": [
+        "# 直接讀取瀏覽器原生 Accessibility Tree",
+        "agent-browser snapshot -i"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "因為它把廣告圖片",
+        "裝飾線條跟冗長程式碼全部濾掉了",
+        "只留下真正能互動的按鈕跟文字",
+        "所以傳給 AI 的字數大幅縮水",
+        "社群實測下來，比起傳統整頁抓取或狂傳截圖的做法",
+        "最高甚至能省下將近 95% 的 Token"
+      ],
+      "spoken_clauses": [
+        "因為它把廣告圖片",
+        "裝飾線條跟冗長程式碼全部濾掉了",
+        "只留下真正能互動的按鈕跟文字",
+        "所以傳給AI的字數大幅縮水",
+        "社群實測下來，比起傳統整頁抓取或狂傳截圖的做法",
+        "最高甚至能省下將近百分之九十五的Token"
+      ],
+      "spoken_paragraph": "因為它把廣告圖片、裝飾線條跟冗長程式碼全部濾掉了，只留下真正能互動的按鈕跟文字，所以傳給AI的字數大幅縮水。社群實測下來，比起傳統整頁抓取或狂傳截圖的做法，最高甚至能省下將近百分之九十五的Token！",
+      "visual_title": "濾掉雜訊最高省 95% Token",
+      "visual_subtitle": "只保留互動元件與關鍵文字，傳輸量大幅瘦身",
+      "badge_text": "最高省 95% Token",
+      "nodes": [
+        {
+          "label": "過濾廣告圖片",
+          "sub": "自動剔除裝飾線條與無關素材",
+          "tag": "去噪",
+          "metric": "188 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "剔除冗長程式碼",
+          "sub": "不塞入數萬行龐雜 HTML 標籤",
+          "tag": "瘦身",
+          "metric": "12 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "僅留互動元件",
+          "sub": "只保留按鈕、連結與必要文字",
+          "tag": "核心",
+          "metric": "109 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "節省 Token",
+          "sub": "社群實測比起傳統方案省費驚人",
+          "tag": "實測",
+          "metric": "省近 95%",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極致精省傳輸成本",
+      "callout_body": "砍掉裝飾圖片與冗長程式碼，讓每次網頁操作都超省費",
+      "code_lines": [
+        "# 傳統做法：整頁 HTML + 大圖截圖 (Token 爆表)",
+        "# 無障礙樹：僅保留互動節點 (最高省近 95%)"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "實際在終端機裡",
+        "它的動作拆得很乾淨",
+        "只有 4 個核心步驟",
+        "先用 agent-browser open 打開網址",
+        "接著用 snapshot -i 印出互動元件的點菜單",
+        "再用 click @e1 點下去執行操作"
+      ],
+      "spoken_clauses": [
+        "實際在終端機裡",
+        "它的動作拆得很乾淨",
+        "只有四個核心步驟",
+        "先用agent browser open打開網址",
+        "接著用snapshot -i印出互動元件的點菜單",
+        "再用click e一點下去執行操作"
+      ],
+      "spoken_paragraph": "實際在終端機裡，它的動作拆得很乾淨，只有四個核心步驟：先用agent browser open打開網址，接著用snapshot -i印出互動元件的點菜單。再用click e一點下去執行操作。",
+      "visual_title": "終端機極簡四步前段拆解",
+      "visual_subtitle": "從開啟網頁、抓點菜單到點擊操作，語法超直覺",
+      "badge_text": "核心步驟 1-3",
+      "nodes": [
+        {
+          "label": "開啟目標網址",
+          "sub": "透過 open 指令載入指定網頁",
+          "tag": "Step 1",
+          "metric": "12 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "印出互動清單",
+          "sub": "執行 snapshot -i 產出編號元件",
+          "tag": "Step 2",
+          "metric": "109 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "指定編號點擊",
+          "sub": "輸入 click @e1 精準觸發按鈕",
+          "tag": "Step 3",
+          "metric": "click @e1",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三個指令搞定互動",
+      "callout_body": "開頁、抓清單、報號點擊，終端操作邏輯清晰又直覺",
+      "code_lines": [
+        "agent-browser open example.com",
+        "agent-browser snapshot -i",
+        "agent-browser click @e1"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "點完之後呢，很多人忽略最關鍵的第 4 步",
+        "就是用 agent-browser get url",
+        "去檢查現在的網址到底有沒有跳轉成功",
+        "萬一遇到彈窗擋住或網路卡頓",
+        "AI 自己比對網址就會發現沒跳頁，立刻換招重試"
+      ],
+      "spoken_clauses": [
+        "點完之後呢，很多人忽略最關鍵的第四步",
+        "就是用agent browser get url",
+        "去檢查現在的網址到底有沒有跳轉成功",
+        "萬一遇到彈窗擋住或網路卡頓",
+        "AI自己比對網址就會發現沒跳頁，立刻換招重試"
+      ],
+      "spoken_paragraph": "點完之後呢？很多人忽略最關鍵的第四步，就是用agent browser get url去檢查現在的網址到底有沒有跳轉成功！萬一遇到彈窗擋住或網路卡頓，AI自己比對網址就會發現沒跳頁，立刻換招重試。",
+      "visual_title": "最關鍵的結果驗證與重試",
+      "visual_subtitle": "用 get url 驗證跳轉，遇彈窗自動換招重試",
+      "badge_text": "核心步驟 4 · 驗證",
+      "nodes": [
+        {
+          "label": "檢查當前網址",
+          "sub": "點完後呼叫 get url 確認頁面狀態",
+          "tag": "Step 4",
+          "metric": "109 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "偵測彈窗阻擋",
+          "sub": "網址沒變代表可能被彈窗卡住",
+          "tag": "診斷",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "比對跳轉狀態",
+          "sub": "AI 自動判斷是否進到預期頁面",
+          "tag": "驗證",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "自動換招重試",
+          "sub": "發現失敗立即調整策略繼續執行",
+          "tag": "容錯",
+          "metric": "7 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不盲飛才算自動化",
+      "callout_body": "每步操作後核對網址狀態，遇到彈窗阻擋能自動重試",
+      "code_lines": [
+        "agent-browser get url",
+        "# 比對網址是否成功跳轉，失敗即換招重試"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 運作原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "最後再補一句 agent-browser close 關掉分頁",
+        "動作、驗證加自我修正的閉環就完成了",
+        "因為它是 Rust 寫的輕量 CLI",
+        "啟動速度極快，不管是 Claude Code",
+        "還是 Codex 都能直接呼叫它幹活"
+      ],
+      "spoken_clauses": [
+        "最後再補一句agent browser close關掉分頁",
+        "動作、驗證加自我修正的閉環就完成了",
+        "因為它是Rust寫的輕量CLI",
+        "啟動速度極快，不管是Claude Code",
+        "還是Codex都能直接呼叫它幹活"
+      ],
+      "spoken_paragraph": "最後再補一句agent browser close關掉分頁，動作、驗證加自我修正的閉環就完成了。因為它是Rust寫的輕量CLI，啟動速度極快，不管是Claude Code還是Codex都能直接呼叫它幹活！",
+      "visual_title": "收尾關頁完成自動化閉環",
+      "visual_subtitle": "Rust 輕量 CLI，主流 AI 代理都能快速呼叫",
+      "badge_text": "動作 · 驗證 · 修正閉環",
+      "nodes": [
+        {
+          "label": "關閉釋放分頁",
+          "sub": "任務結束用 close 乾淨收尾釋放",
+          "tag": "收尾",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "完整執行閉環",
+          "sub": "動作、驗證加自我修正一氣呵成",
+          "tag": "閉環",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Rust 極速啟動",
+          "sub": "輕量級命令列工具幾乎零延遲",
+          "tag": "效能",
+          "metric": "7 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "跨代理通用",
+          "sub": "Claude Code 與 Codex 皆可直接呼叫",
+          "tag": "相容",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨代理極速驅動",
+      "callout_body": "加上 close 釋放資源，整套自動執行閉環乾淨又俐落",
+      "code_lines": [
+        "agent-browser close",
+        "# 動作 → 驗證 → 自我修正 → 關閉閉環"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Agent Browser, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "原理聽懂了，我們馬上動手裝起來",
+        "很多人看到要開終端機就手心冒汗",
+        "別緊張，整個安裝其實就 2 行指令而已",
+        "如果你電腦本來有裝 Node",
+        "直接貼上 npm install",
+        "-g agent-browser 按下 Enter 就好"
+      ],
+      "spoken_clauses": [
+        "原理聽懂了，我們馬上動手裝起來",
+        "很多人看到要開終端機就手心冒汗",
+        "別緊張，整個安裝其實就兩行指令而已",
+        "如果你電腦本來有裝Node",
+        "直接貼上NPM install",
+        "-g agent browser按下Enter就好"
+      ],
+      "spoken_paragraph": "原理聽懂了，我們馬上動手裝起來！很多人看到要開終端機就手心冒汗，別緊張，整個安裝其實就兩行指令而已。如果你電腦本來有裝Node，直接貼上NPM install -g agent browser按下Enter就好。",
+      "visual_title": "動手安裝其實只要兩行指令",
+      "visual_subtitle": "已有 Node 環境直接 npm 全域安裝，免繁瑣設定",
+      "badge_text": "安裝方式 A · npm",
+      "nodes": [
+        {
+          "label": "確認 Node 環境",
+          "sub": "電腦已裝 Node 就能直接安裝",
+          "tag": "前置",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "npm 全域安裝",
+          "sub": "貼上一行指令裝好 CLI 主程式",
+          "tag": "Step 1",
+          "metric": "7 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "零設定痛點",
+          "sub": "整個安裝流程僅需兩行超好上手",
+          "tag": "門檻",
+          "metric": "2 行指令",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩行指令完成部署",
+      "callout_body": "打開終端機貼上 npm 指令，一分鐘內就能裝好主程式",
+      "code_lines": [
+        "npm install -g agent-browser",
+        "agent-browser install"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "那如果你是用 Mac",
+        "而且平常習慣用 Homebrew 管理軟體",
+        "也可以直接打 brew install agent-browser",
+        "裝完主程式後，記得一定要跑這第 2 行指令",
+        "agent-browser install"
+      ],
+      "spoken_clauses": [
+        "那如果你是用Mac",
+        "而且平常習慣用Homebrew管理軟體",
+        "也可以直接打brew install agent browser",
+        "裝完主程式後，記得一定要跑這第兩行指令",
+        "agent browser install"
+      ],
+      "spoken_paragraph": "那如果你是用Mac，而且平常習慣用Homebrew管理軟體，也可以直接打brew install agent browser。裝完主程式後，記得一定要跑這第兩行指令：agent browser install！",
+      "visual_title": "Mac 安裝與必跑第二步指令",
+      "visual_subtitle": "brew 裝完主程式後，務必執行 install 補齊環境",
+      "badge_text": "安裝方式 B · Homebrew",
+      "nodes": [
+        {
+          "label": "Mac 專屬路徑",
+          "sub": "習慣套件管理可用 Homebrew 安裝",
+          "tag": "macOS",
+          "metric": "7 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "安裝 CLI 主檔",
+          "sub": "輸入 brew install 取得最新版本",
+          "tag": "Step 1",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "補齊測試環境",
+          "sub": "必跑 agent-browser install 完成安",
+          "tag": "Step 2",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別忘記第二行指令",
+      "callout_body": "主程式裝好還不夠，一定要補跑 install 才算完成",
+      "code_lines": [
+        "brew install agent-browser",
+        "agent-browser install"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "這行指令只有在第 1 次安裝時需要跑",
+        "它會幫你下載一套獨立的 Chrome for Testing",
+        "好處是什麼，這顆瀏覽器完全跟你平常看劇",
+        "存信用卡的私人 Chrome 分開",
+        "AI 在裡面測試完全不會把你的書籤搞亂"
+      ],
+      "spoken_clauses": [
+        "這行指令只有在第一次安裝時需要跑",
+        "它會幫你下載一套獨立的Chrome for Testing",
+        "好處是什麼，這顆瀏覽器完全跟你平常看劇",
+        "存信用卡的私人Chrome分開",
+        "AI在裡面測試完全不會把你的書籤搞亂"
+      ],
+      "spoken_paragraph": "這行指令只有在第一次安裝時需要跑，它會幫你下載一套獨立的Chrome for Testing。好處是什麼？這顆瀏覽器完全跟你平常看劇、存信用卡的私人Chrome分開，AI在裡面測試完全不會把你的書籤搞亂！",
+      "visual_title": "獨立瀏覽器保護私人環境",
+      "visual_subtitle": "下載獨立測試版 Chrome，不影響私人書籤",
+      "badge_text": "Chrome for Testing",
+      "nodes": [
+        {
+          "label": "僅首次需下載",
+          "sub": "安裝後即可長期重複使用免重抓",
+          "tag": "一次",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "獨立測試核心",
+          "sub": "專用 Chrome for Testing 供 AI 執行",
+          "tag": "隔離",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "保護私人資料",
+          "sub": "不幹擾日常書籤與信用卡設定",
+          "tag": "安全",
+          "metric": "56,193 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "獨立沙盒不亂書籤",
+      "callout_body": "不碰你存信用卡與書籤的私人 Chrome，跑自動化更安心",
+      "code_lines": [
+        "agent-browser install",
+        "# 僅首次執行：下載獨立 Chrome for Testing"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝完之後，我們立刻進入今天貫穿全片的",
+        "品牌電商實戰上半場",
+        "先開一個乾淨資料夾叫 price-check",
+        "在裡面放一張純文字清單",
+        "寫上你要巡檢的 3 家競品官網網址",
+        "以及 10 款主打商品的品名跟自家原價"
+      ],
+      "spoken_clauses": [
+        "裝完之後，我們立刻進入今天貫穿全片的",
+        "品牌電商實戰上半場",
+        "先開一個乾淨資料夾叫price check",
+        "在裡面放一張純文字清單",
+        "寫上你要巡檢的三家競品官網網址",
+        "以及十款主打商品的品名跟自家原價"
+      ],
+      "spoken_paragraph": "裝完之後，我們立刻進入今天貫穿全片的品牌電商實戰上半場！先開一個乾淨資料夾叫price check，在裡面放一張純文字清單，寫上你要巡檢的三家競品官網網址，以及十款主打商品的品名跟自家原價。",
+      "visual_title": "建立電商比價任務資料夾",
+      "visual_subtitle": "純文字列出 3 家競品網址與 10 款商品原價",
+      "badge_text": "實戰上半場 · 環境準備",
+      "nodes": [
+        {
+          "label": "建立專屬目錄",
+          "sub": "開一個乾淨的 price-check 資料夾",
+          "tag": "Step 1",
+          "metric": "5 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "純文字清單檔",
+          "sub": "不需寫程式格式，用白話清單即可",
+          "tag": "Step 2",
+          "metric": "56,193 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "三家競品網址",
+          "sub": "放上每天需要巡檢的 3 個官網",
+          "tag": "目標",
+          "metric": "3 家競品",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "十款商品基準",
+          "sub": "填寫 10 款主打品名與自家原價",
+          "tag": "基準",
+          "metric": "10 款商品",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一張清單啟動任務",
+      "callout_body": "不用寫複雜設定檔，純文字寫清楚目標就能讓 AI 開工",
+      "code_lines": [
+        "mkdir price-check && cd price-check",
+        "# targets.txt: 3 家競品網址 + 10 款商品名與原價"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "接著在這個資料夾裡打開",
+        "Claude Code 或 Codex",
+        "直接用中文下指令就好",
+        "不用自己背語法",
+        "請它用 Agent Browser",
+        "依序打開這 3 家競品網頁",
+        "抓出 10 款商品的最新售價跟促銷標語"
+      ],
+      "spoken_clauses": [
+        "接著在這個資料夾裡打開",
+        "Claude Code或Codex",
+        "直接用中文下指令就好",
+        "不用自己背語法",
+        "請它用Agent Browser",
+        "依序打開這三家競品網頁",
+        "抓出十款商品的最新售價跟促銷標語"
+      ],
+      "spoken_paragraph": "接著在這個資料夾裡打開Claude Code或Codex，直接用中文下指令就好，不用自己背語法！請它用Agent Browser依序打開這三家競品網頁，抓出十款商品的最新售價跟促銷標語。",
+      "visual_title": "用中文直接指揮代理查價",
+      "visual_subtitle": "免背語法，中文吩咐代理呼叫瀏覽器查價",
+      "badge_text": "自然語言驅動",
+      "nodes": [
+        {
+          "label": "啟動代理工具",
+          "sub": "在資料夾開啟 Claude Code 或 Codex",
+          "tag": "入口",
+          "metric": "56,193 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "中文直接下令",
+          "sub": "完全不用死背任何瀏覽器語法",
+          "tag": "操作",
+          "metric": "3,922 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "依序巡檢三站",
+          "sub": "自動呼叫 Agent Browser 逐一開頁",
+          "tag": "執行",
+          "metric": "3 站輪巡",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "抓取售價促銷",
+          "sub": "鎖定 10 款主力品最新價格與標語",
+          "tag": "產出",
+          "metric": "10 款資料",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不用背任何語法",
+      "callout_body": "把任務目標用中文講清楚，AI 會自己組裝終端指令",
+      "code_lines": [
+        "claude",
+        "> 請用 agent-browser 開啟清單 3 家競品，抓取 10 款售價與促銷標語"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "這時候看終端機畫面會超有成就感",
+        "AI 會自動執行 open 進到第 1 家競品",
+        "跑 snapshot -i 抓出商品價格跟活動文字",
+        "遇到促銷折疊欄就看準編號直接 click 點開",
+        "完全不用人工滑鼠介入"
+      ],
+      "spoken_clauses": [
+        "這時候看終端機畫面會超有成就感",
+        "AI會自動執行open進到第一家競品",
+        "跑snapshot -i抓出商品價格跟活動文字",
+        "遇到促銷折疊欄就看準編號直接click點開",
+        "完全不用人工滑鼠介入"
+      ],
+      "spoken_paragraph": "這時候看終端機畫面會超有成就感！AI會自動執行open進到第一家競品，跑snapshot -i抓出商品價格跟活動文字，遇到促銷折疊欄就看準編號直接click點開，完全不用人工滑鼠介入。",
+      "visual_title": "終端機全自動查價實況直擊",
+      "visual_subtitle": "自動開頁抓價與展開折疊欄，全程免碰滑鼠",
+      "badge_text": "全程免人工滑鼠",
+      "nodes": [
+        {
+          "label": "自動開啟競品",
+          "sub": "執行 open 進入第 1 家競品頁面",
+          "tag": "Step 1",
+          "metric": "3,922 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "擷取價格文案",
+          "sub": "跑 snapshot -i 讀出售價與活動",
+          "tag": "Step 2",
+          "metric": "188 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "點開促銷折疊",
+          "sub": "看準編號自動 click 展開隱藏優惠",
+          "tag": "Step 3",
+          "metric": "click @e14",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "全程零滑鼠",
+          "sub": "不需人工介入即可持續自動巡檢",
+          "tag": "成果",
+          "metric": "109 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "遇折疊欄也能自解",
+      "callout_body": "AI 看懂互動編號自己點開隱藏優惠，真正解放雙手",
+      "code_lines": [
+        "agent-browser open competitor-1.example",
+        "agent-browser snapshot -i",
+        "agent-browser click @e14  # 點開促銷折疊欄"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "以前人工一個分頁一個分頁點開",
+        "抄售價、再貼回表格對照自家價格",
+        "跑完 3 家競品 10",
+        "款主打商品至少要花 40 分鐘",
+        "還常常看漏限時折扣",
+        "現在實測跑完一輪",
+        "大概 2 分鐘就把全部資料彙整完畢"
+      ],
+      "spoken_clauses": [
+        "以前人工一個分頁一個分頁點開",
+        "抄售價、再貼回表格對照自家價格",
+        "跑完三家競品十",
+        "款主打商品至少要花四十分鐘",
+        "還常常看漏限時折扣",
+        "現在實測跑完一輪",
+        "大概兩分鐘就把全部資料彙整完畢"
+      ],
+      "spoken_paragraph": "以前人工一個分頁一個分頁點開、抄售價、再貼回表格對照自家價格，跑完三家競品十款主打商品至少要花四十分鐘，還常常看漏限時折扣。現在實測跑完一輪，大概兩分鐘就把全部資料彙整完畢！",
+      "visual_title": "人工比價 40 分鐘變 2 分鐘",
+      "visual_subtitle": "3 家競品 10 款主打商品一次自動抓齊不漏折扣",
+      "badge_text": "實測耗時 40m -> 2m",
+      "nodes": [
+        {
+          "label": "人工逐頁抄價",
+          "sub": "開分頁貼表格耗時 40 分鐘",
+          "tag": "舊流程",
+          "metric": "40 分鐘",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "AI自動巡檢",
+          "sub": "批次巡完 3 家競品 10 款主打",
+          "tag": "自動化",
+          "metric": "3 家 10 品",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "限時折扣偵測",
+          "sub": "不再看漏活動價與臨時優惠",
+          "tag": "零遺漏",
+          "metric": "109 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "2分鐘出報表",
+          "sub": "實測跑完一輪直接產出對照表",
+          "tag": "實測結果",
+          "metric": "約 2 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省時二十倍",
+      "callout_body": "免開一堆分頁手動抄價，限時折扣自動抓乾淨",
+      "code_lines": [
+        "agent-browser open https://competitor-a.example",
+        "agent-browser snapshot -i",
+        "agent-browser close"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Agent Browser 安裝實戰",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "跑完上半場，資料夾裡已經產出首份乾淨的比價異動表",
+        "哪家競品昨晚偷偷降價 50 元",
+        "哪款主打商品新掛了滿額贈品",
+        "全部標得一清二楚",
+        "接下來下半場更刺激",
+        "我們要讓它進自家後台，預填調價草稿"
+      ],
+      "spoken_clauses": [
+        "跑完上半場，資料夾裡已經產出首份乾淨的比價異動表",
+        "哪家競品昨晚偷偷降價五十元",
+        "哪款主打商品新掛了滿額贈品",
+        "全部標得一清二楚",
+        "接下來下半場更刺激",
+        "我們要讓它進自家後台，預填調價草稿"
+      ],
+      "spoken_paragraph": "跑完上半場，資料夾裡已經產出首份乾淨的比價異動表，哪家競品昨晚偷偷降價五十元、哪款主打商品新掛了滿額贈品，全部標得一清二楚！接下來下半場更刺激，我們要讓它進自家後台，預填調價草稿。",
+      "visual_title": "比價異動表串接調價草稿",
+      "visual_subtitle": "上半場標出降價與贈品，下半場進自家後台預填",
+      "badge_text": "上半場讀表 -> 下半場填單",
+      "nodes": [
+        {
+          "label": "比價異動報表",
+          "sub": "資料夾自動產出乾淨比對清單",
+          "tag": "上半場",
+          "metric": "Step 1",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "降價50元標記",
+          "sub": "昨晚偷偷調降金額一眼抓出來",
+          "tag": "異動偵測",
+          "metric": "-50 元",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "滿額贈品追蹤",
+          "sub": "競品新掛促銷條件同步標註",
+          "tag": "活動情報",
+          "metric": "0 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "後台調價草稿",
+          "sub": "下半場自動登入後台預填表單",
+          "tag": "下半場",
+          "metric": "Step 2",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從查價到執行",
+      "callout_body": "不只整理價格異動，還能自動進後台備妥草稿",
+      "code_lines": [
+        "ls ./price-check/diff-report.csv",
+        "agent-browser open https://admin.myshop.example"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "剛剛查競品只是讀取公開網頁",
+        "但下半場要登入自家電商後台預填調價草稿",
+        "這可是會動到公司營運資料的敏感動作",
+        "在放手讓 AI 填表之前",
+        "有 4 個核心基本功一定要先打穩",
+        "不然哪天出包真的會欲哭無淚"
+      ],
+      "spoken_clauses": [
+        "剛剛查競品只是讀取公開網頁",
+        "但下半場要登入自家電商後台預填調價草稿",
+        "這可是會動到公司營運資料的敏感動作",
+        "在放手讓AI填表之前",
+        "有四個核心基本功一定要先打穩",
+        "不然哪天出包真的會欲哭無淚"
+      ],
+      "spoken_paragraph": "剛剛查競品只是讀取公開網頁，但下半場要登入自家電商後台預填調價草稿，這可是會動到公司營運資料的敏感動作！在放手讓AI填表之前，有四個核心基本功一定要先打穩，不然哪天出包真的會欲哭無淚。",
+      "visual_title": "進後台前必備 4 大基本功",
+      "visual_subtitle": "從公開查價跨入敏感營運操作，先建好安全護欄",
+      "badge_text": "安全實戰 4 大防線",
+      "nodes": [
+        {
+          "label": "資料夾邊界",
+          "sub": "限制 AI 只在專案目錄內活動",
+          "tag": "基本功 1",
+          "metric": "109 HN pts",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "精簡Context",
+          "sub": "過濾多餘網頁雜訊維持專注力",
+          "tag": "基本功 2",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "權限隔離防線",
+          "sub": "改用受限子帳號杜絕誤刪誤發",
+          "tag": "基本功 3",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "把操作紅線寫死成固定 SOP",
+          "tag": "基本功 4",
+          "metric": "4 條鐵律",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先防呆再放手",
+      "callout_body": "動到公司營運資料前，先把邊界與權限鎖穩",
+      "code_lines": [
+        "# 1. 資料夾邊界  2. Context 精簡",
+        "# 3. 權限隔離    4. CLAUDE.md 規則"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 1 個基本功叫做資料夾邊界",
+        "你可以把它想成發給工讀生的門禁卡",
+        "只開會議室這道門",
+        "絕對不給他財務室鑰匙",
+        "我們只讓 AI 在 price-check",
+        "這個專案資料夾裡運作",
+        "裡面就放比價表跟規則檔，別放私密檔案"
+      ],
+      "spoken_clauses": [
+        "第一個基本功叫做資料夾邊界",
+        "你可以把它想成發給工讀生的門禁卡",
+        "只開會議室這道門",
+        "絕對不給他財務室鑰匙",
+        "我們只讓AI在price check",
+        "這個專案資料夾裡運作",
+        "裡面就放比價表跟規則檔，別放私密檔案"
+      ],
+      "spoken_paragraph": "第一個基本功叫做資料夾邊界。你可以把它想成發給工讀生的門禁卡，只開會議室這道門，絕對不給他財務室鑰匙！我們只讓AI在price check這個專案資料夾裡運作，裡面就放比價表跟規則檔，別放私密檔案。",
+      "visual_title": "基本功 1：資料夾邊界隔離",
+      "visual_subtitle": "像發給工讀生的門禁卡，只開會議室不給財務室鑰匙",
+      "badge_text": "限制目錄 ./price-check",
+      "nodes": [
+        {
+          "label": "門禁卡隔離",
+          "sub": "只開單一房間不交整棟鑰匙",
+          "tag": "生活比喻",
+          "metric": "0 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "price-check",
+          "sub": "限定 AI 只在此專案目錄運作",
+          "tag": "工作目錄",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "僅放比價規則",
+          "sub": "裡面只留比價表與規則設定檔",
+          "tag": "白名單",
+          "metric": "7 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "隔離私密檔案",
+          "sub": "帳密與敏感報表絕不放同目錄",
+          "tag": "安全紅線",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工作區零越界",
+      "callout_body": "專案夾只放比價表與規則檔，私密檔案完全隔開",
+      "code_lines": [
+        "mkdir price-check && cd price-check",
+        "ls -la # 僅放 CLAUDE.md 與比價資料"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 2 個基本功是 Context 的餵法",
+        "也就是怎麼幫 AI 整理腦袋裡的記憶",
+        "這就像做菜時只把這道菜要用的食材擺上料理臺",
+        "別把整座冰箱都倒出來",
+        "抓取網頁時一定要堅持加上 -i 參數，只留互動按鈕"
+      ],
+      "spoken_clauses": [
+        "第兩個基本功是Context的餵法",
+        "也就是怎麼幫AI整理腦袋裡的記憶",
+        "這就像做菜時只把這道菜要用的食材擺上料理臺",
+        "別把整座冰箱都倒出來",
+        "抓取網頁時一定要堅持加上-i參數，只留互動按鈕"
+      ],
+      "spoken_paragraph": "第兩個基本功是Context的餵法，也就是怎麼幫AI整理腦袋裡的記憶。這就像做菜時只把這道菜要用的食材擺上料理臺，別把整座冰箱都倒出來！抓取網頁時一定要堅持加上-i參數，只留互動按鈕。",
+      "visual_title": "基本功 2：精簡餵法 snapshot -i",
+      "visual_subtitle": "做菜只把當下食材放料理臺，不把整座冰箱倒出來",
+      "badge_text": "必加參數 -i 只留互動元素",
+      "nodes": [
+        {
+          "label": "料理臺思維",
+          "sub": "只擺這道菜需要的關鍵資訊",
+          "tag": "Context 管理",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "snapshot -i",
+          "sub": "只輸出可點擊輸入的互動清單",
+          "tag": "核心指令",
+          "metric": "@e1 編號",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "只留互動按鈕",
+          "sub": "精準鎖定表單欄位與按鈕位置",
+          "tag": "高訊噪比",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "濾除多餘雜訊",
+          "sub": "避開廣告與無關版面幹擾判斷",
+          "tag": "防分心",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只讀互動節點",
+      "callout_body": "用無障礙樹加上 -i 參數，大幅減輕模型記憶負擔",
+      "code_lines": [
+        "agent-browser snapshot -i",
+        "agent-browser click @e1"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼這點這麼重要",
+        "因為電商後台的頁面通常超肥",
+        "如果你沒濾掉雜訊就把整頁塞進 Context",
+        "AI 看幾頁就會開始失憶、填錯商品欄位",
+        "跑完 1 個商品就記得關分頁或清掉舊快照",
+        "它的專注度才會維持在巔峰"
+      ],
+      "spoken_clauses": [
+        "為什麼這點這麼重要",
+        "因為電商後台的頁面通常超肥",
+        "如果你沒濾掉雜訊就把整頁塞進Context",
+        "AI看幾頁就會開始失憶、填錯商品欄位",
+        "跑完一個商品就記得關分頁或清掉舊快照",
+        "它的專注度才會維持在巔峰"
+      ],
+      "spoken_paragraph": "為什麼這點這麼重要？因為電商後台的頁面通常超肥，如果你沒濾掉雜訊就把整頁塞進Context，AI看幾頁就會開始失憶、填錯商品欄位。跑完一個商品就記得關分頁或清掉舊快照，它的專注度才會維持在巔峰。",
+      "visual_title": "單品做完清快照防失憶",
+      "visual_subtitle": "電商後台頁面極度肥大，不清理很快會填錯欄位",
+      "badge_text": "單一商品做完即清分頁",
+      "nodes": [
+        {
+          "label": "後台頁面過肥",
+          "sub": "整頁未過濾塞入馬上撐爆上限",
+          "tag": "常見痛點",
+          "metric": "7 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "避免失憶填錯",
+          "sub": "看多頁不清理容易張冠李戴",
+          "tag": "風險控管",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "單品完成關頁",
+          "sub": "跑完 1 件商品立刻關閉該分頁",
+          "tag": "操作紀律",
+          "metric": "1 品 1 清",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "清除舊版快照",
+          "sub": "保持每一步上下文乾淨俐落",
+          "tag": "最佳實務",
+          "metric": "56,193 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "維持專注巔峰",
+      "callout_body": "每處理完 1 個商品就關分頁清快照，避免錯填",
+      "code_lines": [
+        "agent-browser click @e12 # 儲存草稿",
+        "agent-browser close      # 清掉舊狀態"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warning",
+      "clauses": [
+        "第 3 個基本功是權限隔離",
+        "這是我每次實戰最強調的安全紅線",
+        "千萬不要把後台帳號密碼直接貼在對話框裡",
+        "也別讓 AI 用最高管理員身分亂逛",
+        "最穩的做法是給它 1",
+        "個只有編輯草稿權限的獨立員工子帳號"
+      ],
+      "spoken_clauses": [
+        "第三個基本功是權限隔離",
+        "這是我每次實戰最強調的安全紅線",
+        "千萬不要把後台帳號密碼直接貼在對話框裡",
+        "也別讓AI用最高管理員身分亂逛",
+        "最穩的做法是給它一",
+        "個只有編輯草稿權限的獨立員工子帳號"
+      ],
+      "spoken_paragraph": "第三個基本功是權限隔離，這是我每次實戰最強調的安全紅線！千萬不要把後台帳號密碼直接貼在對話框裡，也別讓AI用最高管理員身分亂逛。最穩的做法是給它一個只有編輯草稿權限的獨立員工子帳號。",
+      "visual_title": "基本功 3：權限隔離紅線",
+      "visual_subtitle": "絕不把帳密貼對話框，改配僅能編草稿的員工子帳號",
+      "badge_text": "安全紅線：禁止最高權限",
+      "nodes": [
+        {
+          "label": "禁貼後台帳密",
+          "sub": "絕對不要把密碼寫進提示對話",
+          "tag": "安全紅線",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "禁最高管理員",
+          "sub": "不讓 AI 拿總管身分在後台亂逛",
+          "tag": "防爆防線",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "獨立子帳號",
+          "sub": "開 1 組專給自動化用的員工帳號",
+          "tag": "身分隔離",
+          "metric": "56,193 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "僅限編輯草稿",
+          "sub": "只能填寫儲存完全無權改上線",
+          "tag": "最小權限",
+          "metric": "3,922 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只開草稿權限",
+      "callout_body": "獨立子帳號加上最小權限，從源頭封死誤操作風險",
+      "code_lines": [
+        "# 權限設定：role=draft_editor_only",
+        "# 禁止：publish / delete / billing"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "實作上你可以先在",
+        "Agent Browser 打開後台登入頁",
+        "自己手動輸入帳密完成登入",
+        "或者透過獨立測試瀏覽器維持登入狀態",
+        "再交棒給 AI 接手",
+        "這樣它看得到商品表單",
+        "卻完全拿不到你的帳密",
+        "也按不到發佈跟刪除"
+      ],
+      "spoken_clauses": [
+        "實作上你可以先在",
+        "Agent Browser打開後台登入頁",
+        "自己手動輸入帳密完成登入",
+        "或者透過獨立測試瀏覽器維持登入狀態",
+        "再交棒給AI接手",
+        "這樣它看得到商品表單",
+        "卻完全拿不到你的帳密",
+        "也按不到發佈跟刪除"
+      ],
+      "spoken_paragraph": "實作上你可以先在Agent Browser打開後台登入頁，自己手動輸入帳密完成登入，或者透過獨立測試瀏覽器維持登入狀態，再交棒給AI接手。這樣它看得到商品表單，卻完全拿不到你的帳密，也按不到發佈跟刪除！",
+      "visual_title": "人手登入交棒 AI 接手",
+      "visual_subtitle": "自己輸完帳密維持登入狀態，AI 只看表單不碰憑證",
+      "badge_text": "帳密零外流交棒流程",
+      "nodes": [
+        {
+          "label": "手動輸入帳密",
+          "sub": "先在瀏覽器親自完成後台登入",
+          "tag": "Step 1",
+          "metric": "5 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "獨立測試視窗",
+          "sub": "用隔離設定檔安全維持登入態",
+          "tag": "Step 2",
+          "metric": "56,193 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "交棒AI填表",
+          "sub": "AI 只讀得到商品表單不碰密碼",
+          "tag": "Step 3",
+          "metric": "3,922 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死發佈刪除",
+          "sub": "子帳號權限根本按不到危險鈕",
+          "tag": "Step 4",
+          "metric": "188 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "憑證留在手上",
+      "callout_body": "人負責登入與最後發佈，AI 只負責重複填單工作",
+      "code_lines": [
+        "agent-browser open https://admin.myshop.example/login",
+        "# 手動登入完成後交由 Agent 接手填表"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "第 4 個基本功",
+        "就是寫好專案裡的 CLAUDE.md 規則檔",
+        "這就像在店裡收銀機旁邊貼一張護貝好的",
+        "1 頁 SOP 小卡，以後不管換誰值班",
+        "照著上面寫的步驟做就不會漏東漏西",
+        "也不用每天重複唸同一套指令"
+      ],
+      "spoken_clauses": [
+        "第四個基本功",
+        "就是寫好專案裡的Claude點MD規則檔",
+        "這就像在店裡收銀機旁邊貼一張護貝好的",
+        "一頁SOP小卡，以後不管換誰值班",
+        "照著上面寫的步驟做就不會漏東漏西",
+        "也不用每天重複唸同一套指令"
+      ],
+      "spoken_paragraph": "第四個基本功，就是寫好專案裡的Claude點MD規則檔。這就像在店裡收銀機旁邊貼一張護貝好的一頁SOP小卡，以後不管換誰值班，照著上面寫的步驟做就不會漏東漏西，也不用每天重複唸同一套指令。",
+      "visual_title": "基本功 4：CLAUDE.md 規則檔",
+      "visual_subtitle": "像貼在收銀機旁的護貝 SOP 小卡，換班執行不走樣",
+      "badge_text": "1 頁專案 SOP 規則檔",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "放在專案根目錄的專屬規範檔",
+          "tag": "核心檔案",
+          "metric": "56,193 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "一頁護貝SOP",
+          "sub": "像收銀機旁小卡把步驟寫清楚",
+          "tag": "生活比喻",
+          "metric": "1 頁搞定",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "跨時段一致",
+          "sub": "不管開幾次新對話都照規矩做",
+          "tag": "穩定輸出",
+          "metric": "188 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "免重複貼指令",
+          "sub": "告別每天複製貼上落落長提示",
+          "tag": "省時省力",
+          "metric": "12 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次寫死長久用",
+      "callout_body": "把流程規範沉澱進 CLAUDE.md，不用天天重唸",
+      "code_lines": [
+        "cat ./price-check/CLAUDE.md",
+        "# 每次啟動自動載入專案規則"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與 Context 四大基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "在 CLAUDE.md 裡寫死 4 條鐵律",
+        "只查這 3 家競品",
+        "抓頁必加 snapshot -i",
+        "點完必用 get url 驗證",
+        "後台只准存草稿、嚴禁按發佈",
+        "下半場跑完",
+        "調價草稿就乖乖躺在後台等你 10 秒確認"
+      ],
+      "spoken_clauses": [
+        "在Claude點MD裡寫死四條鐵律",
+        "只查這三家競品",
+        "抓頁必加snapshot -i",
+        "點完必用get url驗證",
+        "後台只准存草稿、嚴禁按發佈",
+        "下半場跑完",
+        "調價草稿就乖乖躺在後台等你十秒確認"
+      ],
+      "spoken_paragraph": "在Claude點MD裡寫死四條鐵律：只查這三家競品、抓頁必加snapshot -i、點完必用get url驗證，後台只准存草稿、嚴禁按發佈！下半場跑完，調價草稿就乖乖躺在後台等你十秒確認。",
+      "visual_title": "寫死 4 條鐵律 10 秒確認",
+      "visual_subtitle": "限定網域、強制精簡快照、網址驗證、只准存草稿",
+      "badge_text": "CLAUDE.md 4 條鐵律",
+      "nodes": [
+        {
+          "label": "限查3家競品",
+          "sub": "白名單限定目標網域不亂逛",
+          "tag": "鐵律 1",
+          "metric": "3 家目標",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "必加-i快照",
+          "sub": "每次抓頁都強制過濾非互動元素",
+          "tag": "鐵律 2",
+          "metric": "188 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "get url驗證",
+          "sub": "點完按鈕必檢查網址確認到位",
+          "tag": "鐵律 3",
+          "metric": "12 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "草稿10秒確認",
+          "sub": "嚴禁按發佈，等你花 10 秒放行",
+          "tag": "鐵律 4",
+          "metric": "10 秒確認",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "草稿等你 10 秒確認",
+      "callout_body": "所有高風險環節全用規則鎖定，人類只需最後點頭",
+      "code_lines": [
+        "1. 只查指定 3 家競品  2. 必加 snapshot -i",
+        "3. 必跑 get url 驗證  4. 僅存草稿嚴禁發佈"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前半部我們已經把 CLAUDE.md 規則寫好",
+        "也能讓 AI 自動填完調價草稿",
+        "但問題來了，難道每天早上九點",
+        "我都得自己開終端機敲指令嗎",
+        "當然不用，這章我們要來聊怎麼讓它徹底解放雙手",
+        "自己定時開工"
+      ],
+      "spoken_clauses": [
+        "前半部我們已經把Claude點MD規則寫好",
+        "也能讓AI自動填完調價草稿",
+        "但問題來了，難道每天早上九點",
+        "我都得自己開終端機敲指令嗎",
+        "當然不用，這章我們要來聊怎麼讓它徹底解放雙手",
+        "自己定時開工"
+      ],
+      "spoken_paragraph": "前半部我們已經把Claude點MD規則寫好，也能讓AI自動填完調價草稿。但問題來了，難道每天早上九點，我都得自己開終端機敲指令嗎？當然不用！這章我們要來聊怎麼讓它徹底解放雙手，自己定時開工。",
+      "visual_title": "進階排程：徹底解放雙手",
+      "visual_subtitle": "不用每天早上 9 點開終端機敲指令，讓它準時開工",
+      "badge_text": "從手動觸發 -> 定時自動跑",
+      "nodes": [
+        {
+          "label": "告別手動敲碼",
+          "sub": "不用每天早上 9 點打開終端機",
+          "tag": "痛點解放",
+          "metric": "188 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Skill模組化",
+          "sub": "把比價操作打包成可複用技能",
+          "tag": "步驟 1",
+          "metric": "12 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "雲端定時排程",
+          "sub": "不靠本機開機照樣準點啟動",
+          "tag": "步驟 2",
+          "metric": "109 HN pts",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "早上自動開工",
+          "sub": "人還沒到公司報表已先備好",
+          "tag": "最終狀態",
+          "metric": "0 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "定時自動巡檢",
+      "callout_body": "結合 Skill 技能與雲端排程，每天自動完成巡檢",
+      "code_lines": [
+        "# 規則就緒 -> 封裝 Skill -> 掛載雲端排程",
+        "# 每日固定時段無人值守執行"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步關鍵叫做 Skill",
+        "你可以把它想成貼在櫃檯旁邊的標準作業小抄卡",
+        "不用每次上班都重新教工讀生怎麼開機",
+        "像開源社群就有現成的",
+        "browser-efficient 技能",
+        "裝一次就能跨工具直接套用"
+      ],
+      "spoken_clauses": [
+        "第一步關鍵叫做Skill",
+        "你可以把它想成貼在櫃檯旁邊的標準作業小抄卡",
+        "不用每次上班都重新教工讀生怎麼開機",
+        "像開源社群就有現成的",
+        "browser efficient技能",
+        "裝一次就能跨工具直接套用"
+      ],
+      "spoken_paragraph": "第一步關鍵叫做Skill。你可以把它想成貼在櫃檯旁邊的標準作業小抄卡，不用每次上班都重新教工讀生怎麼開機。像開源社群就有現成的browser efficient技能，裝一次就能跨工具直接套用。",
+      "visual_title": "用 Skill 封裝標準作業小抄",
+      "visual_subtitle": "安裝社群現成 browser-efficient 技能，跨工具直接套用",
+      "badge_text": "開源技能 browser-effic",
+      "nodes": [
+        {
+          "label": "標準作業小抄",
+          "sub": "貼在櫃檯旁免每次重教開機",
+          "tag": "Skill 比喻",
+          "metric": "12 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "精簡抓取技能",
+          "sub": "社群開源 browser-efficient 套件",
+          "tag": "開源生態",
+          "metric": "109 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "單次安裝複用",
+          "sub": "設定一次就能長期重複呼叫",
+          "tag": "一次配置",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "跨Agent通用",
+          "sub": "不同 AI 開發工具都能無縫套用",
+          "tag": "高相容",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "裝一次跨工具用",
+      "callout_body": "像櫃檯旁作業小抄卡，免去每次重教基本步驟",
+      "code_lines": [
+        "npx skills add Fawzankhan-404/agent-browser-workflow \\",
+        "  --skill browser-efficient --global"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我們只要跑一次 npx skills add 指令",
+        "就能把精簡抓取的流程掛進",
+        "Claude Code 跟 Codex 裡",
+        "從此以後你不用再貼一大串提示詞",
+        "只要下達巡檢競品這四個字",
+        "它就會乖乖照劇本跑完"
+      ],
+      "spoken_clauses": [
+        "我們只要跑一次NPX skills add指令",
+        "就能把精簡抓取的流程掛進",
+        "Claude Code跟Codex裡",
+        "從此以後你不用再貼一大串提示詞",
+        "只要下達巡檢競品這四個字",
+        "它就會乖乖照劇本跑完"
+      ],
+      "spoken_paragraph": "我們只要跑一次NPX skills add指令，就能把精簡抓取的流程掛進Claude Code跟Codex裡。從此以後你不用再貼一大串提示詞，只要下達巡檢競品這四個字，它就會乖乖照劇本跑完。",
+      "visual_title": "一行指令掛進雙主流工具",
+      "visual_subtitle": "裝好後只要輸入巡檢競品四個字，自動照劇本跑完",
+      "badge_text": "npx skills add 跨端安",
+      "nodes": [
+        {
+          "label": "npx安裝指令",
+          "sub": "一行終端指令完成技能掛載",
+          "tag": "快速安裝",
+          "metric": "1 行完成",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "直接納入 Claude Code 技能清單",
+          "tag": "支援工具",
+          "metric": "0 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex同步",
+          "sub": "同步掛載進 Codex 共用同套劇本",
+          "tag": "支援工具",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "四字觸發劇本",
+          "sub": "只輸入巡檢競品就乖乖跑完全程",
+          "tag": "極簡指令",
+          "metric": "4 字啟動",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "四字觸發全流程",
+      "callout_body": "同時掛進 Claude Code 與 Codex，徹底省下長提示詞",
+      "code_lines": [
+        "npx skills add Fawzankhan-404/agent-browser-workflow \\",
+        "  --agent claude-code --agent codex"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "再來更省時間的做法是並行分工",
+        "過去我們巡檢 3 家競品官網的 10 款主打商品",
+        "一家一家慢慢逛還是要等幾分鐘",
+        "現在你可以讓主代理同時派 3 個獨立視窗出去",
+        "各自抓完快照再回來合併成同一張比價表"
+      ],
+      "spoken_clauses": [
+        "再來更省時間的做法是並行分工",
+        "過去我們巡檢三家競品官網的十款主打商品",
+        "一家一家慢慢逛還是要等幾分鐘",
+        "現在你可以讓主代理同時派三個獨立視窗出去",
+        "各自抓完快照再回來合併成同一張比價表"
+      ],
+      "spoken_paragraph": "再來更省時間的做法是並行分工！過去我們巡檢三家競品官網的十款主打商品，一家一家慢慢逛還是要等幾分鐘。現在你可以讓主代理同時派三個獨立視窗出去，各自抓完快照再回來合併成同一張比價表。",
+      "visual_title": "三視窗並行分工極速合併",
+      "visual_subtitle": "主代理一次派 3 個獨立視窗同步掃描 10 款商品",
+      "badge_text": "3 路並行加速比價",
+      "nodes": [
+        {
+          "label": "主代理派工",
+          "sub": "統一拆分任務並指派各家目標",
+          "tag": "調度核心",
+          "metric": "1 控 3",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "3獨立視窗",
+          "sub": "同時開啟 3 家競品官網互不幹擾",
+          "tag": "並行執行",
+          "metric": "3x 並行",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "同步抓10商品",
+          "sub": "各自撈完主打商品快照立刻回傳",
+          "tag": "極速採集",
+          "metric": "10 款商品",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "合併比價總表",
+          "sub": "自動彙整成單一乾淨對照報表",
+          "tag": "自動彙總",
+          "metric": "1 張總表",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "並行抓取再彙整",
+      "callout_body": "免去一家一家排隊苦等，抓完快照立刻合成總表",
+      "code_lines": [
+        "# Main Agent -> Spawn 3 parallel sessions",
+        "# Merge snapshots -> unified_price_table.csv"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "不過很多人會問",
+        "如果我早上還在通勤、筆電根本沒開機怎麼辦",
+        "這時候官方生態系的",
+        "remote-agent-browser 就派上用場了",
+        "它能直接跑在 Vercel Sandbox 雲端環境",
+        "不佔你本機資源"
+      ],
+      "spoken_clauses": [
+        "不過很多人會問",
+        "如果我早上還在通勤、筆電根本沒開機怎麼辦",
+        "這時候官方生態系的",
+        "remote agent browser就派上用場了",
+        "它能直接跑在Vercel Sandbox雲端環境",
+        "不佔你本機資源"
+      ],
+      "spoken_paragraph": "不過很多人會問，如果我早上還在通勤、筆電根本沒開機怎麼辦？這時候官方生態系的remote agent browser就派上用場了。它能直接跑在Vercel Sandbox雲端環境，不佔你本機資源。",
+      "visual_title": "關機也能跑：雲端瀏覽器",
+      "visual_subtitle": "通勤筆電沒開機沒關係，交給 Vercel Sandbox 雲端執行",
+      "badge_text": "remote-agent-brows",
+      "nodes": [
+        {
+          "label": "通勤離線執行",
+          "sub": "早上在路上筆電關著照常作業",
+          "tag": "真實場景",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "雲端瀏覽器",
+          "sub": "官方 remote-agent-browser 套件",
+          "tag": "官方生態",
+          "metric": "188 Stars",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "Vercel沙盒",
+          "sub": "運行在隔離的 Vercel Sandbox 環境",
+          "tag": "安全隔離",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "零佔本機資源",
+          "sub": "不吃筆電記憶體與背景電量",
+          "tag": "輕量無感",
+          "metric": "0% 本機負載",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雲端沙盒不佔本機",
+      "callout_body": "官方生態系直跑 Vercel 雲端，徹底擺脫本機開機限制",
+      "code_lines": [
+        "pnpm add remote-agent-browser",
+        "const browser = AgentBrowser.session({ id: 'daily-check' })"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以把雲端 Sandbox",
+        "想成在外面租的一間獨立小廚房",
+        "裡面配好專屬瀏覽器",
+        "煮完菜就自動清空收攤",
+        "我們再掛上每天早上 8 點半的定時排程",
+        "筆電關著它照樣準時起床",
+        "把 3 家競品的最新價格掃一遍"
+      ],
+      "spoken_clauses": [
+        "你可以把雲端Sandbox",
+        "想成在外面租的一間獨立小廚房",
+        "裡面配好專屬瀏覽器",
+        "煮完菜就自動清空收攤",
+        "我們再掛上每天早上八點半的定時排程",
+        "筆電關著它照樣準時起床",
+        "把三家競品的最新價格掃一遍"
+      ],
+      "spoken_paragraph": "你可以把雲端Sandbox想成在外面租的一間獨立小廚房，裡面配好專屬瀏覽器，煮完菜就自動清空收攤。我們再掛上每天早上八點半的定時排程，筆電關著它照樣準時起床，把三家競品的最新價格掃一遍。",
+      "visual_title": "早上 8:30 雲端小廚房開工",
+      "visual_subtitle": "租用專屬雲端環境配瀏覽器，掃完自動清空收攤",
+      "badge_text": "Cron 08:30 每日自動巡檢",
+      "nodes": [
+        {
+          "label": "獨立雲端廚房",
+          "sub": "每次任務獨享專屬瀏覽器空間",
+          "tag": "沙盒比喻",
+          "metric": "7 ★",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "用完自動清空",
+          "sub": "煮完菜直接收攤不留殘餘快取",
+          "tag": "無狀態",
+          "metric": "1 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "08:30排程",
+          "sub": "每天早上 8 點半準時自動起床",
+          "tag": "定時觸發",
+          "metric": "08:30 AM",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "離線掃3競品",
+          "sub": "筆電關機狀態依然掃齊最新售價",
+          "tag": "無人值守",
+          "metric": "3 家競品",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "用完即清最安心",
+      "callout_body": "像外租獨立小廚房，每天 8 點半準時掃完就歸零",
+      "code_lines": [
+        "# Cron: 30 8 * * * (每日 08:30)",
+        "resolveSandboxCredentials: async () => ({ teamId, projectId })"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且最讓我放心的是它的自我驗收機制",
+        "每抓完一頁，流程會強制跑 agent-browser get url",
+        "確認沒被擋門或導回首頁",
+        "欄位漏抓就自動重試",
+        "確定 10 款商品都齊了才輸出異動通知給你"
+      ],
+      "spoken_clauses": [
+        "而且最讓我放心的是它的自我驗收機制",
+        "每抓完一頁，流程會強制跑agent browser get url",
+        "確認沒被擋門或導回首頁",
+        "欄位漏抓就自動重試",
+        "確定十款商品都齊了才輸出異動通知給你"
+      ],
+      "spoken_paragraph": "而且最讓我放心的是它的自我驗收機制。每抓完一頁，流程會強制跑agent browser get url確認沒被擋門或導回首頁，欄位漏抓就自動重試，確定十款商品都齊了才輸出異動通知給你。",
+      "visual_title": "自動驗收防擋門漏抓",
+      "visual_subtitle": "每頁必查 get url 防跳回首頁，漏欄位自動重試補齊",
+      "badge_text": "自我驗收 + 自動重試",
+      "nodes": [
+        {
+          "label": "get url驗收",
+          "sub": "每抓完一頁強制核對當前網址",
+          "tag": "自我檢查",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "防擋門導首頁",
+          "sub": "第一時間發現被轉址或攔截異常",
+          "tag": "異常偵測",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "缺漏自動重試",
+          "sub": "發現價格欄位空白就自動重跑",
+          "tag": "韌性修復",
+          "metric": "56,193 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "10款齊全回報",
+          "sub": "確認全部商品無缺漏才送出通知",
+          "tag": "嚴格把關",
+          "metric": "10/10 完整",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資料齊全才發通知",
+      "callout_body": "內建網址校驗與缺漏補抓，絕不拿半成品糊弄你",
+      "code_lines": [
+        "agent-browser get url",
+        "# 確認非首頁且 10 款欄位齊全 -> 觸發通知"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "搭配 Skill 自動排程",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "我自己連跑一週實測下來",
+        "每天早上打開電腦",
+        "Slack 已經躺好一份乾淨的降價異常清單",
+        "連後台調價草稿都先幫我填妥了",
+        "原本每天耗掉 40 分鐘的苦工",
+        "現在喝口咖啡花 2 分鐘核對完就能搞定"
+      ],
+      "spoken_clauses": [
+        "我自己連跑一週實測下來",
+        "每天早上打開電腦",
+        "Slack已經躺好一份乾淨的降價異常清單",
+        "連後台調價草稿都先幫我填妥了",
+        "原本每天耗掉四十分鐘的苦工",
+        "現在喝口咖啡花兩分鐘核對完就能搞定"
+      ],
+      "spoken_paragraph": "我自己連跑一週實測下來，每天早上打開電腦，Slack已經躺好一份乾淨的降價異常清單，連後台調價草稿都先幫我填妥了。原本每天耗掉四十分鐘的苦工，現在喝口咖啡花兩分鐘核對完就能搞定！",
+      "visual_title": "連跑一週：喝咖啡 2 分鐘核對",
+      "visual_subtitle": "開電腦 Slack 已有異動清單，後台草稿同步填妥",
+      "badge_text": "7 天實測：每天省 38 分鐘",
+      "nodes": [
+        {
+          "label": "連跑一週實測",
+          "sub": "連續 7 天穩定運作驗證可靠性",
+          "tag": "真實實證",
+          "metric": "7 天連跑",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "Slack異動通知",
+          "sub": "開電腦已躺好乾淨降價清單",
+          "tag": "即時推播",
+          "metric": "56,193 ★",
+          "icon": "slack",
+          "trend": "up"
+        },
+        {
+          "label": "後台草稿就緒",
+          "sub": "對應商品調價表單已預先填好",
+          "tag": "無縫銜接",
+          "metric": "3,922 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "40分縮至2分",
+          "sub": "喝口咖啡核對確認即可收工",
+          "tag": "效率暴增",
+          "metric": "省 95% 時間",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "40 分鐘縮至 2 分鐘",
+      "callout_body": "每天少掉 38 分鐘機械苦工，只需喝咖啡快速核對",
+      "code_lines": [
+        "[08:32 Slack] 競品降價異動：2 項異常已建草稿",
+        "# 人工核對後台草稿耗時：2 分鐘"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "看到這裡，你心裡一定有個疑問：市面上工具這麼多",
+        "Agent Browser 跟 Claude Code",
+        "Codex 到底誰取代誰",
+        "先說結論，它們根本不是競爭對手",
+        "而是專案主腦跟網頁專員的互補搭配"
+      ],
+      "spoken_clauses": [
+        "看到這裡，你心裡一定有個疑問：市面上工具這麼多",
+        "Agent Browser跟Claude Code",
+        "Codex到底誰取代誰",
+        "先說結論，它們根本不是競爭對手",
+        "而是專案主腦跟網頁專員的互補搭配"
+      ],
+      "spoken_paragraph": "看到這裡，你心裡一定有個疑問：市面上工具這麼多，Agent Browser跟Claude Code、Codex到底誰取代誰？先說結論，它們根本不是競爭對手，而是專案主腦跟網頁專員的互補搭配！",
+      "visual_title": "不是取代，是主腦配專員",
+      "visual_subtitle": "Claude Code 與 Codex 負責規劃，Agent Browser 執",
+      "badge_text": "生態位互補分工",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "負責拆解任務、下指令與整理結果",
+          "tag": "專案主腦",
+          "metric": "56,193 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex主腦",
+          "sub": "同樣可當大腦排程並呼叫 CLI",
+          "tag": "專案主腦",
+          "metric": "3,922 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "網頁操作專員",
+          "sub": "Agent Browser 專職開頁點擊查價",
+          "tag": "執行手腳",
+          "metric": "188 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "CLI互補協作",
+          "sub": "非競爭關係而是最佳黃金拍檔",
+          "tag": "生態定位",
+          "metric": "1+1>2",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最順手",
+      "callout_body": "編碼代理當專案主腦，瀏覽器 CLI 當網頁操作專員",
+      "code_lines": [
+        "Claude Code / Codex (專案主腦)",
+        "  └─ calls -> agent-browser (網頁專員)"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先看最現實的成本問題",
+        "Agent Browser 本身是",
+        "Vercel 團隊開源免費的 Rust 工具",
+        "在 GitHub 上已經破 56,000 顆星",
+        "你真正會花到錢的",
+        "只有背後呼叫它的 AI 訂閱費"
+      ],
+      "spoken_clauses": [
+        "先看最現實的成本問題",
+        "Agent Browser本身是",
+        "Vercel團隊開源免費的Rust工具",
+        "在GitHub上已經破五萬六千顆星",
+        "你真正會花到錢的",
+        "只有背後呼叫它的AI訂閱費"
+      ],
+      "spoken_paragraph": "先看最現實的成本問題。Agent Browser本身是Vercel團隊開源免費的Rust工具，在GitHub上已經破五萬六千顆星。你真正會花到錢的，只有背後呼叫它的AI訂閱費。",
+      "visual_title": "開源免費 Rust 工具零授權費",
+      "visual_subtitle": "Vercel 開源破 56,000 星，只需負擔原本 AI 訂閱費",
+      "badge_text": "56,193 ★ 開源免費",
+      "nodes": [
+        {
+          "label": "Vercel開源",
+          "sub": "由 vercel-labs 維護的開源專案",
+          "tag": "大廠維護",
+          "metric": "v0.45.0",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "Rust核心免費",
+          "sub": "Rust 打造高效輕量且完全免費",
+          "tag": "零授權費",
+          "metric": "$0 工具費",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "56,193顆星",
+          "sub": "GitHub 破 56,000 星社群驗證",
+          "tag": "實證熱度",
+          "metric": "56,193 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "僅付AI訂閱費",
+          "sub": "唯一開銷就是原本在用的 AI",
+          "tag": "成本結構",
+          "metric": "109 HN pts",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具本身 0",
+      "callout_body": "不用多買昂貴自動化套裝，直接接現有 AI 訂閱",
+      "code_lines": [
+        "npm install -g agent-browser",
+        "# github.com/vercel-labs/agent-browser (56,193 Stars)"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "如果你只是剛入門",
+        "訂閱每月 $20 的 Claude Code",
+        "或 Codex 方案就非常夠用",
+        "反觀過去大家常用截圖方式讓 AI 看網頁",
+        "每點一下就傳一張大圖",
+        "Token 燒得超快",
+        "額度一下子就見底"
+      ],
+      "spoken_clauses": [
+        "如果你只是剛入門",
+        "訂閱每月二十美金的Claude Code",
+        "或Codex方案就非常夠用",
+        "反觀過去大家常用截圖方式讓AI看網頁",
+        "每點一下就傳一張大圖",
+        "Token燒得超快",
+        "額度一下子就見底"
+      ],
+      "spoken_paragraph": "如果你只是剛入門，訂閱每月二十美金的Claude Code或Codex方案就非常夠用。反觀過去大家常用截圖方式讓AI看網頁，每點一下就傳一張大圖，Token燒得超快，額度一下子就見底。",
+      "visual_title": "$20 方案就能跑，不燒截圖額度",
+      "visual_subtitle": "純文字無障礙樹遠比整頁截圖省 Token，額度超耐跑",
+      "badge_text": "入門月費 $20 夠用",
+      "nodes": [
+        {
+          "label": "$20入門方案",
+          "sub": "新手用基礎月費方案就很夠跑",
+          "tag": "親民門檻",
+          "metric": "$20 / 月",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Claude/Codex",
+          "sub": "兩大主流訂閱方案皆可直接驅動",
+          "tag": "雙方案支援",
+          "metric": "12 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "文字快照省量",
+          "sub": "用精簡互動清單大幅壓低消耗",
+          "tag": "低 Token",
+          "metric": "109 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "告別截圖燒幣",
+          "sub": "免去每點一次就傳大圖撐爆額度",
+          "tag": "成本對比",
+          "metric": "0 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別截圖燒幣",
+      "callout_body": "用精簡結構取代每步傳大圖，入門方案就能撐整月",
+      "code_lines": [
+        "# 舊法：每點擊一次傳整張 PNG 截圖 (高耗 Token)",
+        "# 新法：agent-browser snapshot -i (極簡文字樹)"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "Agent Browser 改走無障礙樹文字快照",
+        "把雜訊全濾掉，社群甚至實測出搭配本機瀏覽器連線",
+        "能直接省下將近 95% 的 Token 浪費",
+        "這也是為什麼連 Smooth CLI",
+        "這類新工具都往省 Token 路線靠攏"
+      ],
+      "spoken_clauses": [
+        "Agent Browser改走無障礙樹文字快照",
+        "把雜訊全濾掉，社群甚至實測出搭配本機瀏覽器連線",
+        "能直接省下將近百分之九十五的Token浪費",
+        "這也是為什麼連Smooth CLI",
+        "這類新工具都往省Token路線靠攏"
+      ],
+      "spoken_paragraph": "Agent Browser改走無障礙樹文字快照，把雜訊全濾掉，社群甚至實測出搭配本機瀏覽器連線，能直接省下將近百分之九十五的Token浪費。這也是為什麼連Smooth CLI這類新工具都往省Token路線靠攏。",
+      "visual_title": "無障礙樹快照省 95% Token",
+      "visual_subtitle": "濾掉雜訊直接對接本機瀏覽器，業界全面轉向省流架構",
+      "badge_text": "實測省近 95% Token",
+      "nodes": [
+        {
+          "label": "無障礙樹快照",
+          "sub": "把網頁轉成精簡結構文字，不塞整包原",
+          "tag": "核心機制",
+          "metric": "12 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "濾除網頁雜訊",
+          "sub": "剔除樣式與無關區塊，只留核心互動元",
+          "tag": "降噪處理",
+          "metric": "109 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "省 95% 成本",
+          "sub": "搭配本機瀏覽器連線，大幅壓低重複上",
+          "tag": "社群實測",
+          "metric": "-95% Token",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "Smooth CLI",
+          "sub": "同類新工具也聚焦省 Token 的代理瀏覽",
+          "tag": "生態趨勢",
+          "metric": "109 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省流成新共識",
+      "callout_body": "文字快照過濾版面雜訊，連 Smooth CLI 都跟進省 Token 路線。",
+      "code_lines": [
+        "agent-browser open example.com",
+        "agent-browser snapshot -i"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那它跟老牌的 Playwright 差在哪呢",
+        "Playwright 比較像工程師寫死的自動化產線",
+        "適合跑固定回歸測試",
+        "但競品網站只要改個按鈕樣式就容易報錯",
+        "Agent Browser 則是讓 AI 臨場看菜單點菜",
+        "彈性高很多"
+      ],
+      "spoken_clauses": [
+        "那它跟老牌的Playwright差在哪呢",
+        "Playwright比較像工程師寫死的自動化產線",
+        "適合跑固定回歸測試",
+        "但競品網站只要改個按鈕樣式就容易報錯",
+        "Agent Browser則是讓AI臨場看菜單點菜",
+        "彈性高很多"
+      ],
+      "spoken_paragraph": "那它跟老牌的Playwright差在哪呢？Playwright比較像工程師寫死的自動化產線，適合跑固定回歸測試。但競品網站只要改個按鈕樣式就容易報錯。Agent Browser則是讓AI臨場看菜單點菜，彈性高很多。",
+      "visual_title": "對決老牌 Playwright 定位差",
+      "visual_subtitle": "固定產線回歸測試與臨場動態巡檢的本質分工",
+      "badge_text": "固定腳本 vs 臨場代理",
+      "nodes": [
+        {
+          "label": "Playwright",
+          "sub": "像工程師寫死的產線，專跑規格固定的",
+          "tag": "固定產線",
+          "metric": "109 HN pts",
+          "icon": "playwright",
+          "trend": "neutral"
+        },
+        {
+          "label": "按鈕改版報錯",
+          "sub": "競品網站只要微調按鈕樣式，死板腳本",
+          "tag": "維護痛點",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "AI 臨場點菜",
+          "sub": "代理當下判讀頁面清單，按目標動態找",
+          "tag": "高彈性",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最穩",
+      "callout_body": "Playwright 跑固定回歸測試，跨站變動任務交給 Agent Browser。",
+      "code_lines": [
+        "playwright-cli install-browser",
+        "agent-browser click @e1"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來拿 Grok Bot 來對比也很清楚",
+        "Grok Bot 強項在於即時抓社群輿情",
+        "快速問答找資料",
+        "很適合當情報雷達",
+        "但它沒辦法像 Agent Browser 這樣",
+        "幫你登入自家後台、切換分頁",
+        "還一格一格填好調價草稿"
+      ],
+      "spoken_clauses": [
+        "再來拿Grok Bot來對比也很清楚",
+        "Grok Bot強項在於即時抓社群輿情",
+        "快速問答找資料",
+        "很適合當情報雷達",
+        "但它沒辦法像Agent Browser這樣",
+        "幫你登入自家後台、切換分頁",
+        "還一格一格填好調價草稿"
+      ],
+      "spoken_paragraph": "再來拿Grok Bot來對比也很清楚。Grok Bot強項在於即時抓社群輿情、快速問答找資料，很適合當情報雷達。但它沒辦法像Agent Browser這樣，幫你登入自家後台、切換分頁，還一格一格填好調價草稿。",
+      "visual_title": "Grok Bot 與代理瀏覽分工",
+      "visual_subtitle": "公開社群情報雷達無法取代登入自家後台的操作",
+      "badge_text": "情報雷達 vs 後台操作",
+      "nodes": [
+        {
+          "label": "Grok Bot",
+          "sub": "擅長即時抓社群輿情與快速問答，適合",
+          "tag": "外部搜尋",
+          "metric": "0 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "登入自家後台",
+          "sub": "進入需要權限驗證的內部管理系統執行",
+          "tag": "內部系統",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "跨分頁切換",
+          "sub": "在不同賣場與管理分頁間來回核對商品",
+          "tag": "多頁協作",
+          "metric": "7 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "逐格填調價",
+          "sub": "把整理好的價格逐一填入後台欄位存成",
+          "tag": "實作落地",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "情報與執行切開",
+      "callout_body": "Grok Bot 負責掃描輿情，進自家後台填表必須靠 Agent Browser。",
+      "code_lines": [
+        "agent-browser open https://admin.store.local",
+        "agent-browser snapshot -i"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "至於實際操控 Agent Browser",
+        "我每天混用 Claude Code 跟 Codex 也有分工",
+        "Claude Code 擅長模糊判斷",
+        "像拆解競品滿額贈折扣",
+        "Codex 則擅長跑規則明確的批次腳本"
+      ],
+      "spoken_clauses": [
+        "至於實際操控Agent Browser",
+        "我每天混用Claude Code跟Codex也有分工",
+        "Claude Code擅長模糊判斷",
+        "像拆解競品滿額贈折扣",
+        "Codex則擅長跑規則明確的批次腳本"
+      ],
+      "spoken_paragraph": "至於實際操控Agent Browser，我每天混用Claude Code跟Codex也有分工。Claude Code擅長模糊判斷，像拆解競品滿額贈折扣。Codex則擅長跑規則明確的批次腳本。",
+      "visual_title": "Claude Code 與 Codex 分工",
+      "visual_subtitle": "操控同一套瀏覽器工具，依任務模糊度切開大腦",
+      "badge_text": "日常雙主力混用策略",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "負責語意理解與模糊判斷，處理非結構",
+          "tag": "判斷主力",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "拆解滿額折扣",
+          "sub": "讀懂競品滿額贈與疊加優惠，換算真實",
+          "tag": "複雜邏輯",
+          "metric": "7 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 腳本",
+          "sub": "適合執行規格明確、重複性高的批次整",
+          "tag": "批次執行",
+          "metric": "1 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "規則批次跑",
+          "sub": "按固定欄位規格大量清洗並輸出結構化",
+          "tag": "穩定輸出",
+          "metric": "5 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看任務挑大腦",
+      "callout_body": "複雜促銷拆解交給 Claude Code，明確批次規則交給 Codex。",
+      "code_lines": [
+        "npx skills add Fawzankhan-404/agent-browser-workflow \\",
+        "  --agent claude-code --agent codex"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude Code 與同類對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我日常的黃金組合很單純",
+        "查最新資訊用 Grok Bot",
+        "固定網站測試交給 Playwright",
+        "而跨站巡檢、填表這類營運雜活",
+        "就是 Claude Code 搭免費的 Agent Browser",
+        "花最少錢把效率拉滿"
+      ],
+      "spoken_clauses": [
+        "所以我日常的黃金組合很單純",
+        "查最新資訊用Grok Bot",
+        "固定網站測試交給Playwright",
+        "而跨站巡檢、填表這類營運雜活",
+        "就是Claude Code搭免費的Agent Browser",
+        "花最少錢把效率拉滿"
+      ],
+      "spoken_paragraph": "所以我日常的黃金組合很單純：查最新資訊用Grok Bot，固定網站測試交給Playwright，而跨站巡檢、填表這類營運雜活，就是Claude Code搭免費的Agent Browser。花最少錢把效率拉滿。",
+      "visual_title": "日常自動化黃金組合配置",
+      "visual_subtitle": "不同場景配對最合適工具，花最少預算把效率拉滿",
+      "badge_text": "低成本高效工具鏈",
+      "nodes": [
+        {
+          "label": "Grok 查情報",
+          "sub": "需要追最新社群動態與即時資訊時派上",
+          "tag": "情報收集",
+          "metric": "7 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "Playwright",
+          "sub": "自家網站固定流程回歸測試依然交給老",
+          "tag": "固定測試",
+          "metric": "1 Forks",
+          "icon": "playwright",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "負責指揮跨站巡檢、整理報表與後台填",
+          "tag": "營運核心",
+          "metric": "5 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "免費開源瀏覽",
+          "sub": "開源 Agent Browser 零授權費直接串",
+          "tag": "零額外費",
+          "metric": "56,193 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免費組合效率滿",
+      "callout_body": "跨站巡檢與填表交給 Claude Code 搭免費 Agent Browser 最划算。",
+      "code_lines": [
+        "npm install -g agent-browser",
+        "agent-browser install"
+      ],
+      "pipeline_steps": [
+        "Agent Brow",
+        "Agent Brow",
+        "權限與 Contex",
+        "搭配 Skill 自",
+        "Claude Cod"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Agent Browser, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "講完爽感跟省錢",
+        "我一定要先潑一盆冷水",
+        "這套工具跑起來很順沒錯",
+        "但我自己剛上手那兩週",
+        "也實實在在踩過三個大坑",
+        "如果你不想把公司電商後台搞到一團亂",
+        "這三個誤區跟安全防線一定要先記起來"
+      ],
+      "spoken_clauses": [
+        "講完爽感跟省錢",
+        "我一定要先潑一盆冷水",
+        "這套工具跑起來很順沒錯",
+        "但我自己剛上手那兩週",
+        "也實實在在踩過三個大坑",
+        "如果你不想把公司電商後台搞到一團亂",
+        "這三個誤區跟安全防線一定要先記起來"
+      ],
+      "spoken_paragraph": "講完爽感跟省錢，我一定要先潑一盆冷水！這套工具跑起來很順沒錯，但我自己剛上手那兩週，也實實在在踩過三個大坑。如果你不想把公司電商後台搞到一團亂，這三個誤區跟安全防線一定要先記起來。",
+      "visual_title": "新手上手必踩三大坑警訊",
+      "visual_subtitle": "實測兩週親踩教訓，上線前先建好三道安全防線",
+      "badge_text": "實戰兩週避坑總整理",
+      "nodes": [
+        {
+          "label": "權限全開坑",
+          "sub": "直接掛日常主力 Chrome，敏感商業後",
+          "tag": "誤區一",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "上下文爆量",
+          "sub": "整頁原始碼直接倒給模型，塞爆記憶導",
+          "tag": "誤區二",
+          "metric": "5 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "自動改價坑",
+          "sub": "沒設人工確認防線，異常低價直接被上",
+          "tag": "誤區三",
+          "metric": "56,193 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先設防線再開跑",
+      "callout_body": "不想把電商後台搞亂，權限、上下文與發布審核缺一不可。",
+      "code_lines": [
+        "# 安全檢查清單：隔離帳號 / 精簡快照 / 禁止自動發布"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個坑，也是最危險的",
+        "就是把主力帳號權限全開",
+        "很多人看教學發現可以用 CDP",
+        "接上自己正在用的 Chrome",
+        "覺得省去重新登入超方便",
+        "結果裡面同時開著公司金流、廣告後台跟信箱",
+        "風險超大"
+      ],
+      "spoken_clauses": [
+        "第一個坑，也是最危險的",
+        "就是把主力帳號權限全開",
+        "很多人看教學發現可以用CDP",
+        "接上自己正在用的Chrome",
+        "覺得省去重新登入超方便",
+        "結果裡面同時開著公司金流、廣告後台跟信箱",
+        "風險超大"
+      ],
+      "spoken_paragraph": "第一個坑，也是最危險的，就是把主力帳號權限全開！很多人看教學發現可以用CDP接上自己正在用的Chrome，覺得省去重新登入超方便。結果裡面同時開著公司金流、廣告後台跟信箱，風險超大！",
+      "visual_title": "誤區一：主力帳號權限全開",
+      "visual_subtitle": "圖方便用 CDP 接日常 Chrome，金流廣告信箱全暴露",
+      "badge_text": "最危險的新手操作",
+      "nodes": [
+        {
+          "label": "CDP 接日常版",
+          "sub": "為了省登入步驟，直接連上自己日常工",
+          "tag": "錯誤起點",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "公司金流風險",
+          "sub": "同一個瀏覽器裡常駐收款與轉帳後台",
+          "tag": "資產威脅",
+          "metric": "56,193 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "廣告後台暴露",
+          "sub": "代理若誤點投放設定或預算欄位，馬上",
+          "tag": "預算失控",
+          "metric": "3,922 Forks",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "商業信箱風險",
+          "sub": "內部郵件與客戶資料都在登入狀態，缺",
+          "tag": "資料外洩",
+          "metric": "188 ★",
+          "icon": "gmail",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "切忌混用主力窗",
+      "callout_body": "省去重新登入的代價太高，別讓代理碰到金流與廣告後台。",
+      "code_lines": [
+        "# 危險示範：切勿把主力日常 Chrome 直接暴露給代理",
+        "# agent-browser --cdp <daily-chrome-port>"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實很簡單",
+        "做徹底的環境隔離",
+        "就像新來的實習生進辦公室",
+        "你只會發給他一張限區門禁卡",
+        "不可能把保險箱鑰匙全交出去",
+        "請專門為 AI 開一個獨立的測試瀏覽器設定檔",
+        "跟一個只有草稿權限的後台子帳號"
+      ],
+      "spoken_clauses": [
+        "解法其實很簡單",
+        "做徹底的環境隔離",
+        "就像新來的實習生進辦公室",
+        "你只會發給他一張限區門禁卡",
+        "不可能把保險箱鑰匙全交出去",
+        "請專門為AI開一個獨立的測試瀏覽器設定檔",
+        "跟一個只有草稿權限的後台子帳號"
+      ],
+      "spoken_paragraph": "解法其實很簡單，做徹底的環境隔離！就像新來的實習生進辦公室，你只會發給他一張限區門禁卡，不可能把保險箱鑰匙全交出去。請專門為AI開一個獨立的測試瀏覽器設定檔，跟一個只有草稿權限的後台子帳號。",
+      "visual_title": "防線一：徹底做好環境隔離",
+      "visual_subtitle": "像給實習生發限區門禁卡，開獨立設定檔與草稿子帳",
+      "badge_text": "最小權限隔離原則",
+      "nodes": [
+        {
+          "label": "限區門禁概念",
+          "sub": "像新來實習生只發特定區域門禁卡，不",
+          "tag": "核心觀念",
+          "metric": "56,193 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "獨立測試設定",
+          "sub": "幫 AI 專門建一個乾淨瀏覽器設定檔",
+          "tag": "瀏覽隔離",
+          "metric": "3,922 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "草稿權限子帳",
+          "sub": "電商後台另開子帳號，只允許編輯草稿",
+          "tag": "帳號隔離",
+          "metric": "188 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "發門禁不給鑰匙",
+      "callout_body": "為 AI 獨立開測試設定檔，後台只給草稿權限子帳號。",
+      "code_lines": [
+        "agent-browser install",
+        "# 專用測試設定檔 + 後台草稿權限子帳號"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261213_130127_gh_agent_browser/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個常見的坑",
+        "是把整頁資料全抓下來",
+        "把 Context 直接塞爆降智",
+        "電商網站首頁通常塞滿促銷輪播",
+        "推薦商品跟頁尾連結",
+        "你如果不加篩選整頁倒進去",
+        "AI 讀到一半就會失憶",
+        "連 10 款主打商品都配對錯"
+      ],
+      "spoken_clauses": [
+        "第二個常見的坑",
+        "是把整頁資料全抓下來",
+        "把Context直接塞爆降智",
+        "電商網站首頁通常塞滿促銷輪播",
+        "推薦商品跟頁尾連結",
+        "你如果不加篩選整頁倒進去",
+        "AI讀到一半就會失憶",
+        "連十款主打商品都配對錯"
+      ],
+      "spoken_paragraph": "第二個常見的坑，是把整頁資料全抓下來，把Context直接塞爆降智！電商網站首頁通常塞滿促銷輪播、推薦商品跟頁尾連結，你如果不加篩選整頁倒進去，AI讀到一半就會失憶，連十款主打商品都配對錯。",
+      "visual_title": "誤區二：整頁全抓塞爆上下文",
+      "visual_subtitle": "電商首頁雜訊直接灌入模型，讀到失憶連商品都配錯",
+      "badge_text": "Context 過載降智實例",
+      "nodes": [
+        {
+          "label": "促銷輪播雜訊",
+          "sub": "電商首頁塞滿活動廣告、推薦清單與頁",
+          "tag": "頁面負擔",
+          "metric": "3,922 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "整頁倒進模型",
+          "sub": "不加篩選把所有元素塞入對話，快速吃",
+          "tag": "不良操作",
+          "metric": "188 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "模型過載失憶",
+          "sub": "上下文過長導致注意力分散，遺忘前半",
+          "tag": "降智現象",
+          "metric": "12 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "10 款配對錯",
+          "sub": "實際跑巡檢時，連 10 款主力商品價格",
+          "tag": "實測災情",
+          "metric": "109 HN pts",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "塞太滿反而變笨",
+      "callout_body": "未篩選就把促銷與頁尾全倒進去，10 款主打商品會配對錯。",
+      "code_lines": [
+        "# 錯誤習慣：不加過濾直接傾倒整頁龐大 HTML 內容"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "要避開這個問題",
+        "記得養成兩條好習慣",
+        "第一，抓互動元件一律加 -i 參數",
+        "不要貪心抓整包原始碼",
+        "第二，每巡完 1",
+        "家競品官網就先把結果存成精簡表格並關閉分頁",
+        "讓下一輪的 Context 永遠保持清爽"
+      ],
+      "spoken_clauses": [
+        "要避開這個問題",
+        "記得養成兩條好習慣",
+        "第一，抓互動元件一律加-i參數",
+        "不要貪心抓整包原始碼",
+        "第二，每巡完一",
+        "家競品官網就先把結果存成精簡表格並關閉分頁",
+        "讓下一輪的Context永遠保持清爽"
+      ],
+      "spoken_paragraph": "要避開這個問題，記得養成兩條好習慣。第一，抓互動元件一律加-i參數，不要貪心抓整包原始碼。第二，每巡完一家競品官網就先把結果存成精簡表格並關閉分頁，讓下一輪的Context永遠保持清爽。",
+      "visual_title": "防線二：兩條精簡上下文習慣",
+      "visual_subtitle": "快照一律加 -i 過濾，每巡完一家存表就關分頁",
+      "badge_text": "保持每輪 Context 清爽",
+      "nodes": [
+        {
+          "label": "加 -i 抓元件",
+          "sub": "下 snapshot 指令必帶 -i，只取可互",
+          "tag": "習慣一",
+          "metric": "188 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "存成精簡表格",
+          "sub": "每巡完 1 家競品官網，立刻把結果寫進",
+          "tag": "習慣二",
+          "metric": "12 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "巡完關閉分頁",
+          "sub": "資料存檔後立刻關閉頁面，讓下一輪上",
+          "tag": "資源釋放",
+          "metric": "109 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拍互動且即用即清",
+      "callout_body": "只抓互動元件並逐家落地存表關頁，長任務照樣穩準快。",
+      "code_lines": [
+        "agent-browser snapshot -i",
+        "agent-browser close"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個最容易出大事的坑",
+        "是讓 AI 自動送出調價",
+        "完全沒設人工確認防線",
+        "你想想看，萬一某家競品官網半夜標錯價",
+        "把 $1,980 寫成 $198",
+        "你的代理看到就傻傻跟著降價上架",
+        "隔天早上公司直接賠到哭"
+      ],
+      "spoken_clauses": [
+        "第三個最容易出大事的坑",
+        "是讓AI自動送出調價",
+        "完全沒設人工確認防線",
+        "你想想看，萬一某家競品官網半夜標錯價",
+        "把一千九百八十美金寫成一百九十八美金",
+        "你的代理看到就傻傻跟著降價上架",
+        "隔天早上公司直接賠到哭"
+      ],
+      "spoken_paragraph": "第三個最容易出大事的坑，是讓AI自動送出調價，完全沒設人工確認防線！你想想看，萬一某家競品官網半夜標錯價，把一千九百八十美金寫成一百九十八美金，你的代理看到就傻傻跟著降價上架，隔天早上公司直接賠到哭！",
+      "visual_title": "誤區三：無審核自動送出調價",
+      "visual_subtitle": "競品半夜誤標低價，代理傻傻跟著上架直接賠到哭",
+      "badge_text": "真實營運災難場景",
+      "nodes": [
+        {
+          "label": "競品誤標$198",
+          "sub": "對手官網半夜標錯價，把 $1,980 少打",
+          "tag": "極端異常",
+          "metric": "1 折錯價",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "自動跟降上架",
+          "sub": "沒設攔截機制的代理照單全收，半夜自",
+          "tag": "失控執行",
+          "metric": "109 HN pts",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏人工確認",
+          "sub": "缺少人類最後把關，隔天早上醒來公司",
+          "tag": "防線缺口",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "絕不盲目全自動",
+      "callout_body": "少了最後一道人工確認，對手標錯價就能把你庫存賠光。",
+      "code_lines": [
+        "# 異常案例：競品標價 $1,980 誤植為 $198",
+        "# 若無人工攔截 -> 自動跟價上架 -> 隔日虧損"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我自己在 CLAUDE.md",
+        "裡面一定會立一條死規矩",
+        "凡是牽涉到改價、發信、刪資料這類對外動作",
+        "AI 最多只能填到草稿頁就強制煞車",
+        "最後由我們人類看一眼異動摘要",
+        "再親手按下那顆確認發布鍵"
+      ],
+      "spoken_clauses": [
+        "所以我自己在Claude點MD",
+        "裡面一定會立一條死規矩",
+        "凡是牽涉到改價、發信、刪資料這類對外動作",
+        "AI最多只能填到草稿頁就強制煞車",
+        "最後由我們人類看一眼異動摘要",
+        "再親手按下那顆確認發布鍵"
+      ],
+      "spoken_paragraph": "所以我自己在Claude點MD裡面一定會立一條死規矩：凡是牽涉到改價、發信、刪資料這類對外動作，AI最多只能填到草稿頁就強制煞車！最後由我們人類看一眼異動摘要，再親手按下那顆確認發布鍵。",
+      "visual_title": "防線三：CLAUDE.md 立煞車死規矩",
+      "visual_subtitle": "涉及改價發信刪資料，AI 填到草稿頁就強制停手",
+      "badge_text": "Human-in-the-Loop ",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "把最高安全禁令寫進專案規範檔，每次",
+          "tag": "規則鎖定",
+          "metric": "109 HN pts",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "草稿頁急煞車",
+          "sub": "牽涉改價、發信、刪資料等對外動作一",
+          "tag": "對外攔截",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "人類看摘要",
+          "sub": "代理整理前後價差與異常提醒，讓人幾",
+          "tag": "快速審閱",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "親按確認發布",
+          "sub": "最後那顆影響營收的確認發布鍵，永遠",
+          "tag": "最終決策",
+          "metric": "100% 掌控",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後一鍵留給人",
+      "callout_body": "寫死規則讓代理停在草稿頁，人類看過異動摘要再親手發布。",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 凡涉改價、發信、刪資料，僅填寫草稿並強制停止",
+        "- 輸出異動摘要，嚴禁點擊確認發布按鈕"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大誤區與防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "說白了，自動化並不是把方向盤完全放開",
+        "而是把 90% 重複無聊的苦工交給機器",
+        "把最關鍵那 10% 的決策權留在自己手上",
+        "守住帳號隔離，精簡上下文跟人工審核這三道防線",
+        "你用起來才會又快又安心"
+      ],
+      "spoken_clauses": [
+        "說白了，自動化並不是把方向盤完全放開",
+        "而是把百分之九十重複無聊的苦工交給機器",
+        "把最關鍵那百分之十的決策權留在自己手上",
+        "守住帳號隔離，精簡上下文跟人工審核這三道防線",
+        "你用起來才會又快又安心"
+      ],
+      "spoken_paragraph": "說白了，自動化並不是把方向盤完全放開，而是把百分之九十重複無聊的苦工交給機器，把最關鍵那百分之十的決策權留在自己手上。守住帳號隔離、精簡上下文跟人工審核這三道防線，你用起來才會又快又安心。",
+      "visual_title": "90% 苦工外包 10% 決策留己",
+      "visual_subtitle": "自動化不是放開方向盤，守住三道防線才又快又穩",
+      "badge_text": "90/10 人機協作黃金比例",
+      "nodes": [
+        {
+          "label": "90% 苦工交AI",
+          "sub": "把每天重複查頁、複製與填表的無聊工",
+          "tag": "效率解放",
+          "metric": "90% 重複",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "帳號環境隔離",
+          "sub": "獨立測試瀏覽器搭配限權子帳號，切斷",
+          "tag": "防線一",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "精簡上下文",
+          "sub": "只抓互動元素並逐家存表關頁，避免模",
+          "tag": "防線二",
+          "metric": "7 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "10% 人工決策",
+          "sub": "最關鍵的定價與對外確認權，牢牢抓在",
+          "tag": "防線三",
+          "metric": "10% 核心",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "握穩關鍵方向盤",
+      "callout_body": "守住帳號隔離、精簡上下文與人工審核，效率與安全兼得。",
+      "code_lines": [
+        "# 三道防線：帳號隔離 + snapshot -i + 草稿人工審核"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "好，聽到最後你可能會想",
+        "今天資訊量蠻大的",
+        "我明天到底該從哪一步開始動手",
+        "別想著第一天就把雲端排程全做完",
+        "我幫你整理了一份五步上手清單",
+        "明天照著走",
+        "只要 30 分鐘就能跑出第一份真正有用的成果"
+      ],
+      "spoken_clauses": [
+        "好，聽到最後你可能會想",
+        "今天資訊量蠻大的",
+        "我明天到底該從哪一步開始動手",
+        "別想著第一天就把雲端排程全做完",
+        "我幫你整理了一份五步上手清單",
+        "明天照著走",
+        "只要三十分鐘就能跑出第一份真正有用的成果"
+      ],
+      "spoken_paragraph": "好，聽到最後你可能會想，今天資訊量蠻大的，我明天到底該從哪一步開始動手？別想著第一天就把雲端排程全做完！我幫你整理了一份五步上手清單，明天照著走，只要三十分鐘就能跑出第一份真正有用的成果。",
+      "visual_title": "30 分鐘五步上手行動清單",
+      "visual_subtitle": "別第一天就碰雲端排程，按步驟明天就能跑出成果",
+      "badge_text": "明天 30 分鐘立刻見效",
+      "nodes": [
+        {
+          "label": "30 分鐘上手",
+          "sub": "拆成五個低門檻小步，明天就能做出第",
+          "tag": "啟動目標",
+          "metric": "30 分鐘",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "安裝快照測試",
+          "sub": "先裝好工具並挑公開網頁跑出編號清單",
+          "tag": "前兩步",
+          "metric": "Step 1-2",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀查價起步",
+          "sub": "用精簡規範檔先跑唯讀比價，不急著直",
+          "tag": "第三步",
+          "metric": "Step 3",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "穩定再上排程",
+          "sub": "驗證準確率後再接草稿帳號與雲端定時",
+          "tag": "後兩步",
+          "metric": "Step 4-5",
+          "icon": "vercel",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "小步快跑最務實",
+      "callout_body": "先從本機單頁快照與唯讀查價起步，跑穩再逐步升級。",
+      "code_lines": [
+        "# Step 1 安裝 -> Step 2 快照 -> Step 3 查價",
+        "# Step 4 預填草稿 -> Step 5 打包排程"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步先用 npm 或 brew 裝好 Agent Browser",
+        "並補跑一次 install 指令載好瀏覽器",
+        "第二步隨便挑 1 個公開賣場跑 snapshot -i",
+        "親眼確認整頁真的變成乾淨的 @e1 編號清單"
+      ],
+      "spoken_clauses": [
+        "第一步先用NPM或brew裝好Agent Browser",
+        "並補跑一次install指令載好瀏覽器",
+        "第二步隨便挑一個公開賣場跑snapshot -i",
+        "親眼確認整頁真的變成乾淨的e一編號清單"
+      ],
+      "spoken_paragraph": "第一步先用NPM或brew裝好Agent Browser，並補跑一次install指令載好瀏覽器。第二步隨便挑一個公開賣場跑snapshot -i，親眼確認整頁真的變成乾淨的e一編號清單。",
+      "visual_title": "Step 1-2：安裝與首測快照",
+      "visual_subtitle": "裝好 CLI 與測試瀏覽器，親眼驗證網頁變成 @e1 清單",
+      "badge_text": "前兩步零門檻起手式",
+      "nodes": [
+        {
+          "label": "CLI 快速安裝",
+          "sub": "透過 npm 或 brew 一行指令裝好 Agent",
+          "tag": "Step 1",
+          "metric": "7 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "下載測試核心",
+          "sub": "補跑一次 install 指令，自動備妥專",
+          "tag": "初次設定",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "實測 @e1 清單",
+          "sub": "挑 1 個公開賣場執行 snapshot -i，確",
+          "tag": "Step 2",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先親眼看到 @e1",
+      "callout_body": "隨便挑 1 個公開賣場跑 snapshot -i，馬上理解核心威力。",
+      "code_lines": [
+        "brew install agent-browser && agent-browser install",
+        "agent-browser open example.com",
+        "agent-browser snapshot -i"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，開一個乾淨的工作資料夾",
+        "寫一份只有 5 行的 CLAUDE.md",
+        "把你想巡檢的 3 個網址跟輸出欄位寫清楚",
+        "先讓 Claude Code 或 Codex 跑通唯讀查價",
+        "產出第一張比價表就先算成功一半"
+      ],
+      "spoken_clauses": [
+        "第三步，開一個乾淨的工作資料夾",
+        "寫一份只有五行的Claude點MD",
+        "把你想巡檢的三個網址跟輸出欄位寫清楚",
+        "先讓Claude Code或Codex跑通唯讀查價",
+        "產出第一張比價表就先算成功一半"
+      ],
+      "spoken_paragraph": "第三步，開一個乾淨的工作資料夾，寫一份只有五行的Claude點MD，把你想巡檢的三個網址跟輸出欄位寫清楚，先讓Claude Code或Codex跑通唯讀查價。產出第一張比價表就先算成功一半！",
+      "visual_title": "Step 3：5 行規範跑通唯讀查價",
+      "visual_subtitle": "開乾淨資料夾寫清 3 個網址與欄位，先產出首張比價表",
+      "badge_text": "跑出首張表就成功一半",
+      "nodes": [
+        {
+          "label": "5 行規範檔",
+          "sub": "開一個乾淨工作資料夾，寫 5 行精簡",
+          "tag": "極簡啟動",
+          "metric": "5 行規則",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "指定 3 個網址",
+          "sub": "先把巡檢範圍縮在 3 個目標賣場與明確",
+          "tag": "收斂範圍",
+          "metric": "3 個賣場",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀查價跑通",
+          "sub": "讓 Claude Code 或 Codex 先只讀取不",
+          "tag": "安全起跑",
+          "metric": "56,193 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "首張比價報表",
+          "sub": "順利產出第一張乾淨比價表，整個流程",
+          "tag": "首個里程",
+          "metric": "50% 達陣",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先求唯讀不求全",
+      "callout_body": "5 行 CLAUDE.md 就能讓 Claude Code 或 Codex 跑出比價表。",
+      "code_lines": [
+        "# CLAUDE.md (5 行極簡版)",
+        "1. 依序巡檢 3 個指定競品網址",
+        "2. 僅用 snapshot -i 抓取商品名稱與售價",
+        "3. 輸出成 price_compare.csv 唯讀比價表"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，等你連續實測 3 天",
+        "確認抓出來的比價數據全都準確無誤",
+        "再把獨立草稿帳號接上",
+        "讓代理進後台預填調價草稿",
+        "記得把禁止自動發布這條防線鎖死",
+        "讓 AI 乖乖停在最後一顆按鈕前等你點頭"
+      ],
+      "spoken_clauses": [
+        "第四步，等你連續實測三天",
+        "確認抓出來的比價數據全都準確無誤",
+        "再把獨立草稿帳號接上",
+        "讓代理進後台預填調價草稿",
+        "記得把禁止自動發布這條防線鎖死",
+        "讓AI乖乖停在最後一顆按鈕前等你點頭"
+      ],
+      "spoken_paragraph": "第四步，等你連續實測三天，確認抓出來的比價數據全都準確無誤，再把獨立草稿帳號接上，讓代理進後台預填調價草稿。記得把禁止自動發布這條防線鎖死，讓AI乖乖停在最後一顆按鈕前等你點頭。",
+      "visual_title": "Step 4：連測 3 天再接草稿帳號",
+      "visual_subtitle": "確認抓價數據零誤差後，才開啟預填草稿並鎖死發佈防線",
+      "badge_text": "從唯讀跨入預填草稿",
+      "nodes": [
+        {
+          "label": "連續實測 3",
+          "sub": "先觀察三天日常抓價結果，確認商品配",
+          "tag": "穩定驗證",
+          "metric": "3 天零錯",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "接上草稿帳號",
+          "sub": "驗證達標後，再把獨立草稿權限子帳號",
+          "tag": "權限升級",
+          "metric": "56,193 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "預填調價草稿",
+          "sub": "讓代理自動登入後台，把整理好的調價",
+          "tag": "半自動化",
+          "metric": "3,922 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死自動發布",
+          "sub": "嚴格鎖住禁止發佈防線，讓 AI 停在最",
+          "tag": "最後把關",
+          "metric": "188 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "數據準才給寫權限",
+      "callout_body": "連測 3 天都準確無誤，再接草稿子帳並把自動發布徹底鎖死。",
+      "code_lines": [
+        "# 階段升級條件：連跑 3 天 100% 準確",
+        "# 行為邊界：只填草稿表單，停在確認發布按鈕前"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第五步，當這套查價流程已經跑得非常穩定",
+        "再把它打包成專屬 Skill",
+        "看你要掛每天定時排程還是搬上雲端 Sandbox",
+        "徹底把這每天 40 分鐘的重複苦工",
+        "收編進你自己的自動化資產庫裡"
+      ],
+      "spoken_clauses": [
+        "第五步，當這套查價流程已經跑得非常穩定",
+        "再把它打包成專屬Skill",
+        "看你要掛每天定時排程還是搬上雲端Sandbox",
+        "徹底把這每天四十分鐘的重複苦工",
+        "收編進你自己的自動化資產庫裡"
+      ],
+      "spoken_paragraph": "第五步，當這套查價流程已經跑得非常穩定，再把它打包成專屬Skill，看你要掛每天定時排程還是搬上雲端Sandbox，徹底把這每天四十分鐘的重複苦工。收編進你自己的自動化資產庫裡。",
+      "visual_title": "Step 5：打包 Skill 與雲端排程",
+      "visual_subtitle": "把穩定流程封裝進資產庫，每天省下 40 分鐘重複苦工",
+      "badge_text": "每天省 40 分鐘收編資產",
+      "nodes": [
+        {
+          "label": "打包成 Skill",
+          "sub": "把驗證穩定的查價與填表指令封裝成可",
+          "tag": "資產封裝",
+          "metric": "56,193 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "每日定時排程",
+          "sub": "掛上每日定時觸發，早上開電腦前就先",
+          "tag": "定時執行",
+          "metric": "3,922 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "雲端 Sandbox",
+          "sub": "進一步搬到隔離的 Vercel 雲端沙盒跑",
+          "tag": "雲端部署",
+          "metric": "188 ★",
+          "icon": "vercel",
+          "trend": "up"
+        },
+        {
+          "label": "省下 40 分鐘",
+          "sub": "每天固定 40 分鐘的跨站苦工，徹底轉",
+          "tag": "時間複利",
+          "metric": "日省 40 分",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "苦工變自動化資產",
+      "callout_body": "流程跑穩後打包成專屬 Skill，掛排程或雲端 Sandbox 全程接手。",
+      "code_lines": [
+        "pnpm add remote-agent-browser",
+        "const browser = AgentBrowser.session({ id: 'daily-price' })"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "最後我想分享一個很真實的心得",
+        "別只把 AI 當成幫你點滑鼠的執行助理",
+        "更要把它當成隨身家教",
+        "每次網頁抓失敗",
+        "不妨多問它一句為什麼結構變了、規則該怎麼改",
+        "幾週下來你拆解流程的能力會暴漲"
+      ],
+      "spoken_clauses": [
+        "最後我想分享一個很真實的心得",
+        "別只把AI當成幫你點滑鼠的執行助理",
+        "更要把它當成隨身家教",
+        "每次網頁抓失敗",
+        "不妨多問它一句為什麼結構變了、規則該怎麼改",
+        "幾週下來你拆解流程的能力會暴漲"
+      ],
+      "spoken_paragraph": "最後我想分享一個很真實的心得：別只把AI當成幫你點滑鼠的執行助理，更要把它當成隨身家教！每次網頁抓失敗，不妨多問它一句為什麼結構變了、規則該怎麼改？幾週下來你拆解流程的能力會暴漲。",
+      "visual_title": "把 AI 當成流程拆解隨身家教",
+      "visual_subtitle": "不只叫它幫你點滑鼠，每次抓失敗多追問一句成長最快",
+      "badge_text": "實戰派最真實心法",
+      "nodes": [
+        {
+          "label": "AI 隨身家教",
+          "sub": "別只把代理當點滑鼠助理，同時當作隨",
+          "tag": "思維升級",
+          "metric": "3,922 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "追問失敗原因",
+          "sub": "每次網頁抓取報錯，直接問它頁面結構",
+          "tag": "除錯學習",
+          "metric": "188 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "改寫規則邏輯",
+          "sub": "跟著它一起調整判斷條件，把脆弱步驟",
+          "tag": "持續最佳化",
+          "metric": "12 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "拆解能力升級",
+          "sub": "連續實戰幾週下來，你自己拆解商業流",
+          "tag": "長期複利",
+          "metric": "109 HN pts",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "追問讓能力暴漲",
+      "callout_body": "每次出錯多問為何結構變了、規則怎麼改，拆解力幾週有感升級。",
+      "code_lines": [
+        "# 抓失敗時別只重試，多問代理一句：",
+        "# 這次網頁結構哪裡變了？我們的規則該怎麼改才更穩？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "看到這邊",
+        "我也很好奇你目前用 AI 工具到哪個階段了",
+        "你是還停在每天人工跨站複製貼上",
+        "還是已經開始用 Claude Code 跑自動化",
+        "歡迎在底下留言跟我分享",
+        "哪件每天重複的網頁雜事你最想先交給它做"
+      ],
+      "spoken_clauses": [
+        "看到這邊",
+        "我也很好奇你目前用AI工具到哪個階段了",
+        "你是還停在每天人工跨站複製貼上",
+        "還是已經開始用Claude Code跑自動化",
+        "歡迎在底下留言跟我分享",
+        "哪件每天重複的網頁雜事你最想先交給它做"
+      ],
+      "spoken_paragraph": "看到這邊，我也很好奇你目前用AI工具到哪個階段了？你是還停在每天人工跨站複製貼上，還是已經開始用Claude Code跑自動化？歡迎在底下留言跟我分享，哪件每天重複的網頁雜事你最想先交給它做！",
+      "visual_title": "留言分享你的網頁雜事痛點",
+      "visual_subtitle": "你還在人工跨站複製貼上，還是已用 Claude Code 跑自動化",
+      "badge_text": "觀眾實戰進度交流",
+      "nodes": [
+        {
+          "label": "人工複製貼上",
+          "sub": "還在每天手動開多個分頁、重複複製貼",
+          "tag": "階段一",
+          "metric": "188 ★",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude 自動化",
+          "sub": "或者已經開始用 Claude Code 串工具",
+          "tag": "階段二",
+          "metric": "12 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "留言分享雜事",
+          "sub": "寫下每天最煩人的網頁雜事，下一集有",
+          "tag": "留言互動",
+          "metric": "109 HN pts",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "你最想外包哪件",
+      "callout_body": "底下留言告訴我，哪件每天重複的網頁雜事你最想先交給它。",
+      "code_lines": [
+        "# 留言區交流：你目前用到哪一階段？",
+        "# 最想自動化的日常網頁重複任務是什麼？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Agent Browser, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與總結",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想跟一群實戰派夥伴一起拆解",
+        "Agent Browser 案例、交換避坑設定",
+        "也歡迎加入我們在 Skool 的 AI 實戰營社群",
+        "連結我放資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想跟一群實戰派夥伴一起拆解",
+        "Agent Browser案例、交換避坑設定",
+        "也歡迎加入我們在Skool的AI實戰營社群",
+        "連結我放資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想跟一群實戰派夥伴一起拆解Agent Browser案例、交換避坑設定，也歡迎加入我們在Skool的AI實戰營社群，連結我放資訊欄。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營社群",
+      "visual_subtitle": "和實戰派夥伴拆解 Agent Browser 案例、交換避坑設定",
+      "badge_text": "資訊欄直達 Skool 社群",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "聚集第一線實戰派夥伴，直接連結放在",
+          "tag": "共學社群",
+          "metric": "12 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "拆解避坑案例",
+          "sub": "一起研究 Agent Browser 商業案例與",
+          "tag": "實戰交流",
+          "metric": "109 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "喜歡這集實測拆解，按讚訂閱分享給我",
+          "tag": "支援頻道",
+          "metric": "0 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "加入社群一起交換實戰設定，也別忘了按讚訂閱支援創作。",
+      "code_lines": [
+        "# Skool AI 實戰營：案例拆解 / CLAUDE.md 避坑設定交流"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "一行指令省 40 分鐘！Agent Browser 自動查價實戰 #Shorts",
+  "short_hook_banner": "AI自動查價",
+  "short_cta_target_title": "Agent Browser 新手教學：非技術人瀏覽器代理實戰",
+  "short_description": "每天跨站比價超耗時？實測開源 Agent Browser，用 snapshot -i 把網頁轉成 @e1 清單，搭配 Claude Code 省下 95% Token，自動巡檢競品並預填調價草稿！",
+  "short_hashtags": [
+    "#AgentBrowser",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#瀏覽器自動化"
+  ],
+  "pinned_comment_question": "你平常最想把哪個重複網頁填表或跨站查資料的工作交給 Agent Browser 自動跑？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "敲一行 snapshot -i 指令",
+        "每天 40 分鐘人工查價直接省下來"
+      ],
+      "spoken_clauses": [
+        "敲一行snapshot -i指令",
+        "每天四十分鐘人工查價直接省下來"
+      ],
+      "spoken_paragraph": "敲一行snapshot -i指令，每天四十分鐘人工查價直接省下來！",
+      "headline": "一行指令省40分鐘",
+      "sub_caption": "終端機直切網頁快照實測",
+      "highlight_badge": "核心指令",
+      "nodes": [
+        {
+          "label": "終端機快照",
+          "sub": "一行指令擷取網頁互動元件清單",
+          "tag": "CLI",
+          "metric": "56,193 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "元件專屬編號",
+          "sub": "每個按鈕欄位標註 @e1 編號",
+          "tag": "Ref",
+          "metric": "@e1 / @e2",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "精準點擊填表",
+          "sub": "完全免截圖直接完成表單操作",
+          "tag": "執行",
+          "metric": "0 截圖",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "agent-browser snapshot -i",
+        "agent-browser click @e1"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "過去讓 AI 截圖看網頁",
+        "每點一下就狂燒 Token，又慢又常點歪"
+      ],
+      "spoken_clauses": [
+        "過去讓AI截圖看網頁",
+        "每點一下就狂燒Token，又慢又常點歪"
+      ],
+      "spoken_paragraph": "過去讓AI截圖看網頁，每點一下就狂燒Token，又慢又常點歪！",
+      "headline": "截圖方案痛點",
+      "sub_caption": "傳大圖狂燒Token還常點錯",
+      "highlight_badge": "高耗能",
+      "nodes": [
+        {
+          "label": "Agent Browser",
+          "sub": "先別急著敲指令，花 2 分鐘搞懂原",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent Browser",
+          "sub": "原理聽懂了，我們馬上動手裝起來！",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "權限與 Context",
+          "sub": "剛剛查競品只是讀取公開網頁，但下",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "1. 原理拆解   2. 安裝與實戰查價",
+        "3. 權限排程   4. 成本對比與 3 大避坑"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "開源的 Agent Browser",
+        "直接把網頁轉成編號點菜單"
+      ],
+      "spoken_clauses": [
+        "開源的Agent Browser",
+        "直接把網頁轉成編號點菜單"
+      ],
+      "spoken_paragraph": "開源的Agent Browser直接把網頁轉成編號點菜單！",
+      "headline": "網頁秒變點菜單",
+      "sub_caption": "無障礙樹轉出乾淨文字",
+      "highlight_badge": "5.6萬星",
+      "nodes": [
+        {
+          "label": "檢查當前網址",
+          "sub": "點完後呼叫 get url 確認頁面狀態",
+          "tag": "Step 4",
+          "metric": "109 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "偵測彈窗阻擋",
+          "sub": "網址沒變代表可能被彈窗卡住",
+          "tag": "診斷",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "比對跳轉狀態",
+          "sub": "AI 自動判斷是否進到預期頁面",
+          "tag": "驗證",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "agent-browser get url",
+        "# 比對網址是否成功跳轉，失敗即換招重試"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "每個按鈕都標好 @e1 編號",
+        "AI 免看圖片，直接報號就能精準點擊"
+      ],
+      "spoken_clauses": [
+        "每個按鈕都標好e一編號",
+        "AI免看圖片，直接報號就能精準點擊"
+      ],
+      "spoken_paragraph": "每個按鈕都標好e一編號，AI免看圖片，直接報號就能精準點擊！",
+      "headline": "報號精準點擊",
+      "sub_caption": "每個按鈕對應專屬@e1編號",
+      "highlight_badge": "@e1標籤",
+      "nodes": [
+        {
+          "label": "自動開啟競品",
+          "sub": "執行 open 進入第 1 家競品頁面",
+          "tag": "Step 1",
+          "metric": "3,922 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "擷取價格文案",
+          "sub": "跑 snapshot -i 讀出售價與活動",
+          "tag": "Step 2",
+          "metric": "188 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "點開促銷折疊",
+          "sub": "看準編號自動 click 展開隱藏優惠",
+          "tag": "Step 3",
+          "metric": "click @e14",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "agent-browser open competitor-1.example",
+        "agent-browser snapshot -i",
+        "agent-browser click @e14  # 點開促銷折疊欄"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "我實測巡檢 3 家競品 10 款商品",
+        "改用文字快照直接省下 95% Token"
+      ],
+      "spoken_clauses": [
+        "我實測巡檢三家競品十款商品",
+        "改用文字快照直接省下百分之九十五Token"
+      ],
+      "spoken_paragraph": "我實測巡檢三家競品十款商品，改用文字快照直接省下百分之九十五Token！",
+      "headline": "實測省95%成本",
+      "sub_caption": "巡檢3家競品10款主打商品",
+      "highlight_badge": "超省Token",
+      "nodes": [
+        {
+          "label": "禁貼後台帳密",
+          "sub": "絕對不要把密碼寫進提示對話",
+          "tag": "安全紅線",
+          "metric": "1 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "禁最高管理員",
+          "sub": "不讓 AI 拿總管身分在後台亂逛",
+          "tag": "防爆防線",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "獨立子帳號",
+          "sub": "開 1 組專給自動化用的員工帳號",
+          "tag": "身分隔離",
+          "metric": "56,193 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 權限設定：role=draft_editor_only",
+        "# 禁止：publish / delete / billing"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "把它交給 Claude Code 呼叫",
+        "抓完價格還能順手填好後台調價草稿"
+      ],
+      "spoken_clauses": [
+        "把它交給Claude Code呼叫",
+        "抓完價格還能順手填好後台調價草稿"
+      ],
+      "spoken_paragraph": "把它交給Claude Code呼叫，抓完價格還能順手填好後台調價草稿！",
+      "headline": "串接AI自動填表",
+      "sub_caption": "Claude Code控場預填草稿",
+      "highlight_badge": "自動協作",
+      "nodes": [
+        {
+          "label": "主代理派工",
+          "sub": "統一拆分任務並指派各家目標",
+          "tag": "調度核心",
+          "metric": "1 控 3",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "3獨立視窗",
+          "sub": "同時開啟 3 家競品官網互不幹擾",
+          "tag": "並行執行",
+          "metric": "3x 並行",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "同步抓10商品",
+          "sub": "各自撈完主打商品快照立刻回傳",
+          "tag": "極速採集",
+          "metric": "10 款商品",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Main Agent -> Spawn 3 parallel sessions",
+        "# Merge snapshots -> unified_price_table.csv"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "再打包成 Skill 並掛上雲端排程",
+        "筆電關著每天早上照樣準時幫你查價"
+      ],
+      "spoken_clauses": [
+        "再打包成Skill並掛上雲端排程",
+        "筆電關著每天早上照樣準時幫你查價"
+      ],
+      "spoken_paragraph": "再打包成Skill並掛上雲端排程，筆電關著每天早上照樣準時幫你查價。",
+      "headline": "雲端定時巡檢",
+      "sub_caption": "Skill加雲端沙盒背景執行",
+      "highlight_badge": "全自動",
+      "nodes": [
+        {
+          "label": "$20入門方案",
+          "sub": "新手用基礎月費方案就很夠跑",
+          "tag": "親民門檻",
+          "metric": "$20 / 月",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Claude/Codex",
+          "sub": "兩大主流訂閱方案皆可直接驅動",
+          "tag": "雙方案支援",
+          "metric": "12 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "文字快照省量",
+          "sub": "用精簡互動清單大幅壓低消耗",
+          "tag": "低 Token",
+          "metric": "109 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 舊法：每點擊一次傳整張 PNG 截圖 (高耗 Token)",
+        "# 新法：agent-browser snapshot -i (極簡文字樹)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "但新手切記別開主力帳號權限",
+        "一定要用獨立測試帳號跟瀏覽器隔離"
+      ],
+      "spoken_clauses": [
+        "但新手切記別開主力帳號權限",
+        "一定要用獨立測試帳號跟瀏覽器隔離"
+      ],
+      "spoken_paragraph": "但新手切記別開主力帳號權限，一定要用獨立測試帳號跟瀏覽器隔離！",
+      "headline": "第一道安全防線",
+      "sub_caption": "獨立瀏覽器加草稿子帳號",
+      "highlight_badge": "帳號隔離",
+      "nodes": [
+        {
+          "label": "CDP 接日常版",
+          "sub": "為了省登入步驟，直接連上自己日常工",
+          "tag": "錯誤起點",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "公司金流風險",
+          "sub": "同一個瀏覽器裡常駐收款與轉帳後台",
+          "tag": "資產威脅",
+          "metric": "56,193 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "廣告後台暴露",
+          "sub": "代理若誤點投放設定或預算欄位，馬上",
+          "tag": "預算失控",
+          "metric": "3,922 Forks",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範：切勿把主力日常 Chrome 直接暴露給代理",
+        "# agent-browser --cdp <daily-chrome-port>"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "更別讓 AI 直接按發布鍵",
+        "守住填完草稿等人工審核的",
+        "紅線才不會出事"
+      ],
+      "spoken_clauses": [
+        "更別讓AI直接按發布鍵",
+        "守住填完草稿等人工審核的",
+        "紅線才不會出事"
+      ],
+      "spoken_paragraph": "更別讓AI直接按發布鍵，守住填完草稿等人工審核的紅線才不會出事！",
+      "headline": "守住人工審核",
+      "sub_caption": "只填草稿禁止自動發布改價",
+      "highlight_badge": "最後把關",
+      "nodes": [
+        {
+          "label": "30 分鐘上手",
+          "sub": "拆成五個低門檻小步，明天就能做出第",
+          "tag": "啟動目標",
+          "metric": "30 分鐘",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "安裝快照測試",
+          "sub": "先裝好工具並挑公開網頁跑出編號清單",
+          "tag": "前兩步",
+          "metric": "Step 1-2",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀查價起步",
+          "sub": "用精簡規範檔先跑唯讀比價，不急著直",
+          "tag": "第三步",
+          "metric": "Step 3",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Step 1 安裝 -> Step 2 快照 -> Step 3 查價",
+        "# Step 4 預填草稿 -> Step 5 打包排程"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整安裝、避坑與五步上手清單",
+        "快點左下角關聯影片看 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "想看完整安裝、避坑與五步上手清單",
+        "快點左下角關聯影片看十五分鐘拆解"
+      ],
+      "spoken_paragraph": "想看完整安裝、避坑與五步上手清單，快點左下角關聯影片看十五分鐘拆解！",
+      "headline": "完整15分鐘教學",
+      "sub_caption": "安裝實戰與五步上手全拆解",
+      "highlight_badge": "點左下角",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "聚集第一線實戰派夥伴，直接連結放在",
+          "tag": "共學社群",
+          "metric": "12 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "拆解避坑案例",
+          "sub": "一起研究 Agent Browser 商業案例與",
+          "tag": "實戰交流",
+          "metric": "109 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "喜歡這集實測拆解，按讚訂閱分享給我",
+          "tag": "支援頻道",
+          "metric": "0 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Skool AI 實戰營：案例拆解 / CLAUDE.md 避坑設定交流"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Agent Browser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
