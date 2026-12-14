@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_opencli",
+  "title": "OpenCLI 新手教學，非技術人員也能上手的瀏覽器 AI Agent 實戰指南",
+  "primary_entity": "OpenCLI",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "我們每天在電腦前有大量工作都卡在網頁表單、跨站查資料與後台整理，一般聊天視窗根本幫不上忙；這支影片帶你實測 GitHub 累積 33,424 顆星的開源瀏覽器代理 OpenCLI，看看怎麼讓 AI 直接在你的電腦裡動手把雜事做完，以及它跟 Claude Code 怎麼搭配。",
+  "why_now": "GitHub 突破 33,424 Stars（近期更新 2026-12-14）：Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ buil",
+  "score": 87.34,
+  "seed_queries": [
+    "jackwener/OpenCLI",
+    "OpenCLI claude code workflow",
+    "OpenCLI guide"
+  ],
+  "seed_urls": [
+    "https://github.com/jackwener/OpenCLI"
+  ],
+  "tickers": []
+}
