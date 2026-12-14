@@ -1,0 +1,6196 @@
+{
+  "episode_id": "ricky_20261214_183001_gh_opencli",
+  "title": "OpenCLI 新手教學：免寫程式讓 AI 操作 Chrome",
+  "thumbnail_line1": "3.3萬星開源",
+  "thumbnail_line2": "網頁全變指令",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "OpenCLI",
+  "secondary_keywords": [
+    "OpenCLI 安裝教學",
+    "OpenCLI 教學",
+    "瀏覽器 AI Agent",
+    "Claude Code 自動化",
+    "Chrome 自動化工具",
+    "OpenCLI MCP 設定",
+    "非技術人 Vibe Coding",
+    "OpenCLI vs OpenClaw",
+    "openclaw",
+    "openclaw 教學",
+    "openclash",
+    "openclaw 2.0"
+  ],
+  "seo_tags": [
+    "OpenCLI",
+    "OpenCLI 教學",
+    "OpenCLI 實測",
+    "OpenCLI 怎麼用",
+    "OpenCLI 入門",
+    "OpenCLI 安裝教學",
+    "瀏覽器 AI Agent",
+    "Claude Code 自動化",
+    "Chrome 自動化工具",
+    "OpenCLI MCP 設定",
+    "非技術人 Vibe Coding",
+    "OpenCLI vs OpenClaw",
+    "openclaw",
+    "openclaw 教學",
+    "openclash",
+    "openclaw 2.0",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AI 自動化",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "AI教學"
+  ],
+  "youtube_description_summary": "每天卡在網頁填表、跨站查資料卻怕 AI 亂點？這支影片帶你實測 33,424 顆星開源工具 OpenCLI，不用寫程式也能接管登入好的 Chrome 跑自動化。片中從白話原理、環境安裝、跨平台競品輿情實戰、權限與規則檔防線一路拆解到定時排程，最後也直接把 OpenCLI 跟 Claude Code、Codex 與 Grok Bot 做成本與分工對比。",
+  "hashtags": [
+    "#OpenCLI",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 網頁 AI 為何總點錯",
+    "02 OpenCLI 原理拆解",
+    "03 OpenCLI 安裝設定",
+    "04 權限與規則檔基本功",
+    "05 Skills 與排程實戰",
+    "06 OpenCLI 生態對比",
+    "07 新手必避三個安全雷區",
+    "08 五步行動與社群資源"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "很多人讓 AI 操作網頁老是點錯按鈕",
+        "第一反應都是怪模型不夠聰明",
+        "急著換更貴的大模型或重寫提示詞",
+        "但你仔細看過它出錯的過程嗎",
+        "這根本不是模型笨",
+        "而是整套讓 AI 看圖猜按鈕的架構",
+        "從一開始就走錯了方向"
+      ],
+      "spoken_clauses": [
+        "很多人讓AI操作網頁老是點錯按鈕",
+        "第一反應都是怪模型不夠聰明",
+        "急著換更貴的大模型或重寫提示詞",
+        "但你仔細看過它出錯的過程嗎",
+        "這根本不是模型笨",
+        "而是整套讓AI看圖猜按鈕的架構",
+        "從一開始就走錯了方向"
+      ],
+      "spoken_paragraph": "很多人讓AI操作網頁老是點錯按鈕，第一反應都是怪模型不夠聰明，急著換更貴的大模型或重寫提示詞。但你仔細看過它出錯的過程嗎？這根本不是模型笨，而是整套讓AI看圖猜按鈕的架構，從一開始就走錯了方向！",
+      "visual_title": "AI 點錯網頁不是模型笨",
+      "visual_subtitle": "問題出在看圖猜按鈕的架構路線",
+      "badge_text": "架構盲點拆解",
+      "nodes": [
+        {
+          "label": "升級高價模型",
+          "sub": "花更多費用仍無法解決網頁點偏",
+          "tag": "常見誤區",
+          "metric": "33,424 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "反覆重寫提示詞",
+          "sub": "提示詞再細也難防動態排版偏移",
+          "tag": "治標不治本",
+          "metric": "3,274 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "截圖視覺盲猜",
+          "sub": "靠畫面像素找按鈕極易誤觸失效",
+          "tag": "架構瓶頸",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "確定性指令層",
+          "sub": "改用結構化指令接管瀏覽器操作",
+          "tag": "正確解法",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "核心問題診斷",
+      "callout_body": "換更貴的模型救不了截圖盲猜，必須直接改掉操作架構。",
+      "code_lines": [
+        "# 傳統視覺代理：截圖 -> 猜座標 -> 點擊失敗",
+        "# 確定性路線：OpenCLI 直接呼叫網站介面"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "這幾天我實際跑了一輪 GitHub 上突破",
+        "33,424 顆星的開源工具 OpenCLI",
+        "才真正體會到換個架構差多大",
+        "它不靠截圖硬猜",
+        "也不逼 AI 重新輸入帳密",
+        "而是直接把你已經登入的 Chrome 變成精準指令"
+      ],
+      "spoken_clauses": [
+        "這幾天我實際跑了一輪GitHub上突破",
+        "三萬三千四百二十四顆星的開源工具OpenCLI",
+        "才真正體會到換個架構差多大",
+        "它不靠截圖硬猜",
+        "也不逼AI重新輸入帳密",
+        "而是直接把你已經登入的Chrome變成精準指令"
+      ],
+      "spoken_paragraph": "這幾天我實際跑了一輪GitHub上突破三萬三千四百二十四顆星的開源工具OpenCLI，才真正體會到換個架構差多大。它不靠截圖硬猜，也不逼AI重新輸入帳密，而是直接把你已經登入的Chrome變成精準指令！",
+      "visual_title": "OpenCLI 重塑網頁自動化",
+      "visual_subtitle": "把已登入的 Chrome 轉成精準指令",
+      "badge_text": "GitHub 33,424 ★",
+      "nodes": [
+        {
+          "label": "OpenCLI 開源",
+          "sub": "GitHub 累積 33,424 顆星與 3,274",
+          "tag": "高人氣專案",
+          "metric": "33,424 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "告別截圖盲猜",
+          "sub": "改走網站結構化介面避免點錯位置",
+          "tag": "確定性操作",
+          "metric": "8 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "免重輸入帳密",
+          "sub": "直接沿用本機登入狀態零額外設定",
+          "tag": "零設定",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "已登入 Chrome",
+          "sub": "接管現有瀏覽器視窗執行自動任務",
+          "tag": "本機直連",
+          "metric": "3 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "架構轉換關鍵",
+      "callout_body": "不截圖也不重輸帳密，直接複用登入狀態執行指令。",
+      "code_lines": [
+        "opencli browser chrome describe",
+        "opencli list --site github"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼過去大家花最多力氣最佳化的視覺辨識",
+        "反而一直不是真正的瓶頸",
+        "因為網頁只要多跳一個彈窗、排版微調幾像素",
+        "靠畫面截圖找座標的代理就很容易點偏",
+        "甚至一頁截好幾張圖",
+        "Token 費還沒做事就先燒光了"
+      ],
+      "spoken_clauses": [
+        "為什麼過去大家花最多力氣最佳化的視覺辨識",
+        "反而一直不是真正的瓶頸",
+        "因為網頁只要多跳一個彈窗、排版微調幾像素",
+        "靠畫面截圖找座標的代理就很容易點偏",
+        "甚至一頁截好幾張圖",
+        "Token費還沒做事就先燒光了"
+      ],
+      "spoken_paragraph": "為什麼過去大家花最多力氣最佳化的視覺辨識？反而一直不是真正的瓶頸？因為網頁只要多跳一個彈窗、排版微調幾像素，靠畫面截圖找座標的代理就很容易點偏，甚至一頁截好幾張圖，Token費還沒做事就先燒光了。",
+      "visual_title": "視覺辨識不是真正瓶頸",
+      "visual_subtitle": "彈窗與像素位移讓截圖代理狂燒費",
+      "badge_text": "Token 消耗陷阱",
+      "nodes": [
+        {
+          "label": "突發彈窗幹擾",
+          "sub": "廣告或通知一跳出立刻擋住目標",
+          "tag": "常見中斷",
+          "metric": "8 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "排版像素微調",
+          "sub": "元素位移幾像素就導致座標失效",
+          "tag": "脆弱依賴",
+          "metric": "5 Forks",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "多張截圖燒費",
+          "sub": "單一頁面重複截圖耗盡大量額度",
+          "tag": "Token 暴增",
+          "metric": "3 ★",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "截圖路線痛點",
+      "callout_body": "網頁版面天天變動，靠圖片找座標既脆弱又燒 Token。",
+      "code_lines": [
+        "# 視覺路線：每步傳送多張高解析度截圖",
+        "# OpenCLI：直接回傳乾淨結構化純文字"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "warning",
+      "clauses": [
+        "更麻煩的其實是登入驗證這一關",
+        "多數真實工作都在需要登入的網站裡",
+        "不管是查競品討論還是填內部表單",
+        "一旦開一個全新的空白瀏覽器",
+        "立刻卡在帳密、兩階段驗證或圖形檢查",
+        "自動化流程走到第一步就直接停擺"
+      ],
+      "spoken_clauses": [
+        "更麻煩的其實是登入驗證這一關",
+        "多數真實工作都在需要登入的網站裡",
+        "不管是查競品討論還是填內部表單",
+        "一旦開一個全新的空白瀏覽器",
+        "立刻卡在帳密、兩階段驗證或圖形檢查",
+        "自動化流程走到第一步就直接停擺"
+      ],
+      "spoken_paragraph": "更麻煩的其實是登入驗證這一關！多數真實工作都在需要登入的網站裡，不管是查競品討論還是填內部表單，一旦開一個全新的空白瀏覽器，立刻卡在帳密、兩階段驗證或圖形檢查，自動化流程走到第一步就直接停擺。",
+      "visual_title": "空白瀏覽器卡死在登入關",
+      "visual_subtitle": "真實工作流程第一步就被驗證攔截",
+      "badge_text": "自動化最大門檻",
+      "nodes": [
+        {
+          "label": "重複帳密登入",
+          "sub": "每次啟動新環境都要重新驗證身分",
+          "tag": "重複作業",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "兩階段驗證",
+          "sub": "手機簡訊與動態碼直接中斷腳本",
+          "tag": "強制攔截",
+          "metric": "3 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "圖形安全檢查",
+          "sub": "新視窗容易被網站判定為異常流量",
+          "tag": "風控阻擋",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "內部表單存取",
+          "sub": "查競品討論與回填系統都需已登入",
+          "tag": "真實場景",
+          "metric": "1 ★",
+          "icon": "database",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "登入驗證死結",
+      "callout_body": "重開空白視窗必遇驗證阻擋，流程根本走不到業務端。",
+      "code_lines": [
+        "# 空白瀏覽器 -> 觸發帳密與兩階段驗證",
+        "# OpenCLI -> 直接沿用本機已登入 Chrome"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "你可能會問",
+        "聽起來 OpenCLI 帶了個 CLI 三個英文字",
+        "是不是只有工程師才用得來",
+        "完全不是，現在搭配 Claude Code 或 Cursor",
+        "你根本不用自己背指令寫程式",
+        "只要講清楚目標就能讓它幫你跑完"
+      ],
+      "spoken_clauses": [
+        "你可能會問",
+        "聽起來OpenCLI帶了個CLI三個英文字",
+        "是不是只有工程師才用得來",
+        "完全不是，現在搭配Claude Code或Cursor",
+        "你根本不用自己背指令寫程式",
+        "只要講清楚目標就能讓它幫你跑完"
+      ],
+      "spoken_paragraph": "你可能會問，聽起來OpenCLI帶了個CLI三個英文字，是不是只有工程師才用得來？完全不是！現在搭配Claude Code或Cursor，你根本不用自己背指令寫程式，只要講清楚目標就能讓它幫你跑完。",
+      "visual_title": "不懂程式也能駕馭 CLI",
+      "visual_subtitle": "說出目標交給 AI 代理自動呼叫",
+      "badge_text": "零背指令門檻",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "理解自然語言目標並自動呼叫指令",
+          "tag": "AI 代理",
+          "metric": "3 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 協作",
+          "sub": "在編輯器內直接驅動網頁自動化",
+          "tag": "開發環境",
+          "metric": "0 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "白話下達目標",
+          "sub": "講清楚想抓的資料由 AI 拆解執行",
+          "tag": "低門檻",
+          "metric": "1 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非技術人解法",
+      "callout_body": "CLI 是給 AI 執行的工具，你只需要負責交代目標。",
+      "code_lines": [
+        "opencli list --site github",
+        "# 搭配 Claude Code 或 Cursor 自動選用指令"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "今天這支影片，我不講空泛的概念",
+        "直接帶你模擬一個很真實的產品營運日常",
+        "我們會用已登入的 Chrome 搭配 OpenCLI",
+        "一口氣去抓 GitHub",
+        "Reddit 和知乎上的競品討論",
+        "把用戶痛點與連結整理成表"
+      ],
+      "spoken_clauses": [
+        "今天這支影片，我不講空泛的概念",
+        "直接帶你模擬一個很真實的產品營運日常",
+        "我們會用已登入的Chrome搭配OpenCLI",
+        "一口氣去抓GitHub",
+        "Reddit和知乎上的競品討論",
+        "把用戶痛點與連結整理成表"
+      ],
+      "spoken_paragraph": "今天這支影片，我不講空泛的概念，直接帶你模擬一個很真實的產品營運日常。我們會用已登入的Chrome搭配OpenCLI，一口氣去抓GitHub、Reddit和知乎上的競品討論，把用戶痛點與連結整理成表。",
+      "visual_title": "實戰演練跨站競品追蹤",
+      "visual_subtitle": "串聯三大平台自動整理用戶痛點表",
+      "badge_text": "產品營運實測場景",
+      "nodes": [
+        {
+          "label": "GitHub 議題",
+          "sub": "鎖定競品儲存庫追蹤最新錯誤回報",
+          "tag": "開源動態",
+          "metric": "0 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Reddit 討論",
+          "sub": "抓取海外社群真實評價與高讚留言",
+          "tag": "海外輿情",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "知乎熱門問答",
+          "sub": "收集中文圈深度評測與使用抱怨",
+          "tag": "中文輿情",
+          "metric": "33,424 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "痛點連結彙整",
+          "sub": "自動抽取原連結與核心痛點成表",
+          "tag": "結構交付",
+          "metric": "3,274 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "本集實戰目標",
+      "callout_body": "一次打通 GitHub、Reddit 與知乎，產出結構化清單。",
+      "code_lines": [
+        "opencli adapter check github/search",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "最後還會讓它自動把整理好的",
+        "重點回填進內部追蹤表單",
+        "走完真正能省時間的閉環",
+        "我平常自己混用 Claude Code",
+        "和 Codex 處理跨站整理時",
+        "就是靠這套分工把原本要花",
+        "1 小時的複製貼上壓到幾分鐘"
+      ],
+      "spoken_clauses": [
+        "最後還會讓它自動把整理好的",
+        "重點回填進內部追蹤表單",
+        "走完真正能省時間的閉環",
+        "我平常自己混用Claude Code",
+        "和Codex處理跨站整理時",
+        "就是靠這套分工把原本要花",
+        "一小時的複製貼上壓到幾分鐘"
+      ],
+      "spoken_paragraph": "最後還會讓它自動把整理好的重點回填進內部追蹤表單，走完真正能省時間的閉環。我平常自己混用Claude Code和Codex處理跨站整理時，就是靠這套分工把原本要花一小時的複製貼上壓到幾分鐘。",
+      "visual_title": "自動回填表單完成閉環",
+      "visual_subtitle": "從跨站抓資料到進系統一氣呵成",
+      "badge_text": "1 小時壓縮到幾分鐘",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "負責串接 OpenCLI 抓取與表單回填",
+          "tag": "主力執行",
+          "metric": "1 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 協作",
+          "sub": "分工處理大量文本清洗與結構整理",
+          "tag": "雙核分工",
+          "metric": "33,424 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "內部表單回填",
+          "sub": "透過通用瀏覽器指令填入追蹤系統",
+          "tag": "落地交付",
+          "metric": "3,274 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "耗時大幅壓縮",
+          "sub": "原需 1 小時的手動作業縮至幾分鐘",
+          "tag": "效率實測",
+          "metric": "1小時變幾分",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實提效閉環",
+      "callout_body": "抓取、整理到回填全自動，徹底告別手動複製貼上。",
+      "code_lines": [
+        "opencli browser open https://example.com --session research",
+        "# Claude Code 與 Codex 分工整理並回填表單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁 AI 為何總點錯",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "接下來我們會先用白話拆解原理",
+        "接著帶你安裝 v2.1.0、設定權限與規則檔",
+        "再往下談 Skills 排程、生態工具比較",
+        "以及我實測踩過的安全雷區與 5 步行動清單",
+        "路線都很清楚了",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我們會先用白話拆解原理",
+        "接著帶你安裝兩點一點零版、設定權限與規則檔",
+        "再往下談Skills排程、生態工具比較",
+        "以及我實測踩過的安全雷區與五步行動清單",
+        "路線都很清楚了",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我們會先用白話拆解原理，接著帶你安裝兩點一點零版、設定權限與規則檔，再往下談Skills排程、生態工具比較，以及我實測踩過的安全雷區與五步行動清單。路線都很清楚了，那我們直接開始！",
+      "visual_title": "OpenCLI 實戰全攻略路線",
+      "visual_subtitle": "從原理安裝到安全排程一次掌握",
+      "badge_text": "v2.1.0 完整實測",
+      "nodes": [
+        {
+          "label": "OpenCLI 原理拆",
+          "sub": "先別急著打開終端機，我們先花 2",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "OpenCLI 安裝設",
+          "sub": "進入實作前，很多非技術背景的朋友",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "權限與規則檔基本",
+          "sub": "進入案例下半場，我們要把剛抓回來",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "Skills 與排程實",
+          "sub": "前面我們把規則檔跟資料夾邊界都設",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "本集學習藍圖",
+      "callout_body": "照著四段主線循序推進，直接帶走 5 步行動清單。",
+      "code_lines": [
+        "node --version",
+        "opencli browser chrome describe",
+        "opencli list --site github"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "先別急著打開終端機",
+        "我們先花 2 分鐘把 OpenCLI 的底層邏輯看懂",
+        "它其實不是一個新的 AI 模型",
+        "而是一層把網站翻譯成確定性指令的工具",
+        "目的就是讓各種 AI",
+        "代理可以又快又穩地替你操作瀏覽器"
+      ],
+      "spoken_clauses": [
+        "先別急著打開終端機",
+        "我們先花兩分鐘把OpenCLI的底層邏輯看懂",
+        "它其實不是一個新的AI模型",
+        "而是一層把網站翻譯成確定性指令的工具",
+        "目的就是讓各種AI",
+        "代理可以又快又穩地替你操作瀏覽器"
+      ],
+      "spoken_paragraph": "先別急著打開終端機，我們先花兩分鐘把OpenCLI的底層邏輯看懂。它其實不是一個新的AI模型，而是一層把網站翻譯成確定性指令的工具，目的就是讓各種AI代理可以又快又穩地替你操作瀏覽器。",
+      "visual_title": "把網站翻成確定性指令",
+      "visual_subtitle": "不是新模型，而是 AI 專用的操作介面",
+      "badge_text": "2 分鐘看懂底層",
+      "nodes": [
+        {
+          "label": "非獨立大模型",
+          "sub": "不取代現有 AI 而是補強執行能力",
+          "tag": "定位釐清",
+          "metric": "3,274 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "確定性指令層",
+          "sub": "將網站功能封裝成可預測的標準命令",
+          "tag": "核心引擎",
+          "metric": "8 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "多代理通用",
+          "sub": "讓各家 AI 都能又快又穩操作網頁",
+          "tag": "跨工具支援",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具本質定位",
+      "callout_body": "把雜亂網頁轉譯為穩定指令，讓各類代理都能穩跑。",
+      "code_lines": [
+        "# AI 代理 (Claude Code / Cursor / MCP)",
+        "# -> OpenCLI 確定性指令層 -> 已登入 Chrome"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以這樣想像",
+        "一般網頁代理操作瀏覽器",
+        "就像叫一個沒去過大賣場的人",
+        "對著店內照片自己繞貨架找商品",
+        "找完還要重新辦會員排隊結帳",
+        "只要賣場貨架稍微換個位置",
+        "他就很容易在走道裡迷路",
+        "又慢又容易拿錯東西"
+      ],
+      "spoken_clauses": [
+        "你可以這樣想像",
+        "一般網頁代理操作瀏覽器",
+        "就像叫一個沒去過大賣場的人",
+        "對著店內照片自己繞貨架找商品",
+        "找完還要重新辦會員排隊結帳",
+        "只要賣場貨架稍微換個位置",
+        "他就很容易在走道裡迷路",
+        "又慢又容易拿錯東西"
+      ],
+      "spoken_paragraph": "你可以這樣想像！一般網頁代理操作瀏覽器，就像叫一個沒去過大賣場的人，對著店內照片自己繞貨架找商品，找完還要重新辦會員排隊結帳。只要賣場貨架稍微換個位置，他就很容易在走道裡迷路，又慢又容易拿錯東西！",
+      "visual_title": "傳統代理像看照片逛賣場",
+      "visual_subtitle": "邊走邊找貨架還要重辦會員排隊",
+      "badge_text": "生活化架構比喻",
+      "nodes": [
+        {
+          "label": "看照片找商品",
+          "sub": "每次互動都得靠截圖辨識按鈕位置",
+          "tag": "高延遲",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "重辦會員結帳",
+          "sub": "開空白瀏覽器被迫重跑登入與驗證",
+          "tag": "重複驗證",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "貨架一動就迷路",
+          "sub": "網頁改版或位移馬上導致操作失靈",
+          "tag": "低容錯",
+          "metric": "3 ★",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "視覺代理困境",
+      "callout_body": "只要貨架動線稍有微調，代理立刻迷路又容易拿錯。",
+      "code_lines": [
+        "# 步驟 1: 拍一張賣場貨架照片 (截圖)",
+        "# 步驟 2: 辨識座標走道找商品 (容易點偏)",
+        "# 步驟 3: 現場重辦會員排隊 (卡在登入驗證)"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "而 OpenCLI 做的事情",
+        "就像幫這間雜亂的",
+        "大賣場直接裝上得來速快捷窗口",
+        "你不用自己繞貨架排隊",
+        "只要刷你原本就在 Chrome 登入好的會員卡",
+        "對著窗口報出商品編號",
+        "它就把整理好的東西精準出餐給你"
+      ],
+      "spoken_clauses": [
+        "而OpenCLI做的事情",
+        "就像幫這間雜亂的",
+        "大賣場直接裝上得來速快捷窗口",
+        "你不用自己繞貨架排隊",
+        "只要刷你原本就在Chrome登入好的會員卡",
+        "對著窗口報出商品編號",
+        "它就把整理好的東西精準出餐給你"
+      ],
+      "spoken_paragraph": "而OpenCLI做的事情，就像幫這間雜亂的大賣場直接裝上得來速快捷窗口！你不用自己繞貨架排隊，只要刷你原本就在Chrome登入好的會員卡，對著窗口報出商品編號，它就把整理好的東西精準出餐給你。",
+      "visual_title": "幫大賣場裝上得來速窗口",
+      "visual_subtitle": "刷既有會員卡報編號直接精準出餐",
+      "badge_text": "確定性快捷通道",
+      "nodes": [
+        {
+          "label": "刷既有會員卡",
+          "sub": "直接沿用本機 Chrome 已登入身分",
+          "tag": "免重登入",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "窗口報出編號",
+          "sub": "用明確指令取代在網頁裡四處點擊",
+          "tag": "精準呼叫",
+          "metric": "3 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "直接精準出餐",
+          "sub": "略過雜亂介面直接回傳整理好資料",
+          "tag": "高速穩定",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "得來速比喻",
+      "callout_body": "免繞貨架免排隊，憑現有登入狀態直接拿到乾淨結果。",
+      "code_lines": [
+        "opencli browser chrome describe",
+        "opencli list --site github"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這裡第一個關鍵",
+        "就是複用你原本登入好的 Chrome 狀態",
+        "以前玩自動化最煩的是要到處複製",
+        "cookie 或重填帳密",
+        "但 OpenCLI 直接接手你本機已經登入的視窗",
+        "平常瀏覽器能看哪裡",
+        "指令就能合法讀到哪裡"
+      ],
+      "spoken_clauses": [
+        "這裡第一個關鍵",
+        "就是複用你原本登入好的Chrome狀態",
+        "以前玩自動化最煩的是要到處複製",
+        "cookie或重填帳密",
+        "但OpenCLI直接接手你本機已經登入的視窗",
+        "平常瀏覽器能看哪裡",
+        "指令就能合法讀到哪裡"
+      ],
+      "spoken_paragraph": "這裡第一個關鍵，就是複用你原本登入好的Chrome狀態。以前玩自動化最煩的是要到處複製cookie或重填帳密。但OpenCLI直接接手你本機已經登入的視窗，平常瀏覽器能看哪裡？指令就能合法讀到哪裡。",
+      "visual_title": "關鍵一：複用登入狀態",
+      "visual_subtitle": "免複製 Cookie 直接接管本機視窗",
+      "badge_text": "零 Cookie 設定",
+      "nodes": [
+        {
+          "label": "免複製 Cookie",
+          "sub": "徹底省去手動匯出匯入憑證的麻煩",
+          "tag": "零設定",
+          "metric": "3 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "接手本機視窗",
+          "sub": "直接連線日常使用的 Chrome 工作階段",
+          "tag": "原機複用",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "合法讀取範圍",
+          "sub": "權限與你日常瀏覽器看到的完全一致",
+          "tag": "權限對齊",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "權限完全同步",
+      "callout_body": "平常 Chrome 能合法看的頁面，指令就能直接讀取。",
+      "code_lines": [
+        "opencli browser chrome describe",
+        "# 零 Cookie 手動複製，直接複用本機登入工作階段"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個關鍵",
+        "就是它內建了 170+ 個常見網站的專屬適配器",
+        "所謂適配器，白話講就是寫好的快捷菜單",
+        "像 GitHub、Reddit 或知乎",
+        "都已經幫你對應好怎麼抓列表與正文",
+        "不用再叫 AI 自己解析雜亂的網頁版面"
+      ],
+      "spoken_clauses": [
+        "第二個關鍵",
+        "就是它內建了一百七十+個常見網站的專屬適配器",
+        "所謂適配器，白話講就是寫好的快捷菜單",
+        "像GitHub、Reddit或知乎",
+        "都已經幫你對應好怎麼抓列表與正文",
+        "不用再叫AI自己解析雜亂的網頁版面"
+      ],
+      "spoken_paragraph": "第二個關鍵，就是它內建了一百七十+個常見網站的專屬適配器！所謂適配器，白話講就是寫好的快捷菜單，像GitHub、Reddit或知乎，都已經幫你對應好怎麼抓列表與正文，不用再叫AI自己解析雜亂的網頁版面。",
+      "visual_title": "內建 170+ 網站適配器",
+      "visual_subtitle": "現成快捷菜單直接抓列表與正文",
+      "badge_text": "170+ 內建適配器",
+      "nodes": [
+        {
+          "label": "170+ 適配器",
+          "sub": "涵蓋主流開發與社群平台的現成規則",
+          "tag": "官方內建",
+          "metric": "170+ 網站",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 菜單",
+          "sub": "內建儲存庫搜尋與討論串讀取指令",
+          "tag": "開發常用",
+          "metric": "1 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Reddit 與知乎",
+          "sub": "支援先抓熱門列表再往下撈取正文",
+          "tag": "社群輿情",
+          "metric": "33,424 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "免啃網頁結構",
+          "sub": "不需 AI 費力解析複雜的前端標籤",
+          "tag": "高命中率",
+          "metric": "3,274 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開箱即用菜單",
+      "callout_body": "熱門網站已封裝好提取規則，不必讓 AI 硬啃雜亂版面。",
+      "code_lines": [
+        "opencli list --site github",
+        "opencli adapter check github/search"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "你一定會好奇，那如果我要操作的是公司內部後台",
+        "或是清單裡沒有的冷門表單怎麼辦",
+        "OpenCLI 也準備了通用瀏覽器指令",
+        "像 opencli browser open",
+        "就能直接開頁、填表、點擊",
+        "甚至監看網路請求"
+      ],
+      "spoken_clauses": [
+        "你一定會好奇，那如果我要操作的是公司內部後台",
+        "或是清單裡沒有的冷門表單怎麼辦",
+        "OpenCLI也準備了通用瀏覽器指令",
+        "像opencli browser open",
+        "就能直接開頁、填表、點擊",
+        "甚至監看網路請求"
+      ],
+      "spoken_paragraph": "你一定會好奇，那如果我要操作的是公司內部後台，或是清單裡沒有的冷門表單怎麼辦？OpenCLI也準備了通用瀏覽器指令，像opencli browser open就能直接開頁、填表、點擊，甚至監看網路請求。",
+      "visual_title": "冷門網站靠通用指令搞定",
+      "visual_subtitle": "沒在清單的內部後台也能開頁填表",
+      "badge_text": "Browser Use 通用原語",
+      "nodes": [
+        {
+          "label": "開頁與點擊",
+          "sub": "透過 browser open 導覽任何指定網址",
+          "tag": "通用原語",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動填寫表單",
+          "sub": "對應內部後台欄位完成輸入與送出",
+          "tag": "內部系統",
+          "metric": "33,424 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "監看網路請求",
+          "sub": "用 network 指令抓取底層靜態封包",
+          "tag": "封包分析",
+          "metric": "3,274 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "工作階段隔離",
+          "sub": "加上 session 參數分開管理不同任務",
+          "tag": "多工管理",
+          "metric": "8 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不受清單限制",
+      "callout_body": "內建通用瀏覽器原語，連公司內部系統與表單都能接管。",
+      "code_lines": [
+        "opencli browser open https://example.com --session research",
+        "opencli browser network --static --session research"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "excited",
+      "clauses": [
+        "這樣設計帶來一個非常實在的好處",
+        "資料回傳回來是乾淨的純文字結構",
+        "而不是動輒好幾張高解析度截圖",
+        "像 Claude Code",
+        "Cursor 或支援 MCP 的代理讀到這類文字",
+        "判讀速度極快，也能大幅省下 Token 成本"
+      ],
+      "spoken_clauses": [
+        "這樣設計帶來一個非常實在的好處",
+        "資料回傳回來是乾淨的純文字結構",
+        "而不是動輒好幾張高解析度截圖",
+        "像Claude Code",
+        "Cursor或支援MCP的代理讀到這類文字",
+        "判讀速度極快，也能大幅省下Token成本"
+      ],
+      "spoken_paragraph": "這樣設計帶來一個非常實在的好處：資料回傳回來是乾淨的純文字結構，而不是動輒好幾張高解析度截圖！像Claude Code、Cursor或支援MCP的代理讀到這類文字，判讀速度極快，也能大幅省下Token成本。",
+      "visual_title": "純文字回傳大幅省 Token",
+      "visual_subtitle": "告別肥大截圖，讓代理判讀又快又省",
+      "badge_text": "速度與成本雙贏",
+      "nodes": [
+        {
+          "label": "乾淨純文字",
+          "sub": "剔除網頁雜訊直接回傳結構化內容",
+          "tag": "精簡格式",
+          "metric": "33,424 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "省下 Token",
+          "sub": "不必重複傳送高解析度截圖燒額度",
+          "tag": "成本下降",
+          "metric": "3,274 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "判讀極速化",
+          "sub": "模型直接讀文字比看圖推理快得多",
+          "tag": "低延遲",
+          "metric": "8 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "主流代理支援",
+          "sub": "Claude Code、Cursor 與 MCP 皆相容",
+          "tag": "高度相容",
+          "metric": "5 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "結構化純文字優勢",
+      "callout_body": "把圖片輸入換成乾淨文字，讀取速度飆升且 Token 大減。",
+      "code_lines": [
+        "# 回傳格式：結構化純文字 (取代多張高解析截圖)",
+        "# 支援工具：Claude Code / Cursor / MCP 代理"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 原理拆解",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "順帶一提",
+        "MCP 你可以想成讓 AI 接上外部工具的統一插座",
+        "有了這層得來速窗口加上統一插座",
+        "模型就只負責思考與總結",
+        "跑腿取資料全部交給指令",
+        "原理搞懂後，我們馬上來把環境裝起來實際跑第一輪"
+      ],
+      "spoken_clauses": [
+        "順帶一提",
+        "MCP你可以想成讓AI接上外部工具的統一插座",
+        "有了這層得來速窗口加上統一插座",
+        "模型就只負責思考與總結",
+        "跑腿取資料全部交給指令",
+        "原理搞懂後，我們馬上來把環境裝起來實際跑第一輪"
+      ],
+      "spoken_paragraph": "順帶一提，MCP你可以想成讓AI接上外部工具的統一插座。有了這層得來速窗口加上統一插座，模型就只負責思考與總結，跑腿取資料全部交給指令。原理搞懂後，我們馬上來把環境裝起來實際跑第一輪！",
+      "visual_title": "MCP 是 AI 的統一插座",
+      "visual_subtitle": "思考歸模型，跑腿抓資料交給指令",
+      "badge_text": "最佳分工架構",
+      "nodes": [
+        {
+          "label": "MCP 統一插座",
+          "sub": "標準化協議讓各家 AI 快速掛載工具",
+          "tag": "標準介面",
+          "metric": "3,274 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "模型專注思考",
+          "sub": "把寶貴算力留給邏輯分析與重點摘要",
+          "tag": "大腦分工",
+          "metric": "8 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "指令負責跑腿",
+          "sub": "所有網頁點擊與抓取交給 OpenCLI",
+          "tag": "確定執行",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人機協作分工",
+      "callout_body": "得來速窗口加上統一插座，讓模型專心思考與總結。",
+      "code_lines": [
+        "# 模型層：思考、分析、總結",
+        "# MCP 統一插座 -> OpenCLI 得來速指令層 -> 網站資料"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for OpenCLI, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "進入實作前，很多非技術背景的",
+        "朋友看到黑底白字的終端機就會緊張",
+        "其實完全不用怕",
+        "OpenCLI 主要用 JavaScript 開發",
+        "最新正式版是 v2.1.0",
+        "安裝門檻比你想的低很多",
+        "照著步驟 3 分鐘就能跑起來"
+      ],
+      "spoken_clauses": [
+        "進入實作前，很多非技術背景的",
+        "朋友看到黑底白字的終端機就會緊張",
+        "其實完全不用怕",
+        "OpenCLI主要用JavaScript開發",
+        "最新正式版是兩點一點零版",
+        "安裝門檻比你想的低很多",
+        "照著步驟三分鐘就能跑起來"
+      ],
+      "spoken_paragraph": "進入實作前，很多非技術背景的朋友看到黑底白字的終端機就會緊張，其實完全不用怕！OpenCLI主要用JavaScript開發，最新正式版是兩點一點零版，安裝門檻比你想的低很多，照著步驟三分鐘就能跑起來。",
+      "visual_title": "3 分鐘裝好 OpenCLI",
+      "visual_subtitle": "JavaScript 打造，v2.1.0 門檻超低",
+      "badge_text": "最新正式版 v2.1.0",
+      "nodes": [
+        {
+          "label": "JS 生態打造",
+          "sub": "主體採 JavaScript 開發跨平台好裝",
+          "tag": "開源底層",
+          "metric": "8 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "v2.1.0 正式版",
+          "sub": "官方最新穩定版本功能與指令完整",
+          "tag": "最新發布",
+          "metric": "v2.1.0",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "3 分鐘跑起來",
+          "sub": "照著幾個檢核指令即可快速通關",
+          "tag": "快速起步",
+          "metric": "3 分鐘",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "新手友善上手",
+      "callout_body": "不必害怕終端機，照步驟 3 分鐘就能完成本機建置。",
+      "code_lines": [
+        "node --version",
+        "opencli browser chrome describe"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步先確認電腦有沒有 Node 環境",
+        "打開終端機輸入 node --version",
+        "只要跳出版本號就過關",
+        "如果顯示找不到指令",
+        "先裝好 Node 長期支援版",
+        "或直接叫 Claude Code 幫你檢查安裝就行"
+      ],
+      "spoken_clauses": [
+        "第一步先確認電腦有沒有Node環境",
+        "打開終端機輸入node，version",
+        "只要跳出版本號就過關",
+        "如果顯示找不到指令",
+        "先裝好Node長期支援版",
+        "或直接叫Claude Code幫你檢查安裝就行"
+      ],
+      "spoken_paragraph": "第一步先確認電腦有沒有Node環境。打開終端機輸入node，version，只要跳出版本號就過關。如果顯示找不到指令，先裝好Node長期支援版，或直接叫Claude Code幫你檢查安裝就行。",
+      "visual_title": "步驟一：確認 Node 環境",
+      "visual_subtitle": "一行指令檢查，缺環境也能請 AI 幫裝",
+      "badge_text": "安裝前必備檢查",
+      "nodes": [
+        {
+          "label": "檢查版本指令",
+          "sub": "輸入 node --version 驗證執行環境",
+          "tag": "步驟 1",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Node 長期版",
+          "sub": "找不到指令時安裝官方長期支援版本",
+          "tag": "前置依賴",
+          "metric": "3 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude 代檢",
+          "sub": "不想自己排查可直接叫 AI 幫你裝",
+          "tag": "新手救星",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零卡關檢核",
+      "callout_body": "跳出版本號即過關，沒裝也能交給 Claude Code 處理。",
+      "code_lines": [
+        "node --version"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "環境就緒後把 OpenCLI v2.1.0 裝進本機",
+        "接著跑 opencli browser chrome describe",
+        "這行像幫瀏覽器做健檢",
+        "能立刻確認本機 Chrome",
+        "的連線與登入狀態正不正常"
+      ],
+      "spoken_clauses": [
+        "環境就緒後把OpenCLI兩點一點零版裝進本機",
+        "接著跑opencli browser chrome describe",
+        "這行像幫瀏覽器做健檢",
+        "能立刻確認本機Chrome",
+        "的連線與登入狀態正不正常"
+      ],
+      "spoken_paragraph": "環境就緒後把OpenCLI兩點一點零版裝進本機，接著跑opencli browser chrome describe！這行像幫瀏覽器做健檢，能立刻確認本機Chrome的連線與登入狀態正不正常。",
+      "visual_title": "幫本機 Chrome 做健檢",
+      "visual_subtitle": "一行 describe 確認連線與登入狀態",
+      "badge_text": "瀏覽器狀態檢核",
+      "nodes": [
+        {
+          "label": "安裝 v2.1.0",
+          "sub": "在 Node 就緒後將最新正式版裝入本機",
+          "tag": "環境就位",
+          "metric": "v2.1.0",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Chrome 健檢",
+          "sub": "執行 chrome describe 掃描視窗狀態",
+          "tag": "步驟 2",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "確認登入狀態",
+          "sub": "驗證本機連線與登入工作階段都正常",
+          "tag": "健康確認",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "連線健檢過關",
+      "callout_body": "跑完健檢確認視窗與登入正常，後續指令才能穩跑。",
+      "code_lines": [
+        "opencli browser chrome describe"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "確認連線正常後",
+        "先跑 opencli list --site github 探路",
+        "你會看到終端機列出一整排現成指令",
+        "從查儲存庫到看討論串通通都有",
+        "完全不用背",
+        "這份清單同時就是給 AI 看的標準工具菜單"
+      ],
+      "spoken_clauses": [
+        "確認連線正常後",
+        "先跑opencli list，site github探路",
+        "你會看到終端機列出一整排現成指令",
+        "從查儲存庫到看討論串通通都有",
+        "完全不用背",
+        "這份清單同時就是給AI看的標準工具菜單"
+      ],
+      "spoken_paragraph": "確認連線正常後，先跑opencli list，site github探路。你會看到終端機列出一整排現成指令，從查儲存庫到看討論串通通都有。完全不用背，這份清單同時就是給AI看的標準工具菜單！",
+      "visual_title": "步驟三：印出 AI 工具菜單",
+      "visual_subtitle": "一條指令列出 GitHub 所有現成動作",
+      "badge_text": "免背指令清冊",
+      "nodes": [
+        {
+          "label": "探路列指令",
+          "sub": "用 list --site github 查看可用專案",
+          "tag": "步驟 3",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "查倉看討論",
+          "sub": "從搜尋專案到讀討論串都已封裝好",
+          "tag": "現成能力",
+          "metric": "1 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "AI 工具菜單",
+          "sub": "不用人腦硬背，直接交給代理挑選",
+          "tag": "自動選用",
+          "metric": "33,424 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人機共用清單",
+      "callout_body": "終端機列出的指令群，就是 AI 代理自動呼叫的菜單。",
+      "code_lines": [
+        "opencli list --site github"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "接著我們直接切入產品營運的競品追蹤上半場",
+        "先跑一次，opencli adapter check github/search",
+        "驗證搜尋通道，確認打通後",
+        "就讓它順著你已登入的帳號",
+        "去抓競品最近的議題與用戶抱怨"
+      ],
+      "spoken_clauses": [
+        "接著我們直接切入產品營運的競品追蹤上半場",
+        "先跑一次，opencli adapter check github、search",
+        "驗證搜尋通道，確認打通後",
+        "就讓它順著你已登入的帳號",
+        "去抓競品最近的議題與用戶抱怨"
+      ],
+      "spoken_paragraph": "接著我們直接切入產品營運的競品追蹤上半場！先跑一次opencli adapter check github、search驗證搜尋通道，確認打通後，就讓它順著你已登入的帳號，去抓競品最近的議題與用戶抱怨。",
+      "visual_title": "實測打通 GitHub 搜尋",
+      "visual_subtitle": "先驗搜尋通道，再順著帳號抓競品議題",
+      "badge_text": "競品追蹤上半場",
+      "nodes": [
+        {
+          "label": "驗證搜尋通道",
+          "sub": "執行 adapter check 測試介面是否正",
+          "tag": "通道健檢",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "沿用登入帳號",
+          "sub": "帶著本機 GitHub 身分順利讀取資料",
+          "tag": "權限同步",
+          "metric": "33,424 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "撈取競品議題",
+          "sub": "批次收集近期錯誤回報與用戶抱怨",
+          "tag": "情資收集",
+          "metric": "3,274 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "驗證後再抓取",
+      "callout_body": "先跑 adapter check 確認通道暢通，精準收集最新客訴。",
+      "code_lines": [
+        "opencli adapter check github/search"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "抓完 GitHub 還不夠",
+        "真實客訴往往藏在社群討論串裡",
+        "這時候我會接著呼叫 Reddit 與知乎的適配器",
+        "先跑列表指令撈出近 7 天熱門貼文",
+        "再拿原始連結往下抓出正文與高讚留言",
+        "全程不用自己手動滑網頁"
+      ],
+      "spoken_clauses": [
+        "抓完GitHub還不夠",
+        "真實客訴往往藏在社群討論串裡",
+        "這時候我會接著呼叫Reddit與知乎的適配器",
+        "先跑列表指令撈出近七天熱門貼文",
+        "再拿原始連結往下抓出正文與高讚留言",
+        "全程不用自己手動滑網頁"
+      ],
+      "spoken_paragraph": "抓完GitHub還不夠，真實客訴往往藏在社群討論串裡。這時候我會接著呼叫Reddit與知乎的適配器，先跑列表指令撈出近七天熱門貼文，再拿原始連結往下抓出正文與高讚留言，全程不用自己手動滑網頁！",
+      "visual_title": "自動深挖社群客訴討論",
+      "visual_subtitle": "先撈近 7 天列表，再憑原連結抓正文留言",
+      "badge_text": "免手動滑網頁",
+      "nodes": [
+        {
+          "label": "Reddit 適配器",
+          "sub": "跨出開發圈直擊海外真實用戶回饋",
+          "tag": "海外社群",
+          "metric": "33,424 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "知乎適配器",
+          "sub": "撈取熱門問答並產出標準化摘要素材",
+          "tag": "中文社群",
+          "metric": "3,274 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "近 7 天熱帖",
+          "sub": "先跑列表命令鎖定近期高討論度貼文",
+          "tag": "第一段",
+          "metric": "近 7 天",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "正文與高讚留言",
+          "sub": "拿原始連結深挖內文免去手動滑頁",
+          "tag": "第二段",
+          "metric": "5 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩段式抓取法",
+      "callout_body": "列表指令找熱帖再抓正文與高讚留言，完整還原客訴。",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot",
+        "# 取得原始連結後再深抓正文與高讚留言"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "你實測跑過一次就會發現那個爽感",
+        "這 3 個平台的回傳結果全都是標準化文字",
+        "完全沒有廣告版塊或側邊欄幹擾",
+        "我直接請 Claude Code 萃取出痛點分類",
+        "發生頻率與原文連結",
+        "不到 2 分鐘初稿就出來了"
+      ],
+      "spoken_clauses": [
+        "你實測跑過一次就會發現那個爽感",
+        "這三個平台的回傳結果全都是標準化文字",
+        "完全沒有廣告版塊或側邊欄幹擾",
+        "我直接請Claude Code萃取出痛點分類",
+        "發生頻率與原文連結",
+        "不到兩分鐘初稿就出來了"
+      ],
+      "spoken_paragraph": "你實測跑過一次就會發現那個爽感！這三個平台的回傳結果全都是標準化文字，完全沒有廣告版塊或側邊欄幹擾，我直接請Claude Code萃取出痛點分類、發生頻率與原文連結，不到兩分鐘初稿就出來了。",
+      "visual_title": "純淨文字 2 分鐘萃痛點",
+      "visual_subtitle": "無廣告幹擾給 Claude Code 分類",
+      "badge_text": "實測不到 2 分鐘",
+      "nodes": [
+        {
+          "label": "標準化文字",
+          "sub": "過濾廣告與側邊欄保留純淨正文",
+          "tag": "輸入",
+          "metric": "3 大平台",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "直接讀取文字草稿自動歸納痛點",
+          "tag": "萃取",
+          "metric": "8 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "頻率與連結",
+          "sub": "同步統計抱怨次數並附上原始出處",
+          "tag": "證據",
+          "metric": "5 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "分析初稿",
+          "sub": "從抓取到整理完成壓縮至兩分鐘內",
+          "tag": "產出",
+          "metric": "< 2 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "乾淨結構勝過硬抓",
+      "callout_body": "少了廣告與版面雜訊，模型萃取痛點自然又快又準",
+      "code_lines": [
+        "opencli list --site github",
+        "claude '依三平台草稿萃取痛點分類、頻率與原連結'"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 安裝設定",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "不過先別高興得太早",
+        "把這 3 個平台的資料抓回來只是上半場",
+        "真正決定你敢不敢每天放心拿來工作的關鍵",
+        "在於怎麼管住它的權限、怎麼避免雜訊塞爆記憶",
+        "以及怎麼把規矩寫死",
+        "下一章我們就把這套防護網補齊"
+      ],
+      "spoken_clauses": [
+        "不過先別高興得太早",
+        "把這三個平台的資料抓回來只是上半場",
+        "真正決定你敢不敢每天放心拿來工作的關鍵",
+        "在於怎麼管住它的權限、怎麼避免雜訊塞爆記憶",
+        "以及怎麼把規矩寫死",
+        "下一章我們就把這套防護網補齊"
+      ],
+      "spoken_paragraph": "不過先別高興得太早！把這三個平台的資料抓回來只是上半場，真正決定你敢不敢每天放心拿來工作的關鍵，在於怎麼管住它的權限、怎麼避免雜訊塞爆記憶，以及怎麼把規矩寫死。下一章我們就把這套防護網補齊！",
+      "visual_title": "日常運作的 3 道防護網",
+      "visual_subtitle": "從能跑通到敢天天用必須補齊三道關卡",
+      "badge_text": "下半場防護網升級",
+      "nodes": [
+        {
+          "label": "權限邊界控管",
+          "sub": "限制資料夾與登入工作階段存取範圍",
+          "tag": "安全",
+          "metric": "第 1 關",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "記憶雜訊過濾",
+          "sub": "篩掉水文避免塞爆模型上下文空間",
+          "tag": "品質",
+          "metric": "第 2 關",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "規則文件鎖定",
+          "sub": "把操作規範與人工核對寫進固定指令",
+          "tag": "規範",
+          "metric": "第 3 關",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "穩定才敢天天跑",
+      "callout_body": "管好權限、精簡記憶並寫死規則，才算真正能上工",
+      "code_lines": [
+        "opencli browser open https://example.com --session research",
+        "ls -la ./competitor-tracker/CLAUDE.md"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "進入案例下半場",
+        "我們要把剛抓回來的 GitHub",
+        "Reddit 與知乎資料整理成競品比對表",
+        "再準備填進內部追蹤表單",
+        "但在讓 AI 動手前",
+        "我強烈建議你先做第一件基本功",
+        "幫這個任務開一個完全獨立的專案資料夾"
+      ],
+      "spoken_clauses": [
+        "進入案例下半場",
+        "我們要把剛抓回來的GitHub",
+        "Reddit與知乎資料整理成競品比對表",
+        "再準備填進內部追蹤表單",
+        "但在讓AI動手前",
+        "我強烈建議你先做第一件基本功",
+        "幫這個任務開一個完全獨立的專案資料夾"
+      ],
+      "spoken_paragraph": "進入案例下半場，我們要把剛抓回來的GitHub、Reddit與知乎資料整理成競品比對表，再準備填進內部追蹤表單。但在讓AI動手前，我強烈建議你先做第一件基本功：幫這個任務開一個完全獨立的專案資料夾！",
+      "visual_title": "動手前先開獨立專案資料夾",
+      "visual_subtitle": "整理比對表與填表前的第一道安全隔離",
+      "badge_text": "基本功 1：獨立目錄",
+      "nodes": [
+        {
+          "label": "獨立專案目錄",
+          "sub": "為競品追蹤建立專屬工作空間隔離風險",
+          "tag": "起手式",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "三站原料匯入",
+          "sub": "集中收攏 GitHub Reddit 與知乎資料",
+          "tag": "原料",
+          "metric": "3 來源",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "競品比對表",
+          "sub": "在目錄內產出結構化痛點分析草稿",
+          "tag": "整理",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "內部追蹤表單",
+          "sub": "準備將核對後的數據回填團隊表單",
+          "tag": "目標",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先劃界再放手做",
+      "callout_body": "每個自動化任務配專屬資料夾，從源頭隔離系統檔案",
+      "code_lines": [
+        "mkdir -p ~/projects/competitor-watch/{raw,output}",
+        "cd ~/projects/competitor-watch"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼一定要劃出資料夾邊界",
+        "這就像新來的實習生進辦公室",
+        "你只會把這個專案的檔案放在他桌上",
+        "不會把整間公司的財務櫃鑰匙都交給他",
+        "把原料檔與輸出表單全收在單一目錄裡",
+        "能大幅降低誤改本機檔案的風險"
+      ],
+      "spoken_clauses": [
+        "為什麼一定要劃出資料夾邊界",
+        "這就像新來的實習生進辦公室",
+        "你只會把這個專案的檔案放在他桌上",
+        "不會把整間公司的財務櫃鑰匙都交給他",
+        "把原料檔與輸出表單全收在單一目錄裡",
+        "能大幅降低誤改本機檔案的風險"
+      ],
+      "spoken_paragraph": "為什麼一定要劃出資料夾邊界？這就像新來的實習生進辦公室，你只會把這個專案的檔案放在他桌上，不會把整間公司的財務櫃鑰匙都交給他。把原料檔與輸出表單全收在單一目錄裡，能大幅降低誤改本機檔案的風險。",
+      "visual_title": "資料夾邊界隔離誤改風險",
+      "visual_subtitle": "像只把單案檔案放實習生桌上不給總鑰匙",
+      "badge_text": "最小權限隔離",
+      "nodes": [
+        {
+          "label": "單一工作目錄",
+          "sub": "所有讀寫動作限定在專案資料夾內",
+          "tag": "邊界",
+          "metric": "3 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "原料檔集中放",
+          "sub": "抓取結果統一存進 raw 子目錄管理",
+          "tag": "輸入",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "防誤改本機檔",
+          "sub": "隔絕其他個人資料與重要系統設定",
+          "tag": "防護",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "限縮操作半徑",
+      "callout_body": "把原料與產出鎖在單一目錄，誤刪誤改風險直線下降",
+      "code_lines": [
+        "competitor-watch/",
+        "├── raw/        # OpenCLI 原始抓取結果",
+        "└── output/     # 競品比對表與表單草稿"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "第二件基本功，是學會精簡餵給模型的 Context",
+        "你可以把 Context",
+        "想成廚師眼前那張有限的備料檯",
+        "檯面就這麼大",
+        "如果你把抓回來的幾百則水文跟空話全倒上去",
+        "真正重要的痛點反而會被擠掉",
+        "判斷就跟著變鈍"
+      ],
+      "spoken_clauses": [
+        "第二件基本功，是學會精簡餵給模型的Context",
+        "你可以把Context",
+        "想成廚師眼前那張有限的備料檯",
+        "檯面就這麼大",
+        "如果你把抓回來的幾百則水文跟空話全倒上去",
+        "真正重要的痛點反而會被擠掉",
+        "判斷就跟著變鈍"
+      ],
+      "spoken_paragraph": "第二件基本功，是學會精簡餵給模型的Context。你可以把Context想成廚師眼前那張有限的備料檯，檯面就這麼大，如果你把抓回來的幾百則水文跟空話全倒上去，真正重要的痛點反而會被擠掉，判斷就跟著變鈍！",
+      "visual_title": "精簡 Context 避雜訊",
+      "visual_subtitle": "備料檯空間有限只留高價值食材給模型",
+      "badge_text": "基本功 2：Context 瘦身",
+      "nodes": [
+        {
+          "label": "有限備料檯",
+          "sub": "模型上下文視窗容量固定不可浪費",
+          "tag": "比喻",
+          "metric": "Context 上限",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "過濾水文雜訊",
+          "sub": "剔除無關灌水留言防止稀釋關鍵訊號",
+          "tag": "清理",
+          "metric": "1 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "保留核心痛點",
+          "sub": "高濃度素材讓模型判斷力維持銳利",
+          "tag": "結果",
+          "metric": "33,424 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "少即是多更精準",
+      "callout_body": "幾百則水文全倒進去只會稀釋注意力，讓歸納變鈍",
+      "code_lines": [
+        "# 避免將整份未過濾 HTML 或數百則空話直接塞進對話",
+        "head -n 20 raw/sorted_complaints.jsonl > raw/top20.jsonl"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "所以我實際跑競品分析時",
+        "會先讓 OpenCLI 把原始結果存成本地草稿",
+        "只篩選出標題",
+        "互動數前 20 名的抱怨內容與原文連結",
+        "再交給模型整理成比對表",
+        "這樣一來既不會塞爆記憶",
+        "出來的痛點歸納也特別精準"
+      ],
+      "spoken_clauses": [
+        "所以我實際跑競品分析時",
+        "會先讓OpenCLI把原始結果存成本地草稿",
+        "只篩選出標題",
+        "互動數前二十名的抱怨內容與原文連結",
+        "再交給模型整理成比對表",
+        "這樣一來既不會塞爆記憶",
+        "出來的痛點歸納也特別精準"
+      ],
+      "spoken_paragraph": "所以我實際跑競品分析時，會先讓OpenCLI把原始結果存成本地草稿，只篩選出標題、互動數前二十名的抱怨內容與原文連結，再交給模型整理成比對表。這樣一來既不會塞爆記憶，出來的痛點歸納也特別精準！",
+      "visual_title": "先存草稿再篩前 20",
+      "visual_subtitle": "精挑高互動抱怨與連結交給模型整理表格",
+      "badge_text": "Top 20 精準篩選",
+      "nodes": [
+        {
+          "label": "先存本地草稿",
+          "sub": "OpenCLI 原始結果先落地存檔不硬塞",
+          "tag": "步驟 1",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "篩選前 20",
+          "sub": "按互動數挑出最具代表性的抱怨內容",
+          "tag": "步驟 2",
+          "metric": "Top 20",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "保留標題連結",
+          "sub": "精簡欄位只留標題痛點與可驗證網址",
+          "tag": "步驟 3",
+          "metric": "3 欄位",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "精準比對表",
+          "sub": "記憶不塞爆讓模型產出高品質歸納",
+          "tag": "產出",
+          "metric": "8 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先篩再餵品質更好",
+      "callout_body": "先存檔後取標題與前 20 則抱怨，省記憶歸納又準確",
+      "code_lines": [
+        "opencli list --site github > raw/github_raw.txt",
+        "# 僅擷取標題、互動數 Top 20 與原文連結送入模型"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "再來是最多人擔心的問題",
+        "讓工具共用已登入的 Chrome",
+        "我的網銀跟信箱不會曝光嗎",
+        "這點官方在 PR #3008 特別強化了",
+        "scoped cookie 權限控管",
+        "白話講就是發一張只開指定會議室的門禁卡",
+        "絕不給萬用鑰匙"
+      ],
+      "spoken_clauses": [
+        "再來是最多人擔心的問題",
+        "讓工具共用已登入的Chrome",
+        "我的網銀跟信箱不會曝光嗎",
+        "這點官方在PR三千零八特別強化了",
+        "scoped cookie權限控管",
+        "白話講就是發一張只開指定會議室的門禁卡",
+        "絕不給萬用鑰匙"
+      ],
+      "spoken_paragraph": "再來是最多人擔心的問題：讓工具共用已登入的Chrome，我的網銀跟信箱不會曝光嗎？這點官方在PR三千零八特別強化了scoped cookie權限控管，白話講就是發一張只開指定會議室的門禁卡，絕不給萬用鑰匙。",
+      "visual_title": "Cookie 權限鎖護登入安全",
+      "visual_subtitle": "PR #3008 隔離權限不碰網銀信箱",
+      "badge_text": "PR #3008 安全強化",
+      "nodes": [
+        {
+          "label": "PR #3008",
+          "sub": "官方針對瀏覽器層強制執行 Cookie",
+          "tag": "更新",
+          "metric": "33,424 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "指定站點門禁",
+          "sub": "Scoped Cookie 僅授權核准的目標網域",
+          "tag": "機制",
+          "metric": "3,274 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "隔絕網銀信箱",
+          "sub": "私人高敏感網站完全無法被指令觸碰",
+          "tag": "防護",
+          "metric": "8 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專屬門禁非萬用匙",
+      "callout_body": "限定 Cookie 範圍，共用瀏覽器也不外洩網銀信箱",
+      "code_lines": [
+        "opencli browser chrome describe",
+        "# PR #3008: fix(browser): enforce scoped cookie"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "實際執行填表或抓網頁時",
+        "我也會搭配，--session research 這類獨立標籤",
+        "把競品調研跟日常私人瀏覽隔開",
+        "只要指令被鎖在 scoped cookie 範圍裡",
+        "它就只能碰那幾個核准網站",
+        "看不了你其他敏感分頁"
+      ],
+      "spoken_clauses": [
+        "實際執行填表或抓網頁時",
+        "我也會搭配，session research這類獨立標籤",
+        "把競品調研跟日常私人瀏覽隔開",
+        "只要指令被鎖在scoped cookie範圍裡",
+        "它就只能碰那幾個核准網站",
+        "看不了你其他敏感分頁"
+      ],
+      "spoken_paragraph": "實際執行填表或抓網頁時，我也會搭配，session research這類獨立標籤，把競品調研跟日常私人瀏覽隔開。只要指令被鎖在scoped cookie範圍裡，它就只能碰那幾個核准網站，看不了你其他敏感分頁。",
+      "visual_title": "獨立標籤隔離私人分頁",
+      "visual_subtitle": "用 research 標籤鎖死指令存取邊界",
+      "badge_text": "--session research",
+      "nodes": [
+        {
+          "label": "獨立工作階段",
+          "sub": "用 --session research 區隔調研任務",
+          "tag": "參數",
+          "metric": "3,274 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "核准網站白名單",
+          "sub": "搭配 Scoped Cookie 僅允許操作授權",
+          "tag": "範圍",
+          "metric": "8 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "私人分頁不可見",
+          "sub": "與日常個人瀏覽分頁徹底切割不串線",
+          "tag": "安全",
+          "metric": "5 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙層隔離更安心",
+      "callout_body": "獨立標籤加 Cookie 鎖定，指令看不到其他敏感分頁",
+      "code_lines": [
+        "opencli browser open https://example.com --session research",
+        "opencli browser network --static --session research"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "最後把這些規矩全部寫進資料夾裡",
+        "的 CLAUDE.md 規則檔",
+        "裡面只需要用白話列清楚 4 件事",
+        "允許存取的站點清單",
+        "比對表的欄位格式、暫存檔放哪裡",
+        "以及準備送出追蹤表單前",
+        "必須停下來等人按確認才準送出"
+      ],
+      "spoken_clauses": [
+        "最後把這些規矩全部寫進資料夾裡",
+        "的Claude點MD規則檔",
+        "裡面只需要用白話列清楚四件事",
+        "允許存取的站點清單",
+        "比對表的欄位格式、暫存檔放哪裡",
+        "以及準備送出追蹤表單前",
+        "必須停下來等人按確認才準送出"
+      ],
+      "spoken_paragraph": "最後把這些規矩全部寫進資料夾裡的Claude點MD規則檔！裡面只需要用白話列清楚四件事：允許存取的站點清單、比對表的欄位格式、暫存檔放哪裡？以及準備送出追蹤表單前，必須停下來等人按確認才準送出。",
+      "visual_title": "CLAUDE.md 鎖定 4 規矩",
+      "visual_subtitle": "白話列出站點格式路徑與人工放行關卡",
+      "badge_text": "CLAUDE.md 4 大守則",
+      "nodes": [
+        {
+          "label": "允許站點清單",
+          "sub": "明定只准抓取核准的目標平台網域",
+          "tag": "規則 1",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "比對表欄位",
+          "sub": "固定痛點分類頻率與來源連結格式",
+          "tag": "規則 2",
+          "metric": "5 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "暫存檔路徑",
+          "sub": "指定草稿統一存放在專案目錄內部",
+          "tag": "規則 3",
+          "metric": "3 ★",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "送出前人工確認",
+          "sub": "填寫內部表單後強制停下來等待簽核",
+          "tag": "規則 4",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白話寫死作業紅線",
+      "callout_body": "寫清楚 4 條規矩，每次執行就不怕 AI 漏步驟或亂送出",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 僅限存取: GitHub, Reddit, 知乎 | 暫存目錄: ./raw",
+        "- 表單送出前必須暫停，等待人工確認放行"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "權限與規則檔基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "你看，有了 CLAUDE.md 當標準作業手冊",
+        "每次我們請 AI 跑這套競品追蹤",
+        "它就會先整理比對表、填入追蹤表單草稿",
+        "再乖乖等你點頭送出",
+        "單次跑通很穩了",
+        "下一章我們來看怎麼打包成",
+        "Skills 讓它每天自動跑"
+      ],
+      "spoken_clauses": [
+        "你看，有了Claude點MD當標準作業手冊",
+        "每次我們請AI跑這套競品追蹤",
+        "它就會先整理比對表、填入追蹤表單草稿",
+        "再乖乖等你點頭送出",
+        "單次跑通很穩了",
+        "下一章我們來看怎麼打包成",
+        "Skills讓它每天自動跑"
+      ],
+      "spoken_paragraph": "你看，有了Claude點MD當標準作業手冊，每次我們請AI跑這套競品追蹤，它就會先整理比對表、填入追蹤表單草稿，再乖乖等你點頭送出。單次跑通很穩了，下一章我們來看怎麼打包成Skills讓它每天自動跑！",
+      "visual_title": "SOP 上線準備打包排程",
+      "visual_subtitle": "從比對整理到草稿待簽核單次流程已穩",
+      "badge_text": "單次跑通 → 自動排程",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "擔任專案標準作業手冊約束每步動作",
+          "tag": "手冊",
+          "metric": "5 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "自動整理比對表",
+          "sub": "依規定欄位歸納高頻抱怨與原文出處",
+          "tag": "步驟 1",
+          "metric": "3 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "填入表單草稿",
+          "sub": "先完成內部表單填寫並停在送出前",
+          "tag": "步驟 2",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "封裝成 Skill",
+          "sub": "準備將穩定流程升級為每日自動執行",
+          "tag": "預告",
+          "metric": "1 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先求穩再求自動",
+      "callout_body": "有 CLAUDE.md 把關，下一步就能封裝成每日排程",
+      "code_lines": [
+        "# 流程：抓取三站 → 產出比對表 → 填表單草稿 → 等待簽核",
+        "opencli adapter check github/search"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前面我們把規則檔跟資料夾邊界都設定好了",
+        "但每天早上還要自己開終端機貼指令",
+        "跑個一週你大概就想放棄了吧",
+        "這一段我們直接把同一個競品追蹤案例再升級",
+        "靠 Skill 封裝跟定時排程",
+        "讓它每天背景自己跑完"
+      ],
+      "spoken_clauses": [
+        "前面我們把規則檔跟資料夾邊界都設定好了",
+        "但每天早上還要自己開終端機貼指令",
+        "跑個一週你大概就想放棄了吧",
+        "這一段我們直接把同一個競品追蹤案例再升級",
+        "靠Skill封裝跟定時排程",
+        "讓它每天背景自己跑完"
+      ],
+      "spoken_paragraph": "前面我們把規則檔跟資料夾邊界都設定好了，但每天早上還要自己開終端機貼指令，跑個一週你大概就想放棄了吧？這一段我們直接把同一個競品追蹤案例再升級，靠Skill封裝跟定時排程，讓它每天背景自己跑完！",
+      "visual_title": "Skill 配排程徹底免手動",
+      "visual_subtitle": "告別每天手貼指令讓競品追蹤背景自轉",
+      "badge_text": "背景全自動升級",
+      "nodes": [
+        {
+          "label": "告別手動貼指令",
+          "sub": "消除每天早開終端機的重複勞動摩擦",
+          "tag": "痛點",
+          "metric": "3 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "Skill 封裝",
+          "sub": "把多站抓取與整理步驟包成標準模組",
+          "tag": "封裝",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "每日定時排程",
+          "sub": "在背景固定時間自動執行並收齊結果",
+          "tag": "自動",
+          "metric": "1 ★",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省去每日貼指令",
+      "callout_body": "把跑通的流程包進 Skill 再掛排程，才能真正長久運作",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh list",
+        "# 封裝成固定技能並交由排程定時喚醒"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "先講什麼叫 Skill",
+        "你可以把它想像成咖啡廳的標準配方卡",
+        "店員不用每次重問牛奶加幾毫升",
+        "抽一張卡就知道整套動作",
+        "像開源社群的 opencli-skill",
+        "就是把常用的網頁抓取指令直接打包成現成卡片"
+      ],
+      "spoken_clauses": [
+        "先講什麼叫Skill",
+        "你可以把它想像成咖啡廳的標準配方卡",
+        "店員不用每次重問牛奶加幾毫升",
+        "抽一張卡就知道整套動作",
+        "像開源社群的opencli skill",
+        "就是把常用的網頁抓取指令直接打包成現成卡片"
+      ],
+      "spoken_paragraph": "先講什麼叫Skill。你可以把它想像成咖啡廳的標準配方卡，店員不用每次重問牛奶加幾毫升，抽一張卡就知道整套動作。像開源社群的opencli skill，就是把常用的網頁抓取指令直接打包成現成卡片。",
+      "visual_title": "Skill 像咖啡廳配方卡",
+      "visual_subtitle": "抽卡即執行整套動作不必每次重頭教學",
+      "badge_text": "opencli-skill 實例",
+      "nodes": [
+        {
+          "label": "標準配方卡",
+          "sub": "將操作步驟固化成檔案不靠臨場發揮",
+          "tag": "概念",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "opencli-skill",
+          "sub": "把上游 OpenCLI 包裝成本地可呼叫能",
+          "tag": "開源",
+          "metric": "1 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "重複指令打包",
+          "sub": "支援 Reddit 與知乎等常見網頁抓取指",
+          "tag": "效率",
+          "metric": "33,424 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "現成卡片即抽即用",
+      "callout_body": "開源專案已將常用抓取指令打包成現成卡片",
+      "code_lines": [
+        "# macrochen/opencli-skill",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我實測這套包法最聰明的地方",
+        "是它拆成兩段走",
+        "它會先呼叫列表指令",
+        "把 GitHub，Reddit 跟知乎的熱門討論網址撈回來",
+        "接著再拿原始連結去抓正文細節",
+        "完全不在指令層硬塞模型",
+        "回傳的都是乾淨標準材料"
+      ],
+      "spoken_clauses": [
+        "我實測這套包法最聰明的地方",
+        "是它拆成兩段走",
+        "它會先呼叫列表指令",
+        "把GitHub，Reddit跟知乎的熱門討論網址撈回來",
+        "接著再拿原始連結去抓正文細節",
+        "完全不在指令層硬塞模型",
+        "回傳的都是乾淨標準材料"
+      ],
+      "spoken_paragraph": "我實測這套包法最聰明的地方，是它拆成兩段走。它會先呼叫列表指令，把GitHub、Reddit跟知乎的熱門討論網址撈回來，接著再拿原始連結去抓正文細節，完全不在指令層硬塞模型，回傳的都是乾淨標準材料。",
+      "visual_title": "兩段式抓取不硬塞模型",
+      "visual_subtitle": "先撈熱門清單網址再依原連結抓正文",
+      "badge_text": "列表 → 正文兩段式",
+      "nodes": [
+        {
+          "label": "第一段撈列表",
+          "sub": "先跑列表指令收齊三站熱門討論網址",
+          "tag": "階段 1",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "第二段抓正文",
+          "sub": "拿原始連結精準抓取內文與細節資料",
+          "tag": "階段 2",
+          "metric": "33,424 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "不硬塞模型",
+          "sub": "命令層純粹做資料提取不混入推理",
+          "tag": "架構",
+          "metric": "3,274 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "標準化材料",
+          "sub": "產出乾淨格式交給上層依模板總結",
+          "tag": "產出",
+          "metric": "8 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "指令與推理解耦",
+      "callout_body": "底層只負責回傳乾淨材料，上層模型再按模板整理",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot",
+        "# 取得原始連結後再抓取 detail 正文，不在指令層呼叫模型"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "實作上非常單純",
+        "把 opencli-skill 放進本地的 skills 資料夾",
+        "跑完 bootstrap 初始化腳本",
+        "Agent 就會自動讀懂怎麼呼叫",
+        "以後你只要說一句更新今天競品痛點",
+        "它就知道依序去哪三個站點抓資料"
+      ],
+      "spoken_clauses": [
+        "實作上非常單純",
+        "把opencli skill放進本地的skills資料夾",
+        "跑完bootstrap初始化腳本",
+        "Agent就會自動讀懂怎麼呼叫",
+        "以後你只要說一句更新今天競品痛點",
+        "它就知道依序去哪三個站點抓資料"
+      ],
+      "spoken_paragraph": "實作上非常單純，把opencli skill放進本地的skills資料夾，跑完bootstrap初始化腳本，Agent就會自動讀懂怎麼呼叫。以後你只要說一句更新今天競品痛點，它就知道依序去哪三個站點抓資料。",
+      "visual_title": "兩步安裝一句話跨站抓",
+      "visual_subtitle": "放進技能目錄跑初始化腳本即完成載入",
+      "badge_text": "bootstrap 一鍵初始化",
+      "nodes": [
+        {
+          "label": "放進技能目錄",
+          "sub": "將 opencli-skill 放置於本地 skills",
+          "tag": "步驟 1",
+          "metric": "33,424 ★",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "跑初始化腳本",
+          "sub": "執行 bootstrap.sh 完成環境與路徑註",
+          "tag": "步驟 2",
+          "metric": "3,274 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "一句話觸發",
+          "sub": "口頭要求更新痛點即自動巡迴三平台",
+          "tag": "體驗",
+          "metric": "3 站連動",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "裝好一次口令喚起",
+      "callout_body": "初始化後 Agent 自動讀懂呼叫法，一句話跑遍三站",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/bootstrap.sh",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh setup"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且抓三個平台根本不需要傻傻排隊",
+        "我在流程裡把 GitHub Issues",
+        "Reddit，討論串跟知乎問答拆成三條獨立任務同步跑",
+        "原本逐頁手點要花 30 分鐘的苦工",
+        "現在不到 90 秒就把原始討論全部收齊了"
+      ],
+      "spoken_clauses": [
+        "而且抓三個平台根本不需要傻傻排隊",
+        "我在流程裡把GitHub Issues",
+        "Reddit，討論串跟知乎問答拆成三條獨立任務同步跑",
+        "原本逐頁手點要花三十分鐘的苦工",
+        "現在不到九十秒就把原始討論全部收齊了"
+      ],
+      "spoken_paragraph": "而且抓三個平台根本不需要傻傻排隊！我在流程裡把GitHub Issues、Reddit討論串跟知乎問答拆成三條獨立任務同步跑，原本逐頁手點要花三十分鐘的苦工，現在不到九十秒就把原始討論全部收齊了。",
+      "visual_title": "三站並行縮至 90",
+      "visual_subtitle": "拆成三條獨立任務同步開跑不用傻排隊",
+      "badge_text": "30 分鐘 → < 90 秒",
+      "nodes": [
+        {
+          "label": "GitHub Issues",
+          "sub": "獨立管線同步擷取開源專案問題回報",
+          "tag": "任務 1",
+          "metric": "3,274 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Reddit 討論",
+          "sub": "同步撈取海外開發者真實抱怨與評價",
+          "tag": "任務 2",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "知乎問答",
+          "sub": "平行收錄中文社群深度討論與痛點",
+          "tag": "任務 3",
+          "metric": "5 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "並行提速",
+          "sub": "手動逐頁半小時縮短至九十秒內收齊",
+          "tag": "實測",
+          "metric": "< 90 秒",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "並行提速超有感",
+      "callout_body": "三條任務同步撈資料，半小時苦工壓縮到 90 秒內收齊",
+      "code_lines": [
+        "opencli list --site github &",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot "
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "question",
+      "clauses": [
+        "收齊之後怎麼讓它每天定時開工",
+        "很簡單，掛上系統排程像 cron",
+        "設定每天早上 8 點自動觸發這組 Skill",
+        "你剛起床準備泡咖啡的時候",
+        "OpenCLI 就在背景悄悄抓完最新貼文",
+        "把用戶抱怨跟原連結整理進比對表"
+      ],
+      "spoken_clauses": [
+        "收齊之後怎麼讓它每天定時開工",
+        "很簡單，掛上系統排程像cron",
+        "設定每天早上八點自動觸發這組Skill",
+        "你剛起床準備泡咖啡的時候",
+        "OpenCLI就在背景悄悄抓完最新貼文",
+        "把用戶抱怨跟原連結整理進比對表"
+      ],
+      "spoken_paragraph": "收齊之後怎麼讓它每天定時開工？很簡單，掛上系統排程像cron，設定每天早上八點自動觸發這組Skill。你剛起床準備泡咖啡的時候，OpenCLI就在背景悄悄抓完最新貼文，把用戶抱怨跟原連結整理進比對表。",
+      "visual_title": "cron 每早 8 點自動跑",
+      "visual_subtitle": "起床泡咖啡空檔背景已抓完並整理表格",
+      "badge_text": "每天 08:00 自動執行",
+      "nodes": [
+        {
+          "label": "cron 排程",
+          "sub": "設定 0 8 * * * 每天準時喚醒自動化任",
+          "tag": "觸發",
+          "metric": "08:00 AM",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "背景自動抓取",
+          "sub": "OpenCLI 無需人工盯場自動收錄新貼文",
+          "tag": "抓取",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "自動更新比對表",
+          "sub": "將用戶抱怨與來源連結寫入專屬表格",
+          "tag": "產出",
+          "metric": "3 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "醒來就有最新情報",
+      "callout_body": "用系統 cron 定時觸發 Skill，把情報蒐集交給背景",
+      "code_lines": [
+        "0 8 * * * ~/.agents/skills/opencli-skill/scripts/run-opencli.sh ",
+        "# 每日早上 8 點背景更新三站貼文並產出比對表"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "最後一步是把這份整理好的比對表",
+        "自動填回公司的內部追蹤表單",
+        "但這裡我一定會加一道驗收關卡",
+        "Agent 填完欄位後",
+        "只先存成草稿或截出欄位摘要給我核對",
+        "確認數據跟來源連結都沒張冠李戴",
+        "才真的放行送出"
+      ],
+      "spoken_clauses": [
+        "最後一步是把這份整理好的比對表",
+        "自動填回公司的內部追蹤表單",
+        "但這裡我一定會加一道驗收關卡",
+        "Agent填完欄位後",
+        "只先存成草稿或截出欄位摘要給我核對",
+        "確認數據跟來源連結都沒張冠李戴",
+        "才真的放行送出"
+      ],
+      "spoken_paragraph": "最後一步是把這份整理好的比對表，自動填回公司的內部追蹤表單。但這裡我一定會加一道驗收關卡！Agent填完欄位後只先存成草稿或截出欄位摘要給我核對，確認數據跟來源連結都沒張冠李戴，才真的放行送出。",
+      "visual_title": "回填表單必加驗收關卡",
+      "visual_subtitle": "先存草稿核對數據與原連結無誤才放行",
+      "badge_text": "人工驗收關卡",
+      "nodes": [
+        {
+          "label": "自動填內部表單",
+          "sub": "依比對表結果自動將資料寫入對應欄位",
+          "tag": "步驟 1",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "先存草稿摘要",
+          "sub": "不直接送出先保留草稿並列出核對清單",
+          "tag": "關卡",
+          "metric": "3 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "核對數據與連結",
+          "sub": "人工抽查痛點歸屬與出處是否正確對應",
+          "tag": "驗收",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "人工點頭放行",
+          "sub": "確認無誤後才執行最終提交動作",
+          "tag": "送出",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後關卡人來簽核",
+      "callout_body": "填完先存草稿核對，確認數據與連結無誤才放行送出",
+      "code_lines": [
+        "# 驗收守則：填表完成後僅儲存草稿並輸出欄位摘要",
+        "# 確認痛點數據與原文 URL 一致後，手動放行送出"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 與排程實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "老實說，當我第一次早上打開電腦",
+        "看到昨晚的競品痛點表跟內部表單",
+        "草稿都已經安靜躺在桌上等我簽核",
+        "真的很有感，不過很多朋友看到這裡一定會問",
+        "那它跟我平常在用的 Claude Code 到底差在哪",
+        "我們接著比給你看"
+      ],
+      "spoken_clauses": [
+        "老實說，當我第一次早上打開電腦",
+        "看到昨晚的競品痛點表跟內部表單",
+        "草稿都已經安靜躺在桌上等我簽核",
+        "真的很有感，不過很多朋友看到這裡一定會問",
+        "那它跟我平常在用的Claude Code到底差在哪",
+        "我們接著比給你看"
+      ],
+      "spoken_paragraph": "老實說，當我第一次早上打開電腦，看到昨晚的競品痛點表跟內部表單草稿都已經安靜躺在桌上等我簽核，真的很有感！不過很多朋友看到這裡一定會問，那它跟我平常在用的Claude Code到底差在哪？我們接著比給你看。",
+      "visual_title": "開機即簽核進階比生態",
+      "visual_subtitle": "痛點表與草稿就定位下一步看工具差異",
+      "badge_text": "自動化閉環實測有感",
+      "nodes": [
+        {
+          "label": "晨間痛點報告",
+          "sub": "一開電腦就備妥整理完畢的競品清單",
+          "tag": "成果 1",
+          "metric": "3 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "表單草稿待簽核",
+          "sub": "內部追蹤表單填妥靜候最後人工確認",
+          "tag": "成果 2",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "工具定位比較",
+          "sub": "下一章拆解 OpenCLI 與主控代理的分",
+          "tag": "轉場",
+          "metric": "1 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "晨間簽核取代苦工",
+      "callout_body": "跑完自動閉環後，接著拆解它與 Claude Code 的差異",
+      "code_lines": [
+        "ls -lh ./output/daily_painpoints.md ./output/form_draft.json",
+        "# 下一章：OpenCLI vs Claude Code vs Codex 生態定位"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "很多人第一次接觸 OpenCLI",
+        "都會誤以為它又是一個新的 AI 模型",
+        "或者要拿來取代 Claude Code",
+        "完全不是，它的生態位非常明確",
+        "它不是負責思考的大腦",
+        "而是專門幫 AI 執行網頁動作的底層工具"
+      ],
+      "spoken_clauses": [
+        "很多人第一次接觸OpenCLI",
+        "都會誤以為它又是一個新的AI模型",
+        "或者要拿來取代Claude Code",
+        "完全不是，它的生態位非常明確",
+        "它不是負責思考的大腦",
+        "而是專門幫AI執行網頁動作的底層工具"
+      ],
+      "spoken_paragraph": "很多人第一次接觸OpenCLI，都會誤以為它又是一個新的AI模型，或者要拿來取代Claude Code。完全不是！它的生態位非常明確，它不是負責思考的大腦，而是專門幫AI執行網頁動作的底層工具。",
+      "visual_title": "OpenCLI 網頁執行工具",
+      "visual_subtitle": "不是新 AI 模型也不取代 Claude Code",
+      "badge_text": "33,424 ★ 生態定位",
+      "nodes": [
+        {
+          "label": "非獨立大模型",
+          "sub": "本身不負責長文思考與複雜策略推理",
+          "tag": "釐清",
+          "metric": "0 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "網頁轉命令列",
+          "sub": "內建 170+ 站點轉接器將網頁變指令",
+          "tag": "定位",
+          "metric": "170+ 站點",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "代理底層工具",
+          "sub": "直接串接 Claude Code Cursor 與 MCP",
+          "tag": "協作",
+          "metric": "33,424 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "互補搭檔而非取代",
+      "callout_body": "它不負責思考，專門幫 AI 執行網站動作的底層工具",
+      "code_lines": [
+        "opencli list --site github",
+        "# Make Any Website your CLI for Claude Code, Cursor & MCP"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "在我自己每天的真實工作流裡",
+        "Claude Code 跟 Codex 都是負責拆解需求",
+        "寫規則檔跟做判斷的主控端",
+        "Claude Code 強在長任務上下文理解跟互動協作",
+        "Codex 則很適合丟去背景批處理跟跑腳本"
+      ],
+      "spoken_clauses": [
+        "在我自己每天的真實工作流裡",
+        "Claude Code跟Codex都是負責拆解需求",
+        "寫規則檔跟做判斷的主控端",
+        "Claude Code強在長任務上下文理解跟互動協作",
+        "Codex則很適合丟去背景批處理跟跑腳本"
+      ],
+      "spoken_paragraph": "在我自己每天的真實工作流裡，Claude Code跟Codex都是負責拆解需求、寫規則檔跟做判斷的主控端。Claude Code強在長任務上下文理解跟互動協作，Codex則很適合丟去背景批處理跟跑腳本。",
+      "visual_title": "雙主控工具日常分工",
+      "visual_subtitle": "兩者擔任決策主控端各有拿手工作場景",
+      "badge_text": "日常雙主控分工",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "強項在長任務上下文理解與雙向協作",
+          "tag": "主控 A",
+          "metric": "1 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex",
+          "sub": "擅長背景批次處理與獨立跑自動化腳本",
+          "tag": "主控 B",
+          "metric": "33,424 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "主控大腦定位",
+          "sub": "共同承擔需求拆解寫規則與最終判斷",
+          "tag": "核心",
+          "metric": "3,274 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "互動與批跑分工",
+      "callout_body": "Claude Code 強在長文協作，Codex 適合背景批處理",
+      "code_lines": [
+        "# 互動拆解與規則設計：Claude Code",
+        "# 背景批次處理與腳本執行：Codex"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "但這兩個主控端都有一個共同痛點",
+        "只要任務一碰到要登入的網頁後台",
+        "它們單靠內建工具就很難直接伸手進去操作",
+        "你如果硬上純視覺截圖的瀏覽器插件",
+        "每點一下都要傳整張高解析度圖片給模型辨識",
+        "又慢又容易點歪"
+      ],
+      "spoken_clauses": [
+        "但這兩個主控端都有一個共同痛點",
+        "只要任務一碰到要登入的網頁後台",
+        "它們單靠內建工具就很難直接伸手進去操作",
+        "你如果硬上純視覺截圖的瀏覽器插件",
+        "每點一下都要傳整張高解析度圖片給模型辨識",
+        "又慢又容易點歪"
+      ],
+      "spoken_paragraph": "但這兩個主控端都有一個共同痛點，只要任務一碰到要登入的網頁後台，它們單靠內建工具就很難直接伸手進去操作。你如果硬上純視覺截圖的瀏覽器插件，每點一下都要傳整張高解析度圖片給模型辨識，又慢又容易點歪。",
+      "visual_title": "登入後台與截圖插件痛點",
+      "visual_subtitle": "視覺插件每點傳高解析大圖又慢又易偏",
+      "badge_text": "主控端共同盲區",
+      "nodes": [
+        {
+          "label": "登入後台難觸及",
+          "sub": "主控代理內建工具難以直接操作登入頁",
+          "tag": "盲區",
+          "metric": "33,424 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "視覺截圖傳大圖",
+          "sub": "每點一下都得回傳高解析圖片給模型看",
+          "tag": "成本",
+          "metric": "3,274 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "又慢又容易點歪",
+          "sub": "純靠畫面座標辨識導致延遲高且易出錯",
+          "tag": "穩定度",
+          "metric": "8 ★",
+          "icon": "playwright",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "視覺硬點慢又不穩",
+      "callout_body": "碰到登入後台內建工具進不去，視覺截圖又慢又易點歪",
+      "code_lines": [
+        "# 痛點：內建工具難碰登入態網頁後台",
+        "# 視覺插件：每次點擊上傳高解析截圖 → 延遲高且易點歪"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "這就直接影響到你的帳單了",
+        "像 Claude Code 或",
+        "Codex 訂閱方案起跳大概每月 $20",
+        "或者走 API 按量計費",
+        "如果每一步都在傳網頁截圖",
+        "十幾個步驟下來 Token 消耗動輒翻好幾倍",
+        "額度一下就燒乾"
+      ],
+      "spoken_clauses": [
+        "這就直接影響到你的帳單了",
+        "像Claude Code或",
+        "Codex訂閱方案起跳大概每月二十美金",
+        "或者走API按量計費",
+        "如果每一步都在傳網頁截圖",
+        "十幾個步驟下來Token消耗動輒翻好幾倍",
+        "額度一下就燒乾"
+      ],
+      "spoken_paragraph": "這就直接影響到你的帳單了！像Claude Code或Codex訂閱方案起跳大概每月二十美金，或者走API按量計費。如果每一步都在傳網頁截圖，十幾個步驟下來Token消耗動輒翻好幾倍，額度一下就燒乾。",
+      "visual_title": "截圖互動讓 Token 費用暴增",
+      "visual_subtitle": "訂閱與 API 按量計費下傳圖成本翻倍",
+      "badge_text": "$20 起跳訂閱",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "每月約 $20 訂閱起跳的寫碼代理",
+          "tag": "訂閱制",
+          "metric": "$20/月起",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 工具",
+          "sub": "支援訂閱或 API 按量計費方案",
+          "tag": "按量計費",
+          "metric": "8 ★",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "網頁截圖耗損",
+          "sub": "十幾步連續傳圖導致額度瞬間燒乾",
+          "tag": "成本痛點",
+          "metric": "5 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "看圖最燒額度",
+      "callout_body": "多步驟傳網頁截圖會讓 Token 消耗快速翻倍",
+      "code_lines": [
+        "# 傳統視覺模式：每步傳送網頁截圖",
+        "steps 1..15 -> screenshot_tokens x5 (額度速乾)"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "反觀 OpenCLI 本身是免費開源工具",
+        "它不收你訂閱費",
+        "而且透過 170+",
+        "網站適配器直接回傳精簡文字或結構化清單",
+        "沒有動輒幾千 Token 的圖片負擔",
+        "等於把原本浪費在看圖的預算全部省下來",
+        "留給模型做深度分析"
+      ],
+      "spoken_clauses": [
+        "反觀OpenCLI本身是免費開源工具",
+        "它不收你訂閱費",
+        "而且透過一百七十+",
+        "網站適配器直接回傳精簡文字或結構化清單",
+        "沒有動輒幾千Token的圖片負擔",
+        "等於把原本浪費在看圖的預算全部省下來",
+        "留給模型做深度分析"
+      ],
+      "spoken_paragraph": "反觀OpenCLI本身是免費開源工具，它不收你訂閱費，而且透過一百七十+網站適配器直接回傳精簡文字或結構化清單。沒有動輒幾千Token的圖片負擔，等於把原本浪費在看圖的預算全部省下來，留給模型做深度分析。",
+      "visual_title": "OpenCLI 省下看圖預算做分析",
+      "visual_subtitle": "免費開源直出結構化文字免去圖片負擔",
+      "badge_text": "170+ 網站適配器",
+      "nodes": [
+        {
+          "label": "OpenCLI",
+          "sub": "完全免費開源使用不收額外訂閱費",
+          "tag": "免費開源",
+          "metric": "33,424 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "170+適配器",
+          "sub": "直接回傳精簡文字與結構化清單",
+          "tag": "文字直出",
+          "metric": "170+ 站點",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "深度分析預算",
+          "sub": "免除數千圖檔負擔集中算力思考",
+          "tag": "預算最佳化",
+          "metric": "3 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "文字回傳最省",
+      "callout_body": "免訂閱費且省去圖片 Token 留給深度分析",
+      "code_lines": [
+        "opencli list --site github",
+        "opencli adapter check github/search"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "那跟 Grok Bot 或傳統爬蟲機器人比起來呢",
+        "Grok Bot 偏重單一平台互動",
+        "換個網站就沒輒",
+        "傳統腳本則是網頁一改版就掛",
+        "OpenCLI 直接複用你已登入的 Chrome",
+        "跨站抓取跟填表都穩得多"
+      ],
+      "spoken_clauses": [
+        "那跟Grok Bot或傳統爬蟲機器人比起來呢",
+        "Grok Bot偏重單一平台互動",
+        "換個網站就沒輒",
+        "傳統腳本則是網頁一改版就掛",
+        "OpenCLI直接複用你已登入的Chrome",
+        "跨站抓取跟填表都穩得多"
+      ],
+      "spoken_paragraph": "那跟Grok Bot或傳統爬蟲機器人比起來呢？Grok Bot偏重單一平台互動，換個網站就沒輒。傳統腳本則是網頁一改版就掛。OpenCLI直接複用你已登入的Chrome，跨站抓取跟填表都穩得多！",
+      "visual_title": "複用已登入 Chrome 跨站更穩定",
+      "visual_subtitle": "對比單一平台機器人與易壞傳統腳本",
+      "badge_text": "零 Cookie 設定",
+      "nodes": [
+        {
+          "label": "Grok Bot",
+          "sub": "偏重單一平台互動換個網站就沒輒",
+          "tag": "單一平台",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "傳統爬蟲腳本",
+          "sub": "網頁版面只要一改版腳本立刻失效",
+          "tag": "維護成本高",
+          "metric": "3 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "複用Chrome",
+          "sub": "OpenCLI 沿用登入態跨站抓取填表穩",
+          "tag": "穩定執行",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨站穩度勝出",
+      "callout_body": "直接沿用瀏覽器登入態抓取填表不易失效",
+      "code_lines": [
+        "opencli browser chrome describe",
+        "opencli browser open https://example.com --session research"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我現在的日常分工非常清楚",
+        "寫分析報告、規劃流程",
+        "我交給 Claude Code 或 Codex 主導",
+        "一旦需要跨站去 GitHub",
+        "Reddit 或知乎抓資料、填內部表單",
+        "就直接交給 OpenCLI 執行"
+      ],
+      "spoken_clauses": [
+        "所以我現在的日常分工非常清楚",
+        "寫分析報告、規劃流程",
+        "我交給Claude Code或Codex主導",
+        "一旦需要跨站去GitHub",
+        "Reddit或知乎抓資料、填內部表單",
+        "就直接交給OpenCLI執行"
+      ],
+      "spoken_paragraph": "所以我現在的日常分工非常清楚。寫分析報告、規劃流程，我交給Claude Code或Codex主導。一旦需要跨站去GitHub、Reddit或知乎抓資料、填內部表單，就直接交給OpenCLI執行！",
+      "visual_title": "思考與跨站執行的日常分工",
+      "visual_subtitle": "寫碼規劃交給主代理網頁操作交給 CLI",
+      "badge_text": "多工具協作",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "主導分析報告撰寫與任務流程規劃",
+          "tag": "主控大腦",
+          "metric": "3 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "協同主導程式碼撰寫與分析決策",
+          "tag": "邏輯規劃",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "跨站資料抓取",
+          "sub": "直連 GitHub Reddit 與知乎抽正文",
+          "tag": "情報收集",
+          "metric": "1 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "內部表單填寫",
+          "sub": "由 OpenCLI 接手重複點擊與表單送出",
+          "tag": "精準執行",
+          "metric": "33,424 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最快",
+      "callout_body": "主模型專心寫報告規劃跨站瑣事全交給 CLI",
+      "code_lines": [
+        "opencli list --site github",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "OpenCLI 生態對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "warning",
+      "clauses": [
+        "這就像電影劇組一樣",
+        "導演專心控管劇本跟節奏",
+        "現場道具與燈光交給專業場務",
+        "彼此不搶戲反而效率最高",
+        "不過權力一交出去",
+        "風險也跟著來，下一段我直接拆解我自己踩過",
+        "新手最容易中招的三個安全雷區"
+      ],
+      "spoken_clauses": [
+        "這就像電影劇組一樣",
+        "導演專心控管劇本跟節奏",
+        "現場道具與燈光交給專業場務",
+        "彼此不搶戲反而效率最高",
+        "不過權力一交出去",
+        "風險也跟著來，下一段我直接拆解我自己踩過",
+        "新手最容易中招的三個安全雷區"
+      ],
+      "spoken_paragraph": "這就像電影劇組一樣，導演專心控管劇本跟節奏，現場道具與燈光交給專業場務，彼此不搶戲反而效率最高。不過權力一交出去，風險也跟著來，下一段我直接拆解我自己踩過、新手最容易中招的三個安全雷區！",
+      "visual_title": "劇組式分工同時正視安全風險",
+      "visual_subtitle": "導演控管節奏場務執行現場下段拆解雷區",
+      "badge_text": "權限與風險",
+      "nodes": [
+        {
+          "label": "導演控管劇本",
+          "sub": "主模型專注全局節奏與分析判斷",
+          "tag": "策略層",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "場務負責現場",
+          "sub": "OpenCLI 接手網頁道具與互動操作",
+          "tag": "執行層",
+          "metric": "1 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "三大安全雷區",
+          "sub": "交出瀏覽器權限後新手最易中招",
+          "tag": "風險預警",
+          "metric": "3 個雷區",
+          "icon": "shield",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "放權必設防線",
+      "callout_body": "分工效率最高但移交權限前要避開三個雷區",
+      "code_lines": [
+        "# 權限分工：模型規劃劇本 + OpenCLI 現場執行",
+        "# 安全檢查：接下來拆解 3 個新手必避雷區"
+      ],
+      "pipeline_steps": [
+        "OpenCLI 原理",
+        "OpenCLI 安裝",
+        "權限與規則檔基本功",
+        "Skills 與排程",
+        "OpenCLI 生態"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for OpenCLI, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "講完這麼多爽點",
+        "我要先幫大家踩一下煞車",
+        "OpenCLI 最大的威力是複用你已登入的 Chrome",
+        "但這同時也是最需要小心的地方",
+        "因為瀏覽器裡躺著你的公司信箱",
+        "銀行帳密跟社群權限",
+        "沒設好防線真的會出事"
+      ],
+      "spoken_clauses": [
+        "講完這麼多爽點",
+        "我要先幫大家踩一下煞車",
+        "OpenCLI最大的威力是複用你已登入的Chrome",
+        "但這同時也是最需要小心的地方",
+        "因為瀏覽器裡躺著你的公司信箱",
+        "銀行帳密跟社群權限",
+        "沒設好防線真的會出事"
+      ],
+      "spoken_paragraph": "講完這麼多爽點，我要先幫大家踩一下煞車！OpenCLI最大的威力是複用你已登入的Chrome。但這同時也是最需要小心的地方。因為瀏覽器裡躺著你的公司信箱、銀行帳密跟社群權限，沒設好防線真的會出事。",
+      "visual_title": "複用登入態威力大也藏風險",
+      "visual_subtitle": "瀏覽器存有公司信箱銀行與社群核心權限",
+      "badge_text": "安全防線警訊",
+      "nodes": [
+        {
+          "label": "公司電子信箱",
+          "sub": "瀏覽器常駐登入含機密郵件與資料",
+          "tag": "敏感資產",
+          "metric": "1 ★",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "銀行帳號權限",
+          "sub": "涉及金流驗證與財務操作風險極高",
+          "tag": "金流風險",
+          "metric": "33,424 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "社群公開帳號",
+          "sub": "未設防恐遭誤發內容影響個人商譽",
+          "tag": "帳號安全",
+          "metric": "3,274 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先煞車設防線",
+      "callout_body": "登入態含公司信箱與帳密沒隔離真的會出事",
+      "code_lines": [
+        "# 安全警告：切勿無防線直接開放主瀏覽器",
+        "opencli browser chrome describe"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個最常踩的雷區",
+        "就是把整個 Chrome 登入態權限完全打開",
+        "讓 Agent 不分網域隨便逛",
+        "這就像把家裡",
+        "所有抽屜跟保險箱鑰匙串成一把直接交給外送員",
+        "萬一碰到惡意網頁或指令偏掉",
+        "其他分頁的資料全都在裸奔"
+      ],
+      "spoken_clauses": [
+        "第一個最常踩的雷區",
+        "就是把整個Chrome登入態權限完全打開",
+        "讓Agent不分網域隨便逛",
+        "這就像把家裡",
+        "所有抽屜跟保險箱鑰匙串成一把直接交給外送員",
+        "萬一碰到惡意網頁或指令偏掉",
+        "其他分頁的資料全都在裸奔"
+      ],
+      "spoken_paragraph": "第一個最常踩的雷區，就是把整個Chrome登入態權限完全打開，讓Agent不分網域隨便逛。這就像把家裡所有抽屜跟保險箱鑰匙串成一把直接交給外送員，萬一碰到惡意網頁或指令偏掉，其他分頁的資料全都在裸奔。",
+      "visual_title": "雷區一：無差別開放整個 Chrome",
+      "visual_subtitle": "不分網域任由代理漫遊等於全分頁裸奔",
+      "badge_text": "雷區 1 / 3",
+      "nodes": [
+        {
+          "label": "全域開放權限",
+          "sub": "讓代理不分網域隨意切換瀏覽分頁",
+          "tag": "錯誤做法",
+          "metric": "33,424 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "鑰匙全串外包",
+          "sub": "如同把抽屜與保險箱鑰匙全交外人",
+          "tag": "高危比喻",
+          "metric": "3,274 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "跨分頁裸奔",
+          "sub": "指令偏掉或遇惡意站立刻危及隱私",
+          "tag": "資料外洩",
+          "metric": "8 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "切忌整串交鑰匙",
+      "callout_body": "遇惡意網頁或指令偏離將波及所有私人分頁",
+      "code_lines": [
+        "# 危險做法：未做隔離直接開放全域登入態",
+        "# 風險：單一惡意網頁造成其他分頁資料外洩"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "怎麼防，很簡單",
+        "跑任務時一定要用 session 隔離",
+        "像專開一個 research 階段做調研",
+        "再靠 v2.1.0 強化的 scoped cookie 機制",
+        "把權限鎖死在指定網域內",
+        "絕不讓它跨去碰你的私人分頁"
+      ],
+      "spoken_clauses": [
+        "怎麼防，很簡單",
+        "跑任務時一定要用session隔離",
+        "像專開一個research階段做調研",
+        "再靠兩點一點零版強化的scoped cookie機制",
+        "把權限鎖死在指定網域內",
+        "絕不讓它跨去碰你的私人分頁"
+      ],
+      "spoken_paragraph": "怎麼防？很簡單！跑任務時一定要用session隔離，像專開一個research階段做調研，再靠兩點一點零版強化的scoped cookie機制，把權限鎖死在指定網域內。絕不讓它跨去碰你的私人分頁。",
+      "visual_title": "Session 與限域 Cookie 鎖死邊界",
+      "visual_subtitle": "開啟獨立調研階段阻絕跨網域存取風險",
+      "badge_text": "v2.1.0 安全強化",
+      "nodes": [
+        {
+          "label": "Session隔離",
+          "sub": "跑調研任務專開獨立 research 階段",
+          "tag": "環境切分",
+          "metric": "3,274 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "限域Cookie",
+          "sub": "v2.1.0 強化 scoped cookie 鎖定網域",
+          "tag": "PR #3008",
+          "metric": "v2.1.0",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "私人分頁防護",
+          "sub": "嚴格禁止代理越界碰觸非指定網站",
+          "tag": "零越界",
+          "metric": "5 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "網域精準上鎖",
+      "callout_body": "專屬 session 配限域 cookie 護住私人分頁",
+      "code_lines": [
+        "opencli browser open https://example.com --session research",
+        "opencli browser network --static --session research"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261214_183001_gh_opencli/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個新手超容易犯的錯",
+        "是把整張網頁的原始碼跟雜訊一口氣塞進",
+        "Context，很多人覺得資料越多模型越聰明",
+        "結果導覽列",
+        "廣告跟留言板廢話瞬間吃掉幾萬個 Token",
+        "模型反而被幹擾到開始胡言亂語",
+        "抓出來的重點全是錯的"
+      ],
+      "spoken_clauses": [
+        "第二個新手超容易犯的錯",
+        "是把整張網頁的原始碼跟雜訊一口氣塞進",
+        "Context，很多人覺得資料越多模型越聰明",
+        "結果導覽列",
+        "廣告跟留言板廢話瞬間吃掉幾萬個Token",
+        "模型反而被幹擾到開始胡言亂語",
+        "抓出來的重點全是錯的"
+      ],
+      "spoken_paragraph": "第二個新手超容易犯的錯，是把整張網頁的原始碼跟雜訊一口氣塞進Context。很多人覺得資料越多模型越聰明，結果導覽列、廣告跟留言板廢話瞬間吃掉幾萬個Token，模型反而被幹擾到開始胡言亂語，抓出來的重點全是錯的！",
+      "visual_title": "雷區二：整頁雜訊塞爆 Context",
+      "visual_subtitle": "廣告導覽列吃掉數萬 Token 讓模型失準",
+      "badge_text": "雷區 2 / 3",
+      "nodes": [
+        {
+          "label": "整頁原始碼",
+          "sub": "把未過濾 HTML 一口氣塞進對話視窗",
+          "tag": "錯誤做法",
+          "metric": "8 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "雜訊吃光額度",
+          "sub": "導覽列廣告與留言瞬間耗盡數萬字",
+          "tag": "Token浪費",
+          "metric": "數萬Token",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "模型胡言亂語",
+          "sub": "過多幹擾資訊導致抓出的重點全錯",
+          "tag": "精度崩壞",
+          "metric": "3 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雜訊越多越失準",
+      "callout_body": "整頁原始碼幹擾判斷讓抓出來的重點全錯",
+      "code_lines": [
+        "# 錯誤做法：將未過濾的整頁 HTML 塞進 Context",
+        "# 後果：廣告與留言吃掉數萬 Token 造成模型胡言"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "解法很直覺，能用內建 170+ 適配器就別抓整頁 HTML",
+        "遇到沒適配器的站",
+        "就改走兩段式篩選",
+        "先撈清單挑出關鍵的 5 篇連結",
+        "再只抽標題跟正文",
+        "讓餵進模型的 Context 永遠保持乾爽精準"
+      ],
+      "spoken_clauses": [
+        "解法很直覺，能用內建一百七十+適配器就別抓整頁HTML",
+        "遇到沒適配器的站",
+        "就改走兩段式篩選",
+        "先撈清單挑出關鍵的五篇連結",
+        "再只抽標題跟正文",
+        "讓餵進模型的Context永遠保持乾爽精準"
+      ],
+      "spoken_paragraph": "解法很直覺，能用內建一百七十+適配器就別抓整頁HTML！遇到沒適配器的站，就改走兩段式篩選，先撈清單挑出關鍵的五篇連結，再只抽標題跟正文，讓餵進模型的Context永遠保持乾爽精準。",
+      "visual_title": "優先用適配器否則走兩段精篩",
+      "visual_subtitle": "先撈清單挑 5 篇再抽正文保持上下文乾爽",
+      "badge_text": "兩段式抓取",
+      "nodes": [
+        {
+          "label": "170+適配器",
+          "sub": "有內建支援就直接呼叫絕不抓整頁",
+          "tag": "優先方案",
+          "metric": "170+ 內建",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "兩段式篩選",
+          "sub": "先撈清單列表從中挑出關鍵 5",
+          "tag": "步驟一",
+          "metric": "精選 5 篇",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "純抽標題正文",
+          "sub": "只抓核心主內容維持 Context 乾爽",
+          "tag": "步驟二",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只餵精準正文",
+      "callout_body": "避開整頁原始碼讓模型接收乾淨標題與正文",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh list",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個也是我最強調的雷區",
+        "就是沒有幫關鍵送出動作設人工確認",
+        "想像一下，你的自動化流程半夜跑完",
+        "AI 誤判一個欄位就把沒檢查過的",
+        "回覆直接發去公開社群",
+        "或者把錯誤數字直接送進公司表單",
+        "隔天上班你真的會想原地消失"
+      ],
+      "spoken_clauses": [
+        "第三個也是我最強調的雷區",
+        "就是沒有幫關鍵送出動作設人工確認",
+        "想像一下，你的自動化流程半夜跑完",
+        "AI誤判一個欄位就把沒檢查過的",
+        "回覆直接發去公開社群",
+        "或者把錯誤數字直接送進公司表單",
+        "隔天上班你真的會想原地消失"
+      ],
+      "spoken_paragraph": "第三個也是我最強調的雷區，就是沒有幫關鍵送出動作設人工確認。想像一下，你的自動化流程半夜跑完，AI誤判一個欄位就把沒檢查過的回覆直接發去公開社群，或者把錯誤數字直接送進公司表單，隔天上班你真的會想原地消失！",
+      "visual_title": "雷區三：關鍵寫入沒設人工確認",
+      "visual_subtitle": "半夜誤判自動發文或填錯表單後果難挽回",
+      "badge_text": "雷區 3 / 3",
+      "nodes": [
+        {
+          "label": "缺少人工確認",
+          "sub": "讓全自動流程直接觸發外部送出鍵",
+          "tag": "錯誤做法",
+          "metric": "3 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "誤發公開社群",
+          "sub": "未檢查的草稿半夜直接對外發布",
+          "tag": "商譽風險",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "表單送錯數字",
+          "sub": "欄位誤判把錯誤資料寫進公司系統",
+          "tag": "營運事故",
+          "metric": "1 ★",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "失控寫入最慘",
+      "callout_body": "未覆核直接公開發文或送錯表單將釀嚴重事故",
+      "code_lines": [
+        "# 危險做法：自動化流程直接送出公開發文與表單",
+        "# 風險：欄位誤判導致錯誤回覆或數字直接發送"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我的鐵律很簡單",
+        "把唯讀跟寫入徹底分家",
+        "查詢、抓資料、整理草稿可以全自動跑",
+        "但只要碰到發文、刪除、匯款或正式送出表單",
+        "一定在 CLAUDE.md",
+        "裡明文規定必須先停下來彈出預覽",
+        "等你親手按下同意鍵才執行"
+      ],
+      "spoken_clauses": [
+        "所以我的鐵律很簡單",
+        "把唯讀跟寫入徹底分家",
+        "查詢、抓資料、整理草稿可以全自動跑",
+        "但只要碰到發文、刪除、匯款或正式送出表單",
+        "一定在Claude點MD",
+        "裡明文規定必須先停下來彈出預覽",
+        "等你親手按下同意鍵才執行"
+      ],
+      "spoken_paragraph": "所以我的鐵律很簡單，把唯讀跟寫入徹底分家！查詢、抓資料、整理草稿可以全自動跑。但只要碰到發文、刪除、匯款或正式送出表單，一定在Claude點MD裡明文規定必須先停下來彈出預覽，等你親手按下同意鍵才執行。",
+      "visual_title": "唯讀寫入分家寫進 CLAUDE.md",
+      "visual_subtitle": "查詢整理全自動碰到敏感送出必先預覽確認",
+      "badge_text": "人機簽核機制",
+      "nodes": [
+        {
+          "label": "唯讀全自動跑",
+          "sub": "查詢抓資料與整理草稿可安心交辦",
+          "tag": "自動放行",
+          "metric": "0 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "寫入動作攔截",
+          "sub": "發文刪除匯款與送表單一律先暫停",
+          "tag": "高危攔截",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "在專案規則檔明文寫死安全操作邊界",
+          "tag": "規則強制",
+          "metric": "33,424 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "彈出預覽簽核",
+          "sub": "確認無誤親手按下同意鍵才執行",
+          "tag": "最後把關",
+          "metric": "3,274 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "寫入前先停機",
+      "callout_body": "規則檔明文規定發文刪除匯款前須按下同意鍵",
+      "code_lines": [
+        "# CLAUDE.md 安全鐵律",
+        "read_only: auto | write_post_delete_pay: preview_and_confirm"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避三個安全雷區",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "question",
+      "clauses": [
+        "記住這三道安全防線：登入態做隔離",
+        "Context 只餵精華、寫入動作留人工簽核",
+        "只要這三件事守住",
+        "你就能安心把重複的瀏覽器體力活交給 AI 跑",
+        "那從明天開始，零基礎的新手該怎麼一步步上手",
+        "最後一章我直接給你清單"
+      ],
+      "spoken_clauses": [
+        "記住這三道安全防線：登入態做隔離",
+        "Context只餵精華、寫入動作留人工簽核",
+        "只要這三件事守住",
+        "你就能安心把重複的瀏覽器體力活交給AI跑",
+        "那從明天開始，零基礎的新手該怎麼一步步上手",
+        "最後一章我直接給你清單"
+      ],
+      "spoken_paragraph": "記住這三道安全防線：登入態做隔離、Context只餵精華、寫入動作留人工簽核。只要這三件事守住，你就能安心把重複的瀏覽器體力活交給AI跑。那從明天開始，零基礎的新手該怎麼一步步上手？最後一章我直接給你清單。",
+      "visual_title": "守住三道防線安心交付繁瑣事",
+      "visual_subtitle": "隔離登入態精選內容留簽核下章給上手清單",
+      "badge_text": "三道防線總結",
+      "nodes": [
+        {
+          "label": "登入態做隔離",
+          "sub": "鎖定專屬階段與網域不越界碰隱私",
+          "tag": "防線一",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "只餵精華內容",
+          "sub": "善用適配器與兩段篩選保持精準",
+          "tag": "防線二",
+          "metric": "33,424 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "寫入人工簽核",
+          "sub": "唯讀寫入分家關鍵送出前先預覽",
+          "tag": "防線三",
+          "metric": "3,274 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "防線穩再加速",
+      "callout_body": "守牢這三件事就能安心把瀏覽器體力活交給 AI",
+      "code_lines": [
+        "# 防線 1: --session 隔離 + scoped cookie",
+        "# 防線 2: 只餵精華內容 | 防線 3: 寫入留人工簽核"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "看完這麼多實測",
+        "如果你明天就想動手試試看",
+        "照我整理的這五步走最順手",
+        "第一步先確認電腦裝好 Node 環境",
+        "把 OpenCLI v2.1.0 裝起來",
+        "第二步跑一次 list 指令",
+        "先挑一個你每天必逛的網站測試唯讀抓取"
+      ],
+      "spoken_clauses": [
+        "看完這麼多實測",
+        "如果你明天就想動手試試看",
+        "照我整理的這五步走最順手",
+        "第一步先確認電腦裝好Node環境",
+        "把OpenCLI兩點一點零版裝起來",
+        "第二步跑一次list指令",
+        "先挑一個你每天必逛的網站測試唯讀抓取"
+      ],
+      "spoken_paragraph": "看完這麼多實測，如果你明天就想動手試試看，照我整理的這五步走最順手！第一步先確認電腦裝好Node環境，把OpenCLI兩點一點零版裝起來。第二步跑一次list指令，先挑一個你每天必逛的網站測試唯讀抓取。",
+      "visual_title": "新手五步上手：先裝環境跑唯讀",
+      "visual_subtitle": "確認 Node 安裝 v2.1.0 再挑常用站測試",
+      "badge_text": "行動步驟 1-2",
+      "nodes": [
+        {
+          "label": "裝Node環境",
+          "sub": "先檢查本機電腦已裝好 Node 執行環境",
+          "tag": "第一步",
+          "metric": "33,424 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "安裝v2.1.0",
+          "sub": "部署最新正式版 OpenCLI 工具本體",
+          "tag": "第一步",
+          "metric": "v2.1.0",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀抓取測試",
+          "sub": "跑 list 指令挑每天必逛網站先實測",
+          "tag": "第二步",
+          "metric": "8 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先從唯讀試跑",
+      "callout_body": "裝好套件先跑 list 指令挑選日常網站練手",
+      "code_lines": [
+        "node --version",
+        "opencli list --site github"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，建一個獨立資料夾寫好 CLAUDE.md",
+        "把邊界、session",
+        "隔離跟送出前確認三條規矩寫死",
+        "第四步，把你每週重複做 3 次以上的跨站收集流程",
+        "透過 opencli-skill 打包成固定指令"
+      ],
+      "spoken_clauses": [
+        "第三步，建一個獨立資料夾寫好Claude點MD",
+        "把邊界、session",
+        "隔離跟送出前確認三條規矩寫死",
+        "第四步，把你每週重複做三次以上的跨站收集流程",
+        "透過opencli skill打包成固定指令"
+      ],
+      "spoken_paragraph": "第三步，建一個獨立資料夾寫好Claude點MD，把邊界、session隔離跟送出前確認三條規矩寫死。第四步，把你每週重複做三次以上的跨站收集流程，透過opencli skill打包成固定指令。",
+      "visual_title": "寫死規則檔並打包高頻 Skill",
+      "visual_subtitle": "立好三條安全規矩把週重複三次流程固定化",
+      "badge_text": "行動步驟 3-4",
+      "nodes": [
+        {
+          "label": "獨立工作資料夾",
+          "sub": "建立專屬目錄集中管理任務與規則",
+          "tag": "第三步",
+          "metric": "3,274 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "把邊界隔離與送出確認三規矩寫死",
+          "tag": "第三步",
+          "metric": "3條鐵律",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "常用Skill",
+          "sub": "每週做 3 次以上流程包成固定指令",
+          "tag": "第四步",
+          "metric": "5 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高頻流程打包",
+      "callout_body": "用規則檔定邊界再用 opencli-skill 一鍵複用",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/bootstrap.sh",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh setup"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "至於最關鍵的第五步",
+        "很多人做完自動化就停了",
+        "超可惜，你可以反過來叫 AI 當你的隨身家教",
+        "每當它跑完一輪 OpenCLI 任務",
+        "就請它拆解剛剛用了哪幾個適配器",
+        "欄位怎麼設計，邊幫你幹活邊教你背後的系統思維"
+      ],
+      "spoken_clauses": [
+        "至於最關鍵的第五步",
+        "很多人做完自動化就停了",
+        "超可惜，你可以反過來叫AI當你的隨身家教",
+        "每當它跑完一輪OpenCLI任務",
+        "就請它拆解剛剛用了哪幾個適配器",
+        "欄位怎麼設計，邊幫你幹活邊教你背後的系統思維"
+      ],
+      "spoken_paragraph": "至於最關鍵的第五步，很多人做完自動化就停了，超可惜！你可以反過來叫AI當你的隨身家教，每當它跑完一輪OpenCLI任務，就請它拆解剛剛用了哪幾個適配器、欄位怎麼設計，邊幫你幹活邊教你背後的系統思維。",
+      "visual_title": "第五步：讓 AI 當隨身系統家教",
+      "visual_subtitle": "跑完任務反向拆解適配器與欄位設計思維",
+      "badge_text": "行動步驟 5",
+      "nodes": [
+        {
+          "label": "別停在自動化",
+          "sub": "跑完腳本就結束太可惜應深入復盤",
+          "tag": "進階心法",
+          "metric": "8 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "拆解適配器",
+          "sub": "請 AI 解釋剛選用哪些網站適配器",
+          "tag": "原理吸收",
+          "metric": "5 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "學習系統思維",
+          "sub": "理解資料欄位設計邊做事邊長實力",
+          "tag": "能力複利",
+          "metric": "3 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邊幹活邊學架構",
+      "callout_body": "請 AI 復盤適配器與欄位設計累積系統思維",
+      "code_lines": [
+        "opencli adapter check github/search",
+        "# 提問：請拆解剛呼叫的適配器與欄位設計邏輯"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "老實講，這陣子重度實測完 OpenCLI",
+        "我最大的感觸其實不是工具本身多酷",
+        "而是架構思維的轉變",
+        "以前大家遇到網頁操作失敗",
+        "第一反應都是等下一個更強的新模型",
+        "但很多時候換個介面層",
+        "現有模型馬上就能穩定交付"
+      ],
+      "spoken_clauses": [
+        "老實講，這陣子重度實測完OpenCLI",
+        "我最大的感觸其實不是工具本身多酷",
+        "而是架構思維的轉變",
+        "以前大家遇到網頁操作失敗",
+        "第一反應都是等下一個更強的新模型",
+        "但很多時候換個介面層",
+        "現有模型馬上就能穩定交付"
+      ],
+      "spoken_paragraph": "老實講，這陣子重度實測完OpenCLI，我最大的感觸其實不是工具本身多酷，而是架構思維的轉變！以前大家遇到網頁操作失敗，第一反應都是等下一個更強的新模型。但很多時候換個介面層，現有模型馬上就能穩定交付。",
+      "visual_title": "穩定交付關鍵往往是換介面層",
+      "visual_subtitle": "不必盲等新模型改用確定性 CLI 立刻見效",
+      "badge_text": "架構思維轉變",
+      "nodes": [
+        {
+          "label": "盲等下代模型",
+          "sub": "網頁失敗就期待新模型其實找錯方向",
+          "tag": "舊思維",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "轉換介面層",
+          "sub": "將雜亂網頁轉成結構化確定性指令",
+          "tag": "架構解法",
+          "metric": "3 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "現有模型交付",
+          "sub": "介面理順後手邊模型立刻穩穩完成",
+          "tag": "即刻見效",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "換介面比等模型快",
+      "callout_body": "把網頁轉成確定性介面讓現有模型穩健交卷",
+      "code_lines": [
+        "# 舊思維：操作失敗 -> 苦等下一代更強模型",
+        "# 新架構：換確定性 CLI 介面 -> 現有模型穩定交付"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "而且這套做法對不會寫程式的朋友特別友善",
+        "你不需要去啃爬蟲語法",
+        "也不用天天修壞掉的定位腳本",
+        "只要能把你的日常工作步驟講清楚",
+        "寫進規則檔跟 Skill 裡",
+        "AI 就能在安全邊界內幫你把跨站瑣事穩穩做完"
+      ],
+      "spoken_clauses": [
+        "而且這套做法對不會寫程式的朋友特別友善",
+        "你不需要去啃爬蟲語法",
+        "也不用天天修壞掉的定位腳本",
+        "只要能把你的日常工作步驟講清楚",
+        "寫進規則檔跟Skill裡",
+        "AI就能在安全邊界內幫你把跨站瑣事穩穩做完"
+      ],
+      "spoken_paragraph": "而且這套做法對不會寫程式的朋友特別友善。你不需要去啃爬蟲語法，也不用天天修壞掉的定位腳本，只要能把你的日常工作步驟講清楚，寫進規則檔跟Skill裡，AI就能在安全邊界內幫你把跨站瑣事穩穩做完。",
+      "visual_title": "不會寫程式也能穩控跨站流程",
+      "visual_subtitle": "免啃爬蟲語法把步驟寫進規則檔與 Skill",
+      "badge_text": "零程式門檻",
+      "nodes": [
+        {
+          "label": "免啃爬蟲語法",
+          "sub": "不必從零學程式也不用天天修定位",
+          "tag": "低門檻",
+          "metric": "3 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "白話寫規則檔",
+          "sub": "只要把日常操作步驟清楚條列寫明",
+          "tag": "自然語言",
+          "metric": "0 Forks",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "安全邊界執行",
+          "sub": "透過 Skill 在規範內穩穩跑完瑣事",
+          "tag": "安心委派",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "講清步驟就能跑",
+      "callout_body": "用白話定義流程與安全邊界取代修定位腳本",
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/open-opencli-guide.sh",
+        "# 白話寫規則檔與 Skill，免維護脆弱定位腳本"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "不用一開始就想把整間公司的流程全部自動化",
+        "那反而最容易半途而廢",
+        "先找一個你每天最煩",
+        "要開 3 個以上分頁複製貼上的小任務",
+        "這個週末花 30 分鐘跑通一次",
+        "感受過那種早上起來表格已經整理好的清爽",
+        "你就會越玩越順"
+      ],
+      "spoken_clauses": [
+        "不用一開始就想把整間公司的流程全部自動化",
+        "那反而最容易半途而廢",
+        "先找一個你每天最煩",
+        "要開三個以上分頁複製貼上的小任務",
+        "這個週末花三十分鐘跑通一次",
+        "感受過那種早上起來表格已經整理好的清爽",
+        "你就會越玩越順"
+      ],
+      "spoken_paragraph": "不用一開始就想把整間公司的流程全部自動化，那反而最容易半途而廢。先找一個你每天最煩、要開三個以上分頁複製貼上的小任務，這個週末花三十分鐘跑通一次，感受過那種早上起來表格已經整理好的清爽，你就會越玩越順！",
+      "visual_title": "週末 30 分鐘從單一小任務跑通",
+      "visual_subtitle": "挑最煩的跨分頁複製貼上先拿一次小勝利",
+      "badge_text": "週末 30 分鐘實戰",
+      "nodes": [
+        {
+          "label": "避開一步到位",
+          "sub": "一次自動化整間公司最易半途而廢",
+          "tag": "避坑心法",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "跨3分頁瑣事",
+          "sub": "挑每天最煩的手動複製貼上當起點",
+          "tag": "最小切口",
+          "metric": "3+ 分頁",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "30分鐘跑通",
+          "sub": "週末實作一次體驗起床收表格快感",
+          "tag": "正向回饋",
+          "metric": "30 分鐘",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "小步快跑最持久",
+      "callout_body": "別一次改全公司先挑 3 分頁瑣事跑出成果",
+      "code_lines": [
+        "# 週末挑戰：挑 1 個開 3+ 分頁的複製貼上任務",
+        "# 目標：30 分鐘跑通，早上起床直接收表格"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "那我也很好奇",
+        "你目前工作上最煩、最常需要在 Chrome",
+        "裡開一堆分頁手動複製貼上的重複任務是什麼",
+        "像抓競品評論、整理報表還是填寫後台表單",
+        "歡迎在底下留言跟我分享",
+        "說不定下一集實戰我就直接挑你的場景來做示範"
+      ],
+      "spoken_clauses": [
+        "那我也很好奇",
+        "你目前工作上最煩、最常需要在Chrome",
+        "裡開一堆分頁手動複製貼上的重複任務是什麼",
+        "像抓競品評論、整理報表還是填寫後台表單",
+        "歡迎在底下留言跟我分享",
+        "說不定下一集實戰我就直接挑你的場景來做示範"
+      ],
+      "spoken_paragraph": "那我也很好奇，你目前工作上最煩、最常需要在Chrome裡開一堆分頁手動複製貼上的重複任務是什麼？像抓競品評論、整理報表還是填寫後台表單？歡迎在底下留言跟我分享，說不定下一集實戰我就直接挑你的場景來做示範！",
+      "visual_title": "你最想自動化哪個 Chrome 瑣事",
+      "visual_subtitle": "留言分享高頻跨分頁痛點下集直接來示範",
+      "badge_text": "留言許願實戰",
+      "nodes": [
+        {
+          "label": "抓競品評論",
+          "sub": "跨平台彙整用戶回饋與市場情報",
+          "tag": "熱門場景",
+          "metric": "1 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "整理日常報表",
+          "sub": "從多個網頁後台複製數據彙整成表",
+          "tag": "熱門場景",
+          "metric": "33,424 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "填寫後台表單",
+          "sub": "重複登入內部系統逐欄輸入資料",
+          "tag": "熱門場景",
+          "metric": "3,274 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "留言挑題實測",
+      "callout_body": "分享你最煩的跨分頁任務下集可能直接示範",
+      "code_lines": [
+        "# 留言分享你最煩的 Chrome 重複工作：",
+        "# 抓競品評論 | 整理報表 | 填寫後台表單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for OpenCLI, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群資源",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "想一起交流 OpenCLI 跟自動化工作流的朋友",
+        "今天的規則檔範本與指令都放在",
+        "Skool 的 AI 實戰營社群",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "想一起交流OpenCLI跟自動化工作流的朋友",
+        "今天的規則檔範本與指令都放在",
+        "Skool的AI實戰營社群",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "想一起交流OpenCLI跟自動化工作流的朋友，今天的規則檔範本與指令都放在Skool的AI實戰營社群，連結在資訊欄！記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "規則範本與指令全在 AI 實戰營",
+      "visual_subtitle": "資訊欄領取 Skool 資源歡迎按讚訂閱分享",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "規則檔範本",
+          "sub": "直接領取今日示範的安全邊界設定",
+          "tag": "即拿即用",
+          "metric": "33,424 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "AI實戰營",
+          "sub": "Skool 社群一起交流自動化工作流",
+          "tag": "社群共學",
+          "metric": "3,274 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續實測創作的最大動力",
+          "tag": "頻道互動",
+          "metric": "8 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資源都在社群",
+      "callout_body": "加入社群下載完整規則檔與指令一起實戰",
+      "code_lines": [
+        "# 本集 CLAUDE.md 安全範本 & OpenCLI 指令清單",
+        "# Skool AI 實戰營社群連結請見資訊欄"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "AI 操作網頁總點錯？OpenCLI 把 Chrome 變指令 #Shorts",
+  "short_hook_banner": "網頁AI實測",
+  "short_cta_target_title": "OpenCLI 新手教學：免寫程式讓 AI 操作 Chrome",
+  "short_description": "網頁 AI 總點錯按鈕不是模型笨，而是看圖猜座標的架構瓶頸。實測 33,424 星開源工具 OpenCLI，直接複用已登入 Chrome 與 170+ 網站適配器，省下截圖 Token，教你安全跑通跨站自動化！",
+  "short_hashtags": [
+    "#OpenCLI",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你每天在瀏覽器裡最煩、最想丟給 OpenCLI 自動跑完的重複工作是什麼？留言跟我分享！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "hook",
+      "clauses": [
+        "網頁 AI 總點錯按鈕",
+        "根本不是模型笨",
+        "而是看圖盲猜的架構錯了"
+      ],
+      "spoken_clauses": [
+        "網頁AI總點錯按鈕",
+        "根本不是模型笨",
+        "而是看圖盲猜的架構錯了"
+      ],
+      "spoken_paragraph": "網頁AI總點錯按鈕，根本不是模型笨，而是看圖盲猜的架構錯了！",
+      "headline": "點錯不是模型笨",
+      "sub_caption": "看圖猜座標才是真正瓶頸",
+      "highlight_badge": "底層架構翻轉",
+      "nodes": [
+        {
+          "label": "升級高價模型",
+          "sub": "花更多費用仍無法解決網頁點偏",
+          "tag": "常見誤區",
+          "metric": "33,424 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "反覆重寫提示詞",
+          "sub": "提示詞再細也難防動態排版偏移",
+          "tag": "治標不治本",
+          "metric": "3,274 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "截圖視覺盲猜",
+          "sub": "靠畫面像素找按鈕極易誤觸失效",
+          "tag": "架構瓶頸",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 傳統視覺代理：截圖 -> 猜座標 -> 點擊失敗",
+        "# 確定性路線：OpenCLI 直接呼叫網站介面"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "實測 33,424 星 OpenCLI",
+        "把 Chrome 變指令"
+      ],
+      "spoken_clauses": [
+        "實測三萬三千四百二十四星OpenCLI",
+        "把Chrome變指令"
+      ],
+      "spoken_paragraph": "實測三萬三千四百二十四星OpenCLI，把Chrome變指令！",
+      "headline": "Chrome變指令",
+      "sub_caption": "33,424星開源瀏覽器執行層",
+      "highlight_badge": "v2.1.0實測",
+      "nodes": [
+        {
+          "label": "OpenCLI 原理拆",
+          "sub": "先別急著打開終端機，我們先花 2",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "OpenCLI 安裝設",
+          "sub": "進入實作前，很多非技術背景的朋友",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "權限與規則檔基本",
+          "sub": "進入案例下半場，我們要把剛抓回來",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "node --version",
+        "opencli browser chrome describe",
+        "opencli list --site github"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "就像幫大賣場裝得來速",
+        "刷原本會員卡報編號",
+        "免繞路直接精準拿資料"
+      ],
+      "spoken_clauses": [
+        "就像幫大賣場裝得來速",
+        "刷原本會員卡報編號",
+        "免繞路直接精準拿資料"
+      ],
+      "spoken_paragraph": "就像幫大賣場裝得來速，刷原本會員卡報編號，免繞路直接精準拿資料。",
+      "headline": "賣場得來速窗口",
+      "sub_caption": "報編號出餐不用自己逛網頁",
+      "highlight_badge": "白話拆解",
+      "nodes": [
+        {
+          "label": "乾淨純文字",
+          "sub": "剔除網頁雜訊直接回傳結構化內容",
+          "tag": "精簡格式",
+          "metric": "33,424 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "省下 Token",
+          "sub": "不必重複傳送高解析度截圖燒額度",
+          "tag": "成本下降",
+          "metric": "3,274 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "判讀極速化",
+          "sub": "模型直接讀文字比看圖推理快得多",
+          "tag": "低延遲",
+          "metric": "8 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 回傳格式：結構化純文字 (取代多張高解析截圖)",
+        "# 支援工具：Claude Code / Cursor / MCP 代理"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "跨站抓 GitHub、Reddit 跟知乎",
+        "90 秒收齊痛點"
+      ],
+      "spoken_clauses": [
+        "跨站抓GitHub、Reddit跟知乎",
+        "九十秒收齊痛點"
+      ],
+      "spoken_paragraph": "跨站抓GitHub、Reddit跟知乎，九十秒收齊痛點！",
+      "headline": "90秒跨站抓痛點",
+      "sub_caption": "三個平台並行抓取免手動貼",
+      "highlight_badge": "營運實戰",
+      "nodes": [
+        {
+          "label": "Reddit 適配器",
+          "sub": "跨出開發圈直擊海外真實用戶回饋",
+          "tag": "海外社群",
+          "metric": "33,424 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "知乎適配器",
+          "sub": "撈取熱門問答並產出標準化摘要素材",
+          "tag": "中文社群",
+          "metric": "3,274 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "近 7 天熱帖",
+          "sub": "先跑列表命令鎖定近期高討論度貼文",
+          "tag": "第一段",
+          "metric": "近 7 天",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh zhihu hot",
+        "# 取得原始連結後再深抓正文與高讚留言"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "配 opencli-skill 排程",
+        "早 8 點自動更新報表"
+      ],
+      "spoken_clauses": [
+        "配opencli skill排程",
+        "早八點自動更新報表"
+      ],
+      "spoken_paragraph": "配opencli skill排程，早八點自動更新報表。",
+      "headline": "Skill定時開工",
+      "sub_caption": "背景自動整理並回填追蹤表",
+      "highlight_badge": "自動產線",
+      "nodes": [
+        {
+          "label": "PR #3008",
+          "sub": "官方針對瀏覽器層強制執行 Cookie",
+          "tag": "更新",
+          "metric": "33,424 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "指定站點門禁",
+          "sub": "Scoped Cookie 僅授權核准的目標網域",
+          "tag": "機制",
+          "metric": "3,274 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "隔絕網銀信箱",
+          "sub": "私人高敏感網站完全無法被指令觸碰",
+          "tag": "防護",
+          "metric": "8 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "opencli browser chrome describe",
+        "# PR #3008: fix(browser): enforce scoped cookie"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "Claude Code 管規劃",
+        "跨站執行交給 OpenCLI 才穩"
+      ],
+      "spoken_clauses": [
+        "Claude Code管規劃",
+        "跨站執行交給OpenCLI才穩"
+      ],
+      "spoken_paragraph": "Claude Code管規劃，跨站執行交給OpenCLI才穩！",
+      "headline": "主控與執行分工",
+      "sub_caption": "模型專心思考不浪費在點圖",
+      "highlight_badge": "生態對比",
+      "nodes": [
+        {
+          "label": "主控模型",
+          "sub": "負責拆解規劃與分析痛點",
+          "tag": "主控端",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "OpenCLI",
+          "sub": "跨站抓取填表比Bot更穩",
+          "tag": "執行層",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "~/.agents/skills/opencli-skill/scripts/bootstrap.sh",
+        "~/.agents/skills/opencli-skill/scripts/run-opencli.sh setup"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "不傳截圖只回傳精簡文字",
+        "省下大量截圖 Token",
+        "比傳統機器人穩"
+      ],
+      "spoken_clauses": [
+        "不傳截圖只回傳精簡文字",
+        "省下大量截圖Token",
+        "比傳統機器人穩"
+      ],
+      "spoken_paragraph": "不傳截圖只回傳精簡文字，省下大量截圖Token，比傳統機器人穩！",
+      "headline": "大省截圖Token",
+      "sub_caption": "精簡文字輸出不爆額度帳單",
+      "highlight_badge": "成本對比",
+      "nodes": [
+        {
+          "label": "登入後台難觸及",
+          "sub": "主控代理內建工具難以直接操作登入頁",
+          "tag": "盲區",
+          "metric": "33,424 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "視覺截圖傳大圖",
+          "sub": "每點一下都得回傳高解析圖片給模型看",
+          "tag": "成本",
+          "metric": "3,274 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "又慢又容易點歪",
+          "sub": "純靠畫面座標辨識導致延遲高且易出錯",
+          "tag": "穩定度",
+          "metric": "8 ★",
+          "icon": "playwright",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 痛點：內建工具難碰登入態網頁後台",
+        "# 視覺插件：每次點擊上傳高解析截圖 → 延遲高且易點歪"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "但實測有三個雷區",
+        "一定要用 session 隔離",
+        "別抓整頁塞爆記憶"
+      ],
+      "spoken_clauses": [
+        "但實測有三個雷區",
+        "一定要用session隔離",
+        "別抓整頁塞爆記憶"
+      ],
+      "spoken_paragraph": "但實測有三個雷區！一定要用session隔離，別抓整頁塞爆記憶。",
+      "headline": "權限隔離防裸奔",
+      "sub_caption": "鎖死網域不抓整頁雜訊",
+      "highlight_badge": "安全防線",
+      "nodes": [
+        {
+          "label": "全域開放權限",
+          "sub": "讓代理不分網域隨意切換瀏覽分頁",
+          "tag": "錯誤做法",
+          "metric": "33,424 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "鑰匙全串外包",
+          "sub": "如同把抽屜與保險箱鑰匙全交外人",
+          "tag": "高危比喻",
+          "metric": "3,274 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "跨分頁裸奔",
+          "sub": "指令偏掉或遇惡意站立刻危及隱私",
+          "tag": "資料外洩",
+          "metric": "8 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險做法：未做隔離直接開放全域登入態",
+        "# 風險：單一惡意網頁造成其他分頁資料外洩"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "最後記得寫進 CLAUDE.md",
+        "凡是發文或送出表單都要人工先確認"
+      ],
+      "spoken_clauses": [
+        "最後記得寫進Claude點MD",
+        "凡是發文或送出表單都要人工先確認"
+      ],
+      "spoken_paragraph": "最後記得寫進Claude點MD，凡是發文或送出表單都要人工先確認！",
+      "headline": "關鍵送出必確認",
+      "sub_caption": "唯讀自動跑寫入留人工簽核",
+      "highlight_badge": "防雷必設",
+      "nodes": [
+        {
+          "label": "裝Node環境",
+          "sub": "先檢查本機電腦已裝好 Node 執行環境",
+          "tag": "第一步",
+          "metric": "33,424 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "安裝v2.1.0",
+          "sub": "部署最新正式版 OpenCLI 工具本體",
+          "tag": "第一步",
+          "metric": "v2.1.0",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "唯讀抓取測試",
+          "sub": "跑 list 指令挑每天必逛網站先實測",
+          "tag": "第二步",
+          "metric": "8 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "node --version",
+        "opencli list --site github"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整設定跟五步清單",
+        "快點左下角關聯影片看 15 分鐘實戰拆解"
+      ],
+      "spoken_clauses": [
+        "想看完整設定跟五步清單",
+        "快點左下角關聯影片看十五分鐘實戰拆解"
+      ],
+      "spoken_paragraph": "想看完整設定跟五步清單，快點左下角關聯影片看十五分鐘實戰拆解！",
+      "headline": "看完整15分實測",
+      "sub_caption": "點擊左下角看安裝與安全教學",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "規則檔範本",
+          "sub": "直接領取今日示範的安全邊界設定",
+          "tag": "即拿即用",
+          "metric": "33,424 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "AI實戰營",
+          "sub": "Skool 社群一起交流自動化工作流",
+          "tag": "社群共學",
+          "metric": "3,274 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續實測創作的最大動力",
+          "tag": "頻道互動",
+          "metric": "8 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 本集 CLAUDE.md 安全範本 & OpenCLI 指令清單",
+        "# Skool AI 實戰營社群連結請見資訊欄"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "OpenCLI",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
