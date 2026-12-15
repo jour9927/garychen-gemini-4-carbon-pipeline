@@ -1,0 +1,6269 @@
+{
+  "episode_id": "ricky_20261215_183001_gh_ego_lite",
+  "title": "Ego Lite 新手教學：讓 AI 代理直接操作瀏覽器實戰",
+  "thumbnail_line1": "別再手動填表單",
+  "thumbnail_line2": "共用登入同時跑",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Ego Lite",
+  "secondary_keywords": [
+    "Ego Lite Browser 教學",
+    "Ego Lite Claude Code",
+    "Ego Lite Codex 搭配",
+    "Ego Lite Gemini",
+    "Ego Lite 安裝設定",
+    "AI 瀏覽器自動化",
+    "免費開源 AI Agent",
+    "瀏覽器 AI 代理實測",
+    "ego lite",
+    "ego lite browser",
+    "ego lite codec",
+    "ego lite gemini"
+  ],
+  "seo_tags": [
+    "Ego Lite",
+    "Ego Lite 教學",
+    "Ego Lite 實測",
+    "Ego Lite 怎麼用",
+    "Ego Lite 入門",
+    "Ego Lite Browser 教學",
+    "Ego Lite Claude Code",
+    "Ego Lite Codex 搭配",
+    "Ego Lite Gemini",
+    "Ego Lite 安裝設定",
+    "AI 瀏覽器自動化",
+    "免費開源 AI Agent",
+    "瀏覽器 AI 代理實測",
+    "ego lite browser",
+    "ego lite codec",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AI 自動化",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "瀏覽器自動化",
+    "AI Agent 教學"
+  ],
+  "youtube_description_summary": "這集實測開源瀏覽器 Ego Lite：每天卡在網頁表單、跨站查價與後台重複登入，這套累積 27,993 顆星的免費工具能共享登入狀態並平行跑 100+ 任務。我用電商補貨實戰帶你走完安裝、四個控管基本功與自動化排程，最後也拆解它跟 Claude Code、Codex、Grok Bot 的定位差異、成本算帳與新手三大避坑防線。",
+  "hashtags": [
+    "#EgoLite",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 網頁自動化為何總卡關",
+    "02 Ego Lite 原理",
+    "03 Ego Lite 安裝",
+    "04 駕馭代理四大基本功",
+    "05 Skills 自動排程",
+    "06 Claude 搭配對比",
+    "07 新手三大踩雷防線",
+    "08 五步上手與實戰清單"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "多數人以為 AI 操作網頁老是失敗",
+        "是因為模型還不夠聰明",
+        "錯，我這幾天連續實測下來發現",
+        "真正讓自動化斷掉的根本不是推理能力",
+        "而是傳統工具每次都重開空白視窗",
+        "第一步就直接卡死在帳號登入與兩步驗證"
+      ],
+      "spoken_clauses": [
+        "多數人以為AI操作網頁老是失敗",
+        "是因為模型還不夠聰明",
+        "錯，我這幾天連續實測下來發現",
+        "真正讓自動化斷掉的根本不是推理能力",
+        "而是傳統工具每次都重開空白視窗",
+        "第一步就直接卡死在帳號登入與兩步驗證"
+      ],
+      "spoken_paragraph": "多數人以為AI操作網頁老是失敗，是因為模型還不夠聰明。錯！我這幾天連續實測下來發現，真正讓自動化斷掉的根本不是推理能力，而是傳統工具每次都重開空白視窗，第一步就直接卡死在帳號登入與兩步驗證。",
+      "visual_title": "網頁自動化為何總卡關",
+      "visual_subtitle": "痛點不在模型智商，而在空白視窗與兩步驗證",
+      "badge_text": "實測痛點拆解",
+      "nodes": [
+        {
+          "label": "空白視窗重開",
+          "sub": "每次執行都像全新電腦，登入狀態全部",
+          "tag": "痛點",
+          "metric": "27,993 ★",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "帳號登入攔截",
+          "sub": "一進業務系統就被迫跳轉回帳號登入首",
+          "tag": "卡關",
+          "metric": "1,570 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "兩步驗證死鎖",
+          "sub": "簡訊驗證與掃碼確認，傳統腳本完全過",
+          "tag": "卡關",
+          "metric": "47%",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "模型推理背鍋",
+          "sub": "問題出在瀏覽器架構，不是模型不夠聰",
+          "tag": "誤區",
+          "metric": "63%",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "登入狀態才是瓶頸",
+      "callout_body": "傳統工具重開空白視窗，第一步就卡死在驗證關卡",
+      "code_lines": [
+        "# 傳統自動化每次重開皆為空白工作階段",
+        "open https://portal.example.com -> 302 /login (卡在兩步驗證)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "這也是為什麼最近 GitHub 上衝到",
+        "27,993 顆星的 Ego Lite 會這麼紅",
+        "它不是又一款更會聊天的模型",
+        "而是直接從架構層動刀",
+        "讓你的 AI 代理共享你已經登入好的瀏覽器狀態",
+        "徹底繞開反覆驗證的死衚衕"
+      ],
+      "spoken_clauses": [
+        "這也是為什麼最近GitHub上衝到",
+        "兩萬七千九百九十三顆星的Ego Lite會這麼紅",
+        "它不是又一款更會聊天的模型",
+        "而是直接從架構層動刀",
+        "讓你的AI代理共享你已經登入好的瀏覽器狀態",
+        "徹底繞開反覆驗證的死衚衕"
+      ],
+      "spoken_paragraph": "這也是為什麼最近GitHub上衝到兩萬七千九百九十三顆星的Ego Lite會這麼紅！它不是又一款更會聊天的模型，而是直接從架構層動刀，讓你的AI代理共享你已經登入好的瀏覽器狀態，徹底繞開反覆驗證的死衚衕。",
+      "visual_title": "Ego Lite 怎麼破局",
+      "visual_subtitle": "共享已登入瀏覽器狀態，直接繞開反覆驗證",
+      "badge_text": "GitHub 27,993 ★",
+      "nodes": [
+        {
+          "label": "開源爆紅專案",
+          "sub": "GitHub 衝到 27,993 顆星的代理專用",
+          "tag": "熱度",
+          "metric": "27,993 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "共享登入狀態",
+          "sub": "讓 AI 代理直接沿用你登入好的瀏覽器",
+          "tag": "核心",
+          "metric": "47%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "繞開反覆驗證",
+          "sub": "不必每次卡在驗證碼與掃碼的死衚衕裡",
+          "tag": "突破",
+          "metric": "63%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不卷模型改架構",
+      "callout_body": "直接承接你原本的登入狀態，讓代理免驗證進場",
+      "code_lines": [
+        "# citrolabs/ego-lite (27,993 ★ / JavaScript)",
+        "npx skills add citrolabs/ego-lite"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "你想想看，以前我們花多少時間微調提示詞",
+        "硬換更貴的旗艦模型",
+        "結果腳本一碰到公司後台或批發商網站",
+        "還不是得停下來等你掃碼",
+        "只要瀏覽器登入狀態沒辦法延續",
+        "前面調教再久都是白忙一場",
+        "跑沒兩頁就斷給你看"
+      ],
+      "spoken_clauses": [
+        "你想想看，以前我們花多少時間微調提示詞",
+        "硬換更貴的旗艦模型",
+        "結果腳本一碰到公司後台或批發商網站",
+        "還不是得停下來等你掃碼",
+        "只要瀏覽器登入狀態沒辦法延續",
+        "前面調教再久都是白忙一場",
+        "跑沒兩頁就斷給你看"
+      ],
+      "spoken_paragraph": "你想想看，以前我們花多少時間微調提示詞、硬換更貴的旗艦模型。結果腳本一碰到公司後台或批發商網站，還不是得停下來等你掃碼？只要瀏覽器登入狀態沒辦法延續，前面調教再久都是白忙一場，跑沒兩頁就斷給你看！",
+      "visual_title": "換旗艦模型仍卡掃碼頁",
+      "visual_subtitle": "登入狀態無法延續，再貴的模型也跑沒兩頁就斷",
+      "badge_text": "真實工作流盲區",
+      "nodes": [
+        {
+          "label": "狂調提示詞",
+          "sub": "花時間微調指令，卻救不了登入憑證遺",
+          "tag": "徒勞",
+          "metric": "47%",
+          "icon": "sparkles",
+          "trend": "down"
+        },
+        {
+          "label": "硬換旗艦模型",
+          "sub": "拉高 API 成本也繞不過網頁認證門檻",
+          "tag": "高成本",
+          "metric": "63%",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "公司後台驗證",
+          "sub": "一進企業系統就跳出掃碼與身分確認頁",
+          "tag": "阻斷",
+          "metric": "5 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "批發網站中斷",
+          "sub": "跨頁查價跑沒兩頁，登入過期直接報錯",
+          "tag": "中斷",
+          "metric": "5 Forks",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "調詞不如通登入",
+      "callout_body": "公司後台與批發站全綁驗證，狀態中斷就全白忙",
+      "code_lines": [
+        "# 常見自動化中斷現場",
+        "開啟採購後台 -> 跳出掃碼驗證 -> 腳本暫停等待人工"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "question",
+      "clauses": [
+        "更煩的是什麼，以前那些瀏覽器代理一啟動",
+        "就會直接搶走你眼前的視窗",
+        "滑鼠自己亂飄、鍵盤也不能打字",
+        "你只能在螢幕前乾瞪眼",
+        "萬一同時要查 15 個商品頁",
+        "單線程一個個排隊點",
+        "等它跑完我都自己整理好了"
+      ],
+      "spoken_clauses": [
+        "更煩的是什麼，以前那些瀏覽器代理一啟動",
+        "就會直接搶走你眼前的視窗",
+        "滑鼠自己亂飄、鍵盤也不能打字",
+        "你只能在螢幕前乾瞪眼",
+        "萬一同時要查十五個商品頁",
+        "單線程一個個排隊點",
+        "等它跑完我都自己整理好了"
+      ],
+      "spoken_paragraph": "更煩的是什麼？以前那些瀏覽器代理一啟動，就會直接搶走你眼前的視窗，滑鼠自己亂飄、鍵盤也不能打字，你只能在螢幕前乾瞪眼！萬一同時要查十五個商品頁，單線程一個個排隊點，等它跑完我都自己整理好了。",
+      "visual_title": "傳統代理搶桌面又單線程",
+      "visual_subtitle": "滑鼠被綁架不能工作，15 個商品得逐頁排隊點",
+      "badge_text": "15 頁單線程瓶頸",
+      "nodes": [
+        {
+          "label": "搶佔主螢幕",
+          "sub": "代理啟動就接管視窗，完全無法切回辦",
+          "tag": "幹擾",
+          "metric": "63%",
+          "icon": "cursor",
+          "trend": "down"
+        },
+        {
+          "label": "滑鼠鍵盤失控",
+          "sub": "遊標自己亂飄不能打字，只能坐在螢幕",
+          "tag": "痛點",
+          "metric": "5 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "單線程排隊點",
+          "sub": "15 個商品頁逐個載入，等跑完不如自己",
+          "tag": "低效",
+          "metric": "15 頁串行",
+          "icon": "layers",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "搶焦點效率更低",
+      "callout_body": "佔住主畫面又只能單頁排隊，實戰體感反而更慢",
+      "code_lines": [
+        "# 傳統單線程接管桌面模式",
+        "for item in items[1..15]: hijack_cursor(); wait_page_load()"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "我平常每天都在混用 Claude Code 跟 Codex",
+        "這次直接把 Ego Lite v2.3.0 裝起來跑實戰",
+        "它免費開源，在 GitHub 累積了 1,570 個 Fork",
+        "最吸引我的點是它能直接接上現有工具鏈"
+      ],
+      "spoken_clauses": [
+        "我平常每天都在混用Claude Code跟Codex",
+        "這次直接把Ego Lite兩點三點零版裝起來跑實戰",
+        "它免費開源，在GitHub累積了一千五百七十個Fork",
+        "最吸引我的點是它能直接接上現有工具鏈"
+      ],
+      "spoken_paragraph": "我平常每天都在混用Claude Code跟Codex，這次直接把Ego Lite兩點三點零版裝起來跑實戰。它免費開源，在GitHub累積了一千五百七十個Fork，最吸引我的點是它能直接接上現有工具鏈。",
+      "visual_title": "Ego Lite v2.3.0 實測規格",
+      "visual_subtitle": "免費開源零門檻，無縫接軌現有 AI 開發工具鏈",
+      "badge_text": "v2.3.0 免費開源",
+      "nodes": [
+        {
+          "label": "最新v2.3.0",
+          "sub": "官方最新正式版本，指令支援與穩定度",
+          "tag": "版本",
+          "metric": "v2.3.0",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "免費開源架構",
+          "sub": "累積 1,570 個 Fork，免付費就能直接",
+          "tag": "開源",
+          "metric": "1,570 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "串接Claude",
+          "sub": "讓日常主力 Claude Code 直接操控已",
+          "tag": "整合",
+          "metric": "2 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "串接Codex",
+          "sub": "同步相容 Codex 代理，沿用你最順手的",
+          "tag": "整合",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "現有工具鏈直連",
+      "callout_body": "不用推翻原本習慣，直接串起 Claude Code 與 Codex",
+      "code_lines": [
+        "Release: v2.3.0 (2026-12-08)",
+        "citrolabs/ego-lite | 27,993 Stars | 1,570 Forks"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "為了不講空話",
+        "這集我直接設計一個電商品牌日常補貨的",
+        "真實案例，假設你手上有一份 15 項商品清單",
+        "每天得先登入批發商網站查最新進貨價",
+        "再切回自家後台核對現有庫存",
+        "最後整理價差警示表並把確認品項回填進表單"
+      ],
+      "spoken_clauses": [
+        "為了不講空話",
+        "這集我直接設計一個電商品牌日常補貨的",
+        "真實案例，假設你手上有一份十五項商品清單",
+        "每天得先登入批發商網站查最新進貨價",
+        "再切回自家後台核對現有庫存",
+        "最後整理價差警示表並把確認品項回填進表單"
+      ],
+      "spoken_paragraph": "為了不講空話，這集我直接設計一個電商品牌日常補貨的真實案例！假設你手上有一份十五項商品清單，每天得先登入批發商網站查最新進貨價，再切回自家後台核對現有庫存。最後整理價差警示表並把確認品項回填進表單。",
+      "visual_title": "電商日常補貨實戰案例",
+      "visual_subtitle": "15 項商品跨站查價核庫存，自動整理並回填表單",
+      "badge_text": "15 項商品跨站巡檢",
+      "nodes": [
+        {
+          "label": "15項商品清單",
+          "sub": "鎖定每日必查的熱銷品項，作為巡檢任",
+          "tag": "輸入",
+          "metric": "15 項品目",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "批發商查進價",
+          "sub": "登入批發採購網站，即時抓取最新進貨",
+          "tag": "步驟1",
+          "metric": "2 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自家後台核庫存",
+          "sub": "切換電商倉管後台，核對每款商品現有",
+          "tag": "步驟2",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "價差表與回填",
+          "sub": "整理價差警示表，把確認品項自動回填",
+          "tag": "步驟3",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "全流程自動跑通",
+      "callout_body": "從跨站比價、核對庫存到回填補貨單一次串起來",
+      "code_lines": [
+        "# 每日補貨巡檢工作流",
+        "15 項清單 -> 批發站查價 -> 自家後台核庫存 -> 價差表單回填"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "接下來前半段，我會先用白話拆解 Ego Lite",
+        "到底怎麼突破登入限制",
+        "接著帶你從環境安裝開始",
+        "一路把這套補貨流程跑通",
+        "再深入聊駕馭代理的四大基本功",
+        "還有怎麼結合 Skills 跟排程讓它每天自己跑"
+      ],
+      "spoken_clauses": [
+        "接下來前半段，我會先用白話拆解Ego Lite",
+        "到底怎麼突破登入限制",
+        "接著帶你從環境安裝開始",
+        "一路把這套補貨流程跑通",
+        "再深入聊駕馭代理的四大基本功",
+        "還有怎麼結合Skills跟排程讓它每天自己跑"
+      ],
+      "spoken_paragraph": "接下來前半段，我會先用白話拆解Ego Lite到底怎麼突破登入限制，接著帶你從環境安裝開始，一路把這套補貨流程跑通！再深入聊駕馭代理的四大基本功，還有怎麼結合Skills跟排程讓它每天自己跑。",
+      "visual_title": "前半段實戰攻略路線圖",
+      "visual_subtitle": "從原理解析到環境安裝，帶你跑通每日自動補貨",
+      "badge_text": "上半場核心章節",
+      "nodes": [
+        {
+          "label": "突破登入原理",
+          "sub": "白話拆解如何共享憑證，徹底甩開反覆",
+          "tag": "原理",
+          "metric": "2 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "環境安裝實戰",
+          "sub": "從一行安裝到跑通補貨流程，完整實測",
+          "tag": "實作",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "代理四大心法",
+          "sub": "深入聊駕馭瀏覽器代理不翻車的四大基",
+          "tag": "進階",
+          "metric": "4 大基本功",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skills排程",
+          "sub": "結合 Skills 與定時排程，每天自動完",
+          "tag": "自動化",
+          "metric": "1 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "步步實測不空談",
+      "callout_body": "先懂突破原理再動手裝好，最後接上排程每天自跑",
+      "code_lines": [
+        "01 突破登入原理 -> 02 環境安裝與暖身",
+        "03 補貨實戰跑通 -> 04 四大基本功 + Skills 排程"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "網頁自動化為何總卡關",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "後半段我還會拿它跟 Claude Code",
+        "Codex 還有 Grok Bot 客觀比對分工與成本",
+        "再幫你避開三個我實測踩過的新手大地雷",
+        "最後送你一份五步上手清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "後半段我還會拿它跟Claude Code",
+        "Codex還有Grok Bot客觀比對分工與成本",
+        "再幫你避開三個我實測踩過的新手大地雷",
+        "最後送你一份五步上手清單",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "後半段我還會拿它跟Claude Code、Codex還有Grok Bot客觀比對分工與成本，再幫你避開三個我實測踩過的新手大地雷。最後送你一份五步上手清單！準備好了嗎？那我們直接開始！",
+      "visual_title": "後半段對比避坑與清單",
+      "visual_subtitle": "橫向拆解主流工具分工，避開三個實測踩坑地雷",
+      "badge_text": "下半場實戰收斂",
+      "nodes": [
+        {
+          "label": "Ego Lite 原理",
+          "sub": "先別被底層技術名詞嚇到！你可以把",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Ego Lite 安裝",
+          "sub": "很多人聽到要裝瀏覽器自動化工具",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭代理四大基本",
+          "sub": "很多人跑完第一次 Demo 很興奮，結",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "Skills 自動排程",
+          "sub": "上一章我們把 15 項商品的補貨規則",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "避坑完直接上手",
+      "callout_body": "看清工具定位與成本差異，照五步清單就能開工",
+      "code_lines": [
+        "05 生態橫向對比 (Claude Code / Codex / Grok Bot)",
+        "06 三大實測新手地雷 -> 07 五步快速上手清單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "先別被底層技術名詞嚇到",
+        "你可以把 Ego Lite",
+        "想成幫助理多配一副公司門禁卡",
+        "讓他不用每次都在櫃檯重換訪客證",
+        "直接坐進獨立隔間裡平行處理好幾份表單",
+        "而且全程完全不會干擾你原本的桌面跟滑鼠"
+      ],
+      "spoken_clauses": [
+        "先別被底層技術名詞嚇到",
+        "你可以把Ego Lite",
+        "想成幫助理多配一副公司門禁卡",
+        "讓他不用每次都在櫃檯重換訪客證",
+        "直接坐進獨立隔間裡平行處理好幾份表單",
+        "而且全程完全不會干擾你原本的桌面跟滑鼠"
+      ],
+      "spoken_paragraph": "先別被底層技術名詞嚇到！你可以把Ego Lite想成幫助理多配一副公司門禁卡，讓他不用每次都在櫃檯重換訪客證，直接坐進獨立隔間裡平行處理好幾份表單，而且全程完全不會干擾你原本的桌面跟滑鼠！",
+      "visual_title": "一副門禁卡與獨立隔間",
+      "visual_subtitle": "助理免換訪客證直進工位，平行幹活不搶滑鼠",
+      "badge_text": "白話架構比喻",
+      "nodes": [
+        {
+          "label": "公司門禁卡",
+          "sub": "直接配發已驗證權限，不用每次櫃檯換",
+          "tag": "比喻1",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "獨立工作隔間",
+          "sub": "讓代理待在隔離空間裡，同時平行處理",
+          "tag": "比喻2",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "主桌面零幹擾",
+          "sub": "全程完全不碰你原本的視窗跟滑鼠，互",
+          "tag": "體驗",
+          "metric": "27,993 ★",
+          "icon": "cursor",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不幹擾主桌面",
+      "callout_body": "共享登入權限又切出獨立空間，人機各自平行作業",
+      "code_lines": [
+        "# Ego Lite 核心模型",
+        "公司門禁卡(登入態) + 獨立隔間(平行分頁) = 主桌面零干擾"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "這句比喻裡的第一個關鍵",
+        "就是共享已登入狀態",
+        "以前自動化工具每次跑",
+        "都是開一個全新無痕分頁",
+        "你的帳號密碼跟登入憑證全都沒帶進去",
+        "Ego Lite，卻能直接承接你原本登入好的瀏覽器環境",
+        "一打開就能動手做事"
+      ],
+      "spoken_clauses": [
+        "這句比喻裡的第一個關鍵",
+        "就是共享已登入狀態",
+        "以前自動化工具每次跑",
+        "都是開一個全新無痕分頁",
+        "你的帳號密碼跟登入憑證全都沒帶進去",
+        "Ego Lite，卻能直接承接你原本登入好的瀏覽器環境",
+        "一打開就能動手做事"
+      ],
+      "spoken_paragraph": "這句比喻裡的第一個關鍵，就是共享已登入狀態。以前自動化工具每次跑，都是開一個全新無痕分頁，你的帳號密碼跟登入憑證全都沒帶進去！Ego Lite卻能直接承接你原本登入好的瀏覽器環境，一打開就能動手做事。",
+      "visual_title": "關鍵一：共享已登入狀態",
+      "visual_subtitle": "告別無痕空白分頁，直接沿用現成瀏覽器憑證",
+      "badge_text": "核心機制 1/3",
+      "nodes": [
+        {
+          "label": "傳統無痕分頁",
+          "sub": "每次啟動都是全新無痕頁，帳密憑證全",
+          "tag": "舊痛點",
+          "metric": "1 Forks",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "沿用現有環境",
+          "sub": "直接承接你原本登入好的瀏覽器工作狀",
+          "tag": "新架構",
+          "metric": "27,993 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "開啟即能辦事",
+          "sub": "省去反覆登入流程，代理一打開就能動",
+          "tag": "提速",
+          "metric": "1,570 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開頁即刻開工",
+      "callout_body": "不再重啟乾淨無痕環境，直接沿用你的有效工作階段",
+      "code_lines": [
+        "# 傳統工具: Fresh Incognito Tab (帳號憑證全清空)",
+        "# Ego Lite: Shared Logged-in Browser State (直接開工)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "你想想看這差多少",
+        "我們平常工作用的 ERP、電商後台或批發採購網",
+        "幾乎全都綁著手機驗證碼跟防機器人檢查",
+        "現在它拿著你已經驗證過的門禁卡",
+        "不用每次都在大廳重過安檢門",
+        "自然能直接進到真正的業務頁面裡"
+      ],
+      "spoken_clauses": [
+        "你想想看這差多少",
+        "我們平常工作用的ERP、電商後台或批發採購網",
+        "幾乎全都綁著手機驗證碼跟防機器人檢查",
+        "現在它拿著你已經驗證過的門禁卡",
+        "不用每次都在大廳重過安檢門",
+        "自然能直接進到真正的業務頁面裡"
+      ],
+      "spoken_paragraph": "你想想看這差多少？我們平常工作用的ERP、電商後台或批發採購網，幾乎全都綁著手機驗證碼跟防機器人檢查。現在它拿著你已經驗證過的門禁卡，不用每次都在大廳重過安檢門，自然能直接進到真正的業務頁面裡。",
+      "visual_title": "直通高防禦企業業務頁",
+      "visual_subtitle": "免過重複安檢門，順暢操作 ERP 與採購後台",
+      "badge_text": "高驗證場景實測",
+      "nodes": [
+        {
+          "label": "企業ERP系統",
+          "sub": "內部系統驗證嚴格，沿用登入態才能穩",
+          "tag": "場景",
+          "metric": "27,993 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "電商管理後台",
+          "sub": "查庫存與核單都綁驗證碼，不再反覆被",
+          "tag": "場景",
+          "metric": "1,570 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "批發採購網站",
+          "sub": "避開防機器人檢查阻擋，順暢抓取最新",
+          "tag": "場景",
+          "metric": "47%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "跳過重複安檢",
+          "sub": "不用每次在大廳重過安檢門，直進真正",
+          "tag": "效益",
+          "metric": "63%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省下安檢攔截",
+      "callout_body": "已驗證狀態直達內部系統，避開手機驗證反覆卡死",
+      "code_lines": [
+        "# 適用高防禦業務網站",
+        "ERP / 電商後台 / 批發採購網 -> 沿用已驗證憑證直達業務頁"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "第二個關鍵，就是我剛剛說的獨立隔間",
+        "官方實測給出的能力非常誇張",
+        "它可以讓 Claude Code 或 Codex",
+        "同時平行跑超過 100 個網頁自動化任務",
+        "每個任務各自待在隔離空間裡讀寫網頁",
+        "互不幹擾也不搶焦點"
+      ],
+      "spoken_clauses": [
+        "第二個關鍵，就是我剛剛說的獨立隔間",
+        "官方實測給出的能力非常誇張",
+        "它可以讓Claude Code或Codex",
+        "同時平行跑超過一百個網頁自動化任務",
+        "每個任務各自待在隔離空間裡讀寫網頁",
+        "互不幹擾也不搶焦點"
+      ],
+      "spoken_paragraph": "第二個關鍵，就是我剛剛說的獨立隔間！官方實測給出的能力非常誇張，它可以讓Claude Code或Codex同時平行跑超過一百個網頁自動化任務。每個任務各自待在隔離空間裡讀寫網頁，互不幹擾也不搶焦點。",
+      "visual_title": "關鍵二：100+ 任務平行跑",
+      "visual_subtitle": "獨立隔間同步讀寫網頁，互不幹擾且不搶焦點",
+      "badge_text": "官方實測 100+ 併發",
+      "nodes": [
+        {
+          "label": "100+任務平行",
+          "sub": "官方實測可同時平行跑超過 100 個自動",
+          "tag": "併發",
+          "metric": "100+ 同時跑",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "隔離執行空間",
+          "sub": "每個任務各自待在獨立隔間讀寫，彼此",
+          "tag": "隔離",
+          "metric": "47%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "雙主力代理支援",
+          "sub": "完整支援 Claude Code 與 Codex 同步",
+          "tag": "生態",
+          "metric": "63%",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "全程不搶焦點",
+          "sub": "大量網頁作業背景同步推進，不幹擾你",
+          "tag": "體驗",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高併發零幹擾",
+      "callout_body": "Claude Code 或 Codex 可同時派發百個隔離網頁任務",
+      "code_lines": [
+        "# 官方 Real-World Bench 併發架構",
+        "Claude Code / Codex -> Ego Lite -> 100+ Parallel Tasks"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "這對實際工作的體感差太多了",
+        "以前查 15 個商品的進貨價",
+        "你得看著畫面一頁一頁點",
+        "中間還不能切視窗回 Slack",
+        "現在你把清單丟出去",
+        "15 個隔間同步幫你查",
+        "你在主畫面照樣開會回信",
+        "回來結果就已經整理好了"
+      ],
+      "spoken_clauses": [
+        "這對實際工作的體感差太多了",
+        "以前查十五個商品的進貨價",
+        "你得看著畫面一頁一頁點",
+        "中間還不能切視窗回Slack",
+        "現在你把清單丟出去",
+        "十五個隔間同步幫你查",
+        "你在主畫面照樣開會回信",
+        "回來結果就已經整理好了"
+      ],
+      "spoken_paragraph": "這對實際工作的體感差太多了！以前查十五個商品的進貨價，你得看著畫面一頁一頁點，中間還不能切視窗回Slack。現在你把清單丟出去，十五個隔間同步幫你查，你在主畫面照樣開會回信，回來結果就已經整理好了。",
+      "visual_title": "15 頁同步查照常回 Slack",
+      "visual_subtitle": "清單一丟同步啟動，你開會回信回來直接看結果",
+      "badge_text": "15 隔間同步查詢",
+      "nodes": [
+        {
+          "label": "15隔間同步查",
+          "sub": "清單一丟立刻同步啟動 15 個隔間，速",
+          "tag": "平行",
+          "metric": "15 頁同步",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "照常回Slack",
+          "sub": "再也不會被鎖死在瀏覽器前，隨時切回",
+          "tag": "協作",
+          "metric": "63%",
+          "icon": "slack",
+          "trend": "up"
+        },
+        {
+          "label": "開會回信兩不誤",
+          "sub": "主畫面繼續開會跟回信，回來結果已幫",
+          "tag": "解放",
+          "metric": "5 ★",
+          "icon": "gmail",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拿回專注時間",
+      "callout_body": "不再盯著進度條乾等，人機真正分工平行推進",
+      "code_lines": [
+        "# 15 項商品查價體感對比",
+        "舊法: 盯著畫面 1 頁頁點 | 新法: 15 隔間同步查 + 主畫面照常辦公"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且從底層效率來看",
+        "它不只快，還幫你省錢",
+        "官方基準測試強調跑得更快",
+        "失敗率更低、耗用的 Token 更少",
+        "道理其實很直覺",
+        "代理省掉在登入頁反覆試錯跟重新載入的步驟",
+        "自然就不會一直浪費上下文跟 API 額度"
+      ],
+      "spoken_clauses": [
+        "而且從底層效率來看",
+        "它不只快，還幫你省錢",
+        "官方基準測試強調跑得更快",
+        "失敗率更低、耗用的Token更少",
+        "道理其實很直覺",
+        "代理省掉在登入頁反覆試錯跟重新載入的步驟",
+        "自然就不會一直浪費上下文跟API額度"
+      ],
+      "spoken_paragraph": "而且從底層效率來看，它不只快，還幫你省錢！官方基準測試強調跑得更快、失敗率更低、耗用的Token更少。道理其實很直覺，代理省掉在登入頁反覆試錯跟重新載入的步驟，自然就不會一直浪費上下文跟API額度。",
+      "visual_title": "不只更快還省 Token 額度",
+      "visual_subtitle": "少掉登入頁反覆試錯，降低失敗率與 API 開銷",
+      "badge_text": "Real-World Bench 實",
+      "nodes": [
+        {
+          "label": "執行速度更快",
+          "sub": "省去反覆登入與重載步驟，任務跑完明",
+          "tag": "速度",
+          "metric": "63%",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "任務失敗更低",
+          "sub": "不再半途被驗證攔截，自動化成功率大",
+          "tag": "穩定",
+          "metric": "5 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "Token耗用低",
+          "sub": "少掉在登入頁反覆試錯，大幅節省上下",
+          "tag": "節流",
+          "metric": "5 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "守住API額度",
+          "sub": "每一分額度都花在真正的抓資料與整理",
+          "tag": "成本",
+          "metric": "2 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省時降錯又省錢",
+      "callout_body": "避開登入重試的無效迴圈，直接守住上下文與費用",
+      "code_lines": [
+        "# 官方 Real-World Bench 三大實證指標",
+        "Faster runs | Fewer failures | Fewer tokens"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "第三個我很在意的點",
+        "是它碰上網頁小變動時會自己修錯",
+        "寫過傳統爬蟲的人都懂",
+        "對方網站只要改個按鈕位置",
+        "整個腳本就直接報錯掛掉",
+        "但 Ego Lite 搭配 AI 代理",
+        "會即時讀懂當前畫面結構",
+        "點不到就自己換路走"
+      ],
+      "spoken_clauses": [
+        "第三個我很在意的點",
+        "是它碰上網頁小變動時會自己修錯",
+        "寫過傳統爬蟲的人都懂",
+        "對方網站只要改個按鈕位置",
+        "整個腳本就直接報錯掛掉",
+        "但Ego Lite搭配AI代理",
+        "會即時讀懂當前畫面結構",
+        "點不到就自己換路走"
+      ],
+      "spoken_paragraph": "第三個我很在意的點，是它碰上網頁小變動時會自己修錯。寫過傳統爬蟲的人都懂，對方網站只要改個按鈕位置，整個腳本就直接報錯掛掉！但Ego Lite搭配AI代理，會即時讀懂當前畫面結構，點不到就自己換路走。",
+      "visual_title": "關鍵三：網頁改版會自癒",
+      "visual_subtitle": "即時讀懂頁面結構，按鈕移位也能自己換路走",
+      "badge_text": "核心機制 3/3",
+      "nodes": [
+        {
+          "label": "傳統爬蟲易斷",
+          "sub": "網站只要微調按鈕位置，固定腳本立刻",
+          "tag": "痛點",
+          "metric": "5 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "即時讀懂畫面",
+          "sub": "搭配 AI 代理即時判讀當前頁面結構",
+          "tag": "語意",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "受阻自動換路",
+          "sub": "碰上網頁小變動點不到時，自己會改找",
+          "tag": "自癒",
+          "metric": "2 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別脆弱舊爬蟲",
+      "callout_body": "不再寫死元素座標，靠 AI 即時判讀畫面完成操作",
+      "code_lines": [
+        "# 傳統爬蟲: 按鈕位置一改 -> 腳本立刻報錯掛掉",
+        "# Ego Lite + AI 代理: 即時讀懂畫面結構 -> 點不到自動換路"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "至於系統相容性先幫大家確認好",
+        "目前官方版本原生支援 macOS 跟 Windows",
+        "Linux 則排在官方開發路線圖裡",
+        "開源社群也已經有熱心開發者做出非官方的",
+        "Linux 與 WSL 方案",
+        "原理通了，馬上來裝起來實測"
+      ],
+      "spoken_clauses": [
+        "至於系統相容性先幫大家確認好",
+        "目前官方版本原生支援macOS跟Windows",
+        "Linux則排在官方開發路線圖裡",
+        "開源社群也已經有熱心開發者做出非官方的",
+        "Linux與WSL方案",
+        "原理通了，馬上來裝起來實測"
+      ],
+      "spoken_paragraph": "至於系統相容性先幫大家確認好，目前官方版本原生支援macOS跟Windows，Linux則排在官方開發路線圖裡，開源社群也已經有熱心開發者做出非官方的Linux與WSL方案。原理通了，馬上來裝起來實測！",
+      "visual_title": "跨系統相容性一次看清",
+      "visual_subtitle": "原生支援雙桌面系統，Linux 有開源社群方案",
+      "badge_text": "macOS / Win 原生支援",
+      "nodes": [
+        {
+          "label": "macOS原生版",
+          "sub": "官方原生支援蘋果電腦，安裝與執行最",
+          "tag": "官方",
+          "metric": "5 Forks",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "Win原生支援",
+          "sub": "官方直接支援 Windows 桌面環境，主",
+          "tag": "官方",
+          "metric": "2 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "Linux路線圖",
+          "sub": "官方已將 Linux 排進開發路線圖，持續",
+          "tag": "規劃",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "社群WSL方案",
+          "sub": "社群開發者已推出 ego-lite-linux",
+          "tag": "社群",
+          "metric": "5 ★ 開源",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "主流系統皆可玩",
+      "callout_body": "官方覆蓋雙桌面平台，Linux 用戶也有開源橋接可跑",
+      "code_lines": [
+        "# 官方原生: macOS & Windows (Linux on roadmap)",
+        "git clone https://github.com/iagogfe/ego-lite-linux.git"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Ego Lite, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "excited",
+      "clauses": [
+        "很多人聽到要裝瀏覽器自動化工具",
+        "腦中馬上浮現裝驅動",
+        "對版本號、寫一堆設定檔的惡夢",
+        "別緊張，Ego Lite 的安裝流程比你想的簡單非常多",
+        "不管是 macOS 還是 Windows",
+        "基本上一行指令就能搞定大半"
+      ],
+      "spoken_clauses": [
+        "很多人聽到要裝瀏覽器自動化工具",
+        "腦中馬上浮現裝驅動",
+        "對版本號、寫一堆設定檔的惡夢",
+        "別緊張，Ego Lite的安裝流程比你想的簡單非常多",
+        "不管是macOS還是Windows",
+        "基本上一行指令就能搞定大半"
+      ],
+      "spoken_paragraph": "很多人聽到要裝瀏覽器自動化工具，腦中馬上浮現裝驅動、對版本號、寫一堆設定檔的惡夢。別緊張！Ego Lite的安裝流程比你想的簡單非常多，不管是macOS還是Windows，基本上一行指令就能搞定大半。",
+      "visual_title": "一行指令告別環境惡夢",
+      "visual_subtitle": "免對驅動版本號，雙系統一行指令就能起跑",
+      "badge_text": "零繁瑣設定檔",
+      "nodes": [
+        {
+          "label": "免裝複雜驅動",
+          "sub": "告別手動下載驅動與檢查版本號相衝的",
+          "tag": "省事",
+          "metric": "2 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "免寫繁瑣設定",
+          "sub": "不必手寫一堆環境組態檔，預設開箱即",
+          "tag": "精簡",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "一行指令裝妥",
+          "sub": "不管 macOS 或 Windows，一行指令搞",
+          "tag": "極速",
+          "metric": "1 行起跑",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "安裝門檻大幅降",
+      "callout_body": "省去環境除錯與驅動衝突，把時間留給業務實戰",
+      "code_lines": [
+        "# 免手動裝驅動、免對版本號、免手寫長設定檔",
+        "npx skills add citrolabs/ego-lite"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "官方有兩種最順手的裝法",
+        "第一種是開終端機執行",
+        "npx skills add citrolabs/ego-lite",
+        "自動掛好技能包",
+        "第二種更省事，直接請 Claude Code",
+        "或 Codex 照官方教學幫你裝完"
+      ],
+      "spoken_clauses": [
+        "官方有兩種最順手的裝法",
+        "第一種是開終端機執行",
+        "NPX skills add citrolabs、ego lite",
+        "自動掛好技能包",
+        "第二種更省事，直接請Claude Code",
+        "或Codex照官方教學幫你裝完"
+      ],
+      "spoken_paragraph": "官方有兩種最順手的裝法！第一種是開終端機執行NPX skills add citrolabs、ego lite，自動掛好技能包。第二種更省事，直接請Claude Code或Codex照官方教學幫你裝完！",
+      "visual_title": "兩種最順手的安裝路線",
+      "visual_subtitle": "終端機一行安裝，或直接丟給 AI 代理全權代勞",
+      "badge_text": "2 種官方推薦裝法",
+      "nodes": [
+        {
+          "label": "終端機一行裝",
+          "sub": "執行 npx skills add 指令，自動掛好",
+          "tag": "方法1",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Claude代裝",
+          "sub": "直接把官方教學貼給 Claude Code，請",
+          "tag": "方法2",
+          "metric": "1 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex代安裝",
+          "sub": "同樣能交給 Codex 照文件自動裝好，完",
+          "tag": "方法2",
+          "metric": "1 Forks",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不會指令也能裝",
+      "callout_body": "熟指令直接跑 npx，想省事就請代理照教學全自動裝",
+      "code_lines": [
+        "npx skills add citrolabs/ego-lite",
+        "Set up ego lite for me: https://github.com/citrolabs/ego-lite"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝完之後先別急著衝去跑大任務",
+        "我習慣先做一個 10 秒的小暖身",
+        "直接叫代理跑一段簡單的 ego-browser 指令",
+        "例如去讀取某個公開頁面的標題",
+        "只要它順利回傳結果",
+        "就代表瀏覽器跟代理之間的橋樑已經完全打通"
+      ],
+      "spoken_clauses": [
+        "裝完之後先別急著衝去跑大任務",
+        "我習慣先做一個十秒的小暖身",
+        "直接叫代理跑一段簡單的ego browser指令",
+        "例如去讀取某個公開頁面的標題",
+        "只要它順利回傳結果",
+        "就代表瀏覽器跟代理之間的橋樑已經完全打通"
+      ],
+      "spoken_paragraph": "裝完之後先別急著衝去跑大任務，我習慣先做一個十秒的小暖身！直接叫代理跑一段簡單的ego browser指令，例如去讀取某個公開頁面的標題。只要它順利回傳結果，就代表瀏覽器跟代理之間的橋樑已經完全打通。",
+      "visual_title": "10 秒小暖身驗證連線",
+      "visual_subtitle": "先讀公開頁面標題，確認代理與瀏覽器橋樑打通",
+      "badge_text": "10 秒快速測試",
+      "nodes": [
+        {
+          "label": "10秒暖身測試",
+          "sub": "裝完先跑輕量檢驗再衝大任務，排錯最",
+          "tag": "習慣",
+          "metric": "10 秒完成",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "跑公開頁指令",
+          "sub": "叫代理執行 ego-browser 指令讀取公",
+          "tag": "動作",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "確認橋樑打通",
+          "sub": "只要順利回傳標題，代表代理與瀏覽器",
+          "tag": "驗收",
+          "metric": "27,993 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "小測通過再開工",
+      "callout_body": "用單頁讀取驗證通道暢通，避免大任務半途報錯",
+      "code_lines": [
+        "ego-browser open example.com and tell me the page title",
+        "# 成功回傳頁面標題 -> 瀏覽器與代理橋樑已完全打通"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "確認連線正常後",
+        "我們直接切進這集的電商補貨實戰上半場",
+        "先在你的瀏覽器裡",
+        "照平常習慣登入好兩邊網站",
+        "一邊是常叫貨的批發商採購後台",
+        "另一邊是自家電商倉庫管理頁",
+        "只要登入一次，待會代理就能直接沿用這個狀態"
+      ],
+      "spoken_clauses": [
+        "確認連線正常後",
+        "我們直接切進這集的電商補貨實戰上半場",
+        "先在你的瀏覽器裡",
+        "照平常習慣登入好兩邊網站",
+        "一邊是常叫貨的批發商採購後台",
+        "另一邊是自家電商倉庫管理頁",
+        "只要登入一次，待會代理就能直接沿用這個狀態"
+      ],
+      "spoken_paragraph": "確認連線正常後，我們直接切進這集的電商補貨實戰上半場！先在你的瀏覽器裡，照平常習慣登入好兩邊網站：一邊是常叫貨的批發商採購後台，另一邊是自家電商倉庫管理頁。只要登入一次，待會代理就能直接沿用這個狀態。",
+      "visual_title": "補貨實戰：一次雙邊登入",
+      "visual_subtitle": "手動登入批發站與自家倉管，交給代理無縫接手",
+      "badge_text": "一次登入全程沿用",
+      "nodes": [
+        {
+          "label": "登入批發採購站",
+          "sub": "照平常習慣登入常叫貨的批發商網站",
+          "tag": "站點A",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "登入自家倉管頁",
+          "sub": "同步開啟自家電商倉庫管理後台，保持",
+          "tag": "站點B",
+          "metric": "27,993 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "代理無縫沿用",
+          "sub": "兩邊登入憑證全部保留，待會直接由代",
+          "tag": "交接",
+          "metric": "1,570 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人先開門代理幹活",
+      "callout_body": "你只需照習慣登入一次，後續跨站查驗全由代理接力",
+      "code_lines": [
+        "# 分頁 1: 已登入批發商採購後台 (最新進貨價來源)",
+        "# 分頁 2: 已登入自家電商倉庫管理頁 (現有庫存來源)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "接著我把今天要巡檢的 15",
+        "項熱銷商品清單整理成一份乾淨表格",
+        "裡面只放三個必要欄位",
+        "商品編號、上次進貨價跟安全庫存量",
+        "記住，起手清單準備得越俐落",
+        "代理待會去跨站核對的時候就越不容易抓錯品項"
+      ],
+      "spoken_clauses": [
+        "接著我把今天要巡檢的十五",
+        "項熱銷商品清單整理成一份乾淨表格",
+        "裡面只放三個必要欄位",
+        "商品編號、上次進貨價跟安全庫存量",
+        "記住，起手清單準備得越俐落",
+        "代理待會去跨站核對的時候就越不容易抓錯品項"
+      ],
+      "spoken_paragraph": "接著我把今天要巡檢的十五項熱銷商品清單整理成一份乾淨表格，裡面只放三個必要欄位：商品編號、上次進貨價跟安全庫存量。記住！起手清單準備得越俐落，代理待會去跨站核對的時候就越不容易抓錯品項。",
+      "visual_title": "打造精簡 3 欄商品清單",
+      "visual_subtitle": "15 項熱銷品只留 3 欄，讓代理精準核對不抓錯",
+      "badge_text": "3 欄位精簡結構",
+      "nodes": [
+        {
+          "label": "商品編號欄位",
+          "sub": "鎖定唯一品項識別碼，防止跨站比對認",
+          "tag": "欄位1",
+          "metric": "27,993 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "上次進貨單價",
+          "sub": "記錄上次採購成本，方便待會直接算出",
+          "tag": "欄位2",
+          "metric": "1,570 Forks",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "安全庫存門檻",
+          "sub": "設好最低安全庫存水位，自動判定缺貨",
+          "tag": "欄位3",
+          "metric": "47%",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "俐落降低誤差",
+          "sub": "15 項起手清單越乾淨，代理跨站查詢越",
+          "tag": "心法",
+          "metric": "15 項精簡",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輸入乾淨結果才準",
+      "callout_body": "剔除多餘雜訊欄位，跨站核對才不會比錯品項",
+      "code_lines": [
+        "sku_id,last_unit_cost,safety_stock",
+        "SKU-1001,240,50",
+        "# 共整理 15 項今日必巡熱銷商品"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "現在把這份 15 項清單交給 Claude Code",
+        "請它透過 Ego Lite 分頭去查",
+        "指示寫得越直白越好",
+        "一邊平行開啟批發站查最新單價",
+        "一邊進自家後台讀目前剩餘庫存",
+        "全部抓回來之後算好價差跟缺貨量"
+      ],
+      "spoken_clauses": [
+        "現在把這份十五項清單交給Claude Code",
+        "請它透過Ego Lite分頭去查",
+        "指示寫得越直白越好",
+        "一邊平行開啟批發站查最新單價",
+        "一邊進自家後台讀目前剩餘庫存",
+        "全部抓回來之後算好價差跟缺貨量"
+      ],
+      "spoken_paragraph": "現在把這份十五項清單交給Claude Code，請它透過Ego Lite分頭去查！指示寫得越直白越好：一邊平行開啟批發站查最新單價，一邊進自家後台讀目前剩餘庫存，全部抓回來之後算好價差跟缺貨量。",
+      "visual_title": "派工給 Claude 平行查核",
+      "visual_subtitle": "直白下達跨站任務，同步查價核庫存並算出缺口",
+      "badge_text": "雙線平行開跑",
+      "nodes": [
+        {
+          "label": "直白派發任務",
+          "sub": "把 15 項清單交給 Claude Code，口語",
+          "tag": "指揮",
+          "metric": "1,570 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "平行查批發單價",
+          "sub": "透過 Ego Lite 平行開啟批發站，抓取",
+          "tag": "支線A",
+          "metric": "47%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "同步讀自家庫存",
+          "sub": "另一線進入自家倉庫後台，讀出目前剩",
+          "tag": "支線B",
+          "metric": "63%",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "自動算價差缺口",
+          "sub": "資料全部抓回後自動比對，算出價差與",
+          "tag": "產出",
+          "metric": "5 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "指示直白威力最大",
+      "callout_body": "不用寫複雜腳本，講清雙站目標就能自動算出價差",
+      "code_lines": [
+        "# 交給 Claude Code + Ego Lite 的口語派工",
+        "讀 15 項清單 -> 平行查批發站最新價 + 自家後台庫存 -> 算價差與缺貨量"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "按下執行那一刻真的很有感",
+        "你會看到它不像舊工具那樣傻傻排隊",
+        "而是同時在背景拉起好幾個獨立空間平行查價",
+        "全程完全沒有跳出任何登入視窗擋路",
+        "平常人工逐筆複製貼上要花 25 分鐘的苦差事",
+        "幾分鐘就跑完一輪"
+      ],
+      "spoken_clauses": [
+        "按下執行那一刻真的很有感",
+        "你會看到它不像舊工具那樣傻傻排隊",
+        "而是同時在背景拉起好幾個獨立空間平行查價",
+        "全程完全沒有跳出任何登入視窗擋路",
+        "平常人工逐筆複製貼上要花二十五分鐘的苦差事",
+        "幾分鐘就跑完一輪"
+      ],
+      "spoken_paragraph": "按下執行那一刻真的很有感！你會看到它不像舊工具那樣傻傻排隊，而是同時在背景拉起好幾個獨立空間平行查價，全程完全沒有跳出任何登入視窗擋路。平常人工逐筆複製貼上要花二十五分鐘的苦差事，幾分鐘就跑完一輪！",
+      "visual_title": "背景平行查價免登入阻擋",
+      "visual_subtitle": "多獨立空間同步跑，25 分鐘苦差事壓到幾分鐘",
+      "badge_text": "25 分鐘 → 幾分鐘",
+      "nodes": [
+        {
+          "label": "獨立空間平行",
+          "sub": "背景同步開多頁籤，不用逐筆排隊等待",
+          "tag": "平行",
+          "metric": "47%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "共享登入狀態",
+          "sub": "直接沿用瀏覽器登入，全程不跳驗證視",
+          "tag": "免登入",
+          "metric": "0 阻擋",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "告別複製貼上",
+          "sub": "取代人工逐筆比對，大幅減少重複苦差",
+          "tag": "自動化",
+          "metric": "25 分→幾分",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "實測即時回饋",
+          "sub": "按下執行立刻開跑，單輪巡檢快速收尾",
+          "tag": "效率",
+          "metric": "5 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "平行執行真提速",
+      "callout_body": "沿用已登入瀏覽器狀態，免排隊也免重覆驗證",
+      "code_lines": [
+        "ego-browser run --parallel 3 suppliers",
+        "Task Spaces: shared logged-in session active"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Ego Lite 安裝",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "跑完後它立刻吐出一份清楚的價差警示表",
+        "哪幾款進貨價漲超過 5%",
+        "哪幾款庫存已經跌破安全線",
+        "一眼就能看懂，不過先別高興太早",
+        "要讓它穩定把確認品項回填進補貨表單又不出包",
+        "接下來這四個基本功你一定要學會"
+      ],
+      "spoken_clauses": [
+        "跑完後它立刻吐出一份清楚的價差警示表",
+        "哪幾款進貨價漲超過百分之五",
+        "哪幾款庫存已經跌破安全線",
+        "一眼就能看懂，不過先別高興太早",
+        "要讓它穩定把確認品項回填進補貨表單又不出包",
+        "接下來這四個基本功你一定要學會"
+      ],
+      "spoken_paragraph": "跑完後它立刻吐出一份清楚的價差警示表，哪幾款進貨價漲超過百分之五、哪幾款庫存已經跌破安全線，一眼就能看懂！不過先別高興太早，要讓它穩定把確認品項回填進補貨表單又不出包。接下來這四個基本功你一定要學會。",
+      "visual_title": "自動產出價差與庫存警示",
+      "visual_subtitle": "漲幅逾 5% 與低庫存一目瞭然，穩定回填靠基本功",
+      "badge_text": "進貨漲幅 > 5% 警示",
+      "nodes": [
+        {
+          "label": "漲幅 5% 警示",
+          "sub": "自動標出進貨漲超 5% 品項，異常一眼",
+          "tag": "比價",
+          "metric": "> 5% 標記",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "低庫存預警",
+          "sub": "即時抓出跌破安全庫存線的急補品項",
+          "tag": "庫存",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "回填四大基礎",
+          "sub": "要自動寫入補貨表單，先立好四道作業",
+          "tag": "預告",
+          "metric": "4 大基本功",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先看懂再談回填",
+      "callout_body": "產表只是起點，打穩四大基本功才能穩定填單",
+      "code_lines": [
+        "ALERT: SKU-104 進貨價 +6.2% (> 5%)",
+        "ALERT: SKU-209 庫存 8 件 (低於安全線 15)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人跑完第一次 Demo 很興奮",
+        "結果隔天正式用在工作上就開始翻車",
+        "原因幾乎都出在沒立好規矩",
+        "第一個基本功叫做工作資料夾邊界",
+        "說白了就是幫助理劃出專屬抽屜",
+        "把這套補貨任務的",
+        "檔案全部收進同一個專案資料夾"
+      ],
+      "spoken_clauses": [
+        "很多人跑完第一次Demo很興奮",
+        "結果隔天正式用在工作上就開始翻車",
+        "原因幾乎都出在沒立好規矩",
+        "第一個基本功叫做工作資料夾邊界",
+        "說白了就是幫助理劃出專屬抽屜",
+        "把這套補貨任務的",
+        "檔案全部收進同一個專案資料夾"
+      ],
+      "spoken_paragraph": "很多人跑完第一次Demo很興奮，結果隔天正式用在工作上就開始翻車！原因幾乎都出在沒立好規矩。第一個基本功叫做工作資料夾邊界，說白了就是幫助理劃出專屬抽屜，把這套補貨任務的檔案全部收進同一個專案資料夾。",
+      "visual_title": "基本功一：工作資料夾邊界",
+      "visual_subtitle": "替代理劃出專屬抽屜，補貨檔案全部集中管理",
+      "badge_text": "基本功 1 / 4",
+      "nodes": [
+        {
+          "label": "專屬專案抽屜",
+          "sub": "補貨任務檔案集中放，不與雜檔混在一",
+          "tag": "隔離",
+          "metric": "5 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "界定讀寫範圍",
+          "sub": "明確限制代理只能存取指定專案資料夾",
+          "tag": "邊界",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "告別上工翻車",
+          "sub": "從一次測試過渡到日常穩定執行的第一",
+          "tag": "實戰",
+          "metric": "Step 1",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先立規矩不翻車",
+      "callout_body": "Demo 順不等於能上工，鎖定單一資料夾最關鍵",
+      "code_lines": [
+        "mkdir -p ~/work/restock-agent",
+        "cd ~/work/restock-agent"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼這步超重要",
+        "因為像補貨清單",
+        "供應商報價紀錄跟最新價差警示表",
+        "如果你隨手散落在桌面或下載資料夾",
+        "代理一掃描就容易讀到上個月的過期檔案",
+        "鎖定單一工作資料夾後",
+        "它該讀什麼、報告存去哪",
+        "才不會整個亂套"
+      ],
+      "spoken_clauses": [
+        "為什麼這步超重要",
+        "因為像補貨清單",
+        "供應商報價紀錄跟最新價差警示表",
+        "如果你隨手散落在桌面或下載資料夾",
+        "代理一掃描就容易讀到上個月的過期檔案",
+        "鎖定單一工作資料夾後",
+        "它該讀什麼、報告存去哪",
+        "才不會整個亂套"
+      ],
+      "spoken_paragraph": "為什麼這步超重要？因為像補貨清單、供應商報價紀錄跟最新價差警示表，如果你隨手散落在桌面或下載資料夾，代理一掃描就容易讀到上個月的過期檔案！鎖定單一工作資料夾後，它該讀什麼、報告存去哪，才不會整個亂套。",
+      "visual_title": "鎖定單一路徑杜絕讀舊檔",
+      "visual_subtitle": "清單報價與警示表集中歸位，掃描才不會亂套",
+      "badge_text": "防誤讀過期報價",
+      "nodes": [
+        {
+          "label": "補貨清單歸位",
+          "sub": "統一存放當期 15 項待補清單供代理讀",
+          "tag": "輸入",
+          "metric": "5 Forks",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "供應商報價檔",
+          "sub": "集中管理各批發站最新報價紀錄不散落",
+          "tag": "紀錄",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "杜絕桌面雜檔",
+          "sub": "避免掃描到上個月過期檔案導致比價出",
+          "tag": "避坑",
+          "metric": "0 舊檔汙染",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "固定報告輸出",
+          "sub": "最新價差警示表統一寫回指定輸出資料",
+          "tag": "輸出",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "路徑清則結果準",
+      "callout_body": "鎖定輸入與輸出位置，徹底避開桌面舊檔幹擾",
+      "code_lines": [
+        "restock-agent/input/restock-list.csv",
+        "restock-agent/output/price-alert-latest.md"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個基本功，是把 Context 餵得夠精準",
+        "你可以把 Context",
+        "想像成助理眼前這張辦公桌的桌面空間",
+        "桌面就這麼大，你今天只讓他核對 15 項補貨商品",
+        "就只放這份清單跟比價條件",
+        "千萬別把三年前的舊發票全堆上來"
+      ],
+      "spoken_clauses": [
+        "第二個基本功，是把Context餵得夠精準",
+        "你可以把Context",
+        "想像成助理眼前這張辦公桌的桌面空間",
+        "桌面就這麼大，你今天只讓他核對十五項補貨商品",
+        "就只放這份清單跟比價條件",
+        "千萬別把三年前的舊發票全堆上來"
+      ],
+      "spoken_paragraph": "第二個基本功，是把Context餵得夠精準。你可以把Context想像成助理眼前這張辦公桌的桌面空間！桌面就這麼大，你今天只讓他核對十五項補貨商品，就只放這份清單跟比價條件，千萬別把三年前的舊發票全堆上來。",
+      "visual_title": "基本功二：精準控制 Context",
+      "visual_subtitle": "桌面空間有限，只放 15 項清單與比價條件",
+      "badge_text": "基本功 2 / 4",
+      "nodes": [
+        {
+          "label": "桌面空間比喻",
+          "sub": "Context 容量有限，雜訊越多判斷越容",
+          "tag": "觀念",
+          "metric": "2 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "只餵當期清單",
+          "sub": "僅載入 15 項補貨商品與最新比價篩選",
+          "tag": "精簡",
+          "metric": "15 項商品",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "剔除歷史舊檔",
+          "sub": "把三年前舊發票與無關文件通通移出上",
+          "tag": "減噪",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "桌面淨空更聚焦",
+      "callout_body": "只給當次任務必要素材，別把三年舊帳塞進來",
+      "code_lines": [
+        "context: 15_sku_list.csv + price_rules.md",
+        "exclude: archive/invoices_2023_2025/"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "尤其操作網頁時最容易踩的坑",
+        "就是把整個網頁冗長的原始碼通通塞進對話裡",
+        "資料一雜，模型注意力馬上分散",
+        "Token 燒超快還會開始漏抓欄位",
+        "只要明確規定它只擷取品名",
+        "單價跟庫存三個欄位",
+        "準確率立刻拉高一截"
+      ],
+      "spoken_clauses": [
+        "尤其操作網頁時最容易踩的坑",
+        "就是把整個網頁冗長的原始碼通通塞進對話裡",
+        "資料一雜，模型注意力馬上分散",
+        "Token燒超快還會開始漏抓欄位",
+        "只要明確規定它只擷取品名",
+        "單價跟庫存三個欄位",
+        "準確率立刻拉高一截"
+      ],
+      "spoken_paragraph": "尤其操作網頁時最容易踩的坑，就是把整個網頁冗長的原始碼通通塞進對話裡！資料一雜，模型注意力馬上分散，Token燒超快還會開始漏抓欄位。只要明確規定它只擷取品名、單價跟庫存三個欄位，準確率立刻拉高一截。",
+      "visual_title": "拒絕塞整頁 HTML 燒 Token",
+      "visual_subtitle": "鎖定品名、單價、庫存三欄位，省成本又防漏抓",
+      "badge_text": "只抓 3 核心欄位",
+      "nodes": [
+        {
+          "label": "拒塞整頁原碼",
+          "sub": "不把冗長 HTML 倒進對話，避免注意力",
+          "tag": "避坑",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "鎖定品名欄位",
+          "sub": "明確指定只擷取標準商品名稱作為比對",
+          "tag": "欄位 1",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定單價欄位",
+          "sub": "只抓最新進貨單價，排除廣告與推薦幹",
+          "tag": "欄位 2",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定庫存欄位",
+          "sub": "同步擷取即時庫存數，三欄聚焦拉高準",
+          "tag": "欄位 3",
+          "metric": "27,993 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "少餵雜碼更精準",
+      "callout_body": "過濾冗長網頁原始碼，大幅降低漏欄與 Token 消耗",
+      "code_lines": [
+        "extract_fields: [product_name, unit_price, stock]",
+        "mode: structured_only (skip raw HTML)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功是權限控管",
+        "這點跟金流下單有關",
+        "絕對不能馬虎",
+        "因為 Ego Lite 共用的是你已登入的正式帳號",
+        "所以一定要把動作拆成兩層",
+        "查價跟對庫存屬於唯讀動作",
+        "可以放心全自動",
+        "但回填表單跟送出訂單完全不同"
+      ],
+      "spoken_clauses": [
+        "第三個基本功是權限控管",
+        "這點跟金流下單有關",
+        "絕對不能馬虎",
+        "因為Ego Lite共用的是你已登入的正式帳號",
+        "所以一定要把動作拆成兩層",
+        "查價跟對庫存屬於唯讀動作",
+        "可以放心全自動",
+        "但回填表單跟送出訂單完全不同"
+      ],
+      "spoken_paragraph": "第三個基本功是權限控管，這點跟金流下單有關，絕對不能馬虎！因為Ego Lite共用的是你已登入的正式帳號，所以一定要把動作拆成兩層：查價跟對庫存屬於唯讀動作，可以放心全自動。但回填表單跟送出訂單完全不同！",
+      "visual_title": "基本功三：讀寫權限分層控管",
+      "visual_subtitle": "共用正式登入帳號，查價唯讀與下單寫入須切開",
+      "badge_text": "基本功 3 / 4",
+      "nodes": [
+        {
+          "label": "共用正式帳號",
+          "sub": "Ego Lite 繼承已登入狀態，操作具真",
+          "tag": "前提",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "唯讀全自動層",
+          "sub": "查價與對庫存不改資料，可放心背景自",
+          "tag": "第一層",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "寫入高風險層",
+          "sub": "回填表單與金流送單獨立納管，絕不放",
+          "tag": "第二層",
+          "metric": "27,993 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "金流操作必分層",
+      "callout_body": "唯讀巡檢放手自動跑，涉及寫入下單嚴格把關",
+      "code_lines": [
+        "READ_ONLY: 查價、對庫存 -> auto_run",
+        "WRITE_OPS: 填表、下單 -> require_approval"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "question",
+      "clauses": [
+        "在我們這套補貨下半場裡",
+        "我是怎麼設防線的",
+        "價差警示表出來後",
+        "我先勾選確認要補的品項",
+        "再讓 Ego Lite",
+        "自動把數量跟品號回填進批發站補貨表單",
+        "但明文禁止它按下最終送出",
+        "最後那一下確認鍵",
+        "一定留給我親手按"
+      ],
+      "spoken_clauses": [
+        "在我們這套補貨下半場裡",
+        "我是怎麼設防線的",
+        "價差警示表出來後",
+        "我先勾選確認要補的品項",
+        "再讓Ego Lite",
+        "自動把數量跟品號回填進批發站補貨表單",
+        "但明文禁止它按下最終送出",
+        "最後那一下確認鍵",
+        "一定留給我親手按"
+      ],
+      "spoken_paragraph": "在我們這套補貨下半場裡，我是怎麼設防線的？價差警示表出來後，我先勾選確認要補的品項，再讓Ego Lite自動把數量跟品號回填進批發站補貨表單。但明文禁止它按下最終送出！最後那一下確認鍵，一定留給我親手按。",
+      "visual_title": "半自動補貨防線：填單不送單",
+      "visual_subtitle": "人工勾選後自動填表，最終送出鍵留給本人按",
+      "badge_text": "Human-in-the-Loop",
+      "nodes": [
+        {
+          "label": "人工勾選品項",
+          "sub": "檢視價差警示表後，親手確認本次補貨",
+          "tag": "Step 1",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "自動回填表單",
+          "sub": "Ego Lite 批次把品號與數量填入批發",
+          "tag": "Step 2",
+          "metric": "27,993 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "禁按最終送出",
+          "sub": "明文規定停在送出前畫面，杜絕誤下單",
+          "tag": "Step 3",
+          "metric": "1,570 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "本人按下確認",
+          "sub": "最後檢核無誤再由人手點擊下單完成採",
+          "tag": "Step 4",
+          "metric": "47%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後一鍵自己按",
+      "callout_body": "繁瑣填表交給代理，金流送出守住人工覆核底線",
+      "code_lines": [
+        "action: fill_wholesale_form(sku, qty)",
+        "policy: NEVER click final submit button"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "第四個基本功，就是寫好你的 CLAUDE.md",
+        "跟 AGENTS.md 規則檔",
+        "它們就像貼在助理桌邊的永久標準作業手冊",
+        "前者給 Claude Code 讀",
+        "後者給 Codex 讀",
+        "讓你不用每天早上開工都重講一次同樣的規定"
+      ],
+      "spoken_clauses": [
+        "第四個基本功，就是寫好你的Claude點MD",
+        "跟Agents點MD規則檔",
+        "它們就像貼在助理桌邊的永久標準作業手冊",
+        "前者給Claude Code讀",
+        "後者給Codex讀",
+        "讓你不用每天早上開工都重講一次同樣的規定"
+      ],
+      "spoken_paragraph": "第四個基本功，就是寫好你的Claude點MD跟Agents點MD規則檔！它們就像貼在助理桌邊的永久標準作業手冊，前者給Claude Code讀，後者給Codex讀，讓你不用每天早上開工都重講一次同樣的規定。",
+      "visual_title": "基本功四：永久規則檔 SOP",
+      "visual_subtitle": "寫妥 CLAUDE.md 與 AGENTS.md，免去每天重複叮嚀",
+      "badge_text": "基本功 4 / 4",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "Claude Code 專屬標準手冊，開工自動",
+          "tag": "Claude",
+          "metric": "27,993 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "AGENTS.md",
+          "sub": "Codex 專屬作業規範檔，維持跨代理一",
+          "tag": "Codex",
+          "metric": "1,570 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "桌邊永久手冊",
+          "sub": "把工作流程與禁令固化成檔，規則不再",
+          "tag": "SOP",
+          "metric": "47%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "免每天重講",
+          "sub": "省去每日開工反覆貼提示詞的時間消耗",
+          "tag": "提效",
+          "metric": "63%",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規矩寫檔永久有效",
+      "callout_body": "把重複提醒寫進雙設定檔，跨工具開工直接套用",
+      "code_lines": [
+        "CLAUDE.md  # Claude Code 自動載入規則",
+        "AGENTS.md  # Codex 自動載入規則"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理四大基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "以這集電商補貨為例",
+        "我就把漲幅超過 5% 標紅",
+        "找不到商品編號時禁止亂猜",
+        "填完表單一律停在送出前",
+        "全部寫進規則檔裡",
+        "四個基本功打穩後",
+        "下一步就是用 Skills 跟定時排程",
+        "讓這整套巡檢每天自己動起來"
+      ],
+      "spoken_clauses": [
+        "以這集電商補貨為例",
+        "我就把漲幅超過百分之五標紅",
+        "找不到商品編號時禁止亂猜",
+        "填完表單一律停在送出前",
+        "全部寫進規則檔裡",
+        "四個基本功打穩後",
+        "下一步就是用Skills跟定時排程",
+        "讓這整套巡檢每天自己動起來"
+      ],
+      "spoken_paragraph": "以這集電商補貨為例，我就把漲幅超過百分之五標紅、找不到商品編號時禁止亂猜、填完表單一律停在送出前，全部寫進規則檔裡！四個基本功打穩後，下一步就是用Skills跟定時排程，讓這整套巡檢每天自己動起來。",
+      "visual_title": "電商補貨三大鐵律寫入規則檔",
+      "visual_subtitle": "標紅門檻、禁亂猜與送出前暫停，串起自動排程",
+      "badge_text": "3 條補貨硬規則",
+      "nodes": [
+        {
+          "label": "漲逾 5% 標紅",
+          "sub": "觸發成本門檻自動標紅提醒，異常不漏",
+          "tag": "規則 1",
+          "metric": "> 5% 標紅",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "缺號禁止亂猜",
+          "sub": "找不到商品編號即停下回報，嚴禁模型",
+          "tag": "規則 2",
+          "metric": "47%",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "送出前必暫停",
+          "sub": "表單填完自動停步待審，把關最後下單",
+          "tag": "規則 3",
+          "metric": "63%",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "銜接自動排程",
+          "sub": "打穩四基本功後，進一步打包成每日巡",
+          "tag": "下一步",
+          "metric": "Skills+排程",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "基本功就緒開自動",
+      "callout_body": "規則寫清就不怕走鐘，準備打包成 Skills 定時跑",
+      "code_lines": [
+        "- 進貨價漲幅 > 5% 強制標紅警示",
+        "- 查無商品編號禁止猜測，填表一律停在送出前"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "上一章我們把 15 項商品的補貨規則立好了",
+        "手動跑一次確實很順",
+        "但每天早上 9 點還要親自開終端機下指令",
+        "不就只是把點滑鼠換成打字嗎",
+        "想真正解放雙手",
+        "關鍵就是把這套流程包成 Skills"
+      ],
+      "spoken_clauses": [
+        "上一章我們把十五項商品的補貨規則立好了",
+        "手動跑一次確實很順",
+        "但每天早上九點還要親自開終端機下指令",
+        "不就只是把點滑鼠換成打字嗎",
+        "想真正解放雙手",
+        "關鍵就是把這套流程包成Skills"
+      ],
+      "spoken_paragraph": "上一章我們把十五項商品的補貨規則立好了，手動跑一次確實很順。但每天早上九點還要親自開終端機下指令，不就只是把點滑鼠換成打字嗎？想真正解放雙手，關鍵就是把這套流程包成Skills！",
+      "visual_title": "從手動指令進階到 Skills 封裝",
+      "visual_subtitle": "別每天早上 9 點手動敲終端機，把規則打包成技能",
+      "badge_text": "告別每日手動啟動",
+      "nodes": [
+        {
+          "label": "每日手動下令",
+          "sub": "每天 9 點開終端機打字，只是換種方式",
+          "tag": "現況",
+          "metric": "47%",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "封裝補貨流程",
+          "sub": "將 15 項商品規則與查價邏輯完整包進",
+          "tag": "升級",
+          "metric": "63%",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "真正解放雙手",
+          "sub": "從人工觸發跨向自動排程巡檢的關鍵轉",
+          "tag": "目標",
+          "metric": "5 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打包才能真省手",
+      "callout_body": "把成熟補貨流程封裝為 Skill，一鍵重用免重打",
+      "code_lines": [
+        "~/.claude/skills/daily-restock/SKILL.md",
+        "每日 09:00 手動下令 -> 封裝為可重用 Skill"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以把 Skill 想像成餐廳的標準食譜卡",
+        "寫死步驟、檢查點跟輸出格式",
+        "先跑 npx skills add citrolabs/ego-lite",
+        "裝好官方技能，再補一張專屬補貨卡",
+        "以後就不用每次重講"
+      ],
+      "spoken_clauses": [
+        "你可以把Skill想像成餐廳的標準食譜卡",
+        "寫死步驟、檢查點跟輸出格式",
+        "先跑NPX skills add citrolabs、ego lite",
+        "裝好官方技能，再補一張專屬補貨卡",
+        "以後就不用每次重講"
+      ],
+      "spoken_paragraph": "你可以把Skill想像成餐廳的標準食譜卡，寫死步驟、檢查點跟輸出格式。先跑NPX skills add citrolabs、ego lite裝好官方技能，再補一張專屬補貨卡，以後就不用每次重講。",
+      "visual_title": "Skill 食譜卡：一步安裝官方技能",
+      "visual_subtitle": "寫死步驟與檢查點，官方技能疊加專屬補貨卡",
+      "badge_text": "npx skills add",
+      "nodes": [
+        {
+          "label": "餐廳食譜卡",
+          "sub": "把執行步驟、檢查點與輸出格式全部寫",
+          "tag": "比喻",
+          "metric": "63%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "安裝官方技能",
+          "sub": "一行指令裝好 citrolabs/ego-lite",
+          "tag": "安裝",
+          "metric": "npx skills",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "補專屬補貨卡",
+          "sub": "疊加自家比價門檻與欄位規則，客製化",
+          "tag": "客製",
+          "metric": "5 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "免再重複教學",
+          "sub": "未來每次巡檢直接呼叫技能卡，穩定不",
+          "tag": "效益",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "官方底盤配專屬卡",
+      "callout_body": "先裝官方 ego-lite 技能，再補補貨食譜卡就搞定",
+      "code_lines": [
+        "npx skills add citrolabs/ego-lite",
+        "skills/restock-check/SKILL.md"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "實戰上我會把指令拆給 ego-browser 平行執行",
+        "官方測過 Claude Code 或 Codex 搭配它",
+        "能同時開 100+ 個瀏覽器任務",
+        "我們這 15 項商品分批丟進去",
+        "3 家批發站加自家後台一起查",
+        "2 分鐘內就收工"
+      ],
+      "spoken_clauses": [
+        "實戰上我會把指令拆給ego browser平行執行",
+        "官方測過Claude Code或Codex搭配它",
+        "能同時開一百+個瀏覽器任務",
+        "我們這十五項商品分批丟進去",
+        "三家批發站加自家後台一起查",
+        "兩分鐘內就收工"
+      ],
+      "spoken_paragraph": "實戰上我會把指令拆給ego browser平行執行。官方測過Claude Code或Codex搭配它，能同時開一百+個瀏覽器任務！我們這十五項商品分批丟進去，三家批發站加自家後台一起查，兩分鐘內就收工。",
+      "visual_title": "ego-browser 平行巡檢實戰",
+      "visual_subtitle": "官方支援 100+ 任務並發，3 批發站加後台 2 分鐘完賽",
+      "badge_text": "100+ 並發｜2 分鐘收工",
+      "nodes": [
+        {
+          "label": "ego-browser",
+          "sub": "底層瀏覽器指令工具，專責高速平行開",
+          "tag": "核心",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "100+ 並發",
+          "sub": "官方實測搭 Claude Code 或 Codex",
+          "tag": "極速",
+          "metric": "100+ 任務",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "四站同步查價",
+          "sub": "3 家批發站加上自家後台同時比對 15",
+          "tag": "實戰",
+          "metric": "3 批發+1 後台",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "2 分鐘內收工",
+          "sub": "分批平行丟進背景執行，兩分鐘搞定整",
+          "tag": "速度",
+          "metric": "< 2 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "多站並發極速收工",
+      "callout_body": "15 項商品分批並跑 4 站後台，兩分鐘內一次查完",
+      "code_lines": [
+        "ego-browser batch --items 15 --sites 4",
+        "Real-World Bench: 100+ parallel browser tasks"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "光能跑還不夠，接下來要接上定時排程 Routines",
+        "就像設定每天早上 7 點自動煮咖啡",
+        "我讓排程在開店前自己喚醒代理",
+        "去抓最新進貨價跟庫存水位",
+        "等你進辦公室泡好茶",
+        "桌面上已經躺著整理好的價差警示表了"
+      ],
+      "spoken_clauses": [
+        "光能跑還不夠，接下來要接上定時排程Routines",
+        "就像設定每天早上七點自動煮咖啡",
+        "我讓排程在開店前自己喚醒代理",
+        "去抓最新進貨價跟庫存水位",
+        "等你進辦公室泡好茶",
+        "桌面上已經躺著整理好的價差警示表了"
+      ],
+      "spoken_paragraph": "光能跑還不夠，接下來要接上定時排程Routines。就像設定每天早上七點自動煮咖啡，我讓排程在開店前自己喚醒代理，去抓最新進貨價跟庫存水位。等你進辦公室泡好茶，桌面上已經躺著整理好的價差警示表了！",
+      "visual_title": "Routines 定時排程：晨間自動巡檢",
+      "visual_subtitle": "早上 7 點開店前自動喚醒，進辦公室直接看警示表",
+      "badge_text": "每日 07:00 自動巡檢",
+      "nodes": [
+        {
+          "label": "早 7 點排程",
+          "sub": "像自動咖啡機一樣，每天開店前準時喚",
+          "tag": "Routines",
+          "metric": "07:00 啟動",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "自動抓最新價",
+          "sub": "背景登入批發站抓取當日最新進貨報價",
+          "tag": "查價",
+          "metric": "2 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "同步盤點庫存",
+          "sub": "對照自家後台最新庫存水位標記缺貨品",
+          "tag": "庫存",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "開工直接看錶",
+          "sub": "泡好茶坐下時，價差警示表已整齊放在",
+          "tag": "交付",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "上班前報告已就位",
+      "callout_body": "靠定時排程自動開跑，省去早起手動查價流程",
+      "code_lines": [
+        "schedule: '0 7 * * *'  # 每日 07:00 喚醒",
+        "routine: run skill daily-restock -> alert.md"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "不過自動排程最怕什麼",
+        "最怕它在背景默默跑完",
+        "結果網頁版面改版、抓到一堆空值",
+        "你卻完全沒發現",
+        "所以我一定會在 Skill 最後加一段驗收邏輯",
+        "要求代理先核對 15",
+        "項商品是不是每一筆都有價格跟庫存數字"
+      ],
+      "spoken_clauses": [
+        "不過自動排程最怕什麼",
+        "最怕它在背景默默跑完",
+        "結果網頁版面改版、抓到一堆空值",
+        "你卻完全沒發現",
+        "所以我一定會在Skill最後加一段驗收邏輯",
+        "要求代理先核對十五",
+        "項商品是不是每一筆都有價格跟庫存數字"
+      ],
+      "spoken_paragraph": "不過自動排程最怕什麼？最怕它在背景默默跑完，結果網頁版面改版、抓到一堆空值，你卻完全沒發現！所以我一定會在Skill最後加一段驗收邏輯，要求代理先核對十五項商品是不是每一筆都有價格跟庫存數字。",
+      "visual_title": "Skill 末尾必加自動驗收關卡",
+      "visual_subtitle": "防網頁改版抓出空值，逐筆核對 15 項價格與庫存",
+      "badge_text": "防背景靜默空值",
+      "nodes": [
+        {
+          "label": "網頁改版風險",
+          "sub": "背景執行最怕站點換版面導致抓回一堆",
+          "tag": "痛點",
+          "metric": "2 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "末尾驗收邏輯",
+          "sub": "在 Skill 結尾加入資料完整性自動檢核",
+          "tag": "防護",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "核對 15 品項",
+          "sub": "確認每筆商品皆有有效價格與庫存數字",
+          "tag": "標準",
+          "metric": "15/15 齊全",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "會跑更要會自我驗收",
+      "callout_body": "排程結尾加完整度檢查，網頁改版立刻抓出缺漏",
+      "code_lines": [
+        "assert len(rows) == 15",
+        "assert all(r.price > 0 and r.stock >= 0)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "只要任何一筆抓不到",
+        "或者某個品項進貨價突然暴漲超過 15%",
+        "代理就不能往下走",
+        "必須立刻標紅字寫進異常報告",
+        "這種驗收機制其實不難寫",
+        "卻能幫你把 90% 的靜默錯誤擋在門外",
+        "不用事後對帳對到頭痛"
+      ],
+      "spoken_clauses": [
+        "只要任何一筆抓不到",
+        "或者某個品項進貨價突然暴漲超過百分之十五",
+        "代理就不能往下走",
+        "必須立刻標紅字寫進異常報告",
+        "這種驗收機制其實不難寫",
+        "卻能幫你把百分之九十的靜默錯誤擋在門外",
+        "不用事後對帳對到頭痛"
+      ],
+      "spoken_paragraph": "只要任何一筆抓不到，或者某個品項進貨價突然暴漲超過百分之十五，代理就不能往下走，必須立刻標紅字寫進異常報告。這種驗收機制其實不難寫，卻能幫你把百分之九十的靜默錯誤擋在門外，不用事後對帳對到頭痛。",
+      "visual_title": "異常熔斷機制：擋掉 90% 靜默錯",
+      "visual_subtitle": "漏抓或暴漲逾 15% 立刻停步標紅，省去事後對帳",
+      "badge_text": "攔截 90% 靜默錯誤",
+      "nodes": [
+        {
+          "label": "缺漏立即停步",
+          "sub": "只要有一筆沒抓到數值，立刻中止後續",
+          "tag": "熔斷",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "暴漲 15% 攔截",
+          "sub": "單品進貨價單日暴衝逾 15% 即判定為高",
+          "tag": "門檻",
+          "metric": "> 15% 警戒",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "紅字異常報告",
+          "sub": "將問題品項與原因標紅獨立列印，一眼",
+          "tag": "通報",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "擋 90% 靜默錯",
+          "sub": "把多數隱藏錯漏擋在門外，告別事後對",
+          "tag": "效益",
+          "metric": "90% 攔截率",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "有異常就原地熔斷",
+      "callout_body": "不帶病往後填單，把錯誤鎖在異常報告裡提前處理",
+      "code_lines": [
+        "if missing_field or price_jump > 15%:",
+        "  halt_pipeline() && write_red_alert()"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且 Ego Lite 共享的是你已登入的瀏覽器狀態",
+        "背景排程跑完巡檢後",
+        "它會把通過檢查的補貨品項先填進草稿表單",
+        "停在最後一步等你",
+        "你只要花 3 分鐘掃一眼異常清單",
+        "確認沒問題再自己按送出，節奏非常舒服"
+      ],
+      "spoken_clauses": [
+        "而且Ego Lite共享的是你已登入的瀏覽器狀態",
+        "背景排程跑完巡檢後",
+        "它會把通過檢查的補貨品項先填進草稿表單",
+        "停在最後一步等你",
+        "你只要花三分鐘掃一眼異常清單",
+        "確認沒問題再自己按送出，節奏非常舒服"
+      ],
+      "spoken_paragraph": "而且Ego Lite共享的是你已登入的瀏覽器狀態，背景排程跑完巡檢後，它會把通過檢查的補貨品項先填進草稿表單，停在最後一步等你。你只要花三分鐘掃一眼異常清單，確認沒問題再自己按送出，節奏非常舒服！",
+      "visual_title": "草稿填單待命：3 分鐘輕鬆覆核",
+      "visual_subtitle": "合格品項先填進草稿表單，人手掃異常後一鍵送出",
+      "badge_text": "每日覆核僅 3 分鐘",
+      "nodes": [
+        {
+          "label": "沿用登入狀態",
+          "sub": "背景排程共享已登入視窗，無縫銜接後",
+          "tag": "底層",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "預填草稿表單",
+          "sub": "僅把通過驗收的補貨品項先填入批發站",
+          "tag": "半自動",
+          "metric": "1 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "3 分鐘掃異常",
+          "sub": "早上一眼快速檢閱紅字異常清單，負擔",
+          "tag": "覆核",
+          "metric": "僅需 3 分鐘",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "確認親手送出",
+          "sub": "核對無誤後由人按下最終確認鍵完成每",
+          "tag": "拍板",
+          "metric": "1,570 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人機協作最穩節奏",
+      "callout_body": "代理備好草稿與異常表，人只花三分鐘做最終拍板",
+      "code_lines": [
+        "status: draft_form_ready (passed_items)",
+        "waiting_for_human: review alerts (3 min)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skills 自動排程",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "跑到這裡你會發現",
+        "從手動問答到背景排程加自動驗收",
+        "工作流已經完全成型了",
+        "那問題來了，市面上還有 Claude Code",
+        "Codex 跟 Grok Bot",
+        "Ego Lite 到底跟它們是什麼關係",
+        "下一章我們直接攤開來比"
+      ],
+      "spoken_clauses": [
+        "跑到這裡你會發現",
+        "從手動問答到背景排程加自動驗收",
+        "工作流已經完全成型了",
+        "那問題來了，市面上還有Claude Code",
+        "Codex跟Grok Bot",
+        "Ego Lite到底跟它們是什麼關係",
+        "下一章我們直接攤開來比"
+      ],
+      "spoken_paragraph": "跑到這裡你會發現，從手動問答到背景排程加自動驗收，工作流已經完全成型了。那問題來了，市面上還有Claude Code、Codex跟Grok Bot，Ego Lite到底跟它們是什麼關係？下一章我們直接攤開來比！",
+      "visual_title": "自動化閉環成型：進入生態對比",
+      "visual_subtitle": "排程與驗收就位，攤開比較主流 AI 代理工具定位",
+      "badge_text": "自動化閉環完成",
+      "nodes": [
+        {
+          "label": "排程驗收閉環",
+          "sub": "從手動問答全面升級為背景自動巡檢加",
+          "tag": "里程碑",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "主力開發與任務編排大腦，下章對比實",
+          "tag": "對比 1",
+          "metric": "27,993 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "擅長自動化腳本與任務判斷，拆解分工",
+          "tag": "對比 2",
+          "metric": "1,570 Forks",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "Grok Bot",
+          "sub": "主打即時公開查詢與社群動態，對比適",
+          "tag": "對比 3",
+          "metric": "47%",
+          "icon": "x",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "工具搭配怎麼選",
+      "callout_body": "看懂 Ego Lite 與三大主流工具分工，不再花冤枉錢",
+      "code_lines": [
+        "workflow: Skill -> Routine -> Verify -> Draft",
+        "compare: Ego Lite vs Claude Code / Codex / Grok"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "很多朋友看到 Ego Lite 在",
+        "GitHub 衝上 27,993 顆星",
+        "第一個反應都是問我：Ricky",
+        "那我還要付費訂 Claude Code 或 Codex 嗎",
+        "答案很明確，要",
+        "因為它們根本不是互相取代的對手"
+      ],
+      "spoken_clauses": [
+        "很多朋友看到Ego Lite在",
+        "GitHub衝上兩萬七千九百九十三顆星",
+        "第一個反應都是問我：Ricky",
+        "那我還要付費訂Claude Code或Codex嗎",
+        "答案很明確，要",
+        "因為它們根本不是互相取代的對手"
+      ],
+      "spoken_paragraph": "很多朋友看到Ego Lite在GitHub衝上兩萬七千九百九十三顆星，第一個反應都是問我：Ricky，那我還要付費訂Claude Code或Codex嗎？答案很明確，要！因為它們根本不是互相取代的對手。",
+      "visual_title": "27,993 ★ 仍需訂閱大腦工具嗎？",
+      "visual_subtitle": "Ego Lite 與 Claude Code、Codex 是搭檔而非對手",
+      "badge_text": "GitHub 27,993 ★",
+      "nodes": [
+        {
+          "label": "27,993 顆星",
+          "sub": "citrolabs/ego-lite 爆紅，主打免費",
+          "tag": "熱度",
+          "metric": "1,570 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "仍需付費大腦",
+          "sub": "Claude Code 與 Codex 負責核心規劃",
+          "tag": "必要訂閱",
+          "metric": "1,570 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "黃金互補搭檔",
+          "sub": "彼此不是競爭取代關係，搭配使用才完",
+          "tag": "定位",
+          "metric": "47%",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "互補而非互相取代",
+      "callout_body": "免費開源瀏覽器配付費模型大腦，合體才發揮戰力",
+      "code_lines": [
+        "repo: citrolabs/ego-lite (27,993 Stars, v2.3.0)",
+        "stack: Claude Code / Codex + Ego Lite"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先講最核心的定位差異",
+        "Claude Code 跟，Codex 比較像坐在總部的專案經理",
+        "擅長讀懂複雜需求、寫腳本跟做邏輯判斷",
+        "而 Ego Lite 是免費開源的執行層",
+        "專門幫這些大腦去操作你已經登入的網頁後台"
+      ],
+      "spoken_clauses": [
+        "先講最核心的定位差異",
+        "Claude Code跟，Codex比較像坐在總部的專案經理",
+        "擅長讀懂複雜需求、寫腳本跟做邏輯判斷",
+        "而Ego Lite是免費開源的執行層",
+        "專門幫這些大腦去操作你已經登入的網頁後台"
+      ],
+      "spoken_paragraph": "先講最核心的定位差異。Claude Code跟Codex比較像坐在總部的專案經理，擅長讀懂複雜需求、寫腳本跟做邏輯判斷。而Ego Lite是免費開源的執行層，專門幫這些大腦去操作你已經登入的網頁後台。",
+      "visual_title": "核心定位：專案大腦 vs 網頁執行層",
+      "visual_subtitle": "Claude Code 與 Codex 負責決策，Ego Lite 操刀後台",
+      "badge_text": "大腦 + 執行層分工",
+      "nodes": [
+        {
+          "label": "總部專案經理",
+          "sub": "Claude Code 與 Codex 擅長拆解需求",
+          "tag": "決策層",
+          "metric": "1,570 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "開源網頁執行",
+          "sub": "Ego Lite 免費開源，專職驅動真實網",
+          "tag": "執行層",
+          "metric": "47%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "接管已登入站",
+          "sub": "無痛延續你的登入態，把大腦指令落到",
+          "tag": "優勢",
+          "metric": "63%",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職效益最大",
+      "callout_body": "付費代理處理規劃判斷，免費開源層專攻已登入網頁",
+      "code_lines": [
+        "Planner: Claude Code / Codex (需求拆解與邏輯)",
+        "Executor: ego-lite (免費開源網頁執行層)"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那 Grok Bot 呢，它更偏向快速查公開資訊",
+        "追社群動態或跑輕量對話任務",
+        "但只要碰到需要帳號登入",
+        "跨多站比價、填寫繁瑣表單的電商後台",
+        "一般機器人就會卡在驗證門外",
+        "這時候就是 Ego Lite 的主場了"
+      ],
+      "spoken_clauses": [
+        "那Grok Bot呢，它更偏向快速查公開資訊",
+        "追社群動態或跑輕量對話任務",
+        "但只要碰到需要帳號登入",
+        "跨多站比價、填寫繁瑣表單的電商後台",
+        "一般機器人就會卡在驗證門外",
+        "這時候就是Ego Lite的主場了"
+      ],
+      "spoken_paragraph": "那Grok Bot呢？它更偏向快速查公開資訊、追社群動態或跑輕量對話任務。但只要碰到需要帳號登入、跨多站比價、填寫繁瑣表單的電商後台，一般機器人就會卡在驗證門外，這時候就是Ego Lite的主場了！",
+      "visual_title": "Grok Bot vs Ego Lite 戰場分界",
+      "visual_subtitle": "公開資訊找輕量機器人，登入後台填單靠 Ego Lite",
+      "badge_text": "驗證門內才是主場",
+      "nodes": [
+        {
+          "label": "Grok 公開快查",
+          "sub": "適合快速查公開資訊、追社群動態與輕",
+          "tag": "輕量場景",
+          "metric": "47%",
+          "icon": "x",
+          "trend": "neutral"
+        },
+        {
+          "label": "登入驗證高牆",
+          "sub": "遇電商後台與帳密驗證時，一般機器人",
+          "tag": "分界線",
+          "metric": "63%",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "跨站登入比價",
+          "sub": "Ego Lite 直入已登入多站批發網抓取",
+          "tag": "主場 1",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "繁瑣表單填寫",
+          "sub": "穩定處理複雜欄位與多步驟補貨後台表",
+          "tag": "主場 2",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按場景選對工具",
+      "callout_body": "公開快查與登入後台分開處理，不再卡死驗證關卡",
+      "code_lines": [
+        "Grok Bot -> 公開資訊 / 社群追蹤 / 輕量對話",
+        "Ego Lite -> 帳密後台 / 跨站比價 / 複雜表單"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來看大家最在意的費用與 Token 成本",
+        "Claude Code 跟 Codex",
+        "起步訂閱通常是每月 $20 起跳",
+        "如果讓它們用傳統截圖方式慢慢摸索網頁",
+        "每次重試都會燒掉大量 Token",
+        "月底看帳單真的會心痛"
+      ],
+      "spoken_clauses": [
+        "再來看大家最在意的費用與Token成本",
+        "Claude Code跟Codex",
+        "起步訂閱通常是每月二十美金起跳",
+        "如果讓它們用傳統截圖方式慢慢摸索網頁",
+        "每次重試都會燒掉大量Token",
+        "月底看帳單真的會心痛"
+      ],
+      "spoken_paragraph": "再來看大家最在意的費用與Token成本。Claude Code跟Codex起步訂閱通常是每月二十美金起跳，如果讓它們用傳統截圖方式慢慢摸索網頁，每次重試都會燒掉大量Token，月底看帳單真的會心痛。",
+      "visual_title": "Token 帳單與截圖試錯成本",
+      "visual_subtitle": "月付 $20 起跳，反覆截圖重試最燒錢",
+      "badge_text": "訂閱 $20/月 起跳",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "主力開發代理每月 $20 起跳",
+          "tag": "訂閱成本",
+          "metric": "$20/月起",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex",
+          "sub": "平行開發代理同樣 $20 起跳",
+          "tag": "訂閱成本",
+          "metric": "$20/月起",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "截圖反覆重試",
+          "sub": "傳統視覺辨識定位常失準重跑",
+          "tag": "效能瓶頸",
+          "metric": "5 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "截圖試錯最燒錢",
+      "callout_body": "主模型按量計費，減少網頁重試才能守住帳單",
+      "code_lines": [
+        "# 傳統截圖代理常見痛點",
+        "screenshot -> retry x5 -> high token burn"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "Ego Lite 本身完全免費開源",
+        "目前最新是 v2.3.0",
+        "主打更快執行、更少失敗跟更省 Token",
+        "因為它直接沿用登入狀態又支援平行作業",
+        "少掉反覆登入跟重跑的冤枉路",
+        "實測下來幫主模型省下非常多不必要的消耗"
+      ],
+      "spoken_clauses": [
+        "Ego Lite本身完全免費開源",
+        "目前最新是兩點三點零版",
+        "主打更快執行、更少失敗跟更省Token",
+        "因為它直接沿用登入狀態又支援平行作業",
+        "少掉反覆登入跟重跑的冤枉路",
+        "實測下來幫主模型省下非常多不必要的消耗"
+      ],
+      "spoken_paragraph": "Ego Lite本身完全免費開源，目前最新是兩點三點零版，主打更快執行、更少失敗跟更省Token。因為它直接沿用登入狀態又支援平行作業，少掉反覆登入跟重跑的冤枉路，實測下來幫主模型省下非常多不必要的消耗！",
+      "visual_title": "Ego Lite 免費開源省 Token",
+      "visual_subtitle": "開源免費又支援平行，幫主模型省下消耗",
+      "badge_text": "v2.3.0 免費開源",
+      "nodes": [
+        {
+          "label": "免費開源授權",
+          "sub": "Ego Lite v2.3.0 零額外月費",
+          "tag": "開源版本",
+          "metric": "v2.3.0",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "沿用登入狀態",
+          "sub": "免去每次任務重新驗證登入",
+          "tag": "核心優勢",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "平行網頁作業",
+          "sub": "同時推進多項瀏覽器自動化",
+          "tag": "高併發",
+          "metric": "100+ 併發",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "降低無效消耗",
+          "sub": "減少失敗重試幫主模型省帳單",
+          "tag": "成本最佳化",
+          "metric": "0 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省掉重跑冤枉路",
+      "callout_body": "沿用登入態並支援平行，大幅壓低失敗與消耗",
+      "code_lines": [
+        "npx skills add citrolabs/ego-lite",
+        "# v2.3.0: Faster runs, fewer failures, fewer tokens"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "如果你本來就在用網頁版",
+        "ChatGPT 或其他雲端工具",
+        "一問一答貼資料當然也能做",
+        "但 15 項商品來回複製貼上就夠你忙半天了",
+        "換成代理直接接管瀏覽器執行層",
+        "人的精力就能真正留在看報表跟下決策"
+      ],
+      "spoken_clauses": [
+        "如果你本來就在用網頁版",
+        "ChatGPT或其他雲端工具",
+        "一問一答貼資料當然也能做",
+        "但十五項商品來回複製貼上就夠你忙半天了",
+        "換成代理直接接管瀏覽器執行層",
+        "人的精力就能真正留在看報表跟下決策"
+      ],
+      "spoken_paragraph": "如果你本來就在用網頁版ChatGPT或其他雲端工具，一問一答貼資料當然也能做，但十五項商品來回複製貼上就夠你忙半天了。換成代理直接接管瀏覽器執行層，人的精力就能真正留在看報表跟下決策。",
+      "visual_title": "告別人工複製貼上循環",
+      "visual_subtitle": "代理接管瀏覽器，把精力留給報表與決策",
+      "badge_text": "15 項商品實測對比",
+      "nodes": [
+        {
+          "label": "ChatGPT",
+          "sub": "雲端對話需手動複製貼上資料",
+          "tag": "手動問答",
+          "metric": "15 項耗半天",
+          "icon": "chatgpt",
+          "trend": "down"
+        },
+        {
+          "label": "瀏覽器執行層",
+          "sub": "Ego Lite 直接讀寫網頁免搬運",
+          "tag": "自動執行",
+          "metric": "2 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "人類審核決策",
+          "sub": "專注看彙整報表並拍板採購",
+          "tag": "高價值工作",
+          "metric": "0 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "人只負責看決策",
+      "callout_body": "別把時間耗在搬運資料，重複操作交給執行層",
+      "code_lines": [
+        "ego-browser open supplier-portal.example",
+        "# 15 項商品自動抓取 -> 輸出彙整報表"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "分享一下我自己的日常分工",
+        "早上寫扣、設計 Skill 規格跟處理複雜邏輯",
+        "我主力交給 Claude Code",
+        "需要快速對照不同寫法或跑獨立任務時",
+        "會切 Codex，只要牽涉到已登入網頁的讀寫操作",
+        "一律交給 Ego Lite 接手"
+      ],
+      "spoken_clauses": [
+        "分享一下我自己的日常分工",
+        "早上寫扣、設計Skill規格跟處理複雜邏輯",
+        "我主力交給Claude Code",
+        "需要快速對照不同寫法或跑獨立任務時",
+        "會切Codex，只要牽涉到已登入網頁的讀寫操作",
+        "一律交給Ego Lite接手"
+      ],
+      "spoken_paragraph": "分享一下我自己的日常分工。早上寫扣、設計Skill規格跟處理複雜邏輯，我主力交給Claude Code。需要快速對照不同寫法或跑獨立任務時會切Codex。只要牽涉到已登入網頁的讀寫操作，一律交給Ego Lite接手。",
+      "visual_title": "我的三大 AI 日常分工",
+      "visual_subtitle": "寫扣、對照與網頁操作各司其職最順手",
+      "badge_text": "實戰三機協作架構",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "主力寫扣、定 Skill 與複雜邏輯",
+          "tag": "核心大腦",
+          "metric": "2 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex",
+          "sub": "快速對照寫法與跑獨立任務",
+          "tag": "平行副手",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Ego Lite",
+          "sub": "專責已登入網頁的讀寫操作",
+          "tag": "網頁執行",
+          "metric": "1 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三工具黃金分工",
+      "callout_body": "主邏輯、獨立任務與網頁執行切分最有效率",
+      "code_lines": [
+        "Claude Code -> 架構設計與 Skill 規格",
+        "Codex -> 平行對照與獨立任務",
+        "Ego Lite -> 已登入網頁讀寫執行"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Claude 搭配對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "這樣拆開來看是不是清楚多了",
+        "工具沒有誰最強",
+        "重點是擺在對的位置",
+        "大腦負責想清楚規則",
+        "執行層負責穩定跑完網頁",
+        "不過把已登入帳號交給代理",
+        "真的沒有風險嗎",
+        "下一章我們來聊實測踩過的三個大地雷"
+      ],
+      "spoken_clauses": [
+        "這樣拆開來看是不是清楚多了",
+        "工具沒有誰最強",
+        "重點是擺在對的位置",
+        "大腦負責想清楚規則",
+        "執行層負責穩定跑完網頁",
+        "不過把已登入帳號交給代理",
+        "真的沒有風險嗎",
+        "下一章我們來聊實測踩過的三個大地雷"
+      ],
+      "spoken_paragraph": "這樣拆開來看是不是清楚多了？工具沒有誰最強，重點是擺在對的位置。大腦負責想清楚規則，執行層負責穩定跑完網頁。不過把已登入帳號交給代理，真的沒有風險嗎？下一章我們來聊實測踩過的三個大地雷！",
+      "visual_title": "工具擺對位置與風險考驗",
+      "visual_subtitle": "大腦訂規則、執行層跑網頁，先看清風險",
+      "badge_text": "下章預告：3 大地雷",
+      "nodes": [
+        {
+          "label": "規則思考大腦",
+          "sub": "由主模型明確定義步驟與邊界",
+          "tag": "決策層",
+          "metric": "0 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "網頁穩定執行",
+          "sub": "透過共享登入態精準完成操作",
+          "tag": "執行層",
+          "metric": "1 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "已登入風險點",
+          "sub": "帳號直連帶來誤操作潛在風險",
+          "tag": "資安警訊",
+          "metric": "3 大地雷",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先防雷再上線",
+      "callout_body": "權限越高越需要安全邊界，下章拆解實測地雷",
+      "code_lines": [
+        "Rule Engine (Claude/Codex) -> Policy Check",
+        "Execution Layer (Ego Lite) -> Logged-in Action"
+      ],
+      "pipeline_steps": [
+        "Ego Lite 原",
+        "Ego Lite 安",
+        "駕馭代理四大基本功",
+        "Skills 自動排",
+        "Claude 搭配對"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Ego Lite, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "前面講了這麼多 Ego Lite 的好處",
+        "但身為每天實際拿它跑工作流的人",
+        "我必須潑一盆冷水",
+        "它越能直接操作你的已登入帳號",
+        "出錯時的破壞力就越大",
+        "這章整理三個我自己實測踩過的新手地雷，千萬別照踩"
+      ],
+      "spoken_clauses": [
+        "前面講了這麼多Ego Lite的好處",
+        "但身為每天實際拿它跑工作流的人",
+        "我必須潑一盆冷水",
+        "它越能直接操作你的已登入帳號",
+        "出錯時的破壞力就越大",
+        "這章整理三個我自己實測踩過的新手地雷，千萬別照踩"
+      ],
+      "spoken_paragraph": "前面講了這麼多Ego Lite的好處，但身為每天實際拿它跑工作流的人，我必須潑一盆冷水。它越能直接操作你的已登入帳號，出錯時的破壞力就越大！這章整理三個我自己實測踩過的新手地雷，千萬別照踩。",
+      "visual_title": "已登入代理的三大新手雷",
+      "visual_subtitle": "操作權限越大，出錯時的破壞力就越高",
+      "badge_text": "實測避坑防線總覽",
+      "nodes": [
+        {
+          "label": "地雷權限全開",
+          "sub": "直接用綁卡主帳號讓代理測試",
+          "tag": "地雷 01",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "地雷塞爆脈絡",
+          "sub": "把無關網頁源碼全倒進對話",
+          "tag": "地雷 02",
+          "metric": "1 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "地雷自動送出",
+          "sub": "未設人工確認直接下單寫入",
+          "tag": "地雷 03",
+          "metric": "27,993 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "高權限高風險",
+      "callout_body": "直連帳號前先架好護欄，避開 3 大常見地雷",
+      "code_lines": [
+        "# 3 道必備安全護欄",
+        "1. 最小權限隔離  2. Context 瘦身  3. 送出前確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個地雷，就是把已登入帳號的權限全部敞開",
+        "很多人圖方便，直接拿平常綁了信用卡",
+        "有最高管理權限的主帳號去讓代理測試",
+        "萬一指令寫模糊",
+        "代理不小心點到刪除商品或結帳按鈕",
+        "那真的會欲哭無淚"
+      ],
+      "spoken_clauses": [
+        "第一個地雷，就是把已登入帳號的權限全部敞開",
+        "很多人圖方便，直接拿平常綁了信用卡",
+        "有最高管理權限的主帳號去讓代理測試",
+        "萬一指令寫模糊",
+        "代理不小心點到刪除商品或結帳按鈕",
+        "那真的會欲哭無淚"
+      ],
+      "spoken_paragraph": "第一個地雷，就是把已登入帳號的權限全部敞開。很多人圖方便，直接拿平常綁了信用卡、有最高管理權限的主帳號去讓代理測試。萬一指令寫模糊，代理不小心點到刪除商品或結帳按鈕，那真的會欲哭無淚！",
+      "visual_title": "地雷一：主帳號權限全開",
+      "visual_subtitle": "指令一模糊，綁卡主帳號恐誤刪或誤結帳",
+      "badge_text": "新手地雷 #1",
+      "nodes": [
+        {
+          "label": "綁卡主帳號",
+          "sub": "具備付款與最高後台管理權限",
+          "tag": "高風險源",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "模糊指令風險",
+          "sub": "語意不清導致代理自行猜測動作",
+          "tag": "觸發條件",
+          "metric": "27,993 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪與誤結帳",
+          "sub": "錯點刪除商品或送出刷卡結帳",
+          "tag": "嚴重後果",
+          "metric": "1,570 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別拿主帳測試",
+      "callout_body": "高權限主帳沒有容錯空間，切忌直接交給代理",
+      "code_lines": [
+        "# 危險示範：最高管理員權限直連",
+        "prompt: 幫我整理這批商品並處理一下"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "我的防線很簡單",
+        "幫常用系統開一個低權限子帳號",
+        "或者只在獨立的瀏覽器設定檔裡",
+        "登入需要查詢的批發站",
+        "就像公司出納跟採購權限本來就要分開",
+        "給代理看的頁面",
+        "永遠只開它完成任務所需的最小權限"
+      ],
+      "spoken_clauses": [
+        "我的防線很簡單",
+        "幫常用系統開一個低權限子帳號",
+        "或者只在獨立的瀏覽器設定檔裡",
+        "登入需要查詢的批發站",
+        "就像公司出納跟採購權限本來就要分開",
+        "給代理看的頁面",
+        "永遠只開它完成任務所需的最小權限"
+      ],
+      "spoken_paragraph": "我的防線很簡單，幫常用系統開一個低權限子帳號，或者只在獨立的瀏覽器設定檔裡登入需要查詢的批發站。就像公司出納跟採購權限本來就要分開，給代理看的頁面，永遠只開它完成任務所需的最小權限。",
+      "visual_title": "防線一：最小權限與環境隔離",
+      "visual_subtitle": "改用子帳號與獨立設定檔，出納採購分離",
+      "badge_text": "最小權限原則",
+      "nodes": [
+        {
+          "label": "低權限子帳號",
+          "sub": "關閉結帳與刪除功能僅留查詢",
+          "tag": "帳號隔離",
+          "metric": "27,993 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "獨立設定檔",
+          "sub": "專站專用不混入私人登入狀態",
+          "tag": "環境隔離",
+          "metric": "1,570 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "權責明確切分",
+          "sub": "比照出納與採購分離降低風險",
+          "tag": "內控邏輯",
+          "metric": "47%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只給必要權限",
+      "callout_body": "獨立設定檔搭配子帳號，把誤操作鎖在安全區",
+      "code_lines": [
+        "# 建立獨立工作設定檔",
+        "profile: agent-wholesale-readonly",
+        "role: sub-account (no billing, no delete)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "第二個地雷",
+        "是把 Context 塞得太雜導致模型直接降智",
+        "有些新手會讓代理一次讀完整個網站幾十個分頁",
+        "再把上萬行原始碼全倒進對話框",
+        "結果呢，模型抓不到重點",
+        "連 15 項商品的型號都能配對錯"
+      ],
+      "spoken_clauses": [
+        "第二個地雷",
+        "是把Context塞得太雜導致模型直接降智",
+        "有些新手會讓代理一次讀完整個網站幾十個分頁",
+        "再把上萬行原始碼全倒進對話框",
+        "結果呢，模型抓不到重點",
+        "連十五項商品的型號都能配對錯"
+      ],
+      "spoken_paragraph": "第二個地雷，是把Context塞得太雜導致模型直接降智。有些新手會讓代理一次讀完整個網站幾十個分頁，再把上萬行原始碼全倒進對話框。結果呢？模型抓不到重點，連十五項商品的型號都能配對錯！",
+      "visual_title": "地雷二：Context 過載降智",
+      "visual_subtitle": "一次倒進幾十個分頁源碼，模型立刻配對錯",
+      "badge_text": "新手地雷 #2",
+      "nodes": [
+        {
+          "label": "幾十個分頁",
+          "sub": "同時塞入過多無關頁面資訊",
+          "tag": "輸入過載",
+          "metric": "30+ 分頁",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "上萬行原始碼",
+          "sub": "大量雜訊文字稀釋核心指令",
+          "tag": "脈絡汙染",
+          "metric": "10,000+ 行",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "型號配對出錯",
+          "sub": "連 15 項商品比對都發生張冠李戴",
+          "tag": "降智結果",
+          "metric": "15 項錯配",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雜訊害模型失準",
+      "callout_body": "上萬行無關原始碼會稀釋注意力，讓輸出亂套",
+      "code_lines": [
+        "# 錯誤做法：全站原始碼傾倒",
+        "tabs: 30+ pages | raw_html: 10,000+ lines -> 錯配型號"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實很直覺",
+        "把任務切小、輸入清乾淨",
+        "每次只餵這次補貨需要的品項清單跟明確欄位",
+        "例如品名、最新進貨價、現有庫存",
+        "不要順手塞一堆無關的歷史紀錄",
+        "Context 越乾淨",
+        "代理的判斷就越穩，還更省 Token"
+      ],
+      "spoken_clauses": [
+        "解法其實很直覺",
+        "把任務切小、輸入清乾淨",
+        "每次只餵這次補貨需要的品項清單跟明確欄位",
+        "例如品名、最新進貨價、現有庫存",
+        "不要順手塞一堆無關的歷史紀錄",
+        "Context越乾淨",
+        "代理的判斷就越穩，還更省Token"
+      ],
+      "spoken_paragraph": "解法其實很直覺，把任務切小、輸入清乾淨。每次只餵這次補貨需要的品項清單跟明確欄位，例如品名、最新進貨價、現有庫存，不要順手塞一堆無關的歷史紀錄。Context越乾淨，代理的判斷就越穩，還更省Token！",
+      "visual_title": "防線二：任務切小與脈絡瘦身",
+      "visual_subtitle": "只餵明確品項與必要欄位，準確又省 Token",
+      "badge_text": "乾淨 Context 寫法",
+      "nodes": [
+        {
+          "label": "拆小單次任務",
+          "sub": "只處理當次補貨所需的品項清單",
+          "tag": "範圍收斂",
+          "metric": "47%",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定明確欄位",
+          "sub": "只抓品名、最新進貨價與庫存",
+          "tag": "結構化輸出",
+          "metric": "3 核心欄位",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "清掉歷史雜訊",
+          "sub": "不塞無關紀錄更穩定且省 Token",
+          "tag": "瘦身效益",
+          "metric": "5 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輸入精準才穩",
+      "callout_body": "鎖定 3 個核心欄位過濾雜訊，準確與省錢兼得",
+      "code_lines": [
+        "fields: [品名, 最新進貨價, 現有庫存]",
+        "exclude: 歷史訂單與無關推薦區塊"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個地雷",
+        "也是最致命的一個：送出表單前沒有設人工確認",
+        "我剛測試時曾經偷懶",
+        "想說乾脆讓代理填完補貨單直接送出",
+        "結果某家批發站把單價單位從單個改成一箱",
+        "差點一次下錯 10 倍的貨量"
+      ],
+      "spoken_clauses": [
+        "第三個地雷",
+        "也是最致命的一個：送出表單前沒有設人工確認",
+        "我剛測試時曾經偷懶",
+        "想說乾脆讓代理填完補貨單直接送出",
+        "結果某家批發站把單價單位從單個改成一箱",
+        "差點一次下錯十倍的貨量"
+      ],
+      "spoken_paragraph": "第三個地雷，也是最致命的一個：送出表單前沒有設人工確認！我剛測試時曾經偷懶，想說乾脆讓代理填完補貨單直接送出。結果某家批發站把單價單位從單個改成一箱，差點一次下錯十倍的貨量。",
+      "visual_title": "地雷三：未確認直接送出表單",
+      "visual_subtitle": "批發站悄悄改計價單位，差點下錯 10 倍貨",
+      "badge_text": "差點下錯 10 倍貨量",
+      "nodes": [
+        {
+          "label": "跳過人工審核",
+          "sub": "偷懶放行代理填完表單直接送出",
+          "tag": "流程破口",
+          "metric": "63%",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "計價單位異動",
+          "sub": "供應商網頁把單個悄悄改成一箱",
+          "tag": "外部變數",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "10 倍誤單風險",
+          "sub": "缺乏防呆機制差點造成鉅額錯單",
+          "tag": "實測驚魂",
+          "metric": "10 倍誤單",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "最致命的偷懶",
+      "callout_body": "網頁單位隨時會改版，放手自動下單風險極大",
+      "code_lines": [
+        "# 實測驚魂：單位變動未攔截",
+        "unit_changed: 單個 -> 一箱 (x10) | auto_submit: 危險"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "從那次之後，我在規則檔裡一律採行嚴格的暫停防線",
+        "凡是涉及寫入、付款、下單或寄信的動作",
+        "代理只能填到草稿或預覽畫面就停手",
+        "就像飛機起飛前機長一定要做最後檢查",
+        "最後那顆送出鍵永遠留給人來按"
+      ],
+      "spoken_clauses": [
+        "從那次之後，我在規則檔裡一律採行嚴格的暫停防線",
+        "凡是涉及寫入、付款、下單或寄信的動作",
+        "代理只能填到草稿或預覽畫面就停手",
+        "就像飛機起飛前機長一定要做最後檢查",
+        "最後那顆送出鍵永遠留給人來按"
+      ],
+      "spoken_paragraph": "從那次之後，我在規則檔裡一律採行嚴格的暫停防線，凡是涉及寫入、付款、下單或寄信的動作，代理只能填到草稿或預覽畫面就停手。就像飛機起飛前機長一定要做最後檢查，最後那顆送出鍵永遠留給人來按！",
+      "visual_title": "防線三：送出前強制人工確認",
+      "visual_subtitle": "代理只填草稿與預覽，送出鍵永遠留給人按",
+      "badge_text": "Human-in-the-Loop",
+      "nodes": [
+        {
+          "label": "寫入動作攔截",
+          "sub": "付款、下單與寄信一律強制暫停",
+          "tag": "紅線規範",
+          "metric": "4 類禁令",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "停留草稿預覽",
+          "sub": "代理完成 9 成填表後停在預覽頁",
+          "tag": "安全停點",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "人類最後拍板",
+          "sub": "比照機長起飛前檢查親自按送出",
+          "tag": "最終把關",
+          "metric": "2 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後按鍵人來按",
+      "callout_body": "寫入付款與寄信強制暫停，像機長起飛前核對",
+      "code_lines": [
+        "## 嚴格暫停防線",
+        "- 寫入/付款/下單/寄信：僅填寫草稿並等待人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三大踩雷防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "把權限隔離、Context",
+        "瘦身跟送出前人工確認這三道防線立好",
+        "你用起來才會真的安心",
+        "工具本身沒有善惡",
+        "關鍵是我們有沒有把護欄先架起來",
+        "最後一章，我幫大家整理一份明天就能直接照做的",
+        "五步上手清單"
+      ],
+      "spoken_clauses": [
+        "把權限隔離、Context",
+        "瘦身跟送出前人工確認這三道防線立好",
+        "你用起來才會真的安心",
+        "工具本身沒有善惡",
+        "關鍵是我們有沒有把護欄先架起來",
+        "最後一章，我幫大家整理一份明天就能直接照做的",
+        "五步上手清單"
+      ],
+      "spoken_paragraph": "把權限隔離、Context瘦身跟送出前人工確認這三道防線立好，你用起來才會真的安心。工具本身沒有善惡，關鍵是我們有沒有把護欄先架起來。最後一章，我幫大家整理一份明天就能直接照做的五步上手清單！",
+      "visual_title": "三道安全防線到位安心上工",
+      "visual_subtitle": "先架護欄再放手，下章直接給你五步清單",
+      "badge_text": "3 道護欄總結",
+      "nodes": [
+        {
+          "label": "權限環境隔離",
+          "sub": "低權限子帳號搭配獨立設定檔",
+          "tag": "防線 01",
+          "metric": "5 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "脈絡精準瘦身",
+          "sub": "拆小任務只保留關鍵查詢欄位",
+          "tag": "防線 02",
+          "metric": "2 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "送出人工確認",
+          "sub": "所有寫入與下單都停在草稿頁",
+          "tag": "防線 03",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "護欄架好再起飛",
+      "callout_body": "完成安全隔離與人工把關，就能安心展開實戰",
+      "code_lines": [
+        "[OK] 權限隔離 -> [OK] Context 瘦身 -> [OK] 人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "看到這裡，你可能已經手癢想自己試一輪了",
+        "別急著一開始就打造超複雜系統",
+        "我幫大家整理了五個具體步驟",
+        "明天花 30 分鐘就能把 Ego Lite 跑起來",
+        "甚至慢慢把它養成你的隨身家教"
+      ],
+      "spoken_clauses": [
+        "看到這裡，你可能已經手癢想自己試一輪了",
+        "別急著一開始就打造超複雜系統",
+        "我幫大家整理了五個具體步驟",
+        "明天花三十分鐘就能把Ego Lite跑起來",
+        "甚至慢慢把它養成你的隨身家教"
+      ],
+      "spoken_paragraph": "看到這裡，你可能已經手癢想自己試一輪了。別急著一開始就打造超複雜系統，我幫大家整理了五個具體步驟，明天花三十分鐘就能把Ego Lite跑起來，甚至慢慢把它養成你的隨身家教！",
+      "visual_title": "明天 30 分鐘五步上手清單",
+      "visual_subtitle": "不搞複雜大系統，循序漸進跑出隨身家教",
+      "badge_text": "30 分鐘快速實戰",
+      "nodes": [
+        {
+          "label": "挑選重複小事",
+          "sub": "從每週必做的單一登入苦差事起步",
+          "tag": "步驟 01",
+          "metric": "2 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "建置隔離環境",
+          "sub": "確認系統安裝並登入測試設定檔",
+          "tag": "步驟 02",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "撰寫規則紅線",
+          "sub": "寫好規則檔並收斂成排程 Skill",
+          "tag": "步驟 03-04",
+          "metric": "1 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "失敗複盤教學",
+          "sub": "追問代理錯因把它養成隨身家教",
+          "tag": "步驟 05",
+          "metric": "1 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "小步快跑最有效",
+      "callout_body": "照這 5 步從單一痛點出發，30 分鐘就能跑起來",
+      "code_lines": [
+        "npx skills add citrolabs/ego-lite",
+        "# 30 分鐘五步上手：選題 -> 裝環境 -> 規則 -> 排程 -> 複盤"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，挑一件你每週都在重複",
+        "而且必須登入網頁才能做的苦差事",
+        "不用貪心，像我們今天示範的 15",
+        "項商品查價跟盤點就剛剛好",
+        "先把這件小事跑順",
+        "你對代理的節奏才會有真實手感",
+        "不會一上來就卡關"
+      ],
+      "spoken_clauses": [
+        "第一步，挑一件你每週都在重複",
+        "而且必須登入網頁才能做的苦差事",
+        "不用貪心，像我們今天示範的十五",
+        "項商品查價跟盤點就剛剛好",
+        "先把這件小事跑順",
+        "你對代理的節奏才會有真實手感",
+        "不會一上來就卡關"
+      ],
+      "spoken_paragraph": "第一步，挑一件你每週都在重複、而且必須登入網頁才能做的苦差事。不用貪心，像我們今天示範的十五項商品查價跟盤點就剛剛好。先把這件小事跑順，你對代理的節奏才會有真實手感，不會一上來就卡關。",
+      "visual_title": "第一步：鎖定每週重複苦差事",
+      "visual_subtitle": "從 15 項商品查價盤點起步，快速養出手感",
+      "badge_text": "Step 1 / 5",
+      "nodes": [
+        {
+          "label": "每週高頻重複",
+          "sub": "挑選每週固定耗時的網頁流程",
+          "tag": "選題標準",
+          "metric": "0 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "必須登入操作",
+          "sub": "鎖定傳統爬蟲難處理的後台頁面",
+          "tag": "場景契合",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "商品查價盤點",
+          "sub": "以 15 項商品小規模跑順建立手感",
+          "tag": "示範範圍",
+          "metric": "15 項起步",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先跑順一件小事",
+      "callout_body": "別貪心一次全自動化，挑高頻單一流程最穩當",
+      "code_lines": [
+        "# Step 1 任務範圍界定",
+        "task: 每週 15 項商品查價與庫存盤點 (需登入批發站)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，去確認你的電腦環境",
+        "目前 Ego Lite 官方原生支援",
+        "macOS 跟 Windows",
+        "Linux 也已經在開發路線圖上",
+        "社群甚至有非官方的",
+        "ego-lite-linux 可以先體驗",
+        "裝好後先開專屬設定檔登入測試站"
+      ],
+      "spoken_clauses": [
+        "第二步，去確認你的電腦環境",
+        "目前Ego Lite官方原生支援",
+        "macOS跟Windows",
+        "Linux也已經在開發路線圖上",
+        "社群甚至有非官方的",
+        "ego lite linux可以先體驗",
+        "裝好後先開專屬設定檔登入測試站"
+      ],
+      "spoken_paragraph": "第二步，去確認你的電腦環境。目前Ego Lite官方原生支援macOS跟Windows，Linux也已經在開發路線圖上，社群甚至有非官方的ego lite linux可以先體驗。裝好後先開專屬設定檔登入測試站。",
+      "visual_title": "第二步：確認系統與專屬設定檔",
+      "visual_subtitle": "原生支援雙系統，Linux 也有社群方案可用",
+      "badge_text": "Step 2 / 5",
+      "nodes": [
+        {
+          "label": "macOS 原生",
+          "sub": "官方正式支援開箱即可直接安裝",
+          "tag": "官方原生",
+          "metric": "1 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "Windows 原生",
+          "sub": "官方同步支援桌機直接上手操作",
+          "tag": "官方原生",
+          "metric": "1 Forks",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "Linux 社群版",
+          "sub": "官方規劃中可先用 ego-lite-linux",
+          "tag": "社群開源",
+          "metric": "5 Stars",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "專屬測試設定檔",
+          "sub": "安裝後獨立登入測試站不碰主帳",
+          "tag": "安全起手",
+          "metric": "1,570 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "環境裝好先隔離",
+      "callout_body": "依作業系統完成安裝後，立刻建立專屬測試檔",
+      "code_lines": [
+        "npx skills add citrolabs/ego-lite",
+        "git clone https://github.com/iagogfe/ego-lite-linux.git"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，動手寫下你的第一份 CLAUDE.md",
+        "或 AGENTS.md 規則檔",
+        "不用寫成論文，只要把禁止自動送出",
+        "輸出格式跟異常警示條件寫清楚就行",
+        "這步做完，代理就不會像無頭蒼蠅一樣亂點你的後台了"
+      ],
+      "spoken_clauses": [
+        "第三步，動手寫下你的第一份Claude點MD",
+        "或Agents點MD規則檔",
+        "不用寫成論文，只要把禁止自動送出",
+        "輸出格式跟異常警示條件寫清楚就行",
+        "這步做完，代理就不會像無頭蒼蠅一樣亂點你的後台了"
+      ],
+      "spoken_paragraph": "第三步，動手寫下你的第一份Claude點MD或Agents點MD規則檔。不用寫成論文，只要把禁止自動送出、輸出格式跟異常警示條件寫清楚就行。這步做完，代理就不會像無頭蒼蠅一樣亂點你的後台了！",
+      "visual_title": "第三步：寫下你的第一份規則檔",
+      "visual_subtitle": "定義禁令、格式與警示，代理不再盲目亂點",
+      "badge_text": "Step 3 / 5",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "Claude Code 與 AGENTS.md 專案規範",
+          "tag": "規則檔案",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "禁止自動送出",
+          "sub": "明文規定寫入與下單前必須暫停",
+          "tag": "安全紅線",
+          "metric": "27,993 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "固定輸出格式",
+          "sub": "要求代理回傳統一的品項報表",
+          "tag": "結果可控",
+          "metric": "1,570 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "異常警示條件",
+          "sub": "遇到價格暴漲或單位變動立即標記",
+          "tag": "防呆機制",
+          "metric": "47%",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規則寫清少踩雷",
+      "callout_body": "不必寫成論文，寫明 3 條核心規範就能上線",
+      "code_lines": [
+        "# CLAUDE.md / AGENTS.md 必寫 3 項",
+        "1. 禁止自動送出表單  2. 固定表格輸出  3. 價格單位異動警示"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，等手動跑通 3 次都沒問題",
+        "再把流程收斂成 Skill",
+        "並接上定時排程 Routines",
+        "先讓它連續跑 3 天產出草稿表單",
+        "你每天只要負責驗收跟微調提示詞",
+        "穩定度拉起來後再慢慢加新任務"
+      ],
+      "spoken_clauses": [
+        "第四步，等手動跑通三次都沒問題",
+        "再把流程收斂成Skill",
+        "並接上定時排程Routines",
+        "先讓它連續跑三天產出草稿表單",
+        "你每天只要負責驗收跟微調提示詞",
+        "穩定度拉起來後再慢慢加新任務"
+      ],
+      "spoken_paragraph": "第四步，等手動跑通三次都沒問題，再把流程收斂成Skill並接上定時排程Routines。先讓它連續跑三天產出草稿表單，你每天只要負責驗收跟微調提示詞，穩定度拉起來後再慢慢加新任務。",
+      "visual_title": "第四步：收斂 Skill 並接上排程",
+      "visual_subtitle": "手動跑通 3 次再定時，連跑 3 天驗收草稿",
+      "badge_text": "Step 4 / 5",
+      "nodes": [
+        {
+          "label": "手動跑通 3",
+          "sub": "確認抓價與填表連續 3 次零失誤",
+          "tag": "前置驗證",
+          "metric": "3 次穩定",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "收斂專屬 Skill",
+          "sub": "把驗證過的步驟打包成可複用指令",
+          "tag": "流程封裝",
+          "metric": "1,570 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "接上定時排程",
+          "sub": "透過 Routines 每日自動啟動執行",
+          "tag": "自動觸發",
+          "metric": "47%",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "連跑 3 天驗收",
+          "sub": "先產草稿表單由人逐日微調提示詞",
+          "tag": "穩定觀察",
+          "metric": "3 天試跑",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先跑通再自動化",
+      "callout_body": "驗證 3 次穩定後才上排程，每日微調拉高可靠度",
+      "code_lines": [
+        "# Step 4 漸進式上線節奏",
+        "manual_pass >= 3 -> save as Skill -> Routines (3 天草稿驗收)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "第五步是最容易被忽略、卻回報最高的一步",
+        "每次任務失敗，別急著自己修",
+        "直接問代理剛剛為什麼抓錯欄位",
+        "網頁結構哪裡變了",
+        "久了你會發現，它不只是幫你跑腿的執行助理",
+        "更是陪你讀懂自動化邏輯的隨身家教"
+      ],
+      "spoken_clauses": [
+        "第五步是最容易被忽略、卻回報最高的一步",
+        "每次任務失敗，別急著自己修",
+        "直接問代理剛剛為什麼抓錯欄位",
+        "網頁結構哪裡變了",
+        "久了你會發現，它不只是幫你跑腿的執行助理",
+        "更是陪你讀懂自動化邏輯的隨身家教"
+      ],
+      "spoken_paragraph": "第五步是最容易被忽略、卻回報最高的一步：每次任務失敗，別急著自己修，直接問代理剛剛為什麼抓錯欄位、網頁結構哪裡變了。久了你會發現，它不只是幫你跑腿的執行助理，更是陪你讀懂自動化邏輯的隨身家教！",
+      "visual_title": "第五步：失敗反問養成隨身家教",
+      "visual_subtitle": "別急著自己硬修，追問錯因就能學會邏輯",
+      "badge_text": "Step 5 / 5 最高回報",
+      "nodes": [
+        {
+          "label": "追問抓錯原因",
+          "sub": "任務失敗先別手動改直接問代理",
+          "tag": "反問除錯",
+          "metric": "1,570 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "拆解網頁異動",
+          "sub": "讓代理說明欄位名稱或結構變化",
+          "tag": "結構判讀",
+          "metric": "47%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "養成隨身家教",
+          "sub": "長期累積讀懂自動化底層邏輯",
+          "tag": "複利回報",
+          "metric": "63%",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邊除錯邊學邏輯",
+      "callout_body": "讓代理親口解釋抓錯原因，直接把助理變家教",
+      "code_lines": [
+        "prompt: 剛剛為什麼抓錯進貨價欄位？網頁結構哪裡變了？",
+        "-> 輸出 DOM 變動原因與規則修正建議"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這裡我也很好奇",
+        "你目前工作上最煩",
+        "最常需要登入後台重複複製貼上",
+        "的網頁流程是哪一個",
+        "是電商補貨、整理發票",
+        "還是跨平台抓數據",
+        "歡迎在底下留言跟我分享",
+        "我會挑幾個大家最常遇到的場景來做實測"
+      ],
+      "spoken_clauses": [
+        "聊到這裡我也很好奇",
+        "你目前工作上最煩",
+        "最常需要登入後台重複複製貼上",
+        "的網頁流程是哪一個",
+        "是電商補貨、整理發票",
+        "還是跨平台抓數據",
+        "歡迎在底下留言跟我分享",
+        "我會挑幾個大家最常遇到的場景來做實測"
+      ],
+      "spoken_paragraph": "聊到這裡我也很好奇，你目前工作上最煩、最常需要登入後台重複複製貼上的網頁流程是哪一個？是電商補貨、整理發票，還是跨平台抓數據？歡迎在底下留言跟我分享，我會挑幾個大家最常遇到的場景來做實測！",
+      "visual_title": "留言告訴我你的煩人網頁流程",
+      "visual_subtitle": "電商補貨、整發票或跨站抓數據？我來幫你測",
+      "badge_text": "留言許願實測場景",
+      "nodes": [
+        {
+          "label": "電商查價補貨",
+          "sub": "定期登入批發站核對庫存與進價",
+          "tag": "熱門場景",
+          "metric": "47%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "後台整理發票",
+          "sub": "每月登入系統下載憑證並核對金額",
+          "tag": "財務行政",
+          "metric": "63%",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "跨平台抓數據",
+          "sub": "整合多組帳號報表省去複製貼上",
+          "tag": "營運報表",
+          "metric": "5 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "挑高票場景實測",
+      "callout_body": "把你每週最想自動化的一件事寫在下方留言區",
+      "code_lines": [
+        "# 留言分享你的實戰痛點",
+        "電商補貨 / 整理發票 / 跨平台抓數據"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Ego Lite, strictly no text or letters",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰清單",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想跟一群同樣在第一線實戰的",
+        "朋友一起交流 Skill 寫法",
+        "避坑清單跟最新代理工具",
+        "歡迎加入我們在 Skool 的 AI 實戰營社群",
+        "連結我放在下方資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想跟一群同樣在第一線實戰的",
+        "朋友一起交流Skill寫法",
+        "避坑清單跟最新代理工具",
+        "歡迎加入我們在Skool的AI實戰營社群",
+        "連結我放在下方資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想跟一群同樣在第一線實戰的朋友一起交流Skill寫法、避坑清單跟最新代理工具，歡迎加入我們在Skool的AI實戰營社群，連結我放在下方資訊欄。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 AI 實戰營一起深度實測",
+      "visual_subtitle": "交流 Skill、避坑清單與工具，記得按讚訂閱",
+      "badge_text": "Skool AI 實戰營社群",
+      "nodes": [
+        {
+          "label": "Skill 實戰寫法",
+          "sub": "跟第一線夥伴交流提示詞與規則檔",
+          "tag": "社群共學",
+          "metric": "63%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "避坑清單共享",
+          "sub": "彙整真實踩雷經驗少走冤枉路",
+          "tag": "實測防雷",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "連結在資訊欄，記得按讚訂閱分享",
+          "tag": "歡迎加入",
+          "metric": "5 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實戰社群一起練",
+      "callout_body": "資訊欄加入社群交流，按讚訂閱分享我們下次見",
+      "code_lines": [
+        "# Skool AI 實戰營交流內容",
+        "Skill 實戰寫法 + 避坑清單 + 最新代理工具實測"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "網頁自動化總失敗？不是 AI 笨，是登入卡死了！Ego Lite 實測 #Shorts",
+  "short_hook_banner": "瀏覽器自動化",
+  "short_cta_target_title": "Ego Lite 新手教學：讓 AI 代理直接操作瀏覽器實戰",
+  "short_description": "多數網頁自動化失敗不是模型不夠聰明，而是每次重開視窗都卡在登入驗證！這支短片帶你快速看懂 27,993 顆星的開源工具 Ego Lite，如何共享登入狀態並搭配 Claude Code 平行跑完電商補貨任務。",
+  "short_hashtags": [
+    "#EgoLite",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#瀏覽器自動化"
+  ],
+  "pinned_comment_question": "你平常在瀏覽器裡最花時間、最想交給 Ego Lite 自動接手的重複性網頁工作是哪一件？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "hook",
+      "clauses": [
+        "網頁自動化老失敗",
+        "根本不是模型笨",
+        "是每次重開視窗都卡在登入"
+      ],
+      "spoken_clauses": [
+        "網頁自動化老失敗",
+        "根本不是模型笨",
+        "是每次重開視窗都卡在登入"
+      ],
+      "spoken_paragraph": "網頁自動化老失敗，根本不是模型笨，是每次重開視窗都卡在登入！",
+      "headline": "失敗真相不是笨",
+      "sub_caption": "卡死在重複登入與驗證門檻",
+      "highlight_badge": "反直覺真相",
+      "nodes": [
+        {
+          "label": "空白視窗重開",
+          "sub": "每次執行都像全新電腦，登入狀態全部",
+          "tag": "痛點",
+          "metric": "27,993 ★",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "帳號登入攔截",
+          "sub": "一進業務系統就被迫跳轉回帳號登入首",
+          "tag": "卡關",
+          "metric": "1,570 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "兩步驗證死鎖",
+          "sub": "簡訊驗證與掃碼確認，傳統腳本完全過",
+          "tag": "卡關",
+          "metric": "47%",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 傳統自動化每次重開皆為空白工作階段",
+        "open https://portal.example.com -> 302 /login (卡在兩步驗證)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "stocks",
+      "clauses": [
+        "27,993 顆星的 Ego Lite",
+        "直接共享已登入狀態破局"
+      ],
+      "spoken_clauses": [
+        "兩萬七千九百九十三顆星的Ego Lite",
+        "直接共享已登入狀態破局"
+      ],
+      "spoken_paragraph": "兩萬七千九百九十三顆星的Ego Lite，直接共享已登入狀態破局！",
+      "headline": "共享登入狀態",
+      "sub_caption": "GitHub 27,993 顆星開源破局",
+      "highlight_badge": "Ego Lite",
+      "nodes": [
+        {
+          "label": "Ego Lite 原理",
+          "sub": "先別被底層技術名詞嚇到！你可以把",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Ego Lite 安裝",
+          "sub": "很多人聽到要裝瀏覽器自動化工具",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭代理四大基本",
+          "sub": "很多人跑完第一次 Demo 很興奮，結",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "05 生態橫向對比 (Claude Code / Codex / Grok Bot)",
+        "06 三大實測新手地雷 -> 07 五步快速上手清單"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "就像把公司門禁卡配給助理",
+        "免換訪客證就能進獨立隔間平行辦事"
+      ],
+      "spoken_clauses": [
+        "就像把公司門禁卡配給助理",
+        "免換訪客證就能進獨立隔間平行辦事"
+      ],
+      "spoken_paragraph": "就像把公司門禁卡配給助理，免換訪客證就能進獨立隔間平行辦事。",
+      "headline": "配一副門禁卡",
+      "sub_caption": "獨立隔間作業不幹擾你桌面",
+      "highlight_badge": "白話原理",
+      "nodes": [
+        {
+          "label": "傳統爬蟲易斷",
+          "sub": "網站只要微調按鈕位置，固定腳本立刻",
+          "tag": "痛點",
+          "metric": "5 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "即時讀懂畫面",
+          "sub": "搭配 AI 代理即時判讀當前頁面結構",
+          "tag": "語意",
+          "metric": "5 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "受阻自動換路",
+          "sub": "碰上網頁小變動點不到時，自己會改找",
+          "tag": "自癒",
+          "metric": "2 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 傳統爬蟲: 按鈕位置一改 -> 腳本立刻報錯掛掉",
+        "# Ego Lite + AI 代理: 即時讀懂畫面結構 -> 點不到自動換路"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "像電商每天補貨 15 項商品",
+        "它能同時開多頁查批發價跟自家庫存"
+      ],
+      "spoken_clauses": [
+        "像電商每天補貨十五項商品",
+        "它能同時開多頁查批發價跟自家庫存"
+      ],
+      "spoken_paragraph": "像電商每天補貨十五項商品，它能同時開多頁查批發價跟自家庫存。",
+      "headline": "15 項商品補貨",
+      "sub_caption": "跨批發站與自家後台同步比價",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "直白派發任務",
+          "sub": "把 15 項清單交給 Claude Code，口語",
+          "tag": "指揮",
+          "metric": "1,570 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "平行查批發單價",
+          "sub": "透過 Ego Lite 平行開啟批發站，抓取",
+          "tag": "支線A",
+          "metric": "47%",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "同步讀自家庫存",
+          "sub": "另一線進入自家倉庫後台，讀出目前剩",
+          "tag": "支線B",
+          "metric": "63%",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 交給 Claude Code + Ego Lite 的口語派工",
+        "讀 15 項清單 -> 平行查批發站最新價 + 自家後台庫存 -> 算價差與缺貨量"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "接上 Claude Code",
+        "能同時平行跑 100+ 個網頁任務"
+      ],
+      "spoken_clauses": [
+        "接上Claude Code",
+        "能同時平行跑一百+個網頁任務"
+      ],
+      "spoken_paragraph": "接上Claude Code，能同時平行跑一百+個網頁任務！",
+      "headline": "100+ 平行任務",
+      "sub_caption": "搭配 Claude Code 或 Codex 提",
+      "highlight_badge": "高併發",
+      "nodes": [
+        {
+          "label": "共用正式帳號",
+          "sub": "Ego Lite 繼承已登入狀態，操作具真",
+          "tag": "前提",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "唯讀全自動層",
+          "sub": "查價與對庫存不改資料，可放心背景自",
+          "tag": "第一層",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "寫入高風險層",
+          "sub": "回填表單與金流送單獨立納管，絕不放",
+          "tag": "第二層",
+          "metric": "27,993 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "READ_ONLY: 查價、對庫存 -> auto_run",
+        "WRITE_OPS: 填表、下單 -> require_approval"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "更狠的是，裝好 Skills 跟定時排程",
+        "每天上班前就能自動巡檢"
+      ],
+      "spoken_clauses": [
+        "更狠的是，裝好Skills跟定時排程",
+        "每天上班前就能自動巡檢"
+      ],
+      "spoken_paragraph": "更狠的是，裝好Skills跟定時排程，每天上班前就能自動巡檢。",
+      "headline": "Skills 定時巡檢",
+      "sub_caption": "背景自動跑完並產出警示表",
+      "highlight_badge": "自動排程",
+      "nodes": [
+        {
+          "label": "早 7 點排程",
+          "sub": "像自動咖啡機一樣，每天開店前準時喚",
+          "tag": "Routines",
+          "metric": "07:00 啟動",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "自動抓最新價",
+          "sub": "背景登入批發站抓取當日最新進貨報價",
+          "tag": "查價",
+          "metric": "2 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "同步盤點庫存",
+          "sub": "對照自家後台最新庫存水位標記缺貨品",
+          "tag": "庫存",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "schedule: '0 7 * * *'  # 每日 07:00 喚醒",
+        "routine: run skill daily-restock -> alert.md"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "它不是取代付費模型",
+        "而是免費開源的執行層",
+        "幫你省下大量 Token"
+      ],
+      "spoken_clauses": [
+        "它不是取代付費模型",
+        "而是免費開源的執行層",
+        "幫你省下大量Token"
+      ],
+      "spoken_paragraph": "它不是取代付費模型，而是免費開源的執行層，幫你省下大量Token。",
+      "headline": "省下大量 Token",
+      "sub_caption": "主模型管邏輯、Ego Lite 跑網頁",
+      "highlight_badge": "生態分工",
+      "nodes": [
+        {
+          "label": "Grok 公開快查",
+          "sub": "適合快速查公開資訊、追社群動態與輕",
+          "tag": "輕量場景",
+          "metric": "47%",
+          "icon": "x",
+          "trend": "neutral"
+        },
+        {
+          "label": "登入驗證高牆",
+          "sub": "遇電商後台與帳密驗證時，一般機器人",
+          "tag": "分界線",
+          "metric": "63%",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "跨站登入比價",
+          "sub": "Ego Lite 直入已登入多站批發網抓取",
+          "tag": "主場 1",
+          "metric": "5 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Grok Bot -> 公開資訊 / 社群追蹤 / 輕量對話",
+        "Ego Lite -> 帳密後台 / 跨站比價 / 複雜表單"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "warning",
+      "clauses": [
+        "但千萬別把最高權限全開",
+        "也別把雜亂分頁塞爆 Context 害它降智"
+      ],
+      "spoken_clauses": [
+        "但千萬別把最高權限全開",
+        "也別把雜亂分頁塞爆Context害它降智"
+      ],
+      "spoken_paragraph": "但千萬別把最高權限全開，也別把雜亂分頁塞爆Context害它降智。",
+      "headline": "避開兩大誤區",
+      "sub_caption": "最小權限隔離與乾淨 Context",
+      "highlight_badge": "避坑提醒",
+      "nodes": [
+        {
+          "label": "綁卡主帳號",
+          "sub": "具備付款與最高後台管理權限",
+          "tag": "高風險源",
+          "metric": "1 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "模糊指令風險",
+          "sub": "語意不清導致代理自行猜測動作",
+          "tag": "觸發條件",
+          "metric": "27,993 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪與誤結帳",
+          "sub": "錯點刪除商品或送出刷卡結帳",
+          "tag": "嚴重後果",
+          "metric": "1,570 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範：最高管理員權限直連",
+        "prompt: 幫我整理這批商品並處理一下"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "記住防線：讓代理填完補貨草稿就停手",
+        "最後送出鍵永遠留給人按"
+      ],
+      "spoken_clauses": [
+        "記住防線：讓代理填完補貨草稿就停手",
+        "最後送出鍵永遠留給人按"
+      ],
+      "spoken_paragraph": "記住防線：讓代理填完補貨草稿就停手，最後送出鍵永遠留給人按！",
+      "headline": "最後一鍵留給人",
+      "sub_caption": "草稿停手防線擋掉下錯單風險",
+      "highlight_badge": "安全底線",
+      "nodes": [
+        {
+          "label": "挑選重複小事",
+          "sub": "從每週必做的單一登入苦差事起步",
+          "tag": "步驟 01",
+          "metric": "2 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "建置隔離環境",
+          "sub": "確認系統安裝並登入測試設定檔",
+          "tag": "步驟 02",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "撰寫規則紅線",
+          "sub": "寫好規則檔並收斂成排程 Skill",
+          "tag": "步驟 03-04",
+          "metric": "1 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "npx skills add citrolabs/ego-lite",
+        "# 30 分鐘五步上手：選題 -> 裝環境 -> 規則 -> 排程 -> 複盤"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整安裝與避坑設定",
+        "點擊左下角關聯影片看 15 分鐘實戰拆解"
+      ],
+      "spoken_clauses": [
+        "想看完整安裝與避坑設定",
+        "點擊左下角關聯影片看十五分鐘實戰拆解"
+      ],
+      "spoken_paragraph": "想看完整安裝與避坑設定？點擊左下角關聯影片看十五分鐘實戰拆解！",
+      "headline": "看完整 15 分鐘",
+      "sub_caption": "點左下角關聯影片學五步上手",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "Skill 實戰寫法",
+          "sub": "跟第一線夥伴交流提示詞與規則檔",
+          "tag": "社群共學",
+          "metric": "63%",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "避坑清單共享",
+          "sub": "彙整真實踩雷經驗少走冤枉路",
+          "tag": "實測防雷",
+          "metric": "5 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "連結在資訊欄，記得按讚訂閱分享",
+          "tag": "歡迎加入",
+          "metric": "5 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Skool AI 實戰營交流內容",
+        "Skill 實戰寫法 + 避坑清單 + 最新代理工具實測"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Ego Lite",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
