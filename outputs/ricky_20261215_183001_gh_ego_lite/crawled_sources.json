@@ -1,0 +1,198 @@
+[
+  {
+    "source_id": "S1",
+    "title": "citrolabs/ego-lite (27,993 ★)",
+    "url": "https://github.com/citrolabs/ego-lite",
+    "domain": "github.com",
+    "published_date": "2026-12-15",
+    "retrieved_at": "2026-12-15T10:30:07Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 citrolabs/ego-lite：27,993 Stars、1,570 Forks（主要語言 JavaScript）",
+      "官方定位：The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude ",
+      "最新正式版本 v2.3.0（發布於 2026-12-08）",
+      "The fastest browser for AI agents to run web automation",
+      "ego lite runs on macOS and Windows, and Linux is on the roadmap.",
+      "Pick whichever fits your flow.",
+      "Install just the ego-browser skill:"
+    ],
+    "metrics": [
+      "27,993 ★",
+      "1,570 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "npx skills add citrolabs/ego-lite",
+      "Set up ego lite for me: https://github.com/citrolabs/ego-lite",
+      "ego-browser follow @ego_agent on x.com for me"
+    ],
+    "pr_or_issue_items": [
+      "#953 docs(ego-browser): tell agents to st",
+      "#950 feat(ego-browser): pass through nati",
+      "#944 ci: close issues left without a repl",
+      "#894 docs(readme): update the top banner ",
+      "#892 Release v2.3.0 to main",
+      "#891 chore: merge main into dev"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 citrolabs/ego-lite：27,993 Stars、1,570 Forks（主要語言 JavaScript） | 官方定位：The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude  | 最新正式版本 v2.3.0（發布於 2026-12-08） | The fastest browser for AI agents to run web automation"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Fastest browser for AI agents to run web automation | ego(lite)",
+    "url": "https://lite.ego.app",
+    "domain": "lite.ego.app",
+    "published_date": "2026-12-15",
+    "retrieved_at": "2026-12-15T10:30:10Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Fastest browser for AI agents to run web automation | ego(lite)",
+      "Always free, no set up. Claude Code or Codex runs 100+ browser automation tasks at the same time. The fastest agent browser in our open Real-World Bench.",
+      "Fastest browser for AI agents to run web automation",
+      "Faster runs, fewer failures, fewer tokens"
+    ],
+    "metrics": [
+      "47%",
+      "63%"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Fastest browser for AI agents to run web automation Faster runs, fewer failures, fewer tokens ego-browser leads on speed, success rate, and cost across complex web automation tasks. Average time per task, lower is better ego-browser gets your agent through complex web tasks 47% to 63% faster than the other browser tools we measured, so you spend less time waiting on it. Average time per task, lower is better ego-browser sees tasks through to the "
+  },
+  {
+    "source_id": "S3",
+    "title": "iagogfe/ego-lite-linux (5 ★)",
+    "url": "https://github.com/iagogfe/ego-lite-linux",
+    "domain": "github.com",
+    "published_date": "2026-12-10",
+    "retrieved_at": "2026-12-15T10:30:11Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 iagogfe/ego-lite-linux（5 Stars / 5 Forks）",
+      "Unofficial Linux/WSL host for ego lite (citrolabs/ego-lite): Chromium supervisor + ego-browser CLI shim, Task Spaces over CDP",
+      "English · Português(README.pt-BR.md)",
+      "An unofficial Linux/WSL host for ego lite, the browser where you and your AI agents work in parallel."
+    ],
+    "metrics": [
+      "5 ★",
+      "5 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "git clone https://github.com/iagogfe/ego-lite-linux.git",
+      "cd ego-lite-linux",
+      "bash skills/ego-browser/scripts/install-linux.sh",
+      "export PATH=\"$HOME/.local/bin:$PATH\"",
+      "ego-browser --doctor",
+      "ego-browser open example.com and tell me the page title",
+      "cd package/ego-browser && npm ci     # also installs the git hooks",
+      "cd ../ego-linux-host && npm ci"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 iagogfe/ego-lite-linux（5 Stars / 5 Forks） | Unofficial Linux/WSL host for ego lite (citrolabs/ego-lite): Chromium supervisor + ego-browser CLI shim, Task Spaces over CDP | English · Português(README.pt-BR.md) | An unofficial Linux/WSL host for ego lite, the browser where you and your AI agents work in parallel."
+  },
+  {
+    "source_id": "S4",
+    "title": "dean-create/rednote-icebreaker (2 ★)",
+    "url": "https://github.com/dean-create/rednote-icebreaker",
+    "domain": "github.com",
+    "published_date": "2026-11-29",
+    "retrieved_at": "2026-12-15T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 dean-create/rednote-icebreaker（2 Stars / 0 Forks）",
+      "Open-source cross-agent Skill for serious local dating on Xiaohongshu (RedNote) — guided ego lite setup, hybrid QR login, bidirectional matc",
+      "RedNote Icebreaker（小红书同城认真交友开源 Skill）",
+      "- 双向认真交友，全国任意城市：原生支持「男找女 / 女找男」与任意城市/区县筛选；性别校验坚持 fail-closed（无明确自述绝不瞎猜），反向核验对方身高上下限、学历、职业、同城/异地、车房等硬条件，未确认项绝不虚构。"
+    ],
+    "metrics": [
+      "2 ★",
+      "0 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "git clone https://github.com/dean-create/rednote-icebreaker.git",
+      "cd rednote-icebreaker",
+      "mkdir -p ~/.gemini/config/skills",
+      "mkdir -p ~/.claude/skills",
+      "cp -R skills/rednote-icebreaker ~/.claude/skills/rednote-icebreaker",
+      "mkdir -p \"${CODEX_HOME:-$HOME/.codex}/skills\"",
+      "mkdir -p ~/.openclaw/skills",
+      "cp -R skills/rednote-icebreaker ~/.openclaw/skills/rednote-icebreaker"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 dean-create/rednote-icebreaker（2 Stars / 0 Forks） | Open-source cross-agent Skill for serious local dating on Xiaohongshu (RedNote) — guided ego lite setup, hybrid QR login, bidirectional matc | RedNote Icebreaker（小红书同城认真交友开源 Skill） | - 双向认真交友，全国任意城市：原生支持「男找女 / 女找男」与任意城市/区县筛选；性别校验坚持 fail-closed（无明确自述绝不瞎猜），反向核验对方身高上下限、学历、职业、同城/异地、车房等硬条件，未确认项绝不虚构。"
+  },
+  {
+    "source_id": "S5",
+    "title": "luzai9527/agy-codex-bridge (1 ★)",
+    "url": "https://github.com/luzai9527/agy-codex-bridge",
+    "domain": "github.com",
+    "published_date": "2026-11-27",
+    "retrieved_at": "2026-12-15T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S5_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261215_183001_gh_ego_lite/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 luzai9527/agy-codex-bridge（1 Stars / 1 Forks）",
+      "Antigravity (AGY) <-> Codex Desktop (GPT) native frontend bridge skill & offline guide (zero-Ego default + optional Ego Lite auto-wakeup)",
+      "AGY ⇄ Codex ⇄ DSH Frontend Bridge",
+      "让 Antigravity (AGY)、Codex Desktop (GPT) 与可选 DeepSeek Harness (DSH Desktop) 的真实桌面端会话直接拉通、互相传话并自动回收结论的本地轻量 Skill。"
+    ],
+    "metrics": [
+      "1 ★",
+      "1 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "| 组合方式 | 需要安装什么 | 连通能力 |",
+      "|---|---|---|",
+      "把整个 `agy-codex-bridge` 文件夹复制到你的 AGY / Codex 全局 Skill 目录：",
+      "看到 `\"ready_without_ego\": true` 就说明 **AGY ⇄ Codex** 已经可以开箱使用啦！",
+      "打开你的项目，在 AGY 对话框直接说：",
+      "- **「通过桥接把这段改动发给绑定的 Codex 线程，让它做一轮检查并把结论带回来」**",
+      "如果同时想从 **DSH Desktop** 接入三端：",
+      "2. **Codex 防跨组 Hook（防串台保护）**："
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 luzai9527/agy-codex-bridge（1 Stars / 1 Forks） | Antigravity (AGY) <-> Codex Desktop (GPT) native frontend bridge skill & offline guide (zero-Ego default + optional Ego Lite auto-wakeup) | AGY ⇄ Codex ⇄ DSH Frontend Bridge | 让 Antigravity (AGY)、Codex Desktop (GPT) 与可选 DeepSeek Harness (DSH Desktop) 的真实桌面端会话直接拉通、互相传话并自动回收结论的本地轻量 Skill。"
+  }
+]
