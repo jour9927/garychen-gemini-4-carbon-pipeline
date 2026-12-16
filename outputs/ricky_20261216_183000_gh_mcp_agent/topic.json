@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_mcp_agent",
+  "title": "MCP Agent 實戰教學，讓 Claude Code 與 Codex 自動串接外部工具的新手指南",
+  "primary_entity": "MCP Agent",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "如果你平常已經在用 Claude Code 或 Codex，一定遇過它沒辦法直接碰瀏覽器或外部系統的瓶頸；透過 GitHub 超過 8,606 顆星的 lastmile-ai/mcp-agent（Build effective agents using Model Context Protocol and simple workflow patterns），不用自己寫複雜串接程式，就能幫你的 AI Agent 直接裝上雙手雙腳。",
+  "why_now": "GitHub 突破 8,606 Stars（近期更新 2026-01-25）：Build effective agents using Model Context Protocol and simple workflow patterns",
+  "score": 83.52,
+  "seed_queries": [
+    "lastmile-ai/mcp-agent",
+    "mcp-agent claude code workflow",
+    "mcp-agent guide"
+  ],
+  "seed_urls": [
+    "https://github.com/lastmile-ai/mcp-agent"
+  ],
+  "tickers": []
+}
