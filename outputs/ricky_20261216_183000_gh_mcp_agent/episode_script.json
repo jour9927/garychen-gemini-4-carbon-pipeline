@@ -1,0 +1,6462 @@
+{
+  "episode_id": "ricky_20261216_183000_gh_mcp_agent",
+  "title": "MCP Agent 教學：Claude Code 自動串接工具",
+  "thumbnail_line1": "免手寫API",
+  "thumbnail_line2": "8.6K星實測",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "MCP Agent",
+  "secondary_keywords": [
+    "MCP Agent 教學",
+    "Claude Code MCP 設定",
+    "Codex 串接外部工具",
+    "MCP Agent Framework",
+    "MCP Agent Playwright",
+    "MCP Agent Skill",
+    "lastmile-ai mcp-agent",
+    "AI Agent 自動化工作流",
+    "mcp agent",
+    "mcp agent skill",
+    "mcp agent core",
+    "mcp agent framework"
+  ],
+  "seo_tags": [
+    "MCP Agent",
+    "MCP Agent 教學",
+    "MCP Agent 實測",
+    "MCP Agent 怎麼用",
+    "MCP Agent 入門",
+    "Claude Code MCP 設定",
+    "Codex 串接外部工具",
+    "MCP Agent Framework",
+    "MCP Agent Playwright",
+    "MCP Agent Skill",
+    "lastmile-ai mcp-agent",
+    "AI Agent 自動化工作流",
+    "mcp agent core",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "Playwright",
+    "GitHub",
+    "AI 自動化",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "MCP教學"
+  ],
+  "youtube_description_summary": "用 Claude Code 或 Codex 卻卡在連不到外部系統？這集實測 MCP Agent，一款 8,606 星開源框架。從 6 行啟動碼與白話原理切入，帶你用 Playwright 跑通 SaaS 改版巡檢與 GitHub 除錯，拆解四個基本功與排程自動化，最後跟 Claude Code、Codex、Grok Bot 比對費用與分工。",
+  "hashtags": [
+    "#MCPAgent",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 行 MCP 啟動碼實測",
+    "02 MCP Agent 原理",
+    "03 MCP 安裝與巡檢實作",
+    "04 Agent 四個基本功",
+    "05 Skill 與排程自動化",
+    "06 Codex 與工具鏈對比",
+    "07 新手踩坑與安全防線",
+    "08 從助理到家教五步驟"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "看螢幕這 6 行 Python 啟動碼：匯入 MCPApp",
+        "宣告 app，用 async with app.run() 跑起來",
+        "接上 MCP Agent 後",
+        "Claude Code 立刻跳出本機",
+        "自動操作外部系統"
+      ],
+      "spoken_clauses": [
+        "看螢幕這六行Python啟動碼：匯入MCPApp",
+        "宣告app，用async with app.run跑起來",
+        "接上MCP Agent後",
+        "Claude Code立刻跳出本機",
+        "自動操作外部系統"
+      ],
+      "spoken_paragraph": "看螢幕這六行Python啟動碼：匯入MCPApp，宣告app，用async with app.run跑起來！接上MCP Agent後，Claude Code立刻跳出本機，自動操作外部系統。",
+      "visual_title": "6 行啟動碼打通外部系統",
+      "visual_subtitle": "匯入 MCPApp 讓 Claude Code 跨出本機執行任務",
+      "badge_text": "6 行 Python 實測啟動",
+      "nodes": [
+        {
+          "label": "MCPApp 匯入",
+          "sub": "載入框架核心模組快速建立實例",
+          "tag": "初始化",
+          "metric": "Step 1",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "async 啟動",
+          "sub": "非同步開啟執行環境管理生命週期",
+          "tag": "執行層",
+          "metric": "6 行碼",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "MCP Agent",
+          "sub": "串聯外部工具與模型的標準橋樑",
+          "tag": "框架",
+          "metric": "18 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "跳出本機限制自動操作外部系統",
+          "tag": "主力端",
+          "metric": "5 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "核心實測突破",
+      "callout_body": "六行程式碼完成掛載，AI 立刻能操作本機以外的外部工具。",
+      "code_lines": [
+        "from mcp_agent.app import MCPApp",
+        "app = MCPApp(name='hello_world')",
+        "async with app.run():"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "以前想讓 AI 跨工具做事",
+        "光寫 API 串接跟整理報錯",
+        "一個下午就沒了",
+        "但 MCP Agent 徹底改了玩法",
+        "你不用自己手刻那些膠水程式",
+        "只要把標準設定檔填好",
+        "瀏覽器、檔案跟 GitHub 都能一次串起來"
+      ],
+      "spoken_clauses": [
+        "以前想讓AI跨工具做事",
+        "光寫API串接跟整理報錯",
+        "一個下午就沒了",
+        "但MCP Agent徹底改了玩法",
+        "你不用自己手刻那些膠水程式",
+        "只要把標準設定檔填好",
+        "瀏覽器、檔案跟GitHub都能一次串起來"
+      ],
+      "spoken_paragraph": "以前想讓AI跨工具做事，光寫API串接跟整理報錯，一個下午就沒了！但MCP Agent徹底改了玩法。你不用自己手刻那些膠水程式，只要把標準設定檔填好，瀏覽器、檔案跟GitHub都能一次串起來。",
+      "visual_title": "告別手刻 API 膠水程式",
+      "visual_subtitle": "填好標準設定檔一次串起瀏覽器檔案與 GitHub",
+      "badge_text": "免寫客製串接碼",
+      "nodes": [
+        {
+          "label": "免刻膠水碼",
+          "sub": "省去手寫各家 API 串接與報錯處理",
+          "tag": "痛點解",
+          "metric": "910 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "標準設定檔",
+          "sub": "集中宣告工具指令不再散落各處",
+          "tag": "配置",
+          "metric": "18 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器與檔案",
+          "sub": "網頁互動與本機讀寫一次接齊",
+          "tag": "工具端",
+          "metric": "5 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 串接",
+          "sub": "直接存取儲存庫紀錄與開立單據",
+          "tag": "版控端",
+          "metric": "82 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "串接模式翻轉",
+      "callout_body": "省下整個下午除錯時間，改用標準設定檔統一管理外部工具。",
+      "code_lines": [
+        "servers:",
+        "  playwright: { command: npx }",
+        "  filesystem: { command: npx }",
+        "  github: { command: npx }"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "我是 Ricky，這幾天我把 GitHub 上 8,606 顆星",
+        "910 個 Forks 的lastmile-ai/mcp-agent 專案",
+        "從頭到尾拉回本機實測了一輪",
+        "說真的實際跑通後",
+        "整個工作流順很多"
+      ],
+      "spoken_clauses": [
+        "我是Ricky，這幾天我把GitHub上八千六百零六顆星",
+        "九百一十個Forks的lastmile ai、mcp agent專案",
+        "從頭到尾拉回本機實測了一輪",
+        "說真的實際跑通後",
+        "整個工作流順很多"
+      ],
+      "spoken_paragraph": "我是Ricky。這幾天我把GitHub上八千六百零六顆星、九百一十個Forks的lastmile ai、mcp agent專案，從頭到尾拉回本機實測了一輪。說真的，實際跑通後，整個工作流順很多！",
+      "visual_title": "本機實測 8,606 星開源專案",
+      "visual_subtitle": "將 lastmile-ai/mcp-agent 完整拉回本機驗證工作流",
+      "badge_text": "GitHub 8,606 ★ / 9",
+      "nodes": [
+        {
+          "label": "8,606 顆星",
+          "sub": "開源社群高度關注的 MCP 代理框架",
+          "tag": "熱度",
+          "metric": "8,606 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "910 Forks",
+          "sub": "大量開發者分叉投入二次開發測試",
+          "tag": "社群",
+          "metric": "910 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "本機完整實測",
+          "sub": "從安裝到執行逐一驗證非紙上談兵",
+          "tag": "實證",
+          "metric": "82 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "第一手實測心得",
+      "callout_body": "從頭拉回本機跑通後，跨工具協作的流暢度明顯提升許多。",
+      "code_lines": [
+        "git clone https://github.com/lastmile-ai/mcp-agent",
+        "cd mcp-agent",
+        "uv sync"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "這個開源框架主力用 Python 寫成",
+        "最新正式版已經更新到 v0.0.21",
+        "連社群都有人做出 TypeScript",
+        "移植版 mcp-agent-ts",
+        "它最特別的地方是什麼",
+        "它不只幫你接工具",
+        "還把流程編排做得極簡"
+      ],
+      "spoken_clauses": [
+        "這個開源框架主力用Python寫成",
+        "最新正式版已經更新到零點零點二一版",
+        "連社群都有人做出TypeScript",
+        "移植版mcp agent ts",
+        "它最特別的地方是什麼",
+        "它不只幫你接工具",
+        "還把流程編排做得極簡"
+      ],
+      "spoken_paragraph": "這個開源框架主力用Python寫成，最新正式版已經更新到零點零點二一版，連社群都有人做出TypeScript移植版mcp agent ts。它最特別的地方是什麼？它不只幫你接工具，還把流程編排做得極簡。",
+      "visual_title": "極簡編排與跨語言生態",
+      "visual_subtitle": "Python 正式版 v0.0.21 搭配社群 TypeScript 移植版",
+      "badge_text": "Python v0.0.21 + T",
+      "nodes": [
+        {
+          "label": "Python 主力",
+          "sub": "官方開源核心以 Python 生態為基礎",
+          "tag": "官方版",
+          "metric": "5 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "v0.0.21",
+          "sub": "持續迭代更新至最新正式發行版本",
+          "tag": "版本",
+          "metric": "2025-05",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "mcp-agent-ts",
+          "sub": "社群打造 TypeScript 移植版便於前端",
+          "tag": "衍生版",
+          "metric": "18 ★",
+          "icon": "typescript",
+          "trend": "up"
+        },
+        {
+          "label": "極簡流程編排",
+          "sub": "降低多代理協作門檻聚焦任務本身",
+          "tag": "特性",
+          "metric": "22 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "架構核心賣點",
+      "callout_body": "不只負責接通外部工具，更把多步驟流程編排做得相當精簡。",
+      "code_lines": [
+        "uv pip install mcp-agent==0.0.21",
+        "npm install @waldzell/mcp-agent-ts"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "我這幾天混用 Claude Code 跟 Codex 開發時",
+        "發現一個很痛的斷層",
+        "它們在本機改程式碼都超快",
+        "但只要改完要開瀏覽器驗收、截圖留紀錄",
+        "再回 GitHub 開單",
+        "這段還是得靠自己手動切換視窗"
+      ],
+      "spoken_clauses": [
+        "我這幾天混用Claude Code跟Codex開發時",
+        "發現一個很痛的斷層",
+        "它們在本機改程式碼都超快",
+        "但只要改完要開瀏覽器驗收、截圖留紀錄",
+        "再回GitHub開單",
+        "這段還是得靠自己手動切換視窗"
+      ],
+      "spoken_paragraph": "我這幾天混用Claude Code跟Codex開發時，發現一個很痛的斷層。它們在本機改程式碼都超快，但只要改完要開瀏覽器驗收、截圖留紀錄，再回GitHub開單，這段還是得靠自己手動切換視窗。",
+      "visual_title": "本機改碼後的驗收斷層",
+      "visual_subtitle": "Claude Code 與 Codex 改碼快但驗收仍需手動切視窗",
+      "badge_text": "真實開發流程痛點",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "本機修改程式碼反應速度極為流暢",
+          "tag": "寫碼端",
+          "metric": "82 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 開發",
+          "sub": "混用輔助完成多檔程式碼改動任務",
+          "tag": "協作端",
+          "metric": "19 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "手動網頁驗收",
+          "sub": "改完必須自己切視窗點擊並截圖存證",
+          "tag": "痛點",
+          "metric": "22 ★",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "GitHub 開單",
+          "sub": "整理異常資訊手動回頭建立追蹤單",
+          "tag": "耗時",
+          "metric": "0 Forks",
+          "icon": "github",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "最後一哩斷點",
+      "callout_body": "寫完程式仍得手動開瀏覽器截圖並回 GitHub 開單，打斷節奏。",
+      "code_lines": [
+        "claude  # 本機高速修改程式碼",
+        "codex   # 平行處理重構與除錯",
+        "# 斷點: 手動開瀏覽器 -> 截圖 -> GitHub 開單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "所以今天我直接拿一個真實場景來實測",
+        "模擬 SaaS 改版上線前的全自動驗收",
+        "你只要丟一份功能清單",
+        "讓 MCP Agent 同時串起 Playwright",
+        "本機程式碼跟 GitHub",
+        "就能自己跑完一輪巡檢"
+      ],
+      "spoken_clauses": [
+        "所以今天我直接拿一個真實場景來實測",
+        "模擬SaaS軟體服務改版上線前的全自動驗收",
+        "你只要丟一份功能清單",
+        "讓MCP Agent同時串起Playwright",
+        "本機程式碼跟GitHub",
+        "就能自己跑完一輪巡檢"
+      ],
+      "spoken_paragraph": "所以今天我直接拿一個真實場景來實測：模擬SaaS軟體服務改版上線前的全自動驗收！你只要丟一份功能清單，讓MCP Agent同時串起Playwright、本機程式碼跟GitHub，就能自己跑完一輪巡檢。",
+      "visual_title": "SaaS 改版前全自動巡檢實測",
+      "visual_subtitle": "輸入功能清單同時驅動瀏覽器本機碼與 GitHub",
+      "badge_text": "真實發版驗收案例",
+      "nodes": [
+        {
+          "label": "功能驗收清單",
+          "sub": "條列上線前必測專案作為輸入任務",
+          "tag": "輸入",
+          "metric": "19 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "Playwright",
+          "sub": "自動開啟測試站點模擬真實操作",
+          "tag": "瀏覽器",
+          "metric": "22 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "本機程式碼",
+          "sub": "授權代理讀取專案檔案比對邏輯",
+          "tag": "檔案端",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 連動",
+          "sub": "核對變更紀錄並串接問題追蹤",
+          "tag": "追蹤端",
+          "metric": "239 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "自動化閉環",
+      "callout_body": "只要提供一份功能清單，就能讓代理自動跑完整輪上線巡檢。",
+      "code_lines": [
+        "qa_inspector = Agent(",
+        "  name='qa_inspector',",
+        "  server_names=['playwright', 'filesystem', 'github']",
+        ")"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "它會自己打開測試站點按鈕",
+        "檢查畫面有沒有報錯",
+        "遇到異常當場截圖存證",
+        "最後還對照程式碼寫出一份附修復線索的",
+        "驗收報告，這套做法不只工程師能用",
+        "就算你是產品經理",
+        "看懂設定邏輯一樣能照著搭出來"
+      ],
+      "spoken_clauses": [
+        "它會自己打開測試站點按鈕",
+        "檢查畫面有沒有報錯",
+        "遇到異常當場截圖存證",
+        "最後還對照程式碼寫出一份附修復線索的",
+        "驗收報告，這套做法不只工程師能用",
+        "就算你是產品經理",
+        "看懂設定邏輯一樣能照著搭出來"
+      ],
+      "spoken_paragraph": "它會自己打開測試站點按鈕、檢查畫面有沒有報錯，遇到異常當場截圖存證。最後還對照程式碼寫出一份附修復線索的驗收報告。這套做法不只工程師能用，就算你是產品經理，看懂設定邏輯一樣能照著搭出來！",
+      "visual_title": "截圖存證並附帶修復線索",
+      "visual_subtitle": "自動點測抓錯對照原始碼，產品經理也能照著搭",
+      "badge_text": "非工程師也能上手",
+      "nodes": [
+        {
+          "label": "自動按鈕檢測",
+          "sub": "逐頁點擊測試站按鈕檢查畫面報錯",
+          "tag": "執行",
+          "metric": "Step 1",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "異常截圖存證",
+          "sub": "遇見版面破圖或錯誤當場留下畫面",
+          "tag": "取證",
+          "metric": "Step 2",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "對照原始碼",
+          "sub": "跨工具翻找對應程式碼定位問題點",
+          "tag": "診斷",
+          "metric": "Step 3",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "附修復線索",
+          "sub": "彙整結構化報告讓開發與產品共用",
+          "tag": "交付",
+          "metric": "Step 4",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨角色可用性",
+      "callout_body": "不只產出異常截圖，還能對照原始碼給出修復方向，PM 也適用。",
+      "code_lines": [
+        "playwright.click('#billing-upgrade')",
+        "playwright.screenshot('bug_report.png')",
+        "filesystem.read_file('src/pages/billing.tsx')"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "行 MCP 啟動碼實測",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "接下來 15 分鐘，我會先用白話拆解底層原理",
+        "再手把手帶你裝環境、跑通巡檢驗收",
+        "後面還會補上四個基本功",
+        "Skill 自動排程、工具鏈對比跟踩坑防線",
+        "每個指令我都親手跑通才講",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來十五分鐘，我會先用白話拆解底層原理",
+        "再手把手帶你裝環境、跑通巡檢驗收",
+        "後面還會補上四個基本功",
+        "Skill自動排程、工具鏈對比跟踩坑防線",
+        "每個指令我都親手跑通才講",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來十五分鐘，我會先用白話拆解底層原理，再手把手帶你裝環境、跑通巡檢驗收，後面還會補上四個基本功、Skill自動排程、工具鏈對比跟踩坑防線。每個指令我都親手跑通才講，那我們直接開始！",
+      "visual_title": "15 分鐘全流程實戰地圖",
+      "visual_subtitle": "從白話原理安裝巡檢到排程對比與防線一次講透",
+      "badge_text": "15 分鐘實測路線",
+      "nodes": [
+        {
+          "label": "MCP Agent 原理",
+          "sub": "講到 MCP 跟 Agent，很多人一聽到",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 安裝與巡檢實",
+          "sub": "原理懂了，馬上進實戰！我們來跑今",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent 四個基本",
+          "sub": "延續剛才那場 SaaS 改版驗收，想讓",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "Skill 與排程自",
+          "sub": "上一章我們把資料夾邊界、Context",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "全片實證承諾",
+      "callout_body": "每個指令都親手跑通驗證才上鏡，照著做就能順利落地。",
+      "code_lines": [
+        "01 白話拆解底層原理",
+        "02 裝環境跑通巡檢驗收",
+        "03 四大基本功與 Skill 排程",
+        "04 工具鏈對比與踩坑防線"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "講到 MCP 跟 Agent",
+        "很多人一聽到協議、框架就頭痛想關視窗",
+        "別緊張，你可以把它想像成工地裡的一套統一快接頭",
+        "再配上一位經驗老道的現場工班領班",
+        "只要這樣拆開來看",
+        "整個架構其實非常直覺"
+      ],
+      "spoken_clauses": [
+        "講到MCP跟Agent",
+        "很多人一聽到協議、框架就頭痛想關視窗",
+        "別緊張，你可以把它想像成工地裡的一套統一快接頭",
+        "再配上一位經驗老道的現場工班領班",
+        "只要這樣拆開來看",
+        "整個架構其實非常直覺"
+      ],
+      "spoken_paragraph": "講到MCP跟Agent，很多人一聽到協議、框架就頭痛想關視窗。別緊張！你可以把它想像成工地裡的一套統一快接頭，再配上一位經驗老道的現場工班領班。只要這樣拆開來看，整個架構其實非常直覺！",
+      "visual_title": "工地快接頭配現場領班",
+      "visual_subtitle": "拆開協議與代理兩層角色，秒懂 MCP Agent 架構",
+      "badge_text": "白話架構轉譯",
+      "nodes": [
+        {
+          "label": "MCP 快接頭",
+          "sub": "負責打通所有工具的統一連接規格",
+          "tag": "底層",
+          "metric": "239 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Agent 領班",
+          "sub": "坐鎮現場排程派工並把關執行品質",
+          "tag": "調度",
+          "metric": "36 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "直覺雙層分工",
+          "sub": "接口與指揮分離讓整體架構極好懂",
+          "tag": "架構",
+          "metric": "58 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直覺理解法",
+      "callout_body": "別被協議與框架名詞嚇退，拆成接頭與領班兩層就非常直覺。",
+      "code_lines": [
+        "MCP       = 工地統一快接頭 (標準介面)",
+        "MCP Agent = 現場工班領班   (任務調度)"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "先看前面那塊",
+        "MCP 也就是 Model Context Protocol",
+        "它就是工地裡的統一快接頭",
+        "過去每一家工具規格都不同",
+        "電鑽、氣槍跟切割機各自用不同的接管",
+        "你想全接上空壓機",
+        "就得買一堆轉接頭回來硬湊"
+      ],
+      "spoken_clauses": [
+        "先看前面那塊",
+        "MCP也就是Model Context Protocol",
+        "它就是工地裡的統一快接頭",
+        "過去每一家工具規格都不同",
+        "電鑽、氣槍跟切割機各自用不同的接管",
+        "你想全接上空壓機",
+        "就得買一堆轉接頭回來硬湊"
+      ],
+      "spoken_paragraph": "先看前面那塊，MCP也就是Model Context Protocol，它就是工地裡的統一快接頭。過去每一家工具規格都不同，電鑽、氣槍跟切割機各自用不同的接管，你想全接上空壓機，就得買一堆轉接頭回來硬湊。",
+      "visual_title": "MCP 就是工地統一快接頭",
+      "visual_subtitle": "終結各家工具規格混戰，不再硬湊一堆客製轉接頭",
+      "badge_text": "Model Context Prot",
+      "nodes": [
+        {
+          "label": "過去特規混戰",
+          "sub": "每家工具接法不同得買滿地轉接頭",
+          "tag": "舊痛點",
+          "metric": "36 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "MCP 統一規格",
+          "sub": "定義共同語言讓模型與外部系統互通",
+          "tag": "新標準",
+          "metric": "58 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "即插即用串聯",
+          "sub": "空壓機接上標準頭所有工具馬上開工",
+          "tag": "效益",
+          "metric": "32 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "協議統一價值",
+      "callout_body": "過去電鑽氣槍接管各異，現在統一快接頭讓所有工具直接互通。",
+      "code_lines": [
+        "# 過去: 電鑽 / 氣槍 / 切割機各自特規轉接",
+        "# 現在: Model Context Protocol 單一標準快接"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "現在只要大家講好都用這顆快接頭",
+        "不管是瀏覽器 Playwright",
+        "本機資料夾還是 GitHub",
+        "通通卡一聲接上就能讀寫資料",
+        "這也是為什麼現在很多外部系統",
+        "只要包成 MCP Server",
+        "AI 模型馬上就認得怎麼操作"
+      ],
+      "spoken_clauses": [
+        "現在只要大家講好都用這顆快接頭",
+        "不管是瀏覽器Playwright",
+        "本機資料夾還是GitHub",
+        "通通卡一聲接上就能讀寫資料",
+        "這也是為什麼現在很多外部系統",
+        "只要包成MCP Server",
+        "AI模型馬上就認得怎麼操作"
+      ],
+      "spoken_paragraph": "現在只要大家講好都用這顆快接頭，不管是瀏覽器Playwright、本機資料夾還是GitHub，通通卡一聲接上就能讀寫資料。這也是為什麼現在很多外部系統只要包成MCP Server，AI模型馬上就認得怎麼操作。",
+      "visual_title": "包成 MCP Server 馬上認得",
+      "visual_subtitle": "瀏覽器資料夾與 GitHub 接上快接頭即刻讀寫資料",
+      "badge_text": "生態系即插即用",
+      "nodes": [
+        {
+          "label": "Playwright",
+          "sub": "接上快接頭立即操控瀏覽器畫面",
+          "tag": "網頁",
+          "metric": "58 HN pts",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "本機資料夾",
+          "sub": "授權後即時讀取與修改本地專案檔",
+          "tag": "檔案",
+          "metric": "32 HN pts",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 存取",
+          "sub": "直接檢視提交紀錄與發起問題單",
+          "tag": "雲端",
+          "metric": "133 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "MCP Server",
+          "sub": "外部服務標準封裝讓模型一看就懂",
+          "tag": "標準端",
+          "metric": "8 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具擴充關鍵",
+      "callout_body": "外部系統只要封裝成 MCP Server，AI 模型無須重學即可操作。",
+      "code_lines": [
+        "MCP Server -> Playwright / Filesystem / GitHub",
+        "AI Model   -> 自動識別工具清單並讀寫資料"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "但只有快接頭夠嗎",
+        "當然不夠，工具排滿一地",
+        "沒人決定先鑽洞、再鎖螺絲還是最後上漆",
+        "整個現場只會亂成一團",
+        "這時候，MCP Agent 扮演的就是那位現場工班領班",
+        "專門負責排順序、驗收結果跟盯進度"
+      ],
+      "spoken_clauses": [
+        "但只有快接頭夠嗎",
+        "當然不夠，工具排滿一地",
+        "沒人決定先鑽洞、再鎖螺絲還是最後上漆",
+        "整個現場只會亂成一團",
+        "這時候，MCP Agent扮演的就是那位現場工班領班",
+        "專門負責排順序、驗收結果跟盯進度"
+      ],
+      "spoken_paragraph": "但只有快接頭夠嗎？當然不夠！工具排滿一地，沒人決定先鑽洞、再鎖螺絲還是最後上漆，整個現場只會亂成一團。這時候，MCP Agent扮演的就是那位現場工班領班，專門負責排順序、驗收結果跟盯進度。",
+      "visual_title": "工班領班負責排程與驗收",
+      "visual_subtitle": "光有工具還不夠，MCP Agent 決定先後順序與進度",
+      "badge_text": "流程編排核心角色",
+      "nodes": [
+        {
+          "label": "規劃執行順序",
+          "sub": "決定先呼叫哪套工具避免現場混亂",
+          "tag": "派工",
+          "metric": "32 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "逐關驗收結果",
+          "sub": "確認每步驟產出合格才進入下一關",
+          "tag": "品管",
+          "metric": "133 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "全程盯緊進度",
+          "sub": "掌控多工具協作狀態確保任務收斂",
+          "tag": "監控",
+          "metric": "8 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "為何需要代理層",
+      "callout_body": "工具排滿一地會亂成一團，需要領班決定先鑽洞再鎖螺絲的順序。",
+      "code_lines": [
+        "Step 1: 規劃工具呼叫順序",
+        "Step 2: 檢查每一步輸出結果",
+        "Step 3: 追蹤整體任務完成進度"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "具體怎麼運作，當你把任務丟進 MCPApp",
+        "領班會先盤點手邊掛載了哪些 MCP Server",
+        "決定第一步該呼叫誰",
+        "像是先叫瀏覽器去開網頁",
+        "拿到畫面錯誤訊息後",
+        "再轉頭叫檔案工具去翻對應的原始碼"
+      ],
+      "spoken_clauses": [
+        "具體怎麼運作，當你把任務丟進MCPApp",
+        "領班會先盤點手邊掛載了哪些MCP Server",
+        "決定第一步該呼叫誰",
+        "像是先叫瀏覽器去開網頁",
+        "拿到畫面錯誤訊息後",
+        "再轉頭叫檔案工具去翻對應的原始碼"
+      ],
+      "spoken_paragraph": "具體怎麼運作？當你把任務丟進MCPApp，領班會先盤點手邊掛載了哪些MCP Server，決定第一步該呼叫誰。像是先叫瀏覽器去開網頁，拿到畫面錯誤訊息後，再轉頭叫檔案工具去翻對應的原始碼！",
+      "visual_title": "MCPApp 盤點工具並跨步接力",
+      "visual_subtitle": "先開網頁抓畫面報錯，再轉頭翻原始碼定位原因",
+      "badge_text": "跨工具接力運作",
+      "nodes": [
+        {
+          "label": "任務進 MCPApp",
+          "sub": "將目標需求交付給代理應用程式",
+          "tag": "入口",
+          "metric": "Step 1",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "盤點掛載工具",
+          "sub": "清點手邊可用的 MCP Server 清單",
+          "tag": "盤點",
+          "metric": "Step 2",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "網頁抓取錯誤",
+          "sub": "派瀏覽器開站取得實際畫面報錯",
+          "tag": "取證",
+          "metric": "Step 3",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "翻查對應源碼",
+          "sub": "拿錯誤訊息呼叫檔案工具追蹤程式碼",
+          "tag": "定位",
+          "metric": "Step 4",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "任務拆解實況",
+      "callout_body": "領班先盤點掛載清單，動態串起瀏覽器抓錯與本機查碼兩步。",
+      "code_lines": [
+        "async with app.run():",
+        "  # 1. 盤點已掛載 MCP Server",
+        "  # 2. Playwright 抓錯 -> 3. filesystem 翻原始碼"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "更關鍵的是，它內建一套很務實的驗收跟重派機制",
+        "以前寫死自動化腳本",
+        "只要網頁按鈕改個名稱或慢 2 秒載入",
+        "整支程式就直接崩潰停住",
+        "但 MCP Agent 看到報錯回傳",
+        "領班會自己判讀哪裡卡住"
+      ],
+      "spoken_clauses": [
+        "更關鍵的是，它內建一套很務實的驗收跟重派機制",
+        "以前寫死自動化腳本",
+        "只要網頁按鈕改個名稱或慢兩秒載入",
+        "整支程式就直接崩潰停住",
+        "但MCP Agent看到報錯回傳",
+        "領班會自己判讀哪裡卡住"
+      ],
+      "spoken_paragraph": "更關鍵的是，它內建一套很務實的驗收跟重派機制。以前寫死自動化腳本，只要網頁按鈕改個名稱或慢兩秒載入，整支程式就直接崩潰停住。但MCP Agent看到報錯回傳，領班會自己判讀哪裡卡住！",
+      "visual_title": "內建務實的報錯判讀機制",
+      "visual_subtitle": "告別網頁按鈕改名或慢 2 秒就崩潰的死板腳本",
+      "badge_text": "容錯能力對比",
+      "nodes": [
+        {
+          "label": "傳統腳本易崩",
+          "sub": "按鈕改名或慢 2 秒載入整支程式就停",
+          "tag": "舊瓶頸",
+          "metric": "8 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "接收報錯回傳",
+          "sub": "完整收集外部工具回傳的異常訊息",
+          "tag": "回饋",
+          "metric": "8,606 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "領班自主判讀",
+          "sub": "依據上下文分析究竟卡在哪個環節",
+          "tag": "診斷",
+          "metric": "910 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "動態自救關鍵",
+      "callout_body": "收到工具報錯回傳不會直接當機，領班會自己讀懂卡關點。",
+      "code_lines": [
+        "Error: Selector timeout after 2000ms",
+        "Agent: 讀取回傳錯誤 -> 判讀元素延遲載入"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "判讀完不是乾瞪眼",
+        "它會馬上調整參數重派一次",
+        "比如改抓頁面結構、重新等待元素出現",
+        "直到拿到有效結果才往下走",
+        "這種可組合的簡單工作流模式",
+        "讓它在面對真實環境雜訊時",
+        "容錯率比傳統腳本高太多了"
+      ],
+      "spoken_clauses": [
+        "判讀完不是乾瞪眼",
+        "它會馬上調整參數重派一次",
+        "比如改抓頁面結構、重新等待元素出現",
+        "直到拿到有效結果才往下走",
+        "這種可組合的簡單工作流模式",
+        "讓它在面對真實環境雜訊時",
+        "容錯率比傳統腳本高太多了"
+      ],
+      "spoken_paragraph": "判讀完不是乾瞪眼，它會馬上調整參數重派一次，比如改抓頁面結構、重新等待元素出現，直到拿到有效結果才往下走。這種可組合的簡單工作流模式，讓它在面對真實環境雜訊時，容錯率比傳統腳本高太多了。",
+      "visual_title": "調整參數重派直到拿到結果",
+      "visual_subtitle": "面對真實環境雜訊，可組合工作流容錯率大幅領先",
+      "badge_text": "高容錯自動重派",
+      "nodes": [
+        {
+          "label": "動態調整參數",
+          "sub": "不乾瞪眼而是根據報錯修正呼叫條件",
+          "tag": "修正",
+          "metric": "8,606 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "重抓頁面結構",
+          "sub": "改查 DOM 並重新等待目標元素出現",
+          "tag": "適應",
+          "metric": "910 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "確認有效結果",
+          "sub": "驗證資料完整無誤後才推進下階段",
+          "tag": "把關",
+          "metric": "18 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "可組合工作流",
+          "sub": "簡單模組拼裝出高容錯的真實流程",
+          "tag": "模式",
+          "metric": "5 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實戰穩定度來源",
+      "callout_body": "改抓頁面結構並重新等待元素，確認結果有效後才繼續下一步。",
+      "code_lines": [
+        "Retry -> inspect_page_structure()",
+        "Wait  -> wait_for_element_visible()",
+        "Pass  -> continue_next_workflow_step()"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "MCP Agent 原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且 Hacker News 上",
+        "有個 58 分討論的玩法很有意思",
+        "你能把整支 MCP Agent 再包成 MCP Server",
+        "等於把領班變成另一顆快接頭",
+        "讓 Claude Code 直接呼叫他代跑整套流程"
+      ],
+      "spoken_clauses": [
+        "而且Hacker News上",
+        "有個五十八分討論的玩法很有意思",
+        "你能把整支MCP Agent再包成MCP Server",
+        "等於把領班變成另一顆快接頭",
+        "讓Claude Code直接呼叫他代跑整套流程"
+      ],
+      "spoken_paragraph": "而且Hacker News上有個五十八分討論的玩法很有意思：你能把整支MCP Agent再包成MCP Server！等於把領班變成另一顆快接頭，讓Claude Code直接呼叫他代跑整套流程。",
+      "visual_title": "把整支 Agent 再包成 Server",
+      "visual_subtitle": "Hacker News 熱議玩法：讓 Claude Code 直接呼叫領班",
+      "badge_text": "HN 58 分進階玩法",
+      "nodes": [
+        {
+          "label": "HN 58 分熱議",
+          "sub": "開發者社群討論度極高的進階設計",
+          "tag": "社群靈感",
+          "metric": "58 分討論",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "領班變快接頭",
+          "sub": "把整套 MCP Agent 反向包成標準服務",
+          "tag": "封裝",
+          "metric": "18 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 呼叫",
+          "sub": "在開發終端內直接派工代跑完整巡檢",
+          "tag": "委派",
+          "metric": "5 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "巢狀套娃神操作",
+      "callout_body": "把領班封裝成另一顆快接頭，讓主力開發工具一鍵委派整套流程。",
+      "code_lines": [
+        "# 將整支 MCP Agent 封裝為 MCP Server",
+        "claude mcp add qa-inspector -- uv run server.py"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for MCP Agent, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "原理懂了，馬上進實戰",
+        "我們來跑今天這個 SaaS 改版上線前驗收案例",
+        "想像一下，今晚 8 點要發版",
+        "前端剛改完帳單頁跟設定頁",
+        "我們不想靠肉眼點完 20 個頁面",
+        "直接讓 MCP Agent 上場巡檢"
+      ],
+      "spoken_clauses": [
+        "原理懂了，馬上進實戰",
+        "我們來跑今天這個SaaS軟體服務改版上線前驗收案例",
+        "想像一下，今晚八點要發版",
+        "前端剛改完帳單頁跟設定頁",
+        "我們不想靠肉眼點完二十個頁面",
+        "直接讓MCP Agent上場巡檢"
+      ],
+      "spoken_paragraph": "原理懂了，馬上進實戰！我們來跑今天這個SaaS軟體服務改版上線前驗收案例。想像一下，今晚八點要發版，前端剛改完帳單頁跟設定頁，我們不想靠肉眼點完二十個頁面，直接讓MCP Agent上場巡檢！",
+      "visual_title": "今晚 8 點發版前自動驗收",
+      "visual_subtitle": "剛改完帳單頁與設定頁，省下肉眼點完 20 頁的苦工",
+      "badge_text": "實戰情境：20 頁巡檢",
+      "nodes": [
+        {
+          "label": "8 點發版前夕",
+          "sub": "模擬真實 SaaS 改版上線前的緊迫情境",
+          "tag": "時程",
+          "metric": "20:00 上線",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "帳單與設定頁",
+          "sub": "前端剛完成改動的兩大高風險頁面",
+          "tag": "異動區",
+          "metric": "5 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "免肉眼點 20",
+          "sub": "以代理巡檢取代耗時且易漏的人工點測",
+          "tag": "自動化",
+          "metric": "20 個頁面",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "進場實戰場景",
+      "callout_body": "上線前分秒必爭，直接派 MCP Agent 接管高重複的頁面巡檢。",
+      "code_lines": [
+        "# 發版倒數: 20:00 Release",
+        "# 異動範圍: 帳單頁 (Billing) + 設定頁 (Settings)",
+        "# 驗收目標: 20 個頁面全流程自動巡檢"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一步先搞定 Python 環境",
+        "我習慣用 uv 建獨立虛擬環境",
+        "避免套件版本打架",
+        "接著執行安裝 mcp-agent 套件",
+        "整個下載不到 1 分鐘就結束",
+        "如果你平常寫前端居多",
+        "也能參考社群的 TypeScript 版本"
+      ],
+      "spoken_clauses": [
+        "第一步先搞定Python環境",
+        "我習慣用uv建獨立虛擬環境",
+        "避免套件版本打架",
+        "接著執行安裝mcp agent套件",
+        "整個下載不到一分鐘就結束",
+        "如果你平常寫前端居多",
+        "也能參考社群的TypeScript版本"
+      ],
+      "spoken_paragraph": "第一步先搞定Python環境。我習慣用uv建獨立虛擬環境，避免套件版本打架，接著執行安裝mcp agent套件，整個下載不到一分鐘就結束。如果你平常寫前端居多，也能參考社群的TypeScript版本。",
+      "visual_title": "1 分鐘用 uv 裝好獨立環境",
+      "visual_subtitle": "避免套件版本打架，前端也能選 TypeScript 移植版",
+      "badge_text": "環境安裝 < 1 分鐘",
+      "nodes": [
+        {
+          "label": "uv 虛擬環境",
+          "sub": "建立獨立隔離區防止套件版本衝突",
+          "tag": "Step 1",
+          "metric": "5 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "安裝 mcp-agent",
+          "sub": "單行指令拉取官方核心框架套件",
+          "tag": "Step 2",
+          "metric": "82 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "不到 1 分鐘",
+          "sub": "高速解析依賴快速完成本地環境準備",
+          "tag": "速度",
+          "metric": "< 1 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "TS 前端選擇",
+          "sub": "習慣寫前端的開發者可選用社群 TS",
+          "tag": "替代案",
+          "metric": "22 ★",
+          "icon": "typescript",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "乾淨起步原則",
+      "callout_body": "先用 uv 隔離 Python 環境再裝套件，全程不到一分鐘即可就緒。",
+      "code_lines": [
+        "uv venv && source .venv/bin/activate",
+        "uv pip install mcp-agent",
+        "npm install @waldzell/mcp-agent-ts"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "環境備好後，重點是這兩份 YAML 設定檔",
+        "mcp_agent.config.yaml",
+        "負責宣告要掛載的工具",
+        "另一份 secrets 檔專門放模型金鑰跟",
+        "GitHub Token，分開管理才不會誤推上版控"
+      ],
+      "spoken_clauses": [
+        "環境備好後，重點是這兩份YAML設定檔",
+        "mcp agent.config.yaml",
+        "負責宣告要掛載的工具",
+        "另一份secrets檔專門放模型金鑰跟",
+        "GitHub Token，分開管理才不會誤推上版控"
+      ],
+      "spoken_paragraph": "環境備好後，重點是這兩份YAML設定檔！mcp agent.config.yaml負責宣告要掛載的工具。另一份secrets檔專門放模型金鑰跟GitHub Token，分開管理才不會誤推上版控。",
+      "visual_title": "雙 YAML 設定檔安全分層",
+      "visual_subtitle": "工具宣告與金鑰分離管理，避免把 Token 誤推版控",
+      "badge_text": "資安分離最佳實踐",
+      "nodes": [
+        {
+          "label": "config 工具檔",
+          "sub": "專門宣告需要掛載哪些外部 MCP 工具",
+          "tag": "公開組態",
+          "metric": "82 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "secrets 金鑰檔",
+          "sub": "集中保管模型 API Key 與 GitHub",
+          "tag": "機密資訊",
+          "metric": "19 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "防誤推上版控",
+          "sub": "排除機密檔避免金鑰外洩到公開倉庫",
+          "tag": "安全防線",
+          "metric": "22 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "版控防呆關鍵",
+      "callout_body": "config 管工具清單、secrets 鎖金鑰，分開存放最安全。",
+      "code_lines": [
+        "mcp_agent.config.yaml   # 宣告掛載工具清單",
+        "mcp_agent.secrets.yaml  # 存放模型 Key 與 GitHub Token",
+        "echo 'mcp_agent.secrets.yaml' >> .gitignore"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "在設定檔 servers 區塊裡",
+        "我接了三個主力工具：開瀏覽器的 Playwright",
+        "讀本機程式碼的 filesystem",
+        "以及待會要查對紀錄的 GitHub",
+        "每組只要填啟動指令跟參數",
+        "完全免手寫串接程式"
+      ],
+      "spoken_clauses": [
+        "在設定檔servers區塊裡",
+        "我接了三個主力工具：開瀏覽器的Playwright",
+        "讀本機程式碼的filesystem",
+        "以及待會要查對紀錄的GitHub",
+        "每組只要填啟動指令跟參數",
+        "完全免手寫串接程式"
+      ],
+      "spoken_paragraph": "在設定檔servers區塊裡，我接了三個主力工具：開瀏覽器的Playwright、讀本機程式碼的filesystem，以及待會要查對紀錄的GitHub。每組只要填啟動指令跟參數，完全免手寫串接程式！",
+      "visual_title": "servers 區塊掛載三大主力",
+      "visual_subtitle": "填好啟動指令與參數，免手寫碼接齊瀏覽器檔案與倉庫",
+      "badge_text": "3 組核心 MCP Server",
+      "nodes": [
+        {
+          "label": "Playwright",
+          "sub": "負責啟動瀏覽器點擊與擷取頁面狀態",
+          "tag": "工具 1",
+          "metric": "19 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "filesystem",
+          "sub": "授權讀取本機專案原始碼與目錄結構",
+          "tag": "工具 2",
+          "metric": "22 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 工具",
+          "sub": "連結遠端儲存庫核對紀錄與提交狀態",
+          "tag": "工具 3",
+          "metric": "0 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "純設定免寫碼",
+          "sub": "只填啟動指令與參數完全零膠水程式",
+          "tag": "極簡",
+          "metric": "239 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "純設定完成串接",
+      "callout_body": "三組主力工具全靠 YAML 參數啟動，一行串接程式都不用手寫。",
+      "code_lines": [
+        "mcp:",
+        "  servers:",
+        "    playwright: { command: npx, args: ['@playwright/mcp'] }",
+        "    filesystem: { command: npx, args: ['@modelcontextprotocol/se"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "接著回到開場那 6 行 Python 啟動碼",
+        "我們在裡面定義一支 qa_inspector 的 Agent",
+        "在 server_names",
+        "欄位把剛配好的三個工具放進去",
+        "再把那份 5 項核心功能驗收清單當任務餵給它"
+      ],
+      "spoken_clauses": [
+        "接著回到開場那六行Python啟動碼",
+        "我們在裡面定義一支qa inspector的Agent",
+        "在server names",
+        "欄位把剛配好的三個工具放進去",
+        "再把那份五項核心功能驗收清單當任務餵給它"
+      ],
+      "spoken_paragraph": "接著回到開場那六行Python啟動碼，我們在裡面定義一支qa inspector的Agent，在server names欄位把剛配好的三個工具放進去。再把那份五項核心功能驗收清單當任務餵給它。",
+      "visual_title": "定義 qa_inspector 餵入清單",
+      "visual_subtitle": "回到 6 行 Python 啟動碼，綁定三工具並注入 5 項任務",
+      "badge_text": "5 項核心功能驗收",
+      "nodes": [
+        {
+          "label": "6 行啟動碼",
+          "sub": "延續開場精簡骨架快速組裝實戰流程",
+          "tag": "骨架",
+          "metric": "22 ★",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "qa_inspector",
+          "sub": "命名專屬巡檢代理負責發版前把關",
+          "tag": "代理角色",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "掛載三組工具",
+          "sub": "透過 server_names 一次配齊三大能力",
+          "tag": "授權",
+          "metric": "3 Servers",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "5 項驗收清單",
+          "sub": "將核心功能檢查專案當成任務輸入",
+          "tag": "任務",
+          "metric": "5 專案標",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "組裝代理最後一步",
+      "callout_body": "把三組工具塞進 server_names，再餵入 5 項清單即可開跑。",
+      "code_lines": [
+        "from mcp_agent.agents.agent import Agent",
+        "qa = Agent(",
+        "  name='qa_inspector',",
+        "  server_names=['playwright', 'filesystem', 'github']"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "指令一按下去，畫面立刻動起來",
+        "你看 Playwright 自己拉起測試站",
+        "依序登入測試帳號",
+        "切進帳單升級頁、點選發票欄位",
+        "整個過程我手完全離開滑鼠",
+        "只看著終端機一行行印出工具呼叫紀錄"
+      ],
+      "spoken_clauses": [
+        "指令一按下去，畫面立刻動起來",
+        "你看Playwright自己拉起測試站",
+        "依序登入測試帳號",
+        "切進帳單升級頁、點選發票欄位",
+        "整個過程我手完全離開滑鼠",
+        "只看著終端機一行行印出工具呼叫紀錄"
+      ],
+      "spoken_paragraph": "指令一按下去，畫面立刻動起來！你看Playwright自己拉起測試站，依序登入測試帳號、切進帳單升級頁、點選發票欄位。整個過程我手完全離開滑鼠，只看著終端機一行行印出工具呼叫紀錄。",
+      "visual_title": "雙手離開滑鼠看巡檢全自動跑",
+      "visual_subtitle": "Playwright 自動登入切頁點發票，終端即時印出呼叫紀錄",
+      "badge_text": "全自動巡檢實況",
+      "nodes": [
+        {
+          "label": "拉起測試站點",
+          "sub": "Playwright 自動開啟瀏覽器載入頁面",
+          "tag": "Step 1",
+          "metric": "0 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "登入切帳單頁",
+          "sub": "依序輸入測試帳號並進入升級流程",
+          "tag": "Step 2",
+          "metric": "239 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "點選發票欄位",
+          "sub": "精準觸發對應表單專案驗證互動狀態",
+          "tag": "Step 3",
+          "metric": "36 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "終端即時日誌",
+          "sub": "手離滑鼠直接監看逐行工具呼叫軌跡",
+          "tag": "監控",
+          "metric": "58 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "現場執行直擊",
+      "callout_body": "指令送出後完全免人工介入，瀏覽器與終端日誌同步精準推進。",
+      "code_lines": [
+        "uv run main.py",
+        "[TOOL] playwright.navigate -> /login",
+        "[TOOL] playwright.click -> /billing/upgrade",
+        "[TOOL] playwright.fill -> invoice_field"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "才跑 90 秒，還真的抓到一個藏很深的蟲",
+        "點開匯出報表按鈕時",
+        "前端跳出 500 錯誤",
+        "畫面直接卡白，MCP Agent 沒停在這裡",
+        "它立刻叫 Playwright 截圖存證",
+        "還把瀏覽器主控台的錯誤日誌一併撈出來"
+      ],
+      "spoken_clauses": [
+        "才跑九十秒，還真的抓到一個藏很深的蟲",
+        "點開匯出報表按鈕時",
+        "前端跳出五百錯誤",
+        "畫面直接卡白，MCP Agent沒停在這裡",
+        "它立刻叫Playwright截圖存證",
+        "還把瀏覽器主控台的錯誤日誌一併撈出來"
+      ],
+      "spoken_paragraph": "才跑九十秒，還真的抓到一個藏很深的蟲！點開匯出報表按鈕時，前端跳出五百錯誤，畫面直接卡白。MCP Agent沒停在這裡，它立刻叫Playwright截圖存證，還把瀏覽器主控台的錯誤日誌一併撈出來。",
+      "visual_title": "90 秒直擊報表 500 白屏",
+      "visual_subtitle": "MCP Agent 串接 Playwright 抓錯、截圖並收日誌",
+      "badge_text": "實測 90 秒抓出隱藏 Bug",
+      "nodes": [
+        {
+          "label": "匯出報表實測",
+          "sub": "模擬真實點擊觸發前端流程",
+          "tag": "操作",
+          "metric": "90 秒完成",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "500 錯誤攔截",
+          "sub": "畫面瞬間卡白立即標記異常",
+          "tag": "抓蟲",
+          "metric": "HTTP 500",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "自動截圖存證",
+          "sub": "當下留存異常畫面免重現",
+          "tag": "存證",
+          "metric": "58 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "主控台日誌收集",
+          "sub": "同步撈出前端錯誤堆疊資訊",
+          "tag": "日誌",
+          "metric": "32 HN pts",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "證據一次湊齊",
+      "callout_body": "不只報錯，還同步留下白屏截圖與瀏覽器主控台紀錄。",
+      "code_lines": [
+        "async with app.run():",
+        "  await qa_agent.call_tool('playwright_screenshot', {'url': '/re",
+        "  # HTTP 500 Internal Server Error -> console_logs.json saved"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "MCP 安裝與巡檢實作",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "不過坦白說，第一輪雖然成功抓到異常",
+        "但產出的報告太囉唆",
+        "它甚至還順手翻了一堆無關的暫存檔跟設定檔",
+        "怎麼讓它從單純能跑通",
+        "升級成每次都精準給出修復線索",
+        "這四個基本功才是真正拉開差距的關鍵"
+      ],
+      "spoken_clauses": [
+        "不過坦白說，第一輪雖然成功抓到異常",
+        "但產出的報告太囉唆",
+        "它甚至還順手翻了一堆無關的暫存檔跟設定檔",
+        "怎麼讓它從單純能跑通",
+        "升級成每次都精準給出修復線索",
+        "這四個基本功才是真正拉開差距的關鍵"
+      ],
+      "spoken_paragraph": "不過坦白說，第一輪雖然成功抓到異常，但產出的報告太囉唆，它甚至還順手翻了一堆無關的暫存檔跟設定檔。怎麼讓它從單純能跑通，升級成每次都精準給出修復線索？這四個基本功才是真正拉開差距的關鍵！",
+      "visual_title": "從跑得通升級到抓得準",
+      "visual_subtitle": "解決首輪報告過於囉唆與誤翻無關設定檔問題",
+      "badge_text": "四大基本功拉開實戰差距",
+      "nodes": [
+        {
+          "label": "首輪報告過長",
+          "sub": "抓到錯誤但夾雜大量無用文字",
+          "tag": "痛點",
+          "metric": "36 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "誤翻無關設定檔",
+          "sub": "浪費額度檢視暫存與環境檔",
+          "tag": "浪費",
+          "metric": "58 HN pts",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "鎖定修復線索",
+          "sub": "目標直指異常元件與程式行號",
+          "tag": "升級",
+          "metric": "32 HN pts",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "四招精準調校",
+          "sub": "用制度把巡檢品質穩定鎖死",
+          "tag": "方法",
+          "metric": "4 項基本功",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "降噪才是關鍵",
+      "callout_body": "能抓出異常只是起點，精準給出修復線索才算上線可用。",
+      "code_lines": [
+        "# 首輪問題：掃描範圍過寬 -> 輸出冗長雜訊",
+        "warning: scanned 142 unrelated cache & config files",
+        "# 解法：邊界 + Context + 權限 + CLAUDE.md"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "延續剛才那場 SaaS 改版驗收",
+        "想讓 MCP Agent 穩穩上線工作",
+        "有四個基本功絕對不能省",
+        "第一招，先劃定資料夾邊界",
+        "千萬別圖方便就把整個電腦根目錄丟給",
+        "filesystem 工具",
+        "那樣既慢又危險"
+      ],
+      "spoken_clauses": [
+        "延續剛才那場SaaS軟體服務改版驗收",
+        "想讓MCP Agent穩穩上線工作",
+        "有四個基本功絕對不能省",
+        "第一招，先劃定資料夾邊界",
+        "千萬別圖方便就把整個電腦根目錄丟給",
+        "filesystem工具",
+        "那樣既慢又危險"
+      ],
+      "spoken_paragraph": "延續剛才那場SaaS軟體服務改版驗收，想讓MCP Agent穩穩上線工作，有四個基本功絕對不能省！第一招，先劃定資料夾邊界。千萬別圖方便就把整個電腦根目錄丟給filesystem工具，那樣既慢又危險。",
+      "visual_title": "第一招：先劃定資料夾邊界",
+      "visual_subtitle": "嚴禁將電腦根目錄直接開放給 filesystem 工具",
+      "badge_text": "基本功 1/4：路徑邊界控管",
+      "nodes": [
+        {
+          "label": "劃定資料夾邊界",
+          "sub": "明確定義 Agent 可見的工作區",
+          "tag": "原則",
+          "metric": "58 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "禁用根目錄開放",
+          "sub": "杜絕 filesystem 掃描全機檔案",
+          "tag": "紅線",
+          "metric": "32 HN pts",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "降低掃描延遲",
+          "sub": "縮小檔案樹讓檢索快上許多",
+          "tag": "效能",
+          "metric": "133 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "防堵誤刪風險",
+          "sub": "避免系統敏感設定被意外觸及",
+          "tag": "安全",
+          "metric": "8 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別圖一時方便",
+      "callout_body": "開放整個根目錄不只拖慢掃描速度，更藏著外洩與誤改風險。",
+      "code_lines": [
+        "# 危險示範：禁止掛載根目錄",
+        "filesystem_args: ['/']  # 慢且具備高風險",
+        "# 正確做法：僅授權最小必要專案路徑"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我在 YAML 設定檔裡只開放兩個路徑",
+        "一個是放前後端程式碼的 src 資料夾",
+        "另一個是專門存截圖跟報告的 qa-reports",
+        "就像請外包稽核員進公司",
+        "只給他看帳本跟會議室門禁",
+        "其他機密抽屜一律鎖死"
+      ],
+      "spoken_clauses": [
+        "我在YAML設定檔裡只開放兩個路徑",
+        "一個是放前後端程式碼的src資料夾",
+        "另一個是專門存截圖跟報告的qa reports",
+        "就像請外包稽核員進公司",
+        "只給他看帳本跟會議室門禁",
+        "其他機密抽屜一律鎖死"
+      ],
+      "spoken_paragraph": "我在YAML設定檔裡只開放兩個路徑：一個是放前後端程式碼的src資料夾，另一個是專門存截圖跟報告的qa reports。就像請外包稽核員進公司，只給他看帳本跟會議室門禁，其他機密抽屜一律鎖死！",
+      "visual_title": "YAML 鎖死雙路徑門禁",
+      "visual_subtitle": "只開放 src 程式碼與 qa-reports 報告目錄",
+      "badge_text": "外包稽核員門禁比喻",
+      "nodes": [
+        {
+          "label": "YAML 權限設定",
+          "sub": "在設定檔白名單寫死授權路徑",
+          "tag": "設定",
+          "metric": "2 個目錄",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "開放 src 路徑",
+          "sub": "讓巡檢工具比對前後端原始碼",
+          "tag": "查碼",
+          "metric": "133 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "獨立報告目錄",
+          "sub": "集中存放截圖證據與驗收紀錄",
+          "tag": "輸出",
+          "metric": "8 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "機密抽屜鎖死",
+          "sub": "金鑰與無關私密檔全面隔離",
+          "tag": "門禁",
+          "metric": "8,606 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只看該看的帳本",
+      "callout_body": "像給外包稽核員限定會議室門禁，其他機密抽屜一律上鎖。",
+      "code_lines": [
+        "mcp:",
+        "  servers:",
+        "    filesystem:",
+        "      args: ['-y', '@modelcontextprotocol/server-filesystem', '."
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "第二招是餵準 Context",
+        "什麼叫 Context",
+        "你可以把它想成進考場前允許帶的那張大抄紙",
+        "空間有限，塞滿廢話反而找不到重點",
+        "我們不要把整個專案說明書硬灌進去",
+        "而是隻給精簡版的驗收規格"
+      ],
+      "spoken_clauses": [
+        "第二招是餵準Context",
+        "什麼叫Context",
+        "你可以把它想成進考場前允許帶的那張大抄紙",
+        "空間有限，塞滿廢話反而找不到重點",
+        "我們不要把整個專案說明書硬灌進去",
+        "而是隻給精簡版的驗收規格"
+      ],
+      "spoken_paragraph": "第二招是餵準Context。什麼叫Context？你可以把它想成進考場前允許帶的那張大抄紙，空間有限，塞滿廢話反而找不到重點！我們不要把整個專案說明書硬灌進去，而是隻給精簡版的驗收規格。",
+      "visual_title": "第二招：餵準 Context 脈絡",
+      "visual_subtitle": "進考場大抄紙空間有限，只給精簡驗收規格",
+      "badge_text": "基本功 2/4：Context 瘦身",
+      "nodes": [
+        {
+          "label": "聚焦核心規格",
+          "sub": "只提供與本輪驗收直接相關條件",
+          "tag": "核心",
+          "metric": "133 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "有限脈絡空間",
+          "sub": "如同考場大抄紙必須字字精簡",
+          "tag": "比喻",
+          "metric": "8 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "剔除冗長文件",
+          "sub": "避免整份說明書稀釋關鍵指令",
+          "tag": "減法",
+          "metric": "8,606 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "精簡驗收條件",
+          "sub": "明確界定通過與失敗的判斷標準",
+          "tag": "標準",
+          "metric": "910 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "塞滿廢話反失焦",
+      "callout_body": "別把整份專案說明書硬灌進去，精準規格才讓模型抓對重點。",
+      "code_lines": [
+        "# 錯誤：整份 40 頁 PRD 全部貼進 Prompt",
+        "# 正確：僅載入本次改版驗收規格檔",
+        "agent.load_context('./qa-specs/release-checklist.md')"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "所以我把輸入濃縮成一張 15",
+        "行的 Markdown 清單",
+        "測試站網址、這次改動的 3 個頁面",
+        "每個按鈕點完該看到的正確狀態",
+        "加上測試帳號，雜訊一清掉",
+        "模型推論速度立刻快一倍",
+        "也不會亂點無關頁面"
+      ],
+      "spoken_clauses": [
+        "所以我把輸入濃縮成一張十五",
+        "行的Markdown清單",
+        "測試站網址、這次改動的三個頁面",
+        "每個按鈕點完該看到的正確狀態",
+        "加上測試帳號，雜訊一清掉",
+        "模型推論速度立刻快一倍",
+        "也不會亂點無關頁面"
+      ],
+      "spoken_paragraph": "所以我把輸入濃縮成一張十五行的Markdown清單：測試站網址、這次改動的三個頁面、每個按鈕點完該看到的正確狀態，加上測試帳號。雜訊一清掉，模型推論速度立刻快一倍，也不會亂點無關頁面！",
+      "visual_title": "15 行清單讓推論快一倍",
+      "visual_subtitle": "濃縮網址、3 個改動頁、預期狀態與測試帳號",
+      "badge_text": "實測推論速度直接翻倍",
+      "nodes": [
+        {
+          "label": "15 行驗收清單",
+          "sub": "用極簡 Markdown 取代長篇大論",
+          "tag": "格式",
+          "metric": "15 行精簡",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "指定 3 個頁面",
+          "sub": "鎖定本次改動區域不亂點無關頁",
+          "tag": "範圍",
+          "metric": "3 個頁面",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "預期狀態對照",
+          "sub": "寫明按鈕點擊後的正確畫面反應",
+          "tag": "斷言",
+          "metric": "910 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "推論速度翻倍",
+          "sub": "雜訊消除後決策更快更穩定",
+          "tag": "實測",
+          "metric": "速度 2x",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "清掉雜訊立刻加速",
+      "callout_body": "給出一張 15 行 Markdown 清單，模型不亂逛、速度立刻快一倍。",
+      "code_lines": [
+        "## SaaS 改版驗收清單 (15 行)",
+        "- Target: https://staging.example-saas.internal",
+        "- Pages: /login, /checkout, /reports/export",
+        "- Expect: 點擊匯出回傳 200 並下載 CSV | Account: qa_tester"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三招是控管執行權限",
+        "這點我強烈建議採取讀寫分離",
+        "這支巡檢 Agent 對 src 程式碼只能讀、不能改",
+        "對 GitHub 也先只開查詢權限",
+        "不准它在沒經過我點頭前",
+        "自己動手改程式碼或直接合併分支"
+      ],
+      "spoken_clauses": [
+        "第三招是控管執行權限",
+        "這點我強烈建議採取讀寫分離",
+        "這支巡檢Agent對src程式碼只能讀、不能改",
+        "對GitHub也先只開查詢權限",
+        "不准它在沒經過我點頭前",
+        "自己動手改程式碼或直接合併分支"
+      ],
+      "spoken_paragraph": "第三招是控管執行權限，這點我強烈建議採取讀寫分離！這支巡檢Agent對src程式碼只能讀、不能改，對GitHub也先只開查詢權限，不准它在沒經過我點頭前，自己動手改程式碼或直接合併分支。",
+      "visual_title": "第三招：執行權限讀寫分離",
+      "visual_subtitle": "程式碼唯讀、GitHub 僅查詢，禁止擅自改碼合併",
+      "badge_text": "基本功 3/4：讀寫權限隔離",
+      "nodes": [
+        {
+          "label": "讀寫權限隔離",
+          "sub": "將巡檢排查與修改程式碼完全切開",
+          "tag": "架構",
+          "metric": "8,606 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "src 唯讀保護",
+          "sub": "允許檢索定位但嚴禁覆寫原始碼",
+          "tag": "唯讀",
+          "metric": "910 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 僅查詢",
+          "sub": "只開放查詢紀錄以追蹤改動脈絡",
+          "tag": "查詢",
+          "metric": "18 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "禁止自動合併",
+          "sub": "關鍵分支改動必須經由人工核准",
+          "tag": "把關",
+          "metric": "5 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "巡檢員不能自己修",
+      "callout_body": "未經點頭前絕不放行寫入與合併權限，守住專案最後防線。",
+      "code_lines": [
+        "permissions:",
+        "  src_code: read_only",
+        "  github_mcp: ['list_commits', 'get_pull_request']",
+        "  allow_write_or_merge: false"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第四招很多人會忽略",
+        "就是寫好專案根目錄那份 CLAUDE.md 規則檔",
+        "它就像團隊的交接手冊",
+        "把這套 SaaS 的測試規範、截圖命名格式",
+        "還有報告要怎麼附檔案路徑跟行號",
+        "通通白紙黑字寫清楚"
+      ],
+      "spoken_clauses": [
+        "第四招很多人會忽略",
+        "就是寫好專案根目錄那份Claude點MD規則檔",
+        "它就像團隊的交接手冊",
+        "把這套SaaS軟體服務的測試規範、截圖命名格式",
+        "還有報告要怎麼附檔案路徑跟行號",
+        "通通白紙黑字寫清楚"
+      ],
+      "spoken_paragraph": "第四招很多人會忽略，就是寫好專案根目錄那份Claude點MD規則檔。它就像團隊的交接手冊，把這套SaaS軟體服務的測試規範、截圖命名格式，還有報告要怎麼附檔案路徑跟行號，通通白紙黑字寫清楚！",
+      "visual_title": "第四招：寫好 CLAUDE.md 規則",
+      "visual_subtitle": "專案根目錄交接手冊，統一測試與報告格式",
+      "badge_text": "基本功 4/4：CLAUDE.md ",
+      "nodes": [
+        {
+          "label": "專案 CLAUDE.md",
+          "sub": "放在根目錄供 Agent 每次自動讀取",
+          "tag": "手冊",
+          "metric": "910 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "測試規範定錨",
+          "sub": "固定這套 SaaS 的驗收流程與口徑",
+          "tag": "流程",
+          "metric": "18 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "截圖命名格式",
+          "sub": "強制依日期與頁面命名方便歸檔",
+          "tag": "命名",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "報告附行號路徑",
+          "sub": "要求輸出必帶對應檔名與精準行號",
+          "tag": "線索",
+          "metric": "82 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白紙黑字省去重講",
+      "callout_body": "把測試規範、截圖命名與行號格式寫進規則檔，每次跑都照表抄課。",
+      "code_lines": [
+        "# CLAUDE.md (專案根目錄)",
+        "- 截圖命名：qa-reports/{date}_{page}_{status}.png",
+        "- 異常報告必附：重現步驟 + src 檔案路徑與行號"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "這四招一加上去",
+        "我再重跑一次剛才那個匯出報表的 500 錯誤",
+        "結果差超多，這次 MCP Agent 截圖命名整齊",
+        "還直接從 src 裡揪出",
+        "API 少傳欄位的那 1 行程式",
+        "並附上 GitHub 最近一次改動紀錄"
+      ],
+      "spoken_clauses": [
+        "這四招一加上去",
+        "我再重跑一次剛才那個匯出報表的五百錯誤",
+        "結果差超多，這次MCP Agent截圖命名整齊",
+        "還直接從src裡揪出",
+        "API少傳欄位的那一行程式",
+        "並附上GitHub最近一次改動紀錄"
+      ],
+      "spoken_paragraph": "這四招一加上去，我再重跑一次剛才那個匯出報表的五百錯誤。結果差超多！這次MCP Agent截圖命名整齊，還直接從src裡揪出API少傳欄位的那一行程式，並附上GitHub最近一次改動紀錄。",
+      "visual_title": "四招齊發：精準揪出 1 行缺漏",
+      "visual_subtitle": "重跑 500 錯誤，直接定位 API 少傳欄位與最近改動",
+      "badge_text": "精準度質變：直指 1 行程式",
+      "nodes": [
+        {
+          "label": "四招重跑驗證",
+          "sub": "套用完整規則後再次檢驗同個 Bug",
+          "tag": "覆測",
+          "metric": "18 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "截圖命名整齊",
+          "sub": "檔名清晰對應頁面與錯誤狀態碼",
+          "tag": "歸檔",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "揪出 API 缺欄",
+          "sub": "從 src 直接鎖定少傳欄位那 1",
+          "tag": "定位",
+          "metric": "精準 1 行",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "附最近改動紀錄",
+          "sub": "串聯 GitHub 紀錄快速追查源頭",
+          "tag": "溯源",
+          "metric": "19 Forks",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實測差距一目瞭然",
+      "callout_body": "截圖命名整齊、抓出 API 缺欄那 1 行，還附上 GitHub 最近紀錄。",
+      "code_lines": [
+        "[REPORT] 2026-12-16_export_500.png",
+        "Root Cause: src/api/reportExport.ts:48 missing required field 't",
+        "Recent Commit: git show 9f3c2a1 (Updated export payload)"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "看到這份附截圖跟修復線索的驗收報告",
+        "你會發現單次巡檢已經很穩了",
+        "但每次上線前都要自己敲指令啟動",
+        "還是有點累對吧",
+        "下一章我們直接進階",
+        "把整套流程打包成 Skill 加上自動排程",
+        "讓它自己背景跑"
+      ],
+      "spoken_clauses": [
+        "看到這份附截圖跟修復線索的驗收報告",
+        "你會發現單次巡檢已經很穩了",
+        "但每次上線前都要自己敲指令啟動",
+        "還是有點累對吧",
+        "下一章我們直接進階",
+        "把整套流程打包成Skill加上自動排程",
+        "讓它自己背景跑"
+      ],
+      "spoken_paragraph": "看到這份附截圖跟修復線索的驗收報告，你會發現單次巡檢已經很穩了。但每次上線前都要自己敲指令啟動，還是有點累對吧？下一章我們直接進階，把整套流程打包成Skill加上自動排程，讓它自己背景跑！",
+      "visual_title": "從單次穩跑走向自動背景跑",
+      "visual_subtitle": "告別每次發版前手動敲指令，進階 Skill 與排程",
+      "badge_text": "單次穩定 -> 全自動巡檢",
+      "nodes": [
+        {
+          "label": "單次巡檢達標",
+          "sub": "附截圖與修復線索的報告已穩定",
+          "tag": "現況",
+          "metric": "5 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "手動觸發耗神",
+          "sub": "每次上線前都要親自下指令很累",
+          "tag": "瓶頸",
+          "metric": "82 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "打包成 Skill",
+          "sub": "把固定驗收流程封裝成一鍵能力",
+          "tag": "進階",
+          "metric": "19 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "排程背景自跑",
+          "sub": "接上自動觸發讓巡檢無人值守",
+          "tag": "自動",
+          "metric": "22 ★",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省下重複敲指令",
+      "callout_body": "手動巡檢已足夠穩定，下一步打包成 Skill 接排程讓它自己跑。",
+      "code_lines": [
+        "# 過去：每次發版前手動執行",
+        "python run_qa_agent.py",
+        "# 下一步：Skill 封裝 + Cron / PR 自動觸發"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "上一章我們把資料夾邊界",
+        "Context 跟 CLAUDE.md 都設好了",
+        "手動跑一次 SaaS 改版驗收已經很順",
+        "但你有沒有發現",
+        "每次發版前都還要自己打指令觸發",
+        "久了一樣會忘記",
+        "真正省力的關鍵",
+        "是把整套巡檢流程封裝起來"
+      ],
+      "spoken_clauses": [
+        "上一章我們把資料夾邊界",
+        "Context跟Claude點MD都設好了",
+        "手動跑一次SaaS軟體服務改版驗收已經很順",
+        "但你有沒有發現",
+        "每次發版前都還要自己打指令觸發",
+        "久了一樣會忘記",
+        "真正省力的關鍵",
+        "是把整套巡檢流程封裝起來"
+      ],
+      "spoken_paragraph": "上一章我們把資料夾邊界、Context跟Claude點MD都設好了，手動跑一次SaaS軟體服務改版驗收已經很順。但你有沒有發現？每次發版前都還要自己打指令觸發，久了一樣會忘記！真正省力的關鍵，是把整套巡檢流程封裝起來。",
+      "visual_title": "把巡檢流程封裝起來防遺忘",
+      "visual_subtitle": "基本功設好後，消除發版前忘記手動觸發的斷點",
+      "badge_text": "封裝流程才是真正省力",
+      "nodes": [
+        {
+          "label": "三大設定就緒",
+          "sub": "邊界、脈絡與規則檔均已調校妥當",
+          "tag": "基礎",
+          "metric": "82 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "發版前易遺忘",
+          "sub": "趕上線時手動敲指令常被跳過",
+          "tag": "痛點",
+          "metric": "19 Forks",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "封裝巡檢流程",
+          "sub": "將分散指令收斂為標準化模組",
+          "tag": "封裝",
+          "metric": "22 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "邁向自動觸發",
+          "sub": "為後續排程與整合打好模組底座",
+          "tag": "目標",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別靠記憶撐流程",
+      "callout_body": "每次發版靠手動下指令久了必忘，把流程封裝才能長期落地。",
+      "code_lines": [
+        "# 狀態檢查：邊界 ✓ | Context ✓ | CLAUDE.md ✓",
+        "# 缺口：缺乏標準化封裝與自動啟動機制",
+        "next_step: package_as_reusable_workflow()"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "在實戰裡",
+        "我會把這套 SaaS 驗收流程打包成獨立 Skill",
+        "裡面固定步驟：先讀清單",
+        "再開 Playwright 巡測試站",
+        "最後比對本機程式碼",
+        "以後不管誰來跑",
+        "不用重寫提示詞",
+        "叫出這個 Skill 就照表執行"
+      ],
+      "spoken_clauses": [
+        "在實戰裡",
+        "我會把這套SaaS軟體服務驗收流程打包成獨立Skill",
+        "裡面固定步驟：先讀清單",
+        "再開Playwright巡測試站",
+        "最後比對本機程式碼",
+        "以後不管誰來跑",
+        "不用重寫提示詞",
+        "叫出這個Skill就照表執行"
+      ],
+      "spoken_paragraph": "在實戰裡，我會把這套SaaS軟體服務驗收流程打包成獨立Skill。裡面固定步驟：先讀清單、再開Playwright巡測試站、最後比對本機程式碼。以後不管誰來跑，不用重寫提示詞，叫出這個Skill就照表執行！",
+      "visual_title": "打包獨立 Skill 一鍵照表執行",
+      "visual_subtitle": "固定讀清單、開 Playwright 巡站與比對程式碼三步驟",
+      "badge_text": "免重寫提示詞，團隊誰跑都一樣",
+      "nodes": [
+        {
+          "label": "封裝獨立 Skill",
+          "sub": "將整套驗收劇本收進專屬指令",
+          "tag": "封裝",
+          "metric": "19 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "讀取驗收清單",
+          "sub": "第一步自動載入 15 行驗收規格",
+          "tag": "步驟 1",
+          "metric": "22 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "巡檢測試站點",
+          "sub": "第二步驅動 Playwright 實測頁面",
+          "tag": "步驟 2",
+          "metric": "0 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "比對本機程式",
+          "sub": "第三步對照原始碼產出修復線索",
+          "tag": "步驟 3",
+          "metric": "239 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "標準動作直接叫出",
+      "callout_body": "把三段固定步驟包進 Skill，任何人啟動都不必重寫提示詞。",
+      "code_lines": [
+        "# Skill: /saas-release-qa",
+        "step_1: read('./qa-specs/release-checklist.md')",
+        "step_2: run_playwright_check(staging_url)",
+        "step_3: diff_local_src('./src')"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "更進階的做法，是參考官方 mcp_agent_server 範例",
+        "把整組巡檢 Agent 包成一個 MCP Server",
+        "這樣 Claude Code 只要發一個呼叫",
+        "背後測試與比對就自己跑完",
+        "主視窗完全不被洗版"
+      ],
+      "spoken_clauses": [
+        "更進階的做法，是參考官方mcp agent server範例",
+        "把整組巡檢Agent包成一個MCP Server",
+        "這樣Claude Code只要發一個呼叫",
+        "背後測試與比對就自己跑完",
+        "主視窗完全不被洗版"
+      ],
+      "spoken_paragraph": "更進階的做法，是參考官方mcp agent server範例，把整組巡檢Agent包成一個MCP Server。這樣Claude Code只要發一個呼叫，背後測試與比對就自己跑完，主視窗完全不被洗版！",
+      "visual_title": "包成 MCP Server 讓主視窗更乾淨",
+      "visual_subtitle": "參考官方 mcp_agent_server 範例，Claude Code 單次呼",
+      "badge_text": "基於 lastmile-ai/mcp",
+      "nodes": [
+        {
+          "label": "包成 MCP Server",
+          "sub": "依官方範例將整組 Agent 服務化",
+          "tag": "進階",
+          "metric": "22 ★",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 單次呼叫",
+          "sub": "在開發視窗下達一次工具請求即可",
+          "tag": "整合",
+          "metric": "1 次呼叫",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "背景測試比對",
+          "sub": "巡站、截圖與查碼全在幕後完成",
+          "tag": "背景",
+          "metric": "239 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "主視窗不洗版",
+          "sub": "只回傳精煉報告保持對話脈絡乾淨",
+          "tag": "體驗",
+          "metric": "36 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "繁雜過程藏在背景",
+      "callout_body": "把整組巡檢包成 MCP Server，主對話視窗只收最終結果不洗版。",
+      "code_lines": [
+        "from mcp_agent.app import MCPApp",
+        "app = MCPApp(name='saas_qa_server')",
+        "# Claude Code 單次呼叫 -> 背景跑完測試與比對"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "如果改版專案一多",
+        "單一流程慢慢點其實很花時間",
+        "這時候就能用 MCP Agent 的並行分工模式",
+        "把登入、結帳、報表拆給 3 個子任務同時跑",
+        "原本要巡 25 分鐘的清單",
+        "實測壓到 6 分鐘就全部收斂"
+      ],
+      "spoken_clauses": [
+        "如果改版專案一多",
+        "單一流程慢慢點其實很花時間",
+        "這時候就能用MCP Agent的並行分工模式",
+        "把登入、結帳、報表拆給三個子任務同時跑",
+        "原本要巡二十五分鐘的清單",
+        "實測壓到六分鐘就全部收斂"
+      ],
+      "spoken_paragraph": "如果改版專案一多，單一流程慢慢點其實很花時間。這時候就能用MCP Agent的並行分工模式，把登入、結帳、報表拆給三個子任務同時跑。原本要巡二十五分鐘的清單，實測壓到六分鐘就全部收斂！",
+      "visual_title": "並行分工：25 分鐘壓到 6 分鐘",
+      "visual_subtitle": "登入、結帳、報表拆成 3 個子任務同時巡檢收斂",
+      "badge_text": "實測耗時縮減 76% (25m ->",
+      "nodes": [
+        {
+          "label": "並行分工模式",
+          "sub": "啟用 MCP Agent 內建平行工作流",
+          "tag": "架構",
+          "metric": "0 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "拆分 3 個子任務",
+          "sub": "獨立分派任務避免單線程排隊卡頓",
+          "tag": "分流",
+          "metric": "3 路並行",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "登入結帳報表",
+          "sub": "三大核心業務路徑同步開測驗證",
+          "tag": "覆蓋",
+          "metric": "36 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "25 分縮至 6",
+          "sub": "實測巡檢時間大幅壓縮超過 4",
+          "tag": "實測",
+          "metric": "6 分鐘收斂",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "多路並發大幅縮時",
+      "callout_body": "改版專案一多就改走並行模式，原本 25 分鐘清單 6 分鐘全收斂。",
+      "code_lines": [
+        "parallel_tasks = ['login_flow', 'checkout_flow', 'report_export'",
+        "results = await asyncio.gather(*(run_qa_worker(t) for t in paral",
+        "# Total elapsed: 6m 02s (vs 25m sequential)"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "下一步就是加上排程觸發",
+        "你可以用系統 Cron 在每晚 11 點自動巡檢",
+        "或接在 GitHub 每次合併 PR 後背景開跑",
+        "我上次改版那週",
+        "睡前推完程式碼",
+        "隔天早上打開電腦",
+        "異常報告就已經躺好在信箱了"
+      ],
+      "spoken_clauses": [
+        "下一步就是加上排程觸發",
+        "你可以用系統Cron在每晚十一點自動巡檢",
+        "或接在GitHub每次合併PR後背景開跑",
+        "我上次改版那週",
+        "睡前推完程式碼",
+        "隔天早上打開電腦",
+        "異常報告就已經躺好在信箱了"
+      ],
+      "spoken_paragraph": "下一步就是加上排程觸發。你可以用系統Cron在每晚十一點自動巡檢，或接在GitHub每次合併PR後背景開跑。我上次改版那週，睡前推完程式碼，隔天早上打開電腦，異常報告就已經躺好在信箱了。",
+      "visual_title": "Cron 與 PR 排程：隔早直接收報告",
+      "visual_subtitle": "每晚 11 點定時跑，或接在 GitHub 合併 PR 後啟動",
+      "badge_text": "睡前推碼，隔早信箱收報告",
+      "nodes": [
+        {
+          "label": "Cron 夜間排程",
+          "sub": "設定每晚 11 點自動啟動全站巡檢",
+          "tag": "定時",
+          "metric": "每晚 11 點",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "PR 合併即觸發",
+          "sub": "每次合併新程式碼自動開跑驗收",
+          "tag": "事件",
+          "metric": "36 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "背景自動巡檢",
+          "sub": "無須盯著螢幕讓伺服器自己跑完",
+          "tag": "無人值守",
+          "metric": "58 HN pts",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "隔早信箱收報",
+          "sub": "隔天開工直接打開異常彙整信件",
+          "tag": "交付",
+          "metric": "32 HN pts",
+          "icon": "gmail",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "下班後繼續幫你守門",
+      "callout_body": "接上 Cron 排程或 PR 合併觸發，早上開電腦異常清單已躺好。",
+      "code_lines": [
+        "# Crontab: 每晚 23:00 自動執行巡檢",
+        "0 23 * * * /usr/local/bin/python3 /srv/qa/run_mcp_agent.py",
+        "# GitHub Actions: on pull_request_closed (merged == true)"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且報告不是隻丟一句頁面壞掉而已",
+        "MCP Agent 透過 Playwright 抓到錯誤後",
+        "會自動截圖存證",
+        "再翻本機對應元件",
+        "直接開一張 GitHub Issue",
+        "連重現步驟跟疑似檔案行號都幫你標好"
+      ],
+      "spoken_clauses": [
+        "而且報告不是隻丟一句頁面壞掉而已",
+        "MCP Agent透過Playwright抓到錯誤後",
+        "會自動截圖存證",
+        "再翻本機對應元件",
+        "直接開一張GitHub Issue",
+        "連重現步驟跟疑似檔案行號都幫你標好"
+      ],
+      "spoken_paragraph": "而且報告不是隻丟一句頁面壞掉而已！MCP Agent透過Playwright抓到錯誤後，會自動截圖存證，再翻本機對應元件，直接開一張GitHub Issue，連重現步驟跟疑似檔案行號都幫你標好。",
+      "visual_title": "自動開 GitHub Issue 附重現與行號",
+      "visual_subtitle": "截圖存證加反查本機元件，開單直接給出修復起點",
+      "badge_text": "告別空泛的頁面壞掉通報",
+      "nodes": [
+        {
+          "label": "截圖存證錯誤",
+          "sub": "Playwright 抓錯當下即附上現場圖片",
+          "tag": "證據",
+          "metric": "36 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "反查本機元件",
+          "sub": "自動對照程式碼找出出錯對應模組",
+          "tag": "排查",
+          "metric": "58 HN pts",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動開立 Issue",
+          "sub": "直接透過 GitHub 工具建立追蹤單",
+          "tag": "建單",
+          "metric": "32 HN pts",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "標註重現與行號",
+          "sub": "附完整點擊步驟與疑似檔案行號",
+          "tag": "線索",
+          "metric": "133 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開單品質直逼資深 QA",
+      "callout_body": "把截圖、重現步驟與疑似檔案行號全寫進 Issue，工程師接手秒修。",
+      "code_lines": [
+        "gh issue create --title '[QA] Export 500 on /reports/export' \\",
+        "  --body '1. 附圖: 2026-12-16_export_500.png\n2. 疑似位置: src/api/repo"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "實測裡還有個很實用的細節",
+        "網路偶爾抖一下就會誤報",
+        "所以我在規則裡加了重試驗收",
+        "同測項失敗先重跑 2 次",
+        "連續失敗才開 Issue 通知人",
+        "少掉那些假警報",
+        "大家才真的會重視 Agent 建出來的追蹤單"
+      ],
+      "spoken_clauses": [
+        "實測裡還有個很實用的細節",
+        "網路偶爾抖一下就會誤報",
+        "所以我在規則裡加了重試驗收",
+        "同測項失敗先重跑兩次",
+        "連續失敗才開Issue通知人",
+        "少掉那些假警報",
+        "大家才真的會重視Agent建出來的追蹤單"
+      ],
+      "spoken_paragraph": "實測裡還有個很實用的細節：網路偶爾抖一下就會誤報。所以我在規則裡加了重試驗收，同測項失敗先重跑兩次，連續失敗才開Issue通知人。少掉那些假警報，大家才真的會重視Agent建出來的追蹤單！",
+      "visual_title": "重試驗收機制：擋掉網路假警報",
+      "visual_subtitle": "同測項失敗先重跑 2 次，連續失敗才開單通知人",
+      "badge_text": "實戰防誤報：連續 2 次才通知",
+      "nodes": [
+        {
+          "label": "防範網路誤報",
+          "sub": "避免測試環境瞬間抖動造成假警報",
+          "tag": "痛點",
+          "metric": "58 HN pts",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "失敗重跑 2",
+          "sub": "在規則中寫入自動覆測確認機制",
+          "tag": "重試",
+          "metric": "重跑 2 次",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "連敗才開單通知",
+          "sub": "確認為真實缺陷才建 Issue 叫人",
+          "tag": "門檻",
+          "metric": "133 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "提升團隊信任",
+          "sub": "大幅降低疲勞轟炸讓追蹤單被重視",
+          "tag": "價值",
+          "metric": "8 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "少誤報才有人看",
+      "callout_body": "濾掉網路偶發抖動帶來的假警報，團隊才會真正重視每張追蹤單。",
+      "code_lines": [
+        "retry_policy:",
+        "  max_retries: 2",
+        "  open_issue_on: consecutive_failures_only"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Skill 與排程自動化",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "看到這裡你可能會想",
+        "MCP Agent 聽起來這麼能串",
+        "那原本在用的 Claude Code、Codex",
+        "還有平常查資料的 Grok Bot",
+        "難道都要換掉嗎",
+        "完全不用，下一章我直接攤開定位跟成本給你看"
+      ],
+      "spoken_clauses": [
+        "看到這裡你可能會想",
+        "MCP Agent聽起來這麼能串",
+        "那原本在用的Claude Code、Codex",
+        "還有平常查資料的Grok Bot",
+        "難道都要換掉嗎",
+        "完全不用，下一章我直接攤開定位跟成本給你看"
+      ],
+      "spoken_paragraph": "看到這裡你可能會想：MCP Agent聽起來這麼能串，那原本在用的Claude Code、Codex，還有平常查資料的Grok Bot，難道都要換掉嗎？完全不用！下一章我直接攤開定位跟成本給你看。",
+      "visual_title": "既有工具全不用換！定位一次看懂",
+      "visual_subtitle": "MCP Agent 與 Claude Code、Codex、Grok Bot 互",
+      "badge_text": "工具鏈橫向定位與成本拆解",
+      "nodes": [
+        {
+          "label": "工具鏈無需汰換",
+          "sub": "導入新框架不用推翻既有工作習慣",
+          "tag": "結論",
+          "metric": "32 HN pts",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code 定位",
+          "sub": "留守日常深度寫程式與架構調整",
+          "tag": "開發",
+          "metric": "133 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 開發分工",
+          "sub": "專攻專案實作、修蟲與測試驗證",
+          "tag": "開發",
+          "metric": "8 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Grok 即時情報",
+          "sub": "持續負責快查最新動態與社群討論",
+          "tag": "情報",
+          "metric": "8,606 ★",
+          "icon": "x",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不是取代而是協作",
+      "callout_body": "手邊順手的開發與查資料工具完全不必丟，下一章攤開定位與成本。",
+      "code_lines": [
+        "# 混合戰隊配置：各自負責最擅長環節",
+        "fleet: [claude-code, codex, grok-bot, mcp-agent]",
+        "strategy: complementary_routing"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "很多人學新工具最常犯的錯",
+        "就是想找一套工具取代全部",
+        "但我這幾個月混用下來",
+        "心得剛好相反：Claude Code、Codex",
+        "Grok Bot 跟 MCP Agent 根本在不同賽道",
+        "放對位置效率才會拉開"
+      ],
+      "spoken_clauses": [
+        "很多人學新工具最常犯的錯",
+        "就是想找一套工具取代全部",
+        "但我這幾個月混用下來",
+        "心得剛好相反：Claude Code、Codex",
+        "Grok Bot跟MCP Agent根本在不同賽道",
+        "放對位置效率才會拉開"
+      ],
+      "spoken_paragraph": "很多人學新工具最常犯的錯，就是想找一套工具取代全部。但我這幾個月混用下來，心得剛好相反：Claude Code、Codex、Grok Bot跟MCP Agent根本在不同賽道，放對位置效率才會拉開！",
+      "visual_title": "別想一套通吃！四大工具不同賽道",
+      "visual_subtitle": "混用數月實戰心得：放對位置才能真正拉開效率",
+      "badge_text": "多工具混用核心心法",
+      "nodes": [
+        {
+          "label": "拒絕單一通吃",
+          "sub": "避開新手想靠一套工具包山包海的坑",
+          "tag": "避坑",
+          "metric": "133 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "四大工具分道",
+          "sub": "開發、情報與自動巡檢各歸專屬賽道",
+          "tag": "定位",
+          "metric": "4 條賽道",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "各司其職互補",
+          "sub": "讓每個工具只做最拿手的那段流程",
+          "tag": "分工",
+          "metric": "8,606 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "拉開整體效率",
+          "sub": "組合拳跑順後的產出遠勝單打獨鬥",
+          "tag": "成果",
+          "metric": "910 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "擺對賽道效率才高",
+      "callout_body": "四套工具各佔不同生態位，硬拿單一工具包辦全部反而處處卡手。",
+      "code_lines": [
+        "bin/orchestrator status --json",
+        "# Local Dev: Claude Code / Codex",
+        "# Live Intel: Grok Bot | Auto Workflow: MCP Agent"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先看 Claude Code 跟 Codex",
+        "這兩位主場都在本機開發",
+        "深度讀專案、改架構、修 Bug、跑單元測試",
+        "交給它們最穩，特別是單一專案內的重構",
+        "反應速度跟細節掌握",
+        "遠比硬包成複雜流程順手"
+      ],
+      "spoken_clauses": [
+        "先看Claude Code跟Codex",
+        "這兩位主場都在本機開發",
+        "深度讀專案、改架構、修Bug、跑單元測試",
+        "交給它們最穩，特別是單一專案內的重構",
+        "反應速度跟細節掌握",
+        "遠比硬包成複雜流程順手"
+      ],
+      "spoken_paragraph": "先看Claude Code跟Codex。這兩位主場都在本機開發：深度讀專案、改架構、修Bug、跑單元測試，交給它們最穩。特別是單一專案內的重構，反應速度跟細節掌握，遠比硬包成複雜流程順手。",
+      "visual_title": "Claude Code 與 Codex：本機開發主場",
+      "visual_subtitle": "深讀專案、改架構、修 Bug 與單專案重構最順手",
+      "badge_text": "本機程式碼實作雙核心",
+      "nodes": [
+        {
+          "label": "本機開發主場",
+          "sub": "直接貼著專案檔案系統高速互動",
+          "tag": "主場",
+          "metric": "8 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "深讀專案架構",
+          "sub": "跨多檔追蹤相依關係並重整結構",
+          "tag": "架構",
+          "metric": "8,606 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "修 Bug 跑測試",
+          "sub": "改完立刻執行單元測試確認綠燈",
+          "tag": "驗證",
+          "metric": "910 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "單專案重構快",
+          "sub": "無需硬包成複雜流程反應最直覺",
+          "tag": "優勢",
+          "metric": "18 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "重構細節交給它們",
+      "callout_body": "單一專案內的架構重構與除錯，直接用這兩套反應最快、掌握最細。",
+      "code_lines": [
+        "# 本機開發主力：Claude Code & OpenAI Codex",
+        "claude 'refactor payment service and run pytest'",
+        "codex 'fix API payload bug and verify unit tests'"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "那 Grok Bot 放在哪裡",
+        "我都把它當即時情報雷達",
+        "像是某個套件剛爆災情",
+        "或想快查最新討論與版本變動",
+        "問它馬上就有線索",
+        "它強在即時查證",
+        "但不會直接進你本機改檔",
+        "也不會幫你操作測試站"
+      ],
+      "spoken_clauses": [
+        "那Grok Bot放在哪裡",
+        "我都把它當即時情報雷達",
+        "像是某個套件剛爆災情",
+        "或想快查最新討論與版本變動",
+        "問它馬上就有線索",
+        "它強在即時查證",
+        "但不會直接進你本機改檔",
+        "也不會幫你操作測試站"
+      ],
+      "spoken_paragraph": "那Grok Bot放在哪裡？我都把它當即時情報雷達。像是某個套件剛爆災情，或想快查最新討論與版本變動，問它馬上就有線索。它強在即時查證，但不會直接進你本機改檔，也不會幫你操作測試站。",
+      "visual_title": "Grok Bot：專屬即時情報雷達",
+      "visual_subtitle": "快查套件災情、最新討論與版本變動，不碰本機檔案",
+      "badge_text": "即時查證專用，邊界分明",
+      "nodes": [
+        {
+          "label": "即時情報雷達",
+          "sub": "第一時間捕捉技術圈最新動態線索",
+          "tag": "定位",
+          "metric": "8,606 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "快查套件災情",
+          "sub": "遇到突發報錯立刻比對社群回報",
+          "tag": "查證",
+          "metric": "910 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "追蹤版本討論",
+          "sub": "快速掌握套件升級與破壞性變動",
+          "tag": "版本",
+          "metric": "18 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "不碰本機檔案",
+          "sub": "不直接改程式碼也不操作測試站",
+          "tag": "邊界",
+          "metric": "5 Forks",
+          "icon": "lock",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "情報快但不動手",
+      "callout_body": "拿它秒查剛爆出的套件災情最準，但本機改檔與巡站仍靠工具鏈。",
+      "code_lines": [
+        "# Grok Bot 使用場景：即時外部情報檢索",
+        "query: 'playwright latest release breaking changes today'",
+        "scope: live_intel_only (no local filesystem / no staging click)"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "至於今天主角 MCP Agent",
+        "核心就是跨系統流程編排",
+        "只要任務跨出本機",
+        "得串瀏覽器、資料庫、GitHub 再加排程回報",
+        "就交給它當領班",
+        "寫前端的話，社群也有 TypeScript 版",
+        "mcp-agent-ts 能接手"
+      ],
+      "spoken_clauses": [
+        "至於今天主角MCP Agent",
+        "核心就是跨系統流程編排",
+        "只要任務跨出本機",
+        "得串瀏覽器、資料庫、GitHub再加排程回報",
+        "就交給它當領班",
+        "寫前端的話，社群也有TypeScript版",
+        "mcp agent ts能接手"
+      ],
+      "spoken_paragraph": "至於今天主角MCP Agent，核心就是跨系統流程編排！只要任務跨出本機，得串瀏覽器、資料庫、GitHub再加排程回報，就交給它當領班。寫前端的話，社群也有TypeScript版mcp agent ts能接手。",
+      "visual_title": "MCP Agent 跨系統流程編排",
+      "visual_subtitle": "串連瀏覽器、資料庫與 GitHub 的排程領班",
+      "badge_text": "8,606 ★ 開源編排框架",
+      "nodes": [
+        {
+          "label": "MCP Agent",
+          "sub": "跨系統多工具任務的核心編排領班",
+          "tag": "核心",
+          "metric": "8,606 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器與資料庫",
+          "sub": "走出本機自動操作網頁並讀寫資料",
+          "tag": "串接",
+          "metric": "18 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 排程",
+          "sub": "定時巡檢並自動彙整異常回報開單",
+          "tag": "排程",
+          "metric": "5 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "mcp-agent-ts",
+          "sub": "前端團隊可直接接手的 TS 社群移植版",
+          "tag": "前端",
+          "metric": "18 ★",
+          "icon": "typescript",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨系統領班",
+      "callout_body": "任務跨出本機與需排程回報時交給 MCP Agent",
+      "code_lines": [
+        "from mcp_agent.app import MCPApp",
+        "npm install @waldzellai/mcp-agent-ts",
+        "class MyDataProcessingWorkflow extends BaseWorkflow"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "另外我也觀察到一個趨勢：GitHub 上",
+        "最近出現的 codex-orchestrator",
+        "已經把 Codex，Claude Code 收進同一個控制面",
+        "這代表未來不是單選題",
+        "而是看你怎麼把工具串成一支隊伍"
+      ],
+      "spoken_clauses": [
+        "另外我也觀察到一個趨勢：GitHub上",
+        "最近出現的codex orchestrator",
+        "已經把Codex，Claude Code收進同一個控制面",
+        "這代表未來不是單選題",
+        "而是看你怎麼把工具串成一支隊伍"
+      ],
+      "spoken_paragraph": "另外我也觀察到一個趨勢：GitHub上最近出現的codex orchestrator，已經把Codex、Claude Code收進同一個控制面。這代表未來不是單選題，而是看你怎麼把工具串成一支隊伍！",
+      "visual_title": "多代理統一控制面趨勢",
+      "visual_subtitle": "把 Codex 與 Claude Code 收進同一支隊伍",
+      "badge_text": "codex-orchestrator",
+      "nodes": [
+        {
+          "label": "統一控制面",
+          "sub": "集中管理多臺機器的 AI 寫碼代理",
+          "tag": "架構",
+          "metric": "22 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "納管筆電與雲端環境的 Codex 實例",
+          "tag": "隊員",
+          "metric": "Codex",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "與編譯主機上的開發流程同步設定",
+          "tag": "隊員",
+          "metric": "82 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "多工具協作",
+          "sub": "共享認證與設定檔讓代理分進合擊",
+          "tag": "趨勢",
+          "metric": "19 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不是單選題",
+      "callout_body": "重點不在挑單一神器而是把多個工具串成隊伍",
+      "code_lines": [
+        "bin/orchestrator setup",
+        "bin/orchestrator start",
+        "bin/orchestrator status --json"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "講完定位，來算最現實的帳單",
+        "Claude Code 跟 Codex",
+        "入門多半綁 $20 月費方案",
+        "個人日常寫碼很夠用",
+        "但 MCP Agent 跑排程常走 API 計費",
+        "每輪都會吃輸入與輸出 Token，上線前得先估"
+      ],
+      "spoken_clauses": [
+        "講完定位，來算最現實的帳單",
+        "Claude Code跟Codex",
+        "入門多半綁二十美金月費方案",
+        "個人日常寫碼很夠用",
+        "但MCP Agent跑排程常走API計費",
+        "每輪都會吃輸入與輸出Token，上線前得先估"
+      ],
+      "spoken_paragraph": "講完定位，來算最現實的帳單！Claude Code跟Codex入門多半綁二十美金月費方案，個人日常寫碼很夠用。但MCP Agent跑排程常走API計費，每輪都會吃輸入與輸出Token，上線前得先估。",
+      "visual_title": "月費訂閱 vs API 計費拆解",
+      "visual_subtitle": "日常寫碼綁 $20 月費，自動排程先算 Token 帳",
+      "badge_text": "$20 月費 vs API 流量",
+      "nodes": [
+        {
+          "label": "月費訂閱制",
+          "sub": "Claude Code 與 Codex 入門多為固定",
+          "tag": "寫碼",
+          "metric": "$20/月",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "API 流量計費",
+          "sub": "MCP Agent 跑背景排程改按實際用量扣",
+          "tag": "排程",
+          "metric": "82 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Token 消耗",
+          "sub": "每輪任務同時計算輸入日誌與輸出回覆",
+          "tag": "成本",
+          "metric": "19 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "上線成本試算",
+          "sub": "部署自動排程前先測單輪消耗預估月帳",
+          "tag": "必做",
+          "metric": "22 ★",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "上線前估費",
+      "callout_body": "排程每輪都吃輸入輸出 Token 務必先估預算",
+      "code_lines": [
+        "# 個人寫碼: Claude Code / Codex ($20/月)",
+        "# 自動排程: MCP Agent (API 按 Token 計費)",
+        "total_cost = (input_tokens + output_tokens) * rate"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warning",
+      "clauses": [
+        "我自己的省錢解法很單純",
+        "千萬別每關都開最貴的模型",
+        "像讀測試清單、整理截圖檔名這種雜活",
+        "配輕量模型跑，一輪成本不到幾毛美金",
+        "真要分析複雜報錯跟修復線索時",
+        "再切高階模型收尾",
+        "實測整體帳單直接省掉一半"
+      ],
+      "spoken_clauses": [
+        "我自己的省錢解法很單純",
+        "千萬別每關都開最貴的模型",
+        "像讀測試清單、整理截圖檔名這種雜活",
+        "配輕量模型跑，一輪成本不到幾毛美金",
+        "真要分析複雜報錯跟修復線索時",
+        "再切高階模型收尾",
+        "實測整體帳單直接省掉一半"
+      ],
+      "spoken_paragraph": "我自己的省錢解法很單純：千萬別每關都開最貴的模型！像讀測試清單、整理截圖檔名這種雜活，配輕量模型跑，一輪成本不到幾毛美金。真要分析複雜報錯跟修復線索時，再切高階模型收尾，實測整體帳單直接省掉一半！",
+      "visual_title": "模型分級派工直接省一半",
+      "visual_subtitle": "雜活交給輕量模型，關鍵除錯再切高階模型",
+      "badge_text": "實測帳單直降 50%",
+      "nodes": [
+        {
+          "label": "模型分級派工",
+          "sub": "依照關卡複雜度動態指派合適模型",
+          "tag": "策略",
+          "metric": "82 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "輕量模型雜活",
+          "sub": "讀測試清單整截圖檔名每輪僅幾毛美金",
+          "tag": "省錢",
+          "metric": "< $0.1/輪",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "高階模型除錯",
+          "sub": "分析複雜報錯與修復線索才切主力模型",
+          "tag": "精度",
+          "metric": "22 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "帳單直省一半",
+          "sub": "維持同樣輸出品質但整體 API 費用砍半",
+          "tag": "實測",
+          "metric": "省 50%",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別全開頂規",
+      "callout_body": "依關卡難度混搭輕量與高階模型帳單省一半",
+      "code_lines": [
+        "tasks:",
+        "  parse_logs_and_rename: fast-mini-model",
+        "  root_cause_fix_analysis: flagship-model"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Codex 與工具鏈對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以現在我每天的節奏很固定",
+        "先用 Grok Bot 查清外部規格變動",
+        "進本機交給 Claude Code 或 Codex 寫功能",
+        "發版前由 MCP Agent 自動巡檢並開單",
+        "各司其職不打架",
+        "這才是工具鏈最順手的用法"
+      ],
+      "spoken_clauses": [
+        "所以現在我每天的節奏很固定",
+        "先用Grok Bot查清外部規格變動",
+        "進本機交給Claude Code或Codex寫功能",
+        "發版前由MCP Agent自動巡檢並開單",
+        "各司其職不打架",
+        "這才是工具鏈最順手的用法"
+      ],
+      "spoken_paragraph": "所以現在我每天的節奏很固定：先用Grok Bot查清外部規格變動，進本機交給Claude Code或Codex寫功能，發版前由MCP Agent自動巡檢並開單。各司其職不打架，這才是工具鏈最順手的用法。",
+      "visual_title": "每日開發工具鏈分工節奏",
+      "visual_subtitle": "查規格、寫功能、發版巡檢各司其職不打架",
+      "badge_text": "三段式日常工作流",
+      "nodes": [
+        {
+          "label": "Grok 查規格",
+          "sub": "開發前快速追蹤外部文件與 API 異動",
+          "tag": "階段 1",
+          "metric": "19 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "本機寫碼開發",
+          "sub": "交給 Claude Code 或 Codex 主力撰寫",
+          "tag": "階段 2",
+          "metric": "22 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "發版自動巡檢",
+          "sub": "發版前由 MCP Agent 跑測試並自動開單",
+          "tag": "階段 3",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "工具分工協作",
+          "sub": "邊界清楚互不搶工打造順手開發節奏",
+          "tag": "成果",
+          "metric": "239 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職",
+      "callout_body": "前中後段交給對應強項工具整條線才最順手",
+      "code_lines": [
+        "1. Grok Bot     -> 查清外部規格與文件變動",
+        "2. Claude/Codex -> 本機實作功能與單元測試",
+        "3. MCP Agent    -> 發版前自動巡檢並開立 Issue"
+      ],
+      "pipeline_steps": [
+        "MCP Agent ",
+        "MCP 安裝與巡檢實",
+        "Agent 四個基本",
+        "Skill 與排程自",
+        "Codex 與工具鏈"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for MCP Agent, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "不過工具一進入自動化",
+        "出事速度也會跟著翻倍",
+        "我剛把 MCP Agent 接上專案的前兩週",
+        "實打實踩了 3 個很痛的坑",
+        "這章不講空泛理論",
+        "直接把這 3 個地雷跟對應的安全防線攤出來",
+        "幫你先避掉"
+      ],
+      "spoken_clauses": [
+        "不過工具一進入自動化",
+        "出事速度也會跟著翻倍",
+        "我剛把MCP Agent接上專案的前兩週",
+        "實打實踩了三個很痛的坑",
+        "這章不講空泛理論",
+        "直接把這三個地雷跟對應的安全防線攤出來",
+        "幫你先避掉"
+      ],
+      "spoken_paragraph": "不過工具一進入自動化，出事速度也會跟著翻倍！我剛把MCP Agent接上專案的前兩週，實打實踩了三個很痛的坑。這章不講空泛理論，直接把這三個地雷跟對應的安全防線攤出來，幫你先避掉。",
+      "visual_title": "自動化前兩週實踩 3 大坑",
+      "visual_subtitle": "出事速度隨自動化翻倍，先看清地雷與防線",
+      "badge_text": "3 大實戰避雷防線",
+      "nodes": [
+        {
+          "label": "過度授權風險",
+          "sub": "高危憑證全開一旦誤判恐傷及正式資料",
+          "tag": "地雷 1",
+          "metric": "22 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "Context 雜訊",
+          "sub": "把萬行日誌硬倒進去反讓模型越跑越笨",
+          "tag": "地雷 2",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "欠缺人工審核",
+          "sub": "放任自動外寄合併或扣款導致無法挽回",
+          "tag": "地雷 3",
+          "metric": "239 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "安全先於效率",
+      "callout_body": "先補齊權限、資料與審核三防線再放手跑排程",
+      "code_lines": [
+        "# 坑 1: 權限一次全開 -> 最小權限與環境隔離",
+        "# 坑 2: 雜訊塞爆視窗 -> 前置過濾精簡 JSON",
+        "# 坑 3: 寫入無人工卡 -> 不可逆動作加審核"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個最常見的地雷",
+        "就是嫌麻煩把權限一次全開",
+        "我看過有人直接把正式資料庫寫入權",
+        "GitHub 主分支推送權全塞進同個 YAML 裡",
+        "只要模型誤判一次指令",
+        "刪資料或推錯版本",
+        "事後補救真的會讓你冷汗直流"
+      ],
+      "spoken_clauses": [
+        "第一個最常見的地雷",
+        "就是嫌麻煩把權限一次全開",
+        "我看過有人直接把正式資料庫寫入權",
+        "GitHub主分支推送權全塞進同個YAML裡",
+        "只要模型誤判一次指令",
+        "刪資料或推錯版本",
+        "事後補救真的會讓你冷汗直流"
+      ],
+      "spoken_paragraph": "第一個最常見的地雷，就是嫌麻煩把權限一次全開！我看過有人直接把正式資料庫寫入權、GitHub主分支推送權全塞進同個YAML裡。只要模型誤判一次指令，刪資料或推錯版本，事後補救真的會讓你冷汗直流！",
+      "visual_title": "地雷 1：高危權限一次全開",
+      "visual_subtitle": "正式庫寫入與主分支推送塞同份 YAML 超危險",
+      "badge_text": "高危權限反面教材",
+      "nodes": [
+        {
+          "label": "YAML 權限全開",
+          "sub": "圖省事把全部高權限金鑰塞進單一設定",
+          "tag": "風險",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "正式庫寫入權",
+          "sub": "模型誤判指令可能直接清空或覆寫資料",
+          "tag": "高危",
+          "metric": "239 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "主分支推送權",
+          "sub": "未經確認就把錯碼直接推送到正式主幹",
+          "tag": "高危",
+          "metric": "36 Forks",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "事故難以回滾",
+          "sub": "自動化高頻執行會瞬間放大錯誤影響範",
+          "tag": "後果",
+          "metric": "58 HN pts",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "誤判即災難",
+      "callout_body": "只要模型誤判一次指令刪資料推錯版就冷汗直流",
+      "code_lines": [
+        "# 危險示範: 切勿把正式憑證塞進同份設定",
+        "postgres_url: 'postgres://admin@prod-db/main'",
+        "github_scope: 'repo:push:main'"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "防線很明確：最小權限加環境隔離",
+        "像前面跑 SaaS 巡檢",
+        "Agent 只拿測試站帳號跟",
+        "GitHub 開 Issue 的權限",
+        "完全碰不到正式機",
+        "像安全專案 burp-mcp-agents",
+        "也是先跑穩唯讀再談寫入"
+      ],
+      "spoken_clauses": [
+        "防線很明確：最小權限加環境隔離",
+        "像前面跑SaaS軟體服務巡檢",
+        "Agent只拿測試站帳號跟",
+        "GitHub開Issue的權限",
+        "完全碰不到正式機",
+        "像安全專案burp mcp agents",
+        "也是先跑穩唯讀再談寫入"
+      ],
+      "spoken_paragraph": "防線很明確：最小權限加環境隔離。像前面跑SaaS軟體服務巡檢，Agent只拿測試站帳號跟GitHub開Issue的權限，完全碰不到正式機。像安全專案burp mcp agents也是先跑穩唯讀再談寫入！",
+      "visual_title": "防線 1：最小權限與環境隔離",
+      "visual_subtitle": "巡檢限用測試站與開 Issue 權，先唯讀再談寫入",
+      "badge_text": "burp-mcp-agents 23",
+      "nodes": [
+        {
+          "label": "最小權限原則",
+          "sub": "只核發完成當下任務所需的最低限度權",
+          "tag": "防線",
+          "metric": "239 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "測試環境隔離",
+          "sub": "SaaS 巡檢只拿測試站帳號完全碰不到",
+          "tag": "隔離",
+          "metric": "36 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "僅限開立 Issue",
+          "sub": "GitHub 僅開放開單回報不開放推碼合",
+          "tag": "限縮",
+          "metric": "58 HN pts",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "先唯讀再寫入",
+          "sub": "參考安全專案做法先跑穩唯讀再談寫入",
+          "tag": "原則",
+          "metric": "239 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先唯讀再寫入",
+      "callout_body": "測試站帳號配唯讀與開單權徹底隔絕正式機風險",
+      "code_lines": [
+        "env: staging_only",
+        "db_role: read_only_inspector",
+        "github_permissions: ['issues:write', 'contents:read']"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個地雷，是把整坨雜亂資料全塞進 Context",
+        "結果 Agent 越跑越笨",
+        "像 Playwright 報錯時",
+        "若把幾萬行網頁原始碼跟整份日誌直接倒進去",
+        "模型注意力瞬間被稀釋",
+        "連哪行出錯都抓歪"
+      ],
+      "spoken_clauses": [
+        "第二個地雷，是把整坨雜亂資料全塞進Context",
+        "結果Agent越跑越笨",
+        "像Playwright報錯時",
+        "若把幾萬行網頁原始碼跟整份日誌直接倒進去",
+        "模型注意力瞬間被稀釋",
+        "連哪行出錯都抓歪"
+      ],
+      "spoken_paragraph": "第二個地雷，是把整坨雜亂資料全塞進Context。結果Agent越跑越笨！像Playwright報錯時，若把幾萬行網頁原始碼跟整份日誌直接倒進去，模型注意力瞬間被稀釋，連哪行出錯都抓歪。",
+      "visual_title": "地雷 2：雜訊塞爆 Context 視窗",
+      "visual_subtitle": "萬行網頁原始碼與完整日誌倒進去模型反而抓歪",
+      "badge_text": "注意力稀釋陷阱",
+      "nodes": [
+        {
+          "label": "萬行原始碼倒灌",
+          "sub": "Playwright 報錯時把整頁 HTML 直接",
+          "tag": "雜訊",
+          "metric": "數萬行",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "完整日誌未篩",
+          "sub": "大量無關紀錄掩蓋真正出錯的堆疊訊息",
+          "tag": "雜訊",
+          "metric": "58 HN pts",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "注意力遭稀釋",
+          "sub": "關鍵線索被淹沒導致連哪行出錯都抓歪",
+          "tag": "後果",
+          "metric": "32 HN pts",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "Token 費暴衝",
+          "sub": "每輪都在替大量垃圾文字白白支付 API",
+          "tag": "浪費",
+          "metric": "133 ★",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "吃太多反變笨",
+      "callout_body": "無篩選倒灌萬行日誌會稀釋模型注意力抓錯行",
+      "code_lines": [
+        "# 錯誤做法: 直接將整頁 DOM 與全文日誌送進模型",
+        "html = await page.content()  # 超過 30,000 行",
+        "logs = read_file('full_server.log')"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "要治這個問題，重點是前置過濾加結構化摘要",
+        "我會要求 Playwright",
+        "只抓報錯前後 30 行日誌配關鍵截圖",
+        "再把精簡 JSON 交給下一步",
+        "Context 一乾淨",
+        "準確率拉高，連 Token 費都省超多"
+      ],
+      "spoken_clauses": [
+        "要治這個問題，重點是前置過濾加結構化摘要",
+        "我會要求Playwright",
+        "只抓報錯前後三十行日誌配關鍵截圖",
+        "再把精簡JSON交給下一步",
+        "Context一乾淨",
+        "準確率拉高，連Token費都省超多"
+      ],
+      "spoken_paragraph": "要治這個問題，重點是前置過濾加結構化摘要。我會要求Playwright只抓報錯前後三十行日誌配關鍵截圖，再把精簡JSON交給下一步。Context一乾淨，準確率拉高，連Token費都省超多！",
+      "visual_title": "防線 2：前置過濾與精簡摘要",
+      "visual_subtitle": "只抓報錯前後 30 行配截圖，精簡 JSON 交下一步",
+      "badge_text": "前後 30 行 + 精簡 JSON",
+      "nodes": [
+        {
+          "label": "前置規則過濾",
+          "sub": "進模型前先用腳本裁掉無關網頁與雜訊",
+          "tag": "防線",
+          "metric": "58 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "前後 30 行日誌",
+          "sub": "精準擷取報錯瞬間前後文鎖定真實現場",
+          "tag": "精簡",
+          "metric": "30 行",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "關鍵異常截圖",
+          "sub": "搭配畫面截圖輔助判斷前端渲染與狀態",
+          "tag": "佐證",
+          "metric": "133 ★",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "精簡 JSON 交接",
+          "sub": "轉成乾淨結構化資料往下傳準度高又省",
+          "tag": "交接",
+          "metric": "8 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "乾淨才準又省",
+      "callout_body": "先用程式過濾出精華摘要準確率升且 Token 省超多",
+      "code_lines": [
+        "{'error_line': 142, 'context_lines': 30,",
+        " 'screenshot': 'checkout_err.png',",
+        " 'status': 500, 'route': '/api/billing'}"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個地雷最容易被忽略",
+        "關鍵寫入沒設人工確認",
+        "有些新手看自動化跑通很興奮",
+        "順手讓 Agent 自動寄客戶信",
+        "自動合併 PR 甚至打外部扣款 API",
+        "一旦條件誤判，送出去的訊息跟異動根本收不回來"
+      ],
+      "spoken_clauses": [
+        "第三個地雷最容易被忽略",
+        "關鍵寫入沒設人工確認",
+        "有些新手看自動化跑通很興奮",
+        "順手讓Agent自動寄客戶信",
+        "自動合併PR甚至打外部扣款API",
+        "一旦條件誤判，送出去的訊息跟異動根本收不回來"
+      ],
+      "spoken_paragraph": "第三個地雷最容易被忽略：關鍵寫入沒設人工確認！有些新手看自動化跑通很興奮，順手讓Agent自動寄客戶信、自動合併PR甚至打外部扣款API。一旦條件誤判，送出去的訊息跟異動根本收不回來！",
+      "visual_title": "地雷 3：關鍵寫入沒設人工確認",
+      "visual_subtitle": "自動寄客戶信、合併 PR 與打扣款 API 一錯難收",
+      "badge_text": "不可逆動作高風險",
+      "nodes": [
+        {
+          "label": "自動寄客戶信",
+          "sub": "誤判條件直接外寄給客戶根本無法收回",
+          "tag": "高危",
+          "metric": "32 HN pts",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "自動合併 PR",
+          "sub": "無人審查就直接改動正式分支風險極高",
+          "tag": "高危",
+          "metric": "133 ★",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "觸發扣款 API",
+          "sub": "外部金流異動一旦誤觸將釀成實質損失",
+          "tag": "高危",
+          "metric": "8 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏確認關卡",
+          "sub": "只追求全自動卻漏裝關鍵煞車保護機制",
+          "tag": "盲點",
+          "metric": "8,606 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "送出收不回來",
+      "callout_body": "條件一旦誤判外寄信件、合併程式與扣款難挽回",
+      "code_lines": [
+        "# 危險全自動: 缺乏確認直接觸發外部不可逆動作",
+        "await send_customer_email(all_users, draft)",
+        "await github.merge_pr(pr_id) && charge_api()"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我給自己訂了條鐵律",
+        "不可逆動作一定要卡人工審核",
+        "開草稿 Issue、寫修復補丁、列清單",
+        "交給 Agent 全速跑",
+        "但真要合併、外寄或寫入正式庫",
+        "必須由人親自點頭",
+        "上線前先跑 Dry-run"
+      ],
+      "spoken_clauses": [
+        "所以我給自己訂了條鐵律",
+        "不可逆動作一定要卡人工審核",
+        "開草稿Issue、寫修復補丁、列清單",
+        "交給Agent全速跑",
+        "但真要合併、外寄或寫入正式庫",
+        "必須由人親自點頭",
+        "上線前先跑Dry run"
+      ],
+      "spoken_paragraph": "所以我給自己訂了條鐵律：不可逆動作一定要卡人工審核！開草稿Issue、寫修復補丁、列清單，交給Agent全速跑。但真要合併、外寄或寫入正式庫，必須由人親自點頭，上線前先跑Dry run。",
+      "visual_title": "防線 3：不可逆動作卡人工審核",
+      "visual_subtitle": "草稿補丁交給 Agent 全速跑，合併外寄由人點頭",
+      "badge_text": "Human-in-the-Loop ",
+      "nodes": [
+        {
+          "label": "草稿補丁全速跑",
+          "sub": "開草稿 Issue、寫補丁與列清單全交",
+          "tag": "自動",
+          "metric": "133 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "人工審核關卡",
+          "sub": "合併 PR、外寄信件與寫正式庫由人點頭",
+          "tag": "把關",
+          "metric": "8 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "Dry-run 預演",
+          "sub": "正式啟用前先跑空轉測試驗證執行路徑",
+          "tag": "驗證",
+          "metric": "8,606 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "守住不可逆底線",
+          "sub": "兼顧自動化速度與正式環境的零事故安",
+          "tag": "鐵律",
+          "metric": "910 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "上線前跑預演",
+      "callout_body": "草稿全速產出但合併外寄與寫正式庫必須人點頭",
+      "code_lines": [
+        "mcp-agent run patrol --dry-run",
+        "approval_required: ['merge_pr', 'send_email', 'prod_write']",
+        "auto_allowed: ['draft_issue', 'propose_patch']"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手踩坑與安全防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "你可以用一句話記住這三道防線",
+        "權限先唯讀、Context 只留精華",
+        "不可逆動作一定要卡人工關卡",
+        "安全底線守穩，你才敢真正放手",
+        "最後一章，我把整套系統濃縮成你明天就能照著走的",
+        "5 個具體步驟"
+      ],
+      "spoken_clauses": [
+        "你可以用一句話記住這三道防線",
+        "權限先唯讀、Context只留精華",
+        "不可逆動作一定要卡人工關卡",
+        "安全底線守穩，你才敢真正放手",
+        "最後一章，我把整套系統濃縮成你明天就能照著走的",
+        "五個具體步驟"
+      ],
+      "spoken_paragraph": "你可以用一句話記住這三道防線：權限先唯讀、Context只留精華、不可逆動作一定要卡人工關卡。安全底線守穩，你才敢真正放手。最後一章，我把整套系統濃縮成你明天就能照著走的五個具體步驟！",
+      "visual_title": "一句話背熟三道安全防線",
+      "visual_subtitle": "唯讀隔離、精華摘要、人工把關，接著進入五步驟",
+      "badge_text": "安全底線總複習",
+      "nodes": [
+        {
+          "label": "權限先設唯讀",
+          "sub": "嚴格落實最小權限與測試環境隔離防護",
+          "tag": "防線 1",
+          "metric": "8 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "Context 留精華",
+          "sub": "前置過濾日誌與截圖維持乾淨結構輸入",
+          "tag": "防線 2",
+          "metric": "8,606 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "不可逆卡人工",
+          "sub": "凡涉及合併外寄與正式寫入一律人審",
+          "tag": "防線 3",
+          "metric": "910 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "明天五步落地",
+          "sub": "緊接著把整套架構拆解成明日實作清單",
+          "tag": "預告",
+          "metric": "5 步驟",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "守穩再放手",
+      "callout_body": "三道底線拉齊就能安心把流程落實成明日五步驟",
+      "code_lines": [
+        "Rule 1: 權限先唯讀 (Read-only + Staging)",
+        "Rule 2: Context 只留精華 (Filter + JSON)",
+        "Rule 3: 不可逆卡人工 (Approval + Dry-run)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "很多人看完長教學很熱血",
+        "結果隔天面對空白終端機又卡住",
+        "別急著一次串 10 個工具",
+        "第一步，明天花 15 分鐘把 mcp-agent 裝好",
+        "跑通開頭那 6 行 MCPApp 啟動碼",
+        "看到回傳就成功了"
+      ],
+      "spoken_clauses": [
+        "很多人看完長教學很熱血",
+        "結果隔天面對空白終端機又卡住",
+        "別急著一次串十個工具",
+        "第一步，明天花十五分鐘把mcp agent裝好",
+        "跑通開頭那六行MCPApp啟動碼",
+        "看到回傳就成功了"
+      ],
+      "spoken_paragraph": "很多人看完長教學很熱血，結果隔天面對空白終端機又卡住。別急著一次串十個工具！第一步，明天花十五分鐘把mcp agent裝好，跑通開頭那六行MCPApp啟動碼，看到回傳就成功了。",
+      "visual_title": "第 1 步：15 分鐘跑通最小啟動",
+      "visual_subtitle": "別急著一次串 10 個工具，先跑通 6 行 MCPApp",
+      "badge_text": "Step 1 / 5：破冰起跑",
+      "nodes": [
+        {
+          "label": "限時 15 分鐘",
+          "sub": "把起步門檻壓到最低避免面對終端機卡",
+          "tag": "門檻",
+          "metric": "15 分鐘",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "安裝 mcp-agent",
+          "sub": "先裝好單一核心框架別急著串 10 個工",
+          "tag": "安裝",
+          "metric": "v0.0.21",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "6 行啟動碼",
+          "sub": "跑通最基礎 MCPApp 範例看到回傳即成",
+          "tag": "驗證",
+          "metric": "6 行程式",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看到回傳就贏",
+      "callout_body": "明天花 15 分鐘裝好 mcp-agent 跑通 6 行碼即過關",
+      "code_lines": [
+        "from mcp_agent.app import MCPApp",
+        "app = MCPApp(name='hello_world')",
+        "async with app.run():"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，挑一件你每週重複",
+        "而且純唯讀的小任務當第一個實戰題",
+        "先別碰核心系統",
+        "像巡檢測試站 3 個主要頁面有無報錯",
+        "或每早整理 GitHub 待辦 Issue 摘要",
+        "讓自己先穩穩拿到第一個正回饋"
+      ],
+      "spoken_clauses": [
+        "第二步，挑一件你每週重複",
+        "而且純唯讀的小任務當第一個實戰題",
+        "先別碰核心系統",
+        "像巡檢測試站三個主要頁面有無報錯",
+        "或每早整理GitHub待辦Issue摘要",
+        "讓自己先穩穩拿到第一個正回饋"
+      ],
+      "spoken_paragraph": "第二步，挑一件你每週重複、而且純唯讀的小任務當第一個實戰題。先別碰核心系統！像巡檢測試站三個主要頁面有無報錯，或每早整理GitHub待辦Issue摘要，讓自己先穩穩拿到第一個正回饋。",
+      "visual_title": "第 2 步：挑選純唯讀小實戰題",
+      "visual_subtitle": "先別碰核心系統，用重複唯讀任務拿第一個正回饋",
+      "badge_text": "Step 2 / 5：首戰正回饋",
+      "nodes": [
+        {
+          "label": "鎖定唯讀小題",
+          "sub": "挑每週重複且零破壞風險的輕量任務試",
+          "tag": "選題",
+          "metric": "910 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "巡檢 3 個頁面",
+          "sub": "自動開啟測試站主要頁面檢查報錯與異",
+          "tag": "範例 A",
+          "metric": "3 頁巡檢",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "Issue 待辦摘要",
+          "sub": "每早自動彙整 GitHub 待辦清單省下翻",
+          "tag": "範例 B",
+          "metric": "5 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "拿第一個回饋",
+          "sub": "看到真實省時結果建立持續升級的信心",
+          "tag": "目標",
+          "metric": "82 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "小題先拿回饋",
+      "callout_body": "巡檢 3 個測試頁或整理待辦 Issue 先穩穩拿成果",
+      "code_lines": [
+        "# 題目 A: 巡檢測試站 3 個主要頁面有無報錯",
+        "# 題目 B: 每早整理 GitHub 待辦 Issue 摘要",
+        "mode: read_only_first_win"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，把你每次反覆提醒 AI 的眉角",
+        "全部寫進 CLAUDE.md 並打包成 Skill",
+        "這一步最常被跳過",
+        "但其實最關鍵，規則一文件化",
+        "下次不用重教格式跟邊界",
+        "流程才算真正從臨時對話沉澱成資產"
+      ],
+      "spoken_clauses": [
+        "第三步，把你每次反覆提醒AI的眉角",
+        "全部寫進Claude點MD並打包成Skill",
+        "這一步最常被跳過",
+        "但其實最關鍵，規則一文件化",
+        "下次不用重教格式跟邊界",
+        "流程才算真正從臨時對話沉澱成資產"
+      ],
+      "spoken_paragraph": "第三步，把你每次反覆提醒AI的眉角，全部寫進Claude點MD並打包成Skill。這一步最常被跳過，但其實最關鍵！規則一文件化，下次不用重教格式跟邊界，流程才算真正從臨時對話沉澱成資產。",
+      "visual_title": "第 3 步：沉澱 CLAUDE.md 與 Skill",
+      "visual_subtitle": "把反覆提醒 AI 的眉角寫成文件，從對話變資產",
+      "badge_text": "Step 3 / 5：規則資產化",
+      "nodes": [
+        {
+          "label": "寫入 CLAUDE.md",
+          "sub": "把每次反覆交代的格式與踩坑眉角記下",
+          "tag": "文件",
+          "metric": "18 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "打包成 Skill",
+          "sub": "將驗證過的步驟封裝成隨時可呼叫的模",
+          "tag": "封裝",
+          "metric": "5 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "規則徹底文件化",
+          "sub": "邊界與標準寫清楚下次免再口頭重複提",
+          "tag": "標準",
+          "metric": "82 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "沉澱團隊資產",
+          "sub": "讓一次性臨時對話真正升級成長期工作",
+          "tag": "升級",
+          "metric": "19 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別跳過這一步",
+      "callout_body": "格式與邊界全部寫進規則下次就不用再從頭教",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- 僅擷取報錯前後 30 行日誌與關鍵截圖",
+        "- 輸出固定 JSON 格式並打包為可複用 Skill"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，幫這套跑順的 Skill",
+        "加上定時排程跟人工審核點",
+        "先從每週一次小範圍開始",
+        "仔細觀察它跑出的截圖、日誌跟 Token 消耗",
+        "等你連續兩週確認報告夠穩",
+        "再決定拉高頻率",
+        "或串進下一個外部工具"
+      ],
+      "spoken_clauses": [
+        "第四步，幫這套跑順的Skill",
+        "加上定時排程跟人工審核點",
+        "先從每週一次小範圍開始",
+        "仔細觀察它跑出的截圖、日誌跟Token消耗",
+        "等你連續兩週確認報告夠穩",
+        "再決定拉高頻率",
+        "或串進下一個外部工具"
+      ],
+      "spoken_paragraph": "第四步，幫這套跑順的Skill加上定時排程跟人工審核點。先從每週一次小範圍開始，仔細觀察它跑出的截圖、日誌跟Token消耗。等你連續兩週確認報告夠穩，再決定拉高頻率，或串進下一個外部工具。",
+      "visual_title": "第 4 步：排程審核加兩週觀察",
+      "visual_subtitle": "從每週一次小範圍起跑，盯緊日誌與 Token 消耗",
+      "badge_text": "Step 4 / 5：穩健放量",
+      "nodes": [
+        {
+          "label": "加上定時排程",
+          "sub": "先從每週一次低頻小範圍啟動自動化巡",
+          "tag": "排程",
+          "metric": "每週 1 次",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "設定人工審核",
+          "sub": "為跑順的 Skill 補上人工確認點守住品",
+          "tag": "關卡",
+          "metric": "82 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "監控日誌消耗",
+          "sub": "定期檢查產出截圖、錯誤日誌與 Token",
+          "tag": "觀測",
+          "metric": "19 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "連續兩週擴展",
+          "sub": "確認報告連續兩週穩定後再提頻串新工",
+          "tag": "擴張",
+          "metric": "2 週驗證",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "穩兩週再擴充",
+      "callout_body": "連續兩週確認報告夠穩再拉高頻率或串下個工具",
+      "code_lines": [
+        "schedule: '0 9 * * 1'  # 先從每週一次小範圍開始",
+        "review_gate: human_approval",
+        "metrics: ['screenshots', 'logs', 'token_cost']"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "第五步，也是最棒的進階用法",
+        "把 Agent 從執行助理變成你的隨身家教",
+        "每次它抓出 SaaS 異常並給出修復線索",
+        "多追問一句為什麼踩雷、架構該怎麼防呆",
+        "久了你不只是省時間",
+        "自己的系統底子也會跟著長大"
+      ],
+      "spoken_clauses": [
+        "第五步，也是最棒的進階用法",
+        "把Agent從執行助理變成你的隨身家教",
+        "每次它抓出SaaS軟體服務異常並給出修復線索",
+        "多追問一句為什麼踩雷、架構該怎麼防呆",
+        "久了你不只是省時間",
+        "自己的系統底子也會跟著長大"
+      ],
+      "spoken_paragraph": "第五步，也是最棒的進階用法：把Agent從執行助理變成你的隨身家教！每次它抓出SaaS軟體服務異常並給出修復線索，多追問一句為什麼踩雷、架構該怎麼防呆。久了你不只是省時間，自己的系統底子也會跟著長大！",
+      "visual_title": "第 5 步：從執行助理變隨身家教",
+      "visual_subtitle": "抓出異常別只收修復線索，多追問根因與架構防呆",
+      "badge_text": "Step 5 / 5：人機共同成長",
+      "nodes": [
+        {
+          "label": "定位異常根因",
+          "sub": "Agent 抓出 SaaS 問題後追問背後觸發",
+          "tag": "追問",
+          "metric": "82 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "拆解防呆架構",
+          "sub": "討論結構上如何從源頭避免同類錯誤重",
+          "tag": "架構",
+          "metric": "19 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "轉型隨身家教",
+          "sub": "把每次除錯現場變成一對一實戰技術教",
+          "tag": "角色",
+          "metric": "22 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "系統底子升級",
+          "sub": "不只省下重複工時自己的工程判斷也長",
+          "tag": "複利",
+          "metric": "0 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省時也長實力",
+      "callout_body": "每次異常多問一句為何踩雷系統底子就跟著升級",
+      "code_lines": [
+        "> 為什麼這段非同步寫入會踩雷？",
+        "> 如果要在架構層防呆，該怎麼重構比較穩？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "說真的我這一年高頻實測各種開源 Agent 下來",
+        "最有感的不是工具跑多快",
+        "而是工作重心徹底變了",
+        "以前大半時間耗在跨視窗複製貼上跟人工巡檢",
+        "現在把瑣事交給標準流程",
+        "腦袋終於能留給真正的產品判斷"
+      ],
+      "spoken_clauses": [
+        "說真的我這一年高頻實測各種開源Agent下來",
+        "最有感的不是工具跑多快",
+        "而是工作重心徹底變了",
+        "以前大半時間耗在跨視窗複製貼上跟人工巡檢",
+        "現在把瑣事交給標準流程",
+        "腦袋終於能留給真正的產品判斷"
+      ],
+      "spoken_paragraph": "說真的，我這一年高頻實測各種開源Agent下來，最有感的不是工具跑多快，而是工作重心徹底變了。以前大半時間耗在跨視窗複製貼上跟人工巡檢。現在把瑣事交給標準流程，腦袋終於能留給真正的產品判斷。",
+      "visual_title": "實測一年最大轉變：重心移轉",
+      "visual_subtitle": "不再耗在複製貼上與人工巡檢，腦袋留給產品判斷",
+      "badge_text": "一年實測核心體悟",
+      "nodes": [
+        {
+          "label": "告別複製貼上",
+          "sub": "擺脫跨視窗反覆搬運與人工檢查的碎裂",
+          "tag": "釋放",
+          "metric": "19 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "雜務交標準流程",
+          "sub": "讓排程與 Skill 穩定接手高重複固定任",
+          "tag": "託管",
+          "metric": "22 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "專注產品判斷",
+          "sub": "把最珍貴的思考資源還給核心商業與產",
+          "tag": "核心",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "把腦袋留給判斷",
+      "callout_body": "瑣事交給標準流程才能專注在真正的產品決策",
+      "code_lines": [
+        "Before: 跨視窗複製貼上 + 每日人工點頁巡檢",
+        "After : 標準流程自動跑 + 人類專注產品判斷"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "那看完這集實測",
+        "我也很好奇你的現況：你現在",
+        "Claude Code 或 MCP 用到哪個階段了",
+        "如果明天要挑第一個外部工具接進 MCP Agent",
+        "你最想先串瀏覽器、GitHub",
+        "還是哪套工作系統，留言跟我分享"
+      ],
+      "spoken_clauses": [
+        "那看完這集實測",
+        "我也很好奇你的現況：你現在",
+        "Claude Code或MCP用到哪個階段了",
+        "如果明天要挑第一個外部工具接進MCP Agent",
+        "你最想先串瀏覽器、GitHub",
+        "還是哪套工作系統，留言跟我分享"
+      ],
+      "spoken_paragraph": "那看完這集實測，我也很好奇你的現況：你現在Claude Code或MCP用到哪個階段了？如果明天要挑第一個外部工具接進MCP Agent，你最想先串瀏覽器、GitHub，還是哪套工作系統？留言跟我分享！",
+      "visual_title": "留言分享你的第一個串接工具",
+      "visual_subtitle": "明天開工你最想先接瀏覽器、GitHub 還是哪套系統",
+      "badge_text": "觀眾實戰互動提問",
+      "nodes": [
+        {
+          "label": "目前導入階段",
+          "sub": "聊聊你現在用 Claude Code 與 MCP",
+          "tag": "互動",
+          "metric": "22 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "首選瀏覽器",
+          "sub": "先串 Playwright 跑測試站巡檢與異常",
+          "tag": "選項 1",
+          "metric": "0 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "首選 GitHub",
+          "sub": "先打通 Issue 晨報整理與草稿開單流程",
+          "tag": "選項 2",
+          "metric": "239 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "自訂工作系統",
+          "sub": "在留言區寫下你最想串接的日常外部工",
+          "tag": "選項 3",
+          "metric": "36 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "留言聊聊現況",
+      "callout_body": "分享你用 Claude Code 與 MCP 的階段與首選工具",
+      "code_lines": [
+        "Q1: Claude Code 或 MCP 目前用到哪個階段？",
+        "Q2: 明天第一個要接進 MCP Agent 的工具是？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for MCP Agent, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "從助理到家教五步驟",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你在串 YAML",
+        "設權限或搭第一套自動巡檢流程時卡關",
+        "歡迎加入我們 Skool 的 AI 實戰營社群",
+        "裡面有一群同好每天交流實作、互相排雷",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你在串YAML",
+        "設權限或搭第一套自動巡檢流程時卡關",
+        "歡迎加入我們Skool的AI實戰營社群",
+        "裡面有一群同好每天交流實作、互相排雷",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你在串YAML、設權限或搭第一套自動巡檢流程時卡關，歡迎加入我們Skool的AI實戰營社群，裡面有一群同好每天交流實作、互相排雷。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營一起排雷",
+      "visual_subtitle": "串 YAML、設權限或搭自動巡檢卡關，社群一起解",
+      "badge_text": "Skool AI 實戰營社群",
+      "nodes": [
+        {
+          "label": "實戰卡關排雷",
+          "sub": "協助解決 YAML 設定、權限隔離與巡檢",
+          "tag": "排雷",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與一群高頻實作同好每天切磋 Agent",
+          "tag": "社群",
+          "metric": "239 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "交流實作經驗",
+          "sub": "交換真實踩坑紀錄與可落地的自動化範",
+          "tag": "共學",
+          "metric": "36 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是頻道持續深度實測的最大動",
+          "tag": "支援",
+          "metric": "58 HN pts",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱分享",
+      "callout_body": "歡迎進社群交流實作排雷並支援頻道持續更新",
+      "code_lines": [
+        "Community: Skool AI 實戰營（實作交流與排雷）",
+        "Support  : 按讚 + 訂閱 + 分享，我們下次見！"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S7"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "6 行碼接 MCP Agent！Claude Code 自動巡檢網站 #Shorts",
+  "short_hook_banner": "MCP自動化",
+  "short_cta_target_title": "MCP Agent 教學：Claude Code 自動串接工具",
+  "short_description": "只用 6 行 MCPApp 啟動碼，就能讓 Claude Code 透過 MCP Agent 自動串接 Playwright 與 GitHub！實測 SaaS 改版自動巡檢、截圖加開單，一次掌握分工與安全防線。",
+  "short_hashtags": [
+    "#MCPAgent",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你現在用 AI 跑流程時，最想用 MCP Agent 第一個串起來的外部工具是哪一個？留言告訴我！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "貼上 6 行 MCPApp 啟動碼",
+        "改版前兩小時手動測站全省掉"
+      ],
+      "spoken_clauses": [
+        "貼上六行MCPApp啟動碼",
+        "改版前兩小時手動測站全省掉"
+      ],
+      "spoken_paragraph": "貼上六行MCPApp啟動碼，改版前兩小時手動測站全省掉！",
+      "headline": "6行碼自動巡檢",
+      "sub_caption": "省下 2 小時手動點測試站",
+      "highlight_badge": "實戰直切",
+      "nodes": [
+        {
+          "label": "MCPApp 匯入",
+          "sub": "載入框架核心模組快速建立實例",
+          "tag": "初始化",
+          "metric": "Step 1",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "async 啟動",
+          "sub": "非同步開啟執行環境管理生命週期",
+          "tag": "執行層",
+          "metric": "6 行碼",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "MCP Agent",
+          "sub": "串聯外部工具與模型的標準橋樑",
+          "tag": "框架",
+          "metric": "18 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "from mcp_agent.app import MCPApp",
+        "app = MCPApp(name='hello_world')",
+        "async with app.run():"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "這個 8,606 星的 MCP Agent",
+        "就像工地快接頭配領班"
+      ],
+      "spoken_clauses": [
+        "這個八千六百零六星的MCP Agent",
+        "就像工地快接頭配領班"
+      ],
+      "spoken_paragraph": "這個八千六百零六星的MCP Agent，就像工地快接頭配領班。",
+      "headline": "快接頭配領班",
+      "sub_caption": "統一接外部工具並排程驗收",
+      "highlight_badge": "8,606★",
+      "nodes": [
+        {
+          "label": "MCP協議",
+          "sub": "統一快接頭免重寫串接",
+          "tag": "標準",
+          "metric": "910 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "工班領班",
+          "sub": "排順序驗收出錯自動重派",
+          "tag": "編排",
+          "metric": "910 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "01 白話拆解底層原理",
+        "02 裝環境跑通巡檢驗收",
+        "03 四大基本功與 Skill 排程"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "丟進功能清單",
+        "它開 Playwright 巡站、截圖再比對程式"
+      ],
+      "spoken_clauses": [
+        "丟進功能清單",
+        "它開Playwright巡站、截圖再比對程式"
+      ],
+      "spoken_paragraph": "丟進功能清單，它開Playwright巡站、截圖再比對程式。",
+      "headline": "SaaS自動驗收",
+      "sub_caption": "瀏覽器巡檢加本機查錯一次串通",
+      "highlight_badge": "真實案例",
+      "nodes": [
+        {
+          "label": "自動瀏覽器",
+          "sub": "自動點頁面抓錯並截圖",
+          "tag": "瀏覽器",
+          "metric": "18 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "本機程式碼",
+          "sub": "交叉比對定位疑似行號",
+          "tag": "除錯",
+          "metric": "18 ★",
+          "icon": "code",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Retry -> inspect_page_structure()",
+        "Wait  -> wait_for_element_visible()",
+        "Pass  -> continue_next_workflow_step()"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "打包成 Skill 配排程",
+        "睡前推碼隔天 Issue 就開好"
+      ],
+      "spoken_clauses": [
+        "打包成Skill配排程",
+        "睡前推碼隔天Issue就開好"
+      ],
+      "spoken_paragraph": "打包成Skill配排程，睡前推碼隔天Issue就開好！",
+      "headline": "Skill配排程",
+      "sub_caption": "背景自動測完直接建立修復單",
+      "highlight_badge": "全自動",
+      "nodes": [
+        {
+          "label": "巡檢Skill",
+          "sub": "固定步驟每次照表自動跑",
+          "tag": "封裝",
+          "metric": "5 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "GitHub單",
+          "sub": "附截圖重現步驟與行號",
+          "tag": "追蹤",
+          "metric": "5 Forks",
+          "icon": "github",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "uv run main.py",
+        "[TOOL] playwright.navigate -> /login",
+        "[TOOL] playwright.click -> /billing/upgrade"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "登入、結帳、報表拆 3 路並行",
+        "原本 25 分鐘巡檢壓到 6 分鐘"
+      ],
+      "spoken_clauses": [
+        "登入、結帳、報表拆三路並行",
+        "原本二十五分鐘巡檢壓到六分鐘"
+      ],
+      "spoken_paragraph": "登入、結帳、報表拆三路並行，原本二十五分鐘巡檢壓到六分鐘！",
+      "headline": "3路並行提速",
+      "sub_caption": "25 分鐘巡檢壓縮到 6 分鐘",
+      "highlight_badge": "效率4倍",
+      "nodes": [
+        {
+          "label": "讀寫權限隔離",
+          "sub": "將巡檢排查與修改程式碼完全切開",
+          "tag": "架構",
+          "metric": "8,606 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "src 唯讀保護",
+          "sub": "允許檢索定位但嚴禁覆寫原始碼",
+          "tag": "唯讀",
+          "metric": "910 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 僅查詢",
+          "sub": "只開放查詢紀錄以追蹤改動脈絡",
+          "tag": "查詢",
+          "metric": "18 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "permissions:",
+        "  src_code: read_only",
+        "  github_mcp: ['list_commits', 'get_pull_request']"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "寫碼找 Claude Code、Codex",
+        "跨系統編排找 MCP"
+      ],
+      "spoken_clauses": [
+        "寫碼找Claude Code、Codex",
+        "跨系統編排找MCP"
+      ],
+      "spoken_paragraph": "寫碼找Claude Code、Codex，跨系統編排找MCP！",
+      "headline": "工具鏈分工",
+      "sub_caption": "各司其職不互搶工作主場",
+      "highlight_badge": "精準定位",
+      "nodes": [
+        {
+          "label": "寫碼主力",
+          "sub": "本機寫碼重構交給雙雄",
+          "tag": "開發",
+          "metric": "19 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "跨系統排程",
+          "sub": "MCP Agent管外部串接",
+          "tag": "編排",
+          "metric": "19 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "parallel_tasks = ['login_flow', 'checkout_flow', 'report_export'",
+        "results = await asyncio.gather(*(run_qa_worker(t) for t in paral",
+        "# Total elapsed: 6m 02s (vs 25m sequential)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "雜活配輕量模型、除錯再切高階模型",
+        "實測 Token 帳單直接砍半"
+      ],
+      "spoken_clauses": [
+        "雜活配輕量模型、除錯再切高階模型",
+        "實測Token帳單直接砍半"
+      ],
+      "spoken_paragraph": "雜活配輕量模型、除錯再切高階模型，實測Token帳單直接砍半！",
+      "headline": "模型分級省費",
+      "sub_caption": "粗活走輕量模型帳單直接省半",
+      "highlight_badge": "省錢實測",
+      "nodes": [
+        {
+          "label": "即時情報雷達",
+          "sub": "第一時間捕捉技術圈最新動態線索",
+          "tag": "定位",
+          "metric": "8,606 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "快查套件災情",
+          "sub": "遇到突發報錯立刻比對社群回報",
+          "tag": "查證",
+          "metric": "910 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "追蹤版本討論",
+          "sub": "快速掌握套件升級與破壞性變動",
+          "tag": "版本",
+          "metric": "18 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Grok Bot 使用場景：即時外部情報檢索",
+        "query: 'playwright latest release breaking changes today'",
+        "scope: live_intel_only (no local filesystem / no staging click)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "warning",
+      "clauses": [
+        "新手千萬別權限全開",
+        "守住唯讀隔離，精簡 Context 跟人工審核"
+      ],
+      "spoken_clauses": [
+        "新手千萬別權限全開",
+        "守住唯讀隔離，精簡Context跟人工審核"
+      ],
+      "spoken_paragraph": "新手千萬別權限全開！守住唯讀隔離、精簡Context跟人工審核。",
+      "headline": "三大安全防線",
+      "sub_caption": "唯讀隔離加不可逆動作必審",
+      "highlight_badge": "避坑必看",
+      "nodes": [
+        {
+          "label": "最小權限",
+          "sub": "只給測試站絕不碰正式庫",
+          "tag": "隔離",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "人工關卡",
+          "sub": "合併外寄前必須親自確認",
+          "tag": "審核",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範: 切勿把正式憑證塞進同份設定",
+        "postgres_url: 'postgres://admin@prod-db/main'",
+        "github_scope: 'repo:push:main'"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "question",
+      "clauses": [
+        "最後多問一句為什麼踩雷",
+        "讓 Agent 從執行助理升級成隨身家教"
+      ],
+      "spoken_clauses": [
+        "最後多問一句為什麼踩雷",
+        "讓Agent從執行助理升級成隨身家教"
+      ],
+      "spoken_paragraph": "最後多問一句為什麼踩雷？讓Agent從執行助理升級成隨身家教！",
+      "headline": "助理變家教",
+      "sub_caption": "邊自動化邊追問累積系統底子",
+      "highlight_badge": "五步成長",
+      "nodes": [
+        {
+          "label": "限時 15 分鐘",
+          "sub": "把起步門檻壓到最低避免面對終端機卡",
+          "tag": "門檻",
+          "metric": "15 分鐘",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "安裝 mcp-agent",
+          "sub": "先裝好單一核心框架別急著串 10 個工",
+          "tag": "安裝",
+          "metric": "v0.0.21",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "6 行啟動碼",
+          "sub": "跑通最基礎 MCPApp 範例看到回傳即成",
+          "tag": "驗證",
+          "metric": "6 行程式",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "from mcp_agent.app import MCPApp",
+        "app = MCPApp(name='hello_world')",
+        "async with app.run():"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "完整設定與踩坑清單",
+        "點左下角關聯影片看 15 分鐘全拆解"
+      ],
+      "spoken_clauses": [
+        "完整設定與踩坑清單",
+        "點左下角關聯影片看十五分鐘全拆解"
+      ],
+      "spoken_paragraph": "完整設定與踩坑清單，點左下角關聯影片看十五分鐘全拆解！",
+      "headline": "看完整15分鐘",
+      "sub_caption": "點左下角關聯影片一步步實作",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "實戰卡關排雷",
+          "sub": "協助解決 YAML 設定、權限隔離與巡檢",
+          "tag": "排雷",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "與一群高頻實作同好每天切磋 Agent",
+          "tag": "社群",
+          "metric": "239 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "交流實作經驗",
+          "sub": "交換真實踩坑紀錄與可落地的自動化範",
+          "tag": "共學",
+          "metric": "36 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Community: Skool AI 實戰營（實作交流與排雷）",
+        "Support  : 按讚 + 訂閱 + 分享，我們下次見！"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "MCP Agent",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
