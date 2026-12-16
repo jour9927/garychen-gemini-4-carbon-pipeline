@@ -25,5 +25,66 @@
   "llm_model": "gemini-4-neon-high",
   "tts_backend": "b850_local:cuda:cosyvoice3_0.5b_zero_shot",
   "image_backend": "b850_local:cuda:sdxl_base",
-  "compute_node": "b850_rtx_5070_ti_16gb"
+  "compute_node": "b850_rtx_5070_ti_16gb",
+  "youtube_upload": {
+    "episode_id": "ricky_20261216_183000_gh_mcp_agent",
+    "uploaded_at": "2026-12-16T11:33:53.514759+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "9pU5SFnjDvQ",
+      "url": "https://www.youtube.com/watch?v=9pU5SFnjDvQ",
+      "title": "MCP Agent 教學：Claude Code 自動串接工具",
+      "category_id": "27",
+      "tags_count": 24,
+      "privacy_status": "private",
+      "publish_at": "2026-12-17T02:45:00Z",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaaaAEu3UShcu0RT0IyvGqpoNy-t5sq_y4xg6wy0_LVgpvcgeap8ia2MuxcQsUA",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/long_subtitles.vtt"
+      },
+      "sha256": "55d03d1bb8242309f282235eb58df8f8ec192839a90819aa62bf58009cc44d8f",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/rickyhuang_long.mp4",
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      },
+      "engagement_comment": {
+        "status": "deferred_private",
+        "comment_text": "💬 你現在用 AI 跑流程時，最想用 MCP Agent 第一個串起來的外部工具是哪一個？留言告訴我！\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "short": {
+      "video_id": "_HppOR3zOD8",
+      "url": "https://www.youtube.com/watch?v=_HppOR3zOD8",
+      "title": "6 行碼接 MCP Agent！Claude Code 自動巡檢網站 #Shorts",
+      "category_id": "27",
+      "tags_count": 25,
+      "privacy_status": "private",
+      "publish_at": "2026-12-17T02:45:00Z",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDab5HQLTWtL3EKHFvxT4hSGWaSl5vfmRxstxBxUdcdqyJKp2G-Z8N2WbGDHYAB4",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/short_subtitles.vtt"
+      },
+      "sha256": "18bae59aee986e73a529a5e1cd16c8d3805141086103b4c8acc9136188f4b640",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261216_183000_gh_mcp_agent/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=9pU5SFnjDvQ\n《MCP Agent 教學：Claude Code 自動串接工具》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-16T11:35:00.338113+00:00"
+  }
 }
