@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_longhorizon_harness",
+  "title": "1,933星爆紅的 LongHorizon-Harness 深度拆解！怎麼把大神的 AI 工作流搬進你的專案？",
+  "primary_entity": "LongHorizon-Harness",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "最近在開發者社群裡，AMAP-ML/LongHorizon-Harness 這個開源工作流專案討論度非常高，在 GitHub 上已經累積超過 1,933 顆星（The long-horizon computer-use harness. Run AI agents across desktop apps and the）。很多人好奇它到底跟我們自己寫提示詞差在哪裡，今天我就實際裝起來跑過一輪，用最白話的方式拆解它的設計邏輯，以及一般人怎麼直接拿來提效。",
+  "why_now": "GitHub 突破 1,933 Stars（近期更新 2026-12-01）：The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods whil",
+  "score": 82.5,
+  "seed_queries": [
+    "AMAP-ML/LongHorizon-Harness",
+    "LongHorizon-Harness claude code workflow",
+    "LongHorizon-Harness guide"
+  ],
+  "seed_urls": [
+    "https://github.com/AMAP-ML/LongHorizon-Harness"
+  ],
+  "tickers": []
+}
