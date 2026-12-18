@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_claude_code_workflow",
+  "title": "2,112星爆紅的 Claude-Code-Workflow 深度拆解！怎麼把大神的 AI 工作流搬進你的專案？",
+  "primary_entity": "Claude-Code-Workflow",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "最近在開發者社群裡，catlog22/Claude-Code-Workflow 這個開源工作流專案討論度非常高，在 GitHub 上已經累積超過 2,112 顆星（JSON-driven multi-agent  cadence-team development framework with   intelligent C）。很多人好奇它到底跟我們自己寫提示詞差在哪裡，今天我就實際裝起來跑過一輪，用最白話的方式拆解它的設計邏輯，以及一般人怎麼直接拿來提效。",
+  "why_now": "GitHub 突破 2,112 Stars（近期更新 2026-06-18）：JSON-driven multi-agent  cadence-team development framework with   intelligent CLI orchestration (Gemini/Qwen/",
+  "score": 82.52,
+  "seed_queries": [
+    "catlog22/Claude-Code-Workflow",
+    "Claude-Code-Workflow claude code workflow",
+    "Claude-Code-Workflow guide"
+  ],
+  "seed_urls": [
+    "https://github.com/catlog22/Claude-Code-Workflow"
+  ],
+  "tickers": []
+}

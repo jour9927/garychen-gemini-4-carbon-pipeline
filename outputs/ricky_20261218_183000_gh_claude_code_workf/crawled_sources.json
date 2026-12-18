@@ -1,0 +1,148 @@
+[
+  {
+    "source_id": "S1",
+    "title": "catlog22/Claude-Code-Workflow (2,112 ★)",
+    "url": "https://github.com/catlog22/Claude-Code-Workflow",
+    "domain": "github.com",
+    "published_date": "2026-06-18",
+    "retrieved_at": "2026-12-18T10:30:09Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 catlog22/Claude-Code-Workflow：2,112 Stars、164 Forks（主要語言 TypeScript）",
+      "官方定位：JSON-driven multi-agent cadence-team development framework with intelligent CLI orchestration (Gemini/Qwen/Codex), context-first architecture, and aut",
+      "最新正式版本 v7.3.14（發布於 2026-05-05）",
+      "This project has evolved into Maestro Flow",
+      "Claude Code Workflow is now archived. All active development continues at:",
+      "English(README.md) | 中文(README_CN.md)",
+      "From lite-plan (lightweight) to brainstorm (multi-role analysis)"
+    ],
+    "metrics": [
+      "2,112 ★",
+      "164 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [
+      "> npm install -g maestro-flow",
+      "npm install -g claude-code-workflow",
+      "ccw install -m Global",
+      "CCW uses two types of invocations:",
+      "| Type | Format | Examples |",
+      "|------|--------|----------|",
+      "<div align=\"center\">",
+      "<table>"
+    ],
+    "pr_or_issue_items": [
+      "#148 fix: add items schema for session_ma",
+      "#144 fix: quote YAML frontmatter descript",
+      "#139 Enhance task drawer with URL paramet",
+      "#138 修复codex调用无输出问题",
+      "#137 Fix assigned issues (#128-#136)",
+      "#127 fix: sync docs/package-lock.json wit"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 catlog22/Claude-Code-Workflow：2,112 Stars、164 Forks（主要語言 TypeScript） | 官方定位：JSON-driven multi-agent cadence-team development framework with intelligent CLI orchestration (Gemini/Qwen/Codex), context-first architecture, and aut | 最新正式版本 v7.3.14（發布於 2026-05-05） | This project has evolved into Maestro Flow"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：ccw-command-explorer",
+    "url": "https://ccw-command-explorer.vercel.app/",
+    "domain": "ccw-command-explorer.vercel.app",
+    "published_date": "2026-12-18",
+    "retrieved_at": "2026-12-18T10:30:09Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "ccw-command-explorer"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": ""
+  },
+  {
+    "source_id": "S3",
+    "title": "OneRedOak/claude-code-workflows (3,930 ★)",
+    "url": "https://github.com/OneRedOak/claude-code-workflows",
+    "domain": "github.com",
+    "published_date": "2026-10-09",
+    "retrieved_at": "2026-12-18T10:30:17Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 OneRedOak/claude-code-workflows（3,930 Stars / 556 Forks）",
+      "The best workflows and configurations I've developed, having heavily used Claude Code since the day of it's release. Workflows are based off",
+      "Workflows are covered in detail with tutorials and demos on Patrick Ellis' YouTube channel.",
+      "| If you want to… | Start with… |"
+    ],
+    "metrics": [
+      "3,930 ★",
+      "556 Forks",
+      "Python"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 OneRedOak/claude-code-workflows（3,930 Stars / 556 Forks） | The best workflows and configurations I've developed, having heavily used Claude Code since the day of it's release. Workflows are based off | Workflows are covered in detail with tutorials and demos on Patrick Ellis' YouTube channel. | | If you want to… | Start with… |"
+  },
+  {
+    "source_id": "S4",
+    "title": "flourishzenith/claude-code-workflow-guide (2 ★)",
+    "url": "https://github.com/flourishzenith/claude-code-workflow-guide",
+    "domain": "github.com",
+    "published_date": "2026-03-05",
+    "retrieved_at": "2026-12-18T10:30:25Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261218_183000_gh_claude_code_workf/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 flourishzenith/claude-code-workflow-guide（2 Stars / 0 Forks）",
+      "📚 Claude Code 工作流完整中文指南 - 基于 runesleo/claude-code-workflow",
+      "📚 基于 runesleo/claude-code-workflow 的完整中文手册",
+      "这是一个经过 3 个月日常使用验证的生产级 Claude Code 工作流模板的中文指南。"
+    ],
+    "metrics": [
+      "2 ★",
+      "0 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "- 🚀 5 分钟上手指南",
+      "- 📚 三层架构速查",
+      "- 🎯 核心概念速查",
+      "- 💡 实用技巧",
+      "- 🛠️ 自定义指南",
+      "- 📋 常用命令",
+      "- ⚠️ 常见陷阱",
+      "- 📖 项目概述和核心价值"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 flourishzenith/claude-code-workflow-guide（2 Stars / 0 Forks） | 📚 Claude Code 工作流完整中文指南 - 基于 runesleo/claude-code-workflow | 📚 基于 runesleo/claude-code-workflow 的完整中文手册 | 这是一个经过 3 个月日常使用验证的生产级 Claude Code 工作流模板的中文指南。"
+  }
+]
