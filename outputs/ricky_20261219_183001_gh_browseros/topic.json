@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_browseros",
+  "title": "BrowserOS 新手教學，非技術人員也能上手的瀏覽器 AI Agent 實戰指南",
+  "primary_entity": "BrowserOS",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "我們每天在電腦前有大量工作都卡在網頁表單、跨站查資料與後台整理，一般聊天視窗根本幫不上忙；這支影片帶你實測 GitHub 累積 14,738 顆星的開源瀏覽器代理 BrowserOS，看看怎麼讓 AI 直接在你的電腦裡動手把雜事做完，以及它跟 Claude Code 怎麼搭配。",
+  "why_now": "GitHub 突破 14,738 Stars（近期更新 2026-12-19）：🌐 The browser built for your agents!",
+  "score": 82.47,
+  "seed_queries": [
+    "browseros-ai/BrowserOS",
+    "BrowserOS claude code workflow",
+    "BrowserOS guide"
+  ],
+  "seed_urls": [
+    "https://github.com/browseros-ai/BrowserOS"
+  ],
+  "tickers": []
+}
