@@ -1,0 +1,6415 @@
+{
+  "episode_id": "ricky_20261219_183001_gh_browseros",
+  "title": "BrowserOS 新手教學：非工程師也能用的瀏覽器 Agent",
+  "thumbnail_line1": "1.4萬星開源",
+  "thumbnail_line2": "網頁雜事自己跑",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "BrowserOS",
+  "secondary_keywords": [
+    "BrowserOS 新手教學",
+    "BrowserOS 安裝設定",
+    "browser agent 教學",
+    "browser-use 使用",
+    "開源 AI 瀏覽器",
+    "Claude Code MCP 瀏覽器",
+    "BrowserOS neo 實測",
+    "browser 2026 AI 工具",
+    "非工程師 AI 自動化",
+    "browser",
+    "browser use",
+    "browser game"
+  ],
+  "seo_tags": [
+    "BrowserOS",
+    "BrowserOS 教學",
+    "BrowserOS 實測",
+    "BrowserOS 怎麼用",
+    "BrowserOS 入門",
+    "BrowserOS 新手教學",
+    "BrowserOS 安裝設定",
+    "browser agent 教學",
+    "browser-use 使用",
+    "開源 AI 瀏覽器",
+    "Claude Code MCP 瀏覽器",
+    "BrowserOS neo 實測",
+    "browser 2026 AI 工具",
+    "非工程師 AI 自動化",
+    "browser",
+    "browser use",
+    "browser game",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "GitHub",
+    "AIAgent",
+    "BrowserAgent",
+    "RickyHuang"
+  ],
+  "youtube_description_summary": "每天卡在跨站查資料、抓後台發票跟填表單？今天實測 GitHub 14,738 顆星的開源瀏覽器 BrowserOS！這支影片帶你搞懂它怎麼用你的登入狀態在獨立分頁跑完 12 筆帳單報銷流程，拆解 Context 餵法、規則檔與安全權限，最後跟 Claude Code、Codex、Grok Bot 比較定位與日常分工。",
+  "hashtags": [
+    "#BrowserOS",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#BrowserAgent",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 為何網頁自動化總卡關",
+    "02 BrowserOS 原理",
+    "03 BrowserOS 安裝",
+    "04 Agent 四大基本功",
+    "05 MCP 與自動排程",
+    "06 比較 Codex 與費用",
+    "07 BrowserOS 避坑",
+    "08 五步行動與社群收尾"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人做網頁自動化",
+        "花最多力氣的地方根本搞錯了",
+        "大家拼命改提示詞、換模型",
+        "以為指令寫不夠細才一直失敗",
+        "但這週我實測下來發現",
+        "真正的瓶頸其實在底層架構",
+        "舊工具把 AI 關在瀏覽器外面",
+        "連登入這一關都過不去"
+      ],
+      "spoken_clauses": [
+        "很多人做網頁自動化",
+        "花最多力氣的地方根本搞錯了",
+        "大家拼命改提示詞、換模型",
+        "以為指令寫不夠細才一直失敗",
+        "但這週我實測下來發現",
+        "真正的瓶頸其實在底層架構",
+        "舊工具把AI關在瀏覽器外面",
+        "連登入這一關都過不去"
+      ],
+      "spoken_paragraph": "很多人做網頁自動化，花最多力氣的地方根本搞錯了！大家拼命改提示詞、換模型，以為指令寫不夠細才一直失敗。但這週我實測下來發現，真正的瓶頸其實在底層架構，舊工具把AI關在瀏覽器外面，連登入這一關都過不去。",
+      "visual_title": "網頁自動化卡關的真正瓶頸",
+      "visual_subtitle": "問題不在提示詞，而在舊架構把 AI 關在門外",
+      "badge_text": "底層架構實測診斷",
+      "nodes": [
+        {
+          "label": "狂改提示詞",
+          "sub": "反覆加長指令仍無法突破外部環境限制",
+          "tag": "常見誤區",
+          "metric": "14,738 ★",
+          "icon": "sparkles",
+          "trend": "down"
+        },
+        {
+          "label": "頻繁換模型",
+          "sub": "升級更強模型依然被擋在登入頁面之外",
+          "tag": "常見誤區",
+          "metric": "1,613 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "外部操控架構",
+          "sub": "舊工具把 AI 關在瀏覽器外面模擬點擊",
+          "tag": "底層瓶頸",
+          "metric": "$398",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "登入牆卡關",
+          "sub": "拿不到本機登入狀態連第一關都過不去",
+          "tag": "核心痛點",
+          "metric": "$421",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "架構才是關鍵",
+      "callout_body": "別再狂改提示詞，把 AI 放進瀏覽器才解得了登入關",
+      "code_lines": [
+        "# 舊式外部自動化常見失敗點",
+        "headless.goto(billing_portal)  # -> 401 未登入被阻擋"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "你想想，每次叫外部腳本幫你抓資料",
+        "它都要重開無頭視窗、重打帳密",
+        "甚至卡在雙重驗證跟驗證碼",
+        "最近 GitHub 上衝到 14,738",
+        "顆星的開源專案 BrowserOS",
+        "就是直接從瀏覽器架構翻轉這個死結"
+      ],
+      "spoken_clauses": [
+        "你想想，每次叫外部腳本幫你抓資料",
+        "它都要重開無頭視窗、重打帳密",
+        "甚至卡在雙重驗證跟驗證碼",
+        "最近GitHub上衝到一萬四千七百三十八",
+        "顆星的開源專案BrowserOS",
+        "就是直接從瀏覽器架構翻轉這個死結"
+      ],
+      "spoken_paragraph": "你想想，每次叫外部腳本幫你抓資料，它都要重開無頭視窗、重打帳密，甚至卡在雙重驗證跟驗證碼！最近GitHub上衝到一萬四千七百三十八顆星的開源專案BrowserOS，就是直接從瀏覽器架構翻轉這個死結。",
+      "visual_title": "跳出無頭腳本的驗證死結",
+      "visual_subtitle": "GitHub 14,738 ★ 的 BrowserOS 從架構翻轉",
+      "badge_text": "GitHub 14,738 ★",
+      "nodes": [
+        {
+          "label": "重開無頭視窗",
+          "sub": "外部腳本每次啟動都是空白環境得重來",
+          "tag": "舊腳本痛點",
+          "metric": "1,613 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "重打帳號密碼",
+          "sub": "無法沿用登入紀錄每次執行都得重認證",
+          "tag": "舊腳本痛點",
+          "metric": "$398",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "雙重驗證卡死",
+          "sub": "遇到簡訊認證與圖形驗證碼就直接中斷",
+          "tag": "舊腳本痛點",
+          "metric": "$421",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "BrowserOS",
+          "sub": "專為 AI Agent 打造的開源瀏覽器新架",
+          "tag": "開源解法",
+          "metric": "14,738 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "翻轉驗證死結",
+      "callout_body": "與其反覆硬闖驗證碼，不如從瀏覽器底層重新設計",
+      "code_lines": [
+        "repo: browseros-ai/BrowserOS",
+        "stats: 14,738 Stars | 1,613 Forks"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "它的做法非常直接",
+        "不讓 AI 在外面苦苦模擬點擊",
+        "而是把瀏覽器本身改造成 Agent 的工作空間",
+        "AI 直接帶著你原本就登入好的狀態",
+        "在旁邊開自己的獨立分頁動手做事",
+        "而且整個過程你都看得到"
+      ],
+      "spoken_clauses": [
+        "它的做法非常直接",
+        "不讓AI在外面苦苦模擬點擊",
+        "而是把瀏覽器本身改造成Agent的工作空間",
+        "AI直接帶著你原本就登入好的狀態",
+        "在旁邊開自己的獨立分頁動手做事",
+        "而且整個過程你都看得到"
+      ],
+      "spoken_paragraph": "它的做法非常直接：不讓AI在外面苦苦模擬點擊，而是把瀏覽器本身改造成Agent的工作空間。AI直接帶著你原本就登入好的狀態，在旁邊開自己的獨立分頁動手做事，而且整個過程你都看得到！",
+      "visual_title": "把瀏覽器變成 Agent 工作臺",
+      "visual_subtitle": "沿用現有登入狀態，獨立分頁全程透明可控",
+      "badge_text": "全程可視化操作",
+      "nodes": [
+        {
+          "label": "原生工作空間",
+          "sub": "把瀏覽器本身直接改造成 Agent 執行舞",
+          "tag": "架構革新",
+          "metric": "$398",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "沿用登入狀態",
+          "sub": "直接帶著已登入環境做事不必重打帳密",
+          "tag": "無縫接軌",
+          "metric": "$421",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "獨立作業分頁",
+          "sub": "AI 在旁邊開專屬分頁動手不搶你的視窗",
+          "tag": "互不幹擾",
+          "metric": "53 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "過程全程可視",
+          "sub": "每個點擊與輸入動作都能即時監看掌握",
+          "tag": "安全可控",
+          "metric": "100% 透明",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "透明又省事",
+      "callout_body": "AI 直接在瀏覽器內開獨立分頁運作，每一步都看得見",
+      "code_lines": [
+        "# BrowserOS 核心運作模式",
+        "mode: signed-in-as-you + isolated-agent-tabs"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "warning",
+      "clauses": [
+        "我實際去翻了它的開源倉庫",
+        "核心主要用 Rust 寫成",
+        "目前有 1,613 個 Forks",
+        "最新正式版已經更新到 v0.52.0",
+        "它不是那種只能遠觀的玩具",
+        "而是真的能接進日常工作流的開源免費工具"
+      ],
+      "spoken_clauses": [
+        "我實際去翻了它的開源倉庫",
+        "核心主要用Rust寫成",
+        "目前有一千六百一十三個Forks",
+        "最新正式版已經更新到零點五二點零版",
+        "它不是那種只能遠觀的玩具",
+        "而是真的能接進日常工作流的開源免費工具"
+      ],
+      "spoken_paragraph": "我實際去翻了它的開源倉庫，核心主要用Rust寫成，目前有一千六百一十三個Forks，最新正式版已經更新到零點五二點零版。它不是那種只能遠觀的玩具，而是真的能接進日常工作流的開源免費工具。",
+      "visual_title": "Rust 核心打造的開源實力",
+      "visual_subtitle": "1,613 Forks 與 v0.52.0 正式版實戰檢驗",
+      "badge_text": "開源免費 v0.52.0",
+      "nodes": [
+        {
+          "label": "Rust 核心",
+          "sub": "核心以高效能系統語言打造運行穩定順",
+          "tag": "技術底座",
+          "metric": "$421",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "開源社群活躍",
+          "sub": "累積大量開發者參與分支貢獻與問題修",
+          "tag": "生態規模",
+          "metric": "1,613 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "v0.52.0",
+          "sub": "持續發布正式版本非只能遠觀的實驗玩",
+          "tag": "版本進度",
+          "metric": "42 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "完全開源免費",
+          "sub": "零授權費門檻可直接整合進每日工作流",
+          "tag": "導入成本",
+          "metric": "$0 開源",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "成熟開源專案",
+      "callout_body": "Rust 底層加上高頻更新，免費即可接進日常工作流",
+      "code_lines": [
+        "release: browserclaw/v0.52.0 (2026-10-31)",
+        "core: Rust | 14,738 Stars | 1,613 Forks"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "excited",
+      "clauses": [
+        "更讓我驚豔的是",
+        "它對非工程師非常友善",
+        "你不需要懂什麼爬蟲語法",
+        "也不用自己寫一堆選擇器去對網頁元素",
+        "只要把平常要做的繁瑣流程用白話講清楚",
+        "搭配 Claude Code 或 Codex 就能一鍵串起來"
+      ],
+      "spoken_clauses": [
+        "更讓我驚豔的是",
+        "它對非工程師非常友善",
+        "你不需要懂什麼爬蟲語法",
+        "也不用自己寫一堆選擇器去對網頁元素",
+        "只要把平常要做的繁瑣流程用白話講清楚",
+        "搭配Claude Code或Codex就能一鍵串起來"
+      ],
+      "spoken_paragraph": "更讓我驚豔的是，它對非工程師非常友善。你不需要懂什麼爬蟲語法，也不用自己寫一堆選擇器去對網頁元素！只要把平常要做的繁瑣流程用白話講清楚，搭配Claude Code或Codex就能一鍵串起來。",
+      "visual_title": "非工程師也能一鍵串接",
+      "visual_subtitle": "告別爬蟲語法與選擇器，白話下指令就行",
+      "badge_text": "零程式門檻上手",
+      "nodes": [
+        {
+          "label": "免學爬蟲語法",
+          "sub": "不需背誦程式套件指令也能自動化網頁",
+          "tag": "降低門檻",
+          "metric": "0 程式碼",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "免寫選擇器",
+          "sub": "不用自己對齊容易失效的網頁元素路徑",
+          "tag": "免維護",
+          "metric": "42 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "一鍵連接將白話需求直接轉成瀏覽器操",
+          "tag": "主流搭配",
+          "metric": "0x",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 串接",
+          "sub": "同樣能用自然語言委派多步驟網頁任務",
+          "tag": "主流搭配",
+          "metric": "8 ★",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白話即可驅動",
+      "callout_body": "講清楚工作流程就能搭配 Claude Code 或 Codex 開跑",
+      "code_lines": [
+        "# 不再手寫脆弱的 CSS Selector",
+        "prompt: 幫我依序去各家後台抓本月發票 PDF"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這集我不會只講空泛的概念",
+        "我直接拿自己每個月最煩的 12",
+        "筆海外軟體與廣告帳單當真實案例",
+        "帶你看怎麼讓 BrowserOS",
+        "自己開分頁去各家後台抓發票 PDF",
+        "核對完異常金額再幫你填好報銷表單"
+      ],
+      "spoken_clauses": [
+        "這集我不會只講空泛的概念",
+        "我直接拿自己每個月最煩的十二",
+        "筆海外軟體與廣告帳單當真實案例",
+        "帶你看怎麼讓BrowserOS",
+        "自己開分頁去各家後台抓發票PDF",
+        "核對完異常金額再幫你填好報銷表單"
+      ],
+      "spoken_paragraph": "這集我不會只講空泛的概念，我直接拿自己每個月最煩的十二筆海外軟體與廣告帳單當真實案例。帶你看怎麼讓BrowserOS自己開分頁去各家後台抓發票PDF，核對完異常金額再幫你填好報銷表單！",
+      "visual_title": "12 筆海外帳單全自動實測",
+      "visual_subtitle": "自動抓發票、對金額到填報銷單一條龍",
+      "badge_text": "真實工作流實測",
+      "nodes": [
+        {
+          "label": "12 筆帳單",
+          "sub": "涵蓋每月固定扣款的海外軟體與廣告平",
+          "tag": "實測樣本",
+          "metric": "12 家後台",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "自動抓發票",
+          "sub": "開獨立分頁進入各家後台批次下載 PDF",
+          "tag": "步驟一",
+          "metric": "0x",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "核對異常金額",
+          "sub": "比對實際帳單與預期金額揪出多扣款項",
+          "tag": "步驟二",
+          "metric": "8 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "自動填報銷單",
+          "sub": "彙整憑證與明細直接填進公司報銷系統",
+          "tag": "步驟三",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "月底對帳解放",
+      "callout_body": "把 12 筆跨平台帳單的下載、核對與填表一次串完",
+      "code_lines": [
+        "# 本集貫穿全片的真實案例",
+        "12家後台 -> 抓發票PDF -> 核對異常 -> 填報銷表單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "同時我也會把底層運作拆成白話比喻",
+        "示範四個新手最容易忽略的控管基本功",
+        "還會聊聊怎麼用 MCP 串接定時排程",
+        "並且客觀比較它跟 Claude Code",
+        "Codex 還有 Grok Bot 的日常分工"
+      ],
+      "spoken_clauses": [
+        "同時我也會把底層運作拆成白話比喻",
+        "示範四個新手最容易忽略的控管基本功",
+        "還會聊聊怎麼用MCP串接定時排程",
+        "並且客觀比較它跟Claude Code",
+        "Codex還有Grok Bot的日常分工"
+      ],
+      "spoken_paragraph": "同時我也會把底層運作拆成白話比喻，示範四個新手最容易忽略的控管基本功，還會聊聊怎麼用MCP串接定時排程，並且客觀比較它跟Claude Code、Codex還有Grok Bot的日常分工。",
+      "visual_title": "從原理到工具分工全景圖",
+      "visual_subtitle": "白話架構、控管基本功、MCP 排程與生態比較",
+      "badge_text": "四大核心模組",
+      "nodes": [
+        {
+          "label": "白話拆解原理",
+          "sub": "用生活比喻快速搞懂底層運作與互動機",
+          "tag": "觀念打底",
+          "metric": "3 分鐘懂",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "控管基本功",
+          "sub": "示範新手最容易忽略的四個安全控管守",
+          "tag": "風險護欄",
+          "metric": "4 項關鍵",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 排程",
+          "sub": "透過標準協定把重複作業串進定時自動",
+          "tag": "進階串接",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "主流工具分工",
+          "sub": "比較 Claude Code、Codex 與 Grok",
+          "tag": "生態對比",
+          "metric": "4 工具對照",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次掌握全局",
+      "callout_body": "懂原理、設好護欄、接上排程，再做好日常分工",
+      "code_lines": [
+        "roadmap: [白話原理, 4項控管基本功, MCP排程, 工具分工]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "為何網頁自動化總卡關",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "不管你是行銷、營運、財務",
+        "還是每天都在各種網頁後台複製貼上的上班族",
+        "看完這集你都能直接上手把重複雜事交出去",
+        "後面我也會整理實測踩過的 3 個大坑",
+        "幫你少走很多冤枉路",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "不管你是行銷、營運、財務",
+        "還是每天都在各種網頁後台複製貼上的上班族",
+        "看完這集你都能直接上手把重複雜事交出去",
+        "後面我也會整理實測踩過的三個大坑",
+        "幫你少走很多冤枉路",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "不管你是行銷、營運、財務，還是每天都在各種網頁後台複製貼上的上班族，看完這集你都能直接上手把重複雜事交出去。後面我也會整理實測踩過的三個大坑，幫你少走很多冤枉路。那我們直接開始！",
+      "visual_title": "誰最適合導入與本集路線",
+      "visual_subtitle": "跨部門網頁雜事自動化，附 3 個實測避坑指南",
+      "badge_text": "實戰避坑指南",
+      "nodes": [
+        {
+          "label": "BrowserOS 原理",
+          "sub": "在動手安裝之前，我們先花 3 分鐘",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "BrowserOS 安裝",
+          "sub": "安裝 BrowserOS neo 其實比你想像",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent 四大基本",
+          "sub": "12 份發票 PDF 都抓下來了，現在進",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 與自動排程",
+          "sub": "前面我們已經讓 BrowserOS 跑完這",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "人人都能上手",
+      "callout_body": "把重複複製貼上交給 Agent，直接避開實測 3 大坑",
+      "code_lines": [
+        "roles: [行銷, 營運, 財務, 網頁後台上班族]",
+        "bonus: 3 個實測踩坑避雷重點"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "在動手安裝之前",
+        "我們先花 3 分鐘搞懂",
+        "BrowserOS 到底怎麼運作",
+        "很多非技術朋友一聽到瀏覽器 Agent",
+        "MCP 協定就想關視窗",
+        "別緊張，其實它的底層邏輯非常直覺",
+        "我用一個廚房的場景你就秒懂"
+      ],
+      "spoken_clauses": [
+        "在動手安裝之前",
+        "我們先花三分鐘搞懂",
+        "BrowserOS到底怎麼運作",
+        "很多非技術朋友一聽到瀏覽器Agent",
+        "MCP協定就想關視窗",
+        "別緊張，其實它的底層邏輯非常直覺",
+        "我用一個廚房的場景你就秒懂"
+      ],
+      "spoken_paragraph": "在動手安裝之前，我們先花三分鐘搞懂BrowserOS到底怎麼運作。很多非技術朋友一聽到瀏覽器Agent、MCP協定就想關視窗，別緊張！其實它的底層邏輯非常直覺，我用一個廚房的場景你就秒懂。",
+      "visual_title": "3 分鐘搞懂運作原理",
+      "visual_subtitle": "不講艱澀術語，用廚房場景拆解 Agent 與 MCP",
+      "badge_text": "3 分鐘白話拆解",
+      "nodes": [
+        {
+          "label": "瀏覽器 Agent",
+          "sub": "能在網頁內自主看畫面並操作按鈕的助",
+          "tag": "執行角色",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 協定",
+          "sub": "讓不同 AI 工具跟瀏覽器溝通用同一套",
+          "tag": "通訊標準",
+          "metric": "46 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "廚房白話比喻",
+          "sub": "把抽象底層邏輯轉成生活場景 3 分鐘秒",
+          "tag": "零門檻",
+          "metric": "3 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直覺理解底層",
+      "callout_body": "先建立清晰心智模型，後續安裝與排錯都會更順手",
+      "code_lines": [
+        "# 生活化心智模型",
+        "BrowserOS = 廚房副流理臺 | MCP = 標準點菜單"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以把 BrowserOS 想像成在自家廚房裡",
+        "專門隔出一塊副流理臺給二廚用",
+        "你平常登入好的所有網站、會員權限跟後台",
+        "就像是已經解鎖打開的冰箱食材",
+        "二廚可以直接共用",
+        "不用每次進門都重新跟你要鑰匙"
+      ],
+      "spoken_clauses": [
+        "你可以把BrowserOS想像成在自家廚房裡",
+        "專門隔出一塊副流理臺給二廚用",
+        "你平常登入好的所有網站、會員權限跟後台",
+        "就像是已經解鎖打開的冰箱食材",
+        "二廚可以直接共用",
+        "不用每次進門都重新跟你要鑰匙"
+      ],
+      "spoken_paragraph": "你可以把BrowserOS想像成在自家廚房裡，專門隔出一塊副流理臺給二廚用！你平常登入好的所有網站、會員權限跟後台，就像是已經解鎖打開的冰箱食材，二廚可以直接共用，不用每次進門都重新跟你要鑰匙。",
+      "visual_title": "副流理臺與共用冰箱比喻",
+      "visual_subtitle": "免重交帳密鑰匙，二廚直接共用已登入後台",
+      "badge_text": "本機權限共用",
+      "nodes": [
+        {
+          "label": "專屬副流理臺",
+          "sub": "在自家瀏覽器內隔出給二廚用的工作區",
+          "tag": "執行區域",
+          "metric": "46 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "已解鎖冰箱",
+          "sub": "平常已登入好的網站會員權限與各家後",
+          "tag": "現有狀態",
+          "metric": "14,738 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "二廚直接共用",
+          "sub": "Agent 直接取用已登入資源不必再要鑰",
+          "tag": "順暢銜接",
+          "metric": "1,613 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免重複交鑰匙",
+      "callout_body": "直接沿用瀏覽器既有登入狀態，省去反覆驗證麻煩",
+      "code_lines": [
+        "# 共用本機已登入工作階段",
+        "session: active_cookies + member_permissions"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "關鍵來了，這位二廚不會跟你搶同一塊砧板",
+        "它在旁邊開自己的獨立分頁切菜備料",
+        "你依然可以在原本的分頁回信、看文件",
+        "而且因為就在你眼皮底下工作",
+        "你全程看得見它在點哪裡",
+        "只要覺得不對勁",
+        "隨時一秒就能喊停"
+      ],
+      "spoken_clauses": [
+        "關鍵來了，這位二廚不會跟你搶同一塊砧板",
+        "它在旁邊開自己的獨立分頁切菜備料",
+        "你依然可以在原本的分頁回信、看文件",
+        "而且因為就在你眼皮底下工作",
+        "你全程看得見它在點哪裡",
+        "只要覺得不對勁",
+        "隨時一秒就能喊停"
+      ],
+      "spoken_paragraph": "關鍵來了，這位二廚不會跟你搶同一塊砧板！它在旁邊開自己的獨立分頁切菜備料，你依然可以在原本的分頁回信、看文件。而且因為就在你眼皮底下工作，你全程看得見它在點哪裡？只要覺得不對勁，隨時一秒就能喊停！",
+      "visual_title": "不搶砧板的獨立分頁協作",
+      "visual_subtitle": "你回信、它抓資料，眼皮底下隨時一秒喊停",
+      "badge_text": "人機平行不互搶",
+      "nodes": [
+        {
+          "label": "獨立作業分頁",
+          "sub": "二廚開自己的分頁備料不會跟你搶滑鼠",
+          "tag": "不搶砧板",
+          "metric": "14,738 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "人機平行作業",
+          "sub": "你照常在原分頁回信看文件完全不受影",
+          "tag": "同步推進",
+          "metric": "1,613 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "全程眼皮監看",
+          "sub": "每個點擊動作都在眼前執行沒有黑箱盲",
+          "tag": "高度透明",
+          "metric": "$398",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "一秒隨時喊停",
+          "sub": "覺得操作不對勁時隨時一秒中斷接手處",
+          "tag": "安全煞車",
+          "metric": "1 秒止損",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隨時一秒喊停",
+      "callout_body": "獨立分頁互不幹擾，全程看得到操作就能立刻接管",
+      "code_lines": [
+        "user_tab: 照常回信與看文件",
+        "agent_tab: 在旁獨立分頁切菜備料（可隨時中斷）"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "那背後的 MCP 到底是什麼",
+        "你可以把它當成廚房裡的標準點菜單",
+        "過去每個工具都有自己的講話方式",
+        "很難互通，現在有了 MCP",
+        "不管是 Claude Code、Codex 還是 Cursor",
+        "都能用同一套標準下單給瀏覽器"
+      ],
+      "spoken_clauses": [
+        "那背後的MCP到底是什麼",
+        "你可以把它當成廚房裡的標準點菜單",
+        "過去每個工具都有自己的講話方式",
+        "很難互通，現在有了MCP",
+        "不管是Claude Code、Codex還是Cursor",
+        "都能用同一套標準下單給瀏覽器"
+      ],
+      "spoken_paragraph": "那背後的MCP到底是什麼？你可以把它當成廚房裡的標準點菜單！過去每個工具都有自己的講話方式，很難互通。現在有了MCP，不管是Claude Code、Codex還是Cursor，都能用同一套標準下單給瀏覽器。",
+      "visual_title": "MCP 就是統一的標準點菜單",
+      "visual_subtitle": "一套協定打通 Claude Code、Codex 與 Cursor",
+      "badge_text": "MCP 統一標準",
+      "nodes": [
+        {
+          "label": "MCP 點菜單",
+          "sub": "統一不同 AI 工具與瀏覽器間的下單規",
+          "tag": "核心協定",
+          "metric": "1,613 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "透過標準點菜單直接派發網頁操作任務",
+          "tag": "支援工具",
+          "metric": "$398",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 下單",
+          "sub": "使用同一套協定驅動瀏覽器開分頁執行",
+          "tag": "支援工具",
+          "metric": "$421",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 串接",
+          "sub": "在習慣的編輯器內直接指揮瀏覽器做事",
+          "tag": "支援工具",
+          "metric": "53 ★",
+          "icon": "cursor",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跨工具無縫下單",
+      "callout_body": "告別各自為政，主流 AI 工具都能用同套標準下單",
+      "code_lines": [
+        "MCP Clients: Claude Code | Codex | Cursor",
+        "Protocol: HTTP/SSE -> BrowserOS MCP Endpoints"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "技術架構上，BrowserOS 其實包含本機跑的",
+        "MCP 伺服器跟瀏覽器裡的控制外掛",
+        "當你下達任務時",
+        "AI 不是盲目亂點座標",
+        "而是先讀取這個網頁的結構清單",
+        "看清楚哪個是下載按鈕、哪個是日期選單再動手"
+      ],
+      "spoken_clauses": [
+        "技術架構上，BrowserOS其實包含本機跑的",
+        "MCP伺服器跟瀏覽器裡的控制外掛",
+        "當你下達任務時",
+        "AI不是盲目亂點座標",
+        "而是先讀取這個網頁的結構清單",
+        "看清楚哪個是下載按鈕、哪個是日期選單再動手"
+      ],
+      "spoken_paragraph": "技術架構上，BrowserOS其實包含本機跑的MCP伺服器跟瀏覽器裡的控制外掛。當你下達任務時，AI不是盲目亂點座標，而是先讀取這個網頁的結構清單，看清楚哪個是下載按鈕、哪個是日期選單再動手。",
+      "visual_title": "讀懂網頁結構再精準動手",
+      "visual_subtitle": "本機 MCP 伺服器配控制外掛，不靠盲點座標",
+      "badge_text": "結構化精準定位",
+      "nodes": [
+        {
+          "label": "MCP 伺服器",
+          "sub": "在本機電腦運作負責接收指令與執行迴",
+          "tag": "本機核心",
+          "metric": "$398",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽器外掛",
+          "sub": "內嵌在瀏覽器內讀取畫面並執行實際點",
+          "tag": "控制介面",
+          "metric": "Extension",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "讀取結構清單",
+          "sub": "先解析頁面元素樹不靠死板座標盲目亂",
+          "tag": "精準判讀",
+          "metric": "53 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定按鈕選單",
+          "sub": "看清楚下載鍵與日期選單位置後再動手",
+          "tag": "穩定操作",
+          "metric": "42 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看懂元件再點",
+      "callout_body": "先解析下載按鈕與日期選單結構，大幅降低誤點率",
+      "code_lines": [
+        "server/  # Bun server - MCP endpoints + agent loop",
+        "agent/   # Agent UI (Chrome extension)"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "我實測時特別觀察過它的自我修正能力",
+        "有時候網站改版、跳出促銷彈窗",
+        "或是某個按鈕載入特別慢",
+        "舊式腳本遇到這種狀況就直接報錯當機",
+        "但 BrowserOS 裡的 Agent 會重新看一眼畫面",
+        "自己找替代路徑繞過去"
+      ],
+      "spoken_clauses": [
+        "我實測時特別觀察過它的自我修正能力",
+        "有時候網站改版、跳出促銷彈窗",
+        "或是某個按鈕載入特別慢",
+        "舊式腳本遇到這種狀況就直接報錯當機",
+        "但BrowserOS裡的Agent會重新看一眼畫面",
+        "自己找替代路徑繞過去"
+      ],
+      "spoken_paragraph": "我實測時特別觀察過它的自我修正能力。有時候網站改版、跳出促銷彈窗，或是某個按鈕載入特別慢，舊式腳本遇到這種狀況就直接報錯當機！但BrowserOS裡的Agent會重新看一眼畫面，自己找替代路徑繞過去。",
+      "visual_title": "遇彈窗改版也能自我修正",
+      "visual_subtitle": "跳出幹擾不當機，重新檢視畫面自動繞路",
+      "badge_text": "動態容錯實測",
+      "nodes": [
+        {
+          "label": "網站版面改動",
+          "sub": "按鈕位置調整時舊腳本往往直接報錯當",
+          "tag": "常見幹擾",
+          "metric": "$421",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "突發促銷彈窗",
+          "sub": "臨時跳出的廣告遮罩不會讓整個任務中",
+          "tag": "容錯處理",
+          "metric": "53 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "按鈕載入緩慢",
+          "sub": "動態重新觀察頁面狀態不因延遲直接崩",
+          "tag": "彈性等待",
+          "metric": "42 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "自動找替代路",
+          "sub": "重新看一眼畫面後自行規劃繞路完成任",
+          "tag": "自我修正",
+          "metric": "0x",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別一碰就炸",
+      "callout_body": "面對改版、彈窗與延遲載入，Agent 會自己找替代路徑",
+      "code_lines": [
+        "detect: 促銷彈窗遮擋目標按鈕",
+        "recover: 重新檢視畫面 -> 關閉干擾 -> 改走替代路徑"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "你可能會問，這跟市面上像 Perplexity Comet",
+        "這類封閉式 AI 瀏覽器有什麼差",
+        "最大的差別在於開源跟可控性",
+        "在社群討論裡，很多人選擇 BrowserOS",
+        "就是因為它免費開源",
+        "而且把控制權留在你本機"
+      ],
+      "spoken_clauses": [
+        "你可能會問，這跟市面上像Perplexity Comet",
+        "這類封閉式AI瀏覽器有什麼差",
+        "最大的差別在於開源跟可控性",
+        "在社群討論裡，很多人選擇BrowserOS",
+        "就是因為它免費開源",
+        "而且把控制權留在你本機"
+      ],
+      "spoken_paragraph": "你可能會問，這跟市面上像Perplexity Comet這類封閉式AI瀏覽器有什麼差？最大的差別在於開源跟可控性！在社群討論裡，很多人選擇BrowserOS，就是因為它免費開源，而且把控制權留在你本機。",
+      "visual_title": "與封閉 AI 瀏覽器的核心差異",
+      "visual_subtitle": "社群熱議 291 分：開源免費與本機完全可控",
+      "badge_text": "HN 291 Points 熱議",
+      "nodes": [
+        {
+          "label": "封閉式瀏覽器",
+          "sub": "像 Perplexity Comet 這類封閉生態",
+          "tag": "市場對照",
+          "metric": "53 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "開源免費透明",
+          "sub": "程式碼完全公開且免費免受單一平台綁",
+          "tag": "核心優勢",
+          "metric": "100% 開源",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "控制權在本機",
+          "sub": "把資料與操作主導權穩穩留在自己的電",
+          "tag": "高度可控",
+          "metric": "0x",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "社群高度共鳴",
+          "sub": "在 Hacker News 累積 291 分與 122",
+          "tag": "社群驗證",
+          "metric": "291 Points",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "控制權留本機",
+      "callout_body": "比起封閉式方案，開源與本機可控才是社群關鍵考量",
+      "code_lines": [
+        "Show HN: Open source alternative to Perplexity Comet",
+        "community: 291 Points | 122 Comments"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "它不會強迫你把所有帳密交給某個雲端黑盒子",
+        "你也不用為了用 AI 而放棄自己習慣的工作流",
+        "搞懂這套副流理臺跟點菜單的架構後",
+        "接下來我們就實際把 BrowserOS 裝起來",
+        "直接跑真實工作案例"
+      ],
+      "spoken_clauses": [
+        "它不會強迫你把所有帳密交給某個雲端黑盒子",
+        "你也不用為了用AI而放棄自己習慣的工作流",
+        "搞懂這套副流理臺跟點菜單的架構後",
+        "接下來我們就實際把BrowserOS裝起來",
+        "直接跑真實工作案例"
+      ],
+      "spoken_paragraph": "它不會強迫你把所有帳密交給某個雲端黑盒子，你也不用為了用AI而放棄自己習慣的工作流。搞懂這套副流理臺跟點菜單的架構後，接下來我們就實際把BrowserOS裝起來，直接跑真實工作案例！",
+      "visual_title": "不交帳密給雲端的自由流",
+      "visual_subtitle": "保住既有工作習慣，馬上進入安裝與實戰",
+      "badge_text": "零雲端黑盒風險",
+      "nodes": [
+        {
+          "label": "拒絕雲端黑盒",
+          "sub": "不會強迫你把敏感帳密託管給外部雲端",
+          "tag": "隱私安全",
+          "metric": "42 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "保留習慣流程",
+          "sub": "不必為了導入 AI 而放棄原本順手的工",
+          "tag": "無痛銜接",
+          "metric": "0x",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "進入安裝實戰",
+          "sub": "搞懂架構後立即安裝軟體並跑真實案例",
+          "tag": "下一階段",
+          "metric": "8 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "準備動手實戰",
+      "callout_body": "帳密留本機、流程不打掉重練，接著直接裝機實測",
+      "code_lines": [
+        "privacy: credentials stay local (no cloud blackbox)",
+        "next: 安裝 BrowserOS neo 並執行帳單實戰案例"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for BrowserOS, strictly no text or letters",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "安裝 BrowserOS neo 其實比你想像中簡單很多",
+        "完全不用編譯程式碼",
+        "如果你是習慣圖形介面的朋友",
+        "直接去官網點下載安裝檔",
+        "拖進應用程式資料夾打開就能用",
+        "整個過程大概不到 3 分鐘就搞定"
+      ],
+      "spoken_clauses": [
+        "安裝BrowserOS neo其實比你想像中簡單很多",
+        "完全不用編譯程式碼",
+        "如果你是習慣圖形介面的朋友",
+        "直接去官網點下載安裝檔",
+        "拖進應用程式資料夾打開就能用",
+        "整個過程大概不到三分鐘就搞定"
+      ],
+      "spoken_paragraph": "安裝BrowserOS neo其實比你想像中簡單很多，完全不用編譯程式碼！如果你是習慣圖形介面的朋友，直接去官網點下載安裝檔，拖進應用程式資料夾打開就能用，整個過程大概不到三分鐘就搞定。",
+      "visual_title": "3 分鐘裝好 BrowserOS neo",
+      "visual_subtitle": "免編譯程式碼，下載安裝檔拖拉打開即用",
+      "badge_text": "不到 3 分鐘裝好",
+      "nodes": [
+        {
+          "label": "免編譯原始碼",
+          "sub": "不需設定開發環境也不必跑複雜建置指",
+          "tag": "零門檻",
+          "metric": "0x",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "官網下載檔案",
+          "sub": "直接到官方網站點選下載最新桌面安裝",
+          "tag": "步驟一",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "拖進應用程式",
+          "sub": "依照平常裝軟體的方式拖進資料夾即完",
+          "tag": "步驟二",
+          "metric": "0 Forks",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "3 分鐘啟動",
+          "sub": "從下載到打開主介面全程不到 3 分鐘搞",
+          "tag": "步驟三",
+          "metric": "< 3 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "圖形介面直裝",
+      "callout_body": "對非技術人零障礙，下載後拖進應用程式就能啟動",
+      "code_lines": [
+        "# 圖形介面安裝流程",
+        "官網下載安裝檔 -> 拖進 Applications -> 打開使用"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "如果你在 Mac 上有用 Homebrew",
+        "打開終端機輸入 brew tap browseros-ai/tap",
+        "跟 brew install --cask browseros-neo",
+        "就能自動裝好最新版"
+      ],
+      "spoken_clauses": [
+        "如果你在Mac上有用Homebrew",
+        "打開終端機輸入brew tap browseros ai、tap",
+        "跟brew install，cask browseros neo",
+        "就能自動裝好最新版"
+      ],
+      "spoken_paragraph": "如果你在Mac上有用Homebrew，打開終端機輸入brew tap browseros ai、tap跟brew install，cask browseros neo，就能自動裝好最新版！",
+      "visual_title": "Mac 用兩行 Homebrew 秒裝",
+      "visual_subtitle": "終端機兩條指令自動拉取最新版 neo 套件",
+      "badge_text": "Homebrew 兩行指令",
+      "nodes": [
+        {
+          "label": "掛載官方來源",
+          "sub": "執行 brew tap 加入 browseros-ai",
+          "tag": "指令一",
+          "metric": "8 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "安裝 neo",
+          "sub": "透過 cask 參數自動下載並部署桌面軟",
+          "tag": "指令二",
+          "metric": "0 Forks",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "自動抓最新版",
+          "sub": "直接裝妥最新版本日後升級維護也更方",
+          "tag": "維護省力",
+          "metric": "46 HN pts",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "指令一鍵裝好",
+      "callout_body": "習慣終端機的 Mac 用戶用 Homebrew 安裝更新最省事",
+      "code_lines": [
+        "brew tap browseros-ai/tap",
+        "brew install --cask browseros-neo"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝好打開後",
+        "介面其實跟你熟悉的 Chrome 幾乎長一樣",
+        "這點對新手非常加分",
+        "你可以先把自己平常工作常用的幾個網站登入好",
+        "比如廣告後台，SaaS 訂閱管理頁跟公司報銷系統",
+        "讓瀏覽器記住你的登入狀態"
+      ],
+      "spoken_clauses": [
+        "裝好打開後",
+        "介面其實跟你熟悉的Chrome幾乎長一樣",
+        "這點對新手非常加分",
+        "你可以先把自己平常工作常用的幾個網站登入好",
+        "比如廣告後台，SaaS軟體服務訂閱管理頁跟公司報銷系統",
+        "讓瀏覽器記住你的登入狀態"
+      ],
+      "spoken_paragraph": "裝好打開後，介面其實跟你熟悉的Chrome幾乎長一樣，這點對新手非常加分！你可以先把自己平常工作常用的幾個網站登入好，比如廣告後台、SaaS軟體服務訂閱管理頁跟公司報銷系統，讓瀏覽器記住你的登入狀態。",
+      "visual_title": "零學習成本的類 Chrome 介面",
+      "visual_subtitle": "先登入常用後台，幫 Agent 備妥工作環境",
+      "badge_text": "前置登入設定",
+      "nodes": [
+        {
+          "label": "Chrome 介面",
+          "sub": "視覺與操作習慣跟 Chrome 幾乎一樣免",
+          "tag": "新手加分",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "登入廣告後台",
+          "sub": "先完成日常廣告投放平台的帳號登入驗",
+          "tag": "前置一",
+          "metric": "46 HN pts",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "登入訂閱管理",
+          "sub": "預先登入各家海外 SaaS 軟體帳單管理",
+          "tag": "前置二",
+          "metric": "14,738 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "登入報銷系統",
+          "sub": "讓瀏覽器記住公司內部財務填報表單網",
+          "tag": "前置三",
+          "metric": "1,613 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "預先備好狀態",
+      "callout_body": "介面跟 Chrome 幾乎一致，先登入常用後台就能開跑",
+      "code_lines": [
+        "# 預先登入 3 類日常工作後台",
+        "1. 廣告後台 | 2. SaaS 訂閱頁 | 3. 公司報銷系統"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著我們直接進入這集貫穿全片的真實工作案例",
+        "每個月底我都要整理 12 筆海外軟體跟廣告帳單",
+        "過去要一家一家登入",
+        "翻帳單紀錄、下載發票 PDF",
+        "再手動核對金額",
+        "光這套機械動作就要耗掉我將近 40 分鐘"
+      ],
+      "spoken_clauses": [
+        "接著我們直接進入這集貫穿全片的真實工作案例",
+        "每個月底我都要整理十二筆海外軟體跟廣告帳單",
+        "過去要一家一家登入",
+        "翻帳單紀錄、下載發票PDF",
+        "再手動核對金額",
+        "光這套機械動作就要耗掉我將近四十分鐘"
+      ],
+      "spoken_paragraph": "接著我們直接進入這集貫穿全片的真實工作案例！每個月底我都要整理十二筆海外軟體跟廣告帳單，過去要一家一家登入、翻帳單紀錄、下載發票PDF，再手動核對金額，光這套機械動作就要耗掉我將近四十分鐘。",
+      "visual_title": "實戰案例：40 分鐘對帳夢魘",
+      "visual_subtitle": "月底逐一登入 12 家後台抓 PDF 與對金額",
+      "badge_text": "手動耗時 40 分鐘",
+      "nodes": [
+        {
+          "label": "12 筆帳單",
+          "sub": "每月固定分散在 12 家海外軟體與廣告",
+          "tag": "任務規模",
+          "metric": "12 家平台",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "逐家翻找紀錄",
+          "sub": "每家介面結構不同每次都得重新找帳單",
+          "tag": "痛點一",
+          "metric": "14,738 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "下載發票檔",
+          "sub": "一張張點開月份區間手動存檔並整理檔",
+          "tag": "痛點二",
+          "metric": "1,613 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "人工核對金額",
+          "sub": "逐筆檢查扣款數字整套流程耗近 40",
+          "tag": "時間成本",
+          "metric": "40 分鐘/月",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "高重複機械活",
+      "callout_body": "12 筆帳單重複登入、翻紀錄與對帳，每月耗掉 40 分鐘",
+      "code_lines": [
+        "workload: 12 家海外軟體與廣告帳單",
+        "manual_cost: ~40 分鐘 / 每月底"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這次我先在桌面上",
+        "準備好一份本月的 12 筆帳單清單",
+        "裡面只有廠商名稱、預期扣款金額跟帳單月份",
+        "接著我把任務交給 BrowserOS",
+        "請它帶著我剛登入好的狀態",
+        "逐一去這 12 家後台把本月發票 PDF 抓下來"
+      ],
+      "spoken_clauses": [
+        "這次我先在桌面上",
+        "準備好一份本月的十二筆帳單清單",
+        "裡面只有廠商名稱、預期扣款金額跟帳單月份",
+        "接著我把任務交給BrowserOS",
+        "請它帶著我剛登入好的狀態",
+        "逐一去這十二家後台把本月發票PDF抓下來"
+      ],
+      "spoken_paragraph": "這次我先在桌面上準備好一份本月的十二筆帳單清單，裡面只有廠商名稱、預期扣款金額跟帳單月份。接著我把任務交給BrowserOS，請它帶著我剛登入好的狀態，逐一去這十二家後台把本月發票PDF抓下來。",
+      "visual_title": "一份清單直接委派 12 家抓檔",
+      "visual_subtitle": "給廠商、金額與月份，交給 BrowserOS 批次跑",
+      "badge_text": "結構化清單派工",
+      "nodes": [
+        {
+          "label": "廠商名稱清單",
+          "sub": "在桌面清單列出要前往抓檔的 12 家廠",
+          "tag": "欄位一",
+          "metric": "12 家後台",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "預期扣款金額",
+          "sub": "提供基準金額作為後續核對異常扣款依",
+          "tag": "欄位二",
+          "metric": "1,613 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "指定帳單月份",
+          "sub": "標記目標月份避免誤抓上期或過期憑證",
+          "tag": "欄位三",
+          "metric": "$398",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "批次抓發票",
+          "sub": "帶著已登入狀態逐一去 12 家後台下載",
+          "tag": "自動執行",
+          "metric": "12 份 PDF",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極簡輸入開跑",
+      "callout_body": "只準備 3 個欄位清單，就能批次抓完 12 份本月發票",
+      "code_lines": [
+        "# desktop/bills_monthly.csv",
+        "vendor_name, expected_amount, billing_month"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "你看畫面右邊，它一接到指令",
+        "就在背景自動開出獨立分頁",
+        "第一站先跳進廣告後台",
+        "自己找到帳務設定、切換到本月區間",
+        "點選下載 PDF",
+        "完全沒有卡在簡訊驗證或重新輸入密碼",
+        "因為它用的就是我已經登入的環境"
+      ],
+      "spoken_clauses": [
+        "你看畫面右邊，它一接到指令",
+        "就在背景自動開出獨立分頁",
+        "第一站先跳進廣告後台",
+        "自己找到帳務設定、切換到本月區間",
+        "點選下載PDF",
+        "完全沒有卡在簡訊驗證或重新輸入密碼",
+        "因為它用的就是我已經登入的環境"
+      ],
+      "spoken_paragraph": "你看畫面右邊，它一接到指令，就在背景自動開出獨立分頁！第一站先跳進廣告後台，自己找到帳務設定、切換到本月區間，點選下載PDF。完全沒有卡在簡訊驗證或重新輸入密碼，因為它用的就是我已經登入的環境！",
+      "visual_title": "背景分頁秒抓首張發票",
+      "visual_subtitle": "直入廣告後台切月份下載，全程免打帳密驗證",
+      "badge_text": "實測免驗證直通",
+      "nodes": [
+        {
+          "label": "背景開新分頁",
+          "sub": "接到指令立刻在右側背景自動開出獨立",
+          "tag": "執行動作",
+          "metric": "1,613 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "定位帳務設定",
+          "sub": "自動進入廣告後台找到帳務頁並切到本",
+          "tag": "自主導航",
+          "metric": "$398",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動點選下載",
+          "sub": "鎖定本月帳單專案直接點選下載發票",
+          "tag": "完成任務",
+          "metric": "$421",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "免驗證順跑",
+          "sub": "沿用既有登入環境免簡訊驗證免重打密",
+          "tag": "核心優勢",
+          "metric": "0 次中斷",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實測一氣呵成",
+      "callout_body": "直接沿用已登入環境，跳過簡訊驗證順利抓下發票",
+      "code_lines": [
+        "[Agent Tab] 廣告後台 -> 帳務設定 -> 本月區間 -> 下載 PDF",
+        "result: 0 次密碼重打 | 0 次簡訊驗證"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "跑完第一家，它完全不用我催",
+        "接著往下抓第 2 家、第 3 家海外軟體服務",
+        "中間有一家後台的下載鍵藏在折疊選單裡",
+        "它停了大概 3 秒重新掃描頁面",
+        "馬上就找到正確位置點下去",
+        "把檔案穩穩存進我指定的資料夾"
+      ],
+      "spoken_clauses": [
+        "跑完第一家，它完全不用我催",
+        "接著往下抓第兩家、第三家海外軟體服務",
+        "中間有一家後台的下載鍵藏在折疊選單裡",
+        "它停了大概三秒重新掃描頁面",
+        "馬上就找到正確位置點下去",
+        "把檔案穩穩存進我指定的資料夾"
+      ],
+      "spoken_paragraph": "跑完第一家，它完全不用我催，接著往下抓第兩家、第三家海外軟體服務。中間有一家後台的下載鍵藏在折疊選單裡，它停了大概三秒重新掃描頁面，馬上就找到正確位置點下去，把檔案穩穩存進我指定的資料夾。",
+      "visual_title": "連續跨站抓發票實測",
+      "visual_subtitle": "遇折疊選單自動重掃 3 秒定位下載",
+      "badge_text": "自動連續抓取 · 3 秒重掃",
+      "nodes": [
+        {
+          "label": "連續切換後台",
+          "sub": "免催促自動接續抓第 2 與第 3",
+          "tag": "自動流程",
+          "metric": "3 家服務",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "折疊選單重掃",
+          "sub": "停頓 3 秒重掃頁面找出隱藏下載鍵",
+          "tag": "自我修復",
+          "metric": "3 秒",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "精準定位點擊",
+          "sub": "辨識正確按鈕位置並自動觸發下載",
+          "tag": "互動執行",
+          "metric": "53 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "指定目錄存檔",
+          "sub": "將發票檔案穩穩存進指定本機資料夾",
+          "tag": "歸檔落地",
+          "metric": "42 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免催促自癒點擊",
+      "callout_body": "按鈕藏在折疊選單也能自動重掃定位存檔",
+      "code_lines": [
+        "/download-invoices --sites 1,2,3",
+        "rescan DOM (3s) -> click menu -> save PDF"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 安裝",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "不到 5 分鐘，12 份發票 PDF 已經整齊躺在電腦裡了",
+        "但抓完檔案只是上半場",
+        "真正容易出錯的是核對金額跟填報銷單",
+        "下一章我帶你用四個基本功",
+        "把下半場的比對跟填表做到既精準又安全"
+      ],
+      "spoken_clauses": [
+        "不到五分鐘，十二份發票PDF已經整齊躺在電腦裡了",
+        "但抓完檔案只是上半場",
+        "真正容易出錯的是核對金額跟填報銷單",
+        "下一章我帶你用四個基本功",
+        "把下半場的比對跟填表做到既精準又安全"
+      ],
+      "spoken_paragraph": "不到五分鐘，十二份發票PDF已經整齊躺在電腦裡了！但抓完檔案只是上半場，真正容易出錯的是核對金額跟填報銷單。下一章我帶你用四個基本功，把下半場的比對跟填表做到既精準又安全！",
+      "visual_title": "5 分鐘收齊 12 份發票",
+      "visual_subtitle": "抓檔只是上半場，核對與填表才是關鍵",
+      "badge_text": "不到 5 分鐘 · 12 份 PDF",
+      "nodes": [
+        {
+          "label": "5 分鐘抓發票",
+          "sub": "12 份海外軟體發票 PDF 整齊收妥",
+          "tag": "上半場",
+          "metric": "12 份",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "核對金額風險",
+          "sub": "比對金額與填寫報銷單是最容易出錯環",
+          "tag": "痛點",
+          "metric": "53 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "四大安全基本功",
+          "sub": "用邊界與權限把填表做到既精準又安全",
+          "tag": "下半場",
+          "metric": "4 基本功",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "下半場防錯關鍵",
+      "callout_body": "抓檔講求速度，金額比對與填表靠四個基本功",
+      "code_lines": [
+        "ls -1 ./2026-12-bills/*.pdf | wc -l",
+        "# 12 PDF invoices saved in under 5 min"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "12 份發票 PDF 都抓下來了",
+        "現在進入最關鍵的下半場",
+        "核對異常金額跟填寫報銷表單",
+        "很多新手這時候會直接丟一句幫我全部處理完",
+        "結果 AI 不是讀錯檔案",
+        "就是把錯誤數字直接送出",
+        "其實你只要掌握四個基本功就能穩住"
+      ],
+      "spoken_clauses": [
+        "十二份發票PDF都抓下來了",
+        "現在進入最關鍵的下半場",
+        "核對異常金額跟填寫報銷表單",
+        "很多新手這時候會直接丟一句幫我全部處理完",
+        "結果AI不是讀錯檔案",
+        "就是把錯誤數字直接送出",
+        "其實你只要掌握四個基本功就能穩住"
+      ],
+      "spoken_paragraph": "十二份發票PDF都抓下來了，現在進入最關鍵的下半場：核對異常金額跟填寫報銷表單！很多新手這時候會直接丟一句幫我全部處理完，結果AI不是讀錯檔案，就是把錯誤數字直接送出。其實你只要掌握四個基本功就能穩住！",
+      "visual_title": "告別一句話放飛 AI",
+      "visual_subtitle": "直接喊全部處理完，最容易讀錯檔或亂送單",
+      "badge_text": "Agent 穩定控管 · 4 大基本",
+      "nodes": [
+        {
+          "label": "模糊指令地雷",
+          "sub": "只丟全部處理完容易讓模型失控亂跑",
+          "tag": "新手誤區",
+          "metric": "53 ★",
+          "icon": "chatgpt",
+          "trend": "down"
+        },
+        {
+          "label": "讀錯檔案風險",
+          "sub": "未劃分工作範圍容易誤抓其他舊檔案",
+          "tag": "常見災情",
+          "metric": "42 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "誤送錯誤數字",
+          "sub": "未設暫停閘門會把異常金額直接送出",
+          "tag": "致命錯誤",
+          "metric": "0x",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "四大穩定基本功",
+          "sub": "從邊界、簡報、權限到規則層層把關",
+          "tag": "正解解法",
+          "metric": "4 層防護",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆解動作才穩",
+      "callout_body": "別丟模糊大指令，掌握四個基本功就能穩住流程",
+      "code_lines": [
+        "# NG: 幫我全部處理完直接送出報銷",
+        "# OK: 劃邊界 -> 給簡報 -> 設權限 -> 寫規則"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個基本功，叫限定資料夾邊界",
+        "千萬別讓 Agent",
+        "隨便掃描整個桌面或整個下載資料夾",
+        "我會專門開一個叫 2026-12-bills 的獨立目錄",
+        "把帳單清單跟抓下來的 12 份 PDF 全放裡面",
+        "限制它只能動這個資料夾"
+      ],
+      "spoken_clauses": [
+        "第一個基本功，叫限定資料夾邊界",
+        "千萬別讓Agent",
+        "隨便掃描整個桌面或整個下載資料夾",
+        "我會專門開一個叫二零二六-十二-bills的獨立目錄",
+        "把帳單清單跟抓下來的十二份PDF全放裡面",
+        "限制它只能動這個資料夾"
+      ],
+      "spoken_paragraph": "第一個基本功，叫限定資料夾邊界。千萬別讓Agent隨便掃描整個桌面或整個下載資料夾！我會專門開一個叫二零二六-十二-bills的獨立目錄，把帳單清單跟抓下來的十二份PDF全放裡面，限制它只能動這個資料夾。",
+      "visual_title": "基本功一：限定資料夾邊界",
+      "visual_subtitle": "建立 2026-12-bills 獨立目錄鎖定範圍",
+      "badge_text": "基本功 1/4 · 隔離工作區",
+      "nodes": [
+        {
+          "label": "禁用全域掃描",
+          "sub": "絕不讓 Agent 隨便掃描桌面或下載區",
+          "tag": "安全底線",
+          "metric": "0 越界",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "專屬獨立目錄",
+          "sub": "開立 2026-12-bills 隔離本月帳單資",
+          "tag": "目錄隔離",
+          "metric": "1 個目錄",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "清單與發票集中",
+          "sub": "把帳單清單跟 12 份 PDF 全放進目錄內",
+          "tag": "範圍鎖定",
+          "metric": "12 份",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只准動專屬目錄",
+      "callout_body": "嚴禁掃描整個桌面或下載區，權限鎖死在單一目錄",
+      "code_lines": [
+        "mkdir -p ./2026-12-bills",
+        "ls ./2026-12-bills  # bills.csv + 12 PDFs"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "這樣做的好處非常實際",
+        "一來避免它不小心讀到你其",
+        "他私人報價單或舊月份發票",
+        "造成數字張冠李戴",
+        "二來就算檔案重新命名出錯",
+        "影響範圍也只鎖死在這一個目錄裡",
+        "對非工程師來說是最基本的安全氣囊"
+      ],
+      "spoken_clauses": [
+        "這樣做的好處非常實際",
+        "一來避免它不小心讀到你其",
+        "他私人報價單或舊月份發票",
+        "造成數字張冠李戴",
+        "二來就算檔案重新命名出錯",
+        "影響範圍也只鎖死在這一個目錄裡",
+        "對非工程師來說是最基本的安全氣囊"
+      ],
+      "spoken_paragraph": "這樣做的好處非常實際：一來避免它不小心讀到你其他私人報價單或舊月份發票，造成數字張冠李戴。二來就算檔案重新命名出錯，影響範圍也只鎖死在這一個目錄裡，對非工程師來說是最基本的安全氣囊！",
+      "visual_title": "獨立目錄的雙重安全氣囊",
+      "visual_subtitle": "隔離私人檔案防混讀，也把改檔風險鎖在單區",
+      "badge_text": "防呆機制 · 安全氣囊",
+      "nodes": [
+        {
+          "label": "隔絕私人報價單",
+          "sub": "避免不小心讀到其他私人報價單或文件",
+          "tag": "隱私保護",
+          "metric": "0x",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "防舊發票混算",
+          "sub": "不抓到舊月份發票，杜絕數字張冠李戴",
+          "tag": "精準核帳",
+          "metric": "0 混算",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死誤改衝擊",
+          "sub": "就算檔案改名出錯，影響也只鎖在單一",
+          "tag": "安全氣囊",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "非工程師安全氣囊",
+      "callout_body": "既防讀錯舊檔張冠李戴，也把誤改名衝擊鎖在目錄內",
+      "code_lines": [
+        "allow_path: ./2026-12-bills/**",
+        "deny_path: [~/Desktop/**, ~/Downloads/**]"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "第二個基本功，是精準餵給它 Context",
+        "Context 白話講就是你遞給助理的任務簡報",
+        "別把一整段亂七八糟的對話紀錄直接貼給它",
+        "我只給它三個東西：清單表格、PDF 路徑",
+        "以及誤差超過 $5 就要標記的明確標準"
+      ],
+      "spoken_clauses": [
+        "第二個基本功，是精準餵給它Context",
+        "Context白話講就是你遞給助理的任務簡報",
+        "別把一整段亂七八糟的對話紀錄直接貼給它",
+        "我只給它三個東西：清單表格、PDF路徑",
+        "以及誤差超過五美金就要標記的明確標準"
+      ],
+      "spoken_paragraph": "第二個基本功，是精準餵給它Context。Context白話講就是你遞給助理的任務簡報！別把一整段亂七八糟的對話紀錄直接貼給它，我只給它三個東西：清單表格、PDF路徑，以及誤差超過五美金就要標記的明確標準。",
+      "visual_title": "基本功二：精準簡報輸入",
+      "visual_subtitle": "只給清單、PDF 路徑與超過 $5 標記標準",
+      "badge_text": "基本功 2/4 · Context ",
+      "nodes": [
+        {
+          "label": "去雜訊任務簡報",
+          "sub": "Context 就是遞給助理的精簡任務簡報",
+          "tag": "核心觀念",
+          "metric": "3 項輸入",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "預期帳單清單",
+          "sub": "提供本月各家服務預期金額對照表格",
+          "tag": "要素一",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "指定發票路徑",
+          "sub": "明確給出 12 份發票 PDF 所在資料夾路",
+          "tag": "要素二",
+          "metric": "12 份",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "誤差超過 $5",
+          "sub": "金額落差超過 $5 立即標記提醒的標準",
+          "tag": "要素三",
+          "metric": "> $5",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三要素取代雜訊",
+      "callout_body": "別貼凌亂對話紀錄，只給表格、路徑與 $5 誤差紅線",
+      "code_lines": [
+        "context: [bills.csv, ./2026-12-bills/*.pdf]",
+        "rule: flag_if(abs(actual - expected) > $5)"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "你看實際跑出來的結果",
+        "它逐一比對完 12 筆明細",
+        "馬上揪出其中一筆訂閱費原本預期是 $398",
+        "但實際發票扣了 $421",
+        "多出了 $23，它沒有自作主張照填",
+        "而是先在清單旁邊把這筆異常高亮出來提醒我"
+      ],
+      "spoken_clauses": [
+        "你看實際跑出來的結果",
+        "它逐一比對完十二筆明細",
+        "馬上揪出其中一筆訂閱費原本預期是三百九十八美金",
+        "但實際發票扣了四百二十一美金",
+        "多出了二十三美金，它沒有自作主張照填",
+        "而是先在清單旁邊把這筆異常高亮出來提醒我"
+      ],
+      "spoken_paragraph": "你看實際跑出來的結果！它逐一比對完十二筆明細，馬上揪出其中一筆訂閱費原本預期是三百九十八美金。但實際發票扣了四百二十一美金，多出了二十三美金！它沒有自作主張照填，而是先在清單旁邊把這筆異常高亮出來提醒我。",
+      "visual_title": "自動揪出 $23 異常多扣",
+      "visual_subtitle": "12 筆明細逐一比對，異常帳單高亮停等確認",
+      "badge_text": "實測結果 · $398 vs $42",
+      "nodes": [
+        {
+          "label": "12 筆逐項比對",
+          "sub": "逐一比對 12 份發票明細並核對預期數",
+          "tag": "自動稽核",
+          "metric": "12 筆",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "預期 $398",
+          "sub": "清單原訂該筆海外訂閱費預期扣款",
+          "tag": "基準值",
+          "metric": "$398",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "實扣 $421",
+          "sub": "實際發票扣款 $421，比預期多出了",
+          "tag": "異常扣款",
+          "metric": "+$23",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "異常高亮標記",
+          "sub": "不自作主張照填，先在清單旁高亮提醒",
+          "tag": "防錯把關",
+          "metric": "1 筆異常",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "異常高亮不硬填",
+      "callout_body": "比對出多扣 $23 立刻標紅提醒，絕不自作主張照填",
+      "code_lines": [
+        "DIFF ALERT: expected=$398 actual=$421 (+$23)",
+        "STATUS: highlighted_for_review (1/12 flagged)"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功，叫分級權限控管",
+        "在 BrowserOS 裡我把動作分成兩類",
+        "開分頁、讀網頁、抓檔案跟填入表單草稿",
+        "全部放行自動跑",
+        "但只要碰到按下確認送出、核准付款或刪除資料",
+        "一律強制暫停，等我人工點頭"
+      ],
+      "spoken_clauses": [
+        "第三個基本功，叫分級權限控管",
+        "在BrowserOS裡我把動作分成兩類",
+        "開分頁、讀網頁、抓檔案跟填入表單草稿",
+        "全部放行自動跑",
+        "但只要碰到按下確認送出、核准付款或刪除資料",
+        "一律強制暫停，等我人工點頭"
+      ],
+      "spoken_paragraph": "第三個基本功，叫分級權限控管。在BrowserOS裡我把動作分成兩類：開分頁、讀網頁、抓檔案跟填入表單草稿，全部放行自動跑。但只要碰到按下確認送出、核准付款或刪除資料，一律強制暫停，等我人工點頭！",
+      "visual_title": "基本功三：分級權限控管",
+      "visual_subtitle": "讀取與填草稿全自動，付款與刪除強制暫停",
+      "badge_text": "基本功 3/4 · 紅綠燈權限",
+      "nodes": [
+        {
+          "label": "開分頁讀網頁",
+          "sub": "開分頁、讀網頁與抓檔列為安全動作放",
+          "tag": "綠燈放行",
+          "metric": "46 HN pts",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "填入表單草稿",
+          "sub": "自動填入各欄位內容但停在草稿階段",
+          "tag": "綠燈放行",
+          "metric": "14,738 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "確認送出暫停",
+          "sub": "碰到確認送出或核准付款一律強制暫停",
+          "tag": "紅燈攔截",
+          "metric": "1,613 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "刪除動作攔截",
+          "sub": "涉及刪除資料等不可逆動作必等人工確",
+          "tag": "紅燈攔截",
+          "metric": "$398",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "關鍵按鈕必暫停",
+      "callout_body": "查詢與填草稿放行，送出、付款與刪除一律人工點頭",
+      "code_lines": [
+        "allow: [open_tab, read_page, download, fill_draft]",
+        "pause_for_human: [submit, approve_payment, delete]"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以當它幫我打開公司報銷系統",
+        "把 12 筆廠商名稱、幣別",
+        "金額跟發票附件通通填進欄位後",
+        "它會乖乖停在送出按鈕前面等我",
+        "我只要花 30 秒瞄過那筆 $421 的差異原因",
+        "確認沒問題再自己按送出",
+        "安心感完全不同"
+      ],
+      "spoken_clauses": [
+        "所以當它幫我打開公司報銷系統",
+        "把十二筆廠商名稱、幣別",
+        "金額跟發票附件通通填進欄位後",
+        "它會乖乖停在送出按鈕前面等我",
+        "我只要花三十秒瞄過那筆四百二十一美金的差異原因",
+        "確認沒問題再自己按送出",
+        "安心感完全不同"
+      ],
+      "spoken_paragraph": "所以當它幫我打開公司報銷系統，把十二筆廠商名稱、幣別、金額跟發票附件通通填進欄位後，它會乖乖停在送出按鈕前面等我。我只要花三十秒瞄過那筆四百二十一美金的差異原因，確認沒問題再自己按送出，安心感完全不同！",
+      "visual_title": "填妥草稿停在送出前",
+      "visual_subtitle": "12 筆欄位與附件自動補齊，30 秒驗收按送出",
+      "badge_text": "人工驗收 · 僅花 30 秒",
+      "nodes": [
+        {
+          "label": "自動填 12",
+          "sub": "將廠商名稱、幣別與金額通通填進報銷",
+          "tag": "草稿填入",
+          "metric": "12 筆",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "發票附件上傳",
+          "sub": "自動把 12 份對應發票附件掛進表單欄",
+          "tag": "附件配對",
+          "metric": "12 份",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "停在送出鍵前",
+          "sub": "填完所有草稿乖乖停在送出按鈕前面等",
+          "tag": "安全煞車",
+          "metric": "$398",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "30 秒按送出",
+          "sub": "瞄過 $421 差異原因確認沒問題再親手",
+          "tag": "人工驗收",
+          "metric": "30 秒",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "30 秒安心收尾",
+      "callout_body": "繁瑣欄位交給 AI 填完，只花 30 秒查異常按送出",
+      "code_lines": [
+        "filled: 12 rows (vendor, currency, amount, PDF)",
+        "PAUSED before [Submit] -> waiting for 30s review"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "最後第四個基本功",
+        "是寫一份 CLAUDE.md 規則檔放在資料夾裡",
+        "這就像寫給新進助理的標準作業手冊",
+        "把發票檔名格式、統編規定跟異常容忍值記下來",
+        "下個月再跑帳單時",
+        "你根本不用重講一遍",
+        "它一讀規則就直接照做"
+      ],
+      "spoken_clauses": [
+        "最後第四個基本功",
+        "是寫一份Claude點MD規則檔放在資料夾裡",
+        "這就像寫給新進助理的標準作業手冊",
+        "把發票檔名格式、統編規定跟異常容忍值記下來",
+        "下個月再跑帳單時",
+        "你根本不用重講一遍",
+        "它一讀規則就直接照做"
+      ],
+      "spoken_paragraph": "最後第四個基本功，是寫一份Claude點MD規則檔放在資料夾裡！這就像寫給新進助理的標準作業手冊，把發票檔名格式、統編規定跟異常容忍值記下來。下個月再跑帳單時，你根本不用重講一遍，它一讀規則就直接照做！",
+      "visual_title": "基本功四：寫 CLAUDE.md",
+      "visual_subtitle": "把檔名、統編與容忍值寫成手冊，每月免重講",
+      "badge_text": "基本功 4/4 · 標準作業手冊",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "放在資料夾裡給助理照做的標準作業手",
+          "tag": "規則核心",
+          "metric": "1,613 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "統一檔名格式",
+          "sub": "把發票檔案命名規則寫死，歸檔整齊劃",
+          "tag": "規範一",
+          "metric": "$398",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "統編與誤差值",
+          "sub": "記下公司統編規定與超過 $5 異常容忍",
+          "tag": "規範二",
+          "metric": "> $5",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "次月免重教",
+          "sub": "下個月跑帳單免重講一遍，讀檔直接開",
+          "tag": "複利效應",
+          "metric": "0 重工",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規則落地免重講",
+      "callout_body": "寫一次 CLAUDE.md 放目錄內，下個月讀規則直接做",
+      "code_lines": [
+        "# ./2026-12-bills/CLAUDE.md",
+        "filename: YYYY-MM_Vendor.pdf | diff_limit: $5"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "前面我們已經讓 BrowserOS",
+        "跑完這 12 筆海外帳單的下載跟比對",
+        "但你總不可能每個月底還守在電腦前",
+        "一句一句手動下指令吧",
+        "這時候就輪到 MCP 跟排程功能上場",
+        "把整個流程真正自動化"
+      ],
+      "spoken_clauses": [
+        "前面我們已經讓BrowserOS",
+        "跑完這十二筆海外帳單的下載跟比對",
+        "但你總不可能每個月底還守在電腦前",
+        "一句一句手動下指令吧",
+        "這時候就輪到MCP跟排程功能上場",
+        "把整個流程真正自動化"
+      ],
+      "spoken_paragraph": "前面我們已經讓BrowserOS跑完這十二筆海外帳單的下載跟比對，但你總不可能每個月底還守在電腦前，一句一句手動下指令吧？這時候就輪到MCP跟排程功能上場，把整個流程真正自動化！",
+      "visual_title": "從手動指令升級全自動",
+      "visual_subtitle": "串接 MCP 與定時排程，月底不用再盯電腦",
+      "badge_text": "自動化進階 · MCP + 排程",
+      "nodes": [
+        {
+          "label": "告別手動盯場",
+          "sub": "不用每個月底守在電腦前一句一句下指",
+          "tag": "痛點突破",
+          "metric": "$398",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 串接",
+          "sub": "打通終端機與瀏覽器之間的自動化指令",
+          "tag": "跨工具",
+          "metric": "$421",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "定時排程觸發",
+          "sub": "設定固定時間自動跑完發票下載與比對",
+          "tag": "全自動",
+          "metric": "53 ★",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別月底手動催",
+      "callout_body": "用 MCP 串工具加定時排程，讓月底對帳真正自動化",
+      "code_lines": [
+        "BrowserOS (MCP) + Routines -> Monthly Auto Run",
+        "# 12 bills downloaded and diffed automatically"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "excited",
+      "clauses": [
+        "很多非工程師聽到 MCP 就先退三步",
+        "其實你把它想成跨工具的專用對講機就好",
+        "透過這條線路",
+        "平常在終端機幫你管檔案的 Claude Code",
+        "只要一鍵連線，就能直接呼叫 BrowserOS 開分頁做事"
+      ],
+      "spoken_clauses": [
+        "很多非工程師聽到MCP就先退三步",
+        "其實你把它想成跨工具的專用對講機就好",
+        "透過這條線路",
+        "平常在終端機幫你管檔案的Claude Code",
+        "只要一鍵連線，就能直接呼叫BrowserOS開分頁做事"
+      ],
+      "spoken_paragraph": "很多非工程師聽到MCP就先退三步，其實你把它想成跨工具的專用對講機就好。透過這條線路，平常在終端機幫你管檔案的Claude Code，只要一鍵連線，就能直接呼叫BrowserOS開分頁做事！",
+      "visual_title": "MCP 就是跨工具對講機",
+      "visual_subtitle": "一鍵讓 Claude Code 呼叫 BrowserOS",
+      "badge_text": "白話解讀 · MCP 一鍵連線",
+      "nodes": [
+        {
+          "label": "MCP 對講機",
+          "sub": "跨工具專用通訊線路，非工程師也能一",
+          "tag": "核心橋樑",
+          "metric": "$421",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "平常在終端機幫你管理本機檔案的指令",
+          "tag": "指令端",
+          "metric": "53 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "BrowserOS",
+          "sub": "透過對講機收到呼叫，立即開分頁執行",
+          "tag": "執行端",
+          "metric": "42 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具間專用線路",
+      "callout_body": "把 MCP 想成專用對講機，終端機一鍵叫瀏覽器做事",
+      "code_lines": [
+        "Claude Code <---[ MCP HTTP/SSE ]---> BrowserOS",
+        "# one-click connect to open tabs and act"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己實測時，會把這 12 筆帳單的分工拆得很清楚",
+        "Claude Code 負責讀本地試算表",
+        "寫出核對邏輯跟產出異常清單",
+        "而抓各家後台 PDF 發票這種跨站操作",
+        "就透過 MCP 丟給 BrowserOS 去跑"
+      ],
+      "spoken_clauses": [
+        "我自己實測時，會把這十二筆帳單的分工拆得很清楚",
+        "Claude Code負責讀本地試算表",
+        "寫出核對邏輯跟產出異常清單",
+        "而抓各家後台PDF發票這種跨站操作",
+        "就透過MCP丟給BrowserOS去跑"
+      ],
+      "spoken_paragraph": "我自己實測時，會把這十二筆帳單的分工拆得很清楚。Claude Code負責讀本地試算表、寫出核對邏輯跟產出異常清單，而抓各家後台PDF發票這種跨站操作，就透過MCP丟給BrowserOS去跑！",
+      "visual_title": "本機算帳與跨站抓檔分工",
+      "visual_subtitle": "本機試算表核對與跨站抓 PDF 拆開執行",
+      "badge_text": "實戰架構 · 雙引擎分工",
+      "nodes": [
+        {
+          "label": "讀本機試算表",
+          "sub": "Claude Code 專責讀取本機帳單清單檔",
+          "tag": "本機端",
+          "metric": "53 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "撰寫核對邏輯",
+          "sub": "自動寫出金額比對規則並產出異常清單",
+          "tag": "運算端",
+          "metric": "12 筆核對",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 任務派發",
+          "sub": "將跨網站抓取發票的操作透過線路派出",
+          "tag": "中繼橋樑",
+          "metric": "0x",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "跨站抓發票",
+          "sub": "BrowserOS 依序開啟各家後台抓取 PDF",
+          "tag": "網頁端",
+          "metric": "12 份 PDF",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最穩定",
+      "callout_body": "本機算帳交給 Claude Code，跨站抓發票丟給 BrowserOS",
+      "code_lines": [
+        "Claude Code: read(bills.csv) -> diff_logic()",
+        "BrowserOS via MCP: fetch_pdfs(12_vendors)"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "這樣分工有什麼好處",
+        "如果把所有網頁抓資料跟本",
+        "機算帳全塞在同一個對話裡",
+        "模型很容易顧此失彼",
+        "拆開之後，Claude Code 專心當大腦整理檔案",
+        "BrowserOS 專心帶著你的",
+        "登入狀態開獨立分頁抓發票"
+      ],
+      "spoken_clauses": [
+        "這樣分工有什麼好處",
+        "如果把所有網頁抓資料跟本",
+        "機算帳全塞在同一個對話裡",
+        "模型很容易顧此失彼",
+        "拆開之後，Claude Code專心當大腦整理檔案",
+        "BrowserOS專心帶著你的",
+        "登入狀態開獨立分頁抓發票"
+      ],
+      "spoken_paragraph": "這樣分工有什麼好處？如果把所有網頁抓資料跟本機算帳全塞在同一個對話裡，模型很容易顧此失彼。拆開之後，Claude Code專心當大腦整理檔案，BrowserOS專心帶著你的登入狀態開獨立分頁抓發票！",
+      "visual_title": "拆開分工不讓模型分心",
+      "visual_subtitle": "大腦專心整理檔案，瀏覽器帶登入態抓發票",
+      "badge_text": "架構優勢 · 專注不混亂",
+      "nodes": [
+        {
+          "label": "避開單對話過載",
+          "sub": "抓資料與算帳全塞同一對話容易顧此失",
+          "tag": "避坑關鍵",
+          "metric": "42 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "本機大腦算帳",
+          "sub": "Claude Code 專心整理檔案與核對帳目",
+          "tag": "整理大腦",
+          "metric": "0x",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "帶登入態分頁",
+          "sub": "BrowserOS 帶著你的登入狀態開獨立分",
+          "tag": "獨立分頁",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "單一職責降失誤",
+      "callout_body": "避免單一對話塞爆顧此失彼，拆開執行穩定度更高",
+      "code_lines": [
+        "Brain: Claude Code (local files & math)",
+        "Tabs:  BrowserOS (signed-in isolated tabs)"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "更順手的是你可以把這套帳單流程存成專屬",
+        "Skills，就像是把廚房的標準食譜寫成一張點菜單",
+        "以後你不用再重打落落長的提示詞",
+        "只要叫出對應的 Skill",
+        "它就知道要先開哪幾個後台、檔名要怎麼命"
+      ],
+      "spoken_clauses": [
+        "更順手的是你可以把這套帳單流程存成專屬",
+        "Skills，就像是把廚房的標準食譜寫成一張點菜單",
+        "以後你不用再重打落落長的提示詞",
+        "只要叫出對應的Skill",
+        "它就知道要先開哪幾個後台、檔名要怎麼命"
+      ],
+      "spoken_paragraph": "更順手的是你可以把這套帳單流程存成專屬Skills，就像是把廚房的標準食譜寫成一張點菜單。以後你不用再重打落落長的提示詞，只要叫出對應的Skill，它就知道要先開哪幾個後台、檔名要怎麼命！",
+      "visual_title": "把流程存成專屬 Skills",
+      "visual_subtitle": "像廚房點菜單一樣，叫出名稱就照表操課",
+      "badge_text": "流程封裝 · 可複用 Skills",
+      "nodes": [
+        {
+          "label": "Skills 菜單",
+          "sub": "把帳單標準食譜存成隨時可叫出的點菜",
+          "tag": "流程封裝",
+          "metric": "0x",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "免寫長提示詞",
+          "sub": "以後不用每次重打落落長的背景與指令",
+          "tag": "省時省力",
+          "metric": "8 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "記憶後台順序",
+          "sub": "自動記住要先開哪幾個海外服務與廣告",
+          "tag": "路徑固定",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "固定命名規範",
+          "sub": "下載發票時自動套用預設檔名格式歸檔",
+          "tag": "格式統一",
+          "metric": "0 混亂",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一鍵呼叫免重打",
+      "callout_body": "把開站順序與命名規則存成 Skill，點菜就能開跑",
+      "code_lines": [
+        "/skill monthly-bill-audit",
+        "# auto-load: vendor URLs + PDF naming rule"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著就是我覺得最省心的 Routines 定時排程",
+        "你可以設定每個月 1 號早上 9 點自動觸發",
+        "讓它在背景開新分頁把上",
+        "個月的廣告跟軟體發票全抓齊",
+        "順便把原本 $398 變 $421 的異常帳單標出來"
+      ],
+      "spoken_clauses": [
+        "接著就是我覺得最省心的Routines定時排程",
+        "你可以設定每個月一號早上九點自動觸發",
+        "讓它在背景開新分頁把上",
+        "個月的廣告跟軟體發票全抓齊",
+        "順便把原本三百九十八美金變四百二十一美金的異常帳單標出來"
+      ],
+      "spoken_paragraph": "接著就是我覺得最省心的Routines定時排程。你可以設定每個月一號早上九點自動觸發，讓它在背景開新分頁把上個月的廣告跟軟體發票全抓齊，順便把原本三百九十八美金變四百二十一美金的異常帳單標出來！",
+      "visual_title": "Routines 定時排程觸發",
+      "visual_subtitle": "每月 1 號早上 9 點背景抓發票並標出異常",
+      "badge_text": "排程自動化 · 每月 1 號 09:",
+      "nodes": [
+        {
+          "label": "每月 1 號觸發",
+          "sub": "設定每個月 1 號早上 9 點自動啟動排程",
+          "tag": "Routines",
+          "metric": "09:00",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "背景開新分頁",
+          "sub": "在背景獨立分頁運作，不幹擾平常上網",
+          "tag": "背景執行",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "抓齊廣告發票",
+          "sub": "把上個月廣告與海外軟體服務發票全抓",
+          "tag": "自動收集",
+          "metric": "12 份",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "標記 $421",
+          "sub": "順便揪出原本 $398 變 $421 的異常帳",
+          "tag": "異常預警",
+          "metric": "+$23",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "時間到自動抓單",
+      "callout_body": "背景開分頁抓齊廣告與軟體發票，異常漲價一併標出",
+      "code_lines": [
+        "schedule: 0 9 1 * *  # Every 1st at 09:00",
+        "action: run_skill(bills) -> flag $398 to $421"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "不過自動排程絕對不是放手不管",
+        "驗收機制一定要綁在流程尾巴",
+        "我自己的習慣是讓它在排程結束前",
+        "把 12 筆發票檔名",
+        "金額差額跟填好的報銷草稿整理成一張總表",
+        "直接停在確認送出前等我"
+      ],
+      "spoken_clauses": [
+        "不過自動排程絕對不是放手不管",
+        "驗收機制一定要綁在流程尾巴",
+        "我自己的習慣是讓它在排程結束前",
+        "把十二筆發票檔名",
+        "金額差額跟填好的報銷草稿整理成一張總表",
+        "直接停在確認送出前等我"
+      ],
+      "spoken_paragraph": "不過自動排程絕對不是放手不管，驗收機制一定要綁在流程尾巴！我自己的習慣是讓它在排程結束前，把十二筆發票檔名、金額差額跟填好的報銷草稿整理成一張總表，直接停在確認送出前等我！",
+      "visual_title": "排程尾巴必綁驗收機制",
+      "visual_subtitle": "自動整理檔名、差額與草稿總表，停在送出前",
+      "badge_text": "安全護城河 · 驗收總表機制",
+      "nodes": [
+        {
+          "label": "12 筆檔名錶",
+          "sub": "排程結束前列出 12 筆發票檔名方便抽",
+          "tag": "交付物一",
+          "metric": "12 份",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "金額差額總覽",
+          "sub": "集中列出異常扣款金額與預期數字落差",
+          "tag": "交付物二",
+          "metric": "46 HN pts",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "報銷草稿總表",
+          "sub": "整理好已預填完成的報銷表單草稿總表",
+          "tag": "交付物三",
+          "metric": "14,738 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "送出前煞車",
+          "sub": "絕不放手不管，停在確認送出前等人工",
+          "tag": "安全護城河",
+          "metric": "1,613 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "自動但絕不放生",
+      "callout_body": "排程收尾先交一張驗收總表，送出鍵永遠留給人按",
+      "code_lines": [
+        "report: summary_table(12_files, diffs, draft)",
+        "gate: HALT_BEFORE_SUBMIT -> await human_ok"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 與自動排程",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這樣每個月初我打開電腦",
+        "不用再花半小時切換十幾個後台找帳單",
+        "只要花 2 分鐘瞄一眼異常標記",
+        "確認數字沒問題再按下送出",
+        "這種既省力又能隨時介入的節奏",
+        "才是真正敢用在工作上的自動化"
+      ],
+      "spoken_clauses": [
+        "這樣每個月初我打開電腦",
+        "不用再花半小時切換十幾個後台找帳單",
+        "只要花兩分鐘瞄一眼異常標記",
+        "確認數字沒問題再按下送出",
+        "這種既省力又能隨時介入的節奏",
+        "才是真正敢用在工作上的自動化"
+      ],
+      "spoken_paragraph": "這樣每個月初我打開電腦，不用再花半小時切換十幾個後台找帳單，只要花兩分鐘瞄一眼異常標記，確認數字沒問題再按下送出。這種既省力又能隨時介入的節奏，才是真正敢用在工作上的自動化！",
+      "visual_title": "半小時縮短成 2 分鐘驗收",
+      "visual_subtitle": "省力又保有隨時介入權，才敢真的用在工作上",
+      "badge_text": "效率實測 · 30 分鐘變 2 分鐘",
+      "nodes": [
+        {
+          "label": "省 30 分鐘",
+          "sub": "月初不用再花半小時切換十幾個後台找",
+          "tag": "時間釋放",
+          "metric": "-28 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "2 分鐘複查",
+          "sub": "打開電腦瞄一眼異常標記，確認沒錯再",
+          "tag": "極速驗收",
+          "metric": "2 分鐘",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "隨時可介入",
+          "sub": "既省力又能隨時接管，才是工作級自動",
+          "tag": "實戰節奏",
+          "metric": "1,613 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "可控才敢真上線",
+      "callout_body": "把半小時切後台苦工壓成 2 分鐘複查，省力又安心",
+      "code_lines": [
+        "before: 30m switching across 12 web portals",
+        "after:   2m review anomaly flags -> click Submit"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "聊到這裡，你心裡應該會冒出一個很實際的問題",
+        "市面上工具這麼多",
+        "BrowserOS 跟 Claude Code",
+        "Codex 還有最近常聽到的 Grok Bot",
+        "到底差在哪裡，我該全部裝還是挑一個就好"
+      ],
+      "spoken_clauses": [
+        "聊到這裡，你心裡應該會冒出一個很實際的問題",
+        "市面上工具這麼多",
+        "BrowserOS跟Claude Code",
+        "Codex還有最近常聽到的Grok Bot",
+        "到底差在哪裡，我該全部裝還是挑一個就好"
+      ],
+      "spoken_paragraph": "聊到這裡，你心裡應該會冒出一個很實際的問題。市面上工具這麼多，BrowserOS跟Claude Code、Codex還有最近常聽到的Grok Bot，到底差在哪裡？我該全部裝還是挑一個就好？",
+      "visual_title": "主流 AI 工具該怎麼挑？",
+      "visual_subtitle": "對比四大工具定位，搞懂該全裝還是挑著用",
+      "badge_text": "生態位對比 · 選型指南",
+      "nodes": [
+        {
+          "label": "BrowserOS",
+          "sub": "專為 AI Agent 打造的開源瀏覽器操作",
+          "tag": "瀏覽器端",
+          "metric": "14,738 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "主打本機開發、改檔案與深度推演的主",
+          "tag": "終端代理",
+          "metric": "1,613 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 工具",
+          "sub": "擅長寫程式、資料處理與本機自動化任",
+          "tag": "開發代理",
+          "metric": "$398",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Grok Bot",
+          "sub": "近期常被討論比較的另一類自動化代理",
+          "tag": "社群焦點",
+          "metric": "$421",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "先看定位再安裝",
+      "callout_body": "先釐清四款工具各自強項，才知道該全裝還是挑用",
+      "code_lines": [
+        "Compare: BrowserOS vs Claude Code vs Codex vs Grok Bot",
+        "Decision: pick one or combine by workflow?"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先講最關鍵的定位差異",
+        "Claude Code 跟 Codex 的強項都在本機環境",
+        "它們非常擅長寫程式",
+        "改資料夾、處理大量文字跟算帳",
+        "但一碰到要登入網頁後台點按鈕的活",
+        "它們天生就沒有手腳能伸進瀏覽器"
+      ],
+      "spoken_clauses": [
+        "先講最關鍵的定位差異",
+        "Claude Code跟Codex的強項都在本機環境",
+        "它們非常擅長寫程式",
+        "改資料夾、處理大量文字跟算帳",
+        "但一碰到要登入網頁後台點按鈕的活",
+        "它們天生就沒有手腳能伸進瀏覽器"
+      ],
+      "spoken_paragraph": "先講最關鍵的定位差異！Claude Code跟Codex的強項都在本機環境，它們非常擅長寫程式、改資料夾、處理大量文字跟算帳。但一碰到要登入網頁後台點按鈕的活，它們天生就沒有手腳能伸進瀏覽器！",
+      "visual_title": "本機大腦的瀏覽器盲區",
+      "visual_subtitle": "寫程式算帳超強，但進不去網頁後台點按鈕",
+      "badge_text": "定位差異 · 本機 vs 瀏覽器",
+      "nodes": [
+        {
+          "label": "寫程式改檔案",
+          "sub": "Claude Code 與 Codex 在本機環境戰",
+          "tag": "本機強項",
+          "metric": "1,613 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "文字處理算帳",
+          "sub": "處理大量文字、試算表與帳目核對都很",
+          "tag": "運算強項",
+          "metric": "$398",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "登入後台受限",
+          "sub": "無法直接沿用瀏覽器登入態進入各家後",
+          "tag": "先天盲區",
+          "metric": "$421",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "難點網頁按鈕",
+          "sub": "天生缺乏瀏覽器互動能力，碰點擊就卡",
+          "tag": "操作斷層",
+          "metric": "53 ★",
+          "icon": "globe",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "本機強但網頁盲",
+      "callout_body": "改檔案與算帳一流，碰到登入網頁點按鈕就使不上力",
+      "code_lines": [
+        "Claude Code / Codex: code ✓ | files ✓ | math ✓",
+        "Web portals (login + click): native_access ✗"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "excited",
+      "clauses": [
+        "而 BrowserOS 剛好補上這塊拼圖",
+        "它是免費開源的瀏覽器本體",
+        "目前在 GitHub 已經累積 14,738 顆星",
+        "它不跟你搶大腦的工作",
+        "而是讓 Claude Code",
+        "Codex 跟 Cursor 都能一鍵接進來操作分頁"
+      ],
+      "spoken_clauses": [
+        "而BrowserOS剛好補上這塊拼圖",
+        "它是免費開源的瀏覽器本體",
+        "目前在GitHub已經累積一萬四千七百三十八顆星",
+        "它不跟你搶大腦的工作",
+        "而是讓Claude Code",
+        "Codex跟Cursor都能一鍵接進來操作分頁"
+      ],
+      "spoken_paragraph": "而BrowserOS剛好補上這塊拼圖，它是免費開源的瀏覽器本體，目前在GitHub已經累積一萬四千七百三十八顆星。它不跟你搶大腦的工作，而是讓Claude Code、Codex跟Cursor都能一鍵接進來操作分頁！",
+      "visual_title": "BrowserOS 補齊瀏覽器拼圖",
+      "visual_subtitle": "14,738 ★ 免費開源，三大主力工具一鍵接入",
+      "badge_text": "GitHub 14,738 ★ · ",
+      "nodes": [
+        {
+          "label": "免費開源本體",
+          "sub": "GitHub 累積 14,738 顆星與 1,613",
+          "tag": "開源專案",
+          "metric": "14,738 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "不搶大腦工作，一鍵接入即可指揮瀏覽",
+          "tag": "一鍵串接",
+          "metric": "$421",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 接入",
+          "sub": "讓 Codex 直接透過連線操作網頁後台與",
+          "tag": "一鍵串接",
+          "metric": "53 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Cursor 接入",
+          "sub": "Cursor 也能一鍵接進來同步操作分頁",
+          "tag": "一鍵串接",
+          "metric": "42 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不搶大腦只做橋",
+      "callout_body": "免費開源瀏覽器本體，讓三大編碼工具一鍵操縱分頁",
+      "code_lines": [
+        "brew tap browseros-ai/tap",
+        "brew install --cask browseros-neo  # 14,738 stars"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那跟封閉式的自動化工具或 Grok Bot 比起來呢",
+        "很多雲端機器人是在你看不見的",
+        "遠端伺服器幫你跑",
+        "一來你要把帳號密碼交出去風險超高",
+        "二來中途卡在驗證碼或彈窗時",
+        "你根本不知道它停在哪裡"
+      ],
+      "spoken_clauses": [
+        "那跟封閉式的自動化工具或Grok Bot比起來呢",
+        "很多雲端機器人是在你看不見的",
+        "遠端伺服器幫你跑",
+        "一來你要把帳號密碼交出去風險超高",
+        "二來中途卡在驗證碼或彈窗時",
+        "你根本不知道它停在哪裡"
+      ],
+      "spoken_paragraph": "那跟封閉式的自動化工具或Grok Bot比起來呢？很多雲端機器人是在你看不見的遠端伺服器幫你跑，一來你要把帳號密碼交出去風險超高，二來中途卡在驗證碼或彈窗時，你根本不知道它停在哪裡！",
+      "visual_title": "雲端機器人的兩大盲點",
+      "visual_subtitle": "遠端黑箱執行，帳密外流與驗證碼卡死難排查",
+      "badge_text": "雲端黑箱 vs 本地透明",
+      "nodes": [
+        {
+          "label": "封閉雲端工具",
+          "sub": "遠端伺服器背景代跑完全看不見",
+          "tag": "黑箱架構",
+          "metric": "$421",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "帳密外洩風險",
+          "sub": "必須把登入憑證交給第三方保管",
+          "tag": "資安隱憂",
+          "metric": "53 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "驗證碼卡死",
+          "sub": "遇到彈窗或人機驗證無法即時接手",
+          "tag": "排錯困難",
+          "metric": "42 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "遠端執行難控管",
+      "callout_body": "密碼交給遠端雲端風險高，卡在驗證碼也無法介入",
+      "code_lines": [
+        "# 遠端雲端機器人常見痛點",
+        "REMOTE_BOT: credentials -> third-party server",
+        "STATUS: blocked by CAPTCHA / popup (invisible)"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "BrowserOS 最大的優勢就是透明可控",
+        "所有分頁都在你眼前本地端執行",
+        "用的就是你原本的登入狀態",
+        "完全不用把密碼交給第三方雲端",
+        "哪一步點錯了，滑鼠點過去接手就好",
+        "這點對實戰派來說安心太多"
+      ],
+      "spoken_clauses": [
+        "BrowserOS最大的優勢就是透明可控",
+        "所有分頁都在你眼前本地端執行",
+        "用的就是你原本的登入狀態",
+        "完全不用把密碼交給第三方雲端",
+        "哪一步點錯了，滑鼠點過去接手就好",
+        "這點對實戰派來說安心太多"
+      ],
+      "spoken_paragraph": "BrowserOS最大的優勢就是透明可控。所有分頁都在你眼前本地端執行，用的就是你原本的登入狀態，完全不用把密碼交給第三方雲端。哪一步點錯了，滑鼠點過去接手就好，這點對實戰派來說安心太多！",
+      "visual_title": "BrowserOS 本地透明可控",
+      "visual_subtitle": "沿用本機登入狀態，全程在眼前獨立分頁運作",
+      "badge_text": "本機執行・免交帳密",
+      "nodes": [
+        {
+          "label": "本機獨立分頁",
+          "sub": "所有操作都在你眼前本地端即時執行",
+          "tag": "全程可視",
+          "metric": "100% 透明",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "沿用登入狀態",
+          "sub": "直接用原本瀏覽器會話免交密碼",
+          "tag": "免交憑證",
+          "metric": "42 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "即時滑鼠接手",
+          "sub": "發現誤判隨時切過去手動修正步驟",
+          "tag": "人機協作",
+          "metric": "1 秒介入",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "開源可稽核",
+          "sub": "程式碼開源透明無第三方黑箱疑慮",
+          "tag": "Rust 核心",
+          "metric": "14,738 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隨時能手動接手",
+      "callout_body": "沿用原本登入狀態，點錯時滑鼠點過去就能直接接管",
+      "code_lines": [
+        "# BrowserOS 本地端架構優勢",
+        "mode: local_tabs (signed in as you)",
+        "fallback: manual mouse takeover anytime"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來談大家最在意的費用結構",
+        "BrowserOS 本身開源免費",
+        "不用另外多付一筆瀏覽器月費",
+        "你真正會花到的錢",
+        "只有背後串接大模型消耗的 Token 費用",
+        "或是直接沿用你現有的 Claude",
+        "跟 Codex 訂閱額度"
+      ],
+      "spoken_clauses": [
+        "再來談大家最在意的費用結構",
+        "BrowserOS本身開源免費",
+        "不用另外多付一筆瀏覽器月費",
+        "你真正會花到的錢",
+        "只有背後串接大模型消耗的Token費用",
+        "或是直接沿用你現有的Claude",
+        "跟Codex訂閱額度"
+      ],
+      "spoken_paragraph": "再來談大家最在意的費用結構！BrowserOS本身開源免費，不用另外多付一筆瀏覽器月費，你真正會花到的錢，只有背後串接大模型消耗的Token費用，或是直接沿用你現有的Claude跟Codex訂閱額度！",
+      "visual_title": "零瀏覽器月費的成本結構",
+      "visual_subtitle": "本體開源免費，直接沿用現有 Claude 或 Codex 額度",
+      "badge_text": "開源免費・免多付訂閱",
+      "nodes": [
+        {
+          "label": "BrowserOS",
+          "sub": "開源免費安裝不收任何瀏覽器月費",
+          "tag": "開源本體",
+          "metric": "$0 月費",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "模型 Token",
+          "sub": "串接外部 API 按實際用量彈性計費",
+          "tag": "按量計費",
+          "metric": "0x",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "Claude 訂閱",
+          "sub": "直接沿用現有 Claude Code 額度運作",
+          "tag": "現有額度",
+          "metric": "8 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 訂閱",
+          "sub": "無縫對接 Codex 既有訂閱不重複付費",
+          "tag": "現有額度",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只算模型額度錢",
+      "callout_body": "省下瀏覽器月費，只消耗 API Token 或現有訂閱額度",
+      "code_lines": [
+        "# 費用結構拆解",
+        "BrowserOS neo: $0 (Open Source)",
+        "Model Cost: API Token OR Claude / Codex Sub"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "以我們剛剛跑完這 12 筆帳單為例",
+        "如果純粹拿最貴的模型一直讀整頁網頁原始碼",
+        "Token 確實會燒得很快",
+        "但因為我們把規則寫進",
+        "CLAUDE.md 又限定分頁範圍",
+        "整輪跑完其實只花掉幾毛美金的額度"
+      ],
+      "spoken_clauses": [
+        "以我們剛剛跑完這十二筆帳單為例",
+        "如果純粹拿最貴的模型一直讀整頁網頁原始碼",
+        "Token確實會燒得很快",
+        "但因為我們把規則寫進",
+        "Claude點MD又限定分頁範圍",
+        "整輪跑完其實只花掉幾毛美金的額度"
+      ],
+      "spoken_paragraph": "以我們剛剛跑完這十二筆帳單為例，如果純粹拿最貴的模型一直讀整頁網頁原始碼，Token確實會燒得很快。但因為我們把規則寫進Claude點MD又限定分頁範圍，整輪跑完其實只花掉幾毛美金的額度！",
+      "visual_title": "12 筆帳單實測省錢關鍵",
+      "visual_subtitle": "靠 CLAUDE.md 規則與限定分頁，大幅壓低 Token 消耗",
+      "badge_text": "12 筆帳單僅花幾毛美金",
+      "nodes": [
+        {
+          "label": "12 筆帳單實測",
+          "sub": "實際跑完跨站抓帳單的完整成本驗證",
+          "tag": "真實案例",
+          "metric": "0x",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "盲讀原始碼",
+          "sub": "拿最貴模型反覆讀整頁極易燒光額度",
+          "tag": "高耗陷阱",
+          "metric": "8 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "CLAUDE.md",
+          "sub": "先定義明確步驟減少模型來回試錯",
+          "tag": "規則約束",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "限定分頁範圍",
+          "sub": "只讓 Agent 看目標頁大幅縮減輸入量",
+          "tag": "精準降噪",
+          "metric": "46 HN pts",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "控管範圍最省錢",
+      "callout_body": "避免盲讀整頁原始碼，規則加限定分頁省下大量額度",
+      "code_lines": [
+        "# CLAUDE.md 省 Token 規則範例",
+        "- 僅讀取當前帳單分頁，禁止掃描無關頁面",
+        "- 金額比對完成即寫入 CSV，停止重複重讀"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "比較 Codex 與費用",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己的日常分工非常單純",
+        "本機檔案整理、寫腳本跟重度邏輯判斷",
+        "我交給 Claude Code 或 Codex",
+        "只要碰到跨站抓發票、填報銷表單或查後台數據",
+        "就透過 MCP 叫 BrowserOS 上場",
+        "各司其職最省錢"
+      ],
+      "spoken_clauses": [
+        "所以我自己的日常分工非常單純",
+        "本機檔案整理、寫腳本跟重度邏輯判斷",
+        "我交給Claude Code或Codex",
+        "只要碰到跨站抓發票、填報銷表單或查後台數據",
+        "就透過MCP叫BrowserOS上場",
+        "各司其職最省錢"
+      ],
+      "spoken_paragraph": "所以我自己的日常分工非常單純。本機檔案整理、寫腳本跟重度邏輯判斷，我交給Claude Code或Codex。只要碰到跨站抓發票、填報銷表單或查後台數據，就透過MCP叫BrowserOS上場，各司其職最省錢！",
+      "visual_title": "日常工具黃金分工策略",
+      "visual_subtitle": "本機邏輯交給終端代理，跨站網頁操作交給瀏覽器",
+      "badge_text": "各司其職・MCP 串聯",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "負責本機檔案整理與重度邏輯判斷",
+          "tag": "本機大腦",
+          "metric": "8 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "協同處理程式碼與自動化腳本任務",
+          "tag": "開發主力",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 橋接層",
+          "sub": "透過 HTTP/SSE 端點即時呼叫瀏覽器",
+          "tag": "標準協定",
+          "metric": "46 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "BrowserOS",
+          "sub": "專攻跨站抓發票填報銷單與查後台",
+          "tag": "網頁雙手",
+          "metric": "14,738 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "強強聯手最省錢",
+      "callout_body": "Claude Code 管本機邏輯，BrowserOS 透過 MCP 管網頁",
+      "code_lines": [
+        "# 日常 Agent 分工管線",
+        "Local Files / Scripts -> Claude Code / Codex",
+        "Web Invoices / Forms  --[MCP]--> BrowserOS"
+      ],
+      "pipeline_steps": [
+        "BrowserOS ",
+        "BrowserOS ",
+        "Agent 四大基本",
+        "MCP 與自動排程",
+        "比較 Codex 與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for BrowserOS, strictly no text or letters",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具再好用，自己動手實測下來還是會踩坑",
+        "我這陣子密集把 BrowserOS",
+        "拿來跑日常帳單跟後台作業",
+        "整理出新手最容易中招的三個誤區",
+        "你先把這三條地雷避開",
+        "就能省下超多除錯跟善後的時間"
+      ],
+      "spoken_clauses": [
+        "工具再好用，自己動手實測下來還是會踩坑",
+        "我這陣子密集把BrowserOS",
+        "拿來跑日常帳單跟後台作業",
+        "整理出新手最容易中招的三個誤區",
+        "你先把這三條地雷避開",
+        "就能省下超多除錯跟善後的時間"
+      ],
+      "spoken_paragraph": "工具再好用，自己動手實測下來還是會踩坑！我這陣子密集把BrowserOS拿來跑日常帳單跟後台作業，整理出新手最容易中招的三個誤區，你先把這三條地雷避開，就能省下超多除錯跟善後的時間！",
+      "visual_title": "新手必避的三大實戰地雷",
+      "visual_subtitle": "密集實測帳單與後台作業整理出的三條防線",
+      "badge_text": "避坑指南・3 大誤區",
+      "nodes": [
+        {
+          "label": "權限一次全開",
+          "sub": "怕麻煩全勾自動允許導致誤刪資料",
+          "tag": "地雷 01",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "分頁過多降智",
+          "sub": "開數十個雜亂分頁塞爆模型脈絡",
+          "tag": "地雷 02",
+          "metric": "46 HN pts",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "缺人工確認點",
+          "sub": "付款或送出報銷前未設手動停頓點",
+          "tag": "地雷 03",
+          "metric": "14,738 ★",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先避雷省除錯",
+      "callout_body": "提前避開這三個高頻誤區，省下大量除錯與善後成本",
+      "code_lines": [
+        "# BrowserOS 實戰三大防線檢查表",
+        "[1] 權限分級：禁止全部自動允許",
+        "[2] 乾淨視窗：避免無關分頁污染 Context",
+        "[3] 人工卡點：不可逆送出前強制暫停"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個大坑，就是貪圖方便把所有權限一次全開",
+        "很多新手看到確認視窗一直跳出來覺得很煩",
+        "乾脆全部勾選自動允許",
+        "結果 Agent 在後台找發票時誤判按鈕位置",
+        "差點把正在跑的廣告方案直接按掉"
+      ],
+      "spoken_clauses": [
+        "第一個大坑，就是貪圖方便把所有權限一次全開",
+        "很多新手看到確認視窗一直跳出來覺得很煩",
+        "乾脆全部勾選自動允許",
+        "結果Agent在後台找發票時誤判按鈕位置",
+        "差點把正在跑的廣告方案直接按掉"
+      ],
+      "spoken_paragraph": "第一個大坑，就是貪圖方便把所有權限一次全開！很多新手看到確認視窗一直跳出來覺得很煩，乾脆全部勾選自動允許。結果Agent在後台找發票時誤判按鈕位置，差點把正在跑的廣告方案直接按掉！",
+      "visual_title": "地雷一：權限一次全開",
+      "visual_subtitle": "嫌確認彈窗煩而全選允許，差點誤關執行中的廣告",
+      "badge_text": "避坑 01・誤觸按鈕驚魂",
+      "nodes": [
+        {
+          "label": "全勾自動允許",
+          "sub": "嫌確認視窗太頻繁直接解除所有限制",
+          "tag": "錯誤習慣",
+          "metric": "46 HN pts",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "按鈕位置誤判",
+          "sub": "Agent 找發票時點錯相似後台元件",
+          "tag": "執行意外",
+          "metric": "14,738 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "誤關廣告方案",
+          "sub": "差點直接停掉正在投遞的線上方案",
+          "tag": "實測驚魂",
+          "metric": "1,613 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別貪方便全開權限",
+      "callout_body": "自動允許無防線，Agent 誤判按鈕就會改動重要設定",
+      "code_lines": [
+        "# 反面教材：危險的全自動授權",
+        "auto_approve_all: true  # 危險！",
+        "WARN: Agent clicked Pause Campaign instead of Invoice"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "記得我們在基本功強調的原則",
+        "讀取跟下載檔案可以放心開綠燈",
+        "但只要牽涉到修改設定",
+        "刪除資料或是點選取消訂閱",
+        "一律要鎖在手動核准",
+        "寧願前期多點兩下確認",
+        "也不要事後花半天找客服救資料"
+      ],
+      "spoken_clauses": [
+        "記得我們在基本功強調的原則",
+        "讀取跟下載檔案可以放心開綠燈",
+        "但只要牽涉到修改設定",
+        "刪除資料或是點選取消訂閱",
+        "一律要鎖在手動核准",
+        "寧願前期多點兩下確認",
+        "也不要事後花半天找客服救資料"
+      ],
+      "spoken_paragraph": "記得我們在基本功強調的原則，讀取跟下載檔案可以放心開綠燈。但只要牽涉到修改設定、刪除資料或是點選取消訂閱，一律要鎖在手動核准。寧願前期多點兩下確認，也不要事後花半天找客服救資料！",
+      "visual_title": "權限分級：讀放行、寫鎖住",
+      "visual_subtitle": "讀取下載可開綠燈，修改刪除與退訂一律手動核准",
+      "badge_text": "安全邊界・讀寫分離",
+      "nodes": [
+        {
+          "label": "讀取與下載",
+          "sub": "純瀏覽與抓檔不改狀態可放心開綠燈",
+          "tag": "自動放行",
+          "metric": "14,738 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "修改後台設定",
+          "sub": "任何會更動線上參數的操作都要攔截",
+          "tag": "手動核准",
+          "metric": "1,613 Forks",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "刪除重要資料",
+          "sub": "防止模型誤刪紀錄導致得找客服復原",
+          "tag": "手動核准",
+          "metric": "$398",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "取消訂閱按鈕",
+          "sub": "涉及帳務與服務中斷一律強制確認",
+          "tag": "手動核准",
+          "metric": "$421",
+          "icon": "dollar",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "多點兩下省半天",
+      "callout_body": "讀取與下載放行，涉及改設定刪資料一律鎖手動核准",
+      "code_lines": [
+        "# 建議權限分級規則",
+        "ALLOW: [read_page, download_invoice]",
+        "REQUIRE_APPROVAL: [edit_settings, delete, cancel_sub]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個新手常踩的坑",
+        "是開著三四十個分頁直接叫它動手",
+        "結果 Context 太雜直接降智",
+        "當你的瀏覽器同時開著新聞",
+        "社群、信箱跟十幾個不相干的網頁",
+        "Agent 讀進來的資訊全是雜訊",
+        "抓帳單當然容易看花眼"
+      ],
+      "spoken_clauses": [
+        "第二個新手常踩的坑",
+        "是開著三四十個分頁直接叫它動手",
+        "結果Context太雜直接降智",
+        "當你的瀏覽器同時開著新聞",
+        "社群、信箱跟十幾個不相干的網頁",
+        "Agent讀進來的資訊全是雜訊",
+        "抓帳單當然容易看花眼"
+      ],
+      "spoken_paragraph": "第二個新手常踩的坑，是開著三四十個分頁直接叫它動手。結果Context太雜直接降智！當你的瀏覽器同時開著新聞、社群、信箱跟十幾個不相干的網頁，Agent讀進來的資訊全是雜訊，抓帳單當然容易看花眼！",
+      "visual_title": "地雷二：分頁太雜導致降智",
+      "visual_subtitle": "同開三四十個新聞社群分頁，雜訊淹沒模型判斷力",
+      "badge_text": "避坑 02・Context 汙染",
+      "nodes": [
+        {
+          "label": "30+ 雜亂分頁",
+          "sub": "同時開著新聞社群與信箱混雜工作頁",
+          "tag": "雜訊來源",
+          "metric": "30-40 分頁",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "Context 汙染",
+          "sub": "Agent 讀進大量無關文字幹擾注意力",
+          "tag": "脈絡混濁",
+          "metric": "$398",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "帳單抓取失準",
+          "sub": "在滿滿雜訊中容易漏抓或看錯金額",
+          "tag": "執行後果",
+          "metric": "$421",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雜訊太多看花眼",
+      "callout_body": "同時開幾十個無關網頁，Context 充滿雜訊容易抓錯單",
+      "code_lines": [
+        "# Context 污染現場",
+        "open_tabs: 38 (news, social, inbox, SaaS...)",
+        "signal_to_noise: LOW -> agent extraction errors"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "而且分頁越雜",
+        "你每跑一步送給模型的 Context 就越膨脹",
+        "不只判斷力直線下降",
+        "連你的 Token 額度都會被無關網頁吃光",
+        "實戰時強烈建議開一個乾淨的工作視窗",
+        "只放跟這次 12 筆帳單有關的分頁就好"
+      ],
+      "spoken_clauses": [
+        "而且分頁越雜",
+        "你每跑一步送給模型的Context就越膨脹",
+        "不只判斷力直線下降",
+        "連你的Token額度都會被無關網頁吃光",
+        "實戰時強烈建議開一個乾淨的工作視窗",
+        "只放跟這次十二筆帳單有關的分頁就好"
+      ],
+      "spoken_paragraph": "而且分頁越雜，你每跑一步送給模型的Context就越膨脹，不只判斷力直線下降，連你的Token額度都會被無關網頁吃光。實戰時強烈建議開一個乾淨的工作視窗，只放跟這次十二筆帳單有關的分頁就好！",
+      "visual_title": "開專屬工作視窗省 Token",
+      "visual_subtitle": "隔離無關網頁，只保留 12 筆帳單分頁穩住精準度",
+      "badge_text": "乾淨視窗・降本增準",
+      "nodes": [
+        {
+          "label": "脈絡過度膨脹",
+          "sub": "每步都夾帶無關網頁內容送給模型",
+          "tag": "雙重內耗",
+          "metric": "$398",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "判斷力下滑",
+          "sub": "輸入過長導致模型忽略關鍵帳單欄位",
+          "tag": "準度流失",
+          "metric": "$421",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "乾淨工作視窗",
+          "sub": "獨立開新視窗把日常瀏覽跟作業分開",
+          "tag": "最佳實踐",
+          "metric": "53 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "僅留目標分頁",
+          "sub": "只開與這 12 筆帳單直接相關的網站",
+          "tag": "精準聚焦",
+          "metric": "12 筆任務",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隔離視窗最穩妥",
+      "callout_body": "單獨開乾淨工作視窗只放任務分頁，精準度與額度雙贏",
+      "code_lines": [
+        "# 實戰視窗隔離 SOP",
+        "1. 開啟全新 BrowserOS 獨立視窗",
+        "2. 僅載入本次 12 筆帳單目標分頁",
+        "3. 關閉新聞、信箱與社群分頁"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個也是最致命的誤區",
+        "就是流程尾巴沒設人工確認防線",
+        "特別是報銷表單送出",
+        "信用卡付款或是對外發信這類不可逆的操作",
+        "千萬別迷信 100% 全自動",
+        "以為讓它自己按送出才叫厲害",
+        "出錯時真的會很頭痛"
+      ],
+      "spoken_clauses": [
+        "第三個也是最致命的誤區",
+        "就是流程尾巴沒設人工確認防線",
+        "特別是報銷表單送出",
+        "信用卡付款或是對外發信這類不可逆的操作",
+        "千萬別迷信百分之一百全自動",
+        "以為讓它自己按送出才叫厲害",
+        "出錯時真的會很頭痛"
+      ],
+      "spoken_paragraph": "第三個也是最致命的誤區，就是流程尾巴沒設人工確認防線！特別是報銷表單送出、信用卡付款或是對外發信這類不可逆的操作，千萬別迷信百分之一百全自動，以為讓它自己按送出才叫厲害，出錯時真的會很頭痛！",
+      "visual_title": "地雷三：末端缺人工防線",
+      "visual_subtitle": "報銷送出、付款與對外發信切忌迷信 100% 全自動",
+      "badge_text": "避坑 03・不可逆操作紅線",
+      "nodes": [
+        {
+          "label": "報銷表單送出",
+          "sub": "送進公司審核流程後改單成本極高",
+          "tag": "不可逆",
+          "metric": "$421",
+          "icon": "check",
+          "trend": "neutral"
+        },
+        {
+          "label": "信用卡付款",
+          "sub": "牽涉真實金流扣款絕不能自動放行",
+          "tag": "高危操作",
+          "metric": "53 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "對外正式發信",
+          "sub": "寄給客戶或廠商的信件發出無法收回",
+          "tag": "不可逆",
+          "metric": "42 Forks",
+          "icon": "gmail",
+          "trend": "neutral"
+        },
+        {
+          "label": "100% 自動迷思",
+          "sub": "最後一哩硬要放手反而增加善後風險",
+          "tag": "心態修正",
+          "metric": "0x",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕盲目全自動",
+      "callout_body": "付款、報銷送出與發信不可逆，尾端務必保留人工確認",
+      "code_lines": [
+        "# 不可逆動作攔截規則",
+        "STOP_BEFORE: [submit_expense, pay_card, send_email]",
+        "POLICY: human_in_the_loop = required"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "像這次的帳單案例",
+        "要是其中一筆原本 $398",
+        "的訂閱突然被多扣成 $421",
+        "而你沒設暫停點",
+        "它直接幫你填完送出報銷",
+        "月底財務退件還得重跑流程",
+        "在送出前強迫它停下來等你點頭，才是聰明做法"
+      ],
+      "spoken_clauses": [
+        "像這次的帳單案例",
+        "要是其中一筆原本三百九十八美金",
+        "的訂閱突然被多扣成四百二十一美金",
+        "而你沒設暫停點",
+        "它直接幫你填完送出報銷",
+        "月底財務退件還得重跑流程",
+        "在送出前強迫它停下來等你點頭，才是聰明做法"
+      ],
+      "spoken_paragraph": "像這次的帳單案例，要是其中一筆原本三百九十八美金的訂閱突然被多扣成四百二十一美金，而你沒設暫停點，它直接幫你填完送出報銷，月底財務退件還得重跑流程。在送出前強迫它停下來等你點頭，才是聰明做法！",
+      "visual_title": "異常扣款實例：$398 變 $421",
+      "visual_subtitle": "沒設暫停點直接送出報銷，月底遭退件還得重跑",
+      "badge_text": "真實數字・$398 vs $421",
+      "nodes": [
+        {
+          "label": "原價 $398",
+          "sub": "系統預期每個月固定扣款的標準金額",
+          "tag": "基準值",
+          "metric": "$398",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "異常漲至 $421",
+          "sub": "當月帳單突然多出 $23 卻未及時察覺",
+          "tag": "金額異常",
+          "metric": "$421 (+$23)",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "月底財務退件",
+          "sub": "沒暫停直接送出導致審核不過得重跑",
+          "tag": "無效返工",
+          "metric": "0x",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "送出前停頓點",
+          "sub": "強迫 Agent 填完停住等人點頭再送",
+          "tag": "關鍵卡點",
+          "metric": "8 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "送出前強制暫停",
+      "callout_body": "碰到 $398 暴增為 $421 的異常帳單，停下來核對才穩",
+      "code_lines": [
+        "# 異常金額檢查範例",
+        "expected_amount: $398",
+        "detected_amount: $421 (+$23 anomaly!)",
+        "action: PAUSE_AND_NOTIFY_USER"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "BrowserOS 避坑",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "說穿了，用瀏覽器 Agent 的核心心法不是完全不管它",
+        "而是把耗時的重複搬運交給它",
+        "把最後拍板的判斷權留給自己",
+        "只要守住權限分級",
+        "乾淨分頁跟送出前暫停這三道防線",
+        "你用起來就會非常穩"
+      ],
+      "spoken_clauses": [
+        "說穿了，用瀏覽器Agent的核心心法不是完全不管它",
+        "而是把耗時的重複搬運交給它",
+        "把最後拍板的判斷權留給自己",
+        "只要守住權限分級",
+        "乾淨分頁跟送出前暫停這三道防線",
+        "你用起來就會非常穩"
+      ],
+      "spoken_paragraph": "說穿了，用瀏覽器Agent的核心心法不是完全不管它，而是把耗時的重複搬運交給它，把最後拍板的判斷權留給自己。只要守住權限分級、乾淨分頁跟送出前暫停這三道防線，你用起來就會非常穩！",
+      "visual_title": "瀏覽器代理的穩定三防線",
+      "visual_subtitle": "重複搬運交給 Agent，最終拍板判斷權留給自己",
+      "badge_text": "核心心法・人機分工",
+      "nodes": [
+        {
+          "label": "重複搬運外包",
+          "sub": "耗時的跨站點擊下載交由 Agent 執行",
+          "tag": "省時主力",
+          "metric": "42 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "權限分級管控",
+          "sub": "讀取放行但寫入刪除鎖定手動核准",
+          "tag": "防線 01",
+          "metric": "0x",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨分頁隔離",
+          "sub": "單獨視窗聚焦任務不讓雜訊降智",
+          "tag": "防線 02",
+          "metric": "8 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "送出前人工審",
+          "sub": "保留最後拍板權避免不可逆失誤",
+          "tag": "防線 03",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "守住三道防線最穩",
+      "callout_body": "權限分級、乾淨分頁加送出前暫停，穩穩拿回時間",
+      "code_lines": [
+        "# 穩定運行三原則",
+        "1. permission_tiering = enabled",
+        "2. clean_window_tabs  = task_only",
+        "3. pre_submit_pause   = true"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "看到這裡，你已經把 BrowserOS 從底層原理",
+        "安裝實戰到避坑防線全部走完一輪了",
+        "為了讓你明天打開電腦就能直接上手",
+        "我幫你把整套方法濃縮成五步行動清單",
+        "照著做就能從執行助理進階成你的隨身家教"
+      ],
+      "spoken_clauses": [
+        "看到這裡，你已經把BrowserOS從底層原理",
+        "安裝實戰到避坑防線全部走完一輪了",
+        "為了讓你明天打開電腦就能直接上手",
+        "我幫你把整套方法濃縮成五步行動清單",
+        "照著做就能從執行助理進階成你的隨身家教"
+      ],
+      "spoken_paragraph": "看到這裡，你已經把BrowserOS從底層原理、安裝實戰到避坑防線全部走完一輪了！為了讓你明天打開電腦就能直接上手，我幫你把整套方法濃縮成五步行動清單，照著做就能從執行助理進階成你的隨身家教！",
+      "visual_title": "明天就能上手的五步清單",
+      "visual_subtitle": "從底層原理到避坑落地，五步升級你的隨身家教",
+      "badge_text": "5 步實戰行動指南",
+      "nodes": [
+        {
+          "label": "底層原理通透",
+          "sub": "理解本地瀏覽器與 MCP 協作全貌",
+          "tag": "觀念建立",
+          "metric": "0x",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "安裝實戰演練",
+          "sub": "掌握跨站抓帳單與分頁隔離流程",
+          "tag": "動手驗證",
+          "metric": "8 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "避坑防線就位",
+          "sub": "建立權限分級與送出前暫停機制",
+          "tag": "安全上線",
+          "metric": "3 大防線",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "五步行動清單",
+          "sub": "明天開機照步驟從助理進階成家教",
+          "tag": "即學即用",
+          "metric": "Step 1-5",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "照五步直接落地",
+      "callout_body": "濃縮整套安裝到排程心法，從執行助理進化隨身家教",
+      "code_lines": [
+        "# 5-Step BrowserOS Roadmap",
+        "Step 1-2: 安裝登入 + 挑一個月度煩人小任務",
+        "Step 3-4: 寫 CLAUDE.md + MCP 串接手動跑通",
+        "Step 5  : 存成 Skill 並排進 Routines 定時跑"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先去官網或用 Homebrew 把",
+        "BrowserOS neo 裝起來",
+        "不要急著串複雜功能",
+        "先登入你平常最常用的 2 到 3 個工作後台",
+        "第二步，挑一個你每個月最討厭重複點的小任務",
+        "例如抓發票或下載報表"
+      ],
+      "spoken_clauses": [
+        "第一步，先去官網或用Homebrew把",
+        "BrowserOS neo裝起來",
+        "不要急著串複雜功能",
+        "先登入你平常最常用的兩到三個工作後台",
+        "第二步，挑一個你每個月最討厭重複點的小任務",
+        "例如抓發票或下載報表"
+      ],
+      "spoken_paragraph": "第一步，先去官網或用Homebrew把BrowserOS neo裝起來，不要急著串複雜功能，先登入你平常最常用的兩到三個工作後台。第二步，挑一個你每個月最討厭重複點的小任務，例如抓發票或下載報表！",
+      "visual_title": "步驟一二：安裝與挑首個任務",
+      "visual_subtitle": "先裝 BrowserOS neo 登入常用後台，鎖定月度痛點小任務",
+      "badge_text": "Step 1-2・最小可行起步",
+      "nodes": [
+        {
+          "label": "安裝 neo",
+          "sub": "從官網下載或用 Homebrew 指令快速裝",
+          "tag": "Step 01",
+          "metric": "8 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "登入常用後台",
+          "sub": "先登入日常高頻使用的 2 到 3 個網站",
+          "tag": "Step 01",
+          "metric": "2-3 後台",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定月度痛點",
+          "sub": "挑一個每月最討厭重複點的小任務",
+          "tag": "Step 02",
+          "metric": "46 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "抓發票下報表",
+          "sub": "從低風險重複抓取開始累積實戰信心",
+          "tag": "推薦首選",
+          "metric": "14,738 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從單一痛點起步",
+      "callout_body": "別急著串複雜功能，先挑最煩的抓發票或下載報表開練",
+      "code_lines": [
+        "brew tap browseros-ai/tap",
+        "brew install --cask browseros-neo",
+        "# 登入 2-3 個常用後台，選定第一個重複任務"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，建一個乾淨的專屬資料夾",
+        "順手寫一份 10 行以內的 CLAUDE.md 規則檔",
+        "把檔名格式",
+        "金額比對標準跟送出前必須暫停這三件事寫清楚",
+        "別小看這幾行字",
+        "它能幫你擋掉 80% 的翻車機率"
+      ],
+      "spoken_clauses": [
+        "第三步，建一個乾淨的專屬資料夾",
+        "順手寫一份十行以內的Claude點MD規則檔",
+        "把檔名格式",
+        "金額比對標準跟送出前必須暫停這三件事寫清楚",
+        "別小看這幾行字",
+        "它能幫你擋掉百分之八十的翻車機率"
+      ],
+      "spoken_paragraph": "第三步，建一個乾淨的專屬資料夾，順手寫一份十行以內的Claude點MD規則檔，把檔名格式、金額比對標準跟送出前必須暫停這三件事寫清楚。別小看這幾行字，它能幫你擋掉百分之八十的翻車機率！",
+      "visual_title": "步驟三：寫 10 行 CLAUDE.md",
+      "visual_subtitle": "建專屬資料夾訂好檔名、比對標準與暫停規則，擋掉 80% 翻車",
+      "badge_text": "Step 3・擋掉 80% 翻車率",
+      "nodes": [
+        {
+          "label": "專屬任務資料夾",
+          "sub": "建立乾淨目錄集中存放帳單與規則檔",
+          "tag": "Step 03",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "檔名格式規範",
+          "sub": "明確指定年月廠商與金額命名規則",
+          "tag": "規則 01",
+          "metric": "10 行以內",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "金額比對標準",
+          "sub": "寫清楚核對基準讓模型主動抓異常",
+          "tag": "規則 02",
+          "metric": "14,738 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "送出前必暫停",
+          "sub": "明文寫進規則檔擋掉 80% 翻車機率",
+          "tag": "規則 03",
+          "metric": "-80% 失誤",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "十行規則最關鍵",
+      "callout_body": "寫明檔名格式、金額比對與送出前暫停，省去八成意外",
+      "code_lines": [
+        "mkdir monthly-invoices && cd monthly-invoices",
+        "# CLAUDE.md (10 行以內)",
+        "1. 檔名：YYYY-MM_Vendor_Amount.pdf",
+        "2. 比對上月金額，異常直接標紅提醒"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，用 MCP 一鍵把你現有的",
+        "Claude Code 或 Codex 接上去",
+        "先手動跑通兩輪",
+        "親眼盯著它在獨立分頁怎麼點按鈕",
+        "等你確認每一步都穩了",
+        "第五步再把它存成 Skill",
+        "並排進 Routines 定時執行"
+      ],
+      "spoken_clauses": [
+        "第四步，用MCP一鍵把你現有的",
+        "Claude Code或Codex接上去",
+        "先手動跑通兩輪",
+        "親眼盯著它在獨立分頁怎麼點按鈕",
+        "等你確認每一步都穩了",
+        "第五步再把它存成Skill",
+        "並排進Routines定時執行"
+      ],
+      "spoken_paragraph": "第四步，用MCP一鍵把你現有的Claude Code或Codex接上去，先手動跑通兩輪、親眼盯著它在獨立分頁怎麼點按鈕。等你確認每一步都穩了，第五步再把它存成Skill並排進Routines定時執行！",
+      "visual_title": "步驟四五：先手動穩跑再排程",
+      "visual_subtitle": "MCP 一鍵接上先盯跑兩輪，確認穩定再存 Skill 定時執行",
+      "badge_text": "Step 4-5・先穩跑再自動化",
+      "nodes": [
+        {
+          "label": "MCP 一鍵串接",
+          "sub": "把現有 Claude Code 或 Codex 快速連",
+          "tag": "Step 04",
+          "metric": "46 HN pts",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "盯場跑通兩輪",
+          "sub": "親眼在獨立分頁確認每個按鈕都點對",
+          "tag": "人工驗收",
+          "metric": "跑通 2 輪",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "封裝成 Skill",
+          "sub": "將驗證過的穩定流程存成可複用技能",
+          "tag": "Step 05",
+          "metric": "1,613 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Routines 排程",
+          "sub": "排入定期任務每月自動啟動不漏跑",
+          "tag": "定時執行",
+          "metric": "$398",
+          "icon": "calendar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跑通兩輪再排程",
+      "callout_body": "親眼盯完兩輪確認步驟穩定，再封裝 Skill 進 Routines",
+      "code_lines": [
+        "# Step 4: 一鍵連接 MCP 並手動觀察兩輪",
+        "mcp_connect: Claude Code / Codex -> BrowserOS",
+        "# Step 5: 穩定後封裝排程",
+        "save_as_skill: monthly_invoice_sync -> Routines"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "當你照著這五步走完",
+        "你會發現一個很有趣的轉變",
+        "一開始它只是幫你點滑鼠的執行助理",
+        "但當你把異常帳單跟報表邏輯交給它反覆核對",
+        "它其實會開始反過來提醒你哪裡多扣錢",
+        "哪個流程能最佳化",
+        "變成你的隨身家教"
+      ],
+      "spoken_clauses": [
+        "當你照著這五步走完",
+        "你會發現一個很有趣的轉變",
+        "一開始它只是幫你點滑鼠的執行助理",
+        "但當你把異常帳單跟報表邏輯交給它反覆核對",
+        "它其實會開始反過來提醒你哪裡多扣錢",
+        "哪個流程能最佳化",
+        "變成你的隨身家教"
+      ],
+      "spoken_paragraph": "當你照著這五步走完，你會發現一個很有趣的轉變。一開始它只是幫你點滑鼠的執行助理，但當你把異常帳單跟報表邏輯交給它反覆核對，它其實會開始反過來提醒你哪裡多扣錢、哪個流程能最佳化，變成你的隨身家教！",
+      "visual_title": "從執行助理進化成隨身家教",
+      "visual_subtitle": "反覆核對帳單與報表邏輯後，開始主動預警異常與最佳化流程",
+      "badge_text": "角色躍遷・主動回饋",
+      "nodes": [
+        {
+          "label": "滑鼠執行助理",
+          "sub": "初期代勞重複點擊下載等基礎搬運",
+          "tag": "起步階段",
+          "metric": "14,738 ★",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "反覆邏輯核對",
+          "sub": "持續對照歷月帳單與報表規則累積基準",
+          "tag": "深度協作",
+          "metric": "1,613 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "多扣款預警",
+          "sub": "主動揪出異常漲價或重複收費專案",
+          "tag": "主動守護",
+          "metric": "$398",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "隨身流程家教",
+          "sub": "反過來建議更精簡高效的作業動線",
+          "tag": "進階階段",
+          "metric": "$421",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙向進化的工作夥伴",
+      "callout_body": "不只代點滑鼠，還會主動抓多扣款並提示流程最佳化點",
+      "code_lines": [
+        "# Agent 能力演進路徑",
+        "Stage 1: 執行助理 (自動點擊、抓檔、填表)",
+        "Stage 2: 隨身家教 (異常扣款預警 + 流程優化建議)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "我自己這段時間實測下來最大的心得是",
+        "現在學 AI 工具真的不需要先去背程式語法",
+        "只要你懂得把自己的工作步驟講清楚",
+        "設好安全邊界，像 BrowserOS 這樣的開源瀏覽器",
+        "非工程師一樣能用得非常順手"
+      ],
+      "spoken_clauses": [
+        "我自己這段時間實測下來最大的心得是",
+        "現在學AI工具真的不需要先去背程式語法",
+        "只要你懂得把自己的工作步驟講清楚",
+        "設好安全邊界，像BrowserOS這樣的開源瀏覽器",
+        "非工程師一樣能用得非常順手"
+      ],
+      "spoken_paragraph": "我自己這段時間實測下來最大的心得是，現在學AI工具真的不需要先去背程式語法。只要你懂得把自己的工作步驟講清楚、設好安全邊界，像BrowserOS這樣的開源瀏覽器，非工程師一樣能用得非常順手！",
+      "visual_title": "非工程師也能順手駕馭 AI",
+      "visual_subtitle": "免先背程式語法，講清工作步驟與安全邊界就能落地",
+      "badge_text": "實測心得・零語法門檻",
+      "nodes": [
+        {
+          "label": "免背程式語法",
+          "sub": "用白話規則檔就能指揮瀏覽器代理",
+          "tag": "低門檻",
+          "metric": "1,613 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "講清工作步驟",
+          "sub": "把自己的作業順序拆成明確條列指令",
+          "tag": "核心能力",
+          "metric": "$398",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "設好安全邊界",
+          "sub": "靠權限分級與暫停點讓非工程師安心跑",
+          "tag": "穩健實戰",
+          "metric": "$421",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邏輯比語法更重要",
+      "callout_body": "把流程說清楚並設好邊界，非工程師照樣實戰掌握開源代理",
+      "code_lines": [
+        "# 非工程師上手公式",
+        "清晰工作步驟 (自然語言) + 安全邊界 (三防線)",
+        "=> BrowserOS 開源代理流暢落地"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後我也想聽聽你的想法",
+        "在你每個月的工作裡",
+        "最不想再自己手動重複點滑鼠的",
+        "網頁流程是哪一個",
+        "是跨站抓發票報銷、後台導出數據",
+        "還是跨平台填表",
+        "歡迎在下方留言區跟我分享",
+        "我都會一一去看"
+      ],
+      "spoken_clauses": [
+        "最後我也想聽聽你的想法",
+        "在你每個月的工作裡",
+        "最不想再自己手動重複點滑鼠的",
+        "網頁流程是哪一個",
+        "是跨站抓發票報銷、後台導出數據",
+        "還是跨平台填表",
+        "歡迎在下方留言區跟我分享",
+        "我都會一一去看"
+      ],
+      "spoken_paragraph": "最後我也想聽聽你的想法！在你每個月的工作裡，最不想再自己手動重複點滑鼠的網頁流程是哪一個？是跨站抓發票報銷、後台導出數據，還是跨平台填表？歡迎在下方留言區跟我分享，我都會一一去看！",
+      "visual_title": "你最想外包哪個網頁流程？",
+      "visual_subtitle": "抓發票報銷、後台導數據或跨平台填表，留言區告訴我",
+      "badge_text": "觀眾互動・留言分享",
+      "nodes": [
+        {
+          "label": "跨站抓發票",
+          "sub": "每月登入各家 SaaS 下載收據報銷",
+          "tag": "選項 A",
+          "metric": "$398",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "後台導出數據",
+          "sub": "定期登入分析平台匯出報表整理",
+          "tag": "選項 B",
+          "metric": "$421",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "跨平台填表",
+          "sub": "把同一份資料重複複製貼上各表單",
+          "tag": "選項 C",
+          "metric": "53 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "留言區分享",
+          "sub": "寫下你的真實工作場景我會逐一閱讀",
+          "tag": "互動交流",
+          "metric": "42 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "留言區一起交流",
+      "callout_body": "分享每月最煩的重複點擊流程，每則留言我都會親自看",
+      "code_lines": [
+        "# 留言區互動提問",
+        "Q: 每月最不想手動點滑鼠的網頁流程是？",
+        "A) 跨站抓發票報銷  B) 後台導數據  C) 跨平台填表"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for BrowserOS, strictly no text or letters",
+      "source_ids": [
+        "S2",
+        "S5"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步行動與社群收尾",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想拿這集的 CLAUDE.md 範本",
+        "或跟大家交流 BrowserOS",
+        "與 Claude Code 實戰玩法",
+        "歡迎加入我們的 Skool AI 實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想拿這集的Claude點MD範本",
+        "或跟大家交流BrowserOS",
+        "與Claude Code實戰玩法",
+        "歡迎加入我們的Skool AI實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想拿這集的Claude點MD範本，或跟大家交流BrowserOS與Claude Code實戰玩法，歡迎加入我們的Skool AI實戰營社群！記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "領取範本加入 AI 實戰營",
+      "visual_subtitle": "取得本集 CLAUDE.md 範本，在 Skool 一起交流實戰玩法",
+      "badge_text": "Skool 社群・範本領取",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "直接領取本集帳單實戰規則範本套用",
+          "tag": "免費資源",
+          "metric": "$421",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "實戰玩法交流",
+          "sub": "一起切磋 BrowserOS 與 Claude Code",
+          "tag": "社群共學",
+          "metric": "53 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "加入 AI 實戰營社群拿最新工作流模板",
+          "tag": "專屬社群",
+          "metric": "42 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "支援頻道持續推出硬核開源實測內容",
+          "tag": "創作動力",
+          "metric": "0x",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱加分享",
+      "callout_body": "加入 Skool 拿範本交流玩法，感謝支援我們下次見",
+      "code_lines": [
+        "# 本集資源與社群",
+        "Template : CLAUDE.md 帳單實戰範本",
+        "Community: Skool AI 實戰營社群",
+        "Action   : 按讚 + 訂閱 + 分享"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "網頁自動化總卡關？免費開源 BrowserOS 實測！ #Shorts",
+  "short_hook_banner": "瀏覽器Agent",
+  "short_cta_target_title": "BrowserOS 新手教學：非工程師也能用的瀏覽器 Agent",
+  "short_description": "網頁自動化卡關根本不是提示詞問題，而是舊工具把 AI 關在瀏覽器門外！這支短片帶你用免費開源的 BrowserOS 串接 Claude Code 與 MCP，自動抓 12 筆海外帳單發票並核對異常，非工程師也能輕鬆上手。",
+  "short_hashtags": [
+    "#BrowserOS",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#MCP"
+  ],
+  "pinned_comment_question": "你平常電腦前最常重複、最想交給 BrowserOS 自動跑完的網頁雜事是哪一件？留言跟我分享！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "hook",
+      "clauses": [
+        "網頁自動化總卡關",
+        "不是提示詞寫不好",
+        "而是舊工具把 AI 關在登入門外"
+      ],
+      "spoken_clauses": [
+        "網頁自動化總卡關",
+        "不是提示詞寫不好",
+        "而是舊工具把AI關在登入門外"
+      ],
+      "spoken_paragraph": "網頁自動化總卡關，不是提示詞寫不好，而是舊工具把AI關在登入門外！",
+      "headline": "卡關在架構不是詞",
+      "sub_caption": "舊工具每次都得重過登入驗證",
+      "highlight_badge": "底層翻轉",
+      "nodes": [
+        {
+          "label": "狂改提示詞",
+          "sub": "反覆加長指令仍無法突破外部環境限制",
+          "tag": "常見誤區",
+          "metric": "14,738 ★",
+          "icon": "sparkles",
+          "trend": "down"
+        },
+        {
+          "label": "頻繁換模型",
+          "sub": "升級更強模型依然被擋在登入頁面之外",
+          "tag": "常見誤區",
+          "metric": "1,613 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "外部操控架構",
+          "sub": "舊工具把 AI 關在瀏覽器外面模擬點擊",
+          "tag": "底層瓶頸",
+          "metric": "$398",
+          "icon": "playwright",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 舊式外部自動化常見失敗點",
+        "headless.goto(billing_portal)  # -> 401 未登入被阻擋"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "開源 BrowserOS",
+        "讓 AI 帶著你的登入狀態",
+        "直接開分頁動手"
+      ],
+      "spoken_clauses": [
+        "開源BrowserOS",
+        "讓AI帶著你的登入狀態",
+        "直接開分頁動手"
+      ],
+      "spoken_paragraph": "開源BrowserOS讓AI帶著你的登入狀態，直接開分頁動手！",
+      "headline": "14,738星開源神器",
+      "sub_caption": "直接沿用你的已登入瀏覽器狀態",
+      "highlight_badge": "BrowserOS",
+      "nodes": [
+        {
+          "label": "BrowserOS 原理",
+          "sub": "在動手安裝之前，我們先花 3 分鐘",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "BrowserOS 安裝",
+          "sub": "安裝 BrowserOS neo 其實比你想像",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent 四大基本",
+          "sub": "12 份發票 PDF 都抓下來了，現在進",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "roles: [行銷, 營運, 財務, 網頁後台上班族]",
+        "bonus: 3 個實測踩坑避雷重點"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "就像在廚房隔出副流理臺給二廚",
+        "共用冰箱食材，你全程看得見隨時喊停"
+      ],
+      "spoken_clauses": [
+        "就像在廚房隔出副流理臺給二廚",
+        "共用冰箱食材，你全程看得見隨時喊停"
+      ],
+      "spoken_paragraph": "就像在廚房隔出副流理臺給二廚，共用冰箱食材，你全程看得見隨時喊停！",
+      "headline": "廚房副流理臺比喻",
+      "sub_caption": "共用登入狀態又保有獨立操作區",
+      "highlight_badge": "白話原理",
+      "nodes": [
+        {
+          "label": "封閉式瀏覽器",
+          "sub": "像 Perplexity Comet 這類封閉生態",
+          "tag": "市場對照",
+          "metric": "53 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "開源免費透明",
+          "sub": "程式碼完全公開且免費免受單一平台綁",
+          "tag": "核心優勢",
+          "metric": "100% 開源",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "控制權在本機",
+          "sub": "把資料與操作主導權穩穩留在自己的電",
+          "tag": "高度可控",
+          "metric": "0x",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Show HN: Open source alternative to Perplexity Comet",
+        "community: 291 Points | 122 Comments"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "實測丟 12 筆海外帳單",
+        "它自己跨站開分頁把發票 PDF 全抓齊"
+      ],
+      "spoken_clauses": [
+        "實測丟十二筆海外帳單",
+        "它自己跨站開分頁把發票PDF全抓齊"
+      ],
+      "spoken_paragraph": "實測丟十二筆海外帳單，它自己跨站開分頁把發票PDF全抓齊！",
+      "headline": "12筆帳單跨站實測",
+      "sub_caption": "自動開分頁抓齊各家後台發票",
+      "highlight_badge": "真實案例",
+      "nodes": [
+        {
+          "label": "背景開新分頁",
+          "sub": "接到指令立刻在右側背景自動開出獨立",
+          "tag": "執行動作",
+          "metric": "1,613 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "定位帳務設定",
+          "sub": "自動進入廣告後台找到帳務頁並切到本",
+          "tag": "自主導航",
+          "metric": "$398",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動點選下載",
+          "sub": "鎖定本月帳單專案直接點選下載發票",
+          "tag": "完成任務",
+          "metric": "$421",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "[Agent Tab] 廣告後台 -> 帳務設定 -> 本月區間 -> 下載 PDF",
+        "result: 0 次密碼重打 | 0 次簡訊驗證"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "不只會抓檔",
+        "連 $398 變 $421 的異常帳單都能標出來"
+      ],
+      "spoken_clauses": [
+        "不只會抓檔",
+        "連三百九十八美金變四百二十一美金的異常帳單都能標出來"
+      ],
+      "spoken_paragraph": "不只會抓檔，連三百九十八美金變四百二十一美金的異常帳單都能標出來！",
+      "headline": "抓出帳單金額異常",
+      "sub_caption": "填好報銷草稿並暫停等你確認",
+      "highlight_badge": "核對把關",
+      "nodes": [
+        {
+          "label": "12 筆逐項比對",
+          "sub": "逐一比對 12 份發票明細並核對預期數",
+          "tag": "自動稽核",
+          "metric": "12 筆",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "預期 $398",
+          "sub": "清單原訂該筆海外訂閱費預期扣款",
+          "tag": "基準值",
+          "metric": "$398",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "實扣 $421",
+          "sub": "實際發票扣款 $421，比預期多出了",
+          "tag": "異常扣款",
+          "metric": "+$23",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "DIFF ALERT: expected=$398 actual=$421 (+$23)",
+        "STATUS: highlighted_for_review (1/12 flagged)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "透過 MCP 一鍵串接 Claude Code",
+        "檔案跟網頁分工搞定"
+      ],
+      "spoken_clauses": [
+        "透過MCP一鍵串接Claude Code",
+        "檔案跟網頁分工搞定"
+      ],
+      "spoken_paragraph": "透過MCP一鍵串接Claude Code，檔案跟網頁分工搞定！",
+      "headline": "MCP一鍵串接分工",
+      "sub_caption": "大腦管檔案邏輯，瀏覽器跑表單",
+      "highlight_badge": "工具串接",
+      "nodes": [
+        {
+          "label": "避開單對話過載",
+          "sub": "抓資料與算帳全塞同一對話容易顧此失",
+          "tag": "避坑關鍵",
+          "metric": "42 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "本機大腦算帳",
+          "sub": "Claude Code 專心整理檔案與核對帳目",
+          "tag": "整理大腦",
+          "metric": "0x",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "帶登入態分頁",
+          "sub": "BrowserOS 帶著你的登入狀態開獨立分",
+          "tag": "獨立分頁",
+          "metric": "8 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Brain: Claude Code (local files & math)",
+        "Tabs:  BrowserOS (signed-in isolated tabs)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "存成 Skill 配定時排程",
+        "每月初背景自動跑完，花 2 分鐘驗收"
+      ],
+      "spoken_clauses": [
+        "存成Skill配定時排程",
+        "每月初背景自動跑完，花兩分鐘驗收"
+      ],
+      "spoken_paragraph": "存成Skill配定時排程，每月初背景自動跑完，花兩分鐘驗收！",
+      "headline": "背景排程自動完工",
+      "sub_caption": "月底免切十幾個後台手動找單",
+      "highlight_badge": "定時排程",
+      "nodes": [
+        {
+          "label": "免費開源本體",
+          "sub": "GitHub 累積 14,738 顆星與 1,613",
+          "tag": "開源專案",
+          "metric": "14,738 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "不搶大腦工作，一鍵接入即可指揮瀏覽",
+          "tag": "一鍵串接",
+          "metric": "$421",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 接入",
+          "sub": "讓 Codex 直接透過連線操作網頁後台與",
+          "tag": "一鍵串接",
+          "metric": "53 ★",
+          "icon": "openai",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "brew tap browseros-ai/tap",
+        "brew install --cask browseros-neo  # 14,738 stars"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "本體免費開源不交密碼",
+        "比雲端機器人更透明",
+        "只花少量 Token"
+      ],
+      "spoken_clauses": [
+        "本體免費開源不交密碼",
+        "比雲端機器人更透明",
+        "只花少量Token"
+      ],
+      "spoken_paragraph": "本體免費開源不交密碼，比雲端機器人更透明，只花少量Token！",
+      "headline": "開源免費透明可控",
+      "sub_caption": "本地端執行不外流帳號與密碼",
+      "highlight_badge": "成本優勢",
+      "nodes": [
+        {
+          "label": "全勾自動允許",
+          "sub": "嫌確認視窗太頻繁直接解除所有限制",
+          "tag": "錯誤習慣",
+          "metric": "46 HN pts",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "按鈕位置誤判",
+          "sub": "Agent 找發票時點錯相似後台元件",
+          "tag": "執行意外",
+          "metric": "14,738 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "誤關廣告方案",
+          "sub": "差點直接停掉正在投遞的線上方案",
+          "tag": "實測驚魂",
+          "metric": "1,613 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 反面教材：危險的全自動授權",
+        "auto_approve_all: true  # 危險！",
+        "WARN: Agent clicked Pause Campaign instead of Invoice"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "記得避開三個雷區",
+        "別全開權限、別開太雜分頁",
+        "送出前一定要暫停"
+      ],
+      "spoken_clauses": [
+        "記得避開三個雷區",
+        "別全開權限、別開太雜分頁",
+        "送出前一定要暫停"
+      ],
+      "spoken_paragraph": "記得避開三個雷區，別全開權限、別開太雜分頁，送出前一定要暫停！",
+      "headline": "新手必避三大誤區",
+      "sub_caption": "權限分級與人工確認不可少",
+      "highlight_badge": "安全避坑",
+      "nodes": [
+        {
+          "label": "底層原理通透",
+          "sub": "理解本地瀏覽器與 MCP 協作全貌",
+          "tag": "觀念建立",
+          "metric": "0x",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "安裝實戰演練",
+          "sub": "掌握跨站抓帳單與分頁隔離流程",
+          "tag": "動手驗證",
+          "metric": "8 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "避坑防線就位",
+          "sub": "建立權限分級與送出前暫停機制",
+          "tag": "安全上線",
+          "metric": "3 大防線",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 5-Step BrowserOS Roadmap",
+        "Step 1-2: 安裝登入 + 挑一個月度煩人小任務",
+        "Step 3-4: 寫 CLAUDE.md + MCP 串接手動跑通"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看安裝教學跟完整 15 分鐘拆解",
+        "點左下角關聯影片看完整版"
+      ],
+      "spoken_clauses": [
+        "想看安裝教學跟完整十五分鐘拆解",
+        "點左下角關聯影片看完整版"
+      ],
+      "spoken_paragraph": "想看安裝教學跟完整十五分鐘拆解，點左下角關聯影片看完整版！",
+      "headline": "完整15分鐘實戰教學",
+      "sub_caption": "點擊左下角關聯影片馬上學會",
+      "highlight_badge": "立即觀看",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "直接領取本集帳單實戰規則範本套用",
+          "tag": "免費資源",
+          "metric": "$421",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "實戰玩法交流",
+          "sub": "一起切磋 BrowserOS 與 Claude Code",
+          "tag": "社群共學",
+          "metric": "53 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "加入 AI 實戰營社群拿最新工作流模板",
+          "tag": "專屬社群",
+          "metric": "42 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 本集資源與社群",
+        "Template : CLAUDE.md 帳單實戰範本",
+        "Community: Skool AI 實戰營社群"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "BrowserOS",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
