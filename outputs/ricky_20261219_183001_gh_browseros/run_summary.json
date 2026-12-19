@@ -1,0 +1,90 @@
+{
+  "episode_id": "ricky_20261219_183001_gh_browseros",
+  "episode_dir": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros",
+  "created_at": "2026-12-19T11:38:30.678238+00:00",
+  "pipeline_version": "v8_daily_new_only",
+  "upload_policy": "new_only",
+  "long_title": "BrowserOS 新手教學：非工程師也能用的瀏覽器 Agent",
+  "short_title": "網頁自動化總卡關？免費開源 BrowserOS 實測！ #Shorts",
+  "primary_keyword": "BrowserOS",
+  "seo_category_id": "27",
+  "seo_tags_count": 24,
+  "seo_playlist": "AI Agent 實戰教學｜Claude Code / MCP / 自動化",
+  "seo_score": 94,
+  "seo_grade": "A",
+  "long_mp4": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/rickyhuang_long.mp4",
+  "short_mp4": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/rickyhuang_short_funnel.mp4",
+  "thumbnail_png": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/thumbnail.png",
+  "publish_pack_md": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/youtube_publish_pack.md",
+  "long_duration_sec": 899.657,
+  "short_duration_sec": 42.231,
+  "beats_count": 64,
+  "cues_count": 389,
+  "sources_count": 7,
+  "live_screenshots_count": 14,
+  "llm_model": "gemini-4-neon-high",
+  "tts_backend": "b850_local:cuda:cosyvoice3_0.5b_zero_shot",
+  "image_backend": "b850_local:cuda:sdxl_base",
+  "compute_node": "b850_rtx_5070_ti_16gb",
+  "youtube_upload": {
+    "episode_id": "ricky_20261219_183001_gh_browseros",
+    "uploaded_at": "2026-12-19T11:38:30.996120+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "z4gW9euKrow",
+      "url": "https://www.youtube.com/watch?v=z4gW9euKrow",
+      "title": "BrowserOS 新手教學：非工程師也能用的瀏覽器 Agent",
+      "category_id": "27",
+      "tags_count": 24,
+      "privacy_status": "private",
+      "publish_at": "2026-12-20T02:45:00Z",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaaMCbLz8bGBjYdF5VpSWDm8z4GXGft1V2x6B-n21xdNNb9HLFgIsrRndNI2sQ0",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/long_subtitles.vtt"
+      },
+      "sha256": "57ea9798e2bec595d4b077fa32a11eebcfeeb3f04750f21d7cbbd0d61063025c",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/rickyhuang_long.mp4",
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      },
+      "engagement_comment": {
+        "status": "deferred_private",
+        "comment_text": "💬 你平常電腦前最常重複、最想交給 BrowserOS 自動跑完的網頁雜事是哪一件？留言跟我分享！\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "short": {
+      "video_id": "bYk9BT4n6aY",
+      "url": "https://www.youtube.com/watch?v=bYk9BT4n6aY",
+      "title": "網頁自動化總卡關？免費開源 BrowserOS 實測！ #Shorts",
+      "category_id": "27",
+      "tags_count": 25,
+      "privacy_status": "private",
+      "publish_at": "2026-12-20T02:45:00Z",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaZT3nbKbhsft0hRMxvnyZg36_g0AfTmYD7HqXwCe7Q1E4nujKxiF6-u89hOjwE",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/short_subtitles.vtt"
+      },
+      "sha256": "aa662754397cfe03838627c346f22416fbe0f5798012414ec297178172193fa3",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261219_183001_gh_browseros/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=z4gW9euKrow\n《BrowserOS 新手教學：非工程師也能用的瀏覽器 Agent》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-19T11:39:17.540894+00:00"
+  }
+}
