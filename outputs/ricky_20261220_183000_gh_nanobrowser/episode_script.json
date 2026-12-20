@@ -1,0 +1,6449 @@
+{
+  "episode_id": "ricky_20261220_183000_gh_nanobrowser",
+  "title": "Nanobrowser 新手教學：讓 AI 直接操作你的瀏覽器",
+  "thumbnail_line1": "1.4萬星開源",
+  "thumbnail_line2": "網頁雜事自動跑",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Nanobrowser",
+  "secondary_keywords": [
+    "Nanobrowser 安裝教學",
+    "Nanobrowser setup",
+    "Nanobrowser extension",
+    "Nanobrowser Ollama 本地模型",
+    "Nanobrowser AI 瀏覽器代理",
+    "Chrome AI 自動化外掛",
+    "瀏覽器 AI Agent 教學",
+    "Claude Code 搭配 Nanobrowser",
+    "nanobrowser",
+    "nanobrowser ai",
+    "nanobrowser setup",
+    "nano browser ai شرح"
+  ],
+  "seo_tags": [
+    "Nanobrowser",
+    "Nanobrowser 教學",
+    "Nanobrowser 實測",
+    "Nanobrowser 怎麼用",
+    "Nanobrowser 入門",
+    "Nanobrowser 安裝教學",
+    "Nanobrowser setup",
+    "Nanobrowser extension",
+    "Nanobrowser Ollama 本地模型",
+    "Nanobrowser AI 瀏覽器代理",
+    "Chrome AI 自動化外掛",
+    "瀏覽器 AI Agent 教學",
+    "Claude Code 搭配 Nanobrowser",
+    "nanobrowser ai",
+    "nano browser ai شرح",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "AI自動化",
+    "AI Agent 教學",
+    "Claude Code 教學"
+  ],
+  "youtube_description_summary": "每天卡在跨站查資料、網頁填表與後台雜事？這支影片帶你實測 14,616 顆星的免費開源代理 Nanobrowser！從 Chrome 安裝與白話原理、供應商 PDF 跨站比價自動填表、Playbook 重複流程與 Ollama 設定，到最後對比 Claude Code、Codex 與 Grok Bot 的費用與日常分工，非技術人也能一次上手。",
+  "hashtags": [
+    "#Nanobrowser",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 一行指令啟動實戰",
+    "02 Nanobrowser 運作原理",
+    "03 Nanobrowser 安裝設定",
+    "04 駕馭代理的四個基本功",
+    "05 Playbook 與 MCP 實戰",
+    "06 跟 Claude Code 對比",
+    "07 新手必避的三個踩雷區",
+    "08 五步上手與實戰總結"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "終端機敲下 pnpm build 把",
+        "Nanobrowser 編進 dist 資料夾",
+        "直接載進 Chrome 擴充功能",
+        "再用 /model 接上模型",
+        "接下來我雙手離開鍵盤",
+        "它就自動幫我把已登入的",
+        "後台查價跟填表全部跑完"
+      ],
+      "spoken_clauses": [
+        "終端機敲下pnpm build把",
+        "Nanobrowser編進dist資料夾",
+        "直接載進Chrome擴充功能",
+        "再用、model接上模型",
+        "接下來我雙手離開鍵盤",
+        "它就自動幫我把已登入的",
+        "後台查價跟填表全部跑完"
+      ],
+      "spoken_paragraph": "終端機敲下pnpm build把Nanobrowser編進dist資料夾，直接載進Chrome擴充功能，再用、model接上模型。接下來我雙手離開鍵盤，它就自動幫我把已登入的後台查價跟填表全部跑完！",
+      "visual_title": "一行編譯啟動網頁代理",
+      "visual_subtitle": "從終端機建置到載入擴充功能自動填表",
+      "badge_text": "pnpm build 實測",
+      "nodes": [
+        {
+          "label": "pnpm build",
+          "sub": "將專案原始碼編譯進 dist 資料夾",
+          "tag": "步驟一",
+          "metric": "14,616 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "載入擴充功能",
+          "sub": "把建置成果直接載入 Chrome 執行",
+          "tag": "步驟二",
+          "metric": "1,586 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "model 切模",
+          "sub": "用斜線指令快速綁定主力 AI 模型",
+          "tag": "步驟三",
+          "metric": "20 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "自動查價填表",
+          "sub": "操作已登入後台跑完比價與填表",
+          "tag": "實戰成果",
+          "metric": "10 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙手離鍵盤全自動",
+      "callout_body": "接上模型後直接操作已登入後台完成查價填表",
+      "code_lines": [
+        "pnpm build",
+        "# 將 dist 資料夾載入 Chrome 擴充功能",
+        "/model 切換主力推理模型"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這可不是什麼寫死的爬蟲腳本喔",
+        "它是最近在 GitHub 上衝到 14,616",
+        "顆星的開源瀏覽器代理 Nanobrowser",
+        "支援 Chrome 跟 Edge",
+        "主打直接接管你平常已經登入好的真實瀏覽器"
+      ],
+      "spoken_clauses": [
+        "這可不是什麼寫死的爬蟲腳本喔",
+        "它是最近在GitHub上衝到一萬四千六百一十六",
+        "顆星的開源瀏覽器代理Nanobrowser",
+        "支援Chrome跟Edge",
+        "主打直接接管你平常已經登入好的真實瀏覽器"
+      ],
+      "spoken_paragraph": "這可不是什麼寫死的爬蟲腳本喔！它是最近在GitHub上衝到一萬四千六百一十六顆星的開源瀏覽器代理Nanobrowser，支援Chrome跟Edge，主打直接接管你平常已經登入好的真實瀏覽器。",
+      "visual_title": "14,616 星開源瀏覽器代理",
+      "visual_subtitle": "接管已登入真實瀏覽器而非寫死爬蟲",
+      "badge_text": "GitHub 14,616 ★",
+      "nodes": [
+        {
+          "label": "14,616 顆星",
+          "sub": "GitHub 上快速累積的高關注開源代理",
+          "tag": "開源熱度",
+          "metric": "14,616 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "非寫死爬蟲",
+          "sub": "由 AI 代理動態判斷而非死板腳本",
+          "tag": "核心定位",
+          "metric": "20 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "Chrome 與 Edge",
+          "sub": "同時相容兩大主流桌面瀏覽器環境",
+          "tag": "雙瀏覽器",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "已登入環境",
+          "sub": "直接沿用日常瀏覽器的真實登入狀態",
+          "tag": "最大亮點",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實瀏覽器接管",
+      "callout_body": "跨 Chrome 與 Edge 執行免寫死脆弱爬蟲規則",
+      "code_lines": [
+        "Repo: nanobrowser/nanobrowser",
+        "Stars: 14,616 | Browser: Chrome & Edge"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼這件事這麼關鍵",
+        "我平常每天混用 Claude Code",
+        "跟 Codex 寫程式",
+        "但只要碰到要登入公司後台",
+        "切三個供應商網站比價再填表單的雜事",
+        "終端機工具其實很難直接幫你點畫面"
+      ],
+      "spoken_clauses": [
+        "為什麼這件事這麼關鍵",
+        "我平常每天混用Claude Code",
+        "跟Codex寫程式",
+        "但只要碰到要登入公司後台",
+        "切三個供應商網站比價再填表單的雜事",
+        "終端機工具其實很難直接幫你點畫面"
+      ],
+      "spoken_paragraph": "為什麼這件事這麼關鍵？我平常每天混用Claude Code跟Codex寫程式。但只要碰到要登入公司後台、切三個供應商網站比價再填表單的雜事，終端機工具其實很難直接幫你點畫面。",
+      "visual_title": "終端機難處理的網頁雜事",
+      "visual_subtitle": "寫程式用 CLI 但後台點擊填表靠瀏覽器",
+      "badge_text": "日常實戰痛點",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "日常寫程式與本機終端機開發主力",
+          "tag": "開發工具",
+          "metric": "20 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 協作",
+          "sub": "混用處理程式碼重構與除錯任務",
+          "tag": "開發助手",
+          "metric": "10 Forks",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "跨三站比價",
+          "sub": "切換三個供應商網站查詢庫存與價格",
+          "tag": "網頁雜事",
+          "metric": "3 個網站",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "公司後台填表",
+          "sub": "需登入真實網頁介面逐欄點擊輸入",
+          "tag": "終端盲區",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "補齊視覺操作缺口",
+      "callout_body": "跨三站比價與公司後台表單非終端機強項",
+      "code_lines": [
+        "Claude Code / Codex -> 程式碼與終端機任務",
+        "Nanobrowser -> 已登入後台點擊與表單填寫"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "以前要自動化這類網頁流程",
+        "不是得寫一堆脆弱的網頁選擇器",
+        "就是要搞定煩死人的帳號登入驗證跟 Cookie",
+        "結果網站只要稍微改個按鈕位置",
+        "整個腳本就當場報廢",
+        "維護起來真的比自己手動點還累"
+      ],
+      "spoken_clauses": [
+        "以前要自動化這類網頁流程",
+        "不是得寫一堆脆弱的網頁選擇器",
+        "就是要搞定煩死人的帳號登入驗證跟Cookie",
+        "結果網站只要稍微改個按鈕位置",
+        "整個腳本就當場報廢",
+        "維護起來真的比自己手動點還累"
+      ],
+      "spoken_paragraph": "以前要自動化這類網頁流程，不是得寫一堆脆弱的網頁選擇器，就是要搞定煩死人的帳號登入驗證跟Cookie。結果網站只要稍微改個按鈕位置，整個腳本就當場報廢，維護起來真的比自己手動點還累！",
+      "visual_title": "傳統爬蟲腳本為何難維護",
+      "visual_subtitle": "選擇器脆弱與登入驗證讓自動化成本過高",
+      "badge_text": "舊方案痛點",
+      "nodes": [
+        {
+          "label": "脆弱選擇器",
+          "sub": "硬寫網頁元件路徑只要改版就失效",
+          "tag": "舊式腳本",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "帳號登入驗證",
+          "sub": "處理繁瑣登入流程與驗證機制耗時",
+          "tag": "權限門檻",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "Cookie 維護",
+          "sub": "憑證一過期就得重新抓取與更新",
+          "tag": "狀態中斷",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "高維護成本",
+          "sub": "網站微調就得修腳本比手點還累",
+          "tag": "效率損耗",
+          "metric": "20 ★",
+          "icon": "playwright",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "維護比手點更累",
+      "callout_body": "只要網頁按鈕稍微移位整支腳本就當場報廢",
+      "code_lines": [
+        "# 傳統腳本常見死因",
+        "selector: button.submit-v2 -> 改版立刻失效",
+        "auth: Cookie 與登入驗證頻繁過期"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "我這幾天把 Nanobrowser",
+        "最新的 v0.3.0 完整實測了一輪",
+        "發現它不只是能幫你點擊網頁而已",
+        "新版直接補齊了 PDF 上傳",
+        "/mode 與 /model 快捷指令",
+        "甚至還能把流程存成 Playbook 重複跑"
+      ],
+      "spoken_clauses": [
+        "我這幾天把Nanobrowser",
+        "最新的零點三點零版完整實測了一輪",
+        "發現它不只是能幫你點擊網頁而已",
+        "新版直接補齊了PDF上傳",
+        "、mode與、model快捷指令",
+        "甚至還能把流程存成Playbook重複跑"
+      ],
+      "spoken_paragraph": "我這幾天把Nanobrowser最新的零點三點零版完整實測了一輪，發現它不只是能幫你點擊網頁而已。新版直接補齊了PDF上傳、mode與、model快捷指令，甚至還能把流程存成Playbook重複跑！",
+      "visual_title": "v0.3.0 新版四大核心升級",
+      "visual_subtitle": "補齊 PDF 上傳快捷指令與流程劇本重跑",
+      "badge_text": "v0.3.0 實測",
+      "nodes": [
+        {
+          "label": "v0.3.0 新版",
+          "sub": "2026-10-15 發布的最新正式開源版本",
+          "tag": "版本亮點",
+          "metric": "v0.3.0",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "PDF 檔案上傳",
+          "sub": "對話框直接支援上傳 PDF 表單處理",
+          "tag": "PR #462",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "mode 與 /model",
+          "sub": "新增斜線快捷指令隨時切換模式模型",
+          "tag": "PR #466",
+          "metric": "20 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "Playbook 劇本",
+          "sub": "將跑通的操作流程存成範本重複執行",
+          "tag": "PR #464",
+          "metric": "10 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從點擊升級成流程",
+      "callout_body": "整合檔案讀取模型切換與重複劇本執行能力",
+      "code_lines": [
+        "Release: v0.3.0 (2026-10-15)",
+        "Features: PDF Upload | /mode | /model | Playbook"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "stocks",
+      "clauses": [
+        "更實際的是它完全免費開源",
+        "目前已經有 1,586 個 Fork",
+        "整個專案用 TypeScript 寫成",
+        "你不需要額外付月費訂閱",
+        "只要接自己的 API Key",
+        "或是連本機的 Ollama 模型就能立刻開工"
+      ],
+      "spoken_clauses": [
+        "更實際的是它完全免費開源",
+        "目前已經有一千五百八十六個Fork",
+        "整個專案用TypeScript寫成",
+        "你不需要額外付月費訂閱",
+        "只要接自己的API Key",
+        "或是連本機的Ollama模型就能立刻開工"
+      ],
+      "spoken_paragraph": "更實際的是它完全免費開源，目前已經有一千五百八十六個Fork，整個專案用TypeScript寫成。你不需要額外付月費訂閱，只要接自己的API Key，或是連本機的Ollama模型就能立刻開工。",
+      "visual_title": "免費開源免月費彈性接模型",
+      "visual_subtitle": "TypeScript 打造可接 API 或本機 Ollama",
+      "badge_text": "1,586 Forks",
+      "nodes": [
+        {
+          "label": "完全免費開源",
+          "sub": "不用額外付月費訂閱即可完整使用",
+          "tag": "零月費",
+          "metric": "$0",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "1,586 個 Fork",
+          "sub": "開源社群分支活躍維護與延伸度高",
+          "tag": "社群熱度",
+          "metric": "1,586",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "TypeScript",
+          "sub": "全專案採用 TypeScript 開發易於閱讀",
+          "tag": "開發語言",
+          "metric": "10 Forks",
+          "icon": "typescript",
+          "trend": "neutral"
+        },
+        {
+          "label": "自接模型金鑰",
+          "sub": "支援自有 API Key 與本機 Ollama 模型",
+          "tag": "模型彈性",
+          "metric": "14,616 ★",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免綁月費訂閱制",
+      "callout_body": "自帶 API Key 或連本機 Ollama 即可立刻開工",
+      "code_lines": [
+        "Pricing: Free & Open Source ($0/mo)",
+        "Codebase: TypeScript (1,586 Forks)",
+        "Provider: Own API Key / Local Ollama"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "為了讓大家真的能帶回工作上用",
+        "今天整集我會用一個真實採購場景貫穿全程",
+        "直接丟一份供應商的 PDF 報價單進去",
+        "讓它跨三個已登入比價網站查庫存單價",
+        "最後自動把結果填進內部採購申請表"
+      ],
+      "spoken_clauses": [
+        "為了讓大家真的能帶回工作上用",
+        "今天整集我會用一個真實採購場景貫穿全程",
+        "直接丟一份供應商的PDF報價單進去",
+        "讓它跨三個已登入比價網站查庫存單價",
+        "最後自動把結果填進內部採購申請表"
+      ],
+      "spoken_paragraph": "為了讓大家真的能帶回工作上用，今天整集我會用一個真實採購場景貫穿全程。直接丟一份供應商的PDF報價單進去，讓它跨三個已登入比價網站查庫存單價。最後自動把結果填進內部採購申請表。",
+      "visual_title": "全片貫穿真實採購實戰案例",
+      "visual_subtitle": "從報價單解析跨站查價到填寫內部申請表",
+      "badge_text": "端到端場景",
+      "nodes": [
+        {
+          "label": "PDF 報價單",
+          "sub": "直接上傳供應商原始報價文件解析",
+          "tag": "任務起點",
+          "metric": "步驟 1",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "三站跨網查價",
+          "sub": "自動切換三個已登入比價網站查詢",
+          "tag": "跨站操作",
+          "metric": "3 個網站",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "核對庫存單價",
+          "sub": "同步確認即時庫存狀態與市場單價",
+          "tag": "資料比對",
+          "metric": "14,616 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "內部表單回填",
+          "sub": "把整理好的結果自動填入採購申請表",
+          "tag": "最終交付",
+          "metric": "1,586 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三段作業一次串通",
+      "callout_body": "用真實職場流程驗收讀檔查價與表單回填",
+      "code_lines": [
+        "Step 1: 丟入供應商 PDF 報價單",
+        "Step 2: 跨 3 個已登入比價網站查庫存單價",
+        "Step 3: 自動填寫內部採購申請表"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動實戰",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "接下來我們會先搞懂它的底層運作原理",
+        "再一步步帶你安裝設定、拆解四個必學基本功",
+        "後面還會聊 Playbook、MCP 串接",
+        "以及它跟 Claude Code 怎麼分工",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我們會先搞懂它的底層運作原理",
+        "再一步步帶你安裝設定、拆解四個必學基本功",
+        "後面還會聊Playbook、MCP串接",
+        "以及它跟Claude Code怎麼分工",
+        "準備好了嗎，那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我們會先搞懂它的底層運作原理，再一步步帶你安裝設定、拆解四個必學基本功，後面還會聊Playbook、MCP串接，以及它跟Claude Code怎麼分工。準備好了嗎？那我們直接開始！",
+      "visual_title": "本集實戰四階段學習路線",
+      "visual_subtitle": "從底層原理安裝上手到進階生態工具分工",
+      "badge_text": "完整章節路線",
+      "nodes": [
+        {
+          "label": "Nanobrowser",
+          "sub": "很多非技術背景的朋友看到瀏覽器代",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Nanobrowser",
+          "sub": "安裝 Nanobrowser 其實有兩條路",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭代理的四個基",
+          "sub": "剛跑通查價只是熱身，接下來我們要",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "Playbook 與 MCP",
+          "sub": "上一章我們把單次比價跟填表都跑通",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "照步驟從零上手",
+      "callout_body": "先懂原理再跑實測最後整合進日常工作流",
+      "code_lines": [
+        "01 底層運作原理拆解",
+        "02 安裝與模型金鑰設定",
+        "03 四個必學操作基本功",
+        "04 Playbook / MCP 與 Claude Code 分工"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "很多非技術背景的朋友看到瀏覽器代理",
+        "第一個反應都是這跟以前",
+        "的按鍵精靈到底有什麼差",
+        "其實差別非常大",
+        "傳統腳本就像盲人摸象",
+        "只會傻傻記住固定座標點下去",
+        "只要網頁稍微改版就當場卡死"
+      ],
+      "spoken_clauses": [
+        "很多非技術背景的朋友看到瀏覽器代理",
+        "第一個反應都是這跟以前",
+        "的按鍵精靈到底有什麼差",
+        "其實差別非常大",
+        "傳統腳本就像盲人摸象",
+        "只會傻傻記住固定座標點下去",
+        "只要網頁稍微改版就當場卡死"
+      ],
+      "spoken_paragraph": "很多非技術背景的朋友看到瀏覽器代理，第一個反應都是這跟以前的按鍵精靈到底有什麼差？其實差別非常大！傳統腳本就像盲人摸象，只會傻傻記住固定座標點下去，只要網頁稍微改版就當場卡死。",
+      "visual_title": "代理與按鍵精靈本質差異",
+      "visual_subtitle": "固定座標盲點與語意理解操作的關鍵分水嶺",
+      "badge_text": "白話觀念拆解",
+      "nodes": [
+        {
+          "label": "按鍵精靈邏輯",
+          "sub": "像盲人摸象只會死記固定座標點擊",
+          "tag": "傳統腳本",
+          "metric": "14,616 ★",
+          "icon": "playwright",
+          "trend": "down"
+        },
+        {
+          "label": "改版即刻卡死",
+          "sub": "只要網頁版面稍微變動就當場失效",
+          "tag": "致命缺點",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "視覺語意理解",
+          "sub": "瀏覽器代理能先看懂頁面內容再動作",
+          "tag": "核心差別",
+          "metric": "20 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別死板座標點擊",
+      "callout_body": "傳統腳本只記固定座標網頁稍改版就卡死",
+      "code_lines": [
+        "# 傳統按鍵精靈寫法",
+        "mouse_click(x=420, y=315)  # 網頁微調即點空"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "你可以把 Nanobrowser",
+        "想像成一位帶著你門禁卡的駐點行政專員",
+        "他不用自己重新申請帳號",
+        "也不用管密碼放哪裡",
+        "直接坐在你的位子上",
+        "用你已經登入好的瀏覽器看懂畫面",
+        "逐欄把表單填完"
+      ],
+      "spoken_clauses": [
+        "你可以把Nanobrowser",
+        "想像成一位帶著你門禁卡的駐點行政專員",
+        "他不用自己重新申請帳號",
+        "也不用管密碼放哪裡",
+        "直接坐在你的位子上",
+        "用你已經登入好的瀏覽器看懂畫面",
+        "逐欄把表單填完"
+      ],
+      "spoken_paragraph": "你可以把Nanobrowser想像成一位帶著你門禁卡的駐點行政專員。他不用自己重新申請帳號，也不用管密碼放哪裡？直接坐在你的位子上，用你已經登入好的瀏覽器看懂畫面、逐欄把表單填完。",
+      "visual_title": "帶著門禁卡的駐點行政專員",
+      "visual_subtitle": "沿用你的已登入瀏覽器看懂畫面逐欄填表",
+      "badge_text": "生活化比喻",
+      "nodes": [
+        {
+          "label": "駐點行政專員",
+          "sub": "像真人助手坐在你的位子上直接作業",
+          "tag": "角色比喻",
+          "metric": "1,586 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "共用門禁權限",
+          "sub": "不用重申帳號也不必另行管理密碼",
+          "tag": "沿用登入",
+          "metric": "20 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "即時判讀畫面",
+          "sub": "直接看懂已登入網頁上的欄位結構",
+          "tag": "視覺閱讀",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "逐欄填寫表單",
+          "sub": "依照任務需求準確把資料輸入完畢",
+          "tag": "自動執行",
+          "metric": "14,616 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免重建帳號密碼",
+      "callout_body": "直接坐在你的工作桌面沿用現有登入權限",
+      "code_lines": [
+        "Browser Session -> 沿用現有門禁權限",
+        "Visual Read -> 看懂欄位逐筆填表"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更聰明的是",
+        "這位駐點行政專員如果發現自己剛剛填錯欄位",
+        "或是網頁突然跳出一個紅字警告視窗",
+        "他不會兩手一攤直接放棄",
+        "他會自己讀懂畫面上的錯誤訊息",
+        "退回上一步重新修改",
+        "直到確認無誤為止"
+      ],
+      "spoken_clauses": [
+        "更聰明的是",
+        "這位駐點行政專員如果發現自己剛剛填錯欄位",
+        "或是網頁突然跳出一個紅字警告視窗",
+        "他不會兩手一攤直接放棄",
+        "他會自己讀懂畫面上的錯誤訊息",
+        "退回上一步重新修改",
+        "直到確認無誤為止"
+      ],
+      "spoken_paragraph": "更聰明的是，這位駐點行政專員如果發現自己剛剛填錯欄位，或是網頁突然跳出一個紅字警告視窗，他不會兩手一攤直接放棄。他會自己讀懂畫面上的錯誤訊息，退回上一步重新修改，直到確認無誤為止！",
+      "visual_title": "看懂紅字錯誤並自動修正",
+      "visual_subtitle": "跳出警告視窗時會讀懂訊息並退回重填",
+      "badge_text": "自動容錯能力",
+      "nodes": [
+        {
+          "label": "偵測錯誤警告",
+          "sub": "發現填錯欄位或突然跳出紅字視窗",
+          "tag": "異常捕捉",
+          "metric": "20 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "判讀錯誤原因",
+          "sub": "主動閱讀畫面上的錯誤說明與規則",
+          "tag": "語意理解",
+          "metric": "10 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "退回步驟修正",
+          "sub": "不兩手一攤直接放棄而是退回重改",
+          "tag": "自我修正",
+          "metric": "14,616 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "確認無誤提交",
+          "sub": "持續檢查畫面狀態直到確認完全正確",
+          "tag": "結果驗收",
+          "metric": "1,586 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "出錯不會直接放棄",
+      "callout_body": "讀懂畫面錯誤提示後自行退回修改到正確",
+      "code_lines": [
+        "Alert: 欄位格式錯誤紅字警告",
+        "Recovery: 讀取提示 -> 退回上一步 -> 修正重填"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "我們實際打開瀏覽器右側的側邊欄來看",
+        "整個介面其實非常乾淨",
+        "下面就是你下指令的對話框",
+        "上面會即時列出它每一步的思考跟操作紀錄",
+        "你完全看得到它點了哪個按鈕、輸入了什麼文字",
+        "一點都不黑箱"
+      ],
+      "spoken_clauses": [
+        "我們實際打開瀏覽器右側的側邊欄來看",
+        "整個介面其實非常乾淨",
+        "下面就是你下指令的對話框",
+        "上面會即時列出它每一步的思考跟操作紀錄",
+        "你完全看得到它點了哪個按鈕、輸入了什麼文字",
+        "一點都不黑箱"
+      ],
+      "spoken_paragraph": "我們實際打開瀏覽器右側的側邊欄來看，整個介面其實非常乾淨。下面就是你下指令的對話框，上面會即時列出它每一步的思考跟操作紀錄，你完全看得到它點了哪個按鈕、輸入了什麼文字，一點都不黑箱。",
+      "visual_title": "右側側邊欄全透明操作紀錄",
+      "visual_subtitle": "對話下指令並即時監看每一步思考與點擊",
+      "badge_text": "零黑箱介面",
+      "nodes": [
+        {
+          "label": "右側邊欄介面",
+          "sub": "直接開啟瀏覽器右側面板畫面乾淨",
+          "tag": "工作面板",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "底部指令輸入",
+          "sub": "在下方對話框直接下達自然語言任務",
+          "tag": "任務下達",
+          "metric": "14,616 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "即時思考日誌",
+          "sub": "上方同步列出代理每一步的思考過程",
+          "tag": "過程透明",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "點擊輸入可視",
+          "sub": "清楚交代點擊按鈕與輸入文字不黑箱",
+          "tag": "可控稽核",
+          "metric": "20 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "每步操作全程可見",
+      "callout_body": "點了哪顆按鈕與輸入文字全部攤開看得到",
+      "code_lines": [
+        "[Thought] 找到報價表單的型號輸入欄位",
+        "[Action] Click #12 -> Type 'Part-A01'"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那它背後到底是怎麼看懂網頁的",
+        "當你送出任務後",
+        "Nanobrowser 會先掃描當下網頁的元件結構",
+        "把畫面上所有可點擊的按鈕",
+        "輸入框跟選單全部標上編號",
+        "再連同畫面截圖一起交給模型判斷"
+      ],
+      "spoken_clauses": [
+        "那它背後到底是怎麼看懂網頁的",
+        "當你送出任務後",
+        "Nanobrowser會先掃描當下網頁的元件結構",
+        "把畫面上所有可點擊的按鈕",
+        "輸入框跟選單全部標上編號",
+        "再連同畫面截圖一起交給模型判斷"
+      ],
+      "spoken_paragraph": "那它背後到底是怎麼看懂網頁的？當你送出任務後，Nanobrowser會先掃描當下網頁的元件結構，把畫面上所有可點擊的按鈕、輸入框跟選單全部標上編號，再連同畫面截圖一起交給模型判斷。",
+      "visual_title": "結構掃描加截圖的雙重感知",
+      "visual_subtitle": "替網頁互動元件編號並搭配截圖送交模型",
+      "badge_text": "網頁感知原理",
+      "nodes": [
+        {
+          "label": "掃描網頁結構",
+          "sub": "先解析當前頁面的互動元件層級結構",
+          "tag": "結構解析",
+          "metric": "14,616 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "元件自動編號",
+          "sub": "把可點擊按鈕輸入框選單全部標編號",
+          "tag": "精準定位",
+          "metric": "#1 ~ #N",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "同步畫面截圖",
+          "sub": "截取即時網頁畫面提供完整視覺脈絡",
+          "tag": "視覺快照",
+          "metric": "20 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "交由模型判斷",
+          "sub": "結合結構編號與截圖決定最佳操作",
+          "tag": "多模態",
+          "metric": "10 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "元件編號加截圖",
+      "callout_body": "將按鈕輸入框編號並結合截圖讓模型精準判斷",
+      "code_lines": [
+        "1. Scan DOM -> 標記按鈕、輸入框與選單編號",
+        "2. Capture Screen -> 截圖連同編號送給模型"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著它會做一個很像人類的動作迴圈",
+        "先規劃這一步該做什麼",
+        "決定去點編號幾的欄位",
+        "執行完再立刻重抓一次最新畫面確認結果",
+        "如果網頁還在轉圈圈載入",
+        "它也會知道要先等一下",
+        "不會急著亂點一通"
+      ],
+      "spoken_clauses": [
+        "接著它會做一個很像人類的動作迴圈",
+        "先規劃這一步該做什麼",
+        "決定去點編號幾的欄位",
+        "執行完再立刻重抓一次最新畫面確認結果",
+        "如果網頁還在轉圈圈載入",
+        "它也會知道要先等一下",
+        "不會急著亂點一通"
+      ],
+      "spoken_paragraph": "接著它會做一個很像人類的動作迴圈：先規劃這一步該做什麼，決定去點編號幾的欄位，執行完再立刻重抓一次最新畫面確認結果。如果網頁還在轉圈圈載入，它也會知道要先等一下，不會急著亂點一通。",
+      "visual_title": "仿人類的規劃執行驗證迴圈",
+      "visual_subtitle": "先規劃再點編號元件並重抓畫面確認狀態",
+      "badge_text": "動作閉環機制",
+      "nodes": [
+        {
+          "label": "步驟任務規劃",
+          "sub": "先決定這一步要達成什麼目標動作",
+          "tag": "Step 1",
+          "metric": "1,586 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "點選編號元件",
+          "sub": "鎖定對應編號欄位執行點擊或輸入",
+          "tag": "Step 2",
+          "metric": "20 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "重抓畫面驗證",
+          "sub": "動作完成立刻重新截圖確認執行結果",
+          "tag": "Step 3",
+          "metric": "10 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "智慧等待載入",
+          "sub": "網頁還在轉圈載入時先等待不亂點",
+          "tag": "防呆機制",
+          "metric": "14,616 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂等待不亂點一通",
+      "callout_body": "每次動作後重新截圖確認遇載入會先暫停",
+      "code_lines": [
+        "Loop: Plan -> Click #ID -> Re-capture -> Verify",
+        "Wait: 偵測頁面轉圈載入時自動稍候"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "我這幾天實測有特別注意到",
+        "最新版在動作初始化跟擷取畫面的",
+        "速度上最佳化非常明顯",
+        "以前這類瀏覽器代理每點一下都要發呆好幾秒",
+        "現在切換分頁跟連續填欄位順暢很多",
+        "跑多頁比價才不會等到睡著"
+      ],
+      "spoken_clauses": [
+        "我這幾天實測有特別注意到",
+        "最新版在動作初始化跟擷取畫面的",
+        "速度上最佳化非常明顯",
+        "以前這類瀏覽器代理每點一下都要發呆好幾秒",
+        "現在切換分頁跟連續填欄位順暢很多",
+        "跑多頁比價才不會等到睡著"
+      ],
+      "spoken_paragraph": "我這幾天實測有特別注意到，最新版在動作初始化跟擷取畫面的速度上最佳化非常明顯！以前這類瀏覽器代理每點一下都要發呆好幾秒，現在切換分頁跟連續填欄位順暢很多，跑多頁比價才不會等到睡著。",
+      "visual_title": "動作初始化與擷取大幅提速",
+      "visual_subtitle": "切分頁與連續填表更流暢不再久等發呆",
+      "badge_text": "PR #467 提速",
+      "nodes": [
+        {
+          "label": "動作快速啟動",
+          "sub": "大幅縮短每一步動作初始化等待時間",
+          "tag": "PR #467",
+          "metric": "20 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "畫面極速擷取",
+          "sub": "最佳化網頁截圖速度告別每點必發呆",
+          "tag": "效能最佳化",
+          "metric": "10 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "流暢切換分頁",
+          "sub": "跑多頁跨站比價時切頁反應更俐落",
+          "tag": "多頁任務",
+          "metric": "14,616 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "連續填表提速",
+          "sub": "接連填寫多筆表單欄位節奏明顯加快",
+          "tag": "實測體感",
+          "metric": "1,586 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "多頁比價順暢許多",
+      "callout_body": "減少每步等待延遲讓連續填欄位不再發呆",
+      "code_lines": [
+        "PR #467: Speed up action setup and page capture"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 運作原理",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "也因為它全程就在你本機的瀏覽器裡運作",
+        "你的登入狀態跟瀏覽紀錄不需要上",
+        "傳到別人的雲端伺服器",
+        "懂了這套看畫面、做規劃",
+        "錯了就修正的運作邏輯",
+        "接下來我們馬上把它裝起來跑第一個真實任務"
+      ],
+      "spoken_clauses": [
+        "也因為它全程就在你本機的瀏覽器裡運作",
+        "你的登入狀態跟瀏覽紀錄不需要上",
+        "傳到別人的雲端伺服器",
+        "懂了這套看畫面、做規劃",
+        "錯了就修正的運作邏輯",
+        "接下來我們馬上把它裝起來跑第一個真實任務"
+      ],
+      "spoken_paragraph": "也因為它全程就在你本機的瀏覽器裡運作，你的登入狀態跟瀏覽紀錄不需要上傳到別人的雲端伺服器。懂了這套看畫面、做規劃、錯了就修正的運作邏輯。接下來我們馬上把它裝起來跑第一個真實任務！",
+      "visual_title": "本機瀏覽器執行兼顧隱私",
+      "visual_subtitle": "登入狀態留在本機免上傳第三方雲端主機",
+      "badge_text": "本機隱私架構",
+      "nodes": [
+        {
+          "label": "本機端直接跑",
+          "sub": "全程在自己電腦的瀏覽器內完成操作",
+          "tag": "執行環境",
+          "metric": "10 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "登入狀態不外流",
+          "sub": "帳號登入資訊無須上傳他人雲端主機",
+          "tag": "隱私把關",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "瀏覽紀錄留存",
+          "sub": "日常瀏覽與操作軌跡全保留在本機",
+          "tag": "資安優勢",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "準備動手安裝",
+          "sub": "掌握運作邏輯後馬上裝起來跑實戰",
+          "tag": "下階段",
+          "metric": "20 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "憑證不離本機電腦",
+      "callout_body": "懂了看畫面規劃修正邏輯就能動手安裝",
+      "code_lines": [
+        "Execution: Local Browser Extension",
+        "Privacy: Login Cookies & History Stay Local"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Nanobrowser, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "excited",
+      "clauses": [
+        "安裝 Nanobrowser 其實有兩條路",
+        "一般新手我最推薦直接走",
+        "Chrome 線上應用程式商店",
+        "搜尋名稱免費一鍵安裝就好",
+        "前後花不到 30 秒",
+        "如果你平常慣用 Edge 瀏覽器",
+        "同樣也能直接支援安裝"
+      ],
+      "spoken_clauses": [
+        "安裝Nanobrowser其實有兩條路",
+        "一般新手我最推薦直接走",
+        "Chrome線上應用程式商店",
+        "搜尋名稱免費一鍵安裝就好",
+        "前後花不到三十秒",
+        "如果你平常慣用Edge瀏覽器",
+        "同樣也能直接支援安裝"
+      ],
+      "spoken_paragraph": "安裝Nanobrowser其實有兩條路，一般新手我最推薦直接走Chrome線上應用程式商店，搜尋名稱免費一鍵安裝就好，前後花不到三十秒。如果你平常慣用Edge瀏覽器，同樣也能直接支援安裝！",
+      "visual_title": "新手 30 秒商店免費安裝",
+      "visual_subtitle": "Chrome 與 Edge 皆可直接搜尋擴充功能安裝",
+      "badge_text": "30 秒快速安裝",
+      "nodes": [
+        {
+          "label": "擴充商店安裝",
+          "sub": "走 Chrome 線上應用程式商店直接搜尋",
+          "tag": "新手推薦",
+          "metric": "14,616 ★",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "30 秒內完成",
+          "sub": "零設定門檻前後不到 30 秒就能裝好",
+          "tag": "極速上手",
+          "metric": "< 30 秒",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Edge 同步支援",
+          "sub": "慣用 Edge 瀏覽器也能直接支援安裝",
+          "tag": "跨瀏覽器",
+          "metric": "20 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "新手免碰終端機",
+      "callout_body": "從擴充商店免費一鍵安裝不到 30 秒就搞定",
+      "code_lines": [
+        "Chrome Web Store -> 搜尋 Nanobrowser -> 免費安裝",
+        "Edge 瀏覽器 -> 同步支援擴充安裝"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "那如果你想跟我開場一樣",
+        "自己拉原始碼來玩最新功能",
+        "也很單純，開終端機把專案抓下來",
+        "進資料夾跑 pnpm install 裝完套件",
+        "接著一行 pnpm build 編進 dist",
+        "最後在擴充功能頁載入未封裝專案就搞定"
+      ],
+      "spoken_clauses": [
+        "那如果你想跟我開場一樣",
+        "自己拉原始碼來玩最新功能",
+        "也很單純，開終端機把專案抓下來",
+        "進資料夾跑pnpm install裝完套件",
+        "接著一行pnpm build編進dist",
+        "最後在擴充功能頁載入未封裝專案就搞定"
+      ],
+      "spoken_paragraph": "那如果你想跟我開場一樣自己拉原始碼來玩最新功能，也很單純。開終端機把專案抓下來，進資料夾跑pnpm install裝完套件，接著一行pnpm build編進dist。最後在擴充功能頁載入未封裝專案就搞定。",
+      "visual_title": "開發者原始碼編譯四步驟",
+      "visual_subtitle": "拉專案裝套件編進 dist 再載入未封裝檔",
+      "badge_text": "原始碼建置",
+      "nodes": [
+        {
+          "label": "git clone 專案",
+          "sub": "從終端機把官方開源儲存庫拉下來",
+          "tag": "步驟一",
+          "metric": "1,586 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "pnpm install",
+          "sub": "進資料夾跑指令把相依套件安裝完畢",
+          "tag": "步驟二",
+          "metric": "20 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "pnpm build",
+          "sub": "一行指令把擴充功能編譯進 dist 目錄",
+          "tag": "步驟三",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "載入未封裝檔",
+          "sub": "到瀏覽器擴充功能頁載入未封裝專案",
+          "tag": "步驟四",
+          "metric": "14,616 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "四步體驗最新功能",
+      "callout_body": "自己拉開源原始碼編譯載入流程同樣很單純",
+      "code_lines": [
+        "git clone https://github.com/nanobrowser/nanobrowser.git",
+        "cd nanobrowser && pnpm install",
+        "pnpm build  # builds into dist/"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "裝好之後點開瀏覽器右上角的圖示叫出側邊欄",
+        "第一步就是要幫它接上大腦",
+        "點進設定頁的模型清單",
+        "你可以綁定 OpenAI",
+        "Anthropic 或 Gemini 的 API Key",
+        "想省錢也能直接連本機的 Ollama 模型"
+      ],
+      "spoken_clauses": [
+        "裝好之後點開瀏覽器右上角的圖示叫出側邊欄",
+        "第一步就是要幫它接上大腦",
+        "點進設定頁的模型清單",
+        "你可以綁定OpenAI",
+        "Anthropic或Gemini的API Key",
+        "想省錢也能直接連本機的Ollama模型"
+      ],
+      "spoken_paragraph": "裝好之後點開瀏覽器右上角的圖示叫出側邊欄，第一步就是要幫它接上大腦。點進設定頁的模型清單，你可以綁定OpenAI、Anthropic或Gemini的API Key，想省錢也能直接連本機的Ollama模型！",
+      "visual_title": "開啟側邊欄並綁定模型大腦",
+      "visual_subtitle": "設定頁可接主流雲端 API 或本機 Ollama",
+      "badge_text": "多模型支援",
+      "nodes": [
+        {
+          "label": "OpenAI 金鑰",
+          "sub": "綁定 OpenAI API 驅動網頁代理思考",
+          "tag": "雲端模型",
+          "metric": "20 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Anthropic 串接",
+          "sub": "接入 Claude 系列模型處理多步驟任務",
+          "tag": "雲端模型",
+          "metric": "10 Forks",
+          "icon": "anthropic",
+          "trend": "up"
+        },
+        {
+          "label": "Gemini 模型",
+          "sub": "填入 Gemini API Key 支援多模態判斷",
+          "tag": "雲端模型",
+          "metric": "14,616 ★",
+          "icon": "google",
+          "trend": "up"
+        },
+        {
+          "label": "本機 Ollama",
+          "sub": "想省 API 費用也能直接連本機模型",
+          "tag": "省錢方案",
+          "metric": "1,586 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雲端本機自由選配",
+      "callout_body": "點開右上角圖示進入設定頁即可接上各家模型",
+      "code_lines": [
+        "Settings -> Model List -> Bind API Key",
+        "OpenAI | Anthropic | Gemini | Local Ollama"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "這裡我給新手一個實測建議",
+        "如果你要處理複雜的跨站比價",
+        "千萬別一開始就省過頭選太弱的小模型",
+        "你可以先在對話框輸入 /model",
+        "把主力模型切到推理能力較強的版本",
+        "執行成功率會差非常多"
+      ],
+      "spoken_clauses": [
+        "這裡我給新手一個實測建議",
+        "如果你要處理複雜的跨站比價",
+        "千萬別一開始就省過頭選太弱的小模型",
+        "你可以先在對話框輸入、model",
+        "把主力模型切到推理能力較強的版本",
+        "執行成功率會差非常多"
+      ],
+      "spoken_paragraph": "這裡我給新手一個實測建議：如果你要處理複雜的跨站比價，千萬別一開始就省過頭選太弱的小模型！你可以先在對話框輸入、model，把主力模型切到推理能力較強的版本，執行成功率會差非常多。",
+      "visual_title": "複雜任務別省過頭選小模型",
+      "visual_subtitle": "用 /model 切換高推理模型大幅拉高成功率",
+      "badge_text": "實測避坑建議",
+      "nodes": [
+        {
+          "label": "避開過弱模型",
+          "sub": "跨站比價若選太弱小模型極易失誤",
+          "tag": "新手避坑",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "model 切換",
+          "sub": "對話框輸入快捷指令即時更換主力模型",
+          "tag": "PR #466",
+          "metric": "14,616 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "強推理拉勝率",
+          "sub": "改用推理能力較強版本執行更穩定",
+          "tag": "實測心得",
+          "metric": "1,586 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "主力模型決定成敗",
+      "callout_body": "複雜跨站比價換推理強的模型成功率差很多",
+      "code_lines": [
+        "/model",
+        "# 將主力模型切換至推理能力較強的版本"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "環境都設定好之後",
+        "我們立刻進入今天貫穿全片的實戰案例",
+        "想像你是公司採購",
+        "剛收到供應商寄來的一份 PDF 報價單",
+        "裡面列了 5 項零組件的型號跟報價",
+        "老闆要你先查過市場行情再提採購申請"
+      ],
+      "spoken_clauses": [
+        "環境都設定好之後",
+        "我們立刻進入今天貫穿全片的實戰案例",
+        "想像你是公司採購",
+        "剛收到供應商寄來的一份PDF報價單",
+        "裡面列了五項零組件的型號跟報價",
+        "老闆要你先查過市場行情再提採購申請"
+      ],
+      "spoken_paragraph": "環境都設定好之後，我們立刻進入今天貫穿全片的實戰案例！想像你是公司採購，剛收到供應商寄來的一份PDF報價單，裡面列了五項零組件的型號跟報價，老闆要你先查過市場行情再提採購申請。",
+      "visual_title": "實戰情境採購報價單查核",
+      "visual_subtitle": "收到 5 項零組件 PDF 報價單需先比價再申請",
+      "badge_text": "真實職場場景",
+      "nodes": [
+        {
+          "label": "公司採購角色",
+          "sub": "代入實際職場採購比價與請購流程",
+          "tag": "實戰場景",
+          "metric": "14,616 ★",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "PDF 報價單",
+          "sub": "剛收到供應商寄來的正式報價檔案",
+          "tag": "原始文件",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "5 項零組件",
+          "sub": "表內列出 5 筆零件型號與對應單價",
+          "tag": "查核標的",
+          "metric": "5 筆料號",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "核價再提申請",
+          "sub": "依老闆要求查完行情再送採購申請",
+          "tag": "任務目標",
+          "metric": "10 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先查行情再提申請",
+      "callout_body": "以公司採購視角核對 5 項料號行情後送單",
+      "code_lines": [
+        "Input: 供應商報價單.pdf (5 項零組件型號與報價)",
+        "Goal: 查詢市場行情 -> 提出內部採購申請"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "question",
+      "clauses": [
+        "以前這件事有多煩",
+        "你得一邊盯著 PDF 抄料號",
+        "一邊切去 3 個平常有簽約的",
+        "比價網站逐筆搜庫存",
+        "抄單價，眼睛看到快脫窗還很容易貼錯行",
+        "現在我們直接在 Nanobrowser",
+        "側邊欄把這份 PDF 拖進去上傳"
+      ],
+      "spoken_clauses": [
+        "以前這件事有多煩",
+        "你得一邊盯著PDF抄料號",
+        "一邊切去三個平常有簽約的",
+        "比價網站逐筆搜庫存",
+        "抄單價，眼睛看到快脫窗還很容易貼錯行",
+        "現在我們直接在Nanobrowser",
+        "側邊欄把這份PDF拖進去上傳"
+      ],
+      "spoken_paragraph": "以前這件事有多煩？你得一邊盯著PDF抄料號，一邊切去三個平常有簽約的比價網站逐筆搜庫存、抄單價，眼睛看到快脫窗還很容易貼錯行。現在我們直接在Nanobrowser側邊欄把這份PDF拖進去上傳！",
+      "visual_title": "拖進側邊欄免人工抄料號",
+      "visual_subtitle": "省下切換 3 網站逐筆複製貼上的出錯風險",
+      "badge_text": "PR #462 上傳",
+      "nodes": [
+        {
+          "label": "人工盯表抄寫",
+          "sub": "過去得邊看 PDF 邊手動抄寫 5 筆料號",
+          "tag": "舊式痛點",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "三站反覆切換",
+          "sub": "來回切換 3 個簽約比價網站查庫存單價",
+          "tag": "繁瑣流程",
+          "metric": "3 個網站",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "容易貼錯欄位",
+          "sub": "人工大量搬運數字稍不留神就貼錯行",
+          "tag": "人為風險",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "拖曳上傳 PDF",
+          "sub": "把報價單直接拖進側邊欄交給代理處理",
+          "tag": "PR #462",
+          "metric": "14,616 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一拖上傳啟動作業",
+      "callout_body": "把 PDF 直接拖進側邊欄免盯畫面看到脫窗",
+      "code_lines": [
+        "Drag & Drop: supplier_quote.pdf -> Sidebar Chat"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "接著我用白話下達第一個任務",
+        "請幫我讀取這份 PDF 裡的料號跟數量",
+        "依序去我已經登入好的這 3",
+        "個供應商網站查現貨庫存跟未稅單價",
+        "最後整理成一張對照表回報給我",
+        "先不要按任何下單按鈕"
+      ],
+      "spoken_clauses": [
+        "接著我用白話下達第一個任務",
+        "請幫我讀取這份PDF裡的料號跟數量",
+        "依序去我已經登入好的這三",
+        "個供應商網站查現貨庫存跟未稅單價",
+        "最後整理成一張對照表回報給我",
+        "先不要按任何下單按鈕"
+      ],
+      "spoken_paragraph": "接著我用白話下達第一個任務：請幫我讀取這份PDF裡的料號跟數量，依序去我已經登入好的這三個供應商網站查現貨庫存跟未稅單價。最後整理成一張對照表回報給我，先不要按任何下單按鈕。",
+      "visual_title": "白話下達第一個查價任務",
+      "visual_subtitle": "直接讀 PDF 料號並沿用已登入網站查價",
+      "badge_text": "實戰首測 · 唯讀優先",
+      "nodes": [
+        {
+          "label": "PDF 料號讀取",
+          "sub": "解析報價單料號與採購數量",
+          "tag": "輸入來源",
+          "metric": "PR #462",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "已登入供應商網",
+          "sub": "直接沿用瀏覽器現有登入狀態",
+          "tag": "免重登入",
+          "metric": "3 個網站",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "現貨與未稅單價",
+          "sub": "依序抓取各站庫存與報價數據",
+          "tag": "查價目標",
+          "metric": "14,616 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "禁止自動下單",
+          "sub": "整理對照表回報且不觸發送出",
+          "tag": "安全護欄",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先查價不下單",
+      "callout_body": "第一次實測只授權查庫存跟報價，嚴禁自動觸發下單按鈕。",
+      "code_lines": [
+        "讀取附件 PDF 料號與數量，依序查詢 3 個已登入供應商網站",
+        "回傳現貨庫存與未稅單價對照表，禁止點擊任何下單按鈕"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Nanobrowser 安裝設定",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "按下送出後你會看到畫面開始自己動起來",
+        "它先拆解出 5 筆料號",
+        "接著自己開分頁、輸入搜尋、點進商品頁抄庫存",
+        "不到 2 分鐘就把 3 個網站的比價表整理好",
+        "第一個任務跑通了",
+        "但想穩定用在工作上還差四個基本功"
+      ],
+      "spoken_clauses": [
+        "按下送出後你會看到畫面開始自己動起來",
+        "它先拆解出五筆料號",
+        "接著自己開分頁、輸入搜尋、點進商品頁抄庫存",
+        "不到兩分鐘就把三個網站的比價表整理好",
+        "第一個任務跑通了",
+        "但想穩定用在工作上還差四個基本功"
+      ],
+      "spoken_paragraph": "按下送出後你會看到畫面開始自己動起來！它先拆解出五筆料號，接著自己開分頁、輸入搜尋、點進商品頁抄庫存，不到兩分鐘就把三個網站的比價表整理好。第一個任務跑通了，但想穩定用在工作上還差四個基本功！",
+      "visual_title": "2 分鐘自動跑完跨站比價",
+      "visual_subtitle": "自動拆解 5 筆料號並開分頁彙整庫存清單",
+      "badge_text": "實測耗時 < 2 分鐘",
+      "nodes": [
+        {
+          "label": "拆解 5 筆料號",
+          "sub": "自動辨識 PDF 內各項料號與數量",
+          "tag": "任務拆解",
+          "metric": "5 筆料號",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "自動分頁搜尋",
+          "sub": "模擬真人開分頁輸入關鍵字查詢",
+          "tag": "自動瀏覽",
+          "metric": "3 個網站",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "點進商品抄庫存",
+          "sub": "逐頁讀取現貨數量與未稅價格",
+          "tag": "資料擷取",
+          "metric": "PR #467",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "2 分鐘出比價表",
+          "sub": "快速彙整跨站報價成清晰清單",
+          "tag": "效率成果",
+          "metric": "< 2 分鐘",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跑通只是熱身",
+      "callout_body": "2 分鐘完成 3 站比價，想穩定上班還要補齊四個基本功。",
+      "code_lines": [
+        "[Step 1] 拆解 PDF 料號清單：共 5 筆待查項目",
+        "[Step 2] 自動開分頁搜尋 3 個供應商網站並抄錄庫存",
+        "[Done] 耗時 < 2 分鐘，完成未稅單價對照表"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "剛跑通查價只是熱身",
+        "接下來我們要把比對好的最低價廠商資料",
+        "自動填進公司內部的採購申請表單",
+        "但只要開始牽涉到寫入資料跟公司內部系統",
+        "你就一定要先掌握這四個基本功",
+        "才不會讓代理幫倒忙"
+      ],
+      "spoken_clauses": [
+        "剛跑通查價只是熱身",
+        "接下來我們要把比對好的最低價廠商資料",
+        "自動填進公司內部的採購申請表單",
+        "但只要開始牽涉到寫入資料跟公司內部系統",
+        "你就一定要先掌握這四個基本功",
+        "才不會讓代理幫倒忙"
+      ],
+      "spoken_paragraph": "剛跑通查價只是熱身，接下來我們要把比對好的最低價廠商資料，自動填進公司內部的採購申請表單。但只要開始牽涉到寫入資料跟公司內部系統，你就一定要先掌握這四個基本功，才不會讓代理幫倒忙！",
+      "visual_title": "寫入內部系統前必備基本功",
+      "visual_subtitle": "從唯讀查價升級成自動填寫公司採購申請單",
+      "badge_text": "風險控管 · 四大支柱",
+      "nodes": [
+        {
+          "label": "網域白名單邊界",
+          "sub": "限制代理只能在授權網域活動",
+          "tag": "基本功 1",
+          "metric": "14,616 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "精準餵上下文",
+          "sub": "PDF 搭配 /mode 對齊任務規格",
+          "tag": "基本功 2",
+          "metric": "PR #466",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "寫入權限控管",
+          "sub": "區分填表與送出審核的風險等級",
+          "tag": "基本功 3",
+          "metric": "20 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "系統規則檔設定",
+          "sub": "固化採購部門填表格式與例外規則",
+          "tag": "基本功 4",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先設規矩再寫入",
+      "callout_body": "牽涉公司內部系統寫入，先立好這四道防線才不會幫倒忙。",
+      "code_lines": [
+        "1. 網域白名單邊界 -> 限制可存取站點",
+        "2. 精準餵上下文   -> PDF 上傳 + /mode 切換",
+        "3. 操作權限控管   -> 填表放行、送出卡住",
+        "4. 系統規則檔     -> 固化部門填表規範"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第一個基本功是劃好網域白名單邊界",
+        "這就像幫那位駐點專員設門禁權限",
+        "只准他進出這 3",
+        "個供應商比價網跟公司內部採購系統",
+        "其他網站一律擋在門外",
+        "徹底杜絕它點到外部廣告或誤闖公司信箱的風險"
+      ],
+      "spoken_clauses": [
+        "第一個基本功是劃好網域白名單邊界",
+        "這就像幫那位駐點專員設門禁權限",
+        "只准他進出這三",
+        "個供應商比價網跟公司內部採購系統",
+        "其他網站一律擋在門外",
+        "徹底杜絕它點到外部廣告或誤闖公司信箱的風險"
+      ],
+      "spoken_paragraph": "第一個基本功是劃好網域白名單邊界。這就像幫那位駐點專員設門禁權限，只准他進出這三個供應商比價網跟公司內部採購系統，其他網站一律擋在門外，徹底杜絕它點到外部廣告或誤闖公司信箱的風險。",
+      "visual_title": "基本功一：劃好網域白名單",
+      "visual_subtitle": "比照駐點專員門禁權限，擋掉外部廣告與信箱",
+      "badge_text": "門禁邊界 · 零越界操作",
+      "nodes": [
+        {
+          "label": "供應商比價網",
+          "sub": "僅放行已核准的 3 個報價網域",
+          "tag": "允許清單",
+          "metric": "3 個網域",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "內部採購系統",
+          "sub": "開放公司表單頁面進行欄位寫入",
+          "tag": "授權寫入",
+          "metric": "20 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "阻擋外部廣告",
+          "sub": "防止代理誤點釣魚或陌生連結",
+          "tag": "風險攔截",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "隔離公司信箱",
+          "sub": "非白名單站點一律拒絕存取操作",
+          "tag": "權限門禁",
+          "metric": "14,616 ★",
+          "icon": "gmail",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "只進核准的門",
+      "callout_body": "只放行 3 個供應商與內部採購網，其他網頁一律擋在門外。",
+      "code_lines": [
+        "# Allowed Domains (白名單設定)",
+        "supplier-a.example.com",
+        "supplier-b.example.com",
+        "supplier-c.example.com"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "實作上非常簡單",
+        "進到設定裡的防火牆或白名單欄位",
+        "把這幾個允許操作的",
+        "網域一行一個填進去並開啟限制",
+        "設好之後，就算網頁跳出奇怪的彈窗導向別的網址",
+        "Nanobrowser 也會立刻煞車停下來"
+      ],
+      "spoken_clauses": [
+        "實作上非常簡單",
+        "進到設定裡的防火牆或白名單欄位",
+        "把這幾個允許操作的",
+        "網域一行一個填進去並開啟限制",
+        "設好之後，就算網頁跳出奇怪的彈窗導向別的網址",
+        "Nanobrowser也會立刻煞車停下來"
+      ],
+      "spoken_paragraph": "實作上非常簡單，進到設定裡的防火牆或白名單欄位，把這幾個允許操作的網域一行一個填進去並開啟限制。設好之後，就算網頁跳出奇怪的彈窗導向別的網址，Nanobrowser也會立刻煞車停下來！",
+      "visual_title": "白名單防火牆三步設定實作",
+      "visual_subtitle": "一行一個填入允許網域，遇陌生彈窗立刻煞車",
+      "badge_text": "實作設定 · 即時攔截",
+      "nodes": [
+        {
+          "label": "開啟防火牆設定",
+          "sub": "進入擴充功能設定頁啟用網域限制",
+          "tag": "步驟 1",
+          "metric": "20 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "逐行填入網域",
+          "sub": "每個允許網域獨立一行清晰管理",
+          "tag": "步驟 2",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "異常彈窗即煞車",
+          "sub": "遇到陌生跳轉網址立即中止操作",
+          "tag": "即時防護",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "異常跳轉即停",
+      "callout_body": "開啟白名單限制後，網頁跳出奇怪彈窗導向外部會立刻煞車。",
+      "code_lines": [
+        "Settings -> Firewall / Allowlist -> Enable [ON]",
+        "allowlist += supplier-a.example.com",
+        "[BLOCKED] Redirect to unknown-ad.site stopped"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "第二個基本功是精準餵上下文",
+        "善用 PDF 上傳搭配 /mode 指令",
+        "很多人喜歡把整篇需求寫成一大坨文字丟給它",
+        "結果模型抓不到重點",
+        "不如直接把原始 PDF 丟進對話",
+        "再搭配 /mode 切換工作模式"
+      ],
+      "spoken_clauses": [
+        "第二個基本功是精準餵上下文",
+        "善用PDF上傳搭配、mode指令",
+        "很多人喜歡把整篇需求寫成一大坨文字丟給它",
+        "結果模型抓不到重點",
+        "不如直接把原始PDF丟進對話",
+        "再搭配、mode切換工作模式"
+      ],
+      "spoken_paragraph": "第二個基本功是精準餵上下文，善用PDF上傳搭配、mode指令。很多人喜歡把整篇需求寫成一大坨文字丟給它，結果模型抓不到重點。不如直接把原始PDF丟進對話，再搭配、mode切換工作模式！",
+      "visual_title": "基本功二：PDF 配 /mode 控節奏",
+      "visual_subtitle": "別再塞一大坨文字需求，直接丟原始 PDF 上去",
+      "badge_text": "精準上下文 · PR #462 / ",
+      "nodes": [
+        {
+          "label": "拒絕大坨純文字",
+          "sub": "長篇口語需求容易讓模型失焦",
+          "tag": "常見地雷",
+          "metric": "10 Forks",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "直接上傳 PDF",
+          "sub": "從對話框餵入原始報價單檔案",
+          "tag": "精準輸入",
+          "metric": "PR #462",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "搭配 /mode 切換",
+          "sub": "透過斜線指令控制代理工作階段",
+          "tag": "模式控制",
+          "metric": "PR #466",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "餵檔案配指令",
+      "callout_body": "直接把原始 PDF 丟進對話並搭配 /mode 切換，模型才抓得到重點。",
+      "code_lines": [
+        "[Attach] supplier_quote_2026.pdf",
+        "/mode plan",
+        "請先核對這份報價單的 5 筆料號與預計填表欄位"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼 /mode 這麼好用",
+        "在剛開始讀報價單",
+        "核對規格跟確認填表邏輯的階段",
+        "你可以先用純對話或規劃模式跟它對齊條件",
+        "等雙邊確認沒問題",
+        "再切到執行模式讓它動手開填",
+        "這樣既省 Token 又不容易跑偏"
+      ],
+      "spoken_clauses": [
+        "為什麼、mode這麼好用",
+        "在剛開始讀報價單",
+        "核對規格跟確認填表邏輯的階段",
+        "你可以先用純對話或規劃模式跟它對齊條件",
+        "等雙邊確認沒問題",
+        "再切到執行模式讓它動手開填",
+        "這樣既省Token又不容易跑偏"
+      ],
+      "spoken_paragraph": "為什麼、mode這麼好用？在剛開始讀報價單、核對規格跟確認填表邏輯的階段，你可以先用純對話或規劃模式跟它對齊條件。等雙邊確認沒問題，再切到執行模式讓它動手開填，這樣既省Token又不容易跑偏。",
+      "visual_title": "先規劃後執行，省 Token 不跑偏",
+      "visual_subtitle": "善用 /mode 把規格核對與網頁操作分成兩階段",
+      "badge_text": "/mode 兩段式工作法",
+      "nodes": [
+        {
+          "label": "純對話讀報價單",
+          "sub": "先解析規格與料號不直接動網頁",
+          "tag": "階段 1",
+          "metric": "14,616 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "規劃模式對邏輯",
+          "sub": "雙邊確認填表順序與判斷條件",
+          "tag": "階段 2",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "切換執行模式",
+          "sub": "規格確認後再放手自動操作填寫",
+          "tag": "階段 3",
+          "metric": "20 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "省 Token 不跑偏",
+          "sub": "大幅減少無效重試與操作失誤率",
+          "tag": "核心效益",
+          "metric": "10 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "對齊條件再動手",
+      "callout_body": "先用規劃模式確認填表邏輯，沒問題再切執行模式最省 Token。",
+      "code_lines": [
+        "/mode chat   -> 讀取報價單並核對規格條件",
+        "/mode plan   -> 雙邊確認填表順序與例外規則",
+        "/mode action -> 授權自動開啟網頁逐格填寫"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第三個基本功是操作權限控管",
+        "這點是我實測下來最容易出大事的地方",
+        "你可以放心授權它去搜尋、翻頁",
+        "把料號跟單價一格一格填進採購表單",
+        "但凡是涉及送出審核、刪除或付款的按鈕，一定要卡住"
+      ],
+      "spoken_clauses": [
+        "第三個基本功是操作權限控管",
+        "這點是我實測下來最容易出大事的地方",
+        "你可以放心授權它去搜尋、翻頁",
+        "把料號跟單價一格一格填進採購表單",
+        "但凡是涉及送出審核、刪除或付款的按鈕，一定要卡住"
+      ],
+      "spoken_paragraph": "第三個基本功是操作權限控管，這點是我實測下來最容易出大事的地方！你可以放心授權它去搜尋、翻頁、把料號跟單價一格一格填進採購表單。但凡是涉及送出審核、刪除或付款的按鈕，一定要卡住。",
+      "visual_title": "基本功三：切分操作權限紅線",
+      "visual_subtitle": "搜尋翻頁與填表可放行，送出刪除付款全卡住",
+      "badge_text": "實測最易出事環節",
+      "nodes": [
+        {
+          "label": "放行搜尋與翻頁",
+          "sub": "唯讀查詢與跨頁瀏覽可完全授權",
+          "tag": "低風險",
+          "metric": "1,586 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "放行填寫欄位",
+          "sub": "將料號與單價逐格寫入草稿表單",
+          "tag": "可逆寫入",
+          "metric": "20 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "卡住送出審核",
+          "sub": "涉及內部流程簽核按鈕禁止點擊",
+          "tag": "高風險",
+          "metric": "10 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "封鎖刪除與付款",
+          "sub": "不可逆金流或刪除鍵絕不交給 AI",
+          "tag": "紅線防護",
+          "metric": "14,616 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "不可逆操作卡死",
+      "callout_body": "表單填寫可以全權交給它，但送出審核、刪除或付款必須攔截。",
+      "code_lines": [
+        "[ALLOW] Search, Paginate, Fill form draft fields",
+        "[DENY]  Submit approval, Delete record, Confirm payment"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "我的做法是把最後一哩路留給人",
+        "指令裡明確要求它把表單全部填完",
+        "截圖或列清單給我看之後就停在送出按鈕前面",
+        "等我花 5 秒鐘瞄一眼金額跟數量都正確",
+        "再由我自己親手按下送出",
+        "效率高又絕對安心"
+      ],
+      "spoken_clauses": [
+        "我的做法是把最後一哩路留給人",
+        "指令裡明確要求它把表單全部填完",
+        "截圖或列清單給我看之後就停在送出按鈕前面",
+        "等我花五秒鐘瞄一眼金額跟數量都正確",
+        "再由我自己親手按下送出",
+        "效率高又絕對安心"
+      ],
+      "spoken_paragraph": "我的做法是把最後一哩路留給人。指令裡明確要求它把表單全部填完、截圖或列清單給我看之後就停在送出按鈕前面，等我花五秒鐘瞄一眼金額跟數量都正確，再由我自己親手按下送出，效率高又絕對安心！",
+      "visual_title": "最後一哩路留給人，5 秒安心送出",
+      "visual_subtitle": "AI 填完截圖停在送出鍵前，人類核對後親手按",
+      "badge_text": "人機協作 · 5 秒複檢",
+      "nodes": [
+        {
+          "label": "AI 填完所有欄位",
+          "sub": "完成繁瑣複製貼上與跨頁填單",
+          "tag": "步驟 1",
+          "metric": "20 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "截圖列清單回報",
+          "sub": "彙整填寫結果並停在送出鍵前",
+          "tag": "步驟 2",
+          "metric": "10 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "人工 5 秒複檢",
+          "sub": "快速核對關鍵金額與採購數量",
+          "tag": "步驟 3",
+          "metric": "5 秒抽檢",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "親手按下送出",
+          "sub": "保留最終責任歸屬兼顧速度安全",
+          "tag": "最後一哩",
+          "metric": "1,586 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "效率安全兼得",
+      "callout_body": "讓代理停在送出鍵前附清單，花 5 秒瞄過金額數量親手送出最穩。",
+      "code_lines": [
+        "填完所有採購欄位後，請整理清單並截圖回報",
+        "停在送出按鈕前等待人工確認，絕對不要自動點擊送出"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭代理的四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "最後第四個基本功",
+        "就是寫好你的系統規則檔",
+        "你可以把採購部門固定的填表習慣",
+        "例如金額一律填未稅價",
+        "找不到現貨就備註交期",
+        "遇到缺欄先回報不要亂猜",
+        "通通寫進系統指令裡",
+        "以後每次跑都穩穩照規矩來"
+      ],
+      "spoken_clauses": [
+        "最後第四個基本功",
+        "就是寫好你的系統規則檔",
+        "你可以把採購部門固定的填表習慣",
+        "例如金額一律填未稅價",
+        "找不到現貨就備註交期",
+        "遇到缺欄先回報不要亂猜",
+        "通通寫進系統指令裡",
+        "以後每次跑都穩穩照規矩來"
+      ],
+      "spoken_paragraph": "最後第四個基本功，就是寫好你的系統規則檔。你可以把採購部門固定的填表習慣，例如金額一律填未稅價、找不到現貨就備註交期、遇到缺欄先回報不要亂猜，通通寫進系統指令裡，以後每次跑都穩穩照規矩來！",
+      "visual_title": "基本功四：把部門習慣寫進規則檔",
+      "visual_subtitle": "固化未稅價、交期備註與缺欄防呆，每次穩照規矩",
+      "badge_text": "系統指令 · 零幻覺防呆",
+      "nodes": [
+        {
+          "label": "金額一律未稅價",
+          "sub": "統一幣別與稅制避免報價落差",
+          "tag": "計價規範",
+          "metric": "10 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "無現貨備註交期",
+          "sub": "缺貨時自動抓取預計出貨時間",
+          "tag": "例外處理",
+          "metric": "14,616 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "缺欄回報不亂猜",
+          "sub": "遇到空白欄位先詢問禁止幻覺填值",
+          "tag": "防呆紅線",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "寫入系統指令",
+          "sub": "將部門習慣固化為永久執行準則",
+          "tag": "長效複用",
+          "metric": "20 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一次設定永久照辦",
+      "callout_body": "把採購填表習慣寫進系統規則，缺欄先回報不亂猜，產出才穩定。",
+      "code_lines": [
+        "規則 1：所有金額欄位一律填寫未稅單價",
+        "規則 2：查無現貨時，於備註欄填寫供應商交期",
+        "規則 3：遇到系統缺欄先暫停回報，嚴禁自行猜測"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "上一章我們把單次比價跟填表都跑通了",
+        "但如果你每週都要處理 20 張供應商 PDF",
+        "每次重新打指令不累嗎",
+        "這時候 v0.3.0 的",
+        "Playbook 就能把整個流程存成範本",
+        "下次點一下就照表操課"
+      ],
+      "spoken_clauses": [
+        "上一章我們把單次比價跟填表都跑通了",
+        "但如果你每週都要處理二十張供應商PDF",
+        "每次重新打指令不累嗎",
+        "這時候零點三點零版的",
+        "Playbook就能把整個流程存成範本",
+        "下次點一下就照表操課"
+      ],
+      "spoken_paragraph": "上一章我們把單次比價跟填表都跑通了，但如果你每週都要處理二十張供應商PDF，每次重新打指令不累嗎？這時候零點三點零版的Playbook就能把整個流程存成範本，下次點一下就照表操課！",
+      "visual_title": "Playbook 範本解決高頻重複任務",
+      "visual_subtitle": "每週處理 20 張報價單不用重打指令，一鍵照表操課",
+      "badge_text": "v0.3.0 新功能 · PR #4",
+      "nodes": [
+        {
+          "label": "每週 20 張報價單",
+          "sub": "高頻重複任務手動輸入指令太耗時",
+          "tag": "工作痛點",
+          "metric": "20 張/週",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "Playbook 範本",
+          "sub": "官方新版支援將對話存為重複範本",
+          "tag": "新功能",
+          "metric": "PR #464",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "流程固化封裝",
+          "sub": "把查價比對與填表邏輯一次打包",
+          "tag": "標準化",
+          "metric": "v0.3.0",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "一鍵照表操課",
+          "sub": "下次直接點選範本啟動整條流程",
+          "tag": "高頻複用",
+          "metric": "10 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "重複任務範本化",
+      "callout_body": "v0.3.0 的 Playbook 把整個查價填表存成範本，下次點一下就跑。",
+      "code_lines": [
+        "Release: Nanobrowser v0.3.0 (2026-10-15)",
+        "Feature: PR #464 Add playbooks to save & draft reusable flows",
+        "Run: Playbook -> Weekly_Supplier_Procurement (20 PDFs/wk)"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "實際操作其實很直覺",
+        "剛跑完那輪 3 個網站查庫存",
+        "比單價再填表單的對話",
+        "直接存成一份採購 Playbook",
+        "它會把步驟整理成草稿讓你檢查",
+        "哪一欄容易抓錯也能順手微調",
+        "完全不用寫半行程式碼"
+      ],
+      "spoken_clauses": [
+        "實際操作其實很直覺",
+        "剛跑完那輪三個網站查庫存",
+        "比單價再填表單的對話",
+        "直接存成一份採購Playbook",
+        "它會把步驟整理成草稿讓你檢查",
+        "哪一欄容易抓錯也能順手微調",
+        "完全不用寫半行程式碼"
+      ],
+      "spoken_paragraph": "實際操作其實很直覺，剛跑完那輪三個網站查庫存、比單價再填表單的對話，直接存成一份採購Playbook。它會把步驟整理成草稿讓你檢查，哪一欄容易抓錯也能順手微調，完全不用寫半行程式碼！",
+      "visual_title": "零程式碼存成採購 Playbook",
+      "visual_subtitle": "對話直接轉步驟草稿，順手微調易錯欄位免寫程式",
+      "badge_text": "零程式碼 · 草稿可微調",
+      "nodes": [
+        {
+          "label": "對話一鍵存範本",
+          "sub": "將剛跑通的比價流程直接轉存",
+          "tag": "步驟 1",
+          "metric": "3 個網站",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "自動生成步驟草稿",
+          "sub": "系統拆解查庫存比價與填單順序",
+          "tag": "步驟 2",
+          "metric": "PR #464",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "微調易錯欄位",
+          "sub": "針對容易抓歪的頁面元素補註說明",
+          "tag": "步驟 3",
+          "metric": "10 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "全程免寫程式碼",
+          "sub": "營運與採購人員也能輕鬆維護流程",
+          "tag": "零門檻",
+          "metric": "0 行程式",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "對話即流程範本",
+      "callout_body": "跑通一輪直接存成 Playbook 草稿並微調欄位，完全不用寫程式。",
+      "code_lines": [
+        "Save Chat as Playbook -> 採購三站比價填表範本",
+        "Draft Step 1: 解析 PDF 料號與數量",
+        "Draft Step 2: 查 3 站庫存與單價 -> 填入草稿表單"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "流程存好之後，下一個馬上會遇到的",
+        "現實問題就是 API 帳單費用",
+        "難道連翻頁查庫存都要燒最貴的旗艦模型嗎",
+        "當然不用，在側邊欄直接敲 /model 指令",
+        "就能依步驟難度隨時切換輕量或高階模型"
+      ],
+      "spoken_clauses": [
+        "流程存好之後，下一個馬上會遇到的",
+        "現實問題就是API帳單費用",
+        "難道連翻頁查庫存都要燒最貴的旗艦模型嗎",
+        "當然不用，在側邊欄直接敲、model指令",
+        "就能依步驟難度隨時切換輕量或高階模型"
+      ],
+      "spoken_paragraph": "流程存好之後，下一個馬上會遇到的現實問題就是API帳單費用。難道連翻頁查庫存都要燒最貴的旗艦模型嗎？當然不用！在側邊欄直接敲、model指令，就能依步驟難度隨時切換輕量或高階模型。",
+      "visual_title": "用 /model 指令即時控管 API 費用",
+      "visual_subtitle": "不用全程燒最貴旗艦模型，側邊欄依難度隨時切換",
+      "badge_text": "成本控管 · PR #466",
+      "nodes": [
+        {
+          "label": "API 帳單痛點",
+          "sub": "全程用旗艦模型跑簡單翻頁太浪費",
+          "tag": "成本挑戰",
+          "metric": "20 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "model 指令切換",
+          "sub": "直接在側邊欄輸入斜線指令換模型",
+          "tag": "官方功能",
+          "metric": "PR #466",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "依難度分層調度",
+          "sub": "高難度推理與簡單操作分開計費",
+          "tag": "彈性策略",
+          "metric": "14,616 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "省下高額 Token",
+          "sub": "把運算預算集中在真正需要的地方",
+          "tag": "效益最佳化",
+          "metric": "1,586 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按步驟分層用模型",
+      "callout_body": "在側邊欄直接敲 /model，依任務難度切換輕量或高階模型省帳單。",
+      "code_lines": [
+        "/model flagship  -> 處理高難度規格比對與判斷",
+        "/model fast-lite -> 處理例行翻頁與單純欄位查詢"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "以採購案為例，解析複雜的多頁 PDF 報價單時",
+        "我會切高階模型確保規格對得準",
+        "等到進 3 個供應商網站單純查價跟填表",
+        "就用 /model 切回便宜模型甚至本機 Ollama",
+        "速度變快又省下一大截成本"
+      ],
+      "spoken_clauses": [
+        "以採購案為例，解析複雜的多頁PDF報價單時",
+        "我會切高階模型確保規格對得準",
+        "等到進三個供應商網站單純查價跟填表",
+        "就用、model切回便宜模型甚至本機Ollama",
+        "速度變快又省下一大截成本"
+      ],
+      "spoken_paragraph": "以採購案為例，解析複雜的多頁PDF報價單時，我會切高階模型確保規格對得準。等到進三個供應商網站單純查價跟填表，就用、model切回便宜模型甚至本機Ollama，速度變快又省下一大截成本。",
+      "visual_title": "採購實戰：高階解 PDF、本機填表",
+      "visual_subtitle": "複雜報價切高階模型，簡單查價填表切便宜或 Ollama",
+      "badge_text": "實戰省錢配比 · 提速降費",
+      "nodes": [
+        {
+          "label": "高階模型解 PDF",
+          "sub": "精準核對多頁報價單料號與規格",
+          "tag": "複雜任務",
+          "metric": "10 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "便宜模型查現貨",
+          "sub": "單純進 3 個供應商站點翻頁抄價",
+          "tag": "輕量任務",
+          "metric": "3 個網站",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "接本機 Ollama",
+          "sub": "簡單填表切回本地端省下 API",
+          "tag": "零費方案",
+          "metric": "1,586 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "提速又省帳單",
+          "sub": "回應更快且每月帳單明顯瘦身",
+          "tag": "實測結論",
+          "metric": "20 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "好鋼用在刀口上",
+      "callout_body": "解複雜 PDF 用高階模型求準，進站填表切便宜模型或 Ollama 更省。",
+      "code_lines": [
+        "/model high-reasoning -> 解析多頁複雜 PDF 報價單",
+        "/model local-ollama   -> 進 3 個供應商網站查價與填表"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "如果你還想讓這套自動化跨出瀏覽器",
+        "官方開源生態裡有個",
+        "nanobrowser-mcp-host 可以接 MCP",
+        "你可以把 MCP 想成餐廳廚房的統一出餐口",
+        "不管外場是誰點單",
+        "都能照同一套規格叫瀏覽器動起來"
+      ],
+      "spoken_clauses": [
+        "如果你還想讓這套自動化跨出瀏覽器",
+        "官方開源生態裡有個",
+        "nanobrowser mcp host可以接MCP",
+        "你可以把MCP想成餐廳廚房的統一出餐口",
+        "不管外場是誰點單",
+        "都能照同一套規格叫瀏覽器動起來"
+      ],
+      "spoken_paragraph": "如果你還想讓這套自動化跨出瀏覽器，官方開源生態裡有個nanobrowser mcp host可以接MCP。你可以把MCP想成餐廳廚房的統一出餐口，不管外場是誰點單，都能照同一套規格叫瀏覽器動起來！",
+      "visual_title": "用 MCP 讓瀏覽器自動化跨出視窗",
+      "visual_subtitle": "接上 nanobrowser-mcp-host，像廚房統一出餐口收單",
+      "badge_text": "開源生態 · MCP 串接",
+      "nodes": [
+        {
+          "label": "跨出瀏覽器邊界",
+          "sub": "讓外部腳本與系統也能驅動網頁代理",
+          "tag": "進階擴充",
+          "metric": "14,616 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "MCP Host 橋接",
+          "sub": "官方開源 MCP 主機橋接專案",
+          "tag": "開源元件",
+          "metric": "1,586 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "廚房統一出餐口",
+          "sub": "任何外部工具都能依同規格派單執行",
+          "tag": "白話比喻",
+          "metric": "20 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "統一規格叫瀏覽器",
+      "callout_body": "MCP 就像餐廳統一出餐口，不管外部誰派單都能叫瀏覽器動起來。",
+      "code_lines": [
+        "External Agent / Script --(MCP)--> nanobrowser-mcp-host",
+        "nanobrowser-mcp-host ---> Chrome Nanobrowser Extension"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "stocks",
+      "clauses": [
+        "這個 Python 開源工具目前在",
+        "GitHub 有 20 顆星、10 個 Forks",
+        "雖然還算早期專案",
+        "但結構很乾淨，接上之後",
+        "我本機的排程腳本或其他代理就能直接呼叫",
+        "Nanobrowser，幫我開啟分頁抓最新報價"
+      ],
+      "spoken_clauses": [
+        "這個Python開源工具目前在",
+        "GitHub有二十顆星、十個Forks",
+        "雖然還算早期專案",
+        "但結構很乾淨，接上之後",
+        "我本機的排程腳本或其他代理就能直接呼叫",
+        "Nanobrowser，幫我開啟分頁抓最新報價"
+      ],
+      "spoken_paragraph": "這個Python開源工具目前在GitHub有二十顆星、十個Forks，雖然還算早期專案，但結構很乾淨。接上之後，我本機的排程腳本或其他代理就能直接呼叫Nanobrowser，幫我開啟分頁抓最新報價。",
+      "visual_title": "Python 早期專案，結構乾淨好串接",
+      "visual_subtitle": "本機排程或其他代理都能直接呼叫開分頁抓報價",
+      "badge_text": "20 ★ / 10 Forks · ",
+      "nodes": [
+        {
+          "label": "Python 開源架構",
+          "sub": "官方 MCP 橋接工具程式碼精簡",
+          "tag": "技術底層",
+          "metric": "1,586 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "早期開源專案",
+          "sub": "目前累積 20 顆星與 10 Forks",
+          "tag": "社群數據",
+          "metric": "20 ★ / 10 F",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "本機排程呼叫",
+          "sub": "定時腳本直接觸發瀏覽器自動查價",
+          "tag": "自動排程",
+          "metric": "10 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "跨代理協同運作",
+          "sub": "讓其他 AI 代理遠端指派開分頁任務",
+          "tag": "代理聯動",
+          "metric": "14,616 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輕巧好接的橋梁",
+      "callout_body": "雖是 20 顆星早期專案但結構乾淨，本機排程就能直接叫它查價。",
+      "code_lines": [
+        "Repo: nanobrowser/nanobrowser-mcp-host (20 ★, 10 Forks)",
+        "Lang: Python | Role: MCP host of Nanobrowser",
+        "cron -> python fetch_quotes.py -> call_mcp(nanobrowser)"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "實戰上我最喜歡的分工方式",
+        "是讓背景腳本先整理完當天的 PDF 報價單",
+        "再透過 MCP 觸發 Playbook",
+        "去 3 個比價網平行查庫存",
+        "等所有單價都填進內部表單草稿",
+        "才發通知叫我回來做最後抽檢"
+      ],
+      "spoken_clauses": [
+        "實戰上我最喜歡的分工方式",
+        "是讓背景腳本先整理完當天的PDF報價單",
+        "再透過MCP觸發Playbook",
+        "去三個比價網平行查庫存",
+        "等所有單價都填進內部表單草稿",
+        "才發通知叫我回來做最後抽檢"
+      ],
+      "spoken_paragraph": "實戰上我最喜歡的分工方式，是讓背景腳本先整理完當天的PDF報價單，再透過MCP觸發Playbook去三個比價網平行查庫存。等所有單價都填進內部表單草稿，才發通知叫我回來做最後抽檢。",
+      "visual_title": "背景腳本 + MCP + Playbook 流水線",
+      "visual_subtitle": "自動整單、平行查 3 站庫存、填好草稿才叫人抽檢",
+      "badge_text": "端到端分工架構",
+      "nodes": [
+        {
+          "label": "背景腳本收 PDF",
+          "sub": "定時彙整當天所有供應商報價檔案",
+          "tag": "步驟 1",
+          "metric": "20 ★",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 觸發範本",
+          "sub": "透過標準介面喚醒採購 Playbook",
+          "tag": "步驟 2",
+          "metric": "10 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "3 站平行查庫存",
+          "sub": "同步查詢報價並自動填進表單草稿",
+          "tag": "步驟 3",
+          "metric": "3 個比價網",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "通知人工抽檢",
+          "sub": "草稿就緒後推播提醒回來看結果",
+          "tag": "步驟 4",
+          "metric": "1,586 Forks",
+          "icon": "slack",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "草稿就緒才通知人",
+      "callout_body": "腳本整完 PDF 透過 MCP 觸發 Playbook，全填好草稿再叫我抽檢。",
+      "code_lines": [
+        "[1] 背景腳本整理當日供應商 PDF 報價單",
+        "[2] 透過 MCP 觸發 Playbook 平行查 3 站庫存",
+        "[3] 單價寫入內部表單草稿 -> 發通知請人工抽檢"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "Playbook 與 MCP 實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "warning",
+      "clauses": [
+        "驗收階段千萬別只看它回報已完成就急著關視窗",
+        "我一定會核對 3 個關鍵數字",
+        "表單總金額、最低單價來源跟庫存狀態",
+        "花 30 秒掃過這三欄確認無誤",
+        "整條採購流程才算過關",
+        "出錯率比純手工低很多"
+      ],
+      "spoken_clauses": [
+        "驗收階段千萬別只看它回報已完成就急著關視窗",
+        "我一定會核對三個關鍵數字",
+        "表單總金額、最低單價來源跟庫存狀態",
+        "花三十秒掃過這三欄確認無誤",
+        "整條採購流程才算過關",
+        "出錯率比純手工低很多"
+      ],
+      "spoken_paragraph": "驗收階段千萬別只看它回報已完成就急著關視窗！我一定會核對三個關鍵數字：表單總金額、最低單價來源跟庫存狀態。花三十秒掃過這三欄確認無誤，整條採購流程才算過關，出錯率比純手工低很多。",
+      "visual_title": "30 秒驗收三關鍵數字才算過關",
+      "visual_subtitle": "別看到已完成就關視窗，掃過三欄讓出錯率大降",
+      "badge_text": "驗收清單 · 30 秒必核",
+      "nodes": [
+        {
+          "label": "核對表單總金額",
+          "sub": "檢查加總數字是否符合報價單預期",
+          "tag": "關鍵數 1",
+          "metric": "10 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "確認最低價來源",
+          "sub": "覆核所選供應商是否真為最低未稅價",
+          "tag": "關鍵數 2",
+          "metric": "14,616 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "檢視現貨與庫存",
+          "sub": "確認採購數量沒超過廠商現貨上限",
+          "tag": "關鍵數 3",
+          "metric": "1,586 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "30 秒快速過關",
+          "sub": "掃過三欄即完成驗收且失誤率極低",
+          "tag": "驗收節奏",
+          "metric": "30 秒完成",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "三欄核對保低錯",
+      "callout_body": "花 30 秒核對總金額、最低價來源與庫存狀態，失誤率遠低於手工。",
+      "code_lines": [
+        "[Check 1] 表單總金額   == 報價單加總無誤",
+        "[Check 2] 最低單價來源 == 對應正確供應商",
+        "[Check 3] 現貨庫存狀態 == 滿足本次採購數量"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "講到這裡，很多人心裡一定會浮現一個問題",
+        "我平常已經在用 Claude Code 或 Codex 了",
+        "甚至手機還有 Grok Bot",
+        "那我到底還需要多裝一個 Nanobrowser 嗎",
+        "答案其實很單純，看戰場在哪裡"
+      ],
+      "spoken_clauses": [
+        "講到這裡，很多人心裡一定會浮現一個問題",
+        "我平常已經在用Claude Code或Codex了",
+        "甚至手機還有Grok Bot",
+        "那我到底還需要多裝一個Nanobrowser嗎",
+        "答案其實很單純，看戰場在哪裡"
+      ],
+      "spoken_paragraph": "講到這裡，很多人心裡一定會浮現一個問題：我平常已經在用Claude Code或Codex了，甚至手機還有Grok Bot，那我到底還需要多裝一個Nanobrowser嗎？答案其實很單純，看戰場在哪裡！",
+      "visual_title": "已有主力工具，還需要裝嗎？",
+      "visual_subtitle": "Claude Code、Codex、Grok Bot 與 Nanobrowser",
+      "badge_text": "生態位對比 · 看戰場分工",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "終端機與程式碼庫深度開發主力",
+          "tag": "開發戰場",
+          "metric": "14,616 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "自動化寫碼重構與測試任務利器",
+          "tag": "開發戰場",
+          "metric": "1,586 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Grok Bot 對話",
+          "sub": "手機即時問答與社群資訊整理工具",
+          "tag": "問答戰場",
+          "metric": "20 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "Nanobrowser",
+          "sub": "駐點已登入瀏覽器親手操作網頁",
+          "tag": "網頁戰場",
+          "metric": "14,616 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具分工不重疊",
+      "callout_body": "需不需要多裝 Nanobrowser，關鍵只看你的日常戰場在不在網頁。",
+      "code_lines": [
+        "終端與程式庫 -> Claude Code / Codex",
+        "即時文字問答 -> Grok Bot",
+        "已登入網頁操作 -> Nanobrowser (14,616 ★)"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "Claude Code 跟",
+        "Codex 的主場是終端機跟程式碼倉庫",
+        "它們最擅長讀專案、改程式、跑測試跟發 PR",
+        "但如果你叫它們直接去操作公司已登入的",
+        "ERP 網頁或供應商比價後台",
+        "光處理登入憑證就夠折騰了"
+      ],
+      "spoken_clauses": [
+        "Claude Code跟",
+        "Codex的主場是終端機跟程式碼倉庫",
+        "它們最擅長讀專案、改程式、跑測試跟發PR",
+        "但如果你叫它們直接去操作公司已登入的",
+        "ERP網頁或供應商比價後台",
+        "光處理登入憑證就夠折騰了"
+      ],
+      "spoken_paragraph": "Claude Code跟Codex的主場是終端機跟程式碼倉庫，它們最擅長讀專案、改程式、跑測試跟發PR。但如果你叫它們直接去操作公司已登入的ERP網頁或供應商比價後台，光處理登入憑證就夠折騰了。",
+      "visual_title": "CLI 代理的強項與網頁憑證盲區",
+      "visual_subtitle": "Claude Code 跟 Codex 擅長改碼發 PR，但跨進 ERP 很折騰",
+      "badge_text": "終端主場 vs 瀏覽器主場",
+      "nodes": [
+        {
+          "label": "終端機與程式庫",
+          "sub": "Claude Code 與 Codex 原生主場",
+          "tag": "核心強項",
+          "metric": "1,586 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "改程式跑測試",
+          "sub": "深度讀專案修 Bug 與自動發 PR",
+          "tag": "開發流程",
+          "metric": "20 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "ERP 與比價後台",
+          "sub": "公司內部系統綁定瀏覽器登入態",
+          "tag": "網頁盲區",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "憑證處理門檻高",
+          "sub": "CLI 工具跨入網頁認證極易卡關",
+          "tag": "生態邊界",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "登入憑證是分水嶺",
+      "callout_body": "CLI 代理專攻讀專案與發 PR，操作公司已登入網頁光搞憑證就卡關。",
+      "code_lines": [
+        "Claude Code / Codex: read repo -> edit -> test -> open PR",
+        "Web ERP / Portal:    SSO + Cookie + 2FA -> Nanobrowser 主場"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "至於像 Grok Bot 這類對話型機器人",
+        "強項在於即時查資料、整理社群討論跟快速問答",
+        "但它畢竟停在對話框裡給文字建議",
+        "沒辦法真的伸手進你的 Chrome 分頁",
+        "幫你一格一格把採購單填完"
+      ],
+      "spoken_clauses": [
+        "至於像Grok Bot這類對話型機器人",
+        "強項在於即時查資料、整理社群討論跟快速問答",
+        "但它畢竟停在對話框裡給文字建議",
+        "沒辦法真的伸手進你的Chrome分頁",
+        "幫你一格一格把採購單填完"
+      ],
+      "spoken_paragraph": "至於像Grok Bot這類對話型機器人，強項在於即時查資料、整理社群討論跟快速問答。但它畢竟停在對話框裡給文字建議，沒辦法真的伸手進你的Chrome分頁，幫你一格一格把採購單填完！",
+      "visual_title": "對話機器人給建議，無法伸手填單",
+      "visual_subtitle": "Grok Bot 擅長即時查資料與整理討論，但動不了 Chrome",
+      "badge_text": "文字建議 vs 動手執行",
+      "nodes": [
+        {
+          "label": "即時查資料問答",
+          "sub": "對話機器人擅長快速檢索與歸納",
+          "tag": "對話強項",
+          "metric": "20 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "整理社群討論",
+          "sub": "適合追蹤趨勢與摘要公開討論串",
+          "tag": "資訊匯整",
+          "metric": "10 Forks",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "受限於對話框",
+          "sub": "僅能輸出建議無法直接操作網頁",
+          "tag": "能力邊界",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "Chrome 親手填單",
+          "sub": "Nanobrowser 直接進分頁逐格填採購單",
+          "tag": "補位價值",
+          "metric": "1,586 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "補上動手最後一塊",
+      "callout_body": "對話型機器人停在文字建議，Nanobrowser 才真的進 Chrome 幫你填單。",
+      "code_lines": [
+        "Grok Bot    -> 即時查資料、摘要社群、輸出文字建議",
+        "Nanobrowser -> 直接進入 Chrome 分頁一格一格填完採購單"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "Nanobrowser 的定位完全不一樣",
+        "它開源在 GitHub 拿了 14,616 顆星",
+        "專攻你真實已登入的 Chrome 與 Edge 瀏覽器",
+        "凡是沒提供 API、只能人工點畫面的網頁雜事",
+        "才是它最值錢的地方"
+      ],
+      "spoken_clauses": [
+        "Nanobrowser的定位完全不一樣",
+        "它開源在GitHub拿了一萬四千六百一十六顆星",
+        "專攻你真實已登入的Chrome與Edge瀏覽器",
+        "凡是沒提供API、只能人工點畫面的網頁雜事",
+        "才是它最值錢的地方"
+      ],
+      "spoken_paragraph": "Nanobrowser的定位完全不一樣，它開源在GitHub拿了一萬四千六百一十六顆星，專攻你真實已登入的Chrome與Edge瀏覽器。凡是沒提供API、只能人工點畫面的網頁雜事，才是它最值錢的地方。",
+      "visual_title": "無 API 網頁的實戰定位",
+      "visual_subtitle": "鎖定已登入 Chrome 與 Edge 處理人工網頁操作",
+      "badge_text": "GitHub 14,616 ★ 開源",
+      "nodes": [
+        {
+          "label": "GitHub 開源星數",
+          "sub": "累積 14,616 ★ 與 1,586 Forks",
+          "tag": "開源",
+          "metric": "14,616 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "真實登入瀏覽器",
+          "sub": "直接沿用 Chrome 與 Edge 登入態",
+          "tag": "環境",
+          "metric": "14,616 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "填補無 API 缺口",
+          "sub": "專解沒開放接口的傳統網頁後台",
+          "tag": "定位",
+          "metric": "1,586 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "日常雜事自動化",
+          "sub": "把重複人工點選的網頁流程交出",
+          "tag": "價值",
+          "metric": "v0.3.0",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專攻無 API 場景",
+      "callout_body": "凡是只能人工點擊的已登入後台，才是它最值錢戰場",
+      "code_lines": [
+        "git clone https://github.com/nanobrowser/nanobrowser.git",
+        "pnpm install && pnpm build"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "再來算大家最在意的成本帳",
+        "Claude Code 跟 Codex",
+        "通常要綁月費方案或搭配較高的用量計費",
+        "每個月至少 $20 起跳",
+        "而 Nanobrowser 本體完全免費開源",
+        "裝上擴充功能一毛錢都不用先付"
+      ],
+      "spoken_clauses": [
+        "再來算大家最在意的成本帳",
+        "Claude Code跟Codex",
+        "通常要綁月費方案或搭配較高的用量計費",
+        "每個月至少二十美金起跳",
+        "而Nanobrowser本體完全免費開源",
+        "裝上擴充功能一毛錢都不用先付"
+      ],
+      "spoken_paragraph": "再來算大家最在意的成本帳！Claude Code跟Codex通常要綁月費方案或搭配較高的用量計費，每個月至少二十美金起跳。而Nanobrowser本體完全免費開源，裝上擴充功能一毛錢都不用先付。",
+      "visual_title": "三工具導入成本對比",
+      "visual_subtitle": "對照月費訂閱門檻與免費開源擴充的起手差異",
+      "badge_text": "本體 $0 免費開源",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "需綁月費方案或搭配較高用量費",
+          "tag": "訂閱",
+          "metric": "$20+/月",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 代理",
+          "sub": "綁定月費訂閱起跳門檻較高",
+          "tag": "訂閱",
+          "metric": "$20+/月",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "開源免費本體",
+          "sub": "Nanobrowser 本體免費且程式碼公開",
+          "tag": "開源",
+          "metric": "$0 月費",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "零預付先試跑",
+          "sub": "從 Chrome 商店免費安裝立即體驗",
+          "tag": "門檻",
+          "metric": "10 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "零月費無痛起步",
+      "callout_body": "免先綁 $20 月費訂閱，裝上擴充就能立刻開測",
+      "code_lines": [
+        "# Chrome Web Store 免費安裝 Nanobrowser",
+        "pnpm zip  # 自行打包 dist-zip 擴充套件"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "你真正會花到的只有自己填進去的",
+        "模型 API 費用，用多少算多少",
+        "如果你只是跑日常查價、整理表格這類輕任務",
+        "甚至可以直接在本機接 Ollama 跑開源模型",
+        "連 API 帳單都能直接壓到 $0"
+      ],
+      "spoken_clauses": [
+        "你真正會花到的只有自己填進去的",
+        "模型API費用，用多少算多少",
+        "如果你只是跑日常查價、整理表格這類輕任務",
+        "甚至可以直接在本機接Ollama跑開源模型",
+        "連API帳單都能直接壓到零元免費"
+      ],
+      "spoken_paragraph": "你真正會花到的只有自己填進去的模型API費用，用多少算多少。如果你只是跑日常查價、整理表格這類輕任務，甚至可以直接在本機接Ollama跑開源模型，連API帳單都能直接壓到零元免費！",
+      "visual_title": "彈性模型與零帳單配置",
+      "visual_subtitle": "自帶 API 按量計費，輕任務更可接本機 Ollama",
+      "badge_text": "輕任務 API 帳單 $0",
+      "nodes": [
+        {
+          "label": "自帶模型 API",
+          "sub": "填入自己的金鑰按實際用量計費",
+          "tag": "計費",
+          "metric": "1,586 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "本機 Ollama",
+          "sub": "在自己電腦跑開源模型免外部帳單",
+          "tag": "本機",
+          "metric": "帳單 $0",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "日常跨站查價",
+          "sub": "輕量網頁讀取任務不需頂級模型",
+          "tag": "輕任務",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動整理表格",
+          "sub": "擷取頁面資料並歸納結構化清單",
+          "tag": "輕任務",
+          "metric": "14,616 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "用多少算多少",
+      "callout_body": "日常查價接本機 Ollama 跑開源模型，帳單壓到 $0",
+      "code_lines": [
+        "ollama serve",
+        "ollama pull qwen2.5:14b"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己的日常分工非常清楚",
+        "它們不是誰取代誰",
+        "而是互相補位，改程式碼、寫自動化腳本、做架構重構",
+        "我全部交給 Claude Code 跟 Codex",
+        "查公開時事或腦力激盪",
+        "就偶爾開 Grok Bot"
+      ],
+      "spoken_clauses": [
+        "所以我自己的日常分工非常清楚",
+        "它們不是誰取代誰",
+        "而是互相補位，改程式碼、寫自動化腳本、做架構重構",
+        "我全部交給Claude Code跟Codex",
+        "查公開時事或腦力激盪",
+        "就偶爾開Grok Bot"
+      ],
+      "spoken_paragraph": "所以我自己的日常分工非常清楚，它們不是誰取代誰，而是互相補位。改程式碼、寫自動化腳本、做架構重構，我全部交給Claude Code跟Codex。查公開時事或腦力激盪，就偶爾開Grok Bot。",
+      "visual_title": "AI 工具日常分工矩陣",
+      "visual_subtitle": "工具間彼此補位不互取代，各自守住擅長戰場",
+      "badge_text": "互補分工不互取代",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "專攻修改程式碼與系統架構重構",
+          "tag": "開發",
+          "metric": "20 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 腳本",
+          "sub": "負責自動化腳本編寫與工程協作",
+          "tag": "開發",
+          "metric": "10 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Grok Bot",
+          "sub": "處理公開時事查詢與前期腦力激盪",
+          "tag": "資訊",
+          "metric": "14,616 ★",
+          "icon": "x",
+          "trend": "neutral"
+        },
+        {
+          "label": "工具互補協作",
+          "sub": "不硬用單一工具硬解所有場景",
+          "tag": "策略",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "各司其職最穩",
+      "callout_body": "開發重構交終端代理，公開時事交對話機器人",
+      "code_lines": [
+        "claude '重構核心模組與自動化腳本'",
+        "codex '補齊單元測試與部署腳本'"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "而所有卡在瀏覽器裡",
+        "需要登入後台點來點去的重複雜事",
+        "像是跨站比價、整理報帳或填寫內部表單",
+        "我就放心丟給 Nanobrowser 去跑",
+        "把對的工具擺在對的位子",
+        "整天工作的流暢度才會真正拉起來"
+      ],
+      "spoken_clauses": [
+        "而所有卡在瀏覽器裡",
+        "需要登入後台點來點去的重複雜事",
+        "像是跨站比價、整理報帳或填寫內部表單",
+        "我就放心丟給Nanobrowser去跑",
+        "把對的工具擺在對的位子",
+        "整天工作的流暢度才會真正拉起來"
+      ],
+      "spoken_paragraph": "而所有卡在瀏覽器裡、需要登入後台點來點去的重複雜事，像是跨站比價、整理報帳或填寫內部表單，我就放心丟給Nanobrowser去跑。把對的工具擺在對的位子，整天工作的流暢度才會真正拉起來！",
+      "visual_title": "瀏覽器重複雜事專區",
+      "visual_subtitle": "把需登入後台的手動點擊雜務全交 Nanobrowser",
+      "badge_text": "把對的工具擺對位子",
+      "nodes": [
+        {
+          "label": "跨站比價查詢",
+          "sub": "自動巡覽多個供應商網站抓價格",
+          "tag": "採購",
+          "metric": "10 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "後台整理報帳",
+          "sub": "進登入系統核對單據與彙整明細",
+          "tag": "行政",
+          "metric": "14,616 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "填寫內部表單",
+          "sub": "自動填入制式欄位減少人工錯字",
+          "tag": "表單",
+          "metric": "1,586 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "工具精準歸位",
+          "sub": "依場景分流讓整天工作更流暢",
+          "tag": "節奏",
+          "metric": "20 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工作流暢度升級",
+      "callout_body": "把登入後台的重複雜事外包給瀏覽器代理",
+      "code_lines": [
+        "# Nanobrowser 專責場景清單",
+        "tasks: [跨站比價, 整理報帳, 填寫內部表單]"
+      ],
+      "pipeline_steps": [
+        "Nanobrowse",
+        "Nanobrowse",
+        "駕馭代理的四個基本功",
+        "Playbook 與",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Nanobrowser, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具再順手，剛開始實戰還是很容易踩雷",
+        "我自己測前兩天就繳了不少學費",
+        "這章直接幫你拆解三個新手最常犯的致命錯誤",
+        "只要先把這三道安全防線架好",
+        "就能避開 9 成以上讓人瞬間冒冷汗的翻車現場"
+      ],
+      "spoken_clauses": [
+        "工具再順手，剛開始實戰還是很容易踩雷",
+        "我自己測前兩天就繳了不少學費",
+        "這章直接幫你拆解三個新手最常犯的致命錯誤",
+        "只要先把這三道安全防線架好",
+        "就能避開九成以上讓人瞬間冒冷汗的翻車現場"
+      ],
+      "spoken_paragraph": "工具再順手，剛開始實戰還是很容易踩雷，我自己測前兩天就繳了不少學費！這章直接幫你拆解三個新手最常犯的致命錯誤，只要先把這三道安全防線架好，就能避開九成以上讓人瞬間冒冷汗的翻車現場。",
+      "visual_title": "新手必避三道安全防線",
+      "visual_subtitle": "實戰前先架好風控底線，避開 9 成以上翻車現場",
+      "badge_text": "避開 9 成翻車風險",
+      "nodes": [
+        {
+          "label": "權限白名單鎖定",
+          "sub": "避免一次全開暴露信箱與網銀",
+          "tag": "防線 1",
+          "metric": "14,616 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "對話分支隔離",
+          "sub": "避免混聊堆疊雜訊導致模型誤判",
+          "tag": "防線 2",
+          "metric": "1,586 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "送出人工確認",
+          "sub": "攔截付款與送出鍵避免誤操作",
+          "tag": "防線 3",
+          "metric": "避 9 成雷",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先建防線再開跑",
+      "callout_body": "避開三大新手致命錯誤，放心把網頁流程交出去",
+      "code_lines": [
+        "# 三道安全檢查清單",
+        "1. 鎖定網域白名單  2. 對話分支隔離  3. 關鍵按鈕人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個最大地雷",
+        "就是嫌設定麻煩",
+        "把網站權限一次全開",
+        "別忘了 Nanobrowser",
+        "拿的是你真實已登入的瀏覽器狀態",
+        "你的信箱、網銀",
+        "公司管理後台全在同一個 Chrome 裡面",
+        "全開風險真的太高了"
+      ],
+      "spoken_clauses": [
+        "第一個最大地雷",
+        "就是嫌設定麻煩",
+        "把網站權限一次全開",
+        "別忘了Nanobrowser",
+        "拿的是你真實已登入的瀏覽器狀態",
+        "你的信箱、網銀",
+        "公司管理後台全在同一個Chrome裡面",
+        "全開風險真的太高了"
+      ],
+      "spoken_paragraph": "第一個最大地雷，就是嫌設定麻煩，把網站權限一次全開！別忘了Nanobrowser拿的是你真實已登入的瀏覽器狀態，你的信箱、網銀、公司管理後台全在同一個Chrome裡面，全開風險真的太高了。",
+      "visual_title": "地雷一：網站權限全開",
+      "visual_subtitle": "代理共用真實登入態，全開等於暴露高敏帳號",
+      "badge_text": "高風險錯誤 #1",
+      "nodes": [
+        {
+          "label": "真實登入狀態",
+          "sub": "直接繼承你本機 Chrome 登入權限",
+          "tag": "前提",
+          "metric": "1,586 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "個人與公司信箱",
+          "sub": "含敏感通知與驗證碼切勿開放",
+          "tag": "高敏",
+          "metric": "20 ★",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "網路銀行帳號",
+          "sub": "涉及金流操作絕對不應交給代理",
+          "tag": "高敏",
+          "metric": "10 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "公司管理後台",
+          "sub": "含客戶資料與系統設定誤點代價高",
+          "tag": "高敏",
+          "metric": "14,616 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "嚴禁權限全開",
+      "callout_body": "信箱、網銀與公司後台全在同個瀏覽器，風險極高",
+      "code_lines": [
+        "# 危險示範（絕對禁止）",
+        "allowed_domains: ['*']  # 暴露所有已登入分頁"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "最穩的做法就是嚴格鎖定網域白名單",
+        "今天要跑採購案",
+        "就只允許它進出那 3",
+        "個供應商比價網跟內部申請系統",
+        "只要代理試圖跳轉到名單外的任何網域",
+        "系統就立刻擋下來",
+        "這條紅線千萬別為了省事就放寬"
+      ],
+      "spoken_clauses": [
+        "最穩的做法就是嚴格鎖定網域白名單",
+        "今天要跑採購案",
+        "就只允許它進出那三",
+        "個供應商比價網跟內部申請系統",
+        "只要代理試圖跳轉到名單外的任何網域",
+        "系統就立刻擋下來",
+        "這條紅線千萬別為了省事就放寬"
+      ],
+      "spoken_paragraph": "最穩的做法就是嚴格鎖定網域白名單，今天要跑採購案，就只允許它進出那三個供應商比價網跟內部申請系統。只要代理試圖跳轉到名單外的任何網域，系統就立刻擋下來，這條紅線千萬別為了省事就放寬！",
+      "visual_title": "嚴格鎖定網域白名單",
+      "visual_subtitle": "按任務僅放行指定網域，名單外跳轉一律即時攔截",
+      "badge_text": "安全紅線絕不放寬",
+      "nodes": [
+        {
+          "label": "網域白名單鎖",
+          "sub": "預先寫死代理可存取的網域清單",
+          "tag": "設定",
+          "metric": "20 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "3 個供應商網站",
+          "sub": "採購比價只放行目標比價網域",
+          "tag": "範圍",
+          "metric": "僅開 3 站",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "內部申請系統",
+          "sub": "精準授權填單所需的單一後台",
+          "tag": "範圍",
+          "metric": "14,616 ★",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "越界即時攔截",
+          "sub": "試圖跳轉名單外網域立刻阻擋",
+          "tag": "防護",
+          "metric": "1,586 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最小權限原則",
+      "callout_body": "只開當次任務的 3 個供應商與內部系統，越界即擋",
+      "code_lines": [
+        "# 採購任務白名單範例",
+        "allowlist: [supplier-a.com, supplier-b.com, supplier-c.com, erp."
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個踩雷區，是把一堆無關的",
+        "任務全塞在同一個對話框裡一直往下聊",
+        "你早上查完 A 供應商",
+        "中午改報價、下午又叫它看報表",
+        "雜訊越疊越厚，模型很快就會記混欄位",
+        "開始亂點按鈕甚至直接降智"
+      ],
+      "spoken_clauses": [
+        "第二個踩雷區，是把一堆無關的",
+        "任務全塞在同一個對話框裡一直往下聊",
+        "你早上查完A供應商",
+        "中午改報價、下午又叫它看報表",
+        "雜訊越疊越厚，模型很快就會記混欄位",
+        "開始亂點按鈕甚至直接降智"
+      ],
+      "spoken_paragraph": "第二個踩雷區，是把一堆無關的任務全塞在同一個對話框裡一直往下聊！你早上查完A供應商、中午改報價、下午又叫它看報表，雜訊越疊越厚，模型很快就會記混欄位，開始亂點按鈕甚至直接降智。",
+      "visual_title": "地雷二：單對話混塞任務",
+      "visual_subtitle": "無關任務堆疊上下文雜訊，導致模型記混欄位亂點",
+      "badge_text": "高風險錯誤 #2",
+      "nodes": [
+        {
+          "label": "單對話混跑任務",
+          "sub": "跨時段無關指令全塞進同一視窗",
+          "tag": "錯誤",
+          "metric": "10 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "上下文雜訊堆疊",
+          "sub": "舊頁面資訊殘留幹擾當下判斷",
+          "tag": "原因",
+          "metric": "14,616 ★",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "記混表單欄位",
+          "sub": "把前案供應商數據誤填進新表",
+          "tag": "後果",
+          "metric": "1,586 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "亂點按鈕降智",
+          "sub": "點擊失準甚至偏離原定操作路徑",
+          "tag": "後果",
+          "metric": "20 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "上下文雜訊爆表",
+      "callout_body": "把查價、報價、看報表塞同窗，模型必亂點降智",
+      "code_lines": [
+        "# 錯誤習慣：單一對話連續堆疊",
+        "09:00 查 A 供應商 -> 12:00 改報價 -> 15:00 看報表 (Context 汙染)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "遇到這種情況，別傻傻重頭打字",
+        "直接用 v0.3.0 的",
+        "Branch from here 功能就好",
+        "你可以把它想成玩遊戲存檔點",
+        "剛讀完 PDF 報價單那一刻先開一個分支",
+        "要測不同供應商就各自獨立往下跑"
+      ],
+      "spoken_clauses": [
+        "遇到這種情況，別傻傻重頭打字",
+        "直接用零點三點零版的",
+        "Branch from here功能就好",
+        "你可以把它想成玩遊戲存檔點",
+        "剛讀完PDF報價單那一刻先開一個分支",
+        "要測不同供應商就各自獨立往下跑"
+      ],
+      "spoken_paragraph": "遇到這種情況，別傻傻重頭打字，直接用零點三點零版的Branch from here功能就好！你可以把它想成玩遊戲存檔點，剛讀完PDF報價單那一刻先開一個分支，要測不同供應商就各自獨立往下跑。",
+      "visual_title": "善用 Branch from here",
+      "visual_subtitle": "用 v0.3.0 遊戲存檔點思維，從關鍵節點開獨立分支",
+      "badge_text": "v0.3.0 PR #465 新功能",
+      "nodes": [
+        {
+          "label": "v0.3.0 分支功能",
+          "sub": "在對話任一節點複製出獨立副本",
+          "tag": "新功能",
+          "metric": "PR #465",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "遊戲存檔點思維",
+          "sub": "保留讀完前置資料的乾淨狀態",
+          "tag": "比喻",
+          "metric": "1,586 Forks",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "PDF 報價單節點",
+          "sub": "解析完 PDF 瞬間設為共用起點",
+          "tag": "節點",
+          "metric": "PR #462",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "多供應商分流跑",
+          "sub": "各供應商各自獨立測試互不幹擾",
+          "tag": "分流",
+          "metric": "10 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "像遊戲設存檔點",
+      "callout_body": "讀完 PDF 報價單立刻開分支，不同供應商獨立實測",
+      "code_lines": [
+        "# v0.3.0 工作流示範 (PR #462 + #465)",
+        "上傳 PDF 報價單 -> 存檔節點 -> Branch from here (供應商 A / B)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "這樣每條分支的上下文都乾淨俐落",
+        "不會互相汙染，就算某一條試壞了",
+        "退回原本的節點重跑只要 10 秒鐘",
+        "養成任務切乾淨、善用分支的習慣",
+        "你會發現 Nanobrowser",
+        "的精準度直接提升一個檔次"
+      ],
+      "spoken_clauses": [
+        "這樣每條分支的上下文都乾淨俐落",
+        "不會互相汙染，就算某一條試壞了",
+        "退回原本的節點重跑只要十秒鐘",
+        "養成任務切乾淨、善用分支的習慣",
+        "你會發現Nanobrowser",
+        "的精準度直接提升一個檔次"
+      ],
+      "spoken_paragraph": "這樣每條分支的上下文都乾淨俐落，不會互相汙染，就算某一條試壞了，退回原本的節點重跑只要十秒鐘！養成任務切乾淨、善用分支的習慣，你會發現Nanobrowser的精準度直接提升一個檔次。",
+      "visual_title": "分支隔離拉昇執行精準度",
+      "visual_subtitle": "每條任務上下文乾淨獨立，試壞退回重跑只要 10 秒",
+      "badge_text": "試錯回退只要 10 秒",
+      "nodes": [
+        {
+          "label": "上下文零汙染",
+          "sub": "每條分支只保留當前任務必要脈絡",
+          "tag": "乾淨",
+          "metric": "1,586 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "10 秒退回重跑",
+          "sub": "某條分支試壞立刻回到存檔節點",
+          "tag": "容錯",
+          "metric": "10 秒復原",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "執行精準度升級",
+          "sub": "減少雜訊幹擾讓點擊填表更穩定",
+          "tag": "成效",
+          "metric": "10 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "乾淨上下文制勝",
+      "callout_body": "任務切乾淨加上善用分支，代理精準度明顯跳級",
+      "code_lines": [
+        "# 試壞快速復原流程",
+        "branch_B (失敗) -> 切回 checkpoint_PDF -> 10 秒重開 branch_C"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個最致命的雷",
+        "就是填完表單還讓它直接按下最終送出鍵",
+        "網頁載入有時慢半拍",
+        "或者某個下拉選單突然改版",
+        "若沒設人工確認",
+        "它把金額多打一個 0 直接送進審核流程",
+        "事後收拾可不是開玩笑的"
+      ],
+      "spoken_clauses": [
+        "第三個最致命的雷",
+        "就是填完表單還讓它直接按下最終送出鍵",
+        "網頁載入有時慢半拍",
+        "或者某個下拉選單突然改版",
+        "若沒設人工確認",
+        "它把金額多打一個零直接送進審核流程",
+        "事後收拾可不是開玩笑的"
+      ],
+      "spoken_paragraph": "第三個最致命的雷，就是填完表單還讓它直接按下最終送出鍵！網頁載入有時慢半拍，或者某個下拉選單突然改版，若沒設人工確認，它把金額多打一個零直接送進審核流程，事後收拾可不是開玩笑的。",
+      "visual_title": "地雷三：全自動按送出鍵",
+      "visual_subtitle": "網頁延遲或改版易釀錯填，直按送出後果難收拾",
+      "badge_text": "高風險錯誤 #3",
+      "nodes": [
+        {
+          "label": "網頁載入慢半拍",
+          "sub": "非同步元素未就緒易造成誤點擊",
+          "tag": "變數",
+          "metric": "20 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "下拉選單突改版",
+          "sub": "前端結構微調可能選到錯誤專案",
+          "tag": "變數",
+          "metric": "10 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "金額多打一個 0",
+          "sub": "數值未經複核直接放大十倍誤差",
+          "tag": "災情",
+          "metric": "10x 誤差",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "直進審核難善後",
+          "sub": "未擋下最終送出鍵事後收拾耗時",
+          "tag": "後果",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "金額錯位最致命",
+      "callout_body": "少一道人工確認，多打一個 0 送進審核就難善後",
+      "code_lines": [
+        "# 高風險失敗路徑",
+        "載入延遲 / 選單改版 -> 金額多打一個 0 -> 自動點送出 (翻車)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手必避的三個踩雷區",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我一定會在規則裡寫死一條鐵律",
+        "查資料、比價格、填草稿都能全自動",
+        "但凡是涉及送出、付款或刪除的按鈕",
+        "一律停下來等我人工點確認",
+        "把最後一哩路留給人把關",
+        "你才能真正放心讓它幫你省時間"
+      ],
+      "spoken_clauses": [
+        "所以我一定會在規則裡寫死一條鐵律",
+        "查資料、比價格、填草稿都能全自動",
+        "但凡是涉及送出、付款或刪除的按鈕",
+        "一律停下來等我人工點確認",
+        "把最後一哩路留給人把關",
+        "你才能真正放心讓它幫你省時間"
+      ],
+      "spoken_paragraph": "所以我一定會在規則裡寫死一條鐵律：查資料、比價格、填草稿都能全自動，但凡是涉及送出、付款或刪除的按鈕，一律停下來等我人工點確認。把最後一哩路留給人把關，你才能真正放心讓它幫你省時間！",
+      "visual_title": "人機協作最終把關鐵律",
+      "visual_subtitle": "查價填草稿全自動，送出付款刪除一律停下等人按",
+      "badge_text": "最後一哩路人工把關",
+      "nodes": [
+        {
+          "label": "查價填稿全自動",
+          "sub": "蒐集資料比價與填表草稿交代理",
+          "tag": "自動",
+          "metric": "省 80% 工",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "送出按鈕強制停",
+          "sub": "表單填完停在送出前等人工檢視",
+          "tag": "把關",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "付款與刪除禁按",
+          "sub": "涉及金流與資料刪除絕不放行",
+          "tag": "紅線",
+          "metric": "1,586 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "最後一哩路把關",
+          "sub": "人做最終放行既省時又睡得安穩",
+          "tag": "心法",
+          "metric": "20 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "草稿自動送出留人",
+      "callout_body": "規則寫死高風險按鈕暫停，省時又不用提心吊膽",
+      "code_lines": [
+        "# Playbook 安全規則鐵律",
+        "auto: [查資料, 比價格, 填草稿]",
+        "require_human_confirm: [送出, 付款, 刪除]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "看到這邊，你可能覺得功能很多怕消化不良",
+        "別急，我幫你把整套流程收斂成明天就能照著走的",
+        "5 步練習清單，只要照順序花 30 分鐘跑完一次",
+        "你馬上就能把 Nanobrowser",
+        "變成最順手的網頁幫手"
+      ],
+      "spoken_clauses": [
+        "看到這邊，你可能覺得功能很多怕消化不良",
+        "別急，我幫你把整套流程收斂成明天就能照著走的",
+        "五步練習清單，只要照順序花三十分鐘跑完一次",
+        "你馬上就能把Nanobrowser",
+        "變成最順手的網頁幫手"
+      ],
+      "spoken_paragraph": "看到這邊，你可能覺得功能很多怕消化不良，別急！我幫你把整套流程收斂成明天就能照著走的五步練習清單，只要照順序花三十分鐘跑完一次，你馬上就能把Nanobrowser變成最順手的網頁幫手。",
+      "visual_title": "30 分鐘 5 步上手清單",
+      "visual_subtitle": "不用一次背完所有功能，照順序跑一輪立刻見效",
+      "badge_text": "明天就能跑的 5 步驟",
+      "nodes": [
+        {
+          "label": "安裝與首次讀取",
+          "sub": "免費裝擴充接模型跑通純查資料",
+          "tag": "第 1",
+          "metric": "約 5 分鐘",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "白名單與讀 PDF",
+          "sub": "鎖定安全網域並測試解析 PDF",
+          "tag": "第 2",
+          "metric": "約 5 分鐘",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "首個 Playbook",
+          "sub": "把每週填表存成劇本並鎖送出鍵",
+          "tag": "第 3",
+          "metric": "約 10 分鐘",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "調模型與寫 SOP",
+          "sub": "善用 /model、分支並覆盤最佳化規則",
+          "tag": "第 4-5",
+          "metric": "約 10 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "30 分鐘跑通實戰",
+      "callout_body": "循序練完 5 步清單，馬上把網頁幫手帶進日常工作",
+      "code_lines": [
+        "# 30 分鐘實戰練習路線",
+        "Step 1 安裝讀取 -> Step 2 白名單+PDF -> Step 3 Playbook -> Step 4 控費分支 "
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第 1 步先從 Chrome 商店免費裝好擴充功能",
+        "接上 API 或本機 Ollama",
+        "挑一個純查資料的網站跑通第一次讀取",
+        "第 2 步立刻鎖好網域白名單",
+        "試著丟一張 PDF 進去讓它幫你把重點抓出來"
+      ],
+      "spoken_clauses": [
+        "第一步先從Chrome商店免費裝好擴充功能",
+        "接上API或本機Ollama",
+        "挑一個純查資料的網站跑通第一次讀取",
+        "第兩步立刻鎖好網域白名單",
+        "試著丟一張PDF進去讓它幫你把重點抓出來"
+      ],
+      "spoken_paragraph": "第一步先從Chrome商店免費裝好擴充功能，接上API或本機Ollama，挑一個純查資料的網站跑通第一次讀取。第兩步立刻鎖好網域白名單，試著丟一張PDF進去讓它幫你把重點抓出來。",
+      "visual_title": "上手第 1 到 2 步實作",
+      "visual_subtitle": "先免費安裝跑通純讀取，再鎖白名單實測 PDF 解析",
+      "badge_text": "Step 1-2：起手與風控",
+      "nodes": [
+        {
+          "label": "Chrome 商店安裝",
+          "sub": "免費下載 Nanobrowser 擴充功能",
+          "tag": "第 1",
+          "metric": "1,586 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "API 或 Ollama",
+          "sub": "綁定雲端模型或本機開源模型",
+          "tag": "第 1",
+          "metric": "20 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定網域白名單",
+          "sub": "只允許存取測試用的安全網域",
+          "tag": "第 2",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "丟 PDF 抓重點",
+          "sub": "運用 v0.3.0 上傳功能萃取文件資訊",
+          "tag": "第 2",
+          "metric": "PR #462",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先讀取再上檔案",
+      "callout_body": "先驗純讀取與白名單防護，再丟 PDF 讓它抓重點",
+      "code_lines": [
+        "# Step 1-2 操作節點",
+        "Chrome Web Store 安裝 -> 設定 API / Ollama -> 鎖白名單 -> 上傳 PDF 抽重點"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第 3 步挑一個每週必做的填表雜事",
+        "跑順後立刻存成第一個 Playbook",
+        "記得把送出鍵鎖成人工確認",
+        "第 4 步練習用 /model 調配模型成本",
+        "再搭配 Branch from here",
+        "把不同案子乾淨切開"
+      ],
+      "spoken_clauses": [
+        "第三步挑一個每週必做的填表雜事",
+        "跑順後立刻存成第一個Playbook",
+        "記得把送出鍵鎖成人工確認",
+        "第四步練習用、model調配模型成本",
+        "再搭配Branch from here",
+        "把不同案子乾淨切開"
+      ],
+      "spoken_paragraph": "第三步挑一個每週必做的填表雜事，跑順後立刻存成第一個Playbook，記得把送出鍵鎖成人工確認！第四步練習用、model調配模型成本，再搭配Branch from here把不同案子乾淨切開。",
+      "visual_title": "上手第 3 到 4 步實作",
+      "visual_subtitle": "把填表存成 Playbook 並用 /model 與分支管成本",
+      "badge_text": "Step 3-4：劇本與控費",
+      "nodes": [
+        {
+          "label": "首個 Playbook",
+          "sub": "把每週重複填表動作固化為劇本",
+          "tag": "第 3",
+          "metric": "PR #464",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "送出鎖人工確認",
+          "sub": "在劇本規則寫死最後送出前暫停",
+          "tag": "第 3",
+          "metric": "10 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "model 控成本",
+          "sub": "依任務輕重即時切換合適模型",
+          "tag": "第 4",
+          "metric": "PR #466",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "分支切開各案子",
+          "sub": "用 Branch from here 保持脈絡乾淨",
+          "tag": "第 4",
+          "metric": "PR #465",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "固流程再控成本",
+      "callout_body": "先存安全 Playbook，再靠 /model 與分支把關效率",
+      "code_lines": [
+        "/model  # 依任務難度切換輕量或高階模型 (PR #466)",
+        "# 儲存 Playbook (PR #464) + Branch from here (PR #465)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "至於最關鍵的第 5 步",
+        "是讓它從執行助理升級成你的隨身家教",
+        "每次 Playbook 跑完或卡住時",
+        "別急著關掉側邊欄",
+        "反問它剛才哪個網頁元素最容易誤判",
+        "規則怎麼改會更穩",
+        "順手把建議寫回你的 SOP"
+      ],
+      "spoken_clauses": [
+        "至於最關鍵的第五步",
+        "是讓它從執行助理升級成你的隨身家教",
+        "每次Playbook跑完或卡住時",
+        "別急著關掉側邊欄",
+        "反問它剛才哪個網頁元素最容易誤判",
+        "規則怎麼改會更穩",
+        "順手把建議寫回你的SOP"
+      ],
+      "spoken_paragraph": "至於最關鍵的第五步，是讓它從執行助理升級成你的隨身家教！每次Playbook跑完或卡住時，別急著關掉側邊欄，反問它剛才哪個網頁元素最容易誤判、規則怎麼改會更穩，順手把建議寫回你的SOP。",
+      "visual_title": "第 5 步：從助理變家教",
+      "visual_subtitle": "跑完或卡關別急關視窗，反問誤判元素並寫回 SOP",
+      "badge_text": "Step 5：持續覆盤迭代",
+      "nodes": [
+        {
+          "label": "不急著關側邊欄",
+          "sub": "任務結束或卡住時保留現場脈絡",
+          "tag": "第 5",
+          "metric": "10 Forks",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "反問誤判元素",
+          "sub": "請代理點出剛才卡住的按鈕欄位",
+          "tag": "診斷",
+          "metric": "14,616 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "詢問更穩規則",
+          "sub": "請它提出防呆條件與明確定位法",
+          "tag": "最佳化",
+          "metric": "1,586 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "順手寫回 SOP",
+          "sub": "把實戰修正沉澱進團隊標準流程",
+          "tag": "沉澱",
+          "metric": "20 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "讓 AI 幫你修 SOP",
+      "callout_body": "追問卡關原因與穩定寫法，劇本越跑越不易翻車",
+      "code_lines": [
+        "# 覆盤提問範本",
+        "剛才哪個網頁元素最容易誤判？請幫我修正 Playbook 規則寫回 SOP"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "我自己連續實測這段時間最有感的收穫",
+        "其實不只是省下多少複製貼上的時間",
+        "而是當你必須把工作拆成",
+        "Playbook 交給 AI 跑",
+        "你會被迫重新檢視自己每天的流程",
+        "哪些步驟本來就是白做工一目瞭然"
+      ],
+      "spoken_clauses": [
+        "我自己連續實測這段時間最有感的收穫",
+        "其實不只是省下多少複製貼上的時間",
+        "而是當你必須把工作拆成",
+        "Playbook交給AI跑",
+        "你會被迫重新檢視自己每天的流程",
+        "哪些步驟本來就是白做工一目瞭然"
+      ],
+      "spoken_paragraph": "我自己連續實測這段時間最有感的收穫，其實不只是省下多少複製貼上的時間。而是當你必須把工作拆成Playbook交給AI跑，你會被迫重新檢視自己每天的流程，哪些步驟本來就是白做工一目瞭然！",
+      "visual_title": "實測最大收穫：流程體檢",
+      "visual_subtitle": "拆解 Playbook 的過程，讓日常白做工步驟無所遁形",
+      "badge_text": "實戰心法沉澱",
+      "nodes": [
+        {
+          "label": "超越複製貼上",
+          "sub": "收穫不只在省下手動敲鍵盤時間",
+          "tag": "視野",
+          "metric": "14,616 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "拆成 Playbook",
+          "sub": "把模糊習慣轉化為明確執行步驟",
+          "tag": "拆解",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "抓出日常白做工",
+          "sub": "檢視流程時立刻發現多餘冗餘步",
+          "tag": "最佳化",
+          "metric": "20 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆流程勝過省點擊",
+      "callout_body": "把工作寫成劇本交給 AI，原本多餘的步驟一目瞭然",
+      "code_lines": [
+        "# 流程體檢邏輯",
+        "人工習慣 -> 拆成 Playbook 步驟 -> 刪除無效白做工 -> 交給 AI 穩定執行"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "而且 Nanobrowser",
+        "開源免費又跑在自己的瀏覽器環境裡",
+        "對非工程師來說門檻真的非常友善",
+        "只要守住白名單跟人工確認兩條底線",
+        "從明天早上第一張表單開始",
+        "你就能把最枯燥的網頁體力活慢慢交出去"
+      ],
+      "spoken_clauses": [
+        "而且Nanobrowser",
+        "開源免費又跑在自己的瀏覽器環境裡",
+        "對非工程師來說門檻真的非常友善",
+        "只要守住白名單跟人工確認兩條底線",
+        "從明天早上第一張表單開始",
+        "你就能把最枯燥的網頁體力活慢慢交出去"
+      ],
+      "spoken_paragraph": "而且Nanobrowser開源免費又跑在自己的瀏覽器環境裡，對非工程師來說門檻真的非常友善。只要守住白名單跟人工確認兩條底線，從明天早上第一張表單開始，你就能把最枯燥的網頁體力活慢慢交出去。",
+      "visual_title": "非工程師也能安全落地",
+      "visual_subtitle": "開源免費又貼近原生瀏覽器，守住兩條底線即可開跑",
+      "badge_text": "對非工程師極友善",
+      "nodes": [
+        {
+          "label": "開源免費低門檻",
+          "sub": "免寫程式就能在瀏覽器直接啟用",
+          "tag": "優勢",
+          "metric": "1,586 Forks",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "原生瀏覽器環境",
+          "sub": "就在熟悉介面執行無需額外架設",
+          "tag": "體驗",
+          "metric": "20 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "白名單與人工鎖",
+          "sub": "牢守兩條安全底線杜絕高敏風險",
+          "tag": "安全",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "交出網頁體力活",
+          "sub": "從明天第一張表單開始逐步自動化",
+          "tag": "行動",
+          "metric": "14,616 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "守底線就能省體力",
+      "callout_body": "從明天第一張表單開始，慢慢移交枯燥網頁體力活",
+      "code_lines": [
+        "# 上手兩條底線",
+        "1. 嚴守網域白名單",
+        "2. 關鍵動作人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後我也想聽聽你們的想法",
+        "你平常工作裡最痛恨",
+        "最重複的已登入網頁雜事是什麼",
+        "是跨站查價填採購單、整理後台報表",
+        "還是每週報帳，歡迎在下方留言告訴我",
+        "說不定下集我就直接拿你的場景來實測拆解"
+      ],
+      "spoken_clauses": [
+        "最後我也想聽聽你們的想法",
+        "你平常工作裡最痛恨",
+        "最重複的已登入網頁雜事是什麼",
+        "是跨站查價填採購單、整理後台報表",
+        "還是每週報帳，歡迎在下方留言告訴我",
+        "說不定下集我就直接拿你的場景來實測拆解"
+      ],
+      "spoken_paragraph": "最後我也想聽聽你們的想法，你平常工作裡最痛恨、最重複的已登入網頁雜事是什麼？是跨站查價填採購單、整理後台報表，還是每週報帳？歡迎在下方留言告訴我，說不定下集我就直接拿你的場景來實測拆解！",
+      "visual_title": "留言分享你的網頁痛點",
+      "visual_subtitle": "告訴我你最討厭的重複網頁雜事，下集直接實測拆解",
+      "badge_text": "觀眾場景徵集",
+      "nodes": [
+        {
+          "label": "跨站查價採購單",
+          "sub": "反覆開分頁比價再填回採購系統",
+          "tag": "場景 1",
+          "metric": "20 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "整理後台報表",
+          "sub": "定期登入多平台匯出並核對數據",
+          "tag": "場景 2",
+          "metric": "10 Forks",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "每週繁瑣報帳",
+          "sub": "逐筆核對發票明細與內部請款單",
+          "tag": "場景 3",
+          "metric": "14,616 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "下集直接實測",
+          "sub": "挑出呼聲最高場景拍片實戰拆解",
+          "tag": "互動",
+          "metric": "1,586 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "下集實測你的場景",
+      "callout_body": "留言你的高重複登入雜務，有機會直接拿來開箱拆解",
+      "code_lines": [
+        "# 留言許願格式",
+        "痛點場景：[跨站查價 / 後台報表 / 每週報帳] + 最花時間步驟"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Nanobrowser, strictly no text or letters",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與實戰總結",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想更系統化練這些 AI Agent 實戰",
+        "跟一群每天動手拆流程的夥伴交流",
+        "Playbook 與踩坑心得",
+        "歡迎加入我在 Skool 的 AI 實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想更系統化練這些AI Agent實戰",
+        "跟一群每天動手拆流程的夥伴交流",
+        "Playbook與踩坑心得",
+        "歡迎加入我在Skool的AI實戰營社群",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想更系統化練這些AI Agent實戰，跟一群每天動手拆流程的夥伴交流Playbook與踩坑心得，歡迎加入我在Skool的AI實戰營社群。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 Skool AI 實戰營",
+      "visual_subtitle": "系統化練 AI Agent 實戰，一起交流 Playbook 與心得",
+      "badge_text": "按讚訂閱加分享",
+      "nodes": [
+        {
+          "label": "Skool 實戰社群",
+          "sub": "系統化練習 AI Agent 落地工作流",
+          "tag": "社群",
+          "metric": "10 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "交流 Playbook",
+          "sub": "跟動手派夥伴切磋劇本與拆流程",
+          "tag": "交流",
+          "metric": "14,616 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "分享踩坑心得",
+          "sub": "少走冤枉路直接吸收實測經驗談",
+          "tag": "成長",
+          "metric": "1,586 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "支援頻道持續帶來第一手實測片",
+          "tag": "支援",
+          "metric": "20 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "跟實戰夥伴同行",
+      "callout_body": "系統化拆解流程與交流踩坑筆記，我們下次影片見",
+      "code_lines": [
+        "# 延伸實戰資源",
+        "社群：Skool AI 實戰營 | 頻道：Ricky Huang (@rickyhuang)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "AI 直接幫你查價填表！Nanobrowser 開源實戰 #Shorts",
+  "short_hook_banner": "AI接管網頁",
+  "short_cta_target_title": "Nanobrowser 新手教學：讓 AI 直接操作你的瀏覽器",
+  "short_description": "開源工具 Nanobrowser 能在已登入的 Chrome 讀 PDF、跨站查價並填表，存成 Playbook 搭 /model 控管費用，也能接 Ollama 與 MCP。",
+  "short_hashtags": [
+    "#Nanobrowser",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#瀏覽器自動化"
+  ],
+  "pinned_comment_question": "你每天在瀏覽器裡最想丟給 Nanobrowser 自動跑的重複網頁工作是哪一項？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "跑 pnpm build 載入外掛",
+        "跨站查價填表全自動省半小時"
+      ],
+      "spoken_clauses": [
+        "跑pnpm build載入外掛",
+        "跨站查價填表全自動省半小時"
+      ],
+      "spoken_paragraph": "跑pnpm build載入外掛，跨站查價填表全自動省半小時！",
+      "headline": "一行指令啟動",
+      "sub_caption": "直接操作已登入 Chrome",
+      "highlight_badge": "實戰開場",
+      "nodes": [
+        {
+          "label": "pnpm build",
+          "sub": "將專案原始碼編譯進 dist 資料夾",
+          "tag": "步驟一",
+          "metric": "14,616 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "載入擴充功能",
+          "sub": "把建置成果直接載入 Chrome 執行",
+          "tag": "步驟二",
+          "metric": "1,586 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "model 切模",
+          "sub": "用斜線指令快速綁定主力 AI 模型",
+          "tag": "步驟三",
+          "metric": "20 ★",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "pnpm build",
+        "# 將 dist 資料夾載入 Chrome 擴充功能",
+        "/model 切換主力推理模型"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "Nanobrowser 免費開源",
+        "直接操作你已登入的瀏覽器"
+      ],
+      "spoken_clauses": [
+        "Nanobrowser免費開源",
+        "直接操作你已登入的瀏覽器"
+      ],
+      "spoken_paragraph": "Nanobrowser免費開源，直接操作你已登入的瀏覽器！",
+      "headline": "14,616 星開源",
+      "sub_caption": "免重登直接讀寫現有分頁",
+      "highlight_badge": "v0.3.0",
+      "nodes": [
+        {
+          "label": "Nanobrowser",
+          "sub": "很多非技術背景的朋友看到瀏覽器代",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Nanobrowser",
+          "sub": "安裝 Nanobrowser 其實有兩條路",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭代理的四個基",
+          "sub": "剛跑通查價只是熱身，接下來我們要",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "01 底層運作原理拆解",
+        "02 安裝與模型金鑰設定",
+        "03 四個必學操作基本功"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "丟張採購 PDF 報價單",
+        "它自動跑 3 個比價網查完庫存再填表"
+      ],
+      "spoken_clauses": [
+        "丟張採購PDF報價單",
+        "它自動跑三個比價網查完庫存再填表"
+      ],
+      "spoken_paragraph": "丟張採購PDF報價單，它自動跑三個比價網查完庫存再填表。",
+      "headline": "PDF 跨站查價",
+      "sub_caption": "讀報價單比價再填內部表單",
+      "highlight_badge": "實戰案例",
+      "nodes": [
+        {
+          "label": "動作快速啟動",
+          "sub": "大幅縮短每一步動作初始化等待時間",
+          "tag": "PR #467",
+          "metric": "20 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "畫面極速擷取",
+          "sub": "最佳化網頁截圖速度告別每點必發呆",
+          "tag": "效能最佳化",
+          "metric": "10 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "流暢切換分頁",
+          "sub": "跑多頁跨站比價時切頁反應更俐落",
+          "tag": "多頁任務",
+          "metric": "14,616 ★",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "PR #467: Speed up action setup and page capture"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "跑順後存成 Playbook 範本",
+        "下次收到報價單點一下就重跑"
+      ],
+      "spoken_clauses": [
+        "跑順後存成Playbook範本",
+        "下次收到報價單點一下就重跑"
+      ],
+      "spoken_paragraph": "跑順後存成Playbook範本，下次收到報價單點一下就重跑！",
+      "headline": "存成重複流程",
+      "sub_caption": "Playbook 免寫碼一鍵重跑",
+      "highlight_badge": "Playbook",
+      "nodes": [
+        {
+          "label": "人工盯表抄寫",
+          "sub": "過去得邊看 PDF 邊手動抄寫 5 筆料號",
+          "tag": "舊式痛點",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "三站反覆切換",
+          "sub": "來回切換 3 個簽約比價網站查庫存單價",
+          "tag": "繁瑣流程",
+          "metric": "3 個網站",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "容易貼錯欄位",
+          "sub": "人工大量搬運數字稍不留神就貼錯行",
+          "tag": "人為風險",
+          "metric": "10 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "Drag & Drop: supplier_quote.pdf -> Sidebar Chat"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "用 /model 換模型",
+        "輕任務切 Ollama 費用直接 $0"
+      ],
+      "spoken_clauses": [
+        "用、model換模型",
+        "輕任務切Ollama費用直接零元免費"
+      ],
+      "spoken_paragraph": "用、model換模型，輕任務切Ollama費用直接零元免費！",
+      "headline": "model 控成本",
+      "sub_caption": "輕重模型切換還能接 Ollama",
+      "highlight_badge": "省錢必學",
+      "nodes": [
+        {
+          "label": "純對話讀報價單",
+          "sub": "先解析規格與料號不直接動網頁",
+          "tag": "階段 1",
+          "metric": "14,616 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "規劃模式對邏輯",
+          "sub": "雙邊確認填表順序與判斷條件",
+          "tag": "階段 2",
+          "metric": "1,586 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "切換執行模式",
+          "sub": "規格確認後再放手自動操作填寫",
+          "tag": "階段 3",
+          "metric": "20 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "/mode chat   -> 讀取報價單並核對規格條件",
+        "/mode plan   -> 雙邊確認填表順序與例外規則",
+        "/mode action -> 授權自動開啟網頁逐格填寫"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "想串外部腳本，接上官方 MCP",
+        "就能定時呼叫瀏覽器自己開工"
+      ],
+      "spoken_clauses": [
+        "想串外部腳本，接上官方MCP",
+        "就能定時呼叫瀏覽器自己開工"
+      ],
+      "spoken_paragraph": "想串外部腳本，接上官方MCP就能定時呼叫瀏覽器自己開工！",
+      "headline": "串接 MCP 排程",
+      "sub_caption": "外部腳本直接觸發瀏覽器",
+      "highlight_badge": "進階串接",
+      "nodes": [
+        {
+          "label": "高階模型解 PDF",
+          "sub": "精準核對多頁報價單料號與規格",
+          "tag": "複雜任務",
+          "metric": "10 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "便宜模型查現貨",
+          "sub": "單純進 3 個供應商站點翻頁抄價",
+          "tag": "輕量任務",
+          "metric": "3 個網站",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "接本機 Ollama",
+          "sub": "簡單填表切回本地端省下 API",
+          "tag": "零費方案",
+          "metric": "1,586 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "/model high-reasoning -> 解析多頁複雜 PDF 報價單",
+        "/model local-ollama   -> 進 3 個供應商網站查價與填表"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "寫碼給 Claude Code 跟 Codex",
+        "網頁雜事全交給它"
+      ],
+      "spoken_clauses": [
+        "寫碼給Claude Code跟Codex",
+        "網頁雜事全交給它"
+      ],
+      "spoken_paragraph": "寫碼給Claude Code跟Codex，網頁雜事全交給它！",
+      "headline": "工具各司其職",
+      "sub_caption": "終端機寫碼 vs 瀏覽器操作",
+      "highlight_badge": "生態分工",
+      "nodes": [
+        {
+          "label": "即時查資料問答",
+          "sub": "對話機器人擅長快速檢索與歸納",
+          "tag": "對話強項",
+          "metric": "20 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "整理社群討論",
+          "sub": "適合追蹤趨勢與摘要公開討論串",
+          "tag": "資訊匯整",
+          "metric": "10 Forks",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "受限於對話框",
+          "sub": "僅能輸出建議無法直接操作網頁",
+          "tag": "能力邊界",
+          "metric": "14,616 ★",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "Grok Bot    -> 即時查資料、摘要社群、輸出文字建議",
+        "Nanobrowser -> 直接進入 Chrome 分頁一格一格填完採購單"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "warning",
+      "clauses": [
+        "千萬別權限全開",
+        "鎖白名單再搭 Branch 分支，才不降智"
+      ],
+      "spoken_clauses": [
+        "千萬別權限全開",
+        "鎖白名單再搭Branch分支，才不降智"
+      ],
+      "spoken_paragraph": "千萬別權限全開！鎖白名單再搭Branch分支，才不降智。",
+      "headline": "兩大安全防線",
+      "sub_caption": "網域白名單與對話分支隔離",
+      "highlight_badge": "避坑必看",
+      "nodes": [
+        {
+          "label": "真實登入狀態",
+          "sub": "直接繼承你本機 Chrome 登入權限",
+          "tag": "前提",
+          "metric": "1,586 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "個人與公司信箱",
+          "sub": "含敏感通知與驗證碼切勿開放",
+          "tag": "高敏",
+          "metric": "20 ★",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "網路銀行帳號",
+          "sub": "涉及金流操作絕對不應交給代理",
+          "tag": "高敏",
+          "metric": "10 Forks",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範（絕對禁止）",
+        "allowed_domains: ['*']  # 暴露所有已登入分頁"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "最重要是表單最終送",
+        "出鍵一定要設人工確認",
+        "把關最後一哩路最安心"
+      ],
+      "spoken_clauses": [
+        "最重要是表單最終送",
+        "出鍵一定要設人工確認",
+        "把關最後一哩路最安心"
+      ],
+      "spoken_paragraph": "最重要是表單最終送出鍵一定要設人工確認，把關最後一哩路最安心！",
+      "headline": "送出前人工審",
+      "sub_caption": "草稿全自動但送出鍵人把關",
+      "highlight_badge": "最後防線",
+      "nodes": [
+        {
+          "label": "安裝與首次讀取",
+          "sub": "免費裝擴充接模型跑通純查資料",
+          "tag": "第 1",
+          "metric": "約 5 分鐘",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "白名單與讀 PDF",
+          "sub": "鎖定安全網域並測試解析 PDF",
+          "tag": "第 2",
+          "metric": "約 5 分鐘",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "首個 Playbook",
+          "sub": "把每週填表存成劇本並鎖送出鍵",
+          "tag": "第 3",
+          "metric": "約 10 分鐘",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 30 分鐘實戰練習路線",
+        "Step 1 安裝讀取 -> Step 2 白名單+PDF -> Step 3 Playbook -> Step 4 控費分支 "
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "完整安裝與 5 步實戰清單",
+        "點擊左下角看 15 分鐘完整拆解"
+      ],
+      "spoken_clauses": [
+        "完整安裝與五步實戰清單",
+        "點擊左下角看十五分鐘完整拆解"
+      ],
+      "spoken_paragraph": "完整安裝與五步實戰清單，點擊左下角看十五分鐘完整拆解！",
+      "headline": "看完整 15 分鐘",
+      "sub_caption": "點擊左下角關聯影片看教學",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "Skool 實戰社群",
+          "sub": "系統化練習 AI Agent 落地工作流",
+          "tag": "社群",
+          "metric": "10 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "交流 Playbook",
+          "sub": "跟動手派夥伴切磋劇本與拆流程",
+          "tag": "交流",
+          "metric": "14,616 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "分享踩坑心得",
+          "sub": "少走冤枉路直接吸收實測經驗談",
+          "tag": "成長",
+          "metric": "1,586 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 延伸實戰資源",
+        "社群：Skool AI 實戰營 | 頻道：Ricky Huang (@rickyhuang)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Nanobrowser",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
