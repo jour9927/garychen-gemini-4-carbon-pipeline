@@ -25,5 +25,66 @@
   "llm_model": "gemini-4-neon-high",
   "tts_backend": "b850_local:cuda:cosyvoice3_0.5b_zero_shot",
   "image_backend": "b850_local:cuda:sdxl_base",
-  "compute_node": "b850_rtx_5070_ti_16gb"
+  "compute_node": "b850_rtx_5070_ti_16gb",
+  "youtube_upload": {
+    "episode_id": "ricky_20261220_183000_gh_nanobrowser",
+    "uploaded_at": "2026-12-20T11:15:52.742757+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "3E_djo0Lmhw",
+      "url": "https://www.youtube.com/watch?v=3E_djo0Lmhw",
+      "title": "Nanobrowser 新手教學：讓 AI 直接操作你的瀏覽器",
+      "category_id": "27",
+      "tags_count": 24,
+      "privacy_status": "private",
+      "publish_at": "2026-12-21T02:45:00Z",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaZHWeaWcynTQdahJV_sqmiILrHXBjQEkLEOV6fSJYWUFJfXrnkfmh9_YON6EuY",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/long_subtitles.vtt"
+      },
+      "sha256": "837217f068fd9501ce68f71c9fb3e16c8544f8d696a4a61939f8b48c23e6e12e",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/rickyhuang_long.mp4",
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      },
+      "engagement_comment": {
+        "status": "deferred_private",
+        "comment_text": "💬 你每天在瀏覽器裡最想丟給 Nanobrowser 自動跑的重複網頁工作是哪一項？\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "short": {
+      "video_id": "PBe6rCKPSb4",
+      "url": "https://www.youtube.com/watch?v=PBe6rCKPSb4",
+      "title": "AI 直接幫你查價填表！Nanobrowser 開源實戰 #Shorts",
+      "category_id": "27",
+      "tags_count": 25,
+      "privacy_status": "private",
+      "publish_at": "2026-12-21T02:45:00Z",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDabbT2YaDgFL-f2S8kgqaA8x_nzFa-Zsq_-CACCdctHXRxuy_JgjPRtVy3fnQ34",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/short_subtitles.vtt"
+      },
+      "sha256": "e4d492e3c203635aa77d3d7e78261293b41f14035fe34368d583fc68bed0efdd",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261220_183000_gh_nanobrowser/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=3E_djo0Lmhw\n《Nanobrowser 新手教學：讓 AI 直接操作你的瀏覽器》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-20T11:17:46.497131+00:00"
+  }
 }
