@@ -1,0 +1,188 @@
+[
+  {
+    "source_id": "S1",
+    "title": "microsoft/FreeHand (13,955 ★)",
+    "url": "https://github.com/microsoft/FreeHand",
+    "domain": "github.com",
+    "published_date": "2026-12-21",
+    "retrieved_at": "2026-12-21T10:30:08Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 microsoft/FreeHand：13,955 Stars、1,167 Forks（主要語言 Python）",
+      "官方定位：The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~",
+      "An agent harness that leaves the decisions to the model.",
+      "Freehand gives a frontier model a runtime description of about 200 words, one bash tool, and control over its own",
+      "context. Against Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, on five benchmarks with three model",
+      "families, it scored highest and cost least in every setting we ran, and it was fastest on average."
+    ],
+    "metrics": [
+      "13,955 ★",
+      "1,167 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "pip install freehand-ai",
+      "cd your/project",
+      "freehand                  # interactive session in this directory",
+      "freehand -c               # continue the last session here",
+      "freehand web              # the same sessions in a browser window",
+      "xattr -cr /Applications/Freehand.app",
+      "npm install",
+      "git clone https://github.com/microsoft/FreeHand.git && cd FreeHand"
+    ],
+    "pr_or_issue_items": [
+      "#903 Web: restore queued follow-ups when ",
+      "#901 Return undelivered steers and their ",
+      "#899 Fix contrast of sent terminal prompt",
+      "#898 Show gateway prices in /model and fr",
+      "#897 Accept /models as an alias for /mode",
+      "#894 Report per-run usage, typed failures"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 microsoft/FreeHand：13,955 Stars、1,167 Forks（主要語言 Python） | 官方定位：The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~ | An agent harness that leaves the decisions to the model. | Freehand gives a frontier model a runtime description of about 200 words, one bash tool, and control over its own"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "domain": "microsoft.github.io",
+    "published_date": "2026-12-21",
+    "retrieved_at": "2026-12-21T10:30:10Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "Freehand gives the model a shell, its own memory, and a meter, and lets it decide everything else. Design, results across five benchmarks and three frontier mod",
+      "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "As models grow stronger, the best harness is the one that decides the least."
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Freehand: The Bitter Lesson Comes to Agent Harnesses As models grow stronger, the best harness is the one that decides the least. a ~200-word descriptive prompt Describes only how the runtime works. No workflows, behavioral rules, or runtime reminders. a single bash interface The model sets the timeout of each command and builds the scripts and tools each task needs. context self-management The conversation history is a file the model can edit, s"
+  },
+  {
+    "source_id": "S3",
+    "title": "ChristopherBaim/AutoDrawer (43 ★)",
+    "url": "https://github.com/ChristopherBaim/AutoDrawer",
+    "domain": "github.com",
+    "published_date": "2026-08-30",
+    "retrieved_at": "2026-12-21T10:30:11Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 ChristopherBaim/AutoDrawer（43 Stars / 17 Forks）",
+      "Auto Drawer is a simple freehand drawing tool using mouse automation. From a source image, it draws a binary image in applications that allo",
+      "Auto Drawer is a simple freehand drawing application using mouse automation.",
+      "From a source image, it draws a binary image"
+    ],
+    "metrics": [
+      "43 ★",
+      "17 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "git clone https://github.com/ChristopherBaim/AutoDrawer.git",
+      "cd AutoDrawer",
+      "pip install -r requirements.txt",
+      "python AutoDrawer.py",
+      "brew install python-tk        # Tkinter for Python on macOS",
+      "pip3 install -r requirements.txt",
+      "sudo python3 AutoDrawer.py    # keyboard hotkeys require root",
+      "sudo apt update"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 ChristopherBaim/AutoDrawer（43 Stars / 17 Forks） | Auto Drawer is a simple freehand drawing tool using mouse automation. From a source image, it draws a binary image in applications that allo | Auto Drawer is a simple freehand drawing application using mouse automation. | From a source image, it draws a binary image"
+  },
+  {
+    "source_id": "S4",
+    "title": "mrweed8848/petals-3d (20 ★)",
+    "url": "https://github.com/mrweed8848/petals-3d",
+    "domain": "github.com",
+    "published_date": "2026-10-04",
+    "retrieved_at": "2026-12-21T10:30:22Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 mrweed8848/petals-3d（20 Stars / 0 Forks）",
+      "Open source 3D sketching in the browser. Draw freehand strokes onto guide surfaces and they become real 3D geometry"
+    ],
+    "metrics": [
+      "20 ★",
+      "0 Forks",
+      "TypeScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 mrweed8848/petals-3d（20 Stars / 0 Forks） | Open source 3D sketching in the browser. Draw freehand strokes onto guide surfaces and they become real 3D geometry"
+  },
+  {
+    "source_id": "S5",
+    "title": "sciluna/sketchlay (9 ★)",
+    "url": "https://github.com/sciluna/sketchlay",
+    "domain": "github.com",
+    "published_date": "2026-09-20",
+    "retrieved_at": "2026-12-21T10:30:23Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S5.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S5_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S5_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 sciluna/sketchlay（9 Stars / 1 Forks）",
+      "SketchLay: User-Guided Force-Directed Graph Layout through Freehand Sketching",
+      "cytoscape-fcose ^2.2.0 (optional)",
+      "cytoscape-cola ^2.5.1 (optional)"
+    ],
+    "metrics": [
+      "9 ★",
+      "1 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "import sketchLay from 'sketchlay';",
+      "const sketchLay = require('sketchlay');",
+      "<script src=\"https://unpkg.com/sketchlay/dist/bundle.umd.js\"></script>",
+      "let result = await sketchLay.generateConstraints({...});",
+      "let options = {",
+      "// cy instance that the algorithm will apply (required)",
+      "cy: cyInstance,",
+      "imageData: imageData,"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 sciluna/sketchlay（9 Stars / 1 Forks） | SketchLay: User-Guided Force-Directed Graph Layout through Freehand Sketching | cytoscape-fcose ^2.2.0 (optional) | cytoscape-cola ^2.5.1 (optional)"
+  }
+]
