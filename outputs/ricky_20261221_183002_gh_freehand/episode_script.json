@@ -1,0 +1,6302 @@
+{
+  "episode_id": "ricky_20261221_183002_gh_freehand",
+  "title": "FreeHand 實測拆解：微軟極簡 Agent 為何更省更快？",
+  "thumbnail_line1": "1.4萬星真相",
+  "thumbnail_line2": "別再寫死流程",
+  "category": "vibe_coding",
+  "avatar_mode": false,
+  "primary_keyword": "FreeHand",
+  "secondary_keywords": [
+    "microsoft FreeHand 教學",
+    "FreeHand 安裝設定",
+    "FreeHand Claude Code 比較",
+    "Agent Harness 是什麼",
+    "FreeHand Codex 實測",
+    "AI Agent 框架推薦",
+    "Vibe Coding 省 Token",
+    "開源 AI Agent 工具",
+    "freehand",
+    "freehand ขอให้เธอใจดี",
+    "freehand los angeles",
+    "freehand crochet"
+  ],
+  "seo_tags": [
+    "FreeHand",
+    "FreeHand 教學",
+    "FreeHand 實測",
+    "FreeHand 怎麼用",
+    "FreeHand 入門",
+    "microsoft FreeHand 教學",
+    "FreeHand 安裝設定",
+    "FreeHand Claude Code 比較",
+    "Agent Harness 是什麼",
+    "FreeHand Codex 實測",
+    "AI Agent 框架推薦",
+    "Vibe Coding 省 Token",
+    "開源 AI Agent 工具",
+    "freehand ขอให้เธอใจดี",
+    "freehand los angeles",
+    "freehand crochet",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AI Agent",
+    "VibeCoding",
+    "RickyHuang",
+    "Vibe Coding 教學",
+    "Claude Code 教學"
+  ],
+  "youtube_description_summary": "幫 AI Agent 寫滿繁雜流程卻越綁越笨？微軟 1.4 萬星開源專案 FreeHand 反其道而行，只留 1 個 Bash 工具與 200 字規則就把決策權交給模型。這支影片從一行安裝實測出發，用真實工單重構案例拆解它的規劃、自主排錯與驗收閉環，最後對比 Claude Code 與 Codex 告訴你怎麼分工最省錢。",
+  "hashtags": [
+    "#FreeHand",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 FreeHand 安裝設定",
+    "02 Bash 極簡設計哲學",
+    "03 工單重構任務拆解",
+    "04 自主執行與測試防線",
+    "05 驗收證據與費用復盤",
+    "06 跟 Claude Code 對比",
+    "07 新手照抄三大誤區",
+    "08 AI 信任階梯行動清單"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "終端機敲下 pip install freehand-ai",
+        "切進專案輸入 freehand",
+        "工作流立刻大改",
+        "不用寫繁雜流程檔",
+        "FreeHand 只留 1 個 Bash 工具跟 200 字規範",
+        "直接讓模型接管終端機"
+      ],
+      "spoken_clauses": [
+        "終端機敲下pip install freehand ai",
+        "切進專案輸入freehand",
+        "工作流立刻大改",
+        "不用寫繁雜流程檔",
+        "FreeHand只留一個Bash工具跟兩百字規範",
+        "直接讓模型接管終端機"
+      ],
+      "spoken_paragraph": "終端機敲下pip install freehand ai，切進專案輸入freehand，工作流立刻大改！不用寫繁雜流程檔，FreeHand只留一個Bash工具跟兩百字規範，直接讓模型接管終端機。",
+      "visual_title": "一行指令啟動 FreeHand",
+      "visual_subtitle": "只留 1 個 Bash 工具與 200 字規範，砍掉繁雜流程檔",
+      "badge_text": "1 個 Bash + 200 字規範",
+      "nodes": [
+        {
+          "label": "pip 安裝套件",
+          "sub": "終端機執行 pip install",
+          "tag": "安裝",
+          "metric": "Step 1",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "啟動 freehand",
+          "sub": "切進專案資料夾直接開啟互動工作階段",
+          "tag": "啟動",
+          "metric": "Step 2",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "單一 Bash 工具",
+          "sub": "移除繁雜外掛與預設流程檔限制",
+          "tag": "工具",
+          "metric": "僅 1 個",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "200 字規範",
+          "sub": "精簡環境說明直接把決策交給模型",
+          "tag": "核心",
+          "metric": "~200 words",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極簡終端機代理",
+      "callout_body": "免寫繁雜流程設定檔，讓頂尖模型直接接管終端機執行",
+      "code_lines": [
+        "pip install freehand-ai",
+        "cd your/project",
+        "freehand"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "我剛把微軟開源的 FreeHand 抓下來實測一輪",
+        "坦白講跑完有點意外",
+        "它在 GitHub 已經拿到 13,955 顆星",
+        "1,167 個 Fork，用 Python 寫的",
+        "思路跟現在愈疊愈厚的框架完全反著走"
+      ],
+      "spoken_clauses": [
+        "我剛把微軟開源的FreeHand抓下來實測一輪",
+        "坦白講跑完有點意外",
+        "它在GitHub已經拿到一萬三千九百五十五顆星",
+        "一千一百六十七個Fork，用Python寫的",
+        "思路跟現在愈疊愈厚的框架完全反著走"
+      ],
+      "spoken_paragraph": "我剛把微軟開源的FreeHand抓下來實測一輪，坦白講跑完有點意外！它在GitHub已經拿到一萬三千九百五十五顆星、一千一百六十七個Fork，用Python寫的，思路跟現在愈疊愈厚的框架完全反著走。",
+      "visual_title": "微軟開源 FreeHand 初測",
+      "visual_subtitle": "13,955 顆星 Python 專案，反其道而行的極簡代理思路",
+      "badge_text": "GitHub 13,955 ★",
+      "nodes": [
+        {
+          "label": "微軟開源專案",
+          "sub": "microsoft/FreeHand 官方開源儲存庫",
+          "tag": "來源",
+          "metric": "1,167 Forks",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 星標數",
+          "sub": "開源社群高熱度驗證與持續迭代",
+          "tag": "熱度",
+          "metric": "13,955 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "社群分支數",
+          "sub": "全球開發者大量 Fork 與二次實測",
+          "tag": "活躍",
+          "metric": "1,167 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "Python 核心",
+          "sub": "輕量 Python 實作打破厚重框架套路",
+          "tag": "語言",
+          "metric": "20 ★",
+          "icon": "python",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "反主流瘦身架構",
+      "callout_body": "不疊厚重框架與流程，把控制權重新還給底層模型",
+      "code_lines": [
+        "# microsoft/FreeHand",
+        "# 13,955 Stars | 1,167 Forks | Python",
+        "pip install freehand-ai"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "你平常在跑 AI 寫程式",
+        "是不是常覺得工具幫你塞了一堆預設流程",
+        "子代理跟外掛，結果模型反而綁手綁腳",
+        "動不動就在終端機裡自己繞圈圈",
+        "Token 費用一路往上燒",
+        "真正該修的程式碼卻拖了半天還沒動到"
+      ],
+      "spoken_clauses": [
+        "你平常在跑AI寫程式",
+        "是不是常覺得工具幫你塞了一堆預設流程",
+        "子代理跟外掛，結果模型反而綁手綁腳",
+        "動不動就在終端機裡自己繞圈圈",
+        "Token費用一路往上燒",
+        "真正該修的程式碼卻拖了半天還沒動到"
+      ],
+      "spoken_paragraph": "你平常在跑AI寫程式，是不是常覺得工具幫你塞了一堆預設流程、子代理跟外掛。結果模型反而綁手綁腳？動不動就在終端機裡自己繞圈圈，Token費用一路往上燒，真正該修的程式碼卻拖了半天還沒動到。",
+      "visual_title": "過度包裝框架的真實痛點",
+      "visual_subtitle": "預設流程與外掛塞太滿，模型繞圈空轉還狂燒 Token",
+      "badge_text": "工具堆疊反效果",
+      "nodes": [
+        {
+          "label": "冗餘預設流程",
+          "sub": "寫死步驟強迫模型照劇本繞遠路",
+          "tag": "瓶頸",
+          "metric": "43 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "過度拆分代理",
+          "sub": "多層子代理交接反而丟失原始脈絡",
+          "tag": "痛點",
+          "metric": "17 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "終端機空轉",
+          "sub": "反覆呼叫外掛卻遲遲沒改到程式碼",
+          "tag": "低效",
+          "metric": "20 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "Token 費用飆升",
+          "sub": "無效嘗試與重複指令持續消耗額度",
+          "tag": "成本",
+          "metric": "0 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "框架過重拖慢進度",
+      "callout_body": "外掛與預設規則卡住判斷，費用飆高卻還沒動到核心程式",
+      "code_lines": [
+        "[loop] agent calling tool #14 -> retry...",
+        "[warn] token cost rising, 0 files modified"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這就是目前很多工程團隊遇到的瓶頸",
+        "大家以為給 AI 更多工具、更細的規定就會更穩",
+        "但微軟在實測裡發現剛好相反",
+        "當底層模型夠強的時候",
+        "那些密密麻麻的框架限制",
+        "反而變成拖慢速度跟浪費費用的元兇"
+      ],
+      "spoken_clauses": [
+        "這就是目前很多工程團隊遇到的瓶頸",
+        "大家以為給AI更多工具、更細的規定就會更穩",
+        "但微軟在實測裡發現剛好相反",
+        "當底層模型夠強的時候",
+        "那些密密麻麻的框架限制",
+        "反而變成拖慢速度跟浪費費用的元兇"
+      ],
+      "spoken_paragraph": "這就是目前很多工程團隊遇到的瓶頸。大家以為給AI更多工具、更細的規定就會更穩，但微軟在實測裡發現剛好相反！當底層模型夠強的時候，那些密密麻麻的框架限制，反而變成拖慢速度跟浪費費用的元兇。",
+      "visual_title": "傳統厚框架 vs 極簡代理",
+      "visual_subtitle": "微軟 5 大基準實測證實，過多限制反而拉低表現",
+      "badge_text": "5 大基準全面勝出",
+      "nodes": [
+        {
+          "label": "傳統規則綁死",
+          "sub": "誤以為塞滿工具與細節就能更穩定",
+          "tag": "舊思維",
+          "metric": "17 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "頂尖模型推理",
+          "sub": "現代強模型已具備自主規劃與排錯力",
+          "tag": "現況",
+          "metric": "3 大模型族",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "執行速度反超",
+          "sub": "砍掉無效中介層後平均完成時間最短",
+          "tag": "速度",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "花費全面下降",
+          "sub": "在所有實測組合下拿到最高分且最省",
+          "tag": "成本",
+          "metric": "9 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "限制愈多愈拖後腿",
+      "callout_body": "強模型搭配厚重框架只會變慢變貴，精簡放手反而最快最省",
+      "code_lines": [
+        "# Benchmark: 5 suites x 3 frontier model families",
+        "# FreeHand: highest score, lowest cost, fastest avg"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我這幾天直接拿手邊的真實重構需求來測",
+        "看看 FreeHand 到底是真的省又快",
+        "還是只是把功能砍掉而已",
+        "而且它的上手門檻真的很低",
+        "裝完套件後",
+        "只要進到專案資料夾敲一行 freehand 就能開工"
+      ],
+      "spoken_clauses": [
+        "所以我這幾天直接拿手邊的真實重構需求來測",
+        "看看FreeHand到底是真的省又快",
+        "還是只是把功能砍掉而已",
+        "而且它的上手門檻真的很低",
+        "裝完套件後",
+        "只要進到專案資料夾敲一行freehand就能開工"
+      ],
+      "spoken_paragraph": "所以我這幾天直接拿手邊的真實重構需求來測，看看FreeHand到底是真的省又快，還是只是把功能砍掉而已。而且它的上手門檻真的很低，裝完套件後，只要進到專案資料夾敲一行freehand就能開工。",
+      "visual_title": "真實重構實測與極低門檻",
+      "visual_subtitle": "不看宣傳口號，裝完套件敲一行指令直接開跑真實專案",
+      "badge_text": "1 行指令即開工",
+      "nodes": [
+        {
+          "label": "真實重構驗證",
+          "sub": "用實際專案檢驗是否真能又快又省",
+          "tag": "實測",
+          "metric": "20 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "套件快速安裝",
+          "sub": "單條 pip 指令無痛裝進本機環境",
+          "tag": "步驟 1",
+          "metric": "0 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "專案一鍵啟動",
+          "sub": "切進目錄執行 freehand 直接開工",
+          "tag": "步驟 2",
+          "metric": "9 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "實測驗證省時省費",
+      "callout_body": "零複雜前置設定，進專案目錄執行 freehand 立刻進入開發",
+      "code_lines": [
+        "pip install freehand-ai",
+        "cd your/project",
+        "freehand"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "如果你想接著上次做到一半的進度繼續跑",
+        "就敲 freehand -c 把上一輪對話接回來",
+        "習慣在瀏覽器看畫面的話",
+        "也能直接下 freehand web",
+        "同一個工作階段馬上搬到網頁視窗操作",
+        "切換起來超順手"
+      ],
+      "spoken_clauses": [
+        "如果你想接著上次做到一半的進度繼續跑",
+        "就敲freehand -c把上一輪對話接回來",
+        "習慣在瀏覽器看畫面的話",
+        "也能直接下freehand web",
+        "同一個工作階段馬上搬到網頁視窗操作",
+        "切換起來超順手"
+      ],
+      "spoken_paragraph": "如果你想接著上次做到一半的進度繼續跑，就敲freehand -c把上一輪對話接回來。習慣在瀏覽器看畫面的話，也能直接下freehand web，同一個工作階段馬上搬到網頁視窗操作，切換起來超順手。",
+      "visual_title": "續跑對話與網頁視窗切換",
+      "visual_subtitle": "用 -c 無縫接回進度，用 web 同步切到瀏覽器操作",
+      "badge_text": "CLI 與 Web 無縫切換",
+      "nodes": [
+        {
+          "label": "互動終端啟動",
+          "sub": "在專案根目錄開啟全新任務工作階段",
+          "tag": "CLI",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "續跑歷史進度",
+          "sub": "加上 -c 參數無縫接回上一輪未完任務",
+          "tag": "續跑",
+          "metric": "9 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "網頁視窗操作",
+          "sub": "同一工作階段直接搬到瀏覽器視覺操作",
+          "tag": "Web",
+          "metric": "1 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工作階段跨介面同步",
+      "callout_body": "終端機與瀏覽器共用同一輪進度，續跑與切換畫面都順暢",
+      "code_lines": [
+        "freehand                  # 新開互動工作階段",
+        "freehand -c               # 接回上一輪對話進度",
+        "freehand web              # 同步開啟瀏覽器操作視窗"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "對了，如果你跟我一樣是拿 Mac 跑桌面版",
+        "偶爾遇到系統安全提示擋下來",
+        "官方也給了一行 xattr -cr 的解除指令",
+        "貼進終端機跑一下就能正常打開",
+        "整個安裝跟啟動流程",
+        "大概 2 分鐘內就能搞定"
+      ],
+      "spoken_clauses": [
+        "對了，如果你跟我一樣是拿Mac跑桌面版",
+        "偶爾遇到系統安全提示擋下來",
+        "官方也給了一行xattr -cr的解除指令",
+        "貼進終端機跑一下就能正常打開",
+        "整個安裝跟啟動流程",
+        "大概兩分鐘內就能搞定"
+      ],
+      "spoken_paragraph": "對了，如果你跟我一樣是拿Mac跑桌面版，偶爾遇到系統安全提示擋下來，官方也給了一行xattr -cr的解除指令，貼進終端機跑一下就能正常打開。整個安裝跟啟動流程，大概兩分鐘內就能搞定！",
+      "visual_title": "Mac 桌面版解除安全攔截",
+      "visual_subtitle": "一行 xattr 指令排除系統阻擋，2 分鐘完成全套環境建置",
+      "badge_text": "2 分鐘完成安裝啟動",
+      "nodes": [
+        {
+          "label": "Mac 桌面應用",
+          "sub": "支援獨立桌面端執行並同步本機專案",
+          "tag": "macOS",
+          "metric": "9 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "安全攔截排除",
+          "sub": "執行 xattr -cr 解除系統隔離屬性提示",
+          "tag": "排雷",
+          "metric": "xattr -cr",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "2 分鐘就緒",
+          "sub": "從安裝套件到啟動桌面版全程零折騰",
+          "tag": "耗時",
+          "metric": "< 2 分鐘",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "Mac 啟動排雷指令",
+      "callout_body": "遇到 macOS 隔離警告免緊張，跑完官方指令就能立刻開啟",
+      "code_lines": [
+        "xattr -cr /Applications/Freehand.app"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "FreeHand 安裝設定",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "那今天這支影片",
+        "我會先拆解它背後的極簡設計哲學",
+        "再拿一套真實的客服工單與",
+        "SLA 告警重構案帶你跑完整流程",
+        "後面也會客觀對比 Claude Code 跟 Codex",
+        "最後給你落地清單",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "那今天這支影片",
+        "我會先拆解它背後的極簡設計哲學",
+        "再拿一套真實的客服工單與",
+        "SLA告警重構案帶你跑完整流程",
+        "後面也會客觀對比Claude Code跟Codex",
+        "最後給你落地清單",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "那今天這支影片，我會先拆解它背後的極簡設計哲學，再拿一套真實的客服工單與SLA告警重構案帶你跑完整流程，後面也會客觀對比Claude Code跟Codex。最後給你落地清單。那我們直接開始！",
+      "visual_title": "本集實戰拆解 4 大路線",
+      "visual_subtitle": "設計哲學、真實工單重構、生態對比到團隊落地清單",
+      "badge_text": "4 大章節完整實測",
+      "nodes": [
+        {
+          "label": "Bash 極簡設計哲",
+          "sub": "很多人第一眼看到 FreeHand 都會",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "工單重構任務拆解",
+          "sub": "光講觀念不夠過癮，這段我直接帶你",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "自主執行與測試防",
+          "sub": "任務清單確認完，我按個同意讓它放",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "驗收證據與費用復",
+          "sub": "跑完測試只是過了第一關，真正會把",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "從觀唸到實戰落地",
+      "callout_body": "先看懂極簡架構核心，再用真實案例與工具對比一次講透",
+      "code_lines": [
+        "1. Bash 極簡哲學",
+        "2. 客服工單與 SLA 重構實戰",
+        "3. Claude Code / Codex 橫向對比",
+        "4. 團隊導入落地清單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "很多人第一眼看到 FreeHand 都會愣一下：啥",
+        "怎麼沒有一堆花俏的預設指令",
+        "連工具都只剩 1 個 Bash",
+        "這背後其實踩在 AI 領域一個很出名的觀念上",
+        "叫做 Bitter Lesson",
+        "中文常叫苦澀教訓"
+      ],
+      "spoken_clauses": [
+        "很多人第一眼看到FreeHand都會愣一下：啥",
+        "怎麼沒有一堆花俏的預設指令",
+        "連工具都只剩一個Bash",
+        "這背後其實踩在AI領域一個很出名的觀念上",
+        "叫做Bitter Lesson",
+        "中文常叫苦澀教訓"
+      ],
+      "spoken_paragraph": "很多人第一眼看到FreeHand都會愣一下：啥？怎麼沒有一堆花俏的預設指令，連工具都只剩一個Bash？這背後其實踩在AI領域一個很出名的觀念上，叫做Bitter Lesson，中文常叫苦澀教訓。",
+      "visual_title": "為何只留 1 個 Bash 工具",
+      "visual_subtitle": "砍掉花俏預設指令，源自 AI 領域經典的苦澀教訓",
+      "badge_text": "The Bitter Lesson",
+      "nodes": [
+        {
+          "label": "零花俏指令",
+          "sub": "捨棄龐雜預設指令庫與硬編碼工作流",
+          "tag": "減法",
+          "metric": "13,955 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "單一 Bash 核心",
+          "sub": "所有操作統一透過單一終端機工具完成",
+          "tag": "工具",
+          "metric": "1 個 Bash",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "苦澀教訓法則",
+          "sub": "Bitter Lesson 指出通用方法終將勝出",
+          "tag": "理論",
+          "metric": "43 ★",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "苦澀教訓應用於代理",
+      "callout_body": "與其靠人工堆疊花俏指令，不如讓通用算力與強模型主導",
+      "code_lines": [
+        "# FreeHand Core Philosophy",
+        "# The Bitter Lesson applied to Agent Harnesses",
+        "# Tools: [bash] only"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "翻成白話其實超直覺",
+        "過去模型還不夠聰明的時候",
+        "我們得幫它把每一步寫死",
+        "告訴它先查哪裡、再改哪裡",
+        "但現在頂尖模型的推理能力跳了一大截",
+        "你寫死愈多規則",
+        "反而越容易卡死它的判斷",
+        "模型愈強，框架愈該放手"
+      ],
+      "spoken_clauses": [
+        "翻成白話其實超直覺",
+        "過去模型還不夠聰明的時候",
+        "我們得幫它把每一步寫死",
+        "告訴它先查哪裡、再改哪裡",
+        "但現在頂尖模型的推理能力跳了一大截",
+        "你寫死愈多規則",
+        "反而越容易卡死它的判斷",
+        "模型愈強，框架愈該放手"
+      ],
+      "spoken_paragraph": "翻成白話其實超直覺。過去模型還不夠聰明的時候，我們得幫它把每一步寫死，告訴它先查哪裡、再改哪裡。但現在頂尖模型的推理能力跳了一大截，你寫死愈多規則，反而越容易卡死它的判斷。模型愈強，框架愈該放手！",
+      "visual_title": "模型愈強框架愈該放手",
+      "visual_subtitle": "過去靠寫死步驟補弱點，現在硬規則反而卡死頂尖推理",
+      "badge_text": "決策權交還模型",
+      "nodes": [
+        {
+          "label": "舊模型需引導",
+          "sub": "過去能力不足必須寫死查詢與修改順序",
+          "tag": "過去",
+          "metric": "1,167 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "推理能力躍升",
+          "sub": "現代頂尖模型能自主拆解複雜工程問題",
+          "tag": "現在",
+          "metric": "43 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "硬規則反受限",
+          "sub": "過度規定步驟會直接阻斷模型正確判斷",
+          "tag": "警示",
+          "metric": "17 Forks",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "框架主動放手",
+          "sub": "保留最少幹預讓模型自己決定最佳路徑",
+          "tag": "解法",
+          "metric": "20 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "框架減法釋放能力",
+      "callout_body": "最佳代理框架不是管最多，而是把最少幹預做到極致",
+      "code_lines": [
+        "# Weak models  -> need preset rigid workflows",
+        "# Frontier AI  -> best harness decides the least"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "你可以這樣想，這就像你花大錢請來一位資深主廚",
+        "結果一進門卻硬塞給他",
+        "50 條照表操課的微波手冊",
+        "規定洋蔥要切幾公釐、鹽巴要第幾秒撒",
+        "他光翻手冊就快瘋了",
+        "怎麼可能炒出好菜",
+        "不如反過來給他自由"
+      ],
+      "spoken_clauses": [
+        "你可以這樣想，這就像你花大錢請來一位資深主廚",
+        "結果一進門卻硬塞給他",
+        "五十條照表操課的微波手冊",
+        "規定洋蔥要切幾公釐、鹽巴要第幾秒撒",
+        "他光翻手冊就快瘋了",
+        "怎麼可能炒出好菜",
+        "不如反過來給他自由"
+      ],
+      "spoken_paragraph": "你可以這樣想！這就像你花大錢請來一位資深主廚，結果一進門卻硬塞給他五十條照表操課的微波手冊，規定洋蔥要切幾公釐、鹽巴要第幾秒撒。他光翻手冊就快瘋了，怎麼可能炒出好菜？不如反過來給他自由！",
+      "visual_title": "別拿微波手冊綁死資深主廚",
+      "visual_subtitle": "硬塞 50 條死規定只會讓高手光翻手冊就崩潰",
+      "badge_text": "白話生活比喻",
+      "nodes": [
+        {
+          "label": "資深主廚比喻",
+          "sub": "如同高價聘請具備完整判斷力的頂尖模",
+          "tag": "主角",
+          "metric": "43 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "50 條死規定",
+          "sub": "像微波手冊強管切幾公釐與第幾秒撒鹽",
+          "tag": "反例",
+          "metric": "17 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "歸還操作自由",
+          "sub": "拿掉繁瑣劇本才能炒出最精準的好菜",
+          "tag": "轉念",
+          "metric": "20 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高手需要的是自由度",
+      "callout_body": "給頂尖模型死板 SOP 就像拿微波手冊管主廚，反害效率暴跌",
+      "code_lines": [
+        "# Anti-pattern: 50+ rigid step-by-step SOP rules",
+        "# Result: expert model wastes tokens reading manuals"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "與其規定他每個小動作",
+        "不如只給他一把好刀、一間乾淨的廚房",
+        "外加一個看得到食材成本的計費錶",
+        "剩下的讓他自己發揮",
+        "FreeHand 對待模型就是這個邏輯",
+        "它把整個外框框架",
+        "英文叫 Harness，瘦身到極致"
+      ],
+      "spoken_clauses": [
+        "與其規定他每個小動作",
+        "不如只給他一把好刀、一間乾淨的廚房",
+        "外加一個看得到食材成本的計費錶",
+        "剩下的讓他自己發揮",
+        "FreeHand對待模型就是這個邏輯",
+        "它把整個外框框架",
+        "英文叫Harness，瘦身到極致"
+      ],
+      "spoken_paragraph": "與其規定他每個小動作，不如只給他一把好刀、一間乾淨的廚房，外加一個看得到食材成本的計費錶，剩下的讓他自己發揮！FreeHand對待模型就是這個邏輯，它把整個外框框架，英文叫Harness，瘦身到極致。",
+      "visual_title": "Harness 瘦身到極致邏輯",
+      "visual_subtitle": "給好刀、乾淨廚房與即時成本錶，其餘全交給模型發揮",
+      "badge_text": "Harness 極致瘦身",
+      "nodes": [
+        {
+          "label": "一把萬用好刀",
+          "sub": "對應單一 Bash 工具處理所有系統操作",
+          "tag": "工具",
+          "metric": "1 Shell",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨廚房環境",
+          "sub": "對應極簡專案環境與無幹擾執行空間",
+          "tag": "空間",
+          "metric": "20 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "即時成本計費",
+          "sub": "清楚顯示 Token 與資源花費的計費錶",
+          "tag": "透明",
+          "metric": "0 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Harness 瘦身",
+          "sub": "將模型外框框架精簡到只剩必要元件",
+          "tag": "架構",
+          "metric": "9 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只留必備 3 件配備",
+      "callout_body": "外框框架不再微管理動作，只提供工具、環境與成本透明度",
+      "code_lines": [
+        "Harness = Shell + Clean Environment + Cost Meter"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "具體來說，它只給模型 3 樣東西",
+        "第 1 是 1 個 Bash 終端機工具",
+        "這就是那把萬用好刀",
+        "第 2 是大約 200 字的環境說明",
+        "交代清楚這裡有什麼資源",
+        "第 3 是讓模型自己管理",
+        "Context 加上即時費用表"
+      ],
+      "spoken_clauses": [
+        "具體來說，它只給模型三樣東西",
+        "第一是一個Bash終端機工具",
+        "這就是那把萬用好刀",
+        "第兩是大約兩百字的環境說明",
+        "交代清楚這裡有什麼資源",
+        "第三是讓模型自己管理",
+        "Context加上即時費用表"
+      ],
+      "spoken_paragraph": "具體來說，它只給模型三樣東西：第一是一個Bash終端機工具，這就是那把萬用好刀。第兩是大約兩百字的環境說明，交代清楚這裡有什麼資源。第三是讓模型自己管理Context加上即時費用表。",
+      "visual_title": "FreeHand 的 3 樣核心配備",
+      "visual_subtitle": "單一 Bash 工具、200 字環境說明，與自主 Context 費用管理",
+      "badge_text": "核心 3 元件架構",
+      "nodes": [
+        {
+          "label": "Bash 終端工具",
+          "sub": "唯一系統入口，取代數十種零碎工具定",
+          "tag": "核心 1",
+          "metric": "1 個工具",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "200 字說明",
+          "sub": "精練交代執行環境與可用資源不廢話",
+          "tag": "核心 2",
+          "metric": "~200 words",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自主 Context",
+          "sub": "模型自行管理記憶並即時監控花費狀態",
+          "tag": "核心 3",
+          "metric": "記憶+計費",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "3 件套取代龐大框架",
+      "callout_body": "終端機權限、極簡說明與自主記憶計費，構成完整代理迴圈",
+      "code_lines": [
+        "1. One bash tool (full shell capability)",
+        "2. ~200-word runtime description",
+        "3. Self-managed context + live cost meter"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "聽到 Context 先別被嚇到",
+        "你可以把它想成主廚料理臺上的備料白板",
+        "以前很多框架會幫你亂塞一堆過期紙條",
+        "白板寫滿了模型就開始失憶",
+        "FreeHand 讓模型自己決定留什麼重點",
+        "清掉哪些雜訊，思路自然更清楚"
+      ],
+      "spoken_clauses": [
+        "聽到Context先別被嚇到",
+        "你可以把它想成主廚料理臺上的備料白板",
+        "以前很多框架會幫你亂塞一堆過期紙條",
+        "白板寫滿了模型就開始失憶",
+        "FreeHand讓模型自己決定留什麼重點",
+        "清掉哪些雜訊，思路自然更清楚"
+      ],
+      "spoken_paragraph": "聽到Context先別被嚇到，你可以把它想成主廚料理臺上的備料白板。以前很多框架會幫你亂塞一堆過期紙條，白板寫滿了模型就開始失憶。FreeHand讓模型自己決定留什麼重點、清掉哪些雜訊，思路自然更清楚。",
+      "visual_title": "白話看懂自主 Context",
+      "visual_subtitle": "把 Context 想成備料白板，自己清雜訊才不會寫滿失憶",
+      "badge_text": "模型自主整理記憶",
+      "nodes": [
+        {
+          "label": "備料白板比喻",
+          "sub": "Context 就是模型工作時隨手記錄的空",
+          "tag": "概念",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "過期紙條失憶",
+          "sub": "舊框架亂塞過期資訊導致白板爆滿失焦",
+          "tag": "問題",
+          "metric": "9 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "主動清理雜訊",
+          "sub": "FreeHand 讓模型自己挑重點並清掉廢",
+          "tag": "解法",
+          "metric": "1 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白板乾淨思路才清晰",
+      "callout_body": "由模型自行決定保留重點或清掉過期雜訊，避免上下文爆滿",
+      "code_lines": [
+        "# Context = Chef's prep whiteboard",
+        "# Keep: active specs & verified schema",
+        "# Prune: stale logs & resolved retries"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "那隻留 1 個 Bash 工具真的夠用嗎",
+        "你想想看，工程師平常查檔案、找字串",
+        "跑測試、看 Git 紀錄",
+        "哪一件事不能在終端機一行指令解決",
+        "不用再去維護幾十個客製化外掛",
+        "模型自己就會組合指令把事情辦完"
+      ],
+      "spoken_clauses": [
+        "那隻留一個Bash工具真的夠用嗎",
+        "你想想看，工程師平常查檔案、找字串",
+        "跑測試、看Git紀錄",
+        "哪一件事不能在終端機一行指令解決",
+        "不用再去維護幾十個客製化外掛",
+        "模型自己就會組合指令把事情辦完"
+      ],
+      "spoken_paragraph": "那隻留一個Bash工具真的夠用嗎？你想想看，工程師平常查檔案、找字串、跑測試、看Git紀錄，哪一件事不能在終端機一行指令解決？不用再去維護幾十個客製化外掛，模型自己就會組合指令把事情辦完！",
+      "visual_title": "1 個 Bash 搞定開發全流程",
+      "visual_subtitle": "查檔、搜尋、測試與看 Git 全都能用終端機指令自由組合",
+      "badge_text": "0 客製外掛維護成本",
+      "nodes": [
+        {
+          "label": "查檔與搜字串",
+          "sub": "用原生指令快速掃描專案結構與關鍵字",
+          "tag": "探索",
+          "metric": "9 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "自動化跑測試",
+          "sub": "修改前後直接執行測試腳本驗證結果",
+          "tag": "驗證",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "追蹤 Git 紀錄",
+          "sub": "即時檢視歷史改動脈絡與程式碼差異",
+          "tag": "版控",
+          "metric": "13,955 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "免維護外掛群",
+          "sub": "不需額外封裝數十個專用工具與介面",
+          "tag": "省事",
+          "metric": "0 客製外掛",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "終端機就是萬用工具",
+      "callout_body": "免維護幾十個專用外掛，強模型自己就能組合指令完成任務",
+      "code_lines": [
+        "rg 'sla_deadline' src/",
+        "git log -n 5 --oneline",
+        "pytest tests/test_routing.py"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Bash 極簡設計哲學",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且這種極簡設計還會逼出一個好習慣",
+        "先讀脈絡，再釐清規格",
+        "因為框架沒替你瞎猜流程",
+        "模型進場第一步就是用終端機把現有程式看懂",
+        "確認需求邊界，不會急著亂改",
+        "接下來我們就直接上真實專案",
+        "看它怎麼拆任務"
+      ],
+      "spoken_clauses": [
+        "而且這種極簡設計還會逼出一個好習慣",
+        "先讀脈絡，再釐清規格",
+        "因為框架沒替你瞎猜流程",
+        "模型進場第一步就是用終端機把現有程式看懂",
+        "確認需求邊界，不會急著亂改",
+        "接下來我們就直接上真實專案",
+        "看它怎麼拆任務"
+      ],
+      "spoken_paragraph": "而且這種極簡設計還會逼出一個好習慣：先讀脈絡，再釐清規格。因為框架沒替你瞎猜流程，模型進場第一步就是用終端機把現有程式看懂、確認需求邊界，不會急著亂改。接下來我們就直接上真實專案，看它怎麼拆任務！",
+      "visual_title": "先讀脈絡再釐清規格",
+      "visual_subtitle": "少了框架瞎猜流程，模型第一步反而更紮實地看懂專案",
+      "badge_text": "先看懂再動手",
+      "nodes": [
+        {
+          "label": "先讀現有脈絡",
+          "sub": "用終端機先完整檢視原始檔案與邏輯",
+          "tag": "步驟 1",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "確認需求邊界",
+          "sub": "動工前主動核對規格缺口與例外條件",
+          "tag": "步驟 2",
+          "metric": "13,955 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕盲目亂改",
+          "sub": "沒有預設框架瞎猜，改動精準度更高",
+          "tag": "效果",
+          "metric": "1,167 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零猜測的穩健起手式",
+      "callout_body": "進場先用終端機摸清舊程式與需求邊界，杜絕盲目覆寫災難",
+      "code_lines": [
+        "# Phase 1: Inspect existing codebase via bash",
+        "# Phase 2: Clarify edge cases & spec boundaries",
+        "# Phase 3: Plan before editing any file"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for FreeHand, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "question",
+      "clauses": [
+        "光講觀念不夠過癮",
+        "這段我直接帶你跑一套企業裡",
+        "天天都在痛的實戰案例",
+        "客服工單分流跟 SLA 告警重構",
+        "什麼是 SLA，簡單說就是跟客戶約好的回覆時限",
+        "一旦超時沒處理",
+        "主管信箱就要立刻跳出告警"
+      ],
+      "spoken_clauses": [
+        "光講觀念不夠過癮",
+        "這段我直接帶你跑一套企業裡",
+        "天天都在痛的實戰案例",
+        "客服工單分流跟SLA告警重構",
+        "什麼是SLA，簡單說就是跟客戶約好的回覆時限",
+        "一旦超時沒處理",
+        "主管信箱就要立刻跳出告警"
+      ],
+      "spoken_paragraph": "光講觀念不夠過癮，這段我直接帶你跑一套企業裡天天都在痛的實戰案例：客服工單分流跟SLA告警重構。什麼是SLA？簡單說就是跟客戶約好的回覆時限，一旦超時沒處理，主管信箱就要立刻跳出告警！",
+      "visual_title": "客服工單與 SLA 告警實戰",
+      "visual_subtitle": "把約定回覆時限與超時通知主管機制，一次重構到位",
+      "badge_text": "企業真實重構案例",
+      "nodes": [
+        {
+          "label": "客服工單分流",
+          "sub": "依客戶條件自動將工單派發至對應小組",
+          "tag": "流程",
+          "metric": "13,955 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "SLA 回覆時限",
+          "sub": "與客戶白紙黑字約定的服務回覆期限",
+          "tag": "定義",
+          "metric": "1,167 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "超時主管告警",
+          "sub": "工單一旦超時未處理立刻寄信通知主管",
+          "tag": "升級",
+          "metric": "43 ★",
+          "icon": "gmail",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "SLA 就是回覆時限紅線",
+      "callout_body": "工單分流出錯或超過承諾時限，必須立刻觸發主管告警",
+      "code_lines": [
+        "# Target: Customer Ticket Routing + SLA Alert Refactor",
+        "# Rule: Overdue ticket -> escalate to supervisor email"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "我手邊準備的輸入素材很單純",
+        "但非常貼近真實現場",
+        "一份寫滿歷史包袱的舊版 Python 分流程式",
+        "1 份包含 400 筆脫敏真實客服工單的測試資料",
+        "外加營運部門剛開出來",
+        "的 3 條全新派單與升級規則"
+      ],
+      "spoken_clauses": [
+        "我手邊準備的輸入素材很單純",
+        "但非常貼近真實現場",
+        "一份寫滿歷史包袱的舊版Python分流程式",
+        "一份包含四百筆脫敏真實客服工單的測試資料",
+        "外加營運部門剛開出來",
+        "的三條全新派單與升級規則"
+      ],
+      "spoken_paragraph": "我手邊準備的輸入素材很單純，但非常貼近真實現場：一份寫滿歷史包袱的舊版Python分流程式、一份包含四百筆脫敏真實客服工單的測試資料，外加營運部門剛開出來的三條全新派單與升級規則。",
+      "visual_title": "實戰輸入 3 樣現場素材",
+      "visual_subtitle": "舊版 Python 程式、400 筆脫敏工單與 3 條營運新規則",
+      "badge_text": "400 筆脫敏真實工單",
+      "nodes": [
+        {
+          "label": "舊版分流程式",
+          "sub": "長期疊加修改、充滿歷史包袱的",
+          "tag": "素材 1",
+          "metric": "1,167 Forks",
+          "icon": "python",
+          "trend": "down"
+        },
+        {
+          "label": "脫敏測試工單",
+          "sub": "真實現場抽取的 400 筆客服工單資料集",
+          "tag": "素材 2",
+          "metric": "400 筆資料",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "營運全新規則",
+          "sub": "部門剛開出的 3 條優先派單與升級條件",
+          "tag": "素材 3",
+          "metric": "3 條新規",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高還原度企業開發情境",
+      "callout_body": "背負歷史包袱的舊程式碰上真實髒資料與新營運規則",
+      "code_lines": [
+        "legacy_router.py          # 歷史包袱舊版分流程式",
+        "tickets_anonymized.json   # 400 筆脫敏真實工單",
+        "new_ops_rules.md          # 3 條全新派單升級規則"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S4"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "這 3 條新規則表面聽起來很單純",
+        "其實暗藏地雷",
+        "第 1 條是 VIP 客戶工單優先轉資深組",
+        "第 2 條是距離 SLA 到期前 15 分鐘要提早預警",
+        "第 3 條是同一位客戶 24",
+        "小時內重複開單就要自動合併分流"
+      ],
+      "spoken_clauses": [
+        "這三條新規則表面聽起來很單純",
+        "其實暗藏地雷",
+        "第一條是VIP客戶工單優先轉資深組",
+        "第兩條是距離SLA到期前十五分鐘要提早預警",
+        "第三條是同一位客戶二十四",
+        "小時內重複開單就要自動合併分流"
+      ],
+      "spoken_paragraph": "這三條新規則表面聽起來很單純，其實暗藏地雷！第一條是VIP客戶工單優先轉資深組。第兩條是距離SLA到期前十五分鐘要提早預警。第三條是同一位客戶二十四小時內重複開單就要自動合併分流。",
+      "visual_title": "暗藏地雷的 3 條派單新規",
+      "visual_subtitle": "VIP 優先、到期前 15 分鐘預警、24 小時內重複單合併",
+      "badge_text": "3 條營運派單新規",
+      "nodes": [
+        {
+          "label": "VIP 優先派單",
+          "sub": "辨識 VIP 客戶工單並優先轉交資深團隊",
+          "tag": "規則 1",
+          "metric": "43 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "15 分鐘預警",
+          "sub": "距離 SLA 到期前 15 分鐘提前送出警告",
+          "tag": "規則 2",
+          "metric": "前 15 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "24 小時合併",
+          "sub": "同客戶 24 小時內重複開單自動合併分",
+          "tag": "規則 3",
+          "metric": "24h 去重",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "新規則考驗資料品質",
+      "callout_body": "每條規則都高度依賴客戶等級、時間戳記與跨單比對精度",
+      "code_lines": [
+        "Rule 1: tier == 'VIP'        -> route to senior_team",
+        "Rule 2: sla_left <= 15 min   -> trigger early_alert",
+        "Rule 3: same_user within 24h -> merge_and_route"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "換作以前，不少人會把舊程式整包貼進去",
+        "喊一句幫我照這 3 條規則重寫成新版就完事",
+        "結果呢",
+        "模型根本沒搞懂舊資料裡的欄位缺漏跟時區陷阱",
+        "一改下去新功能好像會動",
+        "原本好好的舊工單卻全部分錯組"
+      ],
+      "spoken_clauses": [
+        "換作以前，不少人會把舊程式整包貼進去",
+        "喊一句幫我照這三條規則重寫成新版就完事",
+        "結果呢",
+        "模型根本沒搞懂舊資料裡的欄位缺漏跟時區陷阱",
+        "一改下去新功能好像會動",
+        "原本好好的舊工單卻全部分錯組"
+      ],
+      "spoken_paragraph": "換作以前，不少人會把舊程式整包貼進去，喊一句幫我照這三條規則重寫成新版就完事。結果呢？模型根本沒搞懂舊資料裡的欄位缺漏跟時區陷阱，一改下去新功能好像會動，原本好好的舊工單卻全部分錯組！",
+      "visual_title": "整包貼上直接重寫的慘案",
+      "visual_subtitle": "沒先摸清欄位缺漏與時區陷阱，舊工單全部分錯組",
+      "badge_text": "直接硬改必踩地雷",
+      "nodes": [
+        {
+          "label": "整包盲目重寫",
+          "sub": "直接把舊檔丟給 AI 一口氣重寫全檔",
+          "tag": "誤區",
+          "metric": "17 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "忽略欄位缺漏",
+          "sub": "沒先驗證真實工單裡哪些欄位常是空值",
+          "tag": "地雷 1",
+          "metric": "20 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "踩進時區陷阱",
+          "sub": "時間格式混亂導致 15 分鐘與 24 小時",
+          "tag": "地雷 2",
+          "metric": "0 Forks",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "舊工單分錯組",
+          "sub": "新邏輯看似正常卻把既有派單全改壞",
+          "tag": "後果",
+          "metric": "9 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "新功能會動舊單全毀",
+      "callout_body": "跳過資料健檢直接重寫，隱藏的髒欄位與時區差會引發回歸災難",
+      "code_lines": [
+        "# Anti-pattern: paste legacy code + 'rewrite all now'",
+        "# Bug: missing tier field + mixed timezone -> wrong team"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "那我們在專案目錄敲下 freehand 之後",
+        "怎麼引導它，我只給它清楚的任務目標",
+        "叫它先別寫任何程式碼",
+        "先用終端機檢查舊版 Python 結構",
+        "並且抽樣掃描那 400",
+        "筆脫敏工單的欄位分佈跟異常值"
+      ],
+      "spoken_clauses": [
+        "那我們在專案目錄敲下freehand之後",
+        "怎麼引導它，我只給它清楚的任務目標",
+        "叫它先別寫任何程式碼",
+        "先用終端機檢查舊版Python結構",
+        "並且抽樣掃描那四百",
+        "筆脫敏工單的欄位分佈跟異常值"
+      ],
+      "spoken_paragraph": "那我們在專案目錄敲下freehand之後，怎麼引導它？我只給它清楚的任務目標，叫它先別寫任何程式碼，先用終端機檢查舊版Python結構，並且抽樣掃描那四百筆脫敏工單的欄位分佈跟異常值。",
+      "visual_title": "正確引導：先探勘再寫碼",
+      "visual_subtitle": "啟動 freehand 後先禁寫程式，讓它用終端機健檢舊碼與資料",
+      "badge_text": "零改碼前置體檢",
+      "nodes": [
+        {
+          "label": "下達清晰目標",
+          "sub": "先禁寫任何新碼，專注釐清現狀與風險",
+          "tag": "策略",
+          "metric": "20 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "體檢舊碼結構",
+          "sub": "讀懂舊版 Python 分流條件與相依欄位",
+          "tag": "步驟 1",
+          "metric": "0 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "抽樣掃描工單",
+          "sub": "統計 400 筆工單欄位分佈並抓出異常值",
+          "tag": "步驟 2",
+          "metric": "400 筆體檢",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先看資料分佈再定規格",
+      "callout_body": "給清目標並要求先查舊架構與抽樣掃描，從源頭避開暗雷",
+      "code_lines": [
+        "freehand",
+        "> 先別改程式，檢查 legacy_router.py 結構並掃描 400 筆工單異常值"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "這一步看 FreeHand 運作特別有感",
+        "它自己下指令跑了一段小腳本",
+        "幾秒鐘就抓出這 400 筆工單裡",
+        "竟然有 17 筆缺少客戶等級欄位",
+        "還有 9 筆時間格式不統一",
+        "接著主動反問我這些邊界案例該怎麼處理"
+      ],
+      "spoken_clauses": [
+        "這一步看FreeHand運作特別有感",
+        "它自己下指令跑了一段小腳本",
+        "幾秒鐘就抓出這四百筆工單裡",
+        "竟然有十七筆缺少客戶等級欄位",
+        "還有九筆時間格式不統一",
+        "接著主動反問我這些邊界案例該怎麼處理"
+      ],
+      "spoken_paragraph": "這一步看FreeHand運作特別有感！它自己下指令跑了一段小腳本，幾秒鐘就抓出這四百筆工單裡，竟然有十七筆缺少客戶等級欄位、還有九筆時間格式不統一，接著主動反問我這些邊界案例該怎麼處理。",
+      "visual_title": "秒抓 26 筆工單異常地雷",
+      "visual_subtitle": "自主跑腳本揪出 17 筆缺等級與 9 筆時間異常，主動反問確認",
+      "badge_text": "17 缺欄位 + 9 時間異常",
+      "nodes": [
+        {
+          "label": "自跑探勘腳本",
+          "sub": "透過 Bash 幾秒內自動寫腳本掃完資料",
+          "tag": "自動化",
+          "metric": "0 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "缺客戶等級欄",
+          "sub": "揪出 17 筆缺漏等級資料避免 VIP 誤判",
+          "tag": "異常 1",
+          "metric": "17 / 400 筆",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "時間格式混亂",
+          "sub": "抓出 9 筆時間格式不統一避開 SLA",
+          "tag": "異常 2",
+          "metric": "9 / 400 筆",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "主動反問邊界",
+          "sub": "動工前主動詢問例外處理原則不瞎猜",
+          "tag": "亮點",
+          "metric": "13,955 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先抓暗雷再主動反問",
+      "callout_body": "模型用單一 Bash 自寫檢驗腳本，寫碼前就把邊界條件問清楚",
+      "code_lines": [
+        "python -c 'import json; ...' # scan 400 tickets",
+        "missing_tier: 17 | mixed_timestamp: 9"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "把這些規格盲點敲定後",
+        "它就自動把整個重構拆成 4",
+        "個有前後依賴順序的小任務",
+        "第 1 步先補齊舊行為的基準測試",
+        "第 2 步抽離資料清理模組",
+        "第 3 步實作 3 條派單規則",
+        "第 4 步再接上 SLA 預警計算"
+      ],
+      "spoken_clauses": [
+        "把這些規格盲點敲定後",
+        "它就自動把整個重構拆成四",
+        "個有前後依賴順序的小任務",
+        "第一步先補齊舊行為的基準測試",
+        "第兩步抽離資料清理模組",
+        "第三步實作三條派單規則",
+        "第四步再接上SLA預警計算"
+      ],
+      "spoken_paragraph": "把這些規格盲點敲定後，它就自動把整個重構拆成四個有前後依賴順序的小任務！第一步先補齊舊行為的基準測試。第兩步抽離資料清理模組。第三步實作三條派單規則。第四步再接上SLA預警計算。",
+      "visual_title": "工單重構 4 步依賴拆解",
+      "visual_subtitle": "敲定規格盲點後自動排出前後開發順序",
+      "badge_text": "4 階段有序拆解",
+      "nodes": [
+        {
+          "label": "補齊基準測試",
+          "sub": "先鎖定舊行為確保重構零破損",
+          "tag": "Step 1",
+          "metric": "第 1 步",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "抽離清理模組",
+          "sub": "把雜亂工單資料獨立成乾淨層",
+          "tag": "Step 2",
+          "metric": "第 2 步",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "實作派單規則",
+          "sub": "依序落地 3 條全新核心派單邏輯",
+          "tag": "Step 3",
+          "metric": "3 條規則",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "SLA 預警計算",
+          "sub": "最後串接超時監控與預警邏輯",
+          "tag": "Step 4",
+          "metric": "第 4 步",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先定規格再動工",
+      "callout_body": "依賴順序先排穩，每步改動都不會互踩地雷。",
+      "code_lines": [
+        "freehand",
+        "# 1. baseline tests -> 2. data cleaner",
+        "# 3. 3 dispatch rules -> 4. SLA alert"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "工單重構任務拆解",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "你注意看它這樣拆有多聰明",
+        "這 4 步不是隨便切開的",
+        "每一步都綁定一個可以用指令直接驗證的",
+        "過關條件，前面沒通過",
+        "後面就不硬做，規格跟任務順序一理清",
+        "接下來就看它怎麼自己捲",
+        "起袖子動手改碼跟跑測試"
+      ],
+      "spoken_clauses": [
+        "你注意看它這樣拆有多聰明",
+        "這四步不是隨便切開的",
+        "每一步都綁定一個可以用指令直接驗證的",
+        "過關條件，前面沒通過",
+        "後面就不硬做，規格跟任務順序一理清",
+        "接下來就看它怎麼自己捲",
+        "起袖子動手改碼跟跑測試"
+      ],
+      "spoken_paragraph": "你注意看它這樣拆有多聰明！這四步不是隨便切開的，每一步都綁定一個可以用指令直接驗證的過關條件。前面沒通過，後面就不硬做。規格跟任務順序一理清，接下來就看它怎麼自己捲起袖子動手改碼跟跑測試！",
+      "visual_title": "每步綁定可驗證過關條件",
+      "visual_subtitle": "前關指令沒通過絕不硬跳下一步驟",
+      "badge_text": "4 道指令驗收關卡",
+      "nodes": [
+        {
+          "label": "規格順序理清",
+          "sub": "確認任務相依關係再啟動開發",
+          "tag": "前置",
+          "metric": "4 階段",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "綁定驗證指令",
+          "sub": "每個任務配對一條可執行檢查",
+          "tag": "門檻",
+          "metric": "13,955 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "失敗絕不硬做",
+          "sub": "前一步紅燈立刻停下修到過關",
+          "tag": "防線",
+          "metric": "1,167 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "準備自主改碼",
+          "sub": "條件齊全直接交給模型跑測試",
+          "tag": "執行",
+          "metric": "43 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "關關過才往下走",
+      "callout_body": "用終端機指令驗證進度，避免錯誤一路滾雪球。",
+      "code_lines": [
+        "pytest tests/test_baseline.py -q",
+        "pytest tests/test_cleaner.py -q",
+        "pytest tests/test_dispatch_sla.py -q"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "任務清單確認完",
+        "我按個同意讓它放手跑",
+        "結果螢幕上整個畫面超療癒",
+        "FreeHand 完全沒用到什麼花俏插件",
+        "光靠那 1 個 Bash 工具",
+        "就自己建目錄、切檔案、寫 Python 模組",
+        "節奏乾脆得跟資深工程師一樣"
+      ],
+      "spoken_clauses": [
+        "任務清單確認完",
+        "我按個同意讓它放手跑",
+        "結果螢幕上整個畫面超療癒",
+        "FreeHand完全沒用到什麼花俏插件",
+        "光靠那一個Bash工具",
+        "就自己建目錄、切檔案、寫Python模組",
+        "節奏乾脆得跟資深工程師一樣"
+      ],
+      "spoken_paragraph": "任務清單確認完，我按個同意讓它放手跑，結果螢幕上整個畫面超療癒！FreeHand完全沒用到什麼花俏插件，光靠那一個Bash工具，就自己建目錄、切檔案、寫Python模組，節奏乾脆得跟資深工程師一樣。",
+      "visual_title": "單一 Bash 工具自主寫模組",
+      "visual_subtitle": "零花俏插件，一氣呵成建目錄切檔寫程式",
+      "badge_text": "僅用 1 個 Bash 工具",
+      "nodes": [
+        {
+          "label": "單一 Bash 工具",
+          "sub": "不裝多餘外掛直接操作終端機",
+          "tag": "核心",
+          "metric": "1 個工具",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "自動建構目錄",
+          "sub": "按模組架構自動建立資料夾與檔案",
+          "tag": "建檔",
+          "metric": "1,167 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Python 模組",
+          "sub": "依任務清單直接寫出乾淨程式碼",
+          "tag": "開發",
+          "metric": "43 ★",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "自主決策節奏",
+          "sub": "由模型自行判斷每一步實作動作",
+          "tag": "自主",
+          "metric": "17 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極簡工具反而俐落",
+      "callout_body": "把決策還給模型，單靠 Bash 就能穩步推進。",
+      "code_lines": [
+        "mkdir -p src/tickets tests",
+        "touch src/tickets/cleaner.py",
+        "python -m pytest -q"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且它沒笨到直接在我們的主分支上硬改",
+        "因為手上有完整終端機權限",
+        "它先用 Git 的 Worktree 開出一個獨立工作區",
+        "非技術朋友可以把 Worktree",
+        "想成廚房裡多拉一張獨立實驗桌",
+        "改壞了完全不影響主餐檯"
+      ],
+      "spoken_clauses": [
+        "而且它沒笨到直接在我們的主分支上硬改",
+        "因為手上有完整終端機權限",
+        "它先用Git的Worktree開出一個獨立工作區",
+        "非技術朋友可以把Worktree",
+        "想成廚房裡多拉一張獨立實驗桌",
+        "改壞了完全不影響主餐檯"
+      ],
+      "spoken_paragraph": "而且它沒笨到直接在我們的主分支上硬改！因為手上有完整終端機權限，它先用Git的Worktree開出一個獨立工作區。非技術朋友可以把Worktree想成廚房裡多拉一張獨立實驗桌，改壞了完全不影響主餐檯！",
+      "visual_title": "Git Worktree 開出獨立實驗桌",
+      "visual_subtitle": "不在主分支硬改，改壞完全不影響主餐檯",
+      "badge_text": "Git Worktree 安全隔離",
+      "nodes": [
+        {
+          "label": "保護主線分支",
+          "sub": "絕不直接在主分支上硬改冒險",
+          "tag": "安全",
+          "metric": "1,167 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Git Worktree",
+          "sub": "用終端機拉出獨立隔離工作區",
+          "tag": "隔離",
+          "metric": "43 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "完整終端權限",
+          "sub": "手握 Bash 就能善用原生開發工具",
+          "tag": "權限",
+          "metric": "17 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隔離修改零風險",
+      "callout_body": "先拉獨立工作區動刀，主線程式碼始終保持乾淨。",
+      "code_lines": [
+        "git worktree add ../ticket-refactor -b feat/refactor",
+        "cd ../ticket-refactor",
+        "git status -sb"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更猛的是，它還懂得分工並行推進",
+        "等最底層的資料清理模組過關後",
+        "它把 VIP 派單規則跟 15 分鐘",
+        "SLA 預警這兩條互不幹擾的支線同步開跑",
+        "不用傻傻等前一個寫完才動下一個",
+        "整體執行時間直接砍了一大半"
+      ],
+      "spoken_clauses": [
+        "更猛的是，它還懂得分工並行推進",
+        "等最底層的資料清理模組過關後",
+        "它把VIP派單規則跟十五分鐘",
+        "SLA預警這兩條互不幹擾的支線同步開跑",
+        "不用傻傻等前一個寫完才動下一個",
+        "整體執行時間直接砍了一大半"
+      ],
+      "spoken_paragraph": "更猛的是，它還懂得分工並行推進！等最底層的資料清理模組過關後，它把VIP派單規則跟十五分鐘SLA預警這兩條互不幹擾的支線同步開跑，不用傻傻等前一個寫完才動下一個，整體執行時間直接砍了一大半。",
+      "visual_title": "低耦合支線分工並行加速",
+      "visual_subtitle": "資料清理過關後，VIP 派單與 SLA 預警同步開跑",
+      "badge_text": "雙支線並行推進",
+      "nodes": [
+        {
+          "label": "清理模組先過關",
+          "sub": "先穩固最底層共用的資料清理層",
+          "tag": "基底",
+          "metric": "43 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "VIP 派單支線",
+          "sub": "獨立實作高優先級客訴派單規則",
+          "tag": "支線 A",
+          "metric": "17 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "15 分鐘 SLA",
+          "sub": "同步寫入超時預警與門檻計算",
+          "tag": "支線 B",
+          "metric": "15 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "執行時間減半",
+          "sub": "不再單線苦等，並行大幅縮短工時",
+          "tag": "提速",
+          "metric": "0 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "並行開發省半天",
+      "callout_body": "互不幹擾的模組同時開工，整體耗時直接減半。",
+      "code_lines": [
+        "# Base: src/tickets/cleaner.py PASSED",
+        "# Parallel A: vip_dispatch.py",
+        "# Parallel B: sla_15m_alert.py"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "當然，放手讓 AI 自己改程式",
+        "大家心裡最怕的就是改東壞西對吧",
+        "這就是自動化測試防線派上用場的時候",
+        "我們在第 1 步先留好的舊行為基準測試",
+        "這時候就像一道鐵門",
+        "每次改完任何一行程式都得先過這關"
+      ],
+      "spoken_clauses": [
+        "當然，放手讓AI自己改程式",
+        "大家心裡最怕的就是改東壞西對吧",
+        "這就是自動化測試防線派上用場的時候",
+        "我們在第一步先留好的舊行為基準測試",
+        "這時候就像一道鐵門",
+        "每次改完任何一行程式都得先過這關"
+      ],
+      "spoken_paragraph": "當然，放手讓AI自己改程式，大家心裡最怕的就是改東壞西對吧？這就是自動化測試防線派上用場的時候。我們在第一步先留好的舊行為基準測試，這時候就像一道鐵門，每次改完任何一行程式都得先過這關！",
+      "visual_title": "基準測試守住改碼鐵門防線",
+      "visual_subtitle": "防止 AI 改東壞西，每次異動都得先過這關",
+      "badge_text": "自動化回歸測試防線",
+      "nodes": [
+        {
+          "label": "舊行為基準測試",
+          "sub": "第 1 步先留好的回歸測試鐵門",
+          "tag": "鐵門",
+          "metric": "Step 1 基準",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "防止改東壞西",
+          "sub": "杜絕修好新功能卻弄壞舊邏輯",
+          "tag": "防護",
+          "metric": "20 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "每次改完必跑",
+          "sub": "每動一行程式就用指令自動重驗",
+          "tag": "驗證",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "測試就是安全網",
+      "callout_body": "舊行為基準測試把關，改任何一行都要先驗過。",
+      "code_lines": [
+        "pytest tests/test_baseline.py -v",
+        "# Every edit must pass baseline gate",
+        "echo ExitCode=$?"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "實際跑起來馬上就抓到一個真實臭蟲",
+        "它在寫第 3 條 24 小時重複開單合併時",
+        "一開始沒算到跨午夜的時區偏移",
+        "測試腳本掃到那 400 筆工單裡的跨日樣本",
+        "終端機當場噴出一排紅字報錯",
+        "直接把問題攔下來"
+      ],
+      "spoken_clauses": [
+        "實際跑起來馬上就抓到一個真實臭蟲",
+        "它在寫第三條二十四小時重複開單合併時",
+        "一開始沒算到跨午夜的時區偏移",
+        "測試腳本掃到那四百筆工單裡的跨日樣本",
+        "終端機當場噴出一排紅字報錯",
+        "直接把問題攔下來"
+      ],
+      "spoken_paragraph": "實際跑起來馬上就抓到一個真實臭蟲！它在寫第三條二十四小時重複開單合併時，一開始沒算到跨午夜的時區偏移，測試腳本掃到那四百筆工單裡的跨日樣本，終端機當場噴出一排紅字報錯，直接把問題攔下來。",
+      "visual_title": "400 筆樣本當場攔截時區臭蟲",
+      "visual_subtitle": "24 小時重複開單合併漏算跨午夜時區偏移",
+      "badge_text": "400 筆實測抓出 Bug",
+      "nodes": [
+        {
+          "label": "24 小時合併",
+          "sub": "第 3 條規則負責偵測重複開單合併",
+          "tag": "規則 3",
+          "metric": "24 小時",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "跨午夜時區偏移",
+          "sub": "初版程式漏算跨日與時區轉換差",
+          "tag": "臭蟲",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "400 筆工單",
+          "sub": "測試腳本掃描跨日真實工單資料",
+          "tag": "測試集",
+          "metric": "400 筆",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "終端機紅字攔截",
+          "sub": "當場噴錯喊停不讓壞碼混過關",
+          "tag": "攔截",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實邊界才見真章",
+      "callout_body": "跨日樣本立刻噴紅字，把隱藏時區地雷攔在門外。",
+      "code_lines": [
+        "pytest tests/test_dedup_24h.py",
+        "FAILED test_midnight_timezone_offset",
+        "AssertionError: merged_count 3 != 4"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "重點來了，我全程雙手離開鍵盤",
+        "完全沒幫它貼錯誤訊息",
+        "FreeHand 自己",
+        "透過 Bash 讀完終端機回傳的報錯行號",
+        "回頭比對原始時間戳記",
+        "30 秒內就把時區轉換修好",
+        "然後自己重跑一次整包測試套件"
+      ],
+      "spoken_clauses": [
+        "重點來了，我全程雙手離開鍵盤",
+        "完全沒幫它貼錯誤訊息",
+        "FreeHand自己",
+        "透過Bash讀完終端機回傳的報錯行號",
+        "回頭比對原始時間戳記",
+        "三十秒內就把時區轉換修好",
+        "然後自己重跑一次整包測試套件"
+      ],
+      "spoken_paragraph": "重點來了，我全程雙手離開鍵盤，完全沒幫它貼錯誤訊息！FreeHand自己透過Bash讀完終端機回傳的報錯行號，回頭比對原始時間戳記，三十秒內就把時區轉換修好，然後自己重跑一次整包測試套件。",
+      "visual_title": "雙手離鍵盤 30 秒自主修蟲",
+      "visual_subtitle": "免貼報錯，FreeHand 自讀行號修好並重跑測試",
+      "badge_text": "30 秒自動修復閉環",
+      "nodes": [
+        {
+          "label": "免人工貼報錯",
+          "sub": "全程雙手離開鍵盤不需手動介入",
+          "tag": "免接手",
+          "metric": "0 次介入",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "自讀報錯行號",
+          "sub": "透過 Bash 直接判讀終端機錯誤訊息",
+          "tag": "診斷",
+          "metric": "9 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "比對原始時間戳",
+          "sub": "回查工單原始時間修復時區轉換",
+          "tag": "修補",
+          "metric": "30 秒修好",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "重跑整包測試",
+          "sub": "修完主動再跑全套測試確認過關",
+          "tag": "複驗",
+          "metric": "13,955 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "零人工介入自癒",
+      "callout_body": "讀錯、對照時間戳、改碼重跑全由模型自己走完。",
+      "code_lines": [
+        "# Read traceback via Bash -> fix tz conversion",
+        "pytest tests/ -v",
+        "# 400 cases verified in 30s"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "看著那 400 筆脫敏工單全部跑出綠燈",
+        "舊規則零破損，3 條新派單與 SLA 預警全部精準命中",
+        "那種踏實感真的跟瞎猜不一樣",
+        "這也是為什麼只給它 Bash 加上好測試",
+        "反而比堆滿一堆花俏規則更穩"
+      ],
+      "spoken_clauses": [
+        "看著那四百筆脫敏工單全部跑出綠燈",
+        "舊規則零破損，三條新派單與SLA預警全部精準命中",
+        "那種踏實感真的跟瞎猜不一樣",
+        "這也是為什麼只給它Bash加上好測試",
+        "反而比堆滿一堆花俏規則更穩"
+      ],
+      "spoken_paragraph": "看著那四百筆脫敏工單全部跑出綠燈，舊規則零破損、三條新派單與SLA預警全部精準命中，那種踏實感真的跟瞎猜不一樣！這也是為什麼只給它Bash加上好測試，反而比堆滿一堆花俏規則更穩。",
+      "visual_title": "400 筆工單全綠燈精準命中",
+      "visual_subtitle": "舊規則零破損，Bash 搭好測試比花俏規則更穩",
+      "badge_text": "400 筆 100% 綠燈通過",
+      "nodes": [
+        {
+          "label": "400 筆全綠燈",
+          "sub": "脫敏工單測試案例全部一次過關",
+          "tag": "通過",
+          "metric": "400 筆",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "舊規則零破損",
+          "sub": "既有客服流程完全沒有被意外改壞",
+          "tag": "穩定",
+          "metric": "0 破損",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "3 條規則全中",
+          "sub": "三條新派單與 SLA 預警精準觸發",
+          "tag": "精準",
+          "metric": "3 條 + SLA",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Bash 配測試",
+          "sub": "精簡工具加嚴格驗證比複雜規範更穩",
+          "tag": "心法",
+          "metric": "1 工具+測試",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "好測試勝過雜規則",
+      "callout_body": "單一 Bash 搭嚴謹測試，換來看得見的穩定踏實感。",
+      "code_lines": [
+        "pytest tests/ --tb=short",
+        "# 400 anonymized tickets: ALL PASSED",
+        "# legacy=0 broken, rules=3/3, SLA=OK"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "自主執行與測試防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "不過程式跑出全綠燈",
+        "真的就能直接上線嗎",
+        "當然還沒完",
+        "實務上最花時間的往往是人類最後怎麼審核",
+        "怎麼確認它沒偷懶",
+        "還有這整輪跑下來到底燒了多少錢",
+        "下一章我們直接進驗收證據跟費用復盤，這段超關鍵"
+      ],
+      "spoken_clauses": [
+        "不過程式跑出全綠燈",
+        "真的就能直接上線嗎",
+        "當然還沒完",
+        "實務上最花時間的往往是人類最後怎麼審核",
+        "怎麼確認它沒偷懶",
+        "還有這整輪跑下來到底燒了多少錢",
+        "下一章我們直接進驗收證據跟費用復盤，這段超關鍵"
+      ],
+      "spoken_paragraph": "不過程式跑出全綠燈，真的就能直接上線嗎？當然還沒完！實務上最花時間的往往是人類最後怎麼審核、怎麼確認它沒偷懶，還有這整輪跑下來到底燒了多少錢？下一章我們直接進驗收證據跟費用復盤，這段超關鍵！",
+      "visual_title": "全綠燈後還有驗收與帳單關",
+      "visual_subtitle": "上線前必看人類怎麼審核、防偷懶與算費用",
+      "badge_text": "進入驗收與費用復盤",
+      "nodes": [
+        {
+          "label": "人工審核痛點",
+          "sub": "實務上最耗時的是最後上線前把關",
+          "tag": "審核",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "確認沒偷懶",
+          "sub": "查核驗收證據確保測試沒敷衍過關",
+          "tag": "防呆",
+          "metric": "13,955 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "結算真實花費",
+          "sub": "盤點整輪自主重構到底燒掉多少錢",
+          "tag": "成本",
+          "metric": "1,167 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "綠燈不等於能上線",
+      "callout_body": "最後把關靠可查核證據，以及算清整輪 Token 帳單。",
+      "code_lines": [
+        "git diff --stat",
+        "freehand -c",
+        "/model"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "跑完測試只是過了第一關",
+        "真正會把人拖垮的",
+        "其實是最後的人工驗收",
+        "以前 AI 一次吐出上千行程式碼改動",
+        "我盯著差異對照看到眼花",
+        "根本不確定哪裡偷動了舊邏輯",
+        "沒有可查核的證據",
+        "跑再快都還是卡在人身上"
+      ],
+      "spoken_clauses": [
+        "跑完測試只是過了第一關",
+        "真正會把人拖垮的",
+        "其實是最後的人工驗收",
+        "以前AI一次吐出上千行程式碼改動",
+        "我盯著差異對照看到眼花",
+        "根本不確定哪裡偷動了舊邏輯",
+        "沒有可查核的證據",
+        "跑再快都還是卡在人身上"
+      ],
+      "spoken_paragraph": "跑完測試只是過了第一關，真正會把人拖垮的，其實是最後的人工驗收！以前AI一次吐出上千行程式碼改動，我盯著差異對照看到眼花，根本不確定哪裡偷動了舊邏輯。沒有可查核的證據，跑再快都還是卡在人身上。",
+      "visual_title": "上千行改動缺證據照樣卡關",
+      "visual_subtitle": "寫再快若少了可查核證據，最後還是卡在人",
+      "badge_text": "人工驗收瓶頸拆解",
+      "nodes": [
+        {
+          "label": "上千行程式碼",
+          "sub": "AI 一口氣改動過大讓人看到眼花",
+          "tag": "過載",
+          "metric": "1,000+ 行",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "難查偷動舊碼",
+          "sub": "光盯差異對照無法保證舊邏輯沒偏",
+          "tag": "風險",
+          "metric": "1,167 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "瓶頸卡在人類",
+          "sub": "缺少可查核證據寫再快也上不了線",
+          "tag": "瓶頸",
+          "metric": "43 ★",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "缺證據人就被拖垮",
+      "callout_body": "別靠肉眼硬盯上千行 Diff，改用可核對清單驗收。",
+      "code_lines": [
+        "git diff --shortstat",
+        "# 1,240 insertions(+), 860 deletions(-)",
+        "# Need verifiable acceptance evidence"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "驗收這件事就像工程包商交屋",
+        "你不會只聽他口頭說水電都做好了",
+        "而是要看耐壓錶數值跟漏水測試照片",
+        "回到我們的 400 筆客服工單重構",
+        "我直接請 FreeHand 在收尾時",
+        "把每條新派單規則的命中筆數做成清單"
+      ],
+      "spoken_clauses": [
+        "驗收這件事就像工程包商交屋",
+        "你不會只聽他口頭說水電都做好了",
+        "而是要看耐壓錶數值跟漏水測試照片",
+        "回到我們的四百筆客服工單重構",
+        "我直接請FreeHand在收尾時",
+        "把每條新派單規則的命中筆數做成清單"
+      ],
+      "spoken_paragraph": "驗收這件事就像工程包商交屋，你不會只聽他口頭說水電都做好了，而是要看耐壓錶數值跟漏水測試照片。回到我們的四百筆客服工單重構，我直接請FreeHand在收尾時，把每條新派單規則的命中筆數做成清單。",
+      "visual_title": "交屋級驗收要看規則命中清單",
+      "visual_subtitle": "不只聽 AI 口頭回報，要求列出 400 筆命中數",
+      "badge_text": "400 筆規則命中清單",
+      "nodes": [
+        {
+          "label": "交屋耐壓錶思維",
+          "sub": "不聽口頭保證要看實測數據與紀錄",
+          "tag": "比喻",
+          "metric": "1,167 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "400 筆工單",
+          "sub": "用脫敏客服工單全面檢驗新舊表現",
+          "tag": "實測",
+          "metric": "400 筆",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "派單命中清單",
+          "sub": "收尾自動統計每條新規則命中筆數",
+          "tag": "證據",
+          "metric": "17 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "要數據別只聽口頭",
+      "callout_body": "要求收尾產出命中統計，驗收像看耐壓錶一樣清楚。",
+      "code_lines": [
+        "python scripts/verify_hits.py --input tickets_400.json",
+        "# Rule 1 VIP: 68 | Rule 2 SLA: 42",
+        "# Rule 3 Dedup 24h: 31"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "它不只在 Bash 裡跑完單元測試",
+        "還會同時比對舊版 Python",
+        "程式跟新版模組的輸出差異",
+        "哪些工單因為新 SLA 門檻提早觸發告警",
+        "哪些邊界案例原本會漏單現在被抓出來",
+        "全都會整理成一份幾秒鐘就能掃完的驗收摘要"
+      ],
+      "spoken_clauses": [
+        "它不只在Bash裡跑完單元測試",
+        "還會同時比對舊版Python",
+        "程式跟新版模組的輸出差異",
+        "哪些工單因為新SLA門檻提早觸發告警",
+        "哪些邊界案例原本會漏單現在被抓出來",
+        "全都會整理成一份幾秒鐘就能掃完的驗收摘要"
+      ],
+      "spoken_paragraph": "它不只在Bash裡跑完單元測試，還會同時比對舊版Python程式跟新版模組的輸出差異。哪些工單因為新SLA門檻提早觸發告警？哪些邊界案例原本會漏單現在被抓出來？全都會整理成一份幾秒鐘就能掃完的驗收摘要。",
+      "visual_title": "新舊輸出差異整理成秒掃摘要",
+      "visual_subtitle": "同時比對新舊 Python 輸出，標出告警與漏單",
+      "badge_text": "幾秒掃完驗收摘要",
+      "nodes": [
+        {
+          "label": "Bash 單元測試",
+          "sub": "先在終端機跑完自動化功能驗證",
+          "tag": "測試",
+          "metric": "43 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "新舊輸出比對",
+          "sub": "對照舊版 Python 與新版模組結果",
+          "tag": "比對",
+          "metric": "17 Forks",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "抓出告警與漏單",
+          "sub": "明確標出提早觸發 SLA 與補回邊界",
+          "tag": "亮點",
+          "metric": "20 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "秒掃驗收摘要",
+          "sub": "濃縮關鍵異動幾秒鐘就能完成判讀",
+          "tag": "交付",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "差異一目瞭然",
+      "callout_body": "提早告警與補回漏單全列出來，幾秒就能安心放行。",
+      "code_lines": [
+        "python scripts/diff_legacy_vs_new.py",
+        "# Early SLA alerts: +14 tickets",
+        "# Edge-case leaks caught: 7 tickets"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "實測時我還發現一個很實用的細節",
+        "你可以在終端機打 freehand web",
+        "把同一個工作階段開到瀏覽器看",
+        "改完一輪想去倒杯水",
+        "回來想補驗收條件",
+        "直接排隊送出後續指令",
+        "或是下 freehand -c 就能無縫接續上一段進度"
+      ],
+      "spoken_clauses": [
+        "實測時我還發現一個很實用的細節",
+        "你可以在終端機打freehand web",
+        "把同一個工作階段開到瀏覽器看",
+        "改完一輪想去倒杯水",
+        "回來想補驗收條件",
+        "直接排隊送出後續指令",
+        "或是下freehand -c就能無縫接續上一段進度"
+      ],
+      "spoken_paragraph": "實測時我還發現一個很實用的細節，你可以在終端機打freehand web把同一個工作階段開到瀏覽器看。改完一輪想去倒杯水，回來想補驗收條件，直接排隊送出後續指令，或是下freehand -c就能無縫接續上一段進度。",
+      "visual_title": "Web 同步看與指令無縫續接",
+      "visual_subtitle": "freehand web 開視窗，freehand -c 接續上次",
+      "badge_text": "freehand web / -c",
+      "nodes": [
+        {
+          "label": "freehand web",
+          "sub": "把同一個工作階段開進瀏覽器檢視",
+          "tag": "瀏覽器",
+          "metric": "17 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "排隊送後續指令",
+          "sub": "倒完水回來直接補驗收條件免重來",
+          "tag": "排程",
+          "metric": "20 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "freehand -c",
+          "sub": "一行指令無縫接續同目錄上次進度",
+          "tag": "續接",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "跨介面共享狀態",
+          "sub": "終端機與網頁共用同份實作上下文",
+          "tag": "同步",
+          "metric": "9 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "中斷隨時接得上",
+      "callout_body": "終端機跟瀏覽器同步，補驗收條件直接排隊送出。",
+      "code_lines": [
+        "freehand web",
+        "freehand -c",
+        "# Queue follow-up acceptance checks in browser"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "除了看對不對，我更在意這一輪到底燒了多少錢",
+        "微軟在設計理念裡提到要給模型一個計費錶",
+        "實作上你只要輸入 /model 或是 /models",
+        "就能直接看到各家閘道的模型定價",
+        "跟這一輪實際吃掉多少 Token"
+      ],
+      "spoken_clauses": [
+        "除了看對不對，我更在意這一輪到底燒了多少錢",
+        "微軟在設計理念裡提到要給模型一個計費錶",
+        "實作上你只要輸入、model或是、models",
+        "就能直接看到各家閘道的模型定價",
+        "跟這一輪實際吃掉多少Token"
+      ],
+      "spoken_paragraph": "除了看對不對？我更在意這一輪到底燒了多少錢！微軟在設計理念裡提到要給模型一個計費錶，實作上你只要輸入、model或是、models，就能直接看到各家閘道的模型定價，跟這一輪實際吃掉多少Token。",
+      "visual_title": "內建計費錶透明看 Token 花費",
+      "visual_subtitle": "輸入 /model 立刻查各家定價與本輪實際消耗",
+      "badge_text": "/model 即時計費錶",
+      "nodes": [
+        {
+          "label": "內建計費錶設計",
+          "sub": "微軟將即時用量監測納入核心理念",
+          "tag": "理念",
+          "metric": "20 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "model 指令",
+          "sub": "輸入 /model 或 /models 立刻開查",
+          "tag": "指令",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "各家閘道定價",
+          "sub": "直接顯示不同模型閘道的即時單價",
+          "tag": "定價",
+          "metric": "9 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Token 消耗",
+          "sub": "清楚掌握這一輪重構實際吃多少量",
+          "tag": "用量",
+          "metric": "1 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "燒多少錢一眼看清",
+      "callout_body": "把計費錶直接交給人與模型，花費不再是黑箱。",
+      "code_lines": [
+        "/model",
+        "/models",
+        "# Shows gateway prices + session token meter"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "explainer",
+      "clauses": [
+        "這跟我平常開其他重型框架體感差很多",
+        "很多工具光是啟動",
+        "背後就塞進幾十個工具描述跟冗長規則",
+        "還沒開始幹活 Token 就先噴一截",
+        "FreeHand 只留 1 個 Bash 跟約 200 字說明",
+        "上下文乾淨，自然少走很多冤枉路"
+      ],
+      "spoken_clauses": [
+        "這跟我平常開其他重型框架體感差很多",
+        "很多工具光是啟動",
+        "背後就塞進幾十個工具描述跟冗長規則",
+        "還沒開始幹活Token就先噴一截",
+        "FreeHand只留一個Bash跟約兩百字說明",
+        "上下文乾淨，自然少走很多冤枉路"
+      ],
+      "spoken_paragraph": "這跟我平常開其他重型框架體感差很多。很多工具光是啟動，背後就塞進幾十個工具描述跟冗長規則，還沒開始幹活Token就先噴一截。FreeHand只留一個Bash跟約兩百字說明，上下文乾淨，自然少走很多冤枉路。",
+      "visual_title": "200 字極簡上下文大幅省 Token",
+      "visual_subtitle": "告別幾十個冗長工具描述，啟動不先噴額度",
+      "badge_text": "1 個 Bash + 約 200 字",
+      "nodes": [
+        {
+          "label": "重型框架啟動耗",
+          "sub": "開局就塞幾十個工具描述先噴額度",
+          "tag": "痛點",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "單一 Bash",
+          "sub": "極簡收斂工具面不佔用無謂空間",
+          "tag": "極簡",
+          "metric": "僅 1 工具",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "200 字說明",
+          "sub": "執行期提示詞精簡到只留關鍵指引",
+          "tag": "輕量",
+          "metric": "~200 字",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "上下文更乾淨",
+          "sub": "幹擾資訊少讓模型更準更快少繞路",
+          "tag": "省錢",
+          "metric": "13,955 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "上下文乾淨最省錢",
+      "callout_body": "啟動不塞廢話與工具清單，模型推理自然少走彎路。",
+      "code_lines": [
+        "# FreeHand runtime prompt: ~200 words",
+        "# Registered tools: 1 (bash)",
+        "# Clean context = lower token burn"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "更關鍵的是復盤機制",
+        "這次重構工單告警時",
+        "有一條跨夜時段計算第一次沒過測試",
+        "FreeHand 沒有像無頭蒼蠅一樣亂改一通",
+        "而是自己讀回錯誤日誌、定位到時區轉換的函式",
+        "補上 2 組回歸測試再重跑一次過關"
+      ],
+      "spoken_clauses": [
+        "更關鍵的是復盤機制",
+        "這次重構工單告警時",
+        "有一條跨夜時段計算第一次沒過測試",
+        "FreeHand沒有像無頭蒼蠅一樣亂改一通",
+        "而是自己讀回錯誤日誌、定位到時區轉換的函式",
+        "補上兩組回歸測試再重跑一次過關"
+      ],
+      "spoken_paragraph": "更關鍵的是復盤機制。這次重構工單告警時，有一條跨夜時段計算第一次沒過測試，FreeHand沒有像無頭蒼蠅一樣亂改一通，而是自己讀回錯誤日誌、定位到時區轉換的函式，補上兩組回歸測試再重跑一次過關。",
+      "visual_title": "讀日誌定位加補 2 組回歸測試",
+      "visual_subtitle": "不盲改程式碼，修完跨夜時區還補防呆測試",
+      "badge_text": "補上 2 組回歸測試",
+      "nodes": [
+        {
+          "label": "讀回錯誤日誌",
+          "sub": "不盲目亂改先精準檢視失敗紀錄",
+          "tag": "復盤",
+          "metric": "9 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "定位時區函式",
+          "sub": "直接鎖定跨夜時段計算的轉換函式",
+          "tag": "定位",
+          "metric": "1 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "2 組回歸測試",
+          "sub": "主動把跨夜邊界補進永久測試防線",
+          "tag": "補強",
+          "metric": "+2 組測試",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "重跑一次過關",
+          "sub": "修復與補測完成後一次綠燈驗證",
+          "tag": "過關",
+          "metric": "1,167 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "修完還要補護欄",
+      "callout_body": "不只把錯誤修好，還補回歸測試防止未來再踩坑。",
+      "code_lines": [
+        "# Locate tz_convert() from error log",
+        "# Add 2 regression tests for overnight SLA",
+        "pytest tests/test_sla_overnight.py -v"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "驗收證據與費用復盤",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "把測試輸出、差異清單跟費用帳單這三樣湊齊",
+        "你最後要審的就不再是一整包黑盒子",
+        "而是一份有憑有據的交接報告",
+        "不過講到這裡你一定會問",
+        "FreeHand 這麼極簡",
+        "那跟我們每天在用的 Claude Code 到底差在哪"
+      ],
+      "spoken_clauses": [
+        "把測試輸出、差異清單跟費用帳單這三樣湊齊",
+        "你最後要審的就不再是一整包黑盒子",
+        "而是一份有憑有據的交接報告",
+        "不過講到這裡你一定會問",
+        "FreeHand這麼極簡",
+        "那跟我們每天在用的Claude Code到底差在哪"
+      ],
+      "spoken_paragraph": "把測試輸出、差異清單跟費用帳單這三樣湊齊，你最後要審的就不再是一整包黑盒子，而是一份有憑有據的交接報告。不過講到這裡你一定會問，FreeHand這麼極簡，那跟我們每天在用的Claude Code到底差在哪？",
+      "visual_title": "三樣證據湊齊變身交接報告",
+      "visual_subtitle": "測試、差異與帳單齊全，接著對比 Claude Code",
+      "badge_text": "驗收交付三件套",
+      "nodes": [
+        {
+          "label": "測試通過輸出",
+          "sub": "自動化單元與回歸測試完整紀錄",
+          "tag": "證據 1",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "新舊差異清單",
+          "sub": "每條規則命中數與邊界異動摘要",
+          "tag": "證據 2",
+          "metric": "13,955 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Token 帳單",
+          "sub": "清楚列出模型定價與整輪消耗額",
+          "tag": "證據 3",
+          "metric": "1,167 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "下章正面比較日常工具定位與差異",
+          "tag": "下一章",
+          "metric": "43 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "告別黑盒子審核",
+      "callout_body": "有憑有據收尾後，馬上來跟 Claude Code 正面對比。",
+      "code_lines": [
+        "# 1. Test report  2. Output diff",
+        "# 3. /model cost breakdown",
+        "# Next: FreeHand vs Claude Code"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "我們直接看硬數據",
+        "微軟把 FreeHand 跟 Claude Code",
+        "Codex、Gemini CLI",
+        "OpenCode、Pi 及",
+        "DeepSeek Harness 放在一起跑實測",
+        "橫跨 5 項基準跟 3 大前沿模型家族"
+      ],
+      "spoken_clauses": [
+        "我們直接看硬數據",
+        "微軟把FreeHand跟Claude Code",
+        "Codex、Gemini CLI",
+        "OpenCode、Pi及",
+        "DeepSeek Harness放在一起跑實測",
+        "橫跨五項基準跟三大前沿模型家族"
+      ],
+      "spoken_paragraph": "我們直接看硬數據。微軟把FreeHand跟Claude Code、Codex、Gemini CLI、OpenCode、Pi及DeepSeek Harness放在一起跑實測，橫跨五項基準跟三大前沿模型家族。",
+      "visual_title": "七大工具跨 5 項基準正面實測",
+      "visual_subtitle": "微軟橫跨 3 大前沿模型家族跑出對照數據",
+      "badge_text": "5 項基準 × 3 模型家族",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "納入 Anthropic 主力開發框架正面對",
+          "tag": "對手",
+          "metric": "13,955 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 與 CLI",
+          "sub": "同場比拚 Codex、Gemini CLI 等工具",
+          "tag": "生態",
+          "metric": "1,167 Forks",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "開源框架陣容",
+          "sub": "涵蓋 OpenCode、Pi 與 DeepSeek",
+          "tag": "開源",
+          "metric": "共 7 套對比",
+          "icon": "github",
+          "trend": "neutral"
+        },
+        {
+          "label": "5 基準 3 家族",
+          "sub": "橫跨 5 項公開基準與 3 大前沿模型",
+          "tag": "規模",
+          "metric": "5 × 3 實測",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "直接拿硬數據說話",
+      "callout_body": "同場實測 7 套主流框架，基準與模型涵蓋夠全面。",
+      "code_lines": [
+        "# Benchmarks: 5 suites x 3 model families",
+        "# vs Claude Code, Codex, Gemini CLI",
+        "# vs OpenCode, Pi, DeepSeek Harness"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "結果滿震撼的：在每一組實測設定裡",
+        "FreeHand 分數都是最高、花費最低",
+        "平均速度也最快",
+        "這專案在 GitHub 拿到 13,955",
+        "顆星跟 1,167 個 Fork",
+        "開發者會買單，看中的就是這組數字"
+      ],
+      "spoken_clauses": [
+        "結果滿震撼的：在每一組實測設定裡",
+        "FreeHand分數都是最高、花費最低",
+        "平均速度也最快",
+        "這專案在GitHub拿到一萬三千九百五十五",
+        "顆星跟一千一百六十七個Fork",
+        "開發者會買單，看中的就是這組數字"
+      ],
+      "spoken_paragraph": "結果滿震撼的：在每一組實測設定裡，FreeHand分數都是最高、花費最低，平均速度也最快！這專案在GitHub拿到一萬三千九百五十五顆星跟一千一百六十七個Fork，開發者會買單，看中的就是這組數字。",
+      "visual_title": "每組設定皆最高分且最低花費",
+      "visual_subtitle": "平均速度最快，GitHub 獲 13,955 顆星認證",
+      "badge_text": "13,955 ★ / 1,167 F",
+      "nodes": [
+        {
+          "label": "實測分數最高",
+          "sub": "在每一組基準測試設定都拿到最高分",
+          "tag": "效能",
+          "metric": "全設定第 1",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "Token 成本最低",
+          "sub": "每組對照實驗裡平均花費全都最低",
+          "tag": "省錢",
+          "metric": "43 ★",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "平均速度最快",
+          "sub": "精簡呼叫流程讓整體完成時間最短",
+          "tag": "速度",
+          "metric": "17 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 社群星標",
+          "sub": "開源專案累積破萬星與上千 Fork 關注",
+          "tag": "熱度",
+          "metric": "13,955 ★",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三項指標全面領先",
+      "callout_body": "高分、低費又快速，正是開發者願意買單的主因。",
+      "code_lines": [
+        "# microsoft/FreeHand: 13,955 Stars, 1,167 Forks",
+        "# Highest score & lowest cost in every setting",
+        "# Fastest on average across 5 benchmarks"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "但我得先講句公道話",
+        "別急著把你原本的工具全刪掉",
+        "基準測試看的是模型在單純環境解題的極限",
+        "但我們每天上班顧大型專案",
+        "在意的從來不只分數",
+        "團隊開發規範、細緻的權限控管跟周邊外掛",
+        "這些一樣少不了"
+      ],
+      "spoken_clauses": [
+        "但我得先講句公道話",
+        "別急著把你原本的工具全刪掉",
+        "基準測試看的是模型在單純環境解題的極限",
+        "但我們每天上班顧大型專案",
+        "在意的從來不只分數",
+        "團隊開發規範、細緻的權限控管跟周邊外掛",
+        "這些一樣少不了"
+      ],
+      "spoken_paragraph": "但我得先講句公道話，別急著把你原本的工具全刪掉！基準測試看的是模型在單純環境解題的極限，但我們每天上班顧大型專案，在意的從來不只分數。團隊開發規範、細緻的權限控管跟周邊外掛，這些一樣少不了。",
+      "visual_title": "基準之外別忘了工程護城河",
+      "visual_subtitle": "大型專案日常開發仍需規範、權限與外掛生態",
+      "badge_text": "客觀實戰分工視角",
+      "nodes": [
+        {
+          "label": "跑分不等於日常",
+          "sub": "基準只測單純環境解題的極限表現",
+          "tag": "客觀",
+          "metric": "43 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "團隊開發規範",
+          "sub": "大型協作需要統一規則與交付標準",
+          "tag": "協作",
+          "metric": "17 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "細緻權限控管",
+          "sub": "正式專案仰賴分級審批與安全邊界",
+          "tag": "資安",
+          "metric": "20 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "成熟周邊外掛",
+          "sub": "既有工具鏈外掛生態仍能大幅省力",
+          "tag": "生態",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "別急著全刪舊工具",
+      "callout_body": "跑分看解題極限，上班顧大型專案更重團隊治理。",
+      "code_lines": [
+        "# Benchmark != Production Enterprise Workflow",
+        "# Keep: team conventions + fine-grained permissions",
+        "# Keep: mature plugin & MCP ecosystem"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "拿我主力在用的 Claude Code 來說",
+        "它的強項是工程護欄非常完整",
+        "像專案記憶檔 CLAUDE.md、各種 MCP 服務串接",
+        "加上細緻的指令審核與權限分級",
+        "團隊多人共用同一套系統時",
+        "規矩清楚才不會亂成一團"
+      ],
+      "spoken_clauses": [
+        "拿我主力在用的Claude Code來說",
+        "它的強項是工程護欄非常完整",
+        "像專案記憶檔Claude點MD、各種MCP服務串接",
+        "加上細緻的指令審核與權限分級",
+        "團隊多人共用同一套系統時",
+        "規矩清楚才不會亂成一團"
+      ],
+      "spoken_paragraph": "拿我主力在用的Claude Code來說，它的強項是工程護欄非常完整。像專案記憶檔Claude點MD、各種MCP服務串接，加上細緻的指令審核與權限分級，團隊多人共用同一套系統時，規矩清楚才不會亂成一團。",
+      "visual_title": "Claude Code 工程護欄優勢",
+      "visual_subtitle": "專案記憶、MCP 串接與權限分級適合團隊協作",
+      "badge_text": "主力開發框架",
+      "nodes": [
+        {
+          "label": "CLAUDE.md 記憶",
+          "sub": "統一團隊編碼規範與專案背景脈絡",
+          "tag": "記憶檔",
+          "metric": "17 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 服務串接",
+          "sub": "串連資料庫與外部系統工具鏈",
+          "tag": "擴充性",
+          "metric": "20 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "細緻指令審核",
+          "sub": "敏感操作前逐條確認並分級授權",
+          "tag": "安全性",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "多人團隊協作",
+          "sub": "同一套規則共用避免改動失控",
+          "tag": "協作",
+          "metric": "9 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "團隊規矩清晰",
+      "callout_body": "完整護欄讓多人協作同一專案不易出錯",
+      "code_lines": [
+        "cat CLAUDE.md",
+        "claude mcp list",
+        "claude --permission-mode default"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那 Codex 呢",
+        "它在沙盒隔離跟雲端非同步跑任務這塊很順手",
+        "尤其適合把明確的修補需求丟進背景讓它自己跑",
+        "完成後直接開 PR 等你審",
+        "如果你本來就在用訂閱制額度",
+        "搭 Claude Code 做日常開發其實非常穩"
+      ],
+      "spoken_clauses": [
+        "那Codex呢",
+        "它在沙盒隔離跟雲端非同步跑任務這塊很順手",
+        "尤其適合把明確的修補需求丟進背景讓它自己跑",
+        "完成後直接開PR等你審",
+        "如果你本來就在用訂閱制額度",
+        "搭Claude Code做日常開發其實非常穩"
+      ],
+      "spoken_paragraph": "那Codex呢？它在沙盒隔離跟雲端非同步跑任務這塊很順手，尤其適合把明確的修補需求丟進背景讓它自己跑，完成後直接開PR等你審。如果你本來就在用訂閱制額度，搭Claude Code做日常開發其實非常穩。",
+      "visual_title": "Codex 雲端非同步開發定位",
+      "visual_subtitle": "沙盒隔離背景執行修補，完成直接開 PR 審核",
+      "badge_text": "訂閱制日常主力",
+      "nodes": [
+        {
+          "label": "雲端沙盒隔離",
+          "sub": "獨立環境執行不影響本機開發檔案",
+          "tag": "隔離",
+          "metric": "20 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "背景非同步跑",
+          "sub": "丟進明確修補需求讓模型自行推進",
+          "tag": "非同步",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "自動開啟 PR",
+          "sub": "完成修補直接提交等待人工審查",
+          "tag": "交付",
+          "metric": "9 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "訂閱額度搭配",
+          "sub": "與 Claude Code 互補穩定扛日常開發",
+          "tag": "成本",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "背景自動開 PR",
+      "callout_body": "明確修補交給雲端沙盒，搭配訂閱制最省心",
+      "code_lines": [
+        "codex exec --sandbox workspace-write",
+        "gh pr list --state open"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "換個比喻就很清楚：Claude Code",
+        "跟 Codex 像配備齊全的休旅車",
+        "安全輔助跟車隊管理全到位",
+        "FreeHand 則像拆掉多餘配重的輕量賽車",
+        "少了框架阻力，油門一踩全看頂尖模型引擎的純實力"
+      ],
+      "spoken_clauses": [
+        "換個比喻就很清楚：Claude Code",
+        "跟Codex像配備齊全的休旅車",
+        "安全輔助跟車隊管理全到位",
+        "FreeHand則像拆掉多餘配重的輕量賽車",
+        "少了框架阻力，油門一踩全看頂尖模型引擎的純實力"
+      ],
+      "spoken_paragraph": "換個比喻就很清楚：Claude Code跟Codex像配備齊全的休旅車，安全輔助跟車隊管理全到位。FreeHand則像拆掉多餘配重的輕量賽車，少了框架阻力，油門一踩全看頂尖模型引擎的純實力！",
+      "visual_title": "全配休旅車對決輕量賽車",
+      "visual_subtitle": "安全輔助齊全的大框架，對比零阻力的極簡賽車",
+      "badge_text": "工具定位比喻",
+      "nodes": [
+        {
+          "label": "Claude Code 全配",
+          "sub": "安全護欄與規則齊備如高階休旅車",
+          "tag": "全能",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 團隊車隊",
+          "sub": "雲端任務調度與審查流程全數到位",
+          "tag": "穩定",
+          "metric": "9 ★",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "FreeHand 賽車",
+          "sub": "拆除多餘配重只看頂尖模型純實力",
+          "tag": "極簡",
+          "metric": "1 Forks",
+          "icon": "microsoft",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "減重釋放算力",
+      "callout_body": "拆掉多餘框架配重，讓頂尖模型全速發揮實力",
+      "code_lines": [
+        "freehand                  # interactive session in this director",
+        "freehand web              # the same sessions in a browser windo"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "費用跟模型選擇也有個前提",
+        "FreeHand 走 API 按量計費",
+        "而且很吃模型本身的智商",
+        "你配頂尖模型，省掉框架雜訊後單次任務真的又快又省",
+        "但若拿便宜弱模型來跑",
+        "沒了固定步驟保護",
+        "反而容易在終端裡打轉"
+      ],
+      "spoken_clauses": [
+        "費用跟模型選擇也有個前提",
+        "FreeHand走API按量計費",
+        "而且很吃模型本身的智商",
+        "你配頂尖模型，省掉框架雜訊後單次任務真的又快又省",
+        "但若拿便宜弱模型來跑",
+        "沒了固定步驟保護",
+        "反而容易在終端裡打轉"
+      ],
+      "spoken_paragraph": "費用跟模型選擇也有個前提。FreeHand走API按量計費，而且很吃模型本身的智商。你配頂尖模型，省掉框架雜訊後單次任務真的又快又省。但若拿便宜弱模型來跑，沒了固定步驟保護，反而容易在終端裡打轉。",
+      "visual_title": "API 計費與模型智商門檻",
+      "visual_subtitle": "極簡框架極度依賴頂尖模型，弱模型反而易卡住",
+      "badge_text": "成本與選模前提",
+      "nodes": [
+        {
+          "label": "API 按量計費",
+          "sub": "依實際消耗 Token 透明計算每次成本",
+          "tag": "計費",
+          "metric": "9 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "高階模型紅利",
+          "sub": "減少框架雜訊讓強模型直攻終點",
+          "tag": "效率",
+          "metric": "1 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "弱模型易打轉",
+          "sub": "失去預設步驟護欄容易在終端迷路",
+          "tag": "限制",
+          "metric": "13,955 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "選模核心門檻",
+          "sub": "極簡設計必須搭配前緣模型引擎",
+          "tag": "前提",
+          "metric": "1,167 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "強模才省錢",
+      "callout_body": "配頂尖模型又快又省，弱模型缺護欄容易打轉",
+      "code_lines": [
+        "/model",
+        "pip install freehand-ai"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 對比",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我現在的日常混搭法非常單純",
+        "主力開發、跨模組改動跟需要團隊規範的工作",
+        "交給 Claude Code 或 Codex 穩穩推進",
+        "遇到難纏的除錯、單一模組重構或快速寫測試",
+        "就直接開 FreeHand 讓強模型自由發揮"
+      ],
+      "spoken_clauses": [
+        "所以我現在的日常混搭法非常單純",
+        "主力開發、跨模組改動跟需要團隊規範的工作",
+        "交給Claude Code或Codex穩穩推進",
+        "遇到難纏的除錯、單一模組重構或快速寫測試",
+        "就直接開FreeHand讓強模型自由發揮"
+      ],
+      "spoken_paragraph": "所以我現在的日常混搭法非常單純：主力開發、跨模組改動跟需要團隊規範的工作，交給Claude Code或Codex穩穩推進。遇到難纏的除錯、單一模組重構或快速寫測試，就直接開FreeHand讓強模型自由發揮！",
+      "visual_title": "實戰工具日常混搭分工法",
+      "visual_subtitle": "主力架構靠完整框架，除錯重構切 FreeHand 衝刺",
+      "badge_text": "第一手混搭策略",
+      "nodes": [
+        {
+          "label": "主力跨模組開發",
+          "sub": "需長期規範與護欄交給 Claude Code",
+          "tag": "主力",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "背景修補協作",
+          "sub": "明確規格與團隊審查交給 Codex 處理",
+          "tag": "協作",
+          "metric": "13,955 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "難纏問題除錯",
+          "sub": "開啟 FreeHand 讓強模型自主查線索",
+          "tag": "突破",
+          "metric": "1,167 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "單模組重構測試",
+          "sub": "獨立範圍改寫與補測試最能發揮速度",
+          "tag": "衝刺",
+          "metric": "43 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "依場景切換",
+      "callout_body": "大工程求穩、單點突破求快，兩邊互補不衝突",
+      "code_lines": [
+        "cd your/project",
+        "freehand                  # interactive session in this director"
+      ],
+      "pipeline_steps": [
+        "Bash 極簡設計哲",
+        "工單重構任務拆解",
+        "自主執行與測試防線",
+        "驗收證據與費用復盤",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for FreeHand, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "很多人看完跑分跟實測",
+        "第一時間就想把整套工作流砍掉重練",
+        "直接照搬極簡模式",
+        "但我這週實際操下來",
+        "真心建議你先踩一下煞車",
+        "工具越極簡，代表容錯空間越貼近真實環境",
+        "新手最容易一腳踩進三個經典雷區"
+      ],
+      "spoken_clauses": [
+        "很多人看完跑分跟實測",
+        "第一時間就想把整套工作流砍掉重練",
+        "直接照搬極簡模式",
+        "但我這週實際操下來",
+        "真心建議你先踩一下煞車",
+        "工具越極簡，代表容錯空間越貼近真實環境",
+        "新手最容易一腳踩進三個經典雷區"
+      ],
+      "spoken_paragraph": "很多人看完跑分跟實測，第一時間就想把整套工作流砍掉重練，直接照搬極簡模式。但我這週實際操下來，真心建議你先踩一下煞車！工具越極簡，代表容錯空間越貼近真實環境，新手最容易一腳踩進三個經典雷區。",
+      "visual_title": "切入極簡模式先踩煞車",
+      "visual_subtitle": "別急著砍掉既有工作流，先避開新手三大雷區",
+      "badge_text": "實測踩坑預警",
+      "nodes": [
+        {
+          "label": "過度堆疊規則",
+          "sub": "把舊腳本整包貼回吃光寶貴上下文",
+          "tag": "誤區 1",
+          "metric": "13,955 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "規格衝突未解",
+          "sub": "新需求撞上舊程式例外卻沒定順序",
+          "tag": "誤區 2",
+          "metric": "1,167 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏驗證放手",
+          "sub": "未建測試與隔離就讓 Bash 自由執行",
+          "tag": "誤區 3",
+          "metric": "43 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "容錯貼近真實",
+      "callout_body": "工具越精簡越考驗基本功，貿然照搬容易出事",
+      "code_lines": [
+        "git status",
+        "git checkout -b exp/freehand-trial"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個誤區，就是一開始又手癢把規則寫得太重",
+        "不少人習慣把以前幾千字的規則檔",
+        "十幾道檢查流程整包貼進提示詞",
+        "結果你明明裝了 FreeHand",
+        "卻親手把它綁回老舊的僵化腳本",
+        "白白吃光上下文還限制模型判斷"
+      ],
+      "spoken_clauses": [
+        "第一個誤區，就是一開始又手癢把規則寫得太重",
+        "不少人習慣把以前幾千字的規則檔",
+        "十幾道檢查流程整包貼進提示詞",
+        "結果你明明裝了FreeHand",
+        "卻親手把它綁回老舊的僵化腳本",
+        "白白吃光上下文還限制模型判斷"
+      ],
+      "spoken_paragraph": "第一個誤區，就是一開始又手癢把規則寫得太重！不少人習慣把以前幾千字的規則檔、十幾道檢查流程整包貼進提示詞。結果你明明裝了FreeHand，卻親手把它綁回老舊的僵化腳本，白白吃光上下文還限制模型判斷。",
+      "visual_title": "誤區一：又把規則寫太重",
+      "visual_subtitle": "整包貼進千字舊規範，等於親手綁死極簡工具",
+      "badge_text": "誤區 1 / 3",
+      "nodes": [
+        {
+          "label": "千字規則整包貼",
+          "sub": "習慣性複製過去沉重提示詞進會話",
+          "tag": "習慣",
+          "metric": "1,167 Forks",
+          "icon": "notion",
+          "trend": "down"
+        },
+        {
+          "label": "白白吃光上下文",
+          "sub": "冗長指示佔用記憶壓縮真正推論空間",
+          "tag": "損耗",
+          "metric": "43 ★",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "綁回僵化腳本",
+          "sub": "親手剝奪強模型自主判斷的優勢",
+          "tag": "反效果",
+          "metric": "17 Forks",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "別自製舊牢籠",
+      "callout_body": "把十幾道檢查硬塞提示詞，只會吃光上下文",
+      "code_lines": [
+        "# Avoid pasting 3000-word legacy prompts",
+        "freehand"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "解方很簡單，記住減法原則",
+        "剛接手像客服工單這種重構任務時",
+        "先只交代目標",
+        "輸入資料位置跟必須通過的驗收條件就好",
+        "等它真的卡在某個專案特有習慣",
+        "你再補一句關鍵說明",
+        "把多餘廢話留給自己，別塞給模型"
+      ],
+      "spoken_clauses": [
+        "解方很簡單，記住減法原則",
+        "剛接手像客服工單這種重構任務時",
+        "先只交代目標",
+        "輸入資料位置跟必須通過的驗收條件就好",
+        "等它真的卡在某個專案特有習慣",
+        "你再補一句關鍵說明",
+        "把多餘廢話留給自己，別塞給模型"
+      ],
+      "spoken_paragraph": "解方很簡單，記住減法原則。剛接手像客服工單這種重構任務時，先只交代目標、輸入資料位置跟必須通過的驗收條件就好。等它真的卡在某個專案特有習慣，你再補一句關鍵說明，把多餘廢話留給自己，別塞給模型。",
+      "visual_title": "解方：提示詞減法原則",
+      "visual_subtitle": "先給目標、路徑與驗收標準，卡關再補關鍵一句",
+      "badge_text": "精簡下指令心法",
+      "nodes": [
+        {
+          "label": "只講核心目標",
+          "sub": "清楚定義客服工單重構要達成的結果",
+          "tag": "步驟 1",
+          "metric": "43 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "標明資料位置",
+          "sub": "直接給定輸入檔案路徑省去摸索",
+          "tag": "步驟 2",
+          "metric": "17 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定驗收條件",
+          "sub": "列出必須全數通過的測試與驗證標準",
+          "tag": "步驟 3",
+          "metric": "20 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "卡關再補說明",
+          "sub": "遇到專案特有習慣才補一句關鍵脈絡",
+          "tag": "步驟 4",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按需補充資訊",
+      "callout_body": "把廢話留給自己，只交代模型真正需要的邊界",
+      "code_lines": [
+        "Goal: refactor ticket router",
+        "Input: ./data/tickets_400.csv",
+        "Accept: pytest tests/ passes 100%"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261221_183002_gh_freehand/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個誤區",
+        "是新規格跟舊程式碼打架卻沒講清楚誰算數",
+        "像我們這次加了 3 條新派單規則",
+        "偏偏舊版 Python 裡",
+        "還藏著以前寫死的緊急工單例外",
+        "如果你沒先點出衝突時的優先順序",
+        "模型常常為了兩邊討好",
+        "改出一個四不像"
+      ],
+      "spoken_clauses": [
+        "第二個誤區",
+        "是新規格跟舊程式碼打架卻沒講清楚誰算數",
+        "像我們這次加了三條新派單規則",
+        "偏偏舊版Python裡",
+        "還藏著以前寫死的緊急工單例外",
+        "如果你沒先點出衝突時的優先順序",
+        "模型常常為了兩邊討好",
+        "改出一個四不像"
+      ],
+      "spoken_paragraph": "第二個誤區，是新規格跟舊程式碼打架卻沒講清楚誰算數！像我們這次加了三條新派單規則，偏偏舊版Python裡還藏著以前寫死的緊急工單例外。如果你沒先點出衝突時的優先順序，模型常常為了兩邊討好，改出一個四不像。",
+      "visual_title": "誤區二：新舊規格互相打架",
+      "visual_subtitle": "新增 3 條派單規則撞上舊例外，未定順序易寫壞",
+      "badge_text": "誤區 2 / 3",
+      "nodes": [
+        {
+          "label": "3 條新派單規則",
+          "sub": "本次重構要求導入的全新工單分流條件",
+          "tag": "新規格",
+          "metric": "3 條新規",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "舊版寫死例外",
+          "sub": "藏在舊 Python 檔裡的緊急工單特例",
+          "tag": "歷史債",
+          "metric": "20 ★",
+          "icon": "python",
+          "trend": "down"
+        },
+        {
+          "label": "兩邊討好四不像",
+          "sub": "未指定優先權導致模型硬湊矛盾邏輯",
+          "tag": "後果",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "優先順序必先定",
+      "callout_body": "沒講清楚誰算數，模型為了兩邊討好會改出四不像",
+      "code_lines": [
+        "grep -rn 'urgent' src/router.py",
+        "# New: 3 routing rules vs Legacy: hardcoded urgent exception"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "所以動手改碼前",
+        "一定要養成讓它先讀完舊檔",
+        "列出潛在衝突點的習慣",
+        "你可以直接請它用白話回報",
+        "哪幾條新規則會撞到舊 SLA 邏輯",
+        "等你在終端確認完取捨再放行寫碼",
+        "這一步多花 2 分鐘",
+        "後面少救 2 小時火"
+      ],
+      "spoken_clauses": [
+        "所以動手改碼前",
+        "一定要養成讓它先讀完舊檔",
+        "列出潛在衝突點的習慣",
+        "你可以直接請它用白話回報",
+        "哪幾條新規則會撞到舊SLA邏輯",
+        "等你在終端確認完取捨再放行寫碼",
+        "這一步多花兩分鐘",
+        "後面少救兩小時火"
+      ],
+      "spoken_paragraph": "所以動手改碼前，一定要養成讓它先讀完舊檔、列出潛在衝突點的習慣。你可以直接請它用白話回報：哪幾條新規則會撞到舊SLA邏輯？等你在終端確認完取捨再放行寫碼，這一步多花兩分鐘，後面少救兩小時火。",
+      "visual_title": "先列衝突點再放行改碼",
+      "visual_subtitle": "改前先請模型白話回報 SLA 衝突，省下 2 小時救火",
+      "badge_text": "多花 2 分鐘省 2 小時",
+      "nodes": [
+        {
+          "label": "先讀完舊程式碼",
+          "sub": "禁止直接改檔先完整掃描現有邏輯",
+          "tag": "盤點",
+          "metric": "20 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "白話回報衝突點",
+          "sub": "條列新規則與舊 SLA 邏輯相撞之處",
+          "tag": "對齊",
+          "metric": "2 分鐘確認",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "人工拍板再放行",
+          "sub": "明確決定取捨後才執行修改避免救火",
+          "tag": "防呆",
+          "metric": "省 2 小時",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "確認取捨再動手",
+      "callout_body": "先讀舊檔盤點潛在衝突，人工拍板後再讓它寫碼",
+      "code_lines": [
+        "Read legacy router.py first and list SLA conflicts.",
+        "Wait for confirmation before editing any file."
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個、也是最危險的誤區",
+        "就是連驗證機制都還沒建",
+        "就直接開全自動放手跑",
+        "別忘了 FreeHand 手上握著真實的 Bash 工具",
+        "它能改檔、跑腳本也能刪資料",
+        "如果沒有自動化測試跟隔離環境兜底",
+        "出事你根本來不及攔"
+      ],
+      "spoken_clauses": [
+        "第三個、也是最危險的誤區",
+        "就是連驗證機制都還沒建",
+        "就直接開全自動放手跑",
+        "別忘了FreeHand手上握著真實的Bash工具",
+        "它能改檔、跑腳本也能刪資料",
+        "如果沒有自動化測試跟隔離環境兜底",
+        "出事你根本來不及攔"
+      ],
+      "spoken_paragraph": "第三個、也是最危險的誤區，就是連驗證機制都還沒建，就直接開全自動放手跑！別忘了FreeHand手上握著真實的Bash工具，它能改檔、跑腳本也能刪資料。如果沒有自動化測試跟隔離環境兜底，出事你根本來不及攔。",
+      "visual_title": "誤區三：零驗證就開全自動",
+      "visual_subtitle": "FreeHand 握有真實 Bash 權限，缺隔離與測試極危險",
+      "badge_text": "誤區 3 / 3（最高風險）",
+      "nodes": [
+        {
+          "label": "真實 Bash 權限",
+          "sub": "能直接改檔執行腳本甚至刪除資料",
+          "tag": "高權限",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏自動化測試",
+          "sub": "沒有程式化驗收標準無法即時抓錯",
+          "tag": "缺口",
+          "metric": "9 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "缺少隔離環境",
+          "sub": "直接在正式工作目錄操作風險極高",
+          "tag": "危險",
+          "metric": "1 Forks",
+          "icon": "docker",
+          "trend": "down"
+        },
+        {
+          "label": "出事來不及攔截",
+          "sub": "全自動高速執行下人工反應跟不上",
+          "tag": "後果",
+          "metric": "13,955 ★",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "真實 Bash 不可輕忽",
+      "callout_body": "沒有測試與隔離兜底，模型刪改資料根本攔不住",
+      "code_lines": [
+        "# FreeHand executes real shell commands",
+        "# Always run inside isolated branch or container"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "安全設定其實不難",
+        "照三件事做就穩了：第一",
+        "永遠在獨立的 Git 分支",
+        "複製出來的資料夾或容器裡跑",
+        "別對正式主機開火",
+        "第二，像這集一樣拿脫敏過的 400 筆樣本測試",
+        "絕不丟真實客戶個資",
+        "第三，API 金鑰先設好消費上限"
+      ],
+      "spoken_clauses": [
+        "安全設定其實不難",
+        "照三件事做就穩了：第一",
+        "永遠在獨立的Git分支",
+        "複製出來的資料夾或容器裡跑",
+        "別對正式主機開火",
+        "第二，像這集一樣拿脫敏過的四百筆樣本測試",
+        "絕不丟真實客戶個資",
+        "第三，API金鑰先設好消費上限"
+      ],
+      "spoken_paragraph": "安全設定其實不難，照三件事做就穩了：第一，永遠在獨立的Git分支、複製出來的資料夾或容器裡跑，別對正式主機開火。第二，像這集一樣拿脫敏過的四百筆樣本測試，絕不丟真實客戶個資。第三，API金鑰先設好消費上限！",
+      "visual_title": "極簡工具三道必設安全鎖",
+      "visual_subtitle": "環境隔離、400 筆脫敏樣本與 API 額度上限一次到位",
+      "badge_text": "三道防線",
+      "nodes": [
+        {
+          "label": "Git 分支與容器",
+          "sub": "獨立分支或容器執行絕不碰正式主機",
+          "tag": "防線 1",
+          "metric": "9 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "400 筆脫敏樣本",
+          "sub": "改用去識別化資料絕不餵真實個資",
+          "tag": "防線 2",
+          "metric": "400 筆樣本",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "API 消費上限",
+          "sub": "金鑰先設硬性預算上限避免帳單失控",
+          "tag": "防線 3",
+          "metric": "13,955 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隔離脫敏加限額",
+      "callout_body": "扣緊環境、資料與預算三道鎖，實測完全無後顧之憂",
+      "code_lines": [
+        "git checkout -b sandbox/ticket-refactor",
+        "cp data/sanitized_400.csv ./sandbox/",
+        "# Set hard monthly budget cap on API key"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手照抄三大誤區",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "這三個坑說穿了都在提醒同一件事",
+        "極簡不等於放生",
+        "減少無效的流程束縛",
+        "同時把資料隔離",
+        "規格確認跟測試防線這三把鎖扣緊",
+        "你才拿得到高速跟低價的紅利",
+        "接下來最後一章",
+        "我把明天就能照抄的導入清單整理給你"
+      ],
+      "spoken_clauses": [
+        "這三個坑說穿了都在提醒同一件事",
+        "極簡不等於放生",
+        "減少無效的流程束縛",
+        "同時把資料隔離",
+        "規格確認跟測試防線這三把鎖扣緊",
+        "你才拿得到高速跟低價的紅利",
+        "接下來最後一章",
+        "我把明天就能照抄的導入清單整理給你"
+      ],
+      "spoken_paragraph": "這三個坑說穿了都在提醒同一件事：極簡不等於放生！減少無效的流程束縛，同時把資料隔離、規格確認跟測試防線這三把鎖扣緊，你才拿得到高速跟低價的紅利。接下來最後一章，我把明天就能照抄的導入清單整理給你。",
+      "visual_title": "極簡不等於放生：三鎖齊扣",
+      "visual_subtitle": "拿掉無效束縛，靠隔離、規格與測試穩拿高速低價紅利",
+      "badge_text": "避坑總結",
+      "nodes": [
+        {
+          "label": "移除無效束縛",
+          "sub": "拿掉冗長死板流程讓強模型高速推進",
+          "tag": "減法",
+          "metric": "1 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "資料環境隔離",
+          "sub": "獨立分支與脫敏資料守住底層安全",
+          "tag": "第一把鎖",
+          "metric": "13,955 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "規格衝突確認",
+          "sub": "改碼前先對齊新舊規則優先順序",
+          "tag": "第二把鎖",
+          "metric": "1,167 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "自動化測試兜底",
+          "sub": "讓程式化驗證確保每次修改都可靠",
+          "tag": "第三把鎖",
+          "metric": "43 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "省規則不省防線",
+      "callout_body": "扣緊三把安全鎖，才能安心吃下極簡工具的速度紅利",
+      "code_lines": [
+        "# Minimal harness != Zero guardrails",
+        "# Isolate -> Align Specs -> Run Tests"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "很多朋友看完工具評測會焦慮",
+        "覺得好像明天就得把整個工作全部交給 AI 接管",
+        "其實完全不用，導入極簡 Agent 就像帶新進同事上手",
+        "你不會第一天就把公司金鑰全交出去",
+        "而是順著信任階梯",
+        "一階一階放大授權範圍"
+      ],
+      "spoken_clauses": [
+        "很多朋友看完工具評測會焦慮",
+        "覺得好像明天就得把整個工作全部交給AI接管",
+        "其實完全不用，導入極簡Agent就像帶新進同事上手",
+        "你不會第一天就把公司金鑰全交出去",
+        "而是順著信任階梯",
+        "一階一階放大授權範圍"
+      ],
+      "spoken_paragraph": "很多朋友看完工具評測會焦慮，覺得好像明天就得把整個工作全部交給AI接管。其實完全不用！導入極簡Agent就像帶新進同事上手，你不會第一天就把公司金鑰全交出去，而是順著信任階梯，一階一階放大授權範圍。",
+      "visual_title": "導入極簡 Agent 信任階梯",
+      "visual_subtitle": "像帶新進同事上手，分四階逐步放大授權不焦慮",
+      "badge_text": "四階漸進授權",
+      "nodes": [
+        {
+          "label": "一階只讀診斷",
+          "sub": "只查舊檔與日誌完全不準動手改碼",
+          "tag": "Step 1",
+          "metric": "13,955 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "二階補寫測試",
+          "sub": "用脫敏樣本先寫好自動化驗收護欄",
+          "tag": "Step 2",
+          "metric": "1,167 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "三階小幅重構",
+          "sub": "切分支改到綠燈並用 /model 查帳",
+          "tag": "Step 3",
+          "metric": "43 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "四階日常混搭",
+          "sub": "與主力工具分工衝刺關鍵除錯任務",
+          "tag": "Step 4",
+          "metric": "17 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "逐步放大權限",
+      "callout_body": "不必第一天交出全部金鑰，按階段建立真實手感",
+      "code_lines": [
+        "# Stage 1: Read-only -> Stage 2: Write Tests",
+        "# Stage 3: Scoped Refactor -> Stage 4: Daily Mix"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一階，從只讀不改的診斷任務開始",
+        "明天你找一個自己頭大的舊程式或報錯日誌",
+        "用 pip install freehand-ai",
+        "裝好後開進資料夾",
+        "只讓它讀檔案、查問題根源跟畫出資料流",
+        "完全不準改檔，先感受它自己找線索的能力"
+      ],
+      "spoken_clauses": [
+        "第一階，從只讀不改的診斷任務開始",
+        "明天你找一個自己頭大的舊程式或報錯日誌",
+        "用pip install freehand ai",
+        "裝好後開進資料夾",
+        "只讓它讀檔案、查問題根源跟畫出資料流",
+        "完全不準改檔，先感受它自己找線索的能力"
+      ],
+      "spoken_paragraph": "第一階，從只讀不改的診斷任務開始。明天你找一個自己頭大的舊程式或報錯日誌，用pip install freehand ai裝好後開進資料夾，只讓它讀檔案、查問題根源跟畫出資料流。完全不準改檔，先感受它自己找線索的能力。",
+      "visual_title": "第一階：只讀不改問題診斷",
+      "visual_subtitle": "裝好 FreeHand 進舊專案只查日誌與資料流，零風險上手",
+      "badge_text": "信任階梯 1 / 4",
+      "nodes": [
+        {
+          "label": "一鍵安裝啟動",
+          "sub": "用 pip install freehand-ai 進目標",
+          "tag": "安裝",
+          "metric": "1 條指令",
+          "icon": "python",
+          "trend": "up"
+        },
+        {
+          "label": "只讀不準改檔",
+          "sub": "鎖死唯讀邊界安心投入舊程式與日誌",
+          "tag": "邊界",
+          "metric": "43 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "查根源畫資料流",
+          "sub": "實測模型自主翻檔案找線索的推論力",
+          "tag": "驗證",
+          "metric": "17 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先看自主查線索",
+      "callout_body": "嚴格禁止改檔，專心觀察模型如何自己定位病灶",
+      "code_lines": [
+        "pip install freehand-ai",
+        "cd your/legacy-project",
+        "freehand"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二階，讓它先幫你補自動化測試",
+        "拿一份脫敏過的小型樣本資料",
+        "請它把現有邏輯跟你想改的 2",
+        "到 3 條新規則寫成測試腳本",
+        "只要測試能穩定重現問題",
+        "你就等於先築好了護欄",
+        "這一步幾乎沒有破壞正式程式的風險"
+      ],
+      "spoken_clauses": [
+        "第二階，讓它先幫你補自動化測試",
+        "拿一份脫敏過的小型樣本資料",
+        "請它把現有邏輯跟你想改的兩",
+        "到三條新規則寫成測試腳本",
+        "只要測試能穩定重現問題",
+        "你就等於先築好了護欄",
+        "這一步幾乎沒有破壞正式程式的風險"
+      ],
+      "spoken_paragraph": "第二階，讓它先幫你補自動化測試。拿一份脫敏過的小型樣本資料，請它把現有邏輯跟你想改的兩到三條新規則寫成測試腳本。只要測試能穩定重現問題，你就等於先築好了護欄，這一步幾乎沒有破壞正式程式的風險。",
+      "visual_title": "第二階：先補齊自動化測試",
+      "visual_subtitle": "用小型脫敏樣本把 2 到 3 條新規寫成腳本，先築護欄",
+      "badge_text": "信任階梯 2 / 4",
+      "nodes": [
+        {
+          "label": "小型脫敏樣本",
+          "sub": "準備乾淨測試資料保護真實環境安全",
+          "tag": "輸入",
+          "metric": "43 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "轉寫測試腳本",
+          "sub": "將現有邏輯與 2 到 3 條新規寫成測試",
+          "tag": "護欄",
+          "metric": "2～3 條新規",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "穩定重現問題",
+          "sub": "先確認紅燈可重現幾乎無破壞主程式風",
+          "tag": "低風險",
+          "metric": "20 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先築好驗收護欄",
+      "callout_body": "測試能穩定重現問題後，後續改碼才有安全底氣",
+      "code_lines": [
+        "freehand",
+        "pytest tests/test_new_rules.py -v"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三階，才真正放手做小範圍重構",
+        "切好獨立 Git 分支",
+        "讓 FreeHand 改到全部測試變綠燈",
+        "接著馬上打 /model 看這一輪到底花多少錢",
+        "順便核對差異報告",
+        "跑順個 3 次",
+        "你對它的脾氣跟成本就會有非常真實的手感"
+      ],
+      "spoken_clauses": [
+        "第三階，才真正放手做小範圍重構",
+        "切好獨立Git分支",
+        "讓FreeHand改到全部測試變綠燈",
+        "接著馬上打、model看這一輪到底花多少錢",
+        "順便核對差異報告",
+        "跑順個三次",
+        "你對它的脾氣跟成本就會有非常真實的手感"
+      ],
+      "spoken_paragraph": "第三階，才真正放手做小範圍重構。切好獨立Git分支，讓FreeHand改到全部測試變綠燈，接著馬上打、model看這一輪到底花多少錢？順便核對差異報告。跑順個三次，你對它的脾氣跟成本就會有非常真實的手感！",
+      "visual_title": "第三階：獨立分支小範圍重構",
+      "visual_subtitle": "改到測試全綠燈後打 /model 查花費，跑順 3 次建手感",
+      "badge_text": "信任階梯 3 / 4",
+      "nodes": [
+        {
+          "label": "切獨立 Git 分支",
+          "sub": "把重構範圍鎖定在可隨時回滾的分支",
+          "tag": "隔離",
+          "metric": "17 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "改到測試全綠燈",
+          "sub": "讓 FreeHand 自主迭代直到驗收全過",
+          "tag": "迭代",
+          "metric": "100% 通過",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "model 核對花費",
+          "sub": "當場查看單輪任務實際 API 消耗金額",
+          "tag": "帳單",
+          "metric": "0 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "跑順 3 次建手感",
+          "sub": "同步檢視差異報告快速摸清工具脾氣",
+          "tag": "實證",
+          "metric": "3 輪練習",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看綠燈也看帳單",
+      "callout_body": "每次重構同步核對差異與 /model 成本，3 輪就摸透",
+      "code_lines": [
+        "git checkout -b refactor/module-a",
+        "/model",
+        "git diff --stat"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第四階，把它自然融進你原本的工具箱",
+        "主力專案照舊用 Claude Code",
+        "或 Codex 顧結構",
+        "遇到卡關除錯或獨立模組重構",
+        "就切 FreeHand 衝刺",
+        "被打斷也能靠 freehand -c 無縫接回來"
+      ],
+      "spoken_clauses": [
+        "第四階，把它自然融進你原本的工具箱",
+        "主力專案照舊用Claude Code",
+        "或Codex顧結構",
+        "遇到卡關除錯或獨立模組重構",
+        "就切FreeHand衝刺",
+        "被打斷也能靠freehand -c無縫接回來"
+      ],
+      "spoken_paragraph": "第四階，把它自然融進你原本的工具箱。主力專案照舊用Claude Code或Codex顧結構，遇到卡關除錯或獨立模組重構，就切FreeHand衝刺，被打斷也能靠freehand -c無縫接回來。",
+      "visual_title": "第四階：自然融入日常工具箱",
+      "visual_subtitle": "主力顧結構、單點切 FreeHand，中斷用 freehand -c 續跑",
+      "badge_text": "信任階梯 4 / 4",
+      "nodes": [
+        {
+          "label": "Claude Code 主力",
+          "sub": "繼續負責大型專案結構與團隊規範",
+          "tag": "主架構",
+          "metric": "20 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 雲端分工",
+          "sub": "承接背景非同步修補與標準 PR 審查",
+          "tag": "協作",
+          "metric": "0 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "FreeHand 衝刺",
+          "sub": "專攻棘手除錯與獨立模組高速重構",
+          "tag": "突擊",
+          "metric": "9 ★",
+          "icon": "microsoft",
+          "trend": "up"
+        },
+        {
+          "label": "freehand -c 續接",
+          "sub": "工作被打斷也能一鍵接回上次會話進度",
+          "tag": "續航",
+          "metric": "1 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "中斷無縫接回",
+      "callout_body": "各司其職不互搶工作，用 freehand -c 隨時接續進度",
+      "code_lines": [
+        "freehand -c               # continue the last session here",
+        "freehand web              # the same sessions in a browser windo"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "我自己測完 FreeHand 最大的感觸是",
+        "隨著模型越變越強",
+        "我們寫給 AI 的流程真的該從控制轉成放手",
+        "把精力花在定義清楚問題",
+        "準備好驗證測試跟控管成本",
+        "往往比幫它寫滿 50 條死規定更有回報"
+      ],
+      "spoken_clauses": [
+        "我自己測完FreeHand最大的感觸是",
+        "隨著模型越變越強",
+        "我們寫給AI的流程真的該從控制轉成放手",
+        "把精力花在定義清楚問題",
+        "準備好驗證測試跟控管成本",
+        "往往比幫它寫滿五十條死規定更有回報"
+      ],
+      "spoken_paragraph": "我自己測完FreeHand最大的感觸是，隨著模型越變越強，我們寫給AI的流程真的該從控制轉成放手。把精力花在定義清楚問題、準備好驗證測試跟控管成本，往往比幫它寫滿五十條死規定更有回報。",
+      "visual_title": "模型越強，流程越該放手",
+      "visual_subtitle": "與其寫滿 50 條死規定，不如把精力花在定義與測試",
+      "badge_text": "實測核心洞察",
+      "nodes": [
+        {
+          "label": "淘汰 50 條死規定",
+          "sub": "減少僵化微管理別再替強模型綁手腳",
+          "tag": "減法",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "清楚定義問題",
+          "sub": "把精力留給釐清需求目標與衝突邊界",
+          "tag": "高槓桿",
+          "metric": "9 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "備好驗證測試",
+          "sub": "靠自動化測試把關品質取代人工盯場",
+          "tag": "防線",
+          "metric": "1 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "做好成本控管",
+          "sub": "設好額度上限並定期核對單輪花費",
+          "tag": "治理",
+          "metric": "13,955 ★",
+          "icon": "dollar",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從控制轉向賦權",
+      "callout_body": "把力氣投資在問題邊界、測試驗證與成本控管",
+      "code_lines": [
+        "# As models grow stronger,",
+        "# the best harness is the one that decides the least."
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "那今天也想問問大家：你現在用 AI 寫程式",
+        "比較習慣規則寫滿的完整框架",
+        "還是願意試試只留 1 個 Bash 的極簡路線",
+        "如果明天就要拿 FreeHand 實測",
+        "你最想先丟哪一個卡關任務給它",
+        "歡迎在底下留言跟我分享"
+      ],
+      "spoken_clauses": [
+        "那今天也想問問大家：你現在用AI寫程式",
+        "比較習慣規則寫滿的完整框架",
+        "還是願意試試只留一個Bash的極簡路線",
+        "如果明天就要拿FreeHand實測",
+        "你最想先丟哪一個卡關任務給它",
+        "歡迎在底下留言跟我分享"
+      ],
+      "spoken_paragraph": "那今天也想問問大家：你現在用AI寫程式，比較習慣規則寫滿的完整框架，還是願意試試只留一個Bash的極簡路線？如果明天就要拿FreeHand實測，你最想先丟哪一個卡關任務給它？歡迎在底下留言跟我分享！",
+      "visual_title": "留言互動：你選哪種路線？",
+      "visual_subtitle": "完整護欄框架對決單一 Bash 極簡派，明天想先測哪題",
+      "badge_text": "觀眾留言討論",
+      "nodes": [
+        {
+          "label": "完整規則框架派",
+          "sub": "偏好護欄齊全、權限與規範明確的體驗",
+          "tag": "路線 A",
+          "metric": "9 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "單一 Bash 極簡派",
+          "sub": "願意交由前緣模型自主決策換取速度",
+          "tag": "路線 B",
+          "metric": "1 個 Bash",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "明日實測卡關題",
+          "sub": "留言分享你最想先丟給 FreeHand 的難",
+          "tag": "互動",
+          "metric": "13,955 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分享你的實戰題",
+      "callout_body": "留言聊聊你習慣的框架，以及最想丟給 FreeHand 的任務",
+      "code_lines": [
+        "pip install freehand-ai",
+        "freehand"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for FreeHand, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "AI 信任階梯行動清單",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想跟每天都在實測 Claude Code",
+        "跟開源 Agent 的朋友交流工作流",
+        "歡迎來資訊欄的 Skool AI 實戰營社群",
+        "裡面有這集指令跟範例",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想跟每天都在實測Claude Code",
+        "跟開源Agent的朋友交流工作流",
+        "歡迎來資訊欄的Skool AI實戰營社群",
+        "裡面有這集指令跟範例",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想跟每天都在實測Claude Code跟開源Agent的朋友交流工作流，歡迎來資訊欄的Skool AI實戰營社群，裡面有這集指令跟範例。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "Skool AI 實戰營社群見",
+      "visual_subtitle": "領取本集完整指令範例，一起實測開源 Agent 工作流",
+      "badge_text": "社群與訂閱",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "與高頻實測 Claude Code 的夥伴交流",
+          "tag": "社群",
+          "metric": "1 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "本集指令與範例",
+          "sub": "整理好 FreeHand 指令與測試腳本直接",
+          "tag": "資源",
+          "metric": "13,955 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱加分享",
+          "sub": "支援頻道持續帶來第一手實證評測影片",
+          "tag": "支援",
+          "metric": "1,167 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "領取範例一起練",
+      "callout_body": "按讚訂閱加分享，持續帶你第一線實測最新工具",
+      "code_lines": [
+        "pip install freehand-ai",
+        "freehand -c"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "微軟 FreeHand 實測：只留 Bash 更省更快？ #Shorts",
+  "short_hook_banner": "極簡AI實測",
+  "short_cta_target_title": "FreeHand 實測拆解：微軟極簡 Agent 為何更省更快？",
+  "short_description": "微軟開源 FreeHand 只留 1 個 Bash 工具與 200 字說明，在 5 項基準測試比 Claude Code 跟 Codex 更省更快。這支短片快速拆解極簡 AI Agent 邏輯、實戰分工與避坑重點！",
+  "short_hashtags": [
+    "#FreeHand",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你平常讓 AI 跑任務時，習慣把流程一步步寫死，還是像 FreeHand 這樣放手讓模型自己決定？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "終端敲 freehand 啟動",
+        "免寫繁雜設定檔",
+        "馬上省下 1 小時"
+      ],
+      "spoken_clauses": [
+        "終端敲freehand啟動",
+        "免寫繁雜設定檔",
+        "馬上省下一小時"
+      ],
+      "spoken_paragraph": "終端敲freehand啟動，免寫繁雜設定檔，馬上省下一小時！",
+      "headline": "一行啟動極簡代理",
+      "sub_caption": "免寫繁雜設定，終端一鍵啟動",
+      "highlight_badge": "指令直切",
+      "nodes": [
+        {
+          "label": "freehand",
+          "sub": "免流程檔一鍵接管終端",
+          "tag": "CLI",
+          "metric": "13,955 ★",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "極簡規範",
+          "sub": "單一工具加 200 字規範",
+          "tag": "核心",
+          "metric": "13,955 ★",
+          "icon": "zap",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "pip install freehand-ai",
+        "cd your/project",
+        "freehand"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "stocks",
+      "clauses": [
+        "微軟 FreeHand 破 13,955 顆星",
+        "只留 1 個工具"
+      ],
+      "spoken_clauses": [
+        "微軟FreeHand破一萬三千九百五十五顆星",
+        "只留一個工具"
+      ],
+      "spoken_paragraph": "微軟FreeHand破一萬三千九百五十五顆星，只留一個工具！",
+      "headline": "微軟開源極簡設計",
+      "sub_caption": "13,955 顆星的極簡框架",
+      "highlight_badge": "13,955 ★",
+      "nodes": [
+        {
+          "label": "FreeHand",
+          "sub": "微軟開源極簡代理框架",
+          "tag": "開源",
+          "metric": "1,167 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "單一工具",
+          "sub": "只靠 1 個 Bash 搞定操作",
+          "tag": "Bash",
+          "metric": "1,167 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "1. Bash 極簡哲學",
+        "2. 客服工單與 SLA 重構實戰",
+        "3. Claude Code / Codex 橫向對比"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "就像請來資深主廚",
+        "別硬塞 50 條照表步驟",
+        "給把好刀反而出菜更快"
+      ],
+      "spoken_clauses": [
+        "就像請來資深主廚",
+        "別硬塞五十條照表步驟",
+        "給把好刀反而出菜更快"
+      ],
+      "spoken_paragraph": "就像請來資深主廚，別硬塞五十條照表步驟，給把好刀反而出菜更快！",
+      "headline": "放手比管死更強",
+      "sub_caption": "模型越強，框架越該少幹預",
+      "highlight_badge": "核心理念",
+      "nodes": [
+        {
+          "label": "傳統重框",
+          "sub": "塞滿固定步驟反而綁手",
+          "tag": "受限",
+          "metric": "43 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "極簡授權",
+          "sub": "給好刀與計費錶自己解題",
+          "tag": "高效",
+          "metric": "43 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "rg 'sla_deadline' src/",
+        "git log -n 5 --oneline",
+        "pytest tests/test_routing.py"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "我拿舊版 Python 跟 400 筆工單實測",
+        "請它重構派單規則"
+      ],
+      "spoken_clauses": [
+        "我拿舊版Python跟四百筆工單實測",
+        "請它重構派單規則"
+      ],
+      "spoken_paragraph": "我拿舊版Python跟四百筆工單實測，請它重構派單規則！",
+      "headline": "400 筆工單實測",
+      "sub_caption": "舊程式直接導入 3 條新規則",
+      "highlight_badge": "真實案例",
+      "nodes": [
+        {
+          "label": "400 筆工單",
+          "sub": "脫敏樣本搭配舊 Python",
+          "tag": "輸入",
+          "metric": "17 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "3 條新規則",
+          "sub": "重構工單分流與 SLA 告警",
+          "tag": "目標",
+          "metric": "17 Forks",
+          "icon": "zap",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "python -c 'import json; ...' # scan 400 tickets",
+        "missing_tier: 17 | mixed_timestamp: 9"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "它自己切獨立分支、寫測試防線",
+        "卡在時區錯誤還會讀日誌自動修好"
+      ],
+      "spoken_clauses": [
+        "它自己切獨立分支、寫測試防線",
+        "卡在時區錯誤還會讀日誌自動修好"
+      ],
+      "spoken_paragraph": "它自己切獨立分支、寫測試防線，卡在時區錯誤還會讀日誌自動修好！",
+      "headline": "自主排錯配測試",
+      "sub_caption": "讀錯誤日誌再補回歸測試",
+      "highlight_badge": "測試防線",
+      "nodes": [
+        {
+          "label": "獨立分支",
+          "sub": "隔離修改不弄壞主程式",
+          "tag": "安全",
+          "metric": "20 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "自動復盤",
+          "sub": "自己查日誌補測試過關",
+          "tag": "驗證",
+          "metric": "20 ★",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "pytest tests/test_dedup_24h.py",
+        "FAILED test_midnight_timezone_offset",
+        "AssertionError: merged_count 3 != 4"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "跑完打 /model 馬上盯費用跟閘道價格",
+        "連測試證據都幫你整理好"
+      ],
+      "spoken_clauses": [
+        "跑完打、model馬上盯費用跟閘道價格",
+        "連測試證據都幫你整理好"
+      ],
+      "spoken_paragraph": "跑完打、model馬上盯費用跟閘道價格，連測試證據都幫你整理好！",
+      "headline": "費用與證據透明",
+      "sub_caption": "/model 隨時掌握費用",
+      "highlight_badge": "費用追蹤",
+      "nodes": [
+        {
+          "label": "model",
+          "sub": "即時查看閘道定價與花費",
+          "tag": "帳單",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "驗收摘要",
+          "sub": "差異與命中筆數一眼看懂",
+          "tag": "證據",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "freehand web",
+        "freehand -c",
+        "# Queue follow-up acceptance checks in browser"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "5 項基準實測",
+        "比 Claude Code 跟 Codex 更省"
+      ],
+      "spoken_clauses": [
+        "五項基準實測",
+        "比Claude Code跟Codex更省"
+      ],
+      "spoken_paragraph": "五項基準實測，比Claude Code跟Codex更省！",
+      "headline": "5 項基準奪冠",
+      "sub_caption": "橫跨 3 大模型家族更省更快",
+      "highlight_badge": "基準實測",
+      "nodes": [
+        {
+          "label": "FreeHand",
+          "sub": "省掉框架開銷速度與成本勝出",
+          "tag": "極簡",
+          "metric": "9 ★",
+          "icon": "zap",
+          "trend": "neutral"
+        },
+        {
+          "label": "主力工具",
+          "sub": "權限控管與團隊生態更齊全",
+          "tag": "穩健",
+          "metric": "9 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Benchmark != Production Enterprise Workflow",
+        "# Keep: team conventions + fine-grained permissions",
+        "# Keep: mature plugin & MCP ecosystem"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "日常混搭最順：主力專案用 Claude Code",
+        "急難除錯切它"
+      ],
+      "spoken_clauses": [
+        "日常混搭最順：主力專案用Claude Code",
+        "急難除錯切它"
+      ],
+      "spoken_paragraph": "日常混搭最順：主力專案用Claude Code，急難除錯切它！",
+      "headline": "日常分工混搭法",
+      "sub_caption": "按任務挑工具，不跟單一框架綁死",
+      "highlight_badge": "實戰分工",
+      "nodes": [
+        {
+          "label": "日常主力",
+          "sub": "主力框架顧規範與團隊協作",
+          "tag": "協作",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "輕量突擊",
+          "sub": "極簡代理專攻除錯與重構",
+          "tag": "除錯",
+          "metric": "1 Forks",
+          "icon": "claude",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Avoid pasting 3000-word legacy prompts",
+        "freehand"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "切記別一開始寫死規則",
+        "更別在沒測試、沒隔離的目錄開全自動"
+      ],
+      "spoken_clauses": [
+        "切記別一開始寫死規則",
+        "更別在沒測試、沒隔離的目錄開全自動"
+      ],
+      "spoken_paragraph": "切記別一開始寫死規則，更別在沒測試、沒隔離的目錄開全自動！",
+      "headline": "新手避坑三關鍵",
+      "sub_caption": "先隔離環境與測試，再放手自動化",
+      "highlight_badge": "避坑指南",
+      "nodes": [
+        {
+          "label": "別寫死規",
+          "sub": "規則太重反而失去極簡優勢",
+          "tag": "雷區",
+          "metric": "13,955 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "隔離測試",
+          "sub": "脫敏樣本加獨立分支最安心",
+          "tag": "安全",
+          "metric": "13,955 ★",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Stage 1: Read-only -> Stage 2: Write Tests",
+        "# Stage 3: Scoped Refactor -> Stage 4: Daily Mix"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整 15 分鐘實測",
+        "費用復盤跟導入清單",
+        "點左下角關聯影片"
+      ],
+      "spoken_clauses": [
+        "想看完整十五分鐘實測",
+        "費用復盤跟導入清單",
+        "點左下角關聯影片"
+      ],
+      "spoken_paragraph": "想看完整十五分鐘實測、費用復盤跟導入清單，點左下角關聯影片！",
+      "headline": "看完整 15 分鐘拆解",
+      "sub_caption": "點左下角看實測與信任階梯清單",
+      "highlight_badge": "完整實測",
+      "nodes": [
+        {
+          "label": "完整拆解",
+          "sub": "15 分鐘工單重構與對比",
+          "tag": "長片",
+          "metric": "1,167 Forks",
+          "icon": "play",
+          "trend": "neutral"
+        },
+        {
+          "label": "行動清單",
+          "sub": "明天就能照抄的四階導入法",
+          "tag": "清單",
+          "metric": "1,167 Forks",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "pip install freehand-ai",
+        "freehand -c"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "FreeHand",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
