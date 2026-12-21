@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_freehand",
+  "title": "FreeHand 深度拆解！1.4 萬星開源專案怎麼幫你全自動完成 AI 工作流？",
+  "primary_entity": "FreeHand",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "最近 GitHub 上累積 13,955 顆星的 microsoft/FreeHand 引起不少討論（The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hol）；這支影片我用最白話的方式帶你看懂它的核心架構、實際跑一個真實工作案例，再分析它跟 Claude Code、Codex 各自適合怎麼搭配。",
+  "why_now": "GitHub 突破 13,955 Stars（近期更新 2026-12-21）：The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back",
+  "score": 82.35,
+  "seed_queries": [
+    "microsoft/FreeHand",
+    "FreeHand claude code workflow",
+    "FreeHand guide"
+  ],
+  "seed_urls": [
+    "https://github.com/microsoft/FreeHand"
+  ],
+  "tickers": []
+}
