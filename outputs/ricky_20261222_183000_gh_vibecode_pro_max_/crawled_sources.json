@@ -1,0 +1,121 @@
+[
+  {
+    "source_id": "S1",
+    "title": "withkynam/vibecode-pro-max-kit (1,201 ★)",
+    "url": "https://github.com/withkynam/vibecode-pro-max-kit",
+    "domain": "github.com",
+    "published_date": "2026-06-21",
+    "retrieved_at": "2026-12-22T10:30:06Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 withkynam/vibecode-pro-max-kit：1,201 Stars、240 Forks（主要語言 JavaScript）",
+      "官方定位：Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 15",
+      "最新正式版本 v3.2.5（發布於 2026-06-21）",
+      "Built by world-class engineers, for vibecoders at<br",
+      "flowser.ai — AI Agents with computers for GTM",
+      "detect your stack, and build project-specific knowledge groups that every skill reads before it works.<br",
+      "Other harnesses lock agents to one language — <coderust-review-agent</code, <codepython-linter</code — useless elsewhere.<br"
+    ],
+    "metrics": [
+      "1,201 ★",
+      "240 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "your-project/",
+      "├── .claude/",
+      "│   ├── agents/              # 🤖 15 agent definitions (.md)",
+      "│   ├── skills/              # ⚡ 33 skills (each a dir with SKILL.md)",
+      "│   └── hooks/               # 🪝 10 lifecycle hooks (.cjs / .mjs)",
+      "├── .codex/agents/           # 🔄 Mirrored agents for Codex",
+      "├── CLAUDE.md                # 📋 Orchestrator + routing rules",
+      "├── AGENTS.md                # 📖 Agent + skill registry (cross-tool)"
+    ],
+    "pr_or_issue_items": [
+      "#37 docs: fix Antigravity and OpenCode b",
+      "#36 fix(install): normalize manifest glo",
+      "#34 fix: restore the installed Codex hoo",
+      "#30 docs: add getting started tutorial",
+      "#29 Fix broken star history charts",
+      "#28 Feat/externalize harness context"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 withkynam/vibecode-pro-max-kit：1,201 Stars、240 Forks（主要語言 JavaScript） | 官方定位：Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 15 | 最新正式版本 v3.2.5（發布於 2026-06-21） | Built by world-class engineers, for vibecoders at<br"
+  },
+  {
+    "source_id": "S2",
+    "title": "yo-steven/vibecode-pro-max-kit-exploration-20260530 (0 ★)",
+    "url": "https://github.com/yo-steven/vibecode-pro-max-kit-exploration-20260530",
+    "domain": "github.com",
+    "published_date": "2026-05-31",
+    "retrieved_at": "2026-12-22T10:30:07Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "生態系開源專案 yo-steven/vibecode-pro-max-kit-exploration-20260530（0 Stars / 0 Forks）",
+      "Edits based on withkynam/vibecode-pro-max-kit",
+      "vibecode-pro-max-kit-exploration-20260530",
+      "This repo is a learning experiment by Steven Li based on withkynam/vibecode-pro-max-kit."
+    ],
+    "metrics": [
+      "0 ★",
+      "0 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 yo-steven/vibecode-pro-max-kit-exploration-20260530（0 Stars / 0 Forks） | Edits based on withkynam/vibecode-pro-max-kit | vibecode-pro-max-kit-exploration-20260530 | This repo is a learning experiment by Steven Li based on withkynam/vibecode-pro-max-kit."
+  },
+  {
+    "source_id": "S3",
+    "title": "Marwan-Ahmed-dev/vibecode-pro-max (0 ★)",
+    "url": "https://github.com/Marwan-Ahmed-dev/vibecode-pro-max",
+    "domain": "github.com",
+    "published_date": "2026-08-01",
+    "retrieved_at": "2026-12-22T10:30:10Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261222_183000_gh_vibecode_pro_max_/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 Marwan-Ahmed-dev/vibecode-pro-max（0 Stars / 0 Forks）",
+      "Lean, portable spec-driven coding-agent harness — RIPER-5 mode agents + 24 sub-skills, single-skill install. Forked from vibecode-pro-max-ki",
+      "A spec-driven coding-agent harness, forked from",
+      "withkynam/vibecode-pro-max-kit"
+    ],
+    "metrics": [
+      "0 ★",
+      "0 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "cp -r .claude .agents .codex \\",
+      "AGENTS.md CLAUDE.md \\",
+      "process/context process/development-protocols \\",
+      ".vc-version LICENSE README.md \\",
+      "/path/to/your-project/"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 Marwan-Ahmed-dev/vibecode-pro-max（0 Stars / 0 Forks） | Lean, portable spec-driven coding-agent harness — RIPER-5 mode agents + 24 sub-skills, single-skill install. Forked from vibecode-pro-max-ki | A spec-driven coding-agent harness, forked from | withkynam/vibecode-pro-max-kit"
+  }
+]
