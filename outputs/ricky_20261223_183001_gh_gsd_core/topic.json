@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_gsd_core",
+  "title": "1.3 萬星爆紅的 Gsd Core 深度拆解！怎麼把大神的 AI 工作流搬進你的專案？",
+  "primary_entity": "Gsd Core",
+  "category": "vibe_coding",
+  "archetype": "skill_workflow",
+  "hook_angle": "最近在開發者社群裡，open-gsd/gsd-core 這個開源工作流專案討論度非常高，在 GitHub 上已經累積超過 12,516 顆星（Spec-driven workflow that takes AI coding agents from plan to verified ship. Cla）。很多人好奇它到底跟我們自己寫提示詞差在哪裡，今天我就實際裝起來跑過一輪，用最白話的方式拆解它的設計邏輯，以及一般人怎麼直接拿來提效。",
+  "why_now": "GitHub 突破 12,516 Stars（近期更新 2026-12-23）：Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+  "score": 84.13,
+  "seed_queries": [
+    "open-gsd/gsd-core",
+    "gsd-core claude code workflow",
+    "gsd-core guide"
+  ],
+  "seed_urls": [
+    "https://github.com/open-gsd/gsd-core"
+  ],
+  "tickers": []
+}

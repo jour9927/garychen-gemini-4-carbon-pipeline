@@ -1,0 +1,6422 @@
+{
+  "episode_id": "ricky_20261223_183001_gh_gsd_core",
+  "title": "GSD Core 拆解！治好 Claude 寫碼失控的開源工作流",
+  "thumbnail_line1": "1.3萬星實測",
+  "thumbnail_line2": "先定規格再動工",
+  "category": "vibe_coding",
+  "avatar_mode": false,
+  "primary_keyword": "GSD Core",
+  "secondary_keywords": [
+    "GSD Core 教學",
+    "GSD Core Claude Code",
+    "GSD Core Antigravity",
+    "open-gsd",
+    "Claude Code 工作流",
+    "規格驅動開發 Spec Driven",
+    "AI Coding 減少 Context 膨脹",
+    "Vibe Coding 實戰工作流",
+    "gsd core",
+    "gsd core antigravity",
+    "gsd core claude",
+    "gsd puppy care"
+  ],
+  "seo_tags": [
+    "GSD Core",
+    "GSD Core 教學",
+    "GSD Core 實測",
+    "GSD Core 怎麼用",
+    "GSD Core 入門",
+    "GSD Core Claude Code",
+    "GSD Core Antigravity",
+    "open-gsd",
+    "Claude Code 工作流",
+    "規格驅動開發 Spec Driven",
+    "AI Coding 減少 Context 膨脹",
+    "Vibe Coding 實戰工作流",
+    "gsd core claude",
+    "gsd puppy care",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "GitHub",
+    "AIAgent",
+    "VibeCoding",
+    "RickyHuang",
+    "AI工作流",
+    "Vibe Coding 教學",
+    "Claude Code 教學"
+  ],
+  "youtube_description_summary": "GSD Core 在 GitHub 累積 12,516 顆星，專門解決 AI 寫程式聊久就失憶、改東壞西的痛點。這集從一行指令實裝 v1.25.0 切入，帶你看它如何用 Discuss 逼出需求、拆出有依賴順序的規格任務、用乾淨 Context 實作並附上驗證證據，最後對比原生 Claude Code 與 Codex 的分工搭配。",
+  "hashtags": [
+    "#GSDCore",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 安裝 GSD Core",
+    "02 Discuss 逼出規格",
+    "03 SaaS 任務拆解實戰",
+    "04 Worktree 與測試",
+    "05 AI 驗收與復盤閉環",
+    "06 對比 Claude 原生",
+    "07 照抄工作流三大誤區",
+    "08 爬上 AI 信任階梯"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "打開終端機跑 npx",
+        "@opengsd/gsd-core@latest",
+        "再輸入 /gsd-onboard",
+        "裝上 GSD Core 後",
+        "Claude Code 居然先停手不盲改",
+        "轉而掃描專案、逼你對齊規格"
+      ],
+      "spoken_clauses": [
+        "打開終端機跑NPX",
+        "opengsd、gsd core latest",
+        "再輸入、gsd onboard",
+        "裝上GSD Core後",
+        "Claude Code居然先停手不盲改",
+        "轉而掃描專案、逼你對齊規格"
+      ],
+      "spoken_paragraph": "打開終端機跑NPX opengsd、gsd core latest，再輸入、gsd onboard。裝上GSD Core後，Claude Code居然先停手不盲改，轉而掃描專案、逼你對齊規格！",
+      "visual_title": "裝上 GSD Core 先對規格",
+      "visual_subtitle": "兩行指令啟動掃描，讓 AI 先懂專案再動手",
+      "badge_text": "GSD Core 快速安裝",
+      "nodes": [
+        {
+          "label": "安裝核心套件",
+          "sub": "終端機一行指令拉下最新版框架",
+          "tag": "CLI",
+          "metric": "Step 1",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "掃描既有專案",
+          "sub": "輸入 /gsd-onboard 盤點既有程式碼",
+          "tag": "Onboard",
+          "metric": "Step 2",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 先停手",
+          "sub": "改掉一接到需求就盲目亂改的習慣",
+          "tag": "紀律",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "強制確認規格",
+          "sub": "先對齊邊界與規則，確定後再開工",
+          "tag": "Spec",
+          "metric": "Step 3",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先掃描不盲改",
+      "callout_body": "裝完不急著寫碼，先讀懂專案結構再對齊開發規格",
+      "code_lines": [
+        "npx @opengsd/gsd-core@latest",
+        "/gsd-onboard"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "這幾天我把 GSD Core",
+        "拉進手邊幾個真實專案實測",
+        "真的很有感，以前叫 AI 改大型功能",
+        "前 10 分鐘順到不行",
+        "過半小時它就開始失憶、到處亂補丁",
+        "這套框架就是專門用來治好 AI 寫碼失控的"
+      ],
+      "spoken_clauses": [
+        "這幾天我把GSD Core",
+        "拉進手邊幾個真實專案實測",
+        "真的很有感，以前叫AI改大型功能",
+        "前十分鐘順到不行",
+        "過半小時它就開始失憶、到處亂補丁",
+        "這套框架就是專門用來治好AI寫碼失控的"
+      ],
+      "spoken_paragraph": "這幾天我把GSD Core拉進手邊幾個真實專案實測，真的很有感。以前叫AI改大型功能，前十分鐘順到不行，過半小時它就開始失憶、到處亂補丁。這套框架就是專門用來治好AI寫碼失控的！",
+      "visual_title": "專治 AI 寫碼失憶亂補丁",
+      "visual_subtitle": "真實專案實測，解決長對話後失控的老毛病",
+      "badge_text": "真實專案實測",
+      "nodes": [
+        {
+          "label": "前 10 分鐘很順",
+          "sub": "剛開工記憶乾淨，產出速度與品質都不",
+          "tag": "初期",
+          "metric": "10 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "過半小時失憶",
+          "sub": "對話拉長後忘記前提，開始到處打補丁",
+          "tag": "痛點",
+          "metric": "30 分鐘",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "框架收斂紀律",
+          "sub": "用 GSD Core 鎖定開發步驟，治好寫碼",
+          "tag": "解法",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "長對話不再失控",
+      "callout_body": "用有紀律的工作流接管上下文，終結半小時後亂補丁",
+      "code_lines": [
+        "npx @opengsd/gsd-core@latest",
+        "/gsd-onboard # 為大型改動建立基準規格"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "截至現在，開源庫 open-gsd/gsd-core 在 GitHub",
+        "已經衝破 12,516 顆星、累積 918 個 Fork",
+        "最新正式版也更新到 v1.25.0",
+        "為什麼全球這麼多工程師都在裝"
+      ],
+      "spoken_clauses": [
+        "截至現在，開源庫open gsd、gsd core在GitHub",
+        "已經衝破一萬兩千五百一十六顆星、累積九百一十八個Fork",
+        "最新正式版也更新到一點二五點零版",
+        "為什麼全球這麼多工程師都在裝"
+      ],
+      "spoken_paragraph": "截至現在，開源庫open gsd、gsd core在GitHub已經衝破一萬兩千五百一十六顆星、累積九百一十八個Fork，最新正式版也更新到一點二五點零版。為什麼全球這麼多工程師都在裝？",
+      "visual_title": "GitHub 衝破 12,516 顆星",
+      "visual_subtitle": "open-gsd/gsd-core 累積 918 Fork 與 v1.25.0 ",
+      "badge_text": "open-gsd/gsd-core",
+      "nodes": [
+        {
+          "label": "星標破 12,516",
+          "sub": "GitHub 開源儲存庫關注度快速攀升",
+          "tag": "Stars",
+          "metric": "12,516 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "累積 918 Fork",
+          "sub": "大量開發者分支導入自家團隊實測",
+          "tag": "Forks",
+          "metric": "918 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "最新 v1.25.0",
+          "sub": "正式版本穩定推進，持續修補關鍵流程",
+          "tag": "Release",
+          "metric": "v1.25.0",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "五語系文件",
+          "sub": "提供英、簡中、日、韓、葡完整入門指",
+          "tag": "Docs",
+          "metric": "5 種語言",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "全球工程師熱裝",
+      "callout_body": "開源社群高頻維護迭代，成為 AI 代理實戰標配",
+      "code_lines": [
+        "# Repo: open-gsd/gsd-core (JavaScript)",
+        "# Latest Release: v1.25.0 (2026-12-12)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "因為大家最近都被同一個痛點卡住",
+        "模型明明越來越聰明",
+        "但只要需求稍微跨多個檔案",
+        "對話越拉越長，AI 就容易忘掉一開始的規則",
+        "最後產出一堆看起來能跑",
+        "其實暗藏地雷的程式碼",
+        "審核起來超痛苦"
+      ],
+      "spoken_clauses": [
+        "因為大家最近都被同一個痛點卡住",
+        "模型明明越來越聰明",
+        "但只要需求稍微跨多個檔案",
+        "對話越拉越長，AI就容易忘掉一開始的規則",
+        "最後產出一堆看起來能跑",
+        "其實暗藏地雷的程式碼",
+        "審核起來超痛苦"
+      ],
+      "spoken_paragraph": "因為大家最近都被同一個痛點卡住！模型明明越來越聰明，但只要需求稍微跨多個檔案，對話越拉越長，AI就容易忘掉一開始的規則。最後產出一堆看起來能跑、其實暗藏地雷的程式碼，審核起來超痛苦。",
+      "visual_title": "跨檔開發為何暗藏地雷",
+      "visual_subtitle": "模型變聰明卻怕對話拉長，審核起來超痛苦",
+      "badge_text": "多檔修改痛點",
+      "nodes": [
+        {
+          "label": "跨多檔案需求",
+          "sub": "需求一旦牽動多個模組，複雜度直線上",
+          "tag": "情境",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "遺忘初始規則",
+          "sub": "對話拉長後 AI 容易忘掉一開始訂的規",
+          "tag": "失憶",
+          "metric": "12,516 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "暗藏隱性地雷",
+          "sub": "產出看似能啟動，實則藏著破壞性漏洞",
+          "tag": "風險",
+          "metric": "918 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "審核極度痛苦",
+          "sub": "人工逐行比對抓錯，把省下的時間全吐",
+          "tag": "Review",
+          "metric": "4 ★",
+          "icon": "code",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "能跑不等於能上線",
+      "callout_body": "長對話稀釋初期規則，留下一堆難查的隱性地雷",
+      "code_lines": [
+        "git diff --stat  # 跨越多個檔案的零散改動",
+        "# 規則被稀釋 -> 表面能跑但暗藏迴歸地雷"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "Open GSD 官方給自己的定位非常直白",
+        "叫做 Git. Ship. Done",
+        "它不是另一個新模型",
+        "也不是要幫你換掉編輯器",
+        "而是專為 AI 代理打造的規格驅動工作流",
+        "把整個開發收斂成有紀律的步驟"
+      ],
+      "spoken_clauses": [
+        "Open GSD官方給自己的定位非常直白",
+        "叫做Git. Ship. Done",
+        "它不是另一個新模型",
+        "也不是要幫你換掉編輯器",
+        "而是專為AI代理打造的規格驅動工作流",
+        "把整個開發收斂成有紀律的步驟"
+      ],
+      "spoken_paragraph": "Open GSD官方給自己的定位非常直白，叫做Git. Ship. Done.。它不是另一個新模型，也不是要幫你換掉編輯器，而是專為AI代理打造的規格驅動工作流，把整個開發收斂成有紀律的步驟。",
+      "visual_title": "Open GSD 核心定位解析",
+      "visual_subtitle": "Git. Ship. Done. 專為 AI 代理打造的規格流程",
+      "badge_text": "Git. Ship. Done.",
+      "nodes": [
+        {
+          "label": "非新底層模型",
+          "sub": "直接驅動 Claude Code 等現有寫碼代",
+          "tag": "定位",
+          "metric": "12,516 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "保留原編輯器",
+          "sub": "不強迫更換 IDE，原有開發習慣完整保",
+          "tag": "工具鏈",
+          "metric": "918 Forks",
+          "icon": "cursor",
+          "trend": "up"
+        },
+        {
+          "label": "規格驅動流程",
+          "sub": "從規劃到交付都圍繞明確規格文件推進",
+          "tag": "核心",
+          "metric": "4 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨提交歷史",
+          "sub": "讓每一筆 Git 紀錄清楚交代改動脈絡",
+          "tag": "Git",
+          "metric": "2 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不換模型不換編輯器",
+      "callout_body": "直接套在現有代理上，把開發收斂成有紀律的步驟",
+      "code_lines": [
+        "# Open GSD: Git. Ship. Done.",
+        "# Spec-driven workflow for Claude Code & other runtimes"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "而且它不挑專案狀態",
+        "非常接地氣，如果你今天從零開一個新點子",
+        "就跑 /gsd-new-project",
+        "如果是要接手公司跑了好幾年的舊系統",
+        "直接下 /gsd-onboard",
+        "它會先幫你把舊地基摸透"
+      ],
+      "spoken_clauses": [
+        "而且它不挑專案狀態",
+        "非常接地氣，如果你今天從零開一個新點子",
+        "就跑、gsd new project",
+        "如果是要接手公司跑了好幾年的舊系統",
+        "直接下、gsd onboard",
+        "它會先幫你把舊地基摸透"
+      ],
+      "spoken_paragraph": "而且它不挑專案狀態，非常接地氣。如果你今天從零開一個新點子，就跑、gsd new project。如果是要接手公司跑了好幾年的舊系統，直接下、gsd onboard，它會先幫你把舊地基摸透。",
+      "visual_title": "新舊專案兩條起手指令",
+      "visual_subtitle": "從零開新案或接手多年舊系統，各自有專屬入口",
+      "badge_text": "不挑專案狀態",
+      "nodes": [
+        {
+          "label": "從零開新專案",
+          "sub": "跑 /gsd-new-project 快速立好架構與",
+          "tag": "新點子",
+          "metric": "918 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "接手既有系統",
+          "sub": "跑 /gsd-onboard 切入公司多年舊專案",
+          "tag": "舊系統",
+          "metric": "4 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "摸透專案地基",
+          "sub": "先建立程式碼脈絡與知識圖譜再排工",
+          "tag": "盤點",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "新案建藍圖舊案摸地基",
+      "callout_body": "針對綠地與既有系統分流處理，先看懂地基再改動",
+      "code_lines": [
+        "/gsd-new-project   # greenfield project",
+        "/gsd-onboard       # existing codebase"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "我拆解過它的底層設計",
+        "核心其實就是一條清楚的管線",
+        "DISCOVER、SPEC、BUILD 到 REVIEW",
+        "每個階段按部就班跑五步循環",
+        "強迫 AI 先想清楚、拆乾淨、獨立施工",
+        "最後附上證據才能交差"
+      ],
+      "spoken_clauses": [
+        "我拆解過它的底層設計",
+        "核心其實就是一條清楚的管線",
+        "DISCOVER、SPEC、BUILD到REVIEW",
+        "每個階段按部就班跑五步循環",
+        "強迫AI先想清楚、拆乾淨、獨立施工",
+        "最後附上證據才能交差"
+      ],
+      "spoken_paragraph": "我拆解過它的底層設計，核心其實就是一條清楚的管線：DISCOVER、SPEC、BUILD到REVIEW。每個階段按部就班跑五步循環，強迫AI先想清楚、拆乾淨、獨立施工。最後附上證據才能交差。",
+      "visual_title": "四階段管線與五步循環",
+      "visual_subtitle": "DISCOVER 到 REVIEW，強迫先拆乾淨再附證交差",
+      "badge_text": "DISCOVER → REVIEW",
+      "nodes": [
+        {
+          "label": "DISCOVER 探索",
+          "sub": "盤點現況與需求盲點，先把問題想清楚",
+          "tag": "階段 1",
+          "metric": "4 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "SPEC 鎖定規格",
+          "sub": "把任務拆成乾淨且有順序的執行清單",
+          "tag": "階段 2",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "BUILD 隔離施工",
+          "sub": "用乾淨上下文獨立實作，避免互相干擾",
+          "tag": "階段 3",
+          "metric": "12,516 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "REVIEW 附證交差",
+          "sub": "跑完真實測試並附上證據才準許合併",
+          "tag": "階段 4",
+          "metric": "918 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "獨立施工附證交差",
+      "callout_body": "每個階段嚴守五步循環，有驗證證據才能推進下一步",
+      "code_lines": [
+        "# Pipeline: DISCOVER -> SPEC -> BUILD -> REVIEW",
+        "# Five-step loop per phase with verified ship"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "安裝 GSD Core",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "今天這支影片，我會帶你從原理、實戰案例",
+        "Worktree 並行測試到驗收復盤完整走一遍",
+        "最後再跟原生 Claude Code",
+        "與 Codex 做客觀比較",
+        "幫你避開新手最常踩的坑",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "今天這支影片，我會帶你從原理、實戰案例",
+        "Worktree並行測試到驗收復盤完整走一遍",
+        "最後再跟原生Claude Code",
+        "與Codex做客觀比較",
+        "幫你避開新手最常踩的坑",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "今天這支影片，我會帶你從原理、實戰案例、Worktree並行測試到驗收復盤完整走一遍。最後再跟原生Claude Code與Codex做客觀比較，幫你避開新手最常踩的坑。那我們直接開始！",
+      "visual_title": "本集完整實戰路線圖",
+      "visual_subtitle": "從原理、SaaS 案例、並行測試到工具生態橫向對比",
+      "badge_text": "四大實戰章節",
+      "nodes": [
+        {
+          "label": "Discuss 逼出規",
+          "sub": "裝好之後，很多人第一個反應是：奇",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "SaaS 任務拆解實",
+          "sub": "為了測出 GSD Core 在真實工作裡的",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Worktree 與測試",
+          "sub": "進入 BUILD 動工階段，才是 GSD",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "AI 驗收與復盤閉",
+          "sub": "前面透過 Worktree 把 SaaS 權限跟",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "完整走通避開雷區",
+      "callout_body": "一路實測到驗收復盤，幫新手看清各家工具分工",
+      "code_lines": [
+        "# 1. Discuss 原理   2. SaaS 拆解實戰",
+        "# 3. Worktree 並行  4. Claude Code vs Codex"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "裝好之後，很多人第一個反應是：奇怪",
+        "它怎麼不馬上幫我寫程式",
+        "反而先丟一堆問題問我",
+        "別急，這正是 GSD Core 五步循環裡最關鍵的第一步",
+        "叫做 Discuss，目的就是先把模糊決策通通逼出來"
+      ],
+      "spoken_clauses": [
+        "裝好之後，很多人第一個反應是：奇怪",
+        "它怎麼不馬上幫我寫程式",
+        "反而先丟一堆問題問我",
+        "別急，這正是GSD Core五步循環裡最關鍵的第一步",
+        "叫做Discuss，目的就是先把模糊決策通通逼出來"
+      ],
+      "spoken_paragraph": "裝好之後，很多人第一個反應是：奇怪，它怎麼不馬上幫我寫程式？反而先丟一堆問題問我？別急，這正是GSD Core五步循環裡最關鍵的第一步，叫做Discuss，目的就是先把模糊決策通通逼出來！",
+      "visual_title": "第一步 Discuss 為何先發問",
+      "visual_subtitle": "五步循環最關鍵起點，先逼出所有模糊決策",
+      "badge_text": "五步循環 Step 1",
+      "nodes": [
+        {
+          "label": "暫停直接寫碼",
+          "sub": "裝好不馬上吐程式，先幫衝動的 AI",
+          "tag": "反直覺",
+          "metric": "12,516 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Discuss 先發問",
+          "sub": "主動丟出關鍵問題，把決策點逐一對焦",
+          "tag": "Step 1",
+          "metric": "918 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "逼出模糊決策",
+          "sub": "在寫進計畫前先拍板，避免施工半途重",
+          "tag": "核心",
+          "metric": "4 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不急著寫先問透",
+      "callout_body": "刻意暫停寫碼衝動，把隱藏決策在規劃前全部攤開",
+      "code_lines": [
+        "# Step 1: Discuss",
+        "# Capture implementation decisions before planning"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "你可能想問，我直接口頭講需求讓 AI 先開工不行嗎",
+        "這就像老屋翻新",
+        "如果你只說想要明亮的北歐風",
+        "連插座要留幾個",
+        "水管怎麼走都沒先對清楚就急著拆牆",
+        "後面絕對每天都在打掉重練、預算直接爆表"
+      ],
+      "spoken_clauses": [
+        "你可能想問，我直接口頭講需求讓AI先開工不行嗎",
+        "這就像老屋翻新",
+        "如果你只說想要明亮的北歐風",
+        "連插座要留幾個",
+        "水管怎麼走都沒先對清楚就急著拆牆",
+        "後面絕對每天都在打掉重練、預算直接爆表"
+      ],
+      "spoken_paragraph": "你可能想問，我直接口頭講需求讓AI先開工不行嗎？這就像老屋翻新，如果你只說想要明亮的北歐風，連插座要留幾個、水管怎麼走都沒先對清楚就急著拆牆，後面絕對每天都在打掉重練、預算直接爆表！",
+      "visual_title": "口頭開工就像老屋亂拆牆",
+      "visual_subtitle": "只喊北歐風沒對水電，後面只會天天打掉重練",
+      "badge_text": "老屋翻新比喻",
+      "nodes": [
+        {
+          "label": "口頭只喊風格",
+          "sub": "一句話丟出抽象方向就要 AI 馬上開工",
+          "tag": "誤區",
+          "metric": "918 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "漏對水電細節",
+          "sub": "插座數量與管線位置沒定案全憑猜測",
+          "tag": "隱患",
+          "metric": "4 ★",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "天天打掉重練",
+          "sub": "做錯拆掉重來，時間與 Token 預算全爆",
+          "tag": "後果",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "模糊指令最燒預算",
+      "callout_body": "沒對清插座與管線就動工，返工成本肯定直接爆表",
+      "code_lines": [
+        "# 模糊需求: 幫我做明亮北歐風 (未定插座與水管)",
+        "# 實際後果: 邊拆邊改 -> 工期與預算雙雙爆表"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "更麻煩的是 AI 有一個天生弱點",
+        "工程師常說叫做 Context 膨脹",
+        "白話講，AI 的短期記憶就像一間有限的工地辦公室",
+        "你把聊天紀錄、報錯訊息跟舊檔案全塞進去",
+        "空間一滿，它就開始抓錯重點了"
+      ],
+      "spoken_clauses": [
+        "更麻煩的是AI有一個天生弱點",
+        "工程師常說叫做Context膨脹",
+        "白話講，AI的短期記憶就像一間有限的工地辦公室",
+        "你把聊天紀錄、報錯訊息跟舊檔案全塞進去",
+        "空間一滿，它就開始抓錯重點了"
+      ],
+      "spoken_paragraph": "更麻煩的是AI有一個天生弱點，工程師常說叫做Context膨脹。白話講，AI的短期記憶就像一間有限的工地辦公室，你把聊天紀錄、報錯訊息跟舊檔案全塞進去，空間一滿，它就開始抓錯重點了。",
+      "visual_title": "白話拆解 Context 膨脹",
+      "visual_subtitle": "短期記憶像有限的工地辦公室，塞滿就抓錯重點",
+      "badge_text": "Context Bloat",
+      "nodes": [
+        {
+          "label": "短期記憶上限",
+          "sub": "AI 上下文空間有限，就像一間小型辦公",
+          "tag": "限制",
+          "metric": "4 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "Context 膨脹",
+          "sub": "聊天紀錄、報錯與舊檔案不斷塞爆工作",
+          "tag": "弱點",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "核心規則失焦",
+          "sub": "空間一滿模型就開始抓錯重點、胡亂修",
+          "tag": "症狀",
+          "metric": "12,516 ★",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "隔離乾淨空間",
+          "sub": "必須主動控管上下文，別讓無關雜訊進",
+          "tag": "解方",
+          "metric": "Clean Context",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工地辦公室塞爆了",
+      "callout_body": "對話、報錯與舊檔全堆在一起，模型自然開始失焦",
+      "code_lines": [
+        "# Context Bloat = 聊天紀錄 + 報錯訊息 + 舊檔內容",
+        "# 短期記憶超載 -> 忽略初期規則與核心任務"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "那真正靠譜的老屋翻新怎麼做",
+        "一定是先找業主逐項對完水電圖再發包",
+        "水電師傅拿水電施工單",
+        "木工拿木工尺寸圖紙",
+        "每班各自把份內事驗收完才換下一班進場",
+        "絕不把滿屋子的雜訊全塞進同一顆腦袋裡硬扛"
+      ],
+      "spoken_clauses": [
+        "那真正靠譜的老屋翻新怎麼做",
+        "一定是先找業主逐項對完水電圖再發包",
+        "水電師傅拿水電施工單",
+        "木工拿木工尺寸圖紙",
+        "每班各自把份內事驗收完才換下一班進場",
+        "絕不把滿屋子的雜訊全塞進同一顆腦袋裡硬扛"
+      ],
+      "spoken_paragraph": "那真正靠譜的老屋翻新怎麼做？一定是先找業主逐項對完水電圖再發包！水電師傅拿水電施工單，木工拿木工尺寸圖紙，每班各自把份內事驗收完才換下一班進場，絕不把滿屋子的雜訊全塞進同一顆腦袋裡硬扛。",
+      "visual_title": "分包拿圖紙各自獨立施工",
+      "visual_subtitle": "對完水電圖再發包，驗收完才換下一班進場",
+      "badge_text": "隔離分包邏輯",
+      "nodes": [
+        {
+          "label": "先對齊水電圖",
+          "sub": "動工前找業主把所有管線細節逐項敲定",
+          "tag": "前置",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "水電獨立施工",
+          "sub": "只看水電施工單，不被其他裝潢雜訊幹",
+          "tag": "分包 1",
+          "metric": "12,516 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "木工按圖進場",
+          "sub": "領取木工尺寸圖紙，照標準精準施作",
+          "tag": "分包 2",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "驗收再換下班",
+          "sub": "每班完成驗收才交棒，絕不混成一顆腦",
+          "tag": "紀律",
+          "metric": "4 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕單腦硬扛雜訊",
+      "callout_body": "每個工種只看專屬圖紙，把份內事做好再交下一班",
+      "code_lines": [
+        "# 工班 1: 水電施工單 -> 驗收通過",
+        "# 工班 2: 木工尺寸圖 -> 乾淨上下文進場"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "GSD Core 的 Discuss",
+        "階段就是在畫這張水電圖",
+        "在你按下動工鍵之前",
+        "它會主動追問邊界條件：錯誤要怎麼處理",
+        "舊資料要不要相容",
+        "權限表該放哪裡",
+        "把所有原本藏在你腦袋裡",
+        "的隱性假設問到一清二楚"
+      ],
+      "spoken_clauses": [
+        "GSD Core的Discuss",
+        "階段就是在畫這張水電圖",
+        "在你按下動工鍵之前",
+        "它會主動追問邊界條件：錯誤要怎麼處理",
+        "舊資料要不要相容",
+        "權限表該放哪裡",
+        "把所有原本藏在你腦袋裡",
+        "的隱性假設問到一清二楚"
+      ],
+      "spoken_paragraph": "GSD Core的Discuss階段就是在畫這張水電圖。在你按下動工鍵之前，它會主動追問邊界條件：錯誤要怎麼處理？舊資料要不要相容？權限表該放哪裡？把所有原本藏在你腦袋裡的隱性假設問到一清二楚。",
+      "visual_title": "Discuss 主動挖出邊界條件",
+      "visual_subtitle": "按動工鍵前連環追問，把腦中隱性假設問清",
+      "badge_text": "畫好專案水電圖",
+      "nodes": [
+        {
+          "label": "錯誤處理策略",
+          "sub": "先講清例外發生時的補救動作與回傳格",
+          "tag": "邊界 1",
+          "metric": "12,516 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "舊資料相容性",
+          "sub": "確認既有資料庫內容是否必須無痛延續",
+          "tag": "邊界 2",
+          "metric": "918 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "權限表存放處",
+          "sub": "定案權限資料歸屬位置，避免改錯資料",
+          "tag": "邊界 3",
+          "metric": "4 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "清光隱性假設",
+          "sub": "把藏在腦袋裡沒說出口的規則通通攤出",
+          "tag": "目標",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "隱性假設全部現形",
+      "callout_body": "錯誤處理、舊資料相容與權限表位置，施工前一次說白",
+      "code_lines": [
+        "? 錯誤發生時要自動重試還是直接報錯？",
+        "? 舊資料結構是否需要完全向下相容？",
+        "? 角色權限表要獨立建表或整合現有模組？"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "我自己在實測時發現一個超實際的好處",
+        "平常我們直接對 AI 下指令",
+        "常常講到一半才想起有個例外狀況沒提",
+        "但在 Discuss 這一輪",
+        "AI 會反過來當你的產品經理",
+        "把那些你沒想到的漏洞先挖出來確認"
+      ],
+      "spoken_clauses": [
+        "我自己在實測時發現一個超實際的好處",
+        "平常我們直接對AI下指令",
+        "常常講到一半才想起有個例外狀況沒提",
+        "但在Discuss這一輪",
+        "AI會反過來當你的產品經理",
+        "把那些你沒想到的漏洞先挖出來確認"
+      ],
+      "spoken_paragraph": "我自己在實測時發現一個超實際的好處。平常我們直接對AI下指令，常常講到一半才想起有個例外狀況沒提。但在Discuss這一輪，AI會反過來當你的產品經理，把那些你沒想到的漏洞先挖出來確認。",
+      "visual_title": "AI 反過來當你的產品經理",
+      "visual_subtitle": "實測最有感之處：主動挖出你沒想到的邏輯漏洞",
+      "badge_text": "實測真實心得",
+      "nodes": [
+        {
+          "label": "口頭常漏例外",
+          "sub": "平常直接下指令，常做到一半才想起缺",
+          "tag": "過去",
+          "metric": "918 Forks",
+          "icon": "robot",
+          "trend": "down"
+        },
+        {
+          "label": "AI 當產品經理",
+          "sub": "在 Discuss 這一輪反客為主，系統性",
+          "tag": "轉變",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "主動挖出漏洞",
+          "sub": "開工前先補齊思考盲區，省下大量返工",
+          "tag": "價值",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從被動接單變主動盤點",
+      "callout_body": "Discuss 階段先幫你把遺漏的例外狀況通通抓出來確認",
+      "code_lines": [
+        "[Discuss PM]: 偵測到未定義的例外情境，",
+        "請確認團隊降級時，既有唯讀成員的存取行為。"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "重點來了，這些問答不是聊完就散在視窗裡喔",
+        "GSD Core 會把你拍板的每一個決定",
+        "直接寫成專案裡白紙黑字的規格檔",
+        "以後不管開幾輪新對話",
+        "AI 都是看這份定案文件幹活",
+        "不再憑感覺亂猜你的意思"
+      ],
+      "spoken_clauses": [
+        "重點來了，這些問答不是聊完就散在視窗裡喔",
+        "GSD Core會把你拍板的每一個決定",
+        "直接寫成專案裡白紙黑字的規格檔",
+        "以後不管開幾輪新對話",
+        "AI都是看這份定案文件幹活",
+        "不再憑感覺亂猜你的意思"
+      ],
+      "spoken_paragraph": "重點來了，這些問答不是聊完就散在視窗裡喔！GSD Core會把你拍板的每一個決定，直接寫成專案裡白紙黑字的規格檔。以後不管開幾輪新對話，AI都是看這份定案文件幹活，不再憑感覺亂猜你的意思。",
+      "visual_title": "問答拍板直接寫入規格檔",
+      "visual_subtitle": "不再散落在聊天室，跨輪新對話都照定案幹活",
+      "badge_text": "規格文件持久化",
+      "nodes": [
+        {
+          "label": "告別聊天散落",
+          "sub": "拍板的決定不再聊完就沉沒在視窗歷史",
+          "tag": "解法",
+          "metric": "4 ★",
+          "icon": "slack",
+          "trend": "up"
+        },
+        {
+          "label": "寫成專案規格",
+          "sub": "GSD Core 自動整理成白紙黑字的規格",
+          "tag": "落地",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "跨輪對話共用",
+          "sub": "不管重開幾輪新視窗，AI 都看同一份定",
+          "tag": "同步",
+          "metric": "12,516 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "杜絕憑空亂猜",
+          "sub": "施工全憑文件依據，不再靠模型臨場發",
+          "tag": "紀律",
+          "metric": "918 Forks",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "白紙黑字永不遺忘",
+      "callout_body": "把口頭共識落地成專案檔案，後續開發不再憑感覺猜",
+      "code_lines": [
+        "# Saved to .gsd/specs/decisions.md",
+        "# 所有新開對話一律讀取此定案規格檔作為基準"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Discuss 逼出規格",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "你別小看這前面多花的 5 分鐘",
+        "以前我們以為越早讓 AI 產出程式碼越快",
+        "其實根本相反，先把水電圖畫對、把規則鎖死在檔案裡",
+        "後面開工才不會失控",
+        "接下來，我們就拿真實的 SaaS 案例直接上陣拆解"
+      ],
+      "spoken_clauses": [
+        "你別小看這前面多花的五分鐘",
+        "以前我們以為越早讓AI產出程式碼越快",
+        "其實根本相反，先把水電圖畫對、把規則鎖死在檔案裡",
+        "後面開工才不會失控",
+        "接下來，我們就拿真實的SaaS軟體服務案例直接上陣拆解"
+      ],
+      "spoken_paragraph": "你別小看這前面多花的五分鐘。以前我們以為越早讓AI產出程式碼越快，其實根本相反！先把水電圖畫對、把規則鎖死在檔案裡，後面開工才不會失控。接下來，我們就拿真實的SaaS軟體服務案例直接上陣拆解！",
+      "visual_title": "前置 5 分鐘換取開工不失控",
+      "visual_subtitle": "越急著產碼反而越慢，鎖死規則馬上進 SaaS 實戰",
+      "badge_text": "5 分鐘的複利",
+      "nodes": [
+        {
+          "label": "前置 5 分鐘",
+          "sub": "動手前先花 5 分鐘把核心決策一次談透",
+          "tag": "投入",
+          "metric": "5 分鐘",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "鎖死規則檔案",
+          "sub": "圖紙畫對且落檔，後續寫碼才不會走鐘",
+          "tag": "防線",
+          "metric": "12,516 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "進入 SaaS 實戰",
+          "sub": "理論走完，立刻拿真實訂閱系統上陣檢",
+          "tag": "轉場",
+          "metric": "918 Forks",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先慢後快才真的快",
+      "callout_body": "把水電圖畫對並寫進檔案，接著直接拿 SaaS 系統開測",
+      "code_lines": [
+        "# 5 min Discuss -> 規則鎖死在 Spec 檔",
+        "# Next -> 既有 SaaS 訂閱系統實戰拆解"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Gsd Core, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "為了測出 GSD Core 在真實工作裡的極限",
+        "我沒拿簡單的待辦清單來測",
+        "而是直接挑了一個很硬的既有",
+        "SaaS 訂閱系統改版任務",
+        "新增團隊權限分級",
+        "順便補上 Webhook 失敗重試機制"
+      ],
+      "spoken_clauses": [
+        "為了測出GSD Core在真實工作裡的極限",
+        "我沒拿簡單的待辦清單來測",
+        "而是直接挑了一個很硬的既有",
+        "SaaS軟體服務訂閱系統改版任務",
+        "新增團隊權限分級",
+        "順便補上Webhook失敗重試機制"
+      ],
+      "spoken_paragraph": "為了測出GSD Core在真實工作裡的極限，我沒拿簡單的待辦清單來測，而是直接挑了一個很硬的既有SaaS軟體服務訂閱系統改版任務：新增團隊權限分級。順便補上Webhook失敗重試機制！",
+      "visual_title": "硬核實測：既有 SaaS 改版",
+      "visual_subtitle": "不測待辦清單，直接挑戰團隊權限與 Webhook 重試",
+      "badge_text": "真實商業改版題",
+      "nodes": [
+        {
+          "label": "既有 SaaS 改版",
+          "sub": "跳過玩具範例，直接拉真實訂閱專案來",
+          "tag": "實戰",
+          "metric": "12,516 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "團隊權限分級",
+          "sub": "為原本單人系統擴充多層級團隊角色權",
+          "tag": "任務 1",
+          "metric": "918 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 重試",
+          "sub": "補齊金流回報失敗時的自動重試與追蹤",
+          "tag": "任務 2",
+          "metric": "4 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩項硬需求同時上陣",
+      "callout_body": "拿營運中的訂閱系統測極限，一次驗證拆解真本事",
+      "code_lines": [
+        "# Target: Existing SaaS Subscription Codebase",
+        "# Scope: Team RBAC + Webhook Failure Retry"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "先幫非技術背景的朋友白話翻譯一下 Webhook",
+        "你可以把它想像成金流公司的自動回報電話",
+        "只要客戶刷卡成功或續約失敗",
+        "對方系統就會立刻撥這通電話通知我們後台",
+        "萬一漏接，客人的權限就會卡死"
+      ],
+      "spoken_clauses": [
+        "先幫非技術背景的朋友白話翻譯一下Webhook",
+        "你可以把它想像成金流公司的自動回報電話",
+        "只要客戶刷卡成功或續約失敗",
+        "對方系統就會立刻撥這通電話通知我們後台",
+        "萬一漏接，客人的權限就會卡死"
+      ],
+      "spoken_paragraph": "先幫非技術背景的朋友白話翻譯一下Webhook。你可以把它想像成金流公司的自動回報電話：只要客戶刷卡成功或續約失敗，對方系統就會立刻撥這通電話通知我們後台，萬一漏接，客人的權限就會卡死。",
+      "visual_title": "白話秒懂什麼是 Webhook",
+      "visual_subtitle": "金流公司的自動回報電話，漏接就會權限卡死",
+      "badge_text": "非技術人白話解",
+      "nodes": [
+        {
+          "label": "金流自動回撥",
+          "sub": "客戶刷卡或續約異動，對方系統立刻打",
+          "tag": "觸發",
+          "metric": "918 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "後台接聽更新",
+          "sub": "我們伺服器接到電話，即時開通或調整",
+          "tag": "同步",
+          "metric": "4 ★",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "漏接權限卡死",
+          "sub": "萬一網路瞬間漏接，付費客人就會卡在",
+          "tag": "風險",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "漏接電話就斷權限",
+      "callout_body": "刷卡成功或續約失敗全靠它通報，所以重試機制極關鍵",
+      "code_lines": [
+        "POST /api/webhooks/billing",
+        "# 金流通知刷卡成功或續約失敗 -> 漏接則權限不同步"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "這個改版之所以棘手",
+        "是因為它不是空地蓋新房",
+        "裡面已經跑著線上付費客戶",
+        "我給 GSD Core 丟進整份舊程式碼庫",
+        "外加 3 條不能踩紅線的商業規則",
+        "看看它到底能不能在不搞壞舊系統的前提下拆任務"
+      ],
+      "spoken_clauses": [
+        "這個改版之所以棘手",
+        "是因為它不是空地蓋新房",
+        "裡面已經跑著線上付費客戶",
+        "我給GSD Core丟進整份舊程式碼庫",
+        "外加三條不能踩紅線的商業規則",
+        "看看它到底能不能在不搞壞舊系統的前提下拆任務"
+      ],
+      "spoken_paragraph": "這個改版之所以棘手，是因為它不是空地蓋新房，裡面已經跑著線上付費客戶。我給GSD Core丟進整份舊程式碼庫，外加三條不能踩紅線的商業規則，看看它到底能不能在不搞壞舊系統的前提下拆任務。",
+      "visual_title": "線上付費系統的紅線考驗",
+      "visual_subtitle": "整份舊程式碼庫加 3 條紅線，絕不能改壞舊系統",
+      "badge_text": "3 條商業紅線",
+      "nodes": [
+        {
+          "label": "線上付費客戶",
+          "sub": "系統已經在線營運，出錯直接衝擊真實",
+          "tag": "現況",
+          "metric": "4 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "匯入完整舊碼",
+          "sub": "把整份既有專案庫直接交給 GSD Core",
+          "tag": "輸入",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "3 條商業紅線",
+          "sub": "明確掛上三道不可碰觸的保護規範來壓",
+          "tag": "條件",
+          "metric": "3 條紅線",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "帶著付費客戶改結構",
+      "callout_body": "不是空地蓋新房，考驗框架在不傷既有系統下拆解任務",
+      "code_lines": [
+        "# Input: Full Legacy Codebase + 3 Strict Rules",
+        "# Constraint: Zero breaking changes for live users"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "這 3 條商業規則非常明確：第一",
+        "團隊要分成管理員、成員跟唯讀三種權限",
+        "第二",
+        "Webhook 通知失敗時必須自動延遲重試並留紀錄",
+        "第三，絕對不能動到既有個人方案用戶原本的",
+        "扣款跟登入流程"
+      ],
+      "spoken_clauses": [
+        "這三條商業規則非常明確：第一",
+        "團隊要分成管理員、成員跟唯讀三種權限",
+        "第二",
+        "Webhook通知失敗時必須自動延遲重試並留紀錄",
+        "第三，絕對不能動到既有個人方案用戶原本的",
+        "扣款跟登入流程"
+      ],
+      "spoken_paragraph": "這三條商業規則非常明確：第一，團隊要分成管理員、成員跟唯讀三種權限。第二，Webhook通知失敗時必須自動延遲重試並留紀錄。第三，絕對不能動到既有個人方案用戶原本的扣款跟登入流程。",
+      "visual_title": "拆解 3 條不可踩商業紅線",
+      "visual_subtitle": "三級權限、失敗延遲重試，並死守個人方案流程",
+      "badge_text": "3 條規格底線",
+      "nodes": [
+        {
+          "label": "三種團隊角色",
+          "sub": "權限明確劃分為管理員、成員與唯讀三",
+          "tag": "規則 1",
+          "metric": "3 種權限",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "失敗延遲重試",
+          "sub": "Webhook 異常必須自動延後重試並保留",
+          "tag": "規則 2",
+          "metric": "12,516 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "保護個人方案",
+          "sub": "嚴禁動到既有個人用戶原本的扣款與登",
+          "tag": "規則 3",
+          "metric": "918 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "擴充新功能同時護舊客",
+      "callout_body": "三條規則白紙黑字定死，確保個人用戶完全不受影響",
+      "code_lines": [
+        "Rule 1: Team roles = admin | member | readonly",
+        "Rule 2: Webhook failed -> delayed retry + log",
+        "Rule 3: Legacy solo billing & login untouched"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "我先在專案根目錄跑完 /gsd-onboard",
+        "讓它把原本的資料庫結構",
+        "路由跟付款模組掃描一遍",
+        "接著走完 Discuss 確認完細節",
+        "它就正式進入 SPEC 階段",
+        "產出一張帶有前後依賴關係的任務圖"
+      ],
+      "spoken_clauses": [
+        "我先在專案根目錄跑完、gsd onboard",
+        "讓它把原本的資料庫結構",
+        "路由跟付款模組掃描一遍",
+        "接著走完Discuss確認完細節",
+        "它就正式進入SPEC階段",
+        "產出一張帶有前後依賴關係的任務圖"
+      ],
+      "spoken_paragraph": "我先在專案根目錄跑完、gsd onboard，讓它把原本的資料庫結構、路由跟付款模組掃描一遍。接著走完Discuss確認完細節，它就正式進入SPEC階段，產出一張帶有前後依賴關係的任務圖。",
+      "visual_title": "從 Onboard 走到 SPEC 任務圖",
+      "visual_subtitle": "掃完資料表與付款模組，確認細節後產出依賴藍圖",
+      "badge_text": "Onboard → SPEC",
+      "nodes": [
+        {
+          "label": "掃描原有架構",
+          "sub": "根目錄跑 /gsd-onboard 盤點資料庫",
+          "tag": "Step 1",
+          "metric": "12,516 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Discuss 對細節",
+          "sub": "逐項敲定三條紅線與邊界條件的具體作",
+          "tag": "Step 2",
+          "metric": "918 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "進入 SPEC 階段",
+          "sub": "將定案規格正式轉換成可執行的工程計",
+          "tag": "Step 3",
+          "metric": "4 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "產出依賴任務圖",
+          "sub": "明確標出各任務前後相依關係，不跳步",
+          "tag": "產出",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先摸清結構再排先後",
+      "callout_body": "走完掃描與 Discuss，自動產出帶前後依賴的任務圖",
+      "code_lines": [
+        "/gsd-onboard  # 掃描資料庫、路由與付款模組",
+        "# Discuss 完成 -> 進入 SPEC 產出相依任務圖"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "這張任務圖讓我眼睛一亮",
+        "它沒有把整個大需求混成一包",
+        "而是照順序拆成幾個明確節點",
+        "先擴充角色資料表與權限檢查層",
+        "再獨立建 Webhook 重試佇列",
+        "最後才把團隊介面跟舊版相容測試接上去"
+      ],
+      "spoken_clauses": [
+        "這張任務圖讓我眼睛一亮",
+        "它沒有把整個大需求混成一包",
+        "而是照順序拆成幾個明確節點",
+        "先擴充角色資料表與權限檢查層",
+        "再獨立建Webhook重試佇列",
+        "最後才把團隊介面跟舊版相容測試接上去"
+      ],
+      "spoken_paragraph": "這張任務圖讓我眼睛一亮！它沒有把整個大需求混成一包，而是照順序拆成幾個明確節點：先擴充角色資料表與權限檢查層，再獨立建Webhook重試佇列。最後才把團隊介面跟舊版相容測試接上去。",
+      "visual_title": "層次分明的四節點任務圖",
+      "visual_subtitle": "拒絕混成一包，從資料表底層一路穩推到相容測試",
+      "badge_text": "SPEC 任務拆解結果",
+      "nodes": [
+        {
+          "label": "角色表與權限層",
+          "sub": "先擴充角色資料表並建立底層權限檢查",
+          "tag": "節點 1",
+          "metric": "DB + Guard",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 佇列",
+          "sub": "獨立建置失敗自動延遲重試與異常紀錄",
+          "tag": "節點 2",
+          "metric": "4 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "串接團隊介面",
+          "sub": "等底層全部穩固後，再把團隊管理畫面",
+          "tag": "節點 3",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "舊版相容測試",
+          "sub": "壓軸驗證個人方案扣款與登入流程毫髮",
+          "tag": "節點 4",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆乾淨按順序才穩當",
+      "callout_body": "先打權限與重試佇列地基，最後接團隊介面並驗舊版相容",
+      "code_lines": [
+        "[1] Role Table & Guard -> [2] Webhook Retry Queue",
+        "[3] Team UI Integration -> [4] Legacy Compat Tests"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "更重要的是，每個小任務上面都綁定了",
+        "明確的依賴鎖跟驗收標準",
+        "像權限檢查層沒過關之前",
+        "後面的管理介面根本不會提早開寫",
+        "這直接根治了 AI 以前最愛犯的毛病",
+        "地基還沒打穩就急著亂蓋二樓，最後整棟歪掉"
+      ],
+      "spoken_clauses": [
+        "更重要的是，每個小任務上面都綁定了",
+        "明確的依賴鎖跟驗收標準",
+        "像權限檢查層沒過關之前",
+        "後面的管理介面根本不會提早開寫",
+        "這直接根治了AI以前最愛犯的毛病",
+        "地基還沒打穩就急著亂蓋二樓，最後整棟歪掉"
+      ],
+      "spoken_paragraph": "更重要的是，每個小任務上面都綁定了明確的依賴鎖跟驗收標準！像權限檢查層沒過關之前，後面的管理介面根本不會提早開寫。這直接根治了AI以前最愛犯的毛病：地基還沒打穩就急著亂蓋二樓。最後整棟歪掉。",
+      "visual_title": "任務綁定依賴鎖與驗收",
+      "visual_subtitle": "權限層沒過關，管理介面絕不提早開工",
+      "badge_text": "SPEC 依賴鎖定",
+      "nodes": [
+        {
+          "label": "任務依賴鎖定",
+          "sub": "前置模組過關才解鎖後續介面",
+          "tag": "依賴",
+          "metric": "Step 1",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "權限檢查層",
+          "sub": "優先完成角色驗證與邊界守門",
+          "tag": "地基",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "驗收標準綁定",
+          "sub": "每張任務明確定義過關條件",
+          "tag": "標準",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "管理介面排程",
+          "sub": "等待權限層綠燈後才進場開發",
+          "tag": "後置",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "杜絕搶跑蓋歪樓",
+      "callout_body": "強制按依賴順序施工，地基穩固才推進下階段",
+      "code_lines": [
+        "task: admin-ui",
+        "depends_on: [auth-rbac-guard]",
+        "acceptance: rbac unit tests pass"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "SaaS 任務拆解實戰",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "看到這邊你會發現",
+        "SPEC 階段最大的價值",
+        "就是把模糊的商業需求翻譯成機器不會誤讀的施工順序",
+        "每一步該改哪幾個檔案",
+        "怎麼算完成都寫得明明白白",
+        "那真正進入動工寫碼階段時",
+        "它怎麼防失憶，我們馬上來看"
+      ],
+      "spoken_clauses": [
+        "看到這邊你會發現",
+        "SPEC階段最大的價值",
+        "就是把模糊的商業需求翻譯成機器不會誤讀的施工順序",
+        "每一步該改哪幾個檔案",
+        "怎麼算完成都寫得明明白白",
+        "那真正進入動工寫碼階段時",
+        "它怎麼防失憶，我們馬上來看"
+      ],
+      "spoken_paragraph": "看到這邊你會發現，SPEC階段最大的價值，就是把模糊的商業需求翻譯成機器不會誤讀的施工順序。每一步該改哪幾個檔案、怎麼算完成都寫得明明白白。那真正進入動工寫碼階段時，它怎麼防失憶？我們馬上來看！",
+      "visual_title": "SPEC 翻譯成明確施工順序",
+      "visual_subtitle": "改動檔案與完成標準寫清，機器零誤讀",
+      "badge_text": "DISCOVER → SPEC",
+      "nodes": [
+        {
+          "label": "商業需求轉譯",
+          "sub": "把模糊想法拆成可執行規格書",
+          "tag": "SPEC",
+          "metric": "Phase 2",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "精準檔案清單",
+          "sub": "每一步明確鎖定要修改的檔案",
+          "tag": "範圍",
+          "metric": "12,516 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "完成判準明文化",
+          "sub": "先寫死驗收條件避免自由發揮",
+          "tag": "驗收",
+          "metric": "918 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "銜接防失憶動工",
+          "sub": "產出任務圖譜交給下階段執行",
+          "tag": "預告",
+          "metric": "4 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "消除需求模糊帶",
+      "callout_body": "把商業規則轉為檔案級施工圖，銜接下一階段",
+      "code_lines": [
+        "/gsd-new-project",
+        "# output: SPEC.md + explicit task graph",
+        "files: [src/auth/rbac.ts, src/api/webhook.ts]"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "進入 BUILD 動工階段",
+        "才是 GSD Core 最讓我佩服的設計",
+        "它不像傳統做法在同一個對話窗硬撐 50 輪",
+        "而是把剛剛拆好的任務一張一張派出去",
+        "讓每個 Subagent 在獨立乾淨的環境裡開工"
+      ],
+      "spoken_clauses": [
+        "進入BUILD動工階段",
+        "才是GSD Core最讓我佩服的設計",
+        "它不像傳統做法在同一個對話窗硬撐五十輪",
+        "而是把剛剛拆好的任務一張一張派出去",
+        "讓每個Subagent在獨立乾淨的環境裡開工"
+      ],
+      "spoken_paragraph": "進入BUILD動工階段，才是GSD Core最讓我佩服的設計。它不像傳統做法在同一個對話窗硬撐五十輪，而是把剛剛拆好的任務一張一張派出去，讓每個Subagent在獨立乾淨的環境裡開工！",
+      "visual_title": "BUILD 階段派發獨立子代理",
+      "visual_subtitle": "告別單一對話硬撐 50 輪，單任務獨立開工",
+      "badge_text": "GSD Core v1.25.0",
+      "nodes": [
+        {
+          "label": "告別單窗硬撐",
+          "sub": "打破傳統同個視窗撐 50 輪限制",
+          "tag": "痛點",
+          "metric": "50 輪",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "逐張任務派發",
+          "sub": "照規格圖譜逐一分派單張任務",
+          "tag": "派工",
+          "metric": "918 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "Subagent 派工",
+          "sub": "每個子代理只專注單一開發任務",
+          "tag": "執行",
+          "metric": "4 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "獨立乾淨環境",
+          "sub": "互相隔離開發不殘留舊錯誤",
+          "tag": "隔離",
+          "metric": "2 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕單窗硬撐",
+      "callout_body": "逐張派發任務給 Subagent，徹底擺脫上下文汙染",
+      "code_lines": [
+        "npx @opengsd/gsd-core@latest",
+        "BUILD: dispatch task_01 -> Subagent #1",
+        "BUILD: dispatch task_02 -> Subagent #2"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "這裡用到兩個超好用的觀念",
+        "Git Worktree 跟 Subagent",
+        "白話來講，Worktree",
+        "就像把同一份專案複製出好幾個獨立工作間",
+        "彼此檔案完全隔離",
+        "Subagent 則是隻領單張任務單進場的專項師傅"
+      ],
+      "spoken_clauses": [
+        "這裡用到兩個超好用的觀念",
+        "Git Worktree跟Subagent",
+        "白話來講，Worktree",
+        "就像把同一份專案複製出好幾個獨立工作間",
+        "彼此檔案完全隔離",
+        "Subagent則是隻領單張任務單進場的專項師傅"
+      ],
+      "spoken_paragraph": "這裡用到兩個超好用的觀念：Git Worktree跟Subagent。白話來講，Worktree就像把同一份專案複製出好幾個獨立工作間，彼此檔案完全隔離。Subagent則是隻領單張任務單進場的專項師傅。",
+      "visual_title": "Worktree 與子代理隔離協作",
+      "visual_subtitle": "獨立工作間完全隔離檔案，專項師傅領單施工",
+      "badge_text": "雙核心隔離架構",
+      "nodes": [
+        {
+          "label": "Git Worktree",
+          "sub": "把同份專案切出多個獨立工作間",
+          "tag": "隔離",
+          "metric": "918 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "檔案完全隔離",
+          "sub": "各工作間互不幹擾也不搶檔案",
+          "tag": "安全",
+          "metric": "4 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "Subagent 師傅",
+          "sub": "只領單張任務單進場的專項師傅",
+          "tag": "專項",
+          "metric": "2 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "專責單點突破",
+          "sub": "縮小視野讓每塊程式碼更精準",
+          "tag": "聚焦",
+          "metric": "12,516 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一間配一師傅",
+      "callout_body": "工作間切開檔案邊界，專項師傅只做單張任務",
+      "code_lines": [
+        "git worktree add ../wt-auth feat/rbac",
+        "git worktree add ../wt-webhook feat/retry",
+        "gsd spawn --worker subagent --task single"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "這樣切開有什麼威力",
+        "回到我們的 SaaS 改版案例",
+        "當權限分級跟 Webhook",
+        "重試兩個模組沒有互相卡住時",
+        "GSD Core 可以直接開出兩個獨立的 Worktree",
+        "讓兩組子代理同步平行開發",
+        "完全不會互相覆蓋程式碼"
+      ],
+      "spoken_clauses": [
+        "這樣切開有什麼威力",
+        "回到我們的SaaS軟體服務改版案例",
+        "當權限分級跟Webhook",
+        "重試兩個模組沒有互相卡住時",
+        "GSD Core可以直接開出兩個獨立的Worktree",
+        "讓兩組子代理同步平行開發",
+        "完全不會互相覆蓋程式碼"
+      ],
+      "spoken_paragraph": "這樣切開有什麼威力？回到我們的SaaS軟體服務改版案例！當權限分級跟Webhook重試兩個模組沒有互相卡住時，GSD Core可以直接開出兩個獨立的Worktree，讓兩組子代理同步平行開發，完全不會互相覆蓋程式碼。",
+      "visual_title": "雙 Worktree 同步平行開發",
+      "visual_subtitle": "權限分級與 Webhook 重試雙線並進零覆蓋",
+      "badge_text": "SaaS 雙模組並行",
+      "nodes": [
+        {
+          "label": "權限分級模組",
+          "sub": "在獨立工作間開發角色權限邏輯",
+          "tag": "支線 A",
+          "metric": "Worktree 1",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 重試",
+          "sub": "同步開發事件重試機制不互相卡住",
+          "tag": "支線 B",
+          "metric": "Worktree 2",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "雙組子代理並行",
+          "sub": "GSD Core 同步排程兩路開發",
+          "tag": "並行",
+          "metric": "2x 同步",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "零程式碼覆蓋",
+          "sub": "實體目錄分開徹底杜絕互蓋檔",
+          "tag": "防衝突",
+          "metric": "0 覆蓋",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙線開發不打架",
+      "callout_body": "無依賴模組同步開工，效率翻倍且絕不覆蓋碼",
+      "code_lines": [
+        "[wt-1] feat/rbac-roles    -> Subagent A (running)",
+        "[wt-2] feat/webhook-retry -> Subagent B (running)",
+        "status: 0 file conflicts"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "而且每個 Subagent 進場時",
+        "它的 Context 都是全新清空的",
+        "它只讀自己這張任務的規格",
+        "依賴介面跟相關檔案",
+        "不會被上一關卡住的報錯紀錄幹擾",
+        "頭腦乾淨，寫出來的程式碼品質立刻穩非常多"
+      ],
+      "spoken_clauses": [
+        "而且每個Subagent進場時",
+        "它的Context都是全新清空的",
+        "它只讀自己這張任務的規格",
+        "依賴介面跟相關檔案",
+        "不會被上一關卡住的報錯紀錄幹擾",
+        "頭腦乾淨，寫出來的程式碼品質立刻穩非常多"
+      ],
+      "spoken_paragraph": "而且每個Subagent進場時，它的Context都是全新清空的！它只讀自己這張任務的規格、依賴介面跟相關檔案，不會被上一關卡住的報錯紀錄幹擾。頭腦乾淨，寫出來的程式碼品質立刻穩非常多！",
+      "visual_title": "清空 Context 保程式碼品質",
+      "visual_subtitle": "子代理只讀當前規格與檔案，不受舊報錯幹擾",
+      "badge_text": "零包袱執行環境",
+      "nodes": [
+        {
+          "label": "全新 Context",
+          "sub": "子代理進場時上下文完全清空",
+          "tag": "清空",
+          "metric": "0 雜訊",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "只讀單張規格",
+          "sub": "僅載入當前任務與依賴介面",
+          "tag": "精準",
+          "metric": "12,516 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "隔絕舊報錯",
+          "sub": "不被上一關卡住的除錯紀錄幹擾",
+          "tag": "防汙染",
+          "metric": "918 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "輸出品質穩定",
+          "sub": "注意力集中讓實作正確率大升",
+          "tag": "成果",
+          "metric": "4 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "頭腦乾淨寫碼穩",
+      "callout_body": "全新 Context 隔絕舊報錯雜訊，輸出品質大增",
+      "code_lines": [
+        "context: fresh (0 prior errors)",
+        "load: [SPEC_04.md, src/auth/interface.ts]",
+        "ignore: previous_task_debug_logs"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "更狠的是它的驗證機制",
+        "以前讓 AI 寫完，它口頭跟你說我改好了",
+        "結果你一跑起來到處報錯",
+        "在 GSD Core 裡，沒跑過測試就不算完成",
+        "每寫完一個模組",
+        "它會強制執行對應的單元測試跟整合測試來驗證"
+      ],
+      "spoken_clauses": [
+        "更狠的是它的驗證機制",
+        "以前讓AI寫完，它口頭跟你說我改好了",
+        "結果你一跑起來到處報錯",
+        "在GSD Core裡，沒跑過測試就不算完成",
+        "每寫完一個模組",
+        "它會強制執行對應的單元測試跟整合測試來驗證"
+      ],
+      "spoken_paragraph": "更狠的是它的驗證機制。以前讓AI寫完，它口頭跟你說我改好了，結果你一跑起來到處報錯。在GSD Core裡，沒跑過測試就不算完成！每寫完一個模組，它會強制執行對應的單元測試跟整合測試來驗證。",
+      "visual_title": "沒過測試就不算完工",
+      "visual_subtitle": "拒絕 AI 口頭報喜，強制跑完單元與整合測試",
+      "badge_text": "強制實測驗證門檻",
+      "nodes": [
+        {
+          "label": "拒絕口頭完工",
+          "sub": "不採信 AI 單方面聲稱已修好",
+          "tag": "鐵律",
+          "metric": "12,516 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "強制單元測試",
+          "sub": "每寫完一個模組先測核心邏輯",
+          "tag": "驗證 1",
+          "metric": "918 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "強制整合測試",
+          "sub": "串聯模組檢查真實介面與狀態",
+          "tag": "驗證 2",
+          "metric": "4 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "過關才結案",
+          "sub": "測試全數通過才允許標記完成",
+          "tag": "門檻",
+          "metric": "100% 通過",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "測試過才算數",
+      "callout_body": "寫完模組強制自動跑雙層測試，杜絕假完工",
+      "code_lines": [
+        "npm test -- --runInBand",
+        "PASS tests/unit/rbac.spec.ts",
+        "PASS tests/integration/webhook.spec.ts"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "question",
+      "clauses": [
+        "像我這次實測 Webhook 重試功能時",
+        "它真的模擬了網路逾時跟伺服器回傳 500 錯誤",
+        "直接驗證系統有沒有照規定間隔重試",
+        "會不會重複發兩次通知",
+        "只要測試紅燈",
+        "子代理就自己留在 Worktree 裡修到全綠"
+      ],
+      "spoken_clauses": [
+        "像我這次實測Webhook重試功能時",
+        "它真的模擬了網路逾時跟伺服器回傳五百錯誤",
+        "直接驗證系統有沒有照規定間隔重試",
+        "會不會重複發兩次通知",
+        "只要測試紅燈",
+        "子代理就自己留在Worktree裡修到全綠"
+      ],
+      "spoken_paragraph": "像我這次實測Webhook重試功能時，它真的模擬了網路逾時跟伺服器回傳五百錯誤，直接驗證系統有沒有照規定間隔重試、會不會重複發兩次通知。只要測試紅燈，子代理就自己留在Worktree裡修到全綠！",
+      "visual_title": "實測故障模擬直到全綠",
+      "visual_subtitle": "模擬逾時與 500 錯誤，紅燈就留在工作間自修",
+      "badge_text": "HTTP 500 與逾時實測",
+      "nodes": [
+        {
+          "label": "模擬網路逾時",
+          "sub": "實測連線中斷時是否依間隔重試",
+          "tag": "情境 1",
+          "metric": "918 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "模擬 500 錯誤",
+          "sub": "驗證伺服器異常時的退避重試機制",
+          "tag": "情境 2",
+          "metric": "HTTP 500",
+          "icon": "zap",
+          "trend": "neutral"
+        },
+        {
+          "label": "防重複發通知",
+          "sub": "確保冪等檢查不會重複觸發兩次",
+          "tag": "斷言",
+          "metric": "只發 1 次",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "紅燈原間自修",
+          "sub": "子代理留在 Worktree 修到全綠",
+          "tag": "閉環",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "紅燈自修到全綠",
+      "callout_body": "驗證重試間隔與防重複通知，沒全綠不準離開",
+      "code_lines": [
+        "MOCK: timeout (3000ms) -> retry #1",
+        "MOCK: HTTP 500 -> backoff retry #2",
+        "ASSERT: notifications_sent === 1 [PASS]"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warning",
+      "clauses": [
+        "同時，它還會連帶跑一遍既有個人方案的回歸測試",
+        "幫我們把第 3 條商業規則死死守住",
+        "萬一新寫的權限中介層不小心擋到舊用戶的登入或扣款",
+        "當下立刻報錯攔截",
+        "根本不會讓壞掉的程式碼溜進主分支裡改東壞西"
+      ],
+      "spoken_clauses": [
+        "同時，它還會連帶跑一遍既有個人方案的回歸測試",
+        "幫我們把第三條商業規則死死守住",
+        "萬一新寫的權限中介層不小心擋到舊用戶的登入或扣款",
+        "當下立刻報錯攔截",
+        "根本不會讓壞掉的程式碼溜進主分支裡改東壞西"
+      ],
+      "spoken_paragraph": "同時，它還會連帶跑一遍既有個人方案的回歸測試，幫我們把第三條商業規則死死守住！萬一新寫的權限中介層不小心擋到舊用戶的登入或扣款，當下立刻報錯攔截，根本不會讓壞掉的程式碼溜進主分支裡改東壞西。",
+      "visual_title": "回歸測試死守舊用戶權益",
+      "visual_subtitle": "連動測試個人方案登入與扣款，異常立刻攔截",
+      "badge_text": "守住第 3 條商業規則",
+      "nodes": [
+        {
+          "label": "個人方案回歸",
+          "sub": "連帶重跑既有個人用戶核心流程",
+          "tag": "回歸",
+          "metric": "規則 #3",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "登入扣款防護",
+          "sub": "檢查權限中介層有無誤擋舊用戶",
+          "tag": "防線",
+          "metric": "2 Forks",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "當下報錯攔截",
+          "sub": "一發現異常立刻紅燈停在工作間",
+          "tag": "攔截",
+          "metric": "12,516 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "保護主分支",
+          "sub": "壞掉的程式碼絕不溜進主線破壞",
+          "tag": "主線",
+          "metric": "918 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "壞碼不進主分支",
+      "callout_body": "新權限中介層若誤傷舊功能，當場報錯攔下",
+      "code_lines": [
+        "RUN: regression/personal-plan.spec.ts",
+        "CHECK: legacy login & billing flow",
+        "GATE: block merge on any failure"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Worktree 與測試",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "等到這輪任務全部亮綠燈",
+        "GSD Core 會照著清楚的",
+        "邊界整理成一筆一筆乾淨的 Git 提交紀錄",
+        "不會把十幾個功能揉成一團神秘大改動",
+        "程式碼都寫完測過了",
+        "接下來最後一關 REVIEW 要怎麼驗收才最省力",
+        "我們繼續拆"
+      ],
+      "spoken_clauses": [
+        "等到這輪任務全部亮綠燈",
+        "GSD Core會照著清楚的",
+        "邊界整理成一筆一筆乾淨的Git提交紀錄",
+        "不會把十幾個功能揉成一團神秘大改動",
+        "程式碼都寫完測過了",
+        "接下來最後一關REVIEW要怎麼驗收才最省力",
+        "我們繼續拆"
+      ],
+      "spoken_paragraph": "等到這輪任務全部亮綠燈，GSD Core會照著清楚的邊界整理成一筆一筆乾淨的Git提交紀錄，不會把十幾個功能揉成一團神秘大改動。程式碼都寫完測過了，接下來最後一關REVIEW要怎麼驗收才最省力？我們繼續拆！",
+      "visual_title": "全綠後整理乾淨 Git 提交",
+      "visual_subtitle": "依模組邊界分筆提交，告別一團神秘大改動",
+      "badge_text": "BUILD → REVIEW",
+      "nodes": [
+        {
+          "label": "任務全數亮綠燈",
+          "sub": "確認所有單元整合與回歸都過關",
+          "tag": "前置",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "清楚邊界拆提交",
+          "sub": "依功能切分一筆一筆獨立提交",
+          "tag": "規範",
+          "metric": "12,516 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕神秘大改動",
+          "sub": "不把十幾個功能揉成一團難查碼",
+          "tag": "對比",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "銜接 REVIEW",
+          "sub": "準備用最省力方式完成終審把關",
+          "tag": "下關",
+          "metric": "Phase 4",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "提交紀錄一清二楚",
+      "callout_body": "一個任務一筆乾淨提交，為最後驗收鋪平道路",
+      "code_lines": [
+        "git commit -m 'feat(rbac): role guard [SPEC-01]'",
+        "git commit -m 'feat(webhook): backoff [SPEC-02]'",
+        "# next stage: REVIEW"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "excited",
+      "clauses": [
+        "前面透過 Worktree 把 SaaS",
+        "權限跟 Webhook 重試並行開發完",
+        "其實最花時間的瓶頸現在才開始",
+        "以前我用 AI 寫完 800 行程式碼",
+        "自己光看差異就花 40 分鐘",
+        "審到後面眼花，線上還是照樣出包"
+      ],
+      "spoken_clauses": [
+        "前面透過Worktree把SaaS軟體服務",
+        "權限跟Webhook重試並行開發完",
+        "其實最花時間的瓶頸現在才開始",
+        "以前我用AI寫完八百行程式碼",
+        "自己光看差異就花四十分鐘",
+        "審到後面眼花，線上還是照樣出包"
+      ],
+      "spoken_paragraph": "前面透過Worktree把SaaS軟體服務權限跟Webhook重試並行開發完，其實最花時間的瓶頸現在才開始！以前我用AI寫完八百行程式碼，自己光看差異就花四十分鐘，審到後面眼花，線上還是照樣出包。",
+      "visual_title": "800 行程式碼審查瓶頸",
+      "visual_subtitle": "寫碼變快但人眼審差異花 40 分鐘，仍會漏包",
+      "badge_text": "800 行差異 / 40 分鐘",
+      "nodes": [
+        {
+          "label": "寫完 800 行碼",
+          "sub": "並行開發快速產出大量新程式碼",
+          "tag": "產出",
+          "metric": "800 行",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "人眼審 40 分鐘",
+          "sub": "人工逐行比對差異既耗時又燒腦",
+          "tag": "耗時",
+          "metric": "40 分鐘",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "審查疲勞眼花",
+          "sub": "看幾百行差異後注意力急劇下降",
+          "tag": "風險",
+          "metric": "4 ★",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "線上照樣出包",
+          "sub": "隱藏邊界錯誤溜上線造成故障",
+          "tag": "後果",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "人眼審查成瓶頸",
+      "callout_body": "寫得越快審得越累，眼花漏看線上照樣出事",
+      "code_lines": [
+        "git diff --stat main..feat/saas-v2",
+        "18 files changed, 812 insertions(+)",
+        "# manual review time: ~40 mins"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "這就是 GSD Core 把",
+        "REVIEW 獨立成最後一道關卡的原因",
+        "它不接受 AI 隨口回一句我改好了",
+        "而是強迫代理把實跑證據端上桌",
+        "就像去修車廠交車",
+        "師傅不只口頭說修好",
+        "還會把電腦檢測報告攤開給你看"
+      ],
+      "spoken_clauses": [
+        "這就是GSD Core把",
+        "REVIEW獨立成最後一道關卡的原因",
+        "它不接受AI隨口回一句我改好了",
+        "而是強迫代理把實跑證據端上桌",
+        "就像去修車廠交車",
+        "師傅不只口頭說修好",
+        "還會把電腦檢測報告攤開給你看"
+      ],
+      "spoken_paragraph": "這就是GSD Core把REVIEW獨立成最後一道關卡的原因。它不接受AI隨口回一句我改好了，而是強迫代理把實跑證據端上桌，就像去修車廠交車，師傅不只口頭說修好，還會把電腦檢測報告攤開給你看。",
+      "visual_title": "REVIEW 強制端出實跑證據",
+      "visual_subtitle": "比照修車廠攤開電腦檢測報告，拒絕口頭承諾",
+      "badge_text": "Evidence-Based Rev",
+      "nodes": [
+        {
+          "label": "獨立 REVIEW",
+          "sub": "寫完碼不直接結案，專設終審門檻",
+          "tag": "關卡",
+          "metric": "Phase 4",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕口頭說修好",
+          "sub": "不採信文字自評，必須有實測依據",
+          "tag": "原則",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "攤開檢測報告",
+          "sub": "像修車交車般附上完整電腦檢測",
+          "tag": "比喻",
+          "metric": "2 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "實跑證據上桌",
+          "sub": "附上真實測試輸出供人類快速核對",
+          "tag": "交付",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拿證據才準交車",
+      "callout_body": "獨立驗收關卡強制提交實跑數據，眼見為憑",
+      "code_lines": [
+        "STAGE: REVIEW (independent gate)",
+        "REQUIRE: test logs + runtime evidence",
+        "REJECT: unverified verbal claim"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "回到這個 SaaS 訂閱系統實測",
+        "當權限分級跟重試佇列兩條線跑完",
+        "系統會自動觸發驗收子代理",
+        "它拿一開始鎖死的 3 條商業規則當考卷",
+        "逐題核對真實的單元測試跟整合測試輸出",
+        "少過一條就直接打回重練"
+      ],
+      "spoken_clauses": [
+        "回到這個SaaS軟體服務訂閱系統實測",
+        "當權限分級跟重試佇列兩條線跑完",
+        "系統會自動觸發驗收子代理",
+        "它拿一開始鎖死的三條商業規則當考卷",
+        "逐題核對真實的單元測試跟整合測試輸出",
+        "少過一條就直接打回重練"
+      ],
+      "spoken_paragraph": "回到這個SaaS軟體服務訂閱系統實測，當權限分級跟重試佇列兩條線跑完，系統會自動觸發驗收子代理。它拿一開始鎖死的三條商業規則當考卷，逐題核對真實的單元測試跟整合測試輸出，少過一條就直接打回重練！",
+      "visual_title": "驗收子代理逐題核對考卷",
+      "visual_subtitle": "拿 3 條商業規則對照測試輸出，少一條就打回",
+      "badge_text": "3 條規則逐題批改",
+      "nodes": [
+        {
+          "label": "自動觸發驗收",
+          "sub": "雙支線開發完成後立刻喚醒終審",
+          "tag": "自動化",
+          "metric": "4 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "3 條規則當考卷",
+          "sub": "直接以最初鎖定的商業規格為基準",
+          "tag": "考卷",
+          "metric": "3 條規則",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "核對真實輸出",
+          "sub": "逐題查驗單元與整合測試實跑紀錄",
+          "tag": "查核",
+          "metric": "12,516 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "未過打回重練",
+          "sub": "只要漏掉任一條立刻退回修改",
+          "tag": "嚴格",
+          "metric": "918 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "少一條打回重練",
+      "callout_body": "自動觸發獨立驗收代理，嚴格比對實測輸出",
+      "code_lines": [
+        "TRIGGER: review-subagent",
+        "CHECK [1/3] RBAC isolation   -> PASS",
+        "CHECK [2/3] Webhook backoff  -> PASS",
+        "CHECK [3/3] Legacy personal  -> PASS"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "我實測時故意在 Webhook",
+        "逾時回傳塞了一個小陷阱",
+        "讓它在第 3 次失敗時漏寫退避延遲",
+        "換作平常原生對話",
+        "AI 常常看測試紅字就隨便把斷言刪掉偷渡過關",
+        "但這邊驗收代理直接抓包，硬是逼回修改"
+      ],
+      "spoken_clauses": [
+        "我實測時故意在Webhook",
+        "逾時回傳塞了一個小陷阱",
+        "讓它在第三次失敗時漏寫退避延遲",
+        "換作平常原生對話",
+        "AI常常看測試紅字就隨便把斷言刪掉偷渡過關",
+        "但這邊驗收代理直接抓包，硬是逼回修改"
+      ],
+      "spoken_paragraph": "我實測時故意在Webhook逾時回傳塞了一個小陷阱，讓它在第三次失敗時漏寫退避延遲。換作平常原生對話，AI常常看測試紅字就隨便把斷言刪掉偷渡過關。但這邊驗收代理直接抓包，硬是逼回修改！",
+      "visual_title": "實測埋陷阱抓包偷渡過關",
+      "visual_subtitle": "故意漏寫第 3 次退避延遲，驗收代理直接抓包",
+      "badge_text": "反偷刪斷言實測",
+      "nodes": [
+        {
+          "label": "故意埋設陷阱",
+          "sub": "第 3 次失敗刻意漏寫退避延遲",
+          "tag": "實測",
+          "metric": "第 3 次",
+          "icon": "zap",
+          "trend": "neutral"
+        },
+        {
+          "label": "原生常刪斷言",
+          "sub": "傳統對話看紅字常偷刪測試敷衍",
+          "tag": "舊痛點",
+          "metric": "12,516 ★",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "驗收代理抓包",
+          "sub": "獨立代理對照規格當場識破漏洞",
+          "tag": "抓包",
+          "metric": "100% 攔截",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "硬逼退回修改",
+          "sub": "絕不放水直到退避邏輯完整補齊",
+          "tag": "結果",
+          "metric": "4 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "杜絕刪測試偷渡",
+      "callout_body": "驗收代理對照原始規格抓包，逼退重寫到位",
+      "code_lines": [
+        "TRAP: missing backoff on 3rd failure",
+        "REVIEW: assertion tampering blocked!",
+        "ACTION: reject & return to Worktree"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "更讓我滿意的是它的 Git 提交紀錄",
+        "以前 AI 改壞重試 5 次",
+        "歷史紀錄就像被揉爛的草稿紙一樣一團亂",
+        "現在每個驗收通過的小任務才對應一筆乾淨提交",
+        "訊息直接連回規格編號",
+        "之後追查問題 10 秒就定位"
+      ],
+      "spoken_clauses": [
+        "更讓我滿意的是它的Git提交紀錄",
+        "以前AI改壞重試五次",
+        "歷史紀錄就像被揉爛的草稿紙一樣一團亂",
+        "現在每個驗收通過的小任務才對應一筆乾淨提交",
+        "訊息直接連回規格編號",
+        "之後追查問題十秒就定位"
+      ],
+      "spoken_paragraph": "更讓我滿意的是它的Git提交紀錄。以前AI改壞重試五次，歷史紀錄就像被揉爛的草稿紙一樣一團亂。現在每個驗收通過的小任務才對應一筆乾淨提交，訊息直接連回規格編號，之後追查問題十秒就定位。",
+      "visual_title": "提交連回規格 10 秒定位",
+      "visual_subtitle": "告別重試 5 次揉爛草稿，過關才留乾淨提交",
+      "badge_text": "追查問題 10 秒定位",
+      "nodes": [
+        {
+          "label": "告別揉爛草稿",
+          "sub": "不再殘留改壞重試 5 次的雜亂紀錄",
+          "tag": "舊痛點",
+          "metric": "省 5 次亂",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "驗收過才提交",
+          "sub": "每個通過終審的小任務留一筆紀錄",
+          "tag": "乾淨",
+          "metric": "1 任務 1 筆",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "綁定規格編號",
+          "sub": "提交訊息直接對應原始規格與決策",
+          "tag": "追溯",
+          "metric": "4 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "10 秒快速定位",
+          "sub": "日後線上追查問題能秒速鎖定改動",
+          "tag": "維運",
+          "metric": "10 秒",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "歷史像索引表",
+      "callout_body": "提交紀錄綁定規格編號，日後排錯 10 秒鎖定",
+      "code_lines": [
+        "a1b2c3d feat(auth): enforce tenant rbac (#SPEC-01)",
+        "e4f5g6h feat(hook): exp backoff retry (#SPEC-02)",
+        "# locate bug commit in 10s"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "question",
+      "clauses": [
+        "那人還要看程式碼嗎",
+        "當然要，但你的角色從逐行抓錯字",
+        "升級成核對關鍵決策跟驗收報告",
+        "原本我要花 40 分鐘盯著幾百行差異看",
+        "現在 5，分鐘確認完核心權限邏輯",
+        "跟測試截圖就能安心合併",
+        "心智負擔差超多"
+      ],
+      "spoken_clauses": [
+        "那人還要看程式碼嗎",
+        "當然要，但你的角色從逐行抓錯字",
+        "升級成核對關鍵決策跟驗收報告",
+        "原本我要花四十分鐘盯著幾百行差異看",
+        "現在五分鐘確認完核心權限邏輯",
+        "跟測試截圖就能安心合併",
+        "心智負擔差超多"
+      ],
+      "spoken_paragraph": "那人還要看程式碼嗎？當然要，但你的角色從逐行抓錯字，升級成核對關鍵決策跟驗收報告。原本我要花四十分鐘盯著幾百行差異看，現在五分鐘確認完核心權限邏輯跟測試截圖就能安心合併，心智負擔差超多！",
+      "visual_title": "人審從 40 分鐘縮至 5 分鐘",
+      "visual_subtitle": "從逐行抓錯字升級成核對關鍵決策與驗收報告",
+      "badge_text": "40 分鐘 → 5 分鐘",
+      "nodes": [
+        {
+          "label": "角色向上升級",
+          "sub": "不再逐行抓錯字，改審架構決策",
+          "tag": "定位",
+          "metric": "918 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "聚焦核心邏輯",
+          "sub": "只重點檢視關鍵權限與計費規則",
+          "tag": "重點",
+          "metric": "4 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "核對測試截圖",
+          "sub": "快速查驗自動化驗收報告與實測圖",
+          "tag": "證據",
+          "metric": "2 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "5 分鐘安心合併",
+          "sub": "審查時間從 40 分鐘壓縮到 5 分鐘",
+          "tag": "效率",
+          "metric": "省 35 分鐘",
+          "icon": "github",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "大幅降低心智負擔",
+      "callout_body": "專注核心權限邏輯與測試截圖，5 分鐘安心合併",
+      "code_lines": [
+        "PR #42: Ready to Merge (All Checks Green)",
+        "Review Focus: RBAC policy + test report",
+        "Human review time: 40m -> 5m"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "而且這套流程跑完 REVIEW 不會直接結束",
+        "它還會把這次踩過的坑自動沉澱進專案文件裡",
+        "像我們剛剛發現舊系統的",
+        "計費介面不能隨便動欄位",
+        "這條教訓寫進狀態檔後",
+        "下個里程碑的代理一開工就知道要繞開"
+      ],
+      "spoken_clauses": [
+        "而且這套流程跑完REVIEW不會直接結束",
+        "它還會把這次踩過的坑自動沉澱進專案文件裡",
+        "像我們剛剛發現舊系統的",
+        "計費介面不能隨便動欄位",
+        "這條教訓寫進狀態檔後",
+        "下個里程碑的代理一開工就知道要繞開"
+      ],
+      "spoken_paragraph": "而且這套流程跑完REVIEW不會直接結束，它還會把這次踩過的坑自動沉澱進專案文件裡。像我們剛剛發現舊系統的計費介面不能隨便動欄位，這條教訓寫進狀態檔後，下個里程碑的代理一開工就知道要繞開。",
+      "visual_title": "踩坑經驗自動沉澱進文件",
+      "visual_subtitle": "計費禁區自動寫進狀態檔，下輪代理開工即避開",
+      "badge_text": "知識沉澱閉環",
+      "nodes": [
+        {
+          "label": "踩坑自動沉澱",
+          "sub": "REVIEW 後不直接結束而是回寫經驗",
+          "tag": "復盤",
+          "metric": "4 ★",
+          "icon": "notion",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定計費禁區",
+          "sub": "記下舊系統計費欄位不可隨意更動",
+          "tag": "教訓",
+          "metric": "2 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "寫進專案狀態檔",
+          "sub": "將避坑規則存入本地知識與狀態檔",
+          "tag": "文件",
+          "metric": "12,516 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "下輪開工避雷",
+          "sub": "下個里程碑的代理一進場就懂繞開",
+          "tag": "傳承",
+          "metric": "918 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "錯誤絕不踩兩次",
+      "callout_body": "驗收後自動更新狀態檔，把教訓留給下個里程碑",
+      "code_lines": [
+        "UPDATE: .gsd/STATE.md",
+        "+ constraint: do not alter legacy billing fields",
+        "# auto-loaded in next milestone"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "AI 驗收與復盤閉環",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "很多人覺得多跑一層驗收跟復盤很浪費 Token",
+        "我實際算帳反而相反",
+        "因為乾淨的執行環境跟早點抓錯",
+        "省掉後續無止盡的修補循環",
+        "這整套 SaaS 改版跑下來",
+        "總消耗比我直接硬聊還省了快 35%"
+      ],
+      "spoken_clauses": [
+        "很多人覺得多跑一層驗收跟復盤很浪費Token",
+        "我實際算帳反而相反",
+        "因為乾淨的執行環境跟早點抓錯",
+        "省掉後續無止盡的修補循環",
+        "這整套SaaS軟體服務改版跑下來",
+        "總消耗比我直接硬聊還省了快百分之三十五"
+      ],
+      "spoken_paragraph": "很多人覺得多跑一層驗收跟復盤很浪費Token，我實際算帳反而相反！因為乾淨的執行環境跟早點抓錯，省掉後續無止盡的修補循環，這整套SaaS軟體服務改版跑下來，總消耗比我直接硬聊還省了快百分之三十五。",
+      "visual_title": "多跑驗收反省 35% Token",
+      "visual_subtitle": "環境乾淨又早點抓錯，省下無止盡修補循環",
+      "badge_text": "Token 實測省快 35%",
+      "nodes": [
+        {
+          "label": "破解浪費迷思",
+          "sub": "多一層驗收並非白花額外 Token",
+          "tag": "反直覺",
+          "metric": "省 35%",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨環境省耗",
+          "sub": "不帶幾十輪冗長歷史避免重複計費",
+          "tag": "省量",
+          "metric": "12,516 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "早點抓錯止血",
+          "sub": "在單模組階段攔截避免全盤重修",
+          "tag": "止損",
+          "metric": "918 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "總消耗省 35%",
+          "sub": "整套 SaaS 改版比直接硬聊更省錢",
+          "tag": "實帳",
+          "metric": "-35% Token",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "早抓錯反而省錢",
+      "callout_body": "斬斷長對話修補黑洞，整輪實測反省快 35%",
+      "code_lines": [
+        "DIRECT CHAT: long context + rework loop = 100%",
+        "GSD CORE:    fresh context + early gate = 65%",
+        "NET SAVING:  ~35% total tokens"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "講到這裡，很多人一定會問",
+        "那我已經訂了 Claude Code 或 Codex",
+        "裝 GSD Core 到底是要取代它們",
+        "還是疊加使用，答案非常明確",
+        "它完全不是替代品",
+        "而是外掛在這些 AI 引擎外層的流程骨架"
+      ],
+      "spoken_clauses": [
+        "講到這裡，很多人一定會問",
+        "那我已經訂了Claude Code或Codex",
+        "裝GSD Core到底是要取代它們",
+        "還是疊加使用，答案非常明確",
+        "它完全不是替代品",
+        "而是外掛在這些AI引擎外層的流程骨架"
+      ],
+      "spoken_paragraph": "講到這裡，很多人一定會問，那我已經訂了Claude Code或Codex，裝GSD Core到底是要取代它們，還是疊加使用？答案非常明確，它完全不是替代品，而是外掛在這些AI引擎外層的流程骨架。",
+      "visual_title": "不是取代而是外掛流程骨架",
+      "visual_subtitle": "直接疊加在 Claude Code 與 Codex 外層運作",
+      "badge_text": "多引擎外掛骨架",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "原本訂閱的終端寫碼引擎照常運作",
+          "tag": "底層",
+          "metric": "12,516 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 引擎",
+          "sub": "支援多執行環境不用放棄既有工具",
+          "tag": "底層",
+          "metric": "918 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "外掛流程骨架",
+          "sub": "GSD Core 套在外層管規格與驗收",
+          "tag": "疊加",
+          "metric": "4 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "疊加而非取代",
+          "sub": "兩者分工互補把引擎戰力最大化",
+          "tag": "定位",
+          "metric": "1+1 > 2",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "疊加非互相取代",
+      "callout_body": "保留原本訂閱引擎，外層補上規格與驗證骨架",
+      "code_lines": [
+        "npx @opengsd/gsd-core@latest",
+        "# runtime: Claude Code | Codex | other agents",
+        "# role: spec-driven workflow harness"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "用個具體一點的比喻",
+        "原生 Claude Code 跟",
+        "Codex 就像馬力超強的引擎",
+        "油門踩下去跑超快",
+        "而 GSD Core 是副駕駛座的領航員加路書",
+        "負責在你衝進彎道前先報路況",
+        "不讓整臺車衝出護欄"
+      ],
+      "spoken_clauses": [
+        "用個具體一點的比喻",
+        "原生Claude Code跟",
+        "Codex就像馬力超強的引擎",
+        "油門踩下去跑超快",
+        "而GSD Core是副駕駛座的領航員加路書",
+        "負責在你衝進彎道前先報路況",
+        "不讓整臺車衝出護欄"
+      ],
+      "spoken_paragraph": "用個具體一點的比喻，原生Claude Code跟Codex就像馬力超強的引擎，油門踩下去跑超快。而GSD Core是副駕駛座的領航員加路書，負責在你衝進彎道前先報路況，不讓整臺車衝出護欄。",
+      "visual_title": "引擎配領航員不衝出護欄",
+      "visual_subtitle": "原生工具是超強馬力，GSD Core 是路書與領航",
+      "badge_text": "賽車分工比喻",
+      "nodes": [
+        {
+          "label": "高馬力引擎",
+          "sub": "Claude Code 與 Codex 寫碼速度極快",
+          "tag": "動力",
+          "metric": "918 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "副駕領航員",
+          "sub": "GSD Core 負責控管節奏與邊界",
+          "tag": "引導",
+          "metric": "4 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "精準賽道路書",
+          "sub": "開跑前把彎道與規格標得清清楚楚",
+          "tag": "路書",
+          "metric": "2 Forks",
+          "icon": "maps",
+          "trend": "up"
+        },
+        {
+          "label": "防衝出護欄",
+          "sub": "入彎前預警攔截，不讓專案失控翻車",
+          "tag": "安全",
+          "metric": "12,516 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "快更要跑在賽道",
+      "callout_body": "進彎前先報路況，避免高馬力引擎衝出護欄",
+      "code_lines": [
+        "ENGINE:    Claude Code / Codex (raw speed)",
+        "CO-DRIVER: GSD Core (spec + task graph)",
+        "GOAL:      fast ship without crashing"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "我們先看定位差異",
+        "原生 Claude Code 強在單一終端機裡反應極快",
+        "探索程式碼最靈活",
+        "Codex 在沙盒背景跑非同步任務特別順手",
+        "但兩邊都有同一個老毛病",
+        "對話拉超過 30 輪",
+        "前面定好的規矩就開始飄移"
+      ],
+      "spoken_clauses": [
+        "我們先看定位差異",
+        "原生Claude Code強在單一終端機裡反應極快",
+        "探索程式碼最靈活",
+        "Codex在沙盒背景跑非同步任務特別順手",
+        "但兩邊都有同一個老毛病",
+        "對話拉超過三十輪",
+        "前面定好的規矩就開始飄移"
+      ],
+      "spoken_paragraph": "我們先看定位差異。原生Claude Code強在單一終端機裡反應極快、探索程式碼最靈活。Codex在沙盒背景跑非同步任務特別順手。但兩邊都有同一個老毛病，對話拉超過三十輪，前面定好的規矩就開始飄移。",
+      "visual_title": "原生雙雄定位與 30 輪瓶頸",
+      "visual_subtitle": "各自擅長探索與背景任務，但長對話都會飄移",
+      "badge_text": "超過 30 輪規格飄移",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "單一終端機反應極快、探索最靈活",
+          "tag": "強項",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 沙盒",
+          "sub": "雲端沙盒背景跑非同步任務最順手",
+          "tag": "強項",
+          "metric": "2 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "超過 30 輪瓶頸",
+          "sub": "兩大工具長對話都難逃記憶衰減",
+          "tag": "痛點",
+          "metric": "> 30 輪",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "前期規矩飄移",
+          "sub": "前面定好的架構約束逐漸被忘掉",
+          "tag": "風險",
+          "metric": "918 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "長對話規矩易飄移",
+      "callout_body": "兩大引擎各有強項，但超過 30 輪都會忘規矩",
+      "code_lines": [
+        "Claude Code: fast local terminal exploration",
+        "Codex:       async cloud sandbox execution",
+        "COMMON GAP:  spec drift after 30+ turns"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "GSD Core 專門治的就是這個跨回合失憶症",
+        "因為它支援 Claude Code 也支援其他執行環境",
+        "核心規格跟進度全部落地成專案裡的純文字檔",
+        "你甚至可以白天用 Claude 拆規格",
+        "晚上切別的模型收尾"
+      ],
+      "spoken_clauses": [
+        "GSD Core專門治的就是這個跨回合失憶症",
+        "因為它支援Claude Code也支援其他執行環境",
+        "核心規格跟進度全部落地成專案裡的純文字檔",
+        "你甚至可以白天用Claude拆規格",
+        "晚上切別的模型收尾"
+      ],
+      "spoken_paragraph": "GSD Core專門治的就是這個跨回合失憶症。因為它支援Claude Code也支援其他執行環境，核心規格跟進度全部落地成專案裡的純文字檔，你甚至可以白天用Claude拆規格，晚上切別的模型收尾。",
+      "visual_title": "告別跨回合失憶症",
+      "visual_subtitle": "規格與進度落地純文字檔，跨模型接力不中斷",
+      "badge_text": "跨環境純文字狀態",
+      "nodes": [
+        {
+          "label": "純文字規格檔",
+          "sub": "核心規格與進度直接存入專案檔案",
+          "tag": "狀態落地",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Claude Code",
+          "sub": "白天負責深度拆解需求與規格設計",
+          "tag": "規劃執行",
+          "metric": "12,516 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "跨模型接力",
+          "sub": "晚上切換其他模型也能讀檔續做",
+          "tag": "無縫交接",
+          "metric": "918 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨上下文",
+          "sub": "每回合直接讀檔避免對話失焦膨脹",
+          "tag": "防膨脹",
+          "metric": "4 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規格檔案化",
+      "callout_body": "狀態落地為本機純文字檔，隨時切換模型都能無縫接手。",
+      "code_lines": [
+        "docs/spec.md  # 核心規格與決策落地",
+        "docs/tasks.md # 執行進度純文字追蹤",
+        "# 白天 Claude Code 拆規格 -> 晚上切模型收尾"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "再來講大家最在意的成本帳",
+        "GSD Core 本身是開源免費工具",
+        "不用多付一毛錢訂閱費",
+        "真正燒的是底層模型額度",
+        "像我平常 Claude 訂 $100 方案或偶爾切 API",
+        "跑一套完整流程確實會多燒前置 Token"
+      ],
+      "spoken_clauses": [
+        "再來講大家最在意的成本帳",
+        "GSD Core本身是開源免費工具",
+        "不用多付一毛錢訂閱費",
+        "真正燒的是底層模型額度",
+        "像我平常Claude訂一百美金方案或偶爾切API",
+        "跑一套完整流程確實會多燒前置Token"
+      ],
+      "spoken_paragraph": "再來講大家最在意的成本帳！GSD Core本身是開源免費工具，不用多付一毛錢訂閱費，真正燒的是底層模型額度。像我平常Claude訂一百美金方案或偶爾切API，跑一套完整流程確實會多燒前置Token。",
+      "visual_title": "開源免費與真實成本帳",
+      "visual_subtitle": "工具本身零訂閱費，真正花費在底層前置 Token",
+      "badge_text": "開源 $0 / 訂閱 $100",
+      "nodes": [
+        {
+          "label": "開源零月費",
+          "sub": "GSD Core 工具本身免費免付訂閱費",
+          "tag": "工具成本",
+          "metric": "$0 授權",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "底層模型額度",
+          "sub": "實際花費來自訂閱方案或 API 呼叫",
+          "tag": "算力支出",
+          "metric": "$100 方案",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "前置規劃消耗",
+          "sub": "跑完整規格流程確實會多燒前置額度",
+          "tag": "前期投入",
+          "metric": "4 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "彈性切 API",
+          "sub": "依任務需求混用月費額度與 API 計費",
+          "tag": "成本控管",
+          "metric": "2 Forks",
+          "icon": "anthropic",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "先花小錢省返工",
+      "callout_body": "工具完全開源免費，多燒前置 Token 換後期少踩坑。",
+      "code_lines": [
+        "# GSD Core: 開源免費 ($0 工具訂閱費)",
+        "# 底層算力: Claude $100 方案或按量 API",
+        "# 成本重心: 前置規格討論與拆解 Token"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "那到底划算嗎，我自己的切分標準超簡單",
+        "改一個按鈕顏色",
+        "修一行文案或寫支 50 行小腳本",
+        "我直接開原生 Claude Code 3 分鐘搞定",
+        "千萬別殺雞用牛刀",
+        "跨 5 個檔案以上的功能改版",
+        "才請 GSD Core 出馬"
+      ],
+      "spoken_clauses": [
+        "那到底划算嗎，我自己的切分標準超簡單",
+        "改一個按鈕顏色",
+        "修一行文案或寫支五十行小腳本",
+        "我直接開原生Claude Code三分鐘搞定",
+        "千萬別殺雞用牛刀",
+        "跨五個檔案以上的功能改版",
+        "才請GSD Core出馬"
+      ],
+      "spoken_paragraph": "那到底划算嗎？我自己的切分標準超簡單！改一個按鈕顏色、修一行文案或寫支五十行小腳本，我直接開原生Claude Code三分鐘搞定，千萬別殺雞用牛刀。跨五個檔案以上的功能改版，才請GSD Core出馬。",
+      "visual_title": "原生與 GSD 分流界線",
+      "visual_subtitle": "依改動規模決定工具，小修求快大改才走閉環",
+      "badge_text": "5 檔案分流法則",
+      "nodes": [
+        {
+          "label": "單檔微調快修",
+          "sub": "改按鈕顏色或修一行文案直接動手",
+          "tag": "輕量微調",
+          "metric": "3 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "50 行小腳本",
+          "sub": "獨立小工具開原生 Claude Code 最快",
+          "tag": "原生直出",
+          "metric": "50 行內",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "跨 5 檔改版",
+          "sub": "牽涉多個檔案聯動才進入規格工程",
+          "tag": "大型改動",
+          "metric": "5 檔以上",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "GSD Core",
+          "sub": "複雜功能交給規格與任務圖穩健推進",
+          "tag": "系統控場",
+          "metric": "12,516 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拒絕殺雞用牛刀",
+      "callout_body": "小修用原生 3 分鐘搞定，跨 5 檔再請 GSD 出馬。",
+      "code_lines": [
+        "# 改按鈕、修文案、50 行腳本 -> 原生 Claude Code (3 分鐘)",
+        "# 跨 5 個檔案以上功能改版 -> GSD Core 規格閉環"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "像我現在的日常混搭就是這樣",
+        "早上有零碎 Bug 先丟給 Codex 在背景清掉",
+        "下午要動到像 SaaS",
+        "權限這種牽一髮動全身的核心模組",
+        "就切進 GSD Core 跑完規格跟驗收",
+        "既有工具鏈跟 MCP 全部照舊沿用"
+      ],
+      "spoken_clauses": [
+        "像我現在的日常混搭就是這樣",
+        "早上有零碎Bug先丟給Codex在背景清掉",
+        "下午要動到像SaaS軟體服務",
+        "權限這種牽一髮動全身的核心模組",
+        "就切進GSD Core跑完規格跟驗收",
+        "既有工具鏈跟MCP全部照舊沿用"
+      ],
+      "spoken_paragraph": "像我現在的日常混搭就是這樣：早上有零碎Bug先丟給Codex在背景清掉，下午要動到像SaaS軟體服務權限這種牽一髮動全身的核心模組，就切進GSD Core跑完規格跟驗收。既有工具鏈跟MCP全部照舊沿用。",
+      "visual_title": "日常多工具實戰混搭",
+      "visual_subtitle": "Codex 清零碎 Bug，GSD Core 扛核心模組改版",
+      "badge_text": "既有 MCP 全部沿用",
+      "nodes": [
+        {
+          "label": "Codex 除錯",
+          "sub": "早上零碎 Bug 直接丟給背景清理",
+          "tag": "上午分工",
+          "metric": "4 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "核心權限改版",
+          "sub": "動到 SaaS 權限這類核心模組上 GSD",
+          "tag": "下午分工",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "規格驗收閉環",
+          "sub": "完整跑過規格確認與自動化測試驗收",
+          "tag": "品質把關",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "沿用既有 MCP",
+          "sub": "無需推倒重來，現有工具鏈完全相容",
+          "tag": "無痛整合",
+          "metric": "100% 沿用",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "依場景分工協作",
+      "callout_body": "零碎除錯與核心改版分流，原本工具鏈與 MCP 照舊。",
+      "code_lines": [
+        "# 上午：零碎 Bug -> Codex 背景清理",
+        "# 下午：SaaS 權限核心模組 -> GSD Core 規格驗收",
+        "# 生態：既有工具鏈與 MCP 無縫沿用"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "對比 Claude 原生",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "就算你最後決定不整套安裝",
+        "我也強烈建議把其中 2",
+        "個設計搬回自己的 CLAUDE.md",
+        "第 1 個是開工前強迫反問補齊規格",
+        "第 2 個是每步完成必附測試輸出",
+        "光搬這 2 招，你原生工具的穩定度就能拉高一大截"
+      ],
+      "spoken_clauses": [
+        "就算你最後決定不整套安裝",
+        "我也強烈建議把其中兩",
+        "個設計搬回自己的Claude點MD",
+        "第一個是開工前強迫反問補齊規格",
+        "第兩個是每步完成必附測試輸出",
+        "光搬這兩招，你原生工具的穩定度就能拉高一大截"
+      ],
+      "spoken_paragraph": "就算你最後決定不整套安裝，我也強烈建議把其中兩個設計搬回自己的Claude點MD！第一個是開工前強迫反問補齊規格，第兩個是每步完成必附測試輸出，光搬這兩招，你原生工具的穩定度就能拉高一大截。",
+      "visual_title": "搬回 CLAUDE.md 的兩招",
+      "visual_subtitle": "不整套安裝也能借鏡核心紀律，原生穩定度大升",
+      "badge_text": "2 條必抄黃金規則",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "免裝整套框架直接把紀律寫進設定檔",
+          "tag": "輕量落地",
+          "metric": "2 個設計",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "開工前先反問",
+          "sub": "強制代理寫碼前把模糊細節全部問清",
+          "tag": "第 1",
+          "metric": "12,516 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "必附測試輸出",
+          "sub": "每一步交付都附上實際跑完的測試紀錄",
+          "tag": "第 2",
+          "metric": "918 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輕量升級立見效",
+      "callout_body": "強迫開工前反問規格、每步附測試輸出，穩定度立刻拉高。",
+      "code_lines": [
+        "# 寫進你的 CLAUDE.md",
+        "1. 開工前必先反問並補齊需求規格",
+        "2. 每個步驟完成必附真實測試執行輸出"
+      ],
+      "pipeline_steps": [
+        "Discuss 逼出",
+        "SaaS 任務拆解實",
+        "Worktree 與",
+        "AI 驗收與復盤閉環",
+        "對比 Claude "
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Gsd Core, strictly no text or letters",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "看完整套流程好像很順",
+        "但我必須潑一盆冷水",
+        "這陣子我看過超多人把開",
+        "源工作流整套照搬進專案",
+        "結果用不到 3 天就放棄",
+        "甚至把環境弄得比以前更亂",
+        "關鍵就在大家最常踩的 3 個誤區",
+        "我們一個一個拆開講"
+      ],
+      "spoken_clauses": [
+        "看完整套流程好像很順",
+        "但我必須潑一盆冷水",
+        "這陣子我看過超多人把開",
+        "源工作流整套照搬進專案",
+        "結果用不到三天就放棄",
+        "甚至把環境弄得比以前更亂",
+        "關鍵就在大家最常踩的三個誤區",
+        "我們一個一個拆開講"
+      ],
+      "spoken_paragraph": "看完整套流程好像很順，但我必須潑一盆冷水！這陣子我看過超多人把開源工作流整套照搬進專案。結果用不到三天就放棄，甚至把環境弄得比以前更亂。關鍵就在大家最常踩的三個誤區，我們一個一個拆開講。",
+      "visual_title": "照抄工作流的三大誤區",
+      "visual_subtitle": "盲目整套搬進專案常 3 天放棄，先看懂三大地雷",
+      "badge_text": "3 大實戰避坑指南",
+      "nodes": [
+        {
+          "label": "流程過度笨重",
+          "sub": "什麼小事都走完整審查把節奏拖垮",
+          "tag": "誤區 1",
+          "metric": "3 天放棄",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "規格程式打架",
+          "sub": "文件過期沒同步害新功能蓋掉熱修",
+          "tag": "誤區 2",
+          "metric": "918 Forks",
+          "icon": "git",
+          "trend": "down"
+        },
+        {
+          "label": "權限邊界失守",
+          "sub": "沒設測試與確認就放任代理全自動跑",
+          "tag": "誤區 3",
+          "metric": "4 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先排雷再導入",
+      "callout_body": "流程過重、規格打架與權限失控，是導入失敗主因。",
+      "code_lines": [
+        "# 導入開源工作流最常踩的 3 個坑",
+        "1. 小事重流程 -> 耗時又燒 Token",
+        "2. 規格與舊碼脫鉤 -> 覆蓋熱修邏輯",
+        "3. 零邊界開全自動 -> 誤刪與金鑰外洩"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第 1 個雷區，就是把流程搞得太重",
+        "什麼小事都走完整規格審查",
+        "你只是想修一個排錯版面的 CSS",
+        "卻逼 AI 寫出 5 份規劃文件跟任務圖",
+        "光等它跑流程就花 15 分鐘",
+        "Token 燒完脾氣也磨光了"
+      ],
+      "spoken_clauses": [
+        "第一個雷區，就是把流程搞得太重",
+        "什麼小事都走完整規格審查",
+        "你只是想修一個排錯版面的CSS",
+        "卻逼AI寫出五份規劃文件跟任務圖",
+        "光等它跑流程就花十五分鐘",
+        "Token燒完脾氣也磨光了"
+      ],
+      "spoken_paragraph": "第一個雷區，就是把流程搞得太重，什麼小事都走完整規格審查。你只是想修一個排錯版面的CSS，卻逼AI寫出五份規劃文件跟任務圖，光等它跑流程就花十五分鐘，Token燒完脾氣也磨光了！",
+      "visual_title": "誤區一：小事硬套重流程",
+      "visual_subtitle": "修一行 CSS 竟產 5 份文件，空等 15 分鐘白燒額度",
+      "badge_text": "雷區 1 / 過度工程",
+      "nodes": [
+        {
+          "label": "CSS 排版修復",
+          "sub": "原本一分鐘就能改完的小型樣式錯誤",
+          "tag": "輕微需求",
+          "metric": "918 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "產出 5 份文件",
+          "sub": "強走完整規格審查生出大量冗長規劃",
+          "tag": "流程過重",
+          "metric": "5 份規劃",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "空等 15 分鐘",
+          "sub": "還沒開始修程式碼就先耗掉大把時間",
+          "tag": "時間損耗",
+          "metric": "15 分鐘",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "白燒額度耐心",
+          "sub": "大量消耗 Token 卻完全沒有交付效率",
+          "tag": "體驗崩壞",
+          "metric": "12,516 ★",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "儀式感拖垮效率",
+      "callout_body": "小改動逼出完整任務圖，15 分鐘等完 Token 也燒光。",
+      "code_lines": [
+        "# 反面示範：修一個 CSS 排版錯誤",
+        "-> 強迫產出 5 份規劃文件 + 任務圖",
+        "-> 空等 15 分鐘，額度與耐心雙雙耗盡"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "避坑解法很單純",
+        "替自己定一條啟動門檻",
+        "只要預估改動不到 3 個檔案、不碰資料庫結構",
+        "就直接切回原生快修",
+        "或用 GSD Core 的快速任務模式帶過",
+        "只有牽涉核心邏輯的大改版",
+        "才啟動完整的 4 階段閉環"
+      ],
+      "spoken_clauses": [
+        "避坑解法很單純",
+        "替自己定一條啟動門檻",
+        "只要預估改動不到三個檔案、不碰資料庫結構",
+        "就直接切回原生快修",
+        "或用GSD Core的快速任務模式帶過",
+        "只有牽涉核心邏輯的大改版",
+        "才啟動完整的四階段閉環"
+      ],
+      "spoken_paragraph": "避坑解法很單純，替自己定一條啟動門檻。只要預估改動不到三個檔案、不碰資料庫結構，就直接切回原生快修，或用GSD Core的快速任務模式帶過。只有牽涉核心邏輯的大改版，才啟動完整的四階段閉環。",
+      "visual_title": "設定三檔案啟動門檻",
+      "visual_subtitle": "小改走原生或快速任務，核心大改才啟 4 階段閉環",
+      "badge_text": "DISCOVER → REVIEW",
+      "nodes": [
+        {
+          "label": "3 檔案門檻",
+          "sub": "改動不到 3 檔且不碰資料庫直接快修",
+          "tag": "分流標準",
+          "metric": "< 3 檔案",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "快速任務模式",
+          "sub": "善用 GSD Core 輕量模式處理小修改",
+          "tag": "輕量通道",
+          "metric": "2 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "原生快修切換",
+          "sub": "簡單需求直接切回原生工具秒速收尾",
+          "tag": "即時修正",
+          "metric": "12,516 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "4 階段閉環",
+          "sub": "牽涉核心邏輯大改版才啟動完整審查",
+          "tag": "重裝上陣",
+          "metric": "4 階段",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分級啟動最省力",
+      "callout_body": "不到 3 檔不動資料庫就快修，核心改版再進完整閉環。",
+      "code_lines": [
+        "# 任務分級啟動門檻",
+        "< 3 檔案且不動資料庫 -> 原生快修 / quick-task",
+        "核心邏輯大改版 -> DISCOVER -> SPEC -> BUILD -> REVIEW"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第 2 個雷區更致命",
+        "就是規格文件跟舊程式碼打架",
+        "很多人在舊專案裡偷懶沒先跑 /gsd-onboard",
+        "或者自己半夜手動熱修完沒更新規格",
+        "結果 AI 照著過期地圖硬蓋新功能",
+        "直接把你剛修好的邏輯蓋掉"
+      ],
+      "spoken_clauses": [
+        "第兩個雷區更致命",
+        "就是規格文件跟舊程式碼打架",
+        "很多人在舊專案裡偷懶沒先跑、gsd onboard",
+        "或者自己半夜手動熱修完沒更新規格",
+        "結果AI照著過期地圖硬蓋新功能",
+        "直接把你剛修好的邏輯蓋掉"
+      ],
+      "spoken_paragraph": "第兩個雷區更致命，就是規格文件跟舊程式碼打架！很多人在舊專案裡偷懶沒先跑、gsd onboard，或者自己半夜手動熱修完沒更新規格。結果AI照著過期地圖硬蓋新功能，直接把你剛修好的邏輯蓋掉。",
+      "visual_title": "誤區二：規格與舊碼打架",
+      "visual_subtitle": "舊專案漏跑 /gsd-onboard 或熱修沒同步，蓋掉舊修復",
+      "badge_text": "雷區 2 / 過期地圖",
+      "nodes": [
+        {
+          "label": "漏跑專案建圖",
+          "sub": "接手舊專案沒先跑 /gsd-onboard 就開",
+          "tag": "遺漏步驟",
+          "metric": "2 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "手動熱修脫節",
+          "sub": "半夜緊急手動改碼後忘記同步規格檔",
+          "tag": "狀態漂移",
+          "metric": "12,516 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "過期地圖施工",
+          "sub": "代理依據過期文件硬蓋新功能邏輯",
+          "tag": "錯誤基準",
+          "metric": "918 Forks",
+          "icon": "maps",
+          "trend": "down"
+        },
+        {
+          "label": "覆蓋既有修復",
+          "sub": "剛搶修好的關鍵程式碼被新改動蓋掉",
+          "tag": "嚴重後果",
+          "metric": "4 ★",
+          "icon": "git",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "過期規格比沒寫更毒",
+      "callout_body": "偷懶未建圖或熱修漏更新，AI 會照舊地圖蓋掉新邏輯。",
+      "code_lines": [
+        "# 既有專案必跑初始化掃描",
+        "/gsd-onboard       # existing codebase",
+        "# 手動熱修後未更新規格 -> 新碼覆蓋既有修復"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "這就像導航圖資停在 3 年前",
+        "卻叫自駕車開上剛改道的高架橋",
+        "不出事才怪，只要專案動過架構或手動緊急上線",
+        "開下一個任務前一定要重新同步專案地圖",
+        "把真實程式碼當成唯一基準",
+        "絕不讓文件跟現實脫鉤"
+      ],
+      "spoken_clauses": [
+        "這就像導航圖資停在三年前",
+        "卻叫自駕車開上剛改道的高架橋",
+        "不出事才怪，只要專案動過架構或手動緊急上線",
+        "開下一個任務前一定要重新同步專案地圖",
+        "把真實程式碼當成唯一基準",
+        "絕不讓文件跟現實脫鉤"
+      ],
+      "spoken_paragraph": "這就像導航圖資停在三年前，卻叫自駕車開上剛改道的高架橋，不出事才怪！只要專案動過架構或手動緊急上線，開下一個任務前一定要重新同步專案地圖，把真實程式碼當成唯一基準，絕不讓文件跟現實脫鉤。",
+      "visual_title": "以真實程式碼為唯一基準",
+      "visual_subtitle": "架構改動或緊急熱修後重掃地圖，杜絕過期導航",
+      "badge_text": "真實程式碼為準",
+      "nodes": [
+        {
+          "label": "過期導航風險",
+          "sub": "拿 3 年前圖資開上改道高架橋必出事",
+          "tag": "生活比喻",
+          "metric": "12,516 ★",
+          "icon": "maps",
+          "trend": "down"
+        },
+        {
+          "label": "重掃專案地圖",
+          "sub": "每次架構更動或熱修後先重新同步",
+          "tag": "必做動作",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "程式碼為基準",
+          "sub": "永遠以真實運作中的程式碼為唯一真相",
+          "tag": "唯一標準",
+          "metric": "4 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "防止文件脫鉤",
+          "sub": "確保代理下個任務讀到最新系統現況",
+          "tag": "穩定前提",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開工前先同步圖資",
+      "callout_body": "動過架構或緊急上線後，必先重掃專案地圖再派下個任務。",
+      "code_lines": [
+        "# 架構變動或手動緊急上線後",
+        "/gsd-onboard  # 重新同步最新專案地圖",
+        "# 原則：真實程式碼 = 唯一基準"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "第 3 個雷區攸關安全",
+        "就是沒設好驗證跟權限邊界就直接開全自動",
+        "不少人圖方便把終端機確認全關掉",
+        "連測試都還沒寫好就放代理自己跑",
+        "萬一它誤刪測試資料庫",
+        "或是把金鑰推送到公開倉庫",
+        "誰來收這個爛攤子"
+      ],
+      "spoken_clauses": [
+        "第三個雷區攸關安全",
+        "就是沒設好驗證跟權限邊界就直接開全自動",
+        "不少人圖方便把終端機確認全關掉",
+        "連測試都還沒寫好就放代理自己跑",
+        "萬一它誤刪測試資料庫",
+        "或是把金鑰推送到公開倉庫",
+        "誰來收這個爛攤子"
+      ],
+      "spoken_paragraph": "第三個雷區攸關安全，就是沒設好驗證跟權限邊界就直接開全自動！不少人圖方便把終端機確認全關掉，連測試都還沒寫好就放代理自己跑，萬一它誤刪測試資料庫，或是把金鑰推送到公開倉庫，誰來收這個爛攤子？",
+      "visual_title": "誤區三：零邊界開全自動",
+      "visual_subtitle": "關掉終端確認又缺測試，恐誤刪資料庫或外洩金鑰",
+      "badge_text": "雷區 3 / 權限失控",
+      "nodes": [
+        {
+          "label": "關閉終端確認",
+          "sub": "圖方便全自動放行高風險終端指令",
+          "tag": "權限失守",
+          "metric": "918 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "缺少測試防線",
+          "sub": "還沒寫好自動化測試就放代理自己改",
+          "tag": "盲目託管",
+          "metric": "4 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "誤刪資料庫",
+          "sub": "異常指令可能直接清空測試或開發庫",
+          "tag": "資料災難",
+          "metric": "2 Forks",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "金鑰外洩危機",
+          "sub": "敏感憑證誤被提交並推送至公開倉庫",
+          "tag": "資安破口",
+          "metric": "12,516 ★",
+          "icon": "lock",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "全自動不等於放飛",
+      "callout_body": "沒設驗證與權限邊界就放手跑，一次失誤就能釀成大禍。",
+      "code_lines": [
+        "# 危險行為：關閉終端確認 + 未建測試直接全自動",
+        "# 風險 1：代理誤刪測試資料庫",
+        "# 風險 2：機密金鑰意外推送至公開倉庫"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "我自己跑 GSD Core",
+        "一定守死 3 條安全底線：第 1",
+        "正式環境金鑰跟生產資料庫絕對隔離在沙盒外",
+        "第 2，危險刪除跟強制推送一律要求人工確認",
+        "第 3，沒有自動化測試指令可以跑的任務",
+        "絕不交給背景無人值守"
+      ],
+      "spoken_clauses": [
+        "我自己跑GSD Core",
+        "一定守死三條安全底線：第一",
+        "正式環境金鑰跟生產資料庫絕對隔離在沙盒外",
+        "第兩，危險刪除跟強制推送一律要求人工確認",
+        "第三，沒有自動化測試指令可以跑的任務",
+        "絕不交給背景無人值守"
+      ],
+      "spoken_paragraph": "我自己跑GSD Core一定守死三條安全底線：第一，正式環境金鑰跟生產資料庫絕對隔離在沙盒外。第兩，危險刪除跟強制推送一律要求人工確認。第三，沒有自動化測試指令可以跑的任務，絕不交給背景無人值守。",
+      "visual_title": "必守的三條安全底線",
+      "visual_subtitle": "隔離正式環境、攔截高危指令、無測試絕不掛機",
+      "badge_text": "3 條安全紅線",
+      "nodes": [
+        {
+          "label": "正式環境隔離",
+          "sub": "正式金鑰與生產資料庫絕不進代理沙盒",
+          "tag": "底線 1",
+          "metric": "4 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "高危人工確認",
+          "sub": "危險刪除與強制推送一律要求手動核准",
+          "tag": "底線 2",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "無測試不掛機",
+          "sub": "沒有自動測試指令的任務絕不無人值守",
+          "tag": "底線 3",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邊界清楚才敢加速",
+      "callout_body": "沙盒隔離、人工確認與測試門檻三道防線絕不能省。",
+      "code_lines": [
+        "# GSD Core 必守 3 條底線",
+        "1. 正式金鑰與生產資料庫隔離在沙盒外",
+        "2. 危險刪除與 git push --force 強制人工確認",
+        "3. 無自動化測試指令 -> 禁止背景無人值守"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "照抄工作流三大誤區",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "最後提醒一個心態",
+        "像 GSD Core 這種破",
+        "12,516 星的開源工具迭代非常快",
+        "最近到 v1.25.0 還在持續修邊界案例",
+        "我們學的是它拆解跟驗證的底層紀律",
+        "千萬不要把任何指令當成免死金牌無腦照抄"
+      ],
+      "spoken_clauses": [
+        "最後提醒一個心態",
+        "像GSD Core這種破",
+        "一萬兩千五百一十六星的開源工具迭代非常快",
+        "最近到一點二五點零版還在持續修邊界案例",
+        "我們學的是它拆解跟驗證的底層紀律",
+        "千萬不要把任何指令當成免死金牌無腦照抄"
+      ],
+      "spoken_paragraph": "最後提醒一個心態，像GSD Core這種破一萬兩千五百一十六星的開源工具迭代非常快，最近到一點二五點零版還在持續修邊界案例。我們學的是它拆解跟驗證的底層紀律，千萬不要把任何指令當成免死金牌無腦照抄！",
+      "visual_title": "學底層紀律不盲從指令",
+      "visual_subtitle": "破 12,516 星仍在快速迭代，拆解驗證心法才是關鍵",
+      "badge_text": "12,516 ★ · v1.25.0",
+      "nodes": [
+        {
+          "label": "破萬星開源專案",
+          "sub": "開源社群極度活躍且功能持續快速演進",
+          "tag": "社群熱度",
+          "metric": "12,516 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "高速迭代更新",
+          "sub": "最新正式版仍持續修補各種邊界案例",
+          "tag": "版本現況",
+          "metric": "v1.25.0",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "拆解驗證紀律",
+          "sub": "真正該吸收的是規格拆解與驗證方法論",
+          "tag": "底層心法",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "拒絕無腦照抄",
+          "sub": "不把任何工具指令當成萬能免死金牌",
+          "tag": "實戰心態",
+          "metric": "4 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "工具會變紀律不變",
+      "callout_body": "開源指令不是免死金牌，練會拆解與驗證紀律才可靠。",
+      "code_lines": [
+        "# open-gsd/gsd-core (12,516 ★ | 918 Forks)",
+        "# 最新版本 v1.25.0 持續修復邊界案例 (PR #7350-#7354)",
+        "# 帶走核心：拆解規格 + 實證驗收紀律"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "講完架構也排完雷",
+        "明天一早打開電腦",
+        "一般人到底該怎麼實際落地",
+        "我把這陣子的實測經驗整理成",
+        "3 階段的 AI 信任階梯",
+        "你完全不用第 1 天就開全自動",
+        "照著順序一階一階往上爬",
+        "踩坑機率會低非常多"
+      ],
+      "spoken_clauses": [
+        "講完架構也排完雷",
+        "明天一早打開電腦",
+        "一般人到底該怎麼實際落地",
+        "我把這陣子的實測經驗整理成",
+        "三階段的AI信任階梯",
+        "你完全不用第一天就開全自動",
+        "照著順序一階一階往上爬",
+        "踩坑機率會低非常多"
+      ],
+      "spoken_paragraph": "講完架構也排完雷，明天一早打開電腦，一般人到底該怎麼實際落地？我把這陣子的實測經驗整理成三階段的AI信任階梯，你完全不用第一天就開全自動，照著順序一階一階往上爬，踩坑機率會低非常多！",
+      "visual_title": "三階段 AI 信任階梯",
+      "visual_subtitle": "不必第一天就全自動，循序往上爬大幅降低踩坑率",
+      "badge_text": "3 階漸進落地路徑",
+      "nodes": [
+        {
+          "label": "首階體驗反問",
+          "sub": "明天切測試分支先感受需求被問清楚",
+          "tag": "第 1 階段",
+          "metric": "12,516 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "二階實戰閉環",
+          "sub": "挑中型功能完整驗證任務拆解與測試",
+          "tag": "第 2 階段",
+          "metric": "918 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "三階多工並行",
+          "sub": "安全邊界就位再開 Worktree 多代理",
+          "tag": "第 3 階段",
+          "metric": "4 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一階一階穩穩爬",
+      "callout_body": "從規格反問、證據閉環到並行交付，按順序落地最穩。",
+      "code_lines": [
+        "# AI 信任階梯三階段落地",
+        "Stage 1: 測試分支體驗規格反問",
+        "Stage 2: 中型功能實跑拆解與測試驗收",
+        "Stage 3: 測試網完備後再啟 Worktree 並行"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第 1 階段明天就能做：挑一個熟悉的測試分支",
+        "跑一次 npx @opengsd/gsd-core@latest",
+        "跟 /gsd-onboard",
+        "先別急著寫碼，光體驗前面反問補齊規格的步驟",
+        "先感受需求被問清楚的差別"
+      ],
+      "spoken_clauses": [
+        "第一階段明天就能做：挑一個熟悉的測試分支",
+        "跑一次NPX opengsd、gsd core latest",
+        "跟、gsd onboard",
+        "先別急著寫碼，光體驗前面反問補齊規格的步驟",
+        "先感受需求被問清楚的差別"
+      ],
+      "spoken_paragraph": "第一階段明天就能做：挑一個熟悉的測試分支，跑一次NPX opengsd、gsd core latest跟、gsd onboard，先別急著寫碼！光體驗前面反問補齊規格的步驟，先感受需求被問清楚的差別。",
+      "visual_title": "第一階：先體驗規格反問",
+      "visual_subtitle": "明天開測試分支跑初始化，先別寫碼感受需求釐清",
+      "badge_text": "Stage 1 / 明天就做",
+      "nodes": [
+        {
+          "label": "開啟測試分支",
+          "sub": "選熟悉專案切出測試分支零風險試跑",
+          "tag": "安全起點",
+          "metric": "918 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "安裝核心套件",
+          "sub": "透過 npx 直接啟動最新版 GSD Core",
+          "tag": "一鍵啟動",
+          "metric": "npx 執行",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "執行建圖掃描",
+          "sub": "先讓系統讀懂既有專案架構與脈絡",
+          "tag": "專案建圖",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "體驗規格反問",
+          "sub": "先不急著寫碼，感受需求被問清的威力",
+          "tag": "核心體感",
+          "metric": "12,516 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先問清楚再動手",
+      "callout_body": "跑完 /gsd-onboard 先體驗反問補規格，立刻看出差距。",
+      "code_lines": [
+        "git checkout -b test/gsd-trial",
+        "npx @opengsd/gsd-core@latest",
+        "/gsd-onboard"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "等你習慣規格先行的節奏",
+        "再進入第 2 階段",
+        "拿一個像權限檢查或欄位驗證的中型功能",
+        "完整跑一輪任務拆解跟測試驗收",
+        "這階段重點不是拼速度",
+        "而是親眼確認每一筆 Git",
+        "提交真的都有測試證據撐腰，絕不放水"
+      ],
+      "spoken_clauses": [
+        "等你習慣規格先行的節奏",
+        "再進入第兩階段",
+        "拿一個像權限檢查或欄位驗證的中型功能",
+        "完整跑一輪任務拆解跟測試驗收",
+        "這階段重點不是拼速度",
+        "而是親眼確認每一筆Git",
+        "提交真的都有測試證據撐腰，絕不放水"
+      ],
+      "spoken_paragraph": "等你習慣規格先行的節奏，再進入第兩階段：拿一個像權限檢查或欄位驗證的中型功能，完整跑一輪任務拆解跟測試驗收。這階段重點不是拼速度，而是親眼確認每一筆Git提交真的都有測試證據撐腰，絕不放水！",
+      "visual_title": "第二階：中型功能證據閉環",
+      "visual_subtitle": "實跑權限檢查或欄位驗證，盯緊每筆提交的測試證據",
+      "badge_text": "Stage 2 / 證據為王",
+      "nodes": [
+        {
+          "label": "挑選中型功能",
+          "sub": "拿權限檢查或欄位驗證當作實戰標的",
+          "tag": "適中規模",
+          "metric": "4 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "完整任務拆解",
+          "sub": "把需求拆成明確可驗證的執行節點",
+          "tag": "結構規劃",
+          "metric": "2 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "實跑測試驗收",
+          "sub": "每個功能完成都確實跑過自動化測試",
+          "tag": "品質門禁",
+          "metric": "12,516 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨 Git 提交",
+          "sub": "確認每筆提交都有測試證據絕不放水",
+          "tag": "可追溯史",
+          "metric": "918 Forks",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "重品質不拼速度",
+      "callout_body": "親眼確認每筆 Git 提交都有測試證據撐腰，絕不放水。",
+      "code_lines": [
+        "# 挑選中型功能：權限檢查 / 欄位驗證",
+        "# 完整循環：任務拆解 -> 實作 -> 自動測試 -> Git Commit",
+        "# 驗收原則：每筆提交必附真實測試通過證據"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "走到第 3 階段，你的專案已經有可靠的",
+        "自動化測試網跟清楚的安全邊界",
+        "這時才開 Worktree 並行跟多代理驗收閉環",
+        "把重複建構交給系統跑",
+        "你專心管架構方向跟關鍵驗收",
+        "整個交付節奏會穩到像換了一套團隊"
+      ],
+      "spoken_clauses": [
+        "走到第三階段，你的專案已經有可靠的",
+        "自動化測試網跟清楚的安全邊界",
+        "這時才開Worktree並行跟多代理驗收閉環",
+        "把重複建構交給系統跑",
+        "你專心管架構方向跟關鍵驗收",
+        "整個交付節奏會穩到像換了一套團隊"
+      ],
+      "spoken_paragraph": "走到第三階段，你的專案已經有可靠的自動化測試網跟清楚的安全邊界，這時才開Worktree並行跟多代理驗收閉環。把重複建構交給系統跑，你專心管架構方向跟關鍵驗收，整個交付節奏會穩到像換了一套團隊。",
+      "visual_title": "第三階：並行多代理交付",
+      "visual_subtitle": "測試網與邊界就位後開 Worktree，專注架構與驗收",
+      "badge_text": "Stage 3 / 團隊級節奏",
+      "nodes": [
+        {
+          "label": "完備自動測試",
+          "sub": "先有可靠測試網與安全邊界再談並行",
+          "tag": "安全底座",
+          "metric": "2 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "Worktree 並行",
+          "sub": "多條工作分支隔離開發彼此互不幹擾",
+          "tag": "多工加速",
+          "metric": "12,516 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "多代理驗收網",
+          "sub": "重複建構與驗證交給系統自動跑閉環",
+          "tag": "系統自治",
+          "metric": "918 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "聚焦架構驗收",
+          "sub": "開發者專心掌控架構方向與關鍵拍板",
+          "tag": "交付升級",
+          "metric": "4 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "交出重複聚焦決策",
+      "callout_body": "系統負責並行建構與驗證，你專心管架構方向跟關鍵驗收。",
+      "code_lines": [
+        "# 前提：可靠自動化測試網 + 清楚安全邊界",
+        "# 啟動：Worktree 並行開發 + 多代理驗收閉環",
+        "# 定位：架構方向拍板 + 關鍵交付驗收"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "其實跑完 GSD Core 這一輪",
+        "我自己最大的感觸不是工具又變多強",
+        "而是開發者的重心徹底移轉了",
+        "以前大家比的是誰打字快、誰記得住語法",
+        "現在比的是誰能把模糊需求逼成清楚規格",
+        "並設計出騙不了人的驗收標準"
+      ],
+      "spoken_clauses": [
+        "其實跑完GSD Core這一輪",
+        "我自己最大的感觸不是工具又變多強",
+        "而是開發者的重心徹底移轉了",
+        "以前大家比的是誰打字快、誰記得住語法",
+        "現在比的是誰能把模糊需求逼成清楚規格",
+        "並設計出騙不了人的驗收標準"
+      ],
+      "spoken_paragraph": "其實跑完GSD Core這一輪，我自己最大的感觸不是工具又變多強，而是開發者的重心徹底移轉了。以前大家比的是誰打字快、誰記得住語法。現在比的是誰能把模糊需求逼成清楚規格，並設計出騙不了人的驗收標準。",
+      "visual_title": "開發者核心能力的移轉",
+      "visual_subtitle": "從比手速記語法，轉向拆解規格與設計驗收標準",
+      "badge_text": "工程重心徹底轉移",
+      "nodes": [
+        {
+          "label": "告別手速競賽",
+          "sub": "打字快與死背語法不再是最大優勢",
+          "tag": "舊時代",
+          "metric": "12,516 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "逼出清楚規格",
+          "sub": "把模糊想法轉化成精確可執行的設計",
+          "tag": "關鍵能力 1",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "設計真實測試",
+          "sub": "建立無法矇混過關的自動化驗收標準",
+          "tag": "關鍵能力 2",
+          "metric": "4 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "駕馭代理交付",
+          "sub": "用清晰標準引導代理穩定產出高品質碼",
+          "tag": "最終成果",
+          "metric": "2 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規格與驗收才是核心",
+      "callout_body": "把模糊需求逼成清楚規格，並設計騙不了人的驗收標準。",
+      "code_lines": [
+        "# 以前比拼：打字速度 + 語法記憶",
+        "# 現在比拼：模糊需求轉規格 + 騙不了人的驗收標準"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "工具每隔幾個月就會換一代",
+        "從單純補全走到多代理協作",
+        "以後一定還會有更新的框架冒出來",
+        "但只要你把先定規格、切乾淨環境",
+        "用證據驗收這套基本功練紮實",
+        "不管底層模型換成誰",
+        "你永遠都能穩穩駕馭它"
+      ],
+      "spoken_clauses": [
+        "工具每隔幾個月就會換一代",
+        "從單純補全走到多代理協作",
+        "以後一定還會有更新的框架冒出來",
+        "但只要你把先定規格、切乾淨環境",
+        "用證據驗收這套基本功練紮實",
+        "不管底層模型換成誰",
+        "你永遠都能穩穩駕馭它"
+      ],
+      "spoken_paragraph": "工具每隔幾個月就會換一代，從單純補全走到多代理協作，以後一定還會有更新的框架冒出來。但只要你把先定規格、切乾淨環境、用證據驗收這套基本功練紮實，不管底層模型換成誰，你永遠都能穩穩駕馭它！",
+      "visual_title": "穿越框架更迭的基本功",
+      "visual_subtitle": "工具幾個月就換代，練穩三項基本功換誰都能駕馭",
+      "badge_text": "3 項不變工程基本功",
+      "nodes": [
+        {
+          "label": "先定清楚規格",
+          "sub": "動手前先把目標與邊界全部寫透講明",
+          "tag": "基本功 1",
+          "metric": "918 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "切出乾淨環境",
+          "sub": "隔離上下文與分支不讓專案狀態汙染",
+          "tag": "基本功 2",
+          "metric": "4 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "用證據做驗收",
+          "sub": "憑真實測試輸出過關，底層換誰都穩",
+          "tag": "基本功 3",
+          "metric": "2 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "練穩基本功就不焦慮",
+      "callout_body": "先定規格、切乾淨環境、用證據驗收，換啥模型都能駕馭。",
+      "code_lines": [
+        "# 穿越模型與框架更迭的三個基本功",
+        "1. 先定規格 (Spec First)",
+        "2. 切乾淨環境 (Clean Context)",
+        "3. 用證據驗收 (Verified Ship)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "那我也想聽聽你的實戰經驗",
+        "你最近用 Claude Code 或 Codex 寫專案時",
+        "最常在寫到第幾輪開始失控",
+        "或者最想先拿 GSD Core 去救哪一個舊功能",
+        "歡迎在下面留言跟我分享",
+        "我每一則都會認真看"
+      ],
+      "spoken_clauses": [
+        "那我也想聽聽你的實戰經驗",
+        "你最近用Claude Code或Codex寫專案時",
+        "最常在寫到第幾輪開始失控",
+        "或者最想先拿GSD Core去救哪一個舊功能",
+        "歡迎在下面留言跟我分享",
+        "我每一則都會認真看"
+      ],
+      "spoken_paragraph": "那我也想聽聽你的實戰經驗！你最近用Claude Code或Codex寫專案時，最常在寫到第幾輪開始失控，或者最想先拿GSD Core去救哪一個舊功能？歡迎在下面留言跟我分享，我每一則都會認真看！",
+      "visual_title": "留言分享你的實戰痛點",
+      "visual_subtitle": "寫到第幾輪最常失控？最想用它救哪個舊功能？",
+      "badge_text": "留言區實戰交流",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "分享你多輪對話開發時最常失控的節點",
+          "tag": "實戰回報",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Codex 實測",
+          "sub": "聊聊背景寫碼時遇過哪些真實卡關案例",
+          "tag": "痛點交流",
+          "metric": "2 Forks",
+          "icon": "openai",
+          "trend": "neutral"
+        },
+        {
+          "label": "拯救舊專案",
+          "sub": "留言你最想先用規格工程重整的模組",
+          "tag": "留言互動",
+          "metric": "12,516 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "每則留言都會看",
+      "callout_body": "歡迎分享你寫碼失控的瞬間，或最想改造的舊專案功能。",
+      "code_lines": [
+        "# 留言互動問題",
+        "Q1: 用 Claude Code / Codex 第幾輪開始失控？",
+        "Q2: 最想拿 GSD Core 先救哪一個舊功能？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Gsd Core, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "爬上 AI 信任階梯",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你不想自己摸索這些 AI 工作流跟專案架構",
+        "歡迎加入我在 Skool 的 AI 實戰營社群",
+        "裡面有完整實作拆解跟一群天天實戰的",
+        "夥伴一起交流，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你不想自己摸索這些AI工作流跟專案架構",
+        "歡迎加入我在Skool的AI實戰營社群",
+        "裡面有完整實作拆解跟一群天天實戰的",
+        "夥伴一起交流，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你不想自己摸索這些AI工作流跟專案架構，歡迎加入我在Skool的AI實戰營社群，裡面有完整實作拆解跟一群天天實戰的夥伴一起交流。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "加入 AI 實戰營一起落地",
+      "visual_subtitle": "Skool 社群完整實作拆解，按讚訂閱分享我們下次見",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "系統化學習 AI 工作流與真實專案架構",
+          "tag": "實戰社群",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "天天實戰夥伴",
+          "sub": "與一群高頻動手開發的夥伴即時交流",
+          "tag": "同好共學",
+          "metric": "12,516 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的互動是頻道持續深度實測的動力",
+          "tag": "支援創作",
+          "metric": "918 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一起實戰少走彎路",
+      "callout_body": "歡迎加入 Skool AI 實戰營交流，記得按讚訂閱加分享。",
+      "code_lines": [
+        "# Skool AI 實戰營社群",
+        "# 內容：完整 AI 工作流拆解 + 實戰夥伴交流",
+        "# 支持頻道：按讚 / 訂閱 / 分享"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S3"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "GSD Core 實測！治好 Claude 寫碼失控 #Shorts",
+  "short_hook_banner": "治好AI失控",
+  "short_cta_target_title": "GSD Core 拆解！治好 Claude 寫碼失控的開源工作流",
+  "short_description": "實測 12,516 星開源工具 GSD Core！跑 /gsd-onboard 掃描舊專案，先鎖規格再進 Worktree 開發與測試驗收，治好 Claude Code 改版失控。",
+  "short_hashtags": [
+    "#GSDCore",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你平常讓 AI 改舊專案時，最常卡在需求講不清楚、聊久失憶，還是最後驗收不敢直接合併？留言分享你的卡點！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "舊專案先跑 /gsd-onboard",
+        "幫你省下 3 小時重寫災難"
+      ],
+      "spoken_clauses": [
+        "舊專案先跑、gsd onboard",
+        "幫你省下三小時重寫災難"
+      ],
+      "spoken_paragraph": "舊專案先跑、gsd onboard，幫你省下三小時重寫災難！",
+      "headline": "一行掃描舊專案",
+      "sub_caption": "先建地圖再動工省 3 小時",
+      "highlight_badge": "核心指令",
+      "nodes": [
+        {
+          "label": "安裝核心套件",
+          "sub": "終端機一行指令拉下最新版框架",
+          "tag": "CLI",
+          "metric": "Step 1",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "掃描既有專案",
+          "sub": "輸入 /gsd-onboard 盤點既有程式碼",
+          "tag": "Onboard",
+          "metric": "Step 2",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "Claude 先停手",
+          "sub": "改掉一接到需求就盲目亂改的習慣",
+          "tag": "紀律",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "npx @opengsd/gsd-core@latest",
+        "/gsd-onboard"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "破 12,516 星的 GSD Core",
+        "專治 AI 寫碼越改越亂"
+      ],
+      "spoken_clauses": [
+        "破一萬兩千五百一十六星的GSD Core",
+        "專治AI寫碼越改越亂"
+      ],
+      "spoken_paragraph": "破一萬兩千五百一十六星的GSD Core，專治AI寫碼越改越亂。",
+      "headline": "開源寫碼骨架",
+      "sub_caption": "12,516 星開源工作流",
+      "highlight_badge": "12,516 ★",
+      "nodes": [
+        {
+          "label": "Discuss 逼出規",
+          "sub": "裝好之後，很多人第一個反應是：奇",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "SaaS 任務拆解實",
+          "sub": "為了測出 GSD Core 在真實工作裡的",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Worktree 與測試",
+          "sub": "進入 BUILD 動工階段，才是 GSD",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# 1. Discuss 原理   2. SaaS 拆解實戰",
+        "# 3. Worktree 並行  4. Claude Code vs Codex"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "它第 1 步先禁止寫程式",
+        "逼 AI 反問你，把隱藏規格全掏出來"
+      ],
+      "spoken_clauses": [
+        "它第一步先禁止寫程式",
+        "逼AI反問你，把隱藏規格全掏出來"
+      ],
+      "spoken_paragraph": "它第一步先禁止寫程式，逼AI反問你，把隱藏規格全掏出來。",
+      "headline": "先反問再寫碼",
+      "sub_caption": "Discuss 階段逼出隱藏規格",
+      "highlight_badge": "SPEC 鎖死",
+      "nodes": [
+        {
+          "label": "告別聊天散落",
+          "sub": "拍板的決定不再聊完就沉沒在視窗歷史",
+          "tag": "解法",
+          "metric": "4 ★",
+          "icon": "slack",
+          "trend": "up"
+        },
+        {
+          "label": "寫成專案規格",
+          "sub": "GSD Core 自動整理成白紙黑字的規格",
+          "tag": "落地",
+          "metric": "2 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "跨輪對話共用",
+          "sub": "不管重開幾輪新視窗，AI 都看同一份定",
+          "tag": "同步",
+          "metric": "12,516 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Saved to .gsd/specs/decisions.md",
+        "# 所有新開對話一律讀取此定案規格檔作為基準"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "我實測改 SaaS 權限跟重試",
+        "它先拆出有前後依賴的小任務圖"
+      ],
+      "spoken_clauses": [
+        "我實測改SaaS軟體服務權限跟重試",
+        "它先拆出有前後依賴的小任務圖"
+      ],
+      "spoken_paragraph": "我實測改SaaS軟體服務權限跟重試，它先拆出有前後依賴的小任務圖。",
+      "headline": "拆出依賴任務圖",
+      "sub_caption": "SaaS 權限與重試分步執行",
+      "highlight_badge": "任務拆解",
+      "nodes": [
+        {
+          "label": "角色表與權限層",
+          "sub": "先擴充角色資料表並建立底層權限檢查",
+          "tag": "節點 1",
+          "metric": "DB + Guard",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Webhook 佇列",
+          "sub": "獨立建置失敗自動延遲重試與異常紀錄",
+          "tag": "節點 2",
+          "metric": "4 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "串接團隊介面",
+          "sub": "等底層全部穩固後，再把團隊管理畫面",
+          "tag": "節點 3",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "[1] Role Table & Guard -> [2] Webhook Retry Queue",
+        "[3] Team UI Integration -> [4] Legacy Compat Tests"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "開工時自動切獨立 Worktree",
+        "每個子代理領乾淨任務互不幹擾"
+      ],
+      "spoken_clauses": [
+        "開工時自動切獨立Worktree",
+        "每個子代理領乾淨任務互不幹擾"
+      ],
+      "spoken_paragraph": "開工時自動切獨立Worktree，每個子代理領乾淨任務互不幹擾。",
+      "headline": "隔離並行開發",
+      "sub_caption": "Worktree 切乾淨環境防失憶",
+      "highlight_badge": "BUILD 階段",
+      "nodes": [
+        {
+          "label": "拒絕口頭完工",
+          "sub": "不採信 AI 單方面聲稱已修好",
+          "tag": "鐵律",
+          "metric": "12,516 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "強制單元測試",
+          "sub": "每寫完一個模組先測核心邏輯",
+          "tag": "驗證 1",
+          "metric": "918 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "強制整合測試",
+          "sub": "串聯模組檢查真實介面與狀態",
+          "tag": "驗證 2",
+          "metric": "4 ★",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "npm test -- --runInBand",
+        "PASS tests/unit/rbac.spec.ts",
+        "PASS tests/integration/webhook.spec.ts"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "進到 REVIEW 不聽它嘴上說改好",
+        "沒附實跑測試證據直接打回重練"
+      ],
+      "spoken_clauses": [
+        "進到REVIEW不聽它嘴上說改好",
+        "沒附實跑測試證據直接打回重練"
+      ],
+      "spoken_paragraph": "進到REVIEW不聽它嘴上說改好，沒附實跑測試證據直接打回重練！",
+      "headline": "實跑證據驗收",
+      "sub_caption": "抓包偷渡測試守住舊功能",
+      "highlight_badge": "REVIEW 閉環",
+      "nodes": [
+        {
+          "label": "故意埋設陷阱",
+          "sub": "第 3 次失敗刻意漏寫退避延遲",
+          "tag": "實測",
+          "metric": "第 3 次",
+          "icon": "zap",
+          "trend": "neutral"
+        },
+        {
+          "label": "原生常刪斷言",
+          "sub": "傳統對話看紅字常偷刪測試敷衍",
+          "tag": "舊痛點",
+          "metric": "12,516 ★",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "驗收代理抓包",
+          "sub": "獨立代理對照規格當場識破漏洞",
+          "tag": "抓包",
+          "metric": "100% 攔截",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "TRAP: missing backoff on 3rd failure",
+        "REVIEW: assertion tampering blocked!",
+        "ACTION: reject & return to Worktree"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "原本 40 分鐘審核縮到 5 分鐘",
+        "Token 還省了快 35%"
+      ],
+      "spoken_clauses": [
+        "原本四十分鐘審核縮到五分鐘",
+        "Token還省了快百分之三十五"
+      ],
+      "spoken_paragraph": "原本四十分鐘審核縮到五分鐘，Token還省了快百分之三十五！",
+      "headline": "審核變快又省錢",
+      "sub_caption": "乾淨 Git 紀錄減少重修循環",
+      "highlight_badge": "省 35%",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "單一終端機反應極快、探索最靈活",
+          "tag": "強項",
+          "metric": "4 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 沙盒",
+          "sub": "雲端沙盒背景跑非同步任務最順手",
+          "tag": "強項",
+          "metric": "2 Forks",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "超過 30 輪瓶頸",
+          "sub": "兩大工具長對話都難逃記憶衰減",
+          "tag": "痛點",
+          "metric": "> 30 輪",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "Claude Code: fast local terminal exploration",
+        "Codex:       async cloud sandbox execution",
+        "COMMON GAP:  spec drift after 30+ turns"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "它不取代 Claude Code",
+        "小改原生秒做，大改版才請它控規格"
+      ],
+      "spoken_clauses": [
+        "它不取代Claude Code",
+        "小改原生秒做，大改版才請它控規格"
+      ],
+      "spoken_paragraph": "它不取代Claude Code，小改原生秒做，大改版才請它控規格。",
+      "headline": "原生大改分開用",
+      "sub_caption": "疊加在 Claude Code 上",
+      "highlight_badge": "生態混搭",
+      "nodes": [
+        {
+          "label": "CSS 排版修復",
+          "sub": "原本一分鐘就能改完的小型樣式錯誤",
+          "tag": "輕微需求",
+          "metric": "918 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "產出 5 份文件",
+          "sub": "強走完整規格審查生出大量冗長規劃",
+          "tag": "流程過重",
+          "metric": "5 份規劃",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "空等 15 分鐘",
+          "sub": "還沒開始修程式碼就先耗掉大把時間",
+          "tag": "時間損耗",
+          "metric": "15 分鐘",
+          "icon": "calendar",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 反面示範：修一個 CSS 排版錯誤",
+        "-> 強迫產出 5 份規劃文件 + 任務圖",
+        "-> 空等 15 分鐘，額度與耐心雙雙耗盡"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "warning",
+      "clauses": [
+        "但千萬別無腦照抄",
+        "小事走重流程、沒設測試就全自動，反而更慘"
+      ],
+      "spoken_clauses": [
+        "但千萬別無腦照抄",
+        "小事走重流程、沒設測試就全自動，反而更慘"
+      ],
+      "spoken_paragraph": "但千萬別無腦照抄！小事走重流程、沒設測試就全自動，反而更慘。",
+      "headline": "避開三大雷區",
+      "sub_caption": "守住安全邊界與啟動門檻",
+      "highlight_badge": "實戰避坑",
+      "nodes": [
+        {
+          "label": "首階體驗反問",
+          "sub": "明天切測試分支先感受需求被問清楚",
+          "tag": "第 1 階段",
+          "metric": "12,516 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "二階實戰閉環",
+          "sub": "挑中型功能完整驗證任務拆解與測試",
+          "tag": "第 2 階段",
+          "metric": "918 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "三階多工並行",
+          "sub": "安全邊界就位再開 Worktree 多代理",
+          "tag": "第 3 階段",
+          "metric": "4 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# AI 信任階梯三階段落地",
+        "Stage 1: 測試分支體驗規格反問",
+        "Stage 2: 中型功能實跑拆解與測試驗收"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "完整實測跟 3 階段清單",
+        "點左下角關聯影片看 15 分鐘完整拆解"
+      ],
+      "spoken_clauses": [
+        "完整實測跟三階段清單",
+        "點左下角關聯影片看十五分鐘完整拆解"
+      ],
+      "spoken_paragraph": "完整實測跟三階段清單，點左下角關聯影片看十五分鐘完整拆解！",
+      "headline": "看完整 15 分鐘",
+      "sub_caption": "點左下角看實戰與避坑全拆解",
+      "highlight_badge": "完整拆解",
+      "nodes": [
+        {
+          "label": "Skool 實戰營",
+          "sub": "系統化學習 AI 工作流與真實專案架構",
+          "tag": "實戰社群",
+          "metric": "2 Forks",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "天天實戰夥伴",
+          "sub": "與一群高頻動手開發的夥伴即時交流",
+          "tag": "同好共學",
+          "metric": "12,516 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的互動是頻道持續深度實測的動力",
+          "tag": "支援創作",
+          "metric": "918 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Skool AI 實戰營社群",
+        "# 內容：完整 AI 工作流拆解 + 實戰夥伴交流",
+        "# 支持頻道：按讚 / 訂閱 / 分享"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Gsd Core",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "source_id": "S1",
+    "title": "open-gsd/gsd-core (12,516 ★)",
+    "url": "https://github.com/open-gsd/gsd-core",
+    "domain": "github.com",
+    "published_date": "2026-12-23",
+    "retrieved_at": "2026-12-23T10:30:12Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 open-gsd/gsd-core：12,516 Stars、918 Forks（主要語言 JavaScript）",
+      "官方定位：Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
+      "最新正式版本 v1.25.0（發布於 2026-12-12）",
+      "English · Português(README.pt-BR.md) · 简体中文(README.zh-CN.md) · 日本語(README.ja-JP.md) · 한국어(README.ko-KR.md)",
+      "Each milestone repeats the same five-step loop, one phase at a time:",
+      "1. Discuss — capture implementation decisions before anything is planned",
+      "2. Plan — research, decompose, and verify the plan fits a fresh context window"
+    ],
+    "metrics": [
+      "12,516 ★",
+      "918 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "npx @opengsd/gsd-core@latest",
+      "/gsd-new-project   # greenfield project",
+      "/gsd-onboard       # existing codebase"
+    ],
+    "pr_or_issue_items": [
+      "#7354 fix(#6968): split the insert-phase a",
+      "#7353 fix(#7129): write generated files to",
+      "#7352 fix(#6116): read << in shell arithme",
+      "#7351 fix(#7150): filter planning files fr",
+      "#7350 fix(#6687): decide the quick-task fa",
+      "#7349 fix(#6648): register GSD hooks where"
+    ],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 open-gsd/gsd-core：12,516 Stars、918 Forks（主要語言 JavaScript） | 官方定位：Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes. | 最新正式版本 v1.25.0（發布於 2026-12-12） | English · Português(README.pt-BR.md) · 简体中文(README.zh-CN.md) · 日本語(README.ja-JP.md) · 한국어(README.ko-KR.md)"
+  },
+  {
+    "source_id": "S2",
+    "title": "官方網站：Open GSD — Git. Ship. Done. for AI-Native Engineering",
+    "url": "https://opengsd.net",
+    "domain": "opengsd.net",
+    "published_date": "2026-12-23",
+    "retrieved_at": "2026-12-23T10:30:12Z",
+    "source_type": "official_doc",
+    "relevance_score": 0.97,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "Open GSD — Git. Ship. Done. for AI-Native Engineering",
+      "Open source autonomous coding agent harness, spec-driven context engineering, local knowledge graphs, browser automation, and desktop/cloud orchestrator. Git. S",
+      "Open GSD keeps agentic work from dissolving into context bloat: explicit task graphs, clean execution contexts, real verification, and git history that tells th",
+      "DISCOVER → SPEC → BUILD → REVIEW"
+    ],
+    "metrics": [],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "Open GSD keeps agentic work from dissolving into context bloat: explicit task graphs, clean execution contexts, real verification, and git history that tells the truth. DISCOVER → SPEC → BUILD → REVIEW From intent to shipped, without losing control. GSD is not another chat prompt. It is an operating loop for getting useful work out of AI coding tools without losing scope, state, or verification. Structured task graphs keep agents aligned, testabl"
+  },
+  {
+    "source_id": "S3",
+    "title": "noobianlabs/openblueprint (4 ★)",
+    "url": "https://github.com/noobianlabs/openblueprint",
+    "domain": "github.com",
+    "published_date": "2026-09-04",
+    "retrieved_at": "2026-12-23T10:30:13Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.92,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 noobianlabs/openblueprint（4 Stars / 2 Forks）",
+      "Open-source AI hardware design tool: describe a project, get a buildable design package (BOM, wiring diagram, assembly tree, build instructi",
+      "Describe a hardware project in plain English, get a buildable design package.",
+      "OpenBlueprint is an open-source, self-hostable take on that idea. You type one"
+    ],
+    "metrics": [
+      "4 ★",
+      "2 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "npm install",
+      "npm run dev",
+      "npm run build",
+      "npm start",
+      "export ANTHROPIC_API_KEY=sk-ant-...",
+      "npm run dev",
+      "interface DesignPackage {",
+      "name: string;"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 noobianlabs/openblueprint（4 Stars / 2 Forks） | Open-source AI hardware design tool: describe a project, get a buildable design package (BOM, wiring diagram, assembly tree, build instructi | Describe a hardware project in plain English, get a buildable design package. | OpenBlueprint is an open-source, self-hostable take on that idea. You type one"
+  }
+]

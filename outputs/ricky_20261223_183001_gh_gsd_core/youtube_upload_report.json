@@ -1,0 +1,61 @@
+{
+  "episode_id": "ricky_20261223_183001_gh_gsd_core",
+  "uploaded_at": "2026-12-23T11:44:13.220475+00:00",
+  "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+  "channel_title": "Ricky Huang",
+  "channel_custom_url": "@rickyhuang-g9l",
+  "long": {
+    "video_id": "Zap5_wijFMY",
+    "url": "https://www.youtube.com/watch?v=Zap5_wijFMY",
+    "title": "GSD Core 拆解！治好 Claude 寫碼失控的開源工作流",
+    "category_id": "27",
+    "tags_count": 24,
+    "privacy_status": "private",
+    "publish_at": "2026-12-24T02:45:00Z",
+    "thumbnail_applied": true,
+    "thumbnail_status": "applied",
+    "caption": {
+      "status": "applied",
+      "caption_id": "AUieDabThc4Ze9osM4RVbDItfMLSr0g2CS_MWKLGELWEtMa14Dykj5TRrJ0DaujbR-U",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/long_subtitles.vtt"
+    },
+    "sha256": "78032dc96f69f1e1a2d184500d6afd25f0bba16fdd82c8770ad2e4e1721b04af",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/rickyhuang_long.mp4",
+    "playlist": {
+      "status": "added",
+      "playlist_id": "PLYYcvVYy8ZXs",
+      "playlist_title": "Vibe Coding 實戰工作流｜AI 寫程式提效拆解"
+    },
+    "engagement_comment": {
+      "status": "deferred_private",
+      "comment_text": "💬 你平常讓 AI 改舊專案時，最常卡在需求講不清楚、聊久失憶，還是最後驗收不敢直接合併？留言分享你的卡點！\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "short": {
+    "video_id": "z2xQnSnV73I",
+    "url": "https://www.youtube.com/watch?v=z2xQnSnV73I",
+    "title": "GSD Core 實測！治好 Claude 寫碼失控 #Shorts",
+    "category_id": "27",
+    "tags_count": 25,
+    "privacy_status": "private",
+    "publish_at": "2026-12-24T02:45:00Z",
+    "thumbnail_applied": false,
+    "thumbnail_status": "none",
+    "caption": {
+      "status": "applied",
+      "caption_id": "AUieDaazv8TYChZleQ3HQWttbFOZFTt16VYEdJIel-6qLXuHqXE4PCuUsk0QpNxoN0A",
+      "language": "zh-TW",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/short_subtitles.vtt"
+    },
+    "sha256": "15c796dacff86bc56ac7190d2305f27a735ff78db2c7da30945697eed0c0fa1c",
+    "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261223_183001_gh_gsd_core/rickyhuang_short_funnel.mp4",
+    "funnel_comment": {
+      "status": "deferred_private",
+      "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=Zap5_wijFMY\n《GSD Core 拆解！治好 Claude 寫碼失控的開源工作流》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+      "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+    }
+  },
+  "extras_checked_at": "2026-12-23T11:44:45.013992+00:00"
+}
