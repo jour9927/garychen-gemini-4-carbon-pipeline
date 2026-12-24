@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_camofox_browser",
+  "title": "Camofox Browser 新手教學，非技術人員也能上手的瀏覽器 AI Agent 實戰指南",
+  "primary_entity": "Camofox Browser",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "我們每天在電腦前有大量工作都卡在網頁表單、跨站查資料與後台整理，一般聊天視窗根本幫不上忙；這支影片帶你實測 GitHub 累積 12,815 顆星的開源瀏覽器代理 Camofox Browser，看看怎麼讓 AI 直接在你的電腦裡動手把雜事做完，以及它跟 Claude Code 怎麼搭配。",
+  "why_now": "GitHub 突破 12,815 Stars（近期更新 2026-12-03）：Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppetee",
+  "score": 82.17,
+  "seed_queries": [
+    "jo-inc/camofox-browser",
+    "camofox-browser claude code workflow",
+    "camofox-browser guide"
+  ],
+  "seed_urls": [
+    "https://github.com/jo-inc/camofox-browser"
+  ],
+  "tickers": []
+}
