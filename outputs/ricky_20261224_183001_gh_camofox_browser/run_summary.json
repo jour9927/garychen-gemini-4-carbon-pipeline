@@ -25,5 +25,66 @@
   "llm_model": "gemini-4-neon-high",
   "tts_backend": "b850_local:cuda:cosyvoice3_0.5b_zero_shot",
   "image_backend": "b850_local:cuda:sdxl_base",
-  "compute_node": "b850_rtx_5070_ti_16gb"
+  "compute_node": "b850_rtx_5070_ti_16gb",
+  "youtube_upload": {
+    "episode_id": "ricky_20261224_183001_gh_camofox_browser",
+    "uploaded_at": "2026-12-24T11:45:42.356357+00:00",
+    "channel_id": "UC8mEStROskuQskzXVhCWDqA",
+    "channel_title": "Ricky Huang",
+    "channel_custom_url": "@rickyhuang-g9l",
+    "long": {
+      "video_id": "3RHZkZdU09k",
+      "url": "https://www.youtube.com/watch?v=3RHZkZdU09k",
+      "title": "Camofox Browser 新手教學：讓 AI 自動填表查資料",
+      "category_id": "27",
+      "tags_count": 24,
+      "privacy_status": "private",
+      "publish_at": "2026-12-25T02:45:00Z",
+      "thumbnail_applied": true,
+      "thumbnail_status": "applied",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaZVOnHufcbkDEU4ctYcXRpFhzcG_7fFHhc8Tiir3idpQjKIFxkYIfe7NvWY9CU",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/long_subtitles.vtt"
+      },
+      "sha256": "70aaf47a91a0e1960ef3a72b8a1907fe768ca1c7770f7bf43f30edc1a82e5e65",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/rickyhuang_long.mp4",
+      "playlist": {
+        "status": "added",
+        "playlist_id": "PLThTdsRqheQ8",
+        "playlist_title": "AI Agent 實戰教學｜Claude Code / MCP / 自動化"
+      },
+      "engagement_comment": {
+        "status": "deferred_private",
+        "comment_text": "💬 你每天最想丟給瀏覽器 AI 幫你自動跑掉的重複網頁雜事是什麼？留言跟我分享看看！\n\n📚 本集完整筆記與提示詞模板都整理在我的 Skool 社群：https://www.skool.com/ricky-huang",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "short": {
+      "video_id": "jk8IPMFnCpc",
+      "url": "https://www.youtube.com/watch?v=jk8IPMFnCpc",
+      "title": "一行指令啟動 Camofox：讓 AI 自動填表查資料 #Shorts",
+      "category_id": "27",
+      "tags_count": 25,
+      "privacy_status": "private",
+      "publish_at": "2026-12-25T02:45:00Z",
+      "thumbnail_applied": false,
+      "thumbnail_status": "none",
+      "caption": {
+        "status": "applied",
+        "caption_id": "AUieDaYO-TsYuDkFNMVTBHK-AsEE7MgBZmDymz9g0QvGA9UUbhSIUByUZRCGWiL6DR4",
+        "language": "zh-TW",
+        "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/short_subtitles.vtt"
+      },
+      "sha256": "f1b369369610ffc45c2a03db16649ae62f25e18d92a5c1819920135522c98ea4",
+      "file": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/rickyhuang_short_funnel.mp4",
+      "funnel_comment": {
+        "status": "deferred_private",
+        "comment_text": "📺 完整 15 分鐘實戰長片看這裡 👉 https://www.youtube.com/watch?v=3RHZkZdU09k\n《Camofox Browser 新手教學：讓 AI 自動填表查資料》\n歡迎按讚訂閱，留言告訴我你想看下一個 AI 實戰拆解！",
+        "note": "YouTube API disallows comments on private videos; run `./bin/rickyhuang-upload --attach-extras` after switching to unlisted/public."
+      }
+    },
+    "extras_checked_at": "2026-12-24T11:49:14.735443+00:00"
+  }
 }
