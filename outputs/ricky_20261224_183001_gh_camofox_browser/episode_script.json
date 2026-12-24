@@ -1,0 +1,6242 @@
+{
+  "episode_id": "ricky_20261224_183001_gh_camofox_browser",
+  "title": "Camofox Browser 新手教學：讓 AI 自動填表查資料",
+  "thumbnail_line1": "1.2萬星實測",
+  "thumbnail_line2": "不再被擋驗證",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Camofox Browser",
+  "secondary_keywords": [
+    "Camofox Browser 安裝教學",
+    "瀏覽器 AI Agent",
+    "Claude Code 搭配瀏覽器",
+    "Playwright 繞過 Cloudflare",
+    "AI 自動填表查資料",
+    "OpenClaw 外掛教學",
+    "無頭瀏覽器自動化",
+    "AI Agent 新手實戰",
+    "camofox browser",
+    "ovpnspider教學"
+  ],
+  "seo_tags": [
+    "Camofox Browser",
+    "Camofox Browser 教學",
+    "Camofox Browser 實測",
+    "Camofox Browser 怎麼用",
+    "Camofox Browser 入門",
+    "Camofox Browser 安裝教學",
+    "瀏覽器 AI Agent",
+    "Claude Code 搭配瀏覽器",
+    "Playwright 繞過 Cloudflare",
+    "AI 自動填表查資料",
+    "OpenClaw 外掛教學",
+    "無頭瀏覽器自動化",
+    "AI Agent 新手實戰",
+    "ovpnspider 教學",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "AIAgent",
+    "瀏覽器自動化",
+    "RickyHuang",
+    "VibeCoding",
+    "AI Agent 教學",
+    "Claude Code 教學",
+    "AI 工具"
+  ],
+  "youtube_description_summary": "想讓 AI 查價填表，卻總被 Cloudflare 擋下？這集實測 Camofox Browser，帶你看這款 12,815 顆星的開源瀏覽器代理怎麼一行指令跑起來。我會示範跨站抓批發商庫存再自動填表的實戰流程，拆解 Context 餵法、權限邊界與排程技巧，最後也跟 Claude Code、Codex 與 Grok Bot 比較定位和花費。",
+  "hashtags": [
+    "#CamofoxBrowser",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#瀏覽器自動化",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 一行指令啟動 Camofox Bro",
+    "02 Camofox Browser 底層",
+    "03 Camofox Browser 安裝",
+    "04 駕馭 Agent 的四個基本功",
+    "05 外掛與定時排程自動化",
+    "06 跟 Claude Code 與 Co",
+    "07 新手最常踩的三個坑",
+    "08 五步上手清單與社群交流"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "hook",
+      "clauses": [
+        "終端機敲這一行 npx",
+        "@askjo/camofox-browser 按下 Enter",
+        "原本撞到 Cloudflare 就卡死的查價腳本",
+        "換成 Camofox Browser 居然直接跑通",
+        "自動查資料的流程瞬間活了"
+      ],
+      "spoken_clauses": [
+        "終端機敲這一行NPX",
+        "askjo、camofox browser按下Enter",
+        "原本撞到Cloudflare就卡死的查價腳本",
+        "換成Camofox Browser居然直接跑通",
+        "自動查資料的流程瞬間活了"
+      ],
+      "spoken_paragraph": "終端機敲這一行NPX askjo、camofox browser按下Enter！原本撞到Cloudflare就卡死的查價腳本，換成Camofox Browser居然直接跑通，自動查資料的流程瞬間活了。",
+      "visual_title": "一行指令跑通防爬查價",
+      "visual_subtitle": "免寫複雜設定，換掉瀏覽器引擎直接過驗證",
+      "badge_text": "npx 一鍵啟動",
+      "nodes": [
+        {
+          "label": "npx 快速啟動",
+          "sub": "免裝龐大套件，終端機敲一行就能跑",
+          "tag": "CLI",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "繞過 Cloudflare",
+          "sub": "自動處理五秒盾與機器人驗證不卡死",
+          "tag": "防爬",
+          "metric": "1,314 Forks",
+          "icon": "cloudflare",
+          "trend": "up"
+        },
+        {
+          "label": "查價腳本復活",
+          "sub": "原本卡死的自動查資料流程立刻跑通",
+          "tag": "實戰",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "一行啟動即見效",
+      "callout_body": "不用重寫查價腳本，替換引擎就能繞過驗證牆",
+      "code_lines": [
+        "npx @askjo/camofox-browser",
+        "# 啟動 Camofox 隱身瀏覽器服務",
+        "# Cloudflare 查價腳本直接跑通"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "哈囉大家好，我是 Ricky",
+        "這幾天我在測 AI Agent 自動逛網頁時",
+        "最頭痛的不是模型不夠聰明",
+        "而是門還沒進去就被網站擋在外面",
+        "直到我把瀏覽器引擎換成 Camofox Browser",
+        "事情才真的出現轉機"
+      ],
+      "spoken_clauses": [
+        "哈囉大家好，我是Ricky",
+        "這幾天我在測AI Agent自動逛網頁時",
+        "最頭痛的不是模型不夠聰明",
+        "而是門還沒進去就被網站擋在外面",
+        "直到我把瀏覽器引擎換成Camofox Browser",
+        "事情才真的出現轉機"
+      ],
+      "spoken_paragraph": "哈囉大家好，我是Ricky。這幾天我在測AI Agent自動逛網頁時，最頭痛的不是模型不夠聰明，而是門還沒進去就被網站擋在外面！直到我把瀏覽器引擎換成Camofox Browser，事情才真的出現轉機。",
+      "visual_title": "AI 逛網頁卡關的真正元兇",
+      "visual_subtitle": "不是模型不夠聰明，而是瀏覽器進不了門",
+      "badge_text": "實測核心痛點",
+      "nodes": [
+        {
+          "label": "AI Agent 實測",
+          "sub": "模型推論很強，但連網頁首頁都打不開",
+          "tag": "痛點",
+          "metric": "1,314 Forks",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "網站門禁阻擋",
+          "sub": "防爬風控在進門瞬間就直接攔截連線",
+          "tag": "攔截",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "換裝 Camofox",
+          "sub": "改用隱身無頭瀏覽器引擎打通真實網頁",
+          "tag": "轉機",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "換引擎才是正解",
+      "callout_body": "問題出在瀏覽器身分曝光，換底層才真正解套",
+      "code_lines": [
+        "# Agent 瀏覽網頁常見瓶頸",
+        "Error: Blocked by anti-bot challenge",
+        "# 改用 Camofox Browser 接管網頁瀏覽"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "這個專案在 GitHub 累積 12,815 顆星",
+        "1,314 個 Fork，主打幫 AI Agent 逛真實網頁",
+        "它以 JavaScript 開發",
+        "更能直接無痛替換 Playwright 跟 Puppeteer"
+      ],
+      "spoken_clauses": [
+        "這個專案在GitHub累積一萬兩千八百一十五顆星",
+        "一千三百一十四個Fork，主打幫AI Agent逛真實網頁",
+        "它以JavaScript開發",
+        "更能直接無痛替換Playwright跟Puppeteer"
+      ],
+      "spoken_paragraph": "這個專案在GitHub累積一萬兩千八百一十五顆星、一千三百一十四個Fork，主打幫AI Agent逛真實網頁。它以JavaScript開發，更能直接無痛替換Playwright跟Puppeteer！",
+      "visual_title": "12,815 星開源隱身瀏覽器",
+      "visual_subtitle": "專為 AI Agent 打造，無痛替換既有工具",
+      "badge_text": "12,815 ★ · 1,314 F",
+      "nodes": [
+        {
+          "label": "GitHub 爆紅專案",
+          "sub": "開源社群高度驗證，持續更新維護中",
+          "tag": "開源",
+          "metric": "12,815 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "高活躍分支數",
+          "sub": "大量開發者導入實戰並貢獻修正補丁",
+          "tag": "社群",
+          "metric": "1,314 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "JS 原生開發",
+          "sub": "以 JavaScript 建置，前端生態無縫銜",
+          "tag": "語言",
+          "metric": "12,815 ★",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "無痛替換雙引擎",
+          "sub": "直接取代 Playwright 與 Puppeteer",
+          "tag": "相容",
+          "metric": "1,314 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高星開源即插即用",
+      "callout_body": "完全相容既有自動化生態，免重寫直接升級",
+      "code_lines": [
+        "# GitHub: jo-inc/camofox-browser",
+        "# Stars: 12,815 | Forks: 1,314 | JavaScript",
+        "# Drop-in Playwright / Puppeteer replacement"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "你可能會想，以前自動查資料不都用無頭瀏覽器嗎",
+        "說真的我這兩週自己跑過好幾輪實測",
+        "現在只要有防爬機制的電商或批發商網站",
+        "看到傳統自動化工具就直接跳驗證碼",
+        "甚至直接鎖 IP，讓你連第 2 頁都進不去"
+      ],
+      "spoken_clauses": [
+        "你可能會想，以前自動查資料不都用無頭瀏覽器嗎",
+        "說真的我這兩週自己跑過好幾輪實測",
+        "現在只要有防爬機制的電商或批發商網站",
+        "看到傳統自動化工具就直接跳驗證碼",
+        "甚至直接鎖IP，讓你連第兩頁都進不去"
+      ],
+      "spoken_paragraph": "你可能會想，以前自動查資料不都用無頭瀏覽器嗎？說真的，我這兩週自己跑過好幾輪實測，現在只要有防爬機制的電商或批發商網站，看到傳統自動化工具就直接跳驗證碼，甚至直接鎖IP，讓你連第兩頁都進不去！",
+      "visual_title": "傳統無頭瀏覽器的撞牆現況",
+      "visual_subtitle": "實測主流批發商網站，第 2 頁前就被攔截",
+      "badge_text": "兩週實測踩雷紀錄",
+      "nodes": [
+        {
+          "label": "傳統無頭瀏覽器",
+          "sub": "早期爬蟲主力，如今極易被風控識別",
+          "tag": "舊架構",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "狂跳驗證碼牆",
+          "sub": "一開啟電商或批發頁面就被驗證卡住",
+          "tag": "阻斷",
+          "metric": "12,815 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "觸發鎖定 IP",
+          "sub": "連續請求遭封鎖，連第 2 頁都進不去",
+          "tag": "封鎖",
+          "metric": "卡在第 2 頁",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "舊工具已難過關",
+      "callout_body": "現代電商風控升級，傳統自動化立刻跳驗證碼",
+      "code_lines": [
+        "# 傳統 Headless Chrome / Playwright 實測",
+        "Page 1 -> CAPTCHA Challenge Triggered",
+        "Page 2 -> HTTP 403 Forbidden (IP Blocked)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "但換成 Camofox Browser 之後",
+        "最大的差別不只是能打開網頁",
+        "而是你的 AI Agent 終於能像真人一樣",
+        "穩穩查完庫存、抄下運費",
+        "接著再切回公司內部系統自動把表單填完",
+        "這才是真正的端到端落地"
+      ],
+      "spoken_clauses": [
+        "但換成Camofox Browser之後",
+        "最大的差別不只是能打開網頁",
+        "而是你的AI Agent終於能像真人一樣",
+        "穩穩查完庫存、抄下運費",
+        "接著再切回公司內部系統自動把表單填完",
+        "這才是真正的端到端落地"
+      ],
+      "spoken_paragraph": "但換成Camofox Browser之後，最大的差別不只是能打開網頁，而是你的AI Agent終於能像真人一樣，穩穩查完庫存、抄下運費，接著再切回公司內部系統自動把表單填完！這才是真正的端到端落地。",
+      "visual_title": "從查資料到填表端到端落地",
+      "visual_subtitle": "不只打得開網頁，更能串完整條作業流程",
+      "badge_text": "端到端自動化閉環",
+      "nodes": [
+        {
+          "label": "擬真瀏覽網頁",
+          "sub": "像真人一樣穩定載入頁面不被中途踢出",
+          "tag": "瀏覽",
+          "metric": "Step 1",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "精準查完庫存",
+          "sub": "自動讀取商品頁現貨狀態與最新報價",
+          "tag": "擷取",
+          "metric": "Step 2",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "自動抄下運費",
+          "sub": "同步記錄不同地區與批量的物流成本",
+          "tag": "計費",
+          "metric": "Step 3",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "回填內部表單",
+          "sub": "切回公司系統自動完成表單填寫送出",
+          "tag": "落地",
+          "metric": "Step 4",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打通最後一哩路",
+      "callout_body": "跨外部網站與內部系統連續作業，不再半途斷鏈",
+      "code_lines": [
+        "1. 模擬真人開啟批發商網頁",
+        "2. 擷取即時庫存數與最新運費",
+        "3. 切換內部系統自動填入補貨表單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "為了讓新手也能照著套進工作",
+        "今天這集我不拿玩具範例敷衍大家",
+        "我直接帶一個跨境選品採購的真實日常",
+        "把一份含 12 家海外批發商網址的",
+        "CSV 丟給代理",
+        "讓它繞過 Cloudflare 逐站抓庫存跟運費",
+        "再自動填補貨表"
+      ],
+      "spoken_clauses": [
+        "為了讓新手也能照著套進工作",
+        "今天這集我不拿玩具範例敷衍大家",
+        "我直接帶一個跨境選品採購的真實日常",
+        "把一份含十二家海外批發商網址的",
+        "CSV丟給代理",
+        "讓它繞過Cloudflare逐站抓庫存跟運費",
+        "再自動填補貨表"
+      ],
+      "spoken_paragraph": "為了讓新手也能照著套進工作，今天這集我不拿玩具範例敷衍大家。我直接帶一個跨境選品採購的真實日常：把一份含十二家海外批發商網址的CSV丟給代理，讓它繞過Cloudflare逐站抓庫存跟運費，再自動填補貨表！",
+      "visual_title": "跨境採購 12 站實戰案例",
+      "visual_subtitle": "一份 CSV 驅動代理，自動查價並回填補貨表",
+      "badge_text": "12 家海外批發商實測",
+      "nodes": [
+        {
+          "label": "匯入 12 站 CSV",
+          "sub": "整理 12 家海外批發商網址清單交給代",
+          "tag": "輸入",
+          "metric": "12 家廠商",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "穿透驗證防線",
+          "sub": "逐站繞過 Cloudflare 驗證不中斷任務",
+          "tag": "過盾",
+          "metric": "0 ★",
+          "icon": "cloudflare",
+          "trend": "up"
+        },
+        {
+          "label": "逐站抓庫存運費",
+          "sub": "依序進入各站抓取最新庫存與物流費用",
+          "tag": "採集",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "自動填寫補貨表",
+          "sub": "將比對後的缺貨品項直接寫入補貨表格",
+          "tag": "輸出",
+          "metric": "12,815 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實商業場景直上",
+      "callout_body": "不跑玩具範例，直接把每週重複查價交給代理",
+      "code_lines": [
+        "# 實戰輸入: suppliers_12.csv (12 家海外批發商)",
+        "# 動作: 繞過 Cloudflare -> 抓庫存與運費",
+        "# 輸出: 自動寫入每週補貨採購表"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warning",
+      "clauses": [
+        "就算你平常不太寫程式",
+        "也千萬別被終端機嚇跑",
+        "今天我會把底層原理跟操作步驟全部翻成白話",
+        "不只帶你從零安裝",
+        "跑通 12 家批發商查價與自動填表",
+        "還會教你設好安全防線",
+        "絕不怕代理亂點或把資料搞砸"
+      ],
+      "spoken_clauses": [
+        "就算你平常不太寫程式",
+        "也千萬別被終端機嚇跑",
+        "今天我會把底層原理跟操作步驟全部翻成白話",
+        "不只帶你從零安裝",
+        "跑通十二家批發商查價與自動填表",
+        "還會教你設好安全防線",
+        "絕不怕代理亂點或把資料搞砸"
+      ],
+      "spoken_paragraph": "就算你平常不太寫程式，也千萬別被終端機嚇跑！今天我會把底層原理跟操作步驟全部翻成白話，不只帶你從零安裝、跑通十二家批發商查價與自動填表，還會教你設好安全防線，絕不怕代理亂點或把資料搞砸。",
+      "visual_title": "非工程師也能安全上手路線",
+      "visual_subtitle": "白話拆解底層與步驟，加上防呆安全防線",
+      "badge_text": "零程式友善 · 安全防呆",
+      "nodes": [
+        {
+          "label": "白話原理拆解",
+          "sub": "不堆術語，用生活比喻講透瀏覽器底層",
+          "tag": "好懂",
+          "metric": "0 ★",
+          "icon": "sparkles",
+          "trend": "neutral"
+        },
+        {
+          "label": "從零實機安裝",
+          "sub": "照著複製貼上就能在電腦跑起完整服務",
+          "tag": "安裝",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "12 站查價填表",
+          "sub": "完整走過海外批發查庫存與填表實作",
+          "tag": "實戰",
+          "metric": "12 家實測",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "建立安全防線",
+          "sub": "限制代理操作範圍，不怕亂點搞砸資料",
+          "tag": "安全",
+          "metric": "1,314 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "懂原理更懂控風險",
+      "callout_body": "從安裝實戰到權限護欄一次備齊，不亂改資料",
+      "code_lines": [
+        "# 新手友善三層保障",
+        "1. 白話拆解底層原理與操作指令",
+        "2. 跑通 12 家批發商查價與自動填表",
+        "3. 預設安全防線防止代理亂點誤改"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "一行指令啟動 Camofox Bro",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "hook",
+      "clauses": [
+        "接下來我會先拆解它的底層原理",
+        "再手把手帶你安裝實測",
+        "練熟駕馭 Agent 的 4 個基本功",
+        "接著串外掛排程、拿它跟 Claude Code",
+        "與 Codex 橫向對比",
+        "最後總結 3 個新手大坑跟 5 步上手清單",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "接下來我會先拆解它的底層原理",
+        "再手把手帶你安裝實測",
+        "練熟駕馭Agent的四個基本功",
+        "接著串外掛排程、拿它跟Claude Code",
+        "與Codex橫向對比",
+        "最後總結三個新手大坑跟五步上手清單",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "接下來我會先拆解它的底層原理，再手把手帶你安裝實測、練熟駕馭Agent的四個基本功，接著串外掛排程、拿它跟Claude Code與Codex橫向對比。最後總結三個新手大坑跟五步上手清單。那我們直接開始！",
+      "visual_title": "本集完整實戰地圖一次看懂",
+      "visual_subtitle": "從原理安裝、4 大基本功到生態對比與避坑",
+      "badge_text": "4 基本功 · 3 大坑 · 5 步",
+      "nodes": [
+        {
+          "label": "Camofox",
+          "sub": "在動手安裝之前，我們先花 2 分鐘",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Camofox",
+          "sub": "現在我們正式切進跨境選品採購的實",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭 Agent 的四",
+          "sub": "第 1 個基本功，就是劃清工作資料",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "外掛與定時排程自",
+          "sub": "單站流程跑通後，總不可能每天早上",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "照著路線直接開跑",
+      "callout_body": "先懂原理再練操作，最後橫向比對並避開地雷",
+      "code_lines": [
+        "Part 1: C++ 底層指紋原理拆解",
+        "Part 2: 安裝實測 + 4 個 Agent 基本功",
+        "Part 3: 外掛排程 + Claude Code / Codex 對比",
+        "Part 4: 3 個新手大坑 + 5 步上手清單"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "question",
+      "clauses": [
+        "在動手安裝之前",
+        "我們先花 2 分鐘搞懂一件事",
+        "為什麼你只是請 AI Agent",
+        "幫忙查公開的批發商網頁",
+        "網站卻老是把你當惡意機器人直接踢出去",
+        "說穿了，關鍵根本不在網速",
+        "而是瀏覽器一進門就自己露了餡"
+      ],
+      "spoken_clauses": [
+        "在動手安裝之前",
+        "我們先花兩分鐘搞懂一件事",
+        "為什麼你只是請AI Agent",
+        "幫忙查公開的批發商網頁",
+        "網站卻老是把你當惡意機器人直接踢出去",
+        "說穿了，關鍵根本不在網速",
+        "而是瀏覽器一進門就自己露了餡"
+      ],
+      "spoken_paragraph": "在動手安裝之前，我們先花兩分鐘搞懂一件事：為什麼你只是請AI Agent幫忙查公開的批發商網頁？網站卻老是把你當惡意機器人直接踢出去？說穿了，關鍵根本不在網速，而是瀏覽器一進門就自己露了餡！",
+      "visual_title": "為什麼查公開網頁也被踢出",
+      "visual_subtitle": "問題不在網速快慢，而是瀏覽器進門就露餡",
+      "badge_text": "2 分鐘搞懂防爬真相",
+      "nodes": [
+        {
+          "label": "查詢公開網頁",
+          "sub": "明明只查公開批發商品卻被當惡意攻擊",
+          "tag": "場景",
+          "metric": "12,815 ★",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "關鍵不在網速",
+          "sub": "放慢點擊頻率也沒用，門禁照樣攔截你",
+          "tag": "迷思",
+          "metric": "1,314 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "瀏覽器進門露餡",
+          "sub": "一連線就送出異常環境訊號直接遭踢出",
+          "tag": "真相",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "進門瞬間已露餡",
+      "callout_body": "風控看的不是查多快，而是瀏覽器本身像不像人",
+      "code_lines": [
+        "GET /wholesale/catalog -> 200? NO!",
+        "WAF Check: Browser Fingerprint Mismatch",
+        "Result: Classified as Automated Bot"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "你平常打開一般瀏覽器上網",
+        "系統會自然帶出一整套硬體跟環境特徵",
+        "像是字型、螢幕解析度、顯卡繪圖細節",
+        "行內叫瀏覽器指紋",
+        "但傳統 Playwright 或",
+        "Headless Chrome 一啟動",
+        "這些特徵處處都不自然"
+      ],
+      "spoken_clauses": [
+        "你平常打開一般瀏覽器上網",
+        "系統會自然帶出一整套硬體跟環境特徵",
+        "像是字型、螢幕解析度、顯卡繪圖細節",
+        "行內叫瀏覽器指紋",
+        "但傳統Playwright或",
+        "Headless Chrome一啟動",
+        "這些特徵處處都不自然"
+      ],
+      "spoken_paragraph": "你平常打開一般瀏覽器上網，系統會自然帶出一整套硬體跟環境特徵，像是字型、螢幕解析度、顯卡繪圖細節，行內叫瀏覽器指紋。但傳統Playwright或Headless Chrome一啟動，這些特徵處處都不自然。",
+      "visual_title": "拆解網站必查的瀏覽器指紋",
+      "visual_subtitle": "字型、解析度與顯卡細節全都是身分證",
+      "badge_text": "Browser Fingerprin",
+      "nodes": [
+        {
+          "label": "系統字型清單",
+          "sub": "真實電腦裝滿日常字型，無頭環境卻很",
+          "tag": "指紋 1",
+          "metric": "1,314 Forks",
+          "icon": "code",
+          "trend": "neutral"
+        },
+        {
+          "label": "螢幕解析度特徵",
+          "sub": "視窗尺寸與裝置比例一眼透露是否無頭",
+          "tag": "指紋 2",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "顯卡繪圖細節",
+          "sub": "WebGL 渲染微差直接暴露有無實體顯卡",
+          "tag": "指紋 3",
+          "metric": "0 Forks",
+          "icon": "cpu",
+          "trend": "neutral"
+        },
+        {
+          "label": "Playwright 異常",
+          "sub": "傳統無頭 Chrome 一啟動就帶不自然標",
+          "tag": "破綻",
+          "metric": "12,815 ★",
+          "icon": "playwright",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "硬體特徵露出破綻",
+      "callout_body": "傳統自動化工具一啟動，環境參數處處不自然",
+      "code_lines": [
+        "// 網站檢查的瀏覽器指紋特徵",
+        "fonts: system_fonts_list",
+        "screen: 1920x1080 | webgl: GPU_renderer",
+        "// Headless Chrome / Playwright 特徵易異常"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "有人可能會問，那以前不是有很多隱身外掛",
+        "幫 Chrome 遮掉機器人標記嗎",
+        "這正是官方文件點破最諷刺的地方",
+        "現在的風控系統太精明瞭",
+        "當你硬是在表層打滿補丁",
+        "那些隱身外掛本身反而變成最明顯的機器人指紋"
+      ],
+      "spoken_clauses": [
+        "有人可能會問，那以前不是有很多隱身外掛",
+        "幫Chrome遮掉機器人標記嗎",
+        "這正是官方文件點破最諷刺的地方",
+        "現在的風控系統太精明瞭",
+        "當你硬是在表層打滿補丁",
+        "那些隱身外掛本身反而變成最明顯的機器人指紋"
+      ],
+      "spoken_paragraph": "有人可能會問，那以前不是有很多隱身外掛，幫Chrome遮掉機器人標記嗎？這正是官方文件點破最諷刺的地方！現在的風控系統太精明瞭，當你硬是在表層打滿補丁，那些隱身外掛本身反而變成最明顯的機器人指紋。",
+      "visual_title": "為什麼隱身外掛越遮越露餡",
+      "visual_subtitle": "表層補丁打越多，反而成為風控最顯眼靶心",
+      "badge_text": "官方點破最大盲點",
+      "nodes": [
+        {
+          "label": "傳統隱身外掛",
+          "sub": "試圖幫 Chrome 在表層遮蔽自動化標記",
+          "tag": "舊做法",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "表層補丁痕跡",
+          "sub": "硬蓋環境變數會留下不連貫的篡改破綻",
+          "tag": "破綻",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "反成機器人指紋",
+          "sub": "現代風控專門反查外掛特徵，一驗就中",
+          "tag": "諷刺",
+          "metric": "12,815 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "補丁本身就是指紋",
+      "callout_body": "外掛硬改表層參數，反而讓現代風控秒抓包",
+      "code_lines": [
+        "// Official README insight:",
+        "// Playwright gets blocked.",
+        "// Headless Chrome gets fingerprinted.",
+        "// Stealth plugins become the fingerprint."
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "warm",
+      "clauses": [
+        "打個生活比喻你就秒懂了",
+        "舊工具加隱身外掛",
+        "就像穿借來的制服",
+        "胸口貼張影印假名牌想闖社區門禁",
+        "警衛一看就破功",
+        "但 Camofox Browser",
+        "是從底層直接換上真住戶感應卡",
+        "嗶一聲掃過都不會跳警報"
+      ],
+      "spoken_clauses": [
+        "打個生活比喻你就秒懂了",
+        "舊工具加隱身外掛",
+        "就像穿借來的制服",
+        "胸口貼張影印假名牌想闖社區門禁",
+        "警衛一看就破功",
+        "但Camofox Browser",
+        "是從底層直接換上真住戶感應卡",
+        "嗶一聲掃過都不會跳警報"
+      ],
+      "spoken_paragraph": "打個生活比喻你就秒懂了！舊工具加隱身外掛，就像穿借來的制服、胸口貼張影印假名牌想闖社區門禁，警衛一看就破功。但Camofox Browser是從底層直接換上真住戶感應卡，嗶一聲掃過都不會跳警報！",
+      "visual_title": "假名牌 vs 真住戶感應卡",
+      "visual_subtitle": "一個白話比喻看懂外掛遮掩與底層換卡差異",
+      "badge_text": "門禁感應卡生活比喻",
+      "nodes": [
+        {
+          "label": "影印假名牌闖關",
+          "sub": "舊工具靠外掛在胸口貼補丁，警衛一眼",
+          "tag": "舊方式",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "社區門禁警衛",
+          "sub": "網站風控會細查每個細節，不會只看外",
+          "tag": "風控",
+          "metric": "12,815 ★",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "真住戶感應卡",
+          "sub": "Camofox 從底層換卡，嗶一聲掃過無警",
+          "tag": "新架構",
+          "metric": "1,314 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "底層感應直接通關",
+      "callout_body": "表層貼假名牌秒被識破，底層真卡掃過零警報",
+      "code_lines": [
+        "[舊工具 + 隱身外掛] = 借制服 + 影印假名牌 -> 警衛識破",
+        "[Camofox Browser]  = 底層真住戶感應卡 -> 嗶一聲通過"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那這張真住戶感應卡是怎麼做出來的",
+        "秘密在於它站在 Camoufox 的肩膀上",
+        "Camoufox 本身是改寫自",
+        "Firefox 的開源瀏覽器分支",
+        "它不靠外掛硬改網頁腳本",
+        "而是直接鑽進最底層的 C++ 原始碼動手術"
+      ],
+      "spoken_clauses": [
+        "那這張真住戶感應卡是怎麼做出來的",
+        "秘密在於它站在Camoufox的肩膀上",
+        "Camoufox本身是改寫自",
+        "Firefox的開源瀏覽器分支",
+        "它不靠外掛硬改網頁腳本",
+        "而是直接鑽進最底層的C++原始碼動手術"
+      ],
+      "spoken_paragraph": "那這張真住戶感應卡是怎麼做出來的？秘密在於它站在Camoufox的肩膀上！Camoufox本身是改寫自Firefox的開源瀏覽器分支，它不靠外掛硬改網頁腳本，而是直接鑽進最底層的C++原始碼動手術。",
+      "visual_title": "站在 Camoufox 肩膀的秘密",
+      "visual_subtitle": "改寫 Firefox 開源分支，從 C++ 原始碼改造",
+      "badge_text": "Firefox 分支 · C++ 底",
+      "nodes": [
+        {
+          "label": "Camoufox 核心",
+          "sub": "Camofox 站在這套開源防指紋核心之上",
+          "tag": "基石",
+          "metric": "12,815 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Firefox 開源分支",
+          "sub": "改寫自 Firefox 引擎而非套殼 Chrome",
+          "tag": "引擎",
+          "metric": "Firefox Fork",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "C++ 原始碼改寫",
+          "sub": "直接鑽入瀏覽器最底層程式碼調整指紋",
+          "tag": "底層",
+          "metric": "C++ Level",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "告別表層外掛",
+          "sub": "不再依賴容易露餡的網頁腳本補丁修改",
+          "tag": "優勢",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從原始碼徹底改造",
+      "callout_body": "不靠外掛硬改網頁腳本，直接動瀏覽器核心",
+      "code_lines": [
+        "Architecture Stack:",
+        "Camofox Browser (AI Agent Layer)",
+        "  +-- Camoufox (Firefox Fork)",
+        "        +-- C++ Level Fingerprint Spoofing"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "講白話一點",
+        "過去外掛是在網頁跑起來後才急忙塗改證件",
+        "網站只要多驗一道 JavaScript 就能抓包",
+        "但從 C++ 底層改寫",
+        "等於瀏覽器還沒發聲之前",
+        "回應給 Cloudflare",
+        "的所有硬體訊號就已經渾然天成"
+      ],
+      "spoken_clauses": [
+        "講白話一點",
+        "過去外掛是在網頁跑起來後才急忙塗改證件",
+        "網站只要多驗一道JavaScript就能抓包",
+        "但從C++底層改寫",
+        "等於瀏覽器還沒發聲之前",
+        "回應給Cloudflare",
+        "的所有硬體訊號就已經渾然天成"
+      ],
+      "spoken_paragraph": "講白話一點，過去外掛是在網頁跑起來後才急忙塗改證件，網站只要多驗一道JavaScript就能抓包。但從C++底層改寫，等於瀏覽器還沒發聲之前，回應給Cloudflare的所有硬體訊號就已經渾然天成！",
+      "visual_title": "事後塗改 vs 事前底層原生",
+      "visual_subtitle": "網頁執行前就統一訊號，風控怎麼驗都自然",
+      "badge_text": "JS 層塗改 vs C++ 層原生",
+      "nodes": [
+        {
+          "label": "網頁後急忙塗改",
+          "sub": "舊外掛等頁面跑起來才攔截改寫環境值",
+          "tag": "JS",
+          "metric": "1,314 Forks",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "多驗一道就抓包",
+          "sub": "網站只要多跑一段 JS 交叉比對立刻露",
+          "tag": "檢測",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "底層原生硬體訊號",
+          "sub": "在回應 Cloudflare 前就從 C++ 統一",
+          "tag": "C++ 層",
+          "metric": "0 Forks",
+          "icon": "cloudflare",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "發聲前就渾然天成",
+      "callout_body": "從底層輸出一致硬體訊號，不怕多驗一道 JS",
+      "code_lines": [
+        "[JS 外掛層] 網頁載入後才改屬性 -> 多驗一道 JS 就抓包",
+        "[C++ 底層]  瀏覽器回應前已改好 -> Cloudflare 驗證一致"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "而且 Camofox Browser",
+        "不是隻給你一個裸機瀏覽器而已",
+        "它幫 AI Agent 做好整套操控介面",
+        "又能直接當 Playwright",
+        "跟 Puppeteer 的替代品",
+        "代表你原本寫好的自動化腳本幾乎不用砍掉重練"
+      ],
+      "spoken_clauses": [
+        "而且Camofox Browser",
+        "不是隻給你一個裸機瀏覽器而已",
+        "它幫AI Agent做好整套操控介面",
+        "又能直接當Playwright",
+        "跟Puppeteer的替代品",
+        "代表你原本寫好的自動化腳本幾乎不用砍掉重練"
+      ],
+      "spoken_paragraph": "而且Camofox Browser不是隻給你一個裸機瀏覽器而已。它幫AI Agent做好整套操控介面，又能直接當Playwright跟Puppeteer的替代品，代表你原本寫好的自動化腳本幾乎不用砍掉重練！",
+      "visual_title": "給代理用的完整操控介面",
+      "visual_subtitle": "封裝好 Agent 介面，舊腳本免砍掉重練",
+      "badge_text": "Drop-in 無痛遷移",
+      "nodes": [
+        {
+          "label": "代理專屬操控層",
+          "sub": "不只給裸機引擎，內建 AI Agent 操作",
+          "tag": "介面",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "相容 Playwright",
+          "sub": "直接接手既有 Playwright 腳本不需重",
+          "tag": "相容",
+          "metric": "0 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "相容 Puppeteer",
+          "sub": "既有 Puppeteer 自動化流程也能快速",
+          "tag": "相容",
+          "metric": "12,815 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "腳本免砍掉重練",
+          "sub": "保留既有商業邏輯，換掉瀏覽器就升級",
+          "tag": "省時",
+          "metric": "1,314 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "舊腳本零痛升級",
+      "callout_body": "同時相容 AI 代理操作與既有自動化程式庫",
+      "code_lines": [
+        "# 無需從零重寫既有的自動化腳本",
+        "# Drop-in replacement for:",
+        "# - Playwright",
+        "# - Puppeteer"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 底層",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "我翻了專案更新紀錄",
+        "最新正式版 camoufox-backup-454829964",
+        "在 2026 年 11 月底剛釋出",
+        "連慢速網頁載入跟 Session 管理都在持續修",
+        "原理懂了，馬上來進實戰安裝",
+        "先跑通第 1 家批發商"
+      ],
+      "spoken_clauses": [
+        "我翻了專案更新紀錄",
+        "最新正式版camoufox backup-四億五千四百八十三萬",
+        "在二零二六年十一月底剛釋出",
+        "連慢速網頁載入跟Session管理都在持續修",
+        "原理懂了，馬上來進實戰安裝",
+        "先跑通第一家批發商"
+      ],
+      "spoken_paragraph": "我翻了專案更新紀錄，最新正式版camoufox backup-四億五千四百八十三萬在二零二六年十一月底剛釋出，連慢速網頁載入跟Session管理都在持續修。原理懂了，馬上來進實戰安裝，先跑通第一家批發商！",
+      "visual_title": "持續迭代更新準備切入安裝",
+      "visual_subtitle": "2026 年 11 月底釋出新版，穩定修慢速頁與會話",
+      "badge_text": "2026-11-23 最新版",
+      "nodes": [
+        {
+          "label": "最新正式版本",
+          "sub": "2026 年 11 月 23 日釋出最新穩定備份",
+          "tag": "版本",
+          "metric": "2026-11-23",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "修復慢速頁載入",
+          "sub": "PR #17453 最佳化慢速網頁回報避免卡",
+          "tag": "修正",
+          "metric": "PR #17453",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "最佳化會話管理",
+          "sub": "PR #17030 限制 storageState 防狀態",
+          "tag": "穩定",
+          "metric": "PR #17030",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "進入實戰安裝",
+          "sub": "原理全部搞懂，馬上動手跑通第 1 家站",
+          "tag": "下一步",
+          "metric": "0 ★",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "活躍維護放心導入",
+      "callout_body": "連慢速載入與 Session 邊界都在修，立即開裝",
+      "code_lines": [
+        "Release: camoufox-backup-454829964 (2026-11-23)",
+        "PR #17453 fix(tabs): slow page load handling",
+        "PR #17030 fix(sessions): bound storageState()"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Camofox Browser, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "現在我們正式切進跨境選品採購的實戰現場",
+        "假設你手上有份 CSV 表格",
+        "裡面放了 12 家海外批發商網址",
+        "貨號跟上次進貨價",
+        "每週一都要逐站查最新庫存跟運費",
+        "再決定這批要不要追加補貨",
+        "手動點絕對會點到懷疑人生"
+      ],
+      "spoken_clauses": [
+        "現在我們正式切進跨境選品採購的實戰現場",
+        "假設你手上有份CSV表格",
+        "裡面放了十二家海外批發商網址",
+        "貨號跟上次進貨價",
+        "每週一都要逐站查最新庫存跟運費",
+        "再決定這批要不要追加補貨",
+        "手動點絕對會點到懷疑人生"
+      ],
+      "spoken_paragraph": "現在我們正式切進跨境選品採購的實戰現場！假設你手上有份CSV表格，裡面放了十二家海外批發商網址、貨號跟上次進貨價，每週一都要逐站查最新庫存跟運費，再決定這批要不要追加補貨，手動點絕對會點到懷疑人生。",
+      "visual_title": "跨境採購每週一查價地獄",
+      "visual_subtitle": "12 家批發商逐站查庫存運費，手動點太耗神",
+      "badge_text": "每週一固定重複作業",
+      "nodes": [
+        {
+          "label": "批發商清單 CSV",
+          "sub": "收錄 12 家海外供應商網址與貨號紀錄",
+          "tag": "資料源",
+          "metric": "12 家清單",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "每週一例行查價",
+          "sub": "固定週一開工就要逐站核對庫存與運費",
+          "tag": "頻率",
+          "metric": "1,314 Forks",
+          "icon": "calendar",
+          "trend": "neutral"
+        },
+        {
+          "label": "手動查價極耗時",
+          "sub": "跨站登入翻頁抄數字既耗神又容易抄錯",
+          "tag": "痛點",
+          "metric": "0 ★",
+          "icon": "users",
+          "trend": "down"
+        },
+        {
+          "label": "自動判定補貨",
+          "sub": "抓回即時數據後直接決策是否追加補貨",
+          "tag": "目標",
+          "metric": "0 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別重複手動點擊",
+      "callout_body": "把每週枯燥的 12 站比價查庫存交給代理自動跑",
+      "code_lines": [
+        "# 每週一跨境採購作業流程",
+        "Input: 12 家批發商網址 + SKU 貨號 + 上次進貨價",
+        "Task:  逐站查最新庫存與運費 -> 決定是否補貨"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "想把 Camofox Browser 裝起來其實超簡單",
+        "有兩種跑法，如果你只想先快速試水溫",
+        "直接在終端機執行 npx",
+        "@askjo/camofox-browser 就能啟動",
+        "但要做長期工作流",
+        "我建議把整個專案抓回本機"
+      ],
+      "spoken_clauses": [
+        "想把Camofox Browser裝起來其實超簡單",
+        "有兩種跑法，如果你只想先快速試水溫",
+        "直接在終端機執行NPX",
+        "askjo、camofox browser就能啟動",
+        "但要做長期工作流",
+        "我建議把整個專案抓回本機"
+      ],
+      "spoken_paragraph": "想把Camofox Browser裝起來其實超簡單，有兩種跑法。如果你只想先快速試水溫，直接在終端機執行NPX askjo、camofox browser就能啟動。但要做長期工作流，我建議把整個專案抓回本機。",
+      "visual_title": "兩種安裝跑法看需求挑選",
+      "visual_subtitle": "快速試水溫用 npx，長期工作流抓回本機",
+      "badge_text": "體驗版 vs 長期部署",
+      "nodes": [
+        {
+          "label": "npx 快速試水溫",
+          "sub": "免先下載整個專案，敲一行立刻測試效",
+          "tag": "輕量",
+          "metric": "1 行試跑",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "本機完整部署",
+          "sub": "將儲存庫抓回本機，方便維護與長期排",
+          "tag": "推薦",
+          "metric": "0 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "依場景彈性選",
+          "sub": "單次驗證求快，正式採購流程就選本機",
+          "tag": "策略",
+          "metric": "2 種跑法",
+          "icon": "layers",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "長期用抓本機最穩",
+      "callout_body": "先用一行指令體驗，確認要跑排程就抓回本機",
+      "code_lines": [
+        "# 跑法一：快速試水溫",
+        "npx @askjo/camofox-browser",
+        "# 跑法二：長期工作流抓回本機",
+        "git clone https://github.com/jo-inc/camofox-browser"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "抓回本機就這 3 步：先 git clone 下來",
+        "切進 camofox-browser 資料夾",
+        "再跑 npm install && npm start",
+        "第一次會順便抓底層瀏覽器核心",
+        "等個 1 到 2 分鐘服務就穩穩起來了"
+      ],
+      "spoken_clauses": [
+        "抓回本機就這三步：先git clone下來",
+        "切進camofox browser資料夾",
+        "再跑NPM install && NPM start",
+        "第一次會順便抓底層瀏覽器核心",
+        "等個一到兩分鐘服務就穩穩起來了"
+      ],
+      "spoken_paragraph": "抓回本機就這三步：先git clone下來，切進camofox browser資料夾，再跑NPM install && NPM start！第一次會順便抓底層瀏覽器核心，等個一到兩分鐘服務就穩穩起來了。",
+      "visual_title": "本機安裝 3 步驟兩分鐘啟動",
+      "visual_subtitle": "clone 專案、裝套件並啟動，首次自動抓核心",
+      "badge_text": "3 步驟 · 首次約 1-2 分鐘",
+      "nodes": [
+        {
+          "label": "複製開源專案",
+          "sub": "執行 git clone 把原始碼完整抓回本機",
+          "tag": "步驟 1",
+          "metric": "0 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "切換專案目錄",
+          "sub": "使用 cd 指令進入 camofox-browser",
+          "tag": "步驟 2",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "安裝並啟動服務",
+          "sub": "跑 npm install && npm start 一口氣",
+          "tag": "步驟 3",
+          "metric": "12,815 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "自動抓取核心",
+          "sub": "首次啟動順便抓底層核心，等 1 到 2",
+          "tag": "初始化",
+          "metric": "1-2 分鐘",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "首次啟動稍候兩分",
+      "callout_body": "初次執行會自動下載瀏覽器核心，完成即穩定待命",
+      "code_lines": [
+        "git clone https://github.com/jo-inc/camofox-browser",
+        "cd camofox-browser",
+        "npm install && npm start"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "服務跑起來後，先別急著叫 AI 四處亂逛",
+        "我在本機建了專屬採購資料夾",
+        "放進那份 12 家批發商的 CSV",
+        "欄位設計得很乾淨",
+        "就只有供應商名稱、商品網址",
+        "SKU 貨號、上次進貨價跟安全庫存量，一眼就看懂"
+      ],
+      "spoken_clauses": [
+        "服務跑起來後，先別急著叫AI四處亂逛",
+        "我在本機建了專屬採購資料夾",
+        "放進那份十二家批發商的CSV",
+        "欄位設計得很乾淨",
+        "就只有供應商名稱、商品網址",
+        "SKU貨號、上次進貨價跟安全庫存量，一眼就看懂"
+      ],
+      "spoken_paragraph": "服務跑起來後，先別急著叫AI四處亂逛！我在本機建了專屬採購資料夾，放進那份十二家批發商的CSV，欄位設計得很乾淨，就只有供應商名稱、商品網址、SKU貨號、上次進貨價跟安全庫存量，一眼就看懂。",
+      "visual_title": "建立乾淨的採購 CSV 規格",
+      "visual_subtitle": "先建專屬資料夾與 5 個核心欄位，讓代理好讀",
+      "badge_text": "5 欄位結構化 CSV",
+      "nodes": [
+        {
+          "label": "建立專屬資料夾",
+          "sub": "把採購清單與輸出報表獨立隔離方便管",
+          "tag": "隔離",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "供應商與網址",
+          "sub": "標明 12 家廠商名稱與精準商品頁面網",
+          "tag": "欄位 1-2",
+          "metric": "12 家對應",
+          "icon": "globe",
+          "trend": "neutral"
+        },
+        {
+          "label": "SKU 與進貨價",
+          "sub": "記錄對應貨號與上次進貨單價方便比價",
+          "tag": "欄位 3-4",
+          "metric": "1,314 Forks",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "設定安全庫存量",
+          "sub": "低於警戒線就標記提醒需要安排追加補",
+          "tag": "欄位 5",
+          "metric": "0 ★",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資料乾淨才好交辦",
+      "callout_body": "欄位設計越明確，AI 讀表與寫回就越不容易出錯",
+      "code_lines": [
+        "supplier,url,sku,last_cost,safety_stock",
+        "AlphaWholesale,https://...,SKU-1042,14.50,80",
+        "NordicSupply,https://...,SKU-2088,22.00,50"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "再來有一個做跨境查價很容易忽略的細節",
+        "掛代理伺服器，因為有些歐美批發商會鎖地區流量",
+        "還好 Camofox Browser 本身支援掛載 Proxy",
+        "近期社群還補上了動態回連代理的功能",
+        "換個地區出口就能順順連進去"
+      ],
+      "spoken_clauses": [
+        "再來有一個做跨境查價很容易忽略的細節",
+        "掛代理伺服器，因為有些歐美批發商會鎖地區流量",
+        "還好Camofox Browser本身支援掛載Proxy",
+        "近期社群還補上了動態回連代理的功能",
+        "換個地區出口就能順順連進去"
+      ],
+      "spoken_paragraph": "再來有一個做跨境查價很容易忽略的細節：掛代理伺服器！因為有些歐美批發商會鎖地區流量，還好Camofox Browser本身支援掛載Proxy，近期社群還補上了動態回連代理的功能，換個地區出口就能順順連進去。",
+      "visual_title": "跨境查價必備的 Proxy 設定",
+      "visual_subtitle": "歐美批發商常鎖地區流量，掛代理才能通行",
+      "badge_text": "PR #17537 動態回連代理",
+      "nodes": [
+        {
+          "label": "歐美地區鎖流量",
+          "sub": "部分海外批發商只放行當地 IP 進入查",
+          "tag": "盲點",
+          "metric": "12,815 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "內建掛載 Proxy",
+          "sub": "Camofox 原生支援代理伺服器出口設定",
+          "tag": "解法",
+          "metric": "Proxy 支援",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "動態回連代理",
+          "sub": "社群 PR #17537 補上回連代理，換區更",
+          "tag": "新功能",
+          "metric": "PR #17537",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "地區封鎖一招化解",
+      "callout_body": "內建 Proxy 支援並補上動態回連，跨區連線更穩",
+      "code_lines": [
+        "# 應對歐美批發商地區流量限制",
+        "# PR #17537: feat(proxy) proxylane 動態回連代理",
+        "PROXY_URL=http://user:pass@us-region-proxy:8000"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "新手第一次跑",
+        "千萬別一口氣叫代理把 12 家全部掃完",
+        "我習慣先挑清單裡第 1 家防爬最嚴",
+        "每次必跳 Cloudflare 5 秒盾的批發商試刀",
+        "叫它開網址、等過驗證",
+        "只把最新庫存跟運費抓回來給我確認"
+      ],
+      "spoken_clauses": [
+        "新手第一次跑",
+        "千萬別一口氣叫代理把十二家全部掃完",
+        "我習慣先挑清單裡第一家防爬最嚴",
+        "每次必跳Cloudflare五秒盾的批發商試刀",
+        "叫它開網址、等過驗證",
+        "只把最新庫存跟運費抓回來給我確認"
+      ],
+      "spoken_paragraph": "新手第一次跑，千萬別一口氣叫代理把十二家全部掃完！我習慣先挑清單裡第一家防爬最嚴、每次必跳Cloudflare五秒盾的批發商試刀，叫它開網址、等過驗證，只把最新庫存跟運費抓回來給我確認。",
+      "visual_title": "新手試刀先打最硬的第 1",
+      "visual_subtitle": "別一次全掃 12 家，先拿五秒盾單站驗證流程",
+      "badge_text": "1 站試刀 · 先確認再放大",
+      "nodes": [
+        {
+          "label": "避免一次全掃",
+          "sub": "首測先別丟 12 家全跑，降低除錯封鎖",
+          "tag": "原則",
+          "metric": "1,314 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "挑選最嚴第 1",
+          "sub": "專挑平常必跳 Cloudflare 5 秒盾的批",
+          "tag": "試刀",
+          "metric": "0 ★",
+          "icon": "cloudflare",
+          "trend": "up"
+        },
+        {
+          "label": "等待通過五秒盾",
+          "sub": "讓代理自動載入頁面並平順通過驗證關",
+          "tag": "過盾",
+          "metric": "5 秒盾",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "抓回庫存先確認",
+          "sub": "只抓最新庫存與運費回報，確認無誤再",
+          "tag": "驗收",
+          "metric": "12,815 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "單站跑通再批次掃",
+      "callout_body": "先攻防爬最嚴的站點，確認回傳正確再放量執行",
+      "code_lines": [
+        "# Step 1: 只挑第 1 家 (含 Cloudflare 5 秒盾) 試刀",
+        "# Action: 開啟網址 -> 等待過盾 -> 擷取庫存與運費",
+        "# Verify: 人工確認欄位正確後，再跑剩餘 11 家"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "你看終端機跳出來的紀錄",
+        "過去跑這家 10 次有 9 次直接卡死",
+        "現在 Camofox Browser",
+        "乖乖等網頁元件載入完成",
+        "不到 8 秒就把庫存 420 件",
+        "空運費 $38 完整抓回來",
+        "連折疊的運費試算區都點開了"
+      ],
+      "spoken_clauses": [
+        "你看終端機跳出來的紀錄",
+        "過去跑這家十次有九次直接卡死",
+        "現在Camofox Browser",
+        "乖乖等網頁元件載入完成",
+        "不到八秒就把庫存四百二十件",
+        "空運費三十八美金完整抓回來",
+        "連折疊的運費試算區都點開了"
+      ],
+      "spoken_paragraph": "你看終端機跳出來的紀錄！過去跑這家十次有九次直接卡死，現在Camofox Browser乖乖等網頁元件載入完成，不到八秒就把庫存四百二十件、空運費三十八美金完整抓回來。連折疊的運費試算區都點開了！",
+      "visual_title": "實測不到8秒抓回報價",
+      "visual_subtitle": "告別10次9次卡死，連折疊試算區都點開",
+      "badge_text": "8 秒完抓 · 420 件庫存",
+      "nodes": [
+        {
+          "label": "等待元件載入",
+          "sub": "依循真實選擇器等待頁面渲染完畢",
+          "tag": "穩定",
+          "metric": "PR #17014",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "點開折疊試算",
+          "sub": "自動展開隱藏的運費試算互動區塊",
+          "tag": "互動",
+          "metric": "0 Forks",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "抓回庫存運費",
+          "sub": "完整取得420件庫存與$38空運費",
+          "tag": "數據",
+          "metric": "420件 / $38",
+          "icon": "dollar",
+          "trend": "up"
+        },
+        {
+          "label": "突破卡死瓶頸",
+          "sub": "過去10次有9次失敗如今8秒過關",
+          "tag": "實測",
+          "metric": "< 8 秒",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "單站實測通關",
+      "callout_body": "精準等待元件載入，8秒帶回420件庫存與$38空運費",
+      "code_lines": [
+        "npx @askjo/camofox-browser",
+        "waitForSelector: #shipping-calc -> ready (7.6s)",
+        "parsed: { stock: 420, airFreight: '$38' }"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Camofox Browser 安裝",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "單站跑通只是熱身而已",
+        "接下來要一口氣跑完 12 家批發商",
+        "比對進貨價差，還要自動填進公司內部補貨申請表單",
+        "這時候光會裝工具可不夠",
+        "你得練好駕馭 Agent 的 4 個基本功",
+        "不然規模一放大馬上亂套"
+      ],
+      "spoken_clauses": [
+        "單站跑通只是熱身而已",
+        "接下來要一口氣跑完十二家批發商",
+        "比對進貨價差，還要自動填進公司內部補貨申請表單",
+        "這時候光會裝工具可不夠",
+        "你得練好駕馭Agent的四個基本功",
+        "不然規模一放大馬上亂套"
+      ],
+      "spoken_paragraph": "單站跑通只是熱身而已！接下來要一口氣跑完十二家批發商、比對進貨價差，還要自動填進公司內部補貨申請表單，這時候光會裝工具可不夠，你得練好駕馭Agent的四個基本功，不然規模一放大馬上亂套！",
+      "visual_title": "擴張12家批發商全流程",
+      "visual_subtitle": "從單站熱身邁向多站比價與自動填補貨單",
+      "badge_text": "12 家批發商 · 4 大基本功",
+      "nodes": [
+        {
+          "label": "單站驗證熱身",
+          "sub": "確認單一供應商抓取與互動正常",
+          "tag": "起點",
+          "metric": "1 站跑通",
+          "icon": "check",
+          "trend": "neutral"
+        },
+        {
+          "label": "跨站批次抓取",
+          "sub": "一次涵蓋12家海外批發商即時報價",
+          "tag": "擴張",
+          "metric": "12 家網站",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "比對進貨價差",
+          "sub": "彙整各家單價運費找出異常漲幅",
+          "tag": "分析",
+          "metric": "1,314 Forks",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "補貨表單回填",
+          "sub": "將確認品項自動寫入內部補貨單",
+          "tag": "落地",
+          "metric": "4 大基本功",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規模化防亂套",
+      "callout_body": "工具裝好只是起點，立好4道護欄才能穩跑12站",
+      "code_lines": [
+        "targets: 12 overseas_wholesalers",
+        "pipeline: scrape -> diff_price -> fill_draft_form"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "第 1 個基本功，就是劃清工作資料夾邊界",
+        "這就像新來的採購助理報到",
+        "你只會交給他桌上那 3 個貼好標籤的文件盒",
+        "絕不會把整間公司保險箱鑰匙塞給他",
+        "讓 Agent 只在專屬目錄活動",
+        "才不會誤刪其他檔案"
+      ],
+      "spoken_clauses": [
+        "第一個基本功，就是劃清工作資料夾邊界",
+        "這就像新來的採購助理報到",
+        "你只會交給他桌上那三個貼好標籤的文件盒",
+        "絕不會把整間公司保險箱鑰匙塞給他",
+        "讓Agent只在專屬目錄活動",
+        "才不會誤刪其他檔案"
+      ],
+      "spoken_paragraph": "第一個基本功，就是劃清工作資料夾邊界。這就像新來的採購助理報到，你只會交給他桌上那三個貼好標籤的文件盒，絕不會把整間公司保險箱鑰匙塞給他！讓Agent只在專屬目錄活動，才不會誤刪其他檔案。",
+      "visual_title": "基本功1：劃清目錄邊界",
+      "visual_subtitle": "只交3個貼標籤的文件盒，不給保險箱鑰匙",
+      "badge_text": "基本功 1/4 · 檔案隔離",
+      "nodes": [
+        {
+          "label": "限定專屬目錄",
+          "sub": "將Agent讀寫權限鎖在指定資料夾",
+          "tag": "邊界",
+          "metric": "12,815 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "文件盒式分工",
+          "sub": "像給新助理3個貼好標籤的文件盒",
+          "tag": "比喻",
+          "metric": "3 個盒子",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "杜絕檔案誤刪",
+          "sub": "徹底隔離系統其他機密與既有檔案",
+          "tag": "防護",
+          "metric": "0 誤刪風險",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "防誤刪安全線",
+      "callout_body": "限制Agent只在專屬目錄讀寫，保護公司核心檔案",
+      "code_lines": [
+        "workspace: ./procurement-agent/",
+        "policy: allow_write_only_inside_workspace"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "在這個採購案例裡",
+        "我直接切出 3 個子資料夾",
+        "input 只放原始 12 家批發商的 CSV",
+        "cache 存每次抓回來的暫存報價",
+        "output 專門吐最後的價差差異清單",
+        "哪一步有問題，一眼就能抓出來重跑"
+      ],
+      "spoken_clauses": [
+        "在這個採購案例裡",
+        "我直接切出三個子資料夾",
+        "input只放原始十二家批發商的CSV",
+        "cache存每次抓回來的暫存報價",
+        "output專門吐最後的價差差異清單",
+        "哪一步有問題，一眼就能抓出來重跑"
+      ],
+      "spoken_paragraph": "在這個採購案例裡，我直接切出三個子資料夾：input只放原始十二家批發商的CSV，cache存每次抓回來的暫存報價，output專門吐最後的價差差異清單。哪一步有問題，一眼就能抓出來重跑！",
+      "visual_title": "3層資料夾結構實戰切法",
+      "visual_subtitle": "input、cache、output分工，出錯一眼重跑",
+      "badge_text": "3 層目錄 · 獨立除錯",
+      "nodes": [
+        {
+          "label": "input目錄",
+          "sub": "只讀存放12家批發商原始CSV清單",
+          "tag": "輸入",
+          "metric": "12 家 CSV",
+          "icon": "database",
+          "trend": "neutral"
+        },
+        {
+          "label": "cache目錄",
+          "sub": "保留每次剛抓回來的暫存報價檔案",
+          "tag": "中繼",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "output目錄",
+          "sub": "專門輸出最終進貨價差差異清單",
+          "tag": "產出",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "單步快速除錯",
+          "sub": "資料夾分明一眼定位失敗的環節",
+          "tag": "維護",
+          "metric": "12,815 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "除錯一眼定位",
+      "callout_body": "原始檔與暫存檔分離，任一環節卡住直接局部重跑",
+      "code_lines": [
+        "input/   -> 12_wholesalers_raw.csv",
+        "cache/   -> daily_scraped_quotes.json",
+        "output/  -> price_diff_report.csv"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "第 2 個基本功，是 Context 精準餵法",
+        "很多人以為把整頁網頁原始碼塞給 AI 最完整",
+        "其實那就像把 12 大箱揉成一團的",
+        "雜亂發票直接倒在會計桌上",
+        "他光翻垃圾廣告就頭昏了",
+        "哪還有腦力幫你算對價差"
+      ],
+      "spoken_clauses": [
+        "第兩個基本功，是Context精準餵法",
+        "很多人以為把整頁網頁原始碼塞給AI最完整",
+        "其實那就像把十二大箱揉成一團的",
+        "雜亂發票直接倒在會計桌上",
+        "他光翻垃圾廣告就頭昏了",
+        "哪還有腦力幫你算對價差"
+      ],
+      "spoken_paragraph": "第兩個基本功，是Context精準餵法。很多人以為把整頁網頁原始碼塞給AI最完整，其實那就像把十二大箱揉成一團的雜亂發票直接倒在會計桌上，他光翻垃圾廣告就頭昏了，哪還有腦力幫你算對價差？",
+      "visual_title": "Context精準減肥法",
+      "visual_subtitle": "別把整頁原始碼直接灌給AI，雜訊會拖垮判斷",
+      "badge_text": "基本功 2/4 · 降噪策略",
+      "nodes": [
+        {
+          "label": "整頁雜訊過載",
+          "sub": "原始HTML塞滿廣告與無關頁尾碼",
+          "tag": "地雷",
+          "metric": "0 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "雜亂發票比喻",
+          "sub": "像把12箱皺發票全倒在會計桌上",
+          "tag": "情境",
+          "metric": "12 大箱",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "比價準度受損",
+          "sub": "模型光篩垃圾就耗盡推理注意力",
+          "tag": "風險",
+          "metric": "12,815 ★",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "拒絕雜訊轟炸",
+      "callout_body": "塞滿整頁廣告原始碼只會消耗注意力，拉低比價準度",
+      "code_lines": [
+        "BAD:  full_page.html (1.8MB, ads + scripts)",
+        "GOOD: cleaned_fields.json (4 fields only)"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "所以我會叫 Camofox Browser",
+        "每跑完 1 家批發商",
+        "先把廣告跟頁尾全濾掉",
+        "只抓貨號、庫存",
+        "單價跟運費這 4 個欄位存成乾淨 JSON",
+        "餵進 Context 的資料變瘦了",
+        "代理比對價差反而又快又準"
+      ],
+      "spoken_clauses": [
+        "所以我會叫Camofox Browser",
+        "每跑完一家批發商",
+        "先把廣告跟頁尾全濾掉",
+        "只抓貨號、庫存",
+        "單價跟運費這四個欄位存成乾淨JSON",
+        "餵進Context的資料變瘦了",
+        "代理比對價差反而又快又準"
+      ],
+      "spoken_paragraph": "所以我會叫Camofox Browser每跑完一家批發商，先把廣告跟頁尾全濾掉，只抓貨號、庫存、單價跟運費這四個欄位存成乾淨JSON。餵進Context的資料變瘦了，代理比對價差反而又快又準！",
+      "visual_title": "先濾雜訊再存4欄JSON",
+      "visual_subtitle": "Camofox抓完即濾掉廣告，只留核心4欄位",
+      "badge_text": "4 核心欄位 · 乾淨 JSON",
+      "nodes": [
+        {
+          "label": "濾除廣告頁尾",
+          "sub": "抓取當下剔除導覽列與廣告區塊",
+          "tag": "清洗",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定核心4欄",
+          "sub": "只保留貨號、庫存、單價與運費",
+          "tag": "萃取",
+          "metric": "4 個欄位",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "轉存乾淨JSON",
+          "sub": "輸出結構化檔案供後續步驟讀取",
+          "tag": "格式",
+          "metric": "1,314 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "比價又快又準",
+          "sub": "Context大幅瘦身讓價差比對更穩",
+          "tag": "效益",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資料變瘦更準",
+      "callout_body": "前端先抽離貨號庫存單價運費，推理速度與準度雙升",
+      "code_lines": [
+        "extract: { sku, stock, unitPrice, shipping }",
+        "save -> ./cache/vendor_01.json (stripped ads)"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 3 個基本功，是網站權限控管",
+        "你要把白名單釘死",
+        "只准瀏覽器開啟這 12",
+        "家批發商跟內部補貨表單網址",
+        "連登入用的 storageState 也要設上限隔離",
+        "最關鍵的是，表單只准填草稿",
+        "最後送出鍵一定要留給真人點"
+      ],
+      "spoken_clauses": [
+        "第三個基本功，是網站權限控管",
+        "你要把白名單釘死",
+        "只准瀏覽器開啟這十二",
+        "家批發商跟內部補貨表單網址",
+        "連登入用的storageState也要設上限隔離",
+        "最關鍵的是，表單只准填草稿",
+        "最後送出鍵一定要留給真人點"
+      ],
+      "spoken_paragraph": "第三個基本功，是網站權限控管。你要把白名單釘死，只准瀏覽器開啟這十二家批發商跟內部補貨表單網址，連登入用的storageState也要設上限隔離。最關鍵的是，表單只准填草稿，最後送出鍵一定要留給真人點！",
+      "visual_title": "基本功3：白名單與草稿",
+      "visual_subtitle": "釘死網址權限與登入隔離，送出鍵留給真人",
+      "badge_text": "基本功 3/4 · 權限控管",
+      "nodes": [
+        {
+          "label": "釘死網址白名單",
+          "sub": "只准開啟12家批發商與內部表單",
+          "tag": "限制",
+          "metric": "12+1 網址",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "登入狀態隔離",
+          "sub": "為storageState設上限防憑證外溢",
+          "tag": "資安",
+          "metric": "PR #17030",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "表單僅存草稿",
+          "sub": "允許代理自動填表但禁止直接送審",
+          "tag": "規範",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "neutral"
+        },
+        {
+          "label": "真人最後放行",
+          "sub": "最終送出採購單按鈕由人類點擊",
+          "tag": "審核",
+          "metric": "0 Forks",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "關鍵按鈕留真人",
+      "callout_body": "白名單加storageState隔離，表單只存草稿絕不越權送出",
+      "code_lines": [
+        "allowlist: [12_wholesalers, internal_form_url]",
+        "storageState: bounded_session (PR #17030)",
+        "submit_policy: draft_only (human_approval)"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 4 個基本功，是寫好一份 CLAUDE.md 規則檔",
+        "它就像貼在採購員螢幕旁邊的標準作業便條紙",
+        "直接寫死 3 條鐵律：單站超時最多重試 2 次",
+        "進貨價漲幅超過 5% 就標紅字提醒",
+        "還有內部補貨表每個欄位的對應名稱"
+      ],
+      "spoken_clauses": [
+        "第四個基本功，是寫好一份Claude點MD規則檔",
+        "它就像貼在採購員螢幕旁邊的標準作業便條紙",
+        "直接寫死三條鐵律：單站超時最多重試兩次",
+        "進貨價漲幅超過百分之五就標紅字提醒",
+        "還有內部補貨表每個欄位的對應名稱"
+      ],
+      "spoken_paragraph": "第四個基本功，是寫好一份Claude點MD規則檔。它就像貼在採購員螢幕旁邊的標準作業便條紙，直接寫死三條鐵律：單站超時最多重試兩次、進貨價漲幅超過百分之五就標紅字提醒，還有內部補貨表每個欄位的對應名稱。",
+      "visual_title": "CLAUDE.md 3條鐵律",
+      "visual_subtitle": "像貼在螢幕旁的作業便條紙，規則一次寫死",
+      "badge_text": "基本功 4/4 · 3 條鐵律",
+      "nodes": [
+        {
+          "label": "作業便條紙檔",
+          "sub": "CLAUDE.md定義固定採購標準作業",
+          "tag": "核心",
+          "metric": "1,314 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "超時重試上限",
+          "sub": "單一網站卡頓最多重試2次即收手",
+          "tag": "防卡",
+          "metric": "最多 2 次",
+          "icon": "zap",
+          "trend": "neutral"
+        },
+        {
+          "label": "漲價紅字警示",
+          "sub": "進貨單價漲幅超過5%立刻標紅字",
+          "tag": "預警",
+          "metric": "漲幅 > 5%",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "表單欄位映射",
+          "sub": "預先對齊內部補貨表的每個欄位名",
+          "tag": "對齊",
+          "metric": "12,815 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規則白紙黑字",
+      "callout_body": "把重試上限、漲價門檻與表單欄位寫進CLAUDE.md執行",
+      "code_lines": [
+        "# CLAUDE.md",
+        "- max_retry: 2 per site on timeout",
+        "- alert_red: price_increase > 5%",
+        "- form_map: sku->item_id, stock->qty"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "這 4 招配齊後，我實際重跑整批 12 家海外批發商",
+        "不到 3 分鐘，代理就抓完所有庫存跟運費",
+        "揪出 3 家偷偷漲價超過 8% 的供應商",
+        "接著把要補貨的 5",
+        "筆品項乖乖填進內部表單存成草稿",
+        "還附上完整差異清單"
+      ],
+      "spoken_clauses": [
+        "這四招配齊後，我實際重跑整批十二家海外批發商",
+        "不到三分鐘，代理就抓完所有庫存跟運費",
+        "揪出三家偷偷漲價超過百分之八的供應商",
+        "接著把要補貨的五",
+        "筆品項乖乖填進內部表單存成草稿",
+        "還附上完整差異清單"
+      ],
+      "spoken_paragraph": "這四招配齊後，我實際重跑整批十二家海外批發商！不到三分鐘，代理就抓完所有庫存跟運費，揪出三家偷偷漲價超過百分之八的供應商，接著把要補貨的五筆品項乖乖填進內部表單存成草稿，還附上完整差異清單。",
+      "visual_title": "4招配齊3分鐘掃12站",
+      "visual_subtitle": "抓完報價、揪出3家漲價商並填好5筆草稿",
+      "badge_text": "< 3 分鐘 · 揪 3 家漲價",
+      "nodes": [
+        {
+          "label": "全站急速完抓",
+          "sub": "不到3分鐘抓齊12家庫存與空運費",
+          "tag": "速度",
+          "metric": "< 3 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "揪出漲價廠商",
+          "sub": "即時標出3家偷漲超過8%供應商",
+          "tag": "異常",
+          "metric": "3 家 > 8%",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "寫入5筆草稿",
+          "sub": "將需補貨的5筆品項自動填入表單",
+          "tag": "填單",
+          "metric": "5 筆草稿",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "附上差異清單",
+          "sub": "產出完整價差對照表方便快速覆核",
+          "tag": "報告",
+          "metric": "1,314 Forks",
+          "icon": "database",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "整批一次到位",
+      "callout_body": "不到3分鐘搞定12站比價、異常預警與5筆補貨草稿",
+      "code_lines": [
+        "elapsed: 2m 48s | sites: 12/12 ok",
+        "alerts: 3 vendors > +8% | drafts: 5 items saved"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "駕馭 Agent 的四個基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "以前週一早上要花快 2 小時複製貼上的苦差事",
+        "現在喝口咖啡等 3 分鐘",
+        "檢查草稿沒問題就能送審",
+        "不過每次都要自己手動敲指令還是有點累",
+        "對吧，下一章我們直接接上外掛跟定時排程",
+        "讓它每天早上自己默默跑"
+      ],
+      "spoken_clauses": [
+        "以前週一早上要花快兩小時複製貼上的苦差事",
+        "現在喝口咖啡等三分鐘",
+        "檢查草稿沒問題就能送審",
+        "不過每次都要自己手動敲指令還是有點累",
+        "對吧，下一章我們直接接上外掛跟定時排程",
+        "讓它每天早上自己默默跑"
+      ],
+      "spoken_paragraph": "以前週一早上要花快兩小時複製貼上的苦差事，現在喝口咖啡等三分鐘，檢查草稿沒問題就能送審！不過每次都要自己手動敲指令還是有點累，對吧？下一章我們直接接上外掛跟定時排程，讓它每天早上自己默默跑！",
+      "visual_title": "2小時苦工變3分鐘覆核",
+      "visual_subtitle": "告別週一複製貼上，接著串外掛與自動排程",
+      "badge_text": "2 小時 -> 3 分鐘",
+      "nodes": [
+        {
+          "label": "傳統2小時工",
+          "sub": "過去週一早上逐站複製貼上報價",
+          "tag": "過去",
+          "metric": "~2 小時",
+          "icon": "calendar",
+          "trend": "down"
+        },
+        {
+          "label": "3分鐘喝咖啡",
+          "sub": "代理跑完只要掃過草稿即可送審",
+          "tag": "現在",
+          "metric": "3 分鐘",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "預告自動排程",
+          "sub": "接著掛上外掛與定時器免手動指令",
+          "tag": "下章",
+          "metric": "1,314 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "邁向無人值守",
+      "callout_body": "手動觸發已省下近2小時，接上排程連指令都免敲",
+      "code_lines": [
+        "before: Monday manual copy-paste (~120 min)",
+        "after:  coffee break + review draft (3 min)"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "單站流程跑通後",
+        "總不可能每天早上自己手動敲指令吧",
+        "只要在終端機跑 openclaw plugins install",
+        "@askjo/camofox-browser",
+        "就能把瀏覽器掛載成外掛",
+        "讓代理隨時自動呼叫"
+      ],
+      "spoken_clauses": [
+        "單站流程跑通後",
+        "總不可能每天早上自己手動敲指令吧",
+        "只要在終端機跑openclaw plugins install",
+        "askjo、camofox browser",
+        "就能把瀏覽器掛載成外掛",
+        "讓代理隨時自動呼叫"
+      ],
+      "spoken_paragraph": "單站流程跑通後，總不可能每天早上自己手動敲指令吧？只要在終端機跑openclaw plugins install askjo、camofox browser，就能把瀏覽器掛載成外掛，讓代理隨時自動呼叫！",
+      "visual_title": "1行指令掛載瀏覽器外掛",
+      "visual_subtitle": "用openclaw裝好外掛，讓代理隨時自動呼叫",
+      "badge_text": "OpenClaw 外掛 · 隨叫隨用",
+      "nodes": [
+        {
+          "label": "1行安裝外掛",
+          "sub": "執行openclaw plugins指令完成掛載",
+          "tag": "安裝",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "原生工具呼叫",
+          "sub": "代理需要查網頁時直接自動啟動",
+          "tag": "串接",
+          "metric": "1,314 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "脫離手動觸發",
+          "sub": "不用每天早上坐在電腦前敲指令",
+          "tag": "解放",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "免手動敲指令",
+      "callout_body": "1行指令完成外掛註冊，讓代理隨時直接呼叫瀏覽器",
+      "code_lines": [
+        "openclaw plugins install @askjo/camofox-browser",
+        "status: plugin registered -> ready for agent call"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "接上外掛後",
+        "我還會搭配 Skills 把查價步驟封裝起來",
+        "你可以把 Skill 想成廚房裡寫好比例的備料卡",
+        "代理每次開工直接照表抓",
+        "12 家海外批發商的庫存與運費",
+        "不用每次從頭猜網頁結構，穩定度差超多"
+      ],
+      "spoken_clauses": [
+        "接上外掛後",
+        "我還會搭配Skills把查價步驟封裝起來",
+        "你可以把Skill想成廚房裡寫好比例的備料卡",
+        "代理每次開工直接照表抓",
+        "十二家海外批發商的庫存與運費",
+        "不用每次從頭猜網頁結構，穩定度差超多"
+      ],
+      "spoken_paragraph": "接上外掛後，我還會搭配Skills把查價步驟封裝起來。你可以把Skill想成廚房裡寫好比例的備料卡，代理每次開工直接照表抓十二家海外批發商的庫存與運費，不用每次從頭猜網頁結構，穩定度差超多！",
+      "visual_title": "用Skills封裝穩定查價",
+      "visual_subtitle": "像廚房寫好比例的備料卡，代理免猜結構",
+      "badge_text": "Skills 封裝 · 零臨場猜測",
+      "nodes": [
+        {
+          "label": "封裝查價步驟",
+          "sub": "將點擊展開與取值動作打包成Skill",
+          "tag": "封裝",
+          "metric": "1,314 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "廚房備料卡喻",
+          "sub": "寫死黃金比例每次開工直接照做",
+          "tag": "比喻",
+          "metric": "0 ★",
+          "icon": "sparkles",
+          "trend": "neutral"
+        },
+        {
+          "label": "大幅拉高穩定",
+          "sub": "不用每次從頭猜網頁結構出錯率降",
+          "tag": "穩定",
+          "metric": "12 站穩跑",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "照表操課最穩",
+      "callout_body": "把12家抓價路徑寫進Skill，消除每次重猜網頁的誤差",
+      "code_lines": [
+        "skill: fetch-12-wholesalers.md",
+        "steps: open_url -> expand_freight -> export_json"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "再來是效率關鍵",
+        "12 家批發商一間一間慢慢查實在太久了",
+        "我直接讓代理拆成 3 個並行分頁同時跑",
+        "並搭配獨立代理線路輪流連線",
+        "實測下來原本要花 25 分鐘的跨站比價",
+        "現在不到 3 分鐘就全部抓完"
+      ],
+      "spoken_clauses": [
+        "再來是效率關鍵",
+        "十二家批發商一間一間慢慢查實在太久了",
+        "我直接讓代理拆成三個並行分頁同時跑",
+        "並搭配獨立代理線路輪流連線",
+        "實測下來原本要花二十五分鐘的跨站比價",
+        "現在不到三分鐘就全部抓完"
+      ],
+      "spoken_paragraph": "再來是效率關鍵，十二家批發商一間一間慢慢查實在太久了。我直接讓代理拆成三個並行分頁同時跑，並搭配獨立代理線路輪流連線。實測下來原本要花二十五分鐘的跨站比價，現在不到三分鐘就全部抓完！",
+      "visual_title": "3分頁並行加代理輪轉",
+      "visual_subtitle": "從25分鐘逐站苦等縮短至不到3分鐘完抓",
+      "badge_text": "25 分鐘 -> < 3 分鐘",
+      "nodes": [
+        {
+          "label": "3個並行分頁",
+          "sub": "同時分頭抓取3家批發商不乾等",
+          "tag": "並行",
+          "metric": "3 Tabs",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "獨立代理輪流",
+          "sub": "搭配獨立代理線路輪轉降低封鎖",
+          "tag": "網路",
+          "metric": "PR #17537",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "告別25分鐘",
+          "sub": "取代原本單線程逐家排隊的耗時",
+          "tag": "對比",
+          "metric": "原 25 分鐘",
+          "icon": "trending_up",
+          "trend": "down"
+        },
+        {
+          "label": "3分鐘全抓完",
+          "sub": "實測不到3分鐘跑完12家跨站比價",
+          "tag": "實測",
+          "metric": "< 3 分鐘",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "速度提昇8倍",
+      "callout_body": "3並行分頁搭配獨立代理線路輪流連線，兼顧速度與防封",
+      "code_lines": [
+        "concurrency: 3 parallel_tabs",
+        "proxy: proxylane backconnect (PR #17537)",
+        "benchmark: 25 min -> 2m 50s"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那如果其中一家海外網站突然卡住怎麼辦",
+        "新版程式庫補強了慢速頁面回報跟",
+        "storageState 狀態控制",
+        "遇到第 7 家批發商超時",
+        "代理只會標記異常並跳過",
+        "完全不會把整批 12 家的補貨任務拖垮"
+      ],
+      "spoken_clauses": [
+        "那如果其中一家海外網站突然卡住怎麼辦",
+        "新版程式庫補強了慢速頁面回報跟",
+        "storageState狀態控制",
+        "遇到第七家批發商超時",
+        "代理只會標記異常並跳過",
+        "完全不會把整批十二家的補貨任務拖垮"
+      ],
+      "spoken_paragraph": "那如果其中一家海外網站突然卡住怎麼辦？新版程式庫補強了慢速頁面回報跟storageState狀態控制，遇到第七家批發商超時，代理只會標記異常並跳過，完全不會把整批十二家的補貨任務拖垮。",
+      "visual_title": "單站超時跳過不拖垮全局",
+      "visual_subtitle": "補強慢速回報與狀態控制，第7家卡住照收工",
+      "badge_text": "單點容錯 · 12 站不中斷",
+      "nodes": [
+        {
+          "label": "慢速頁面回報",
+          "sub": "偵測載入過慢主動回傳明確訊號",
+          "tag": "修復",
+          "metric": "PR #17453",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "狀態邊界控制",
+          "sub": "限制storageState避免單站汙染會話",
+          "tag": "隔離",
+          "metric": "PR #17030",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "標記異常跳過",
+          "sub": "遇第7家超時寫入紀錄並直接換站",
+          "tag": "容錯",
+          "metric": "第 7 家跳過",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "保障整批完工",
+          "sub": "其餘11家報價與補貨流程照常完成",
+          "tag": "可靠",
+          "metric": "12 站不斷鏈",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "容錯不斷鏈",
+      "callout_body": "慢速頁即時回報並隔離狀態，單站異常絕不拖死整批",
+      "code_lines": [
+        "PR #17453: report slow page load cleanly",
+        "PR #17030: bound storageState() per session",
+        "vendor_07: timeout -> mark_warn & skip"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著加上定時排程",
+        "設定每天早上 7 點自動在背景啟動",
+        "這就像請了一位準時打卡的夜班採購助理",
+        "等你 9 點泡好咖啡打開電腦",
+        "12 家供應商的最新報價",
+        "運費變動跟庫存狀態早就整理好躺在資料夾裡了"
+      ],
+      "spoken_clauses": [
+        "接著加上定時排程",
+        "設定每天早上七點自動在背景啟動",
+        "這就像請了一位準時打卡的夜班採購助理",
+        "等你九點泡好咖啡打開電腦",
+        "十二家供應商的最新報價",
+        "運費變動跟庫存狀態早就整理好躺在資料夾裡了"
+      ],
+      "spoken_paragraph": "接著加上定時排程，設定每天早上七點自動在背景啟動。這就像請了一位準時打卡的夜班採購助理，等你九點泡好咖啡打開電腦，十二家供應商的最新報價、運費變動跟庫存狀態早就整理好躺在資料夾裡了。",
+      "visual_title": "早上7點排程背景跑完",
+      "visual_subtitle": "像準時打卡的夜班助理，9點開機報價已就位",
+      "badge_text": "每日 07:00 · 背景自動跑",
+      "nodes": [
+        {
+          "label": "清晨7點啟動",
+          "sub": "設定每日定時排程在背景靜默開跑",
+          "tag": "排程",
+          "metric": "每日 07:00",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "夜班助理比喻",
+          "sub": "準時打卡查完12家運費與庫存變動",
+          "tag": "角色",
+          "metric": "1,314 Forks",
+          "icon": "robot",
+          "trend": "neutral"
+        },
+        {
+          "label": "9點直接收成",
+          "sub": "泡完咖啡開電腦最新檔案已躺桌上",
+          "tag": "體驗",
+          "metric": "09:00 就緒",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開機即收成果",
+      "callout_body": "排程清晨7點靜默完工，9點泡好咖啡直接檢視報價",
+      "code_lines": [
+        "cron: 0 7 * * * run_procurement_pipeline",
+        "09:00 ready: ./output/daily_quotes_12.csv"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "warning",
+      "clauses": [
+        "不過自動跑完千萬別直接放飛",
+        "驗收機制才是靈魂",
+        "我會要求代理自動比對昨天跟今天的 CSV 檔案",
+        "只要某個品項進貨價暴漲超過 8% 或庫存歸零",
+        "就立刻標紅字寫進差異清單",
+        "讓你一眼抓出重點"
+      ],
+      "spoken_clauses": [
+        "不過自動跑完千萬別直接放飛",
+        "驗收機制才是靈魂",
+        "我會要求代理自動比對昨天跟今天的CSV檔案",
+        "只要某個品項進貨價暴漲超過百分之八或庫存歸零",
+        "就立刻標紅字寫進差異清單",
+        "讓你一眼抓出重點"
+      ],
+      "spoken_paragraph": "不過自動跑完千萬別直接放飛，驗收機制才是靈魂！我會要求代理自動比對昨天跟今天的CSV檔案，只要某個品項進貨價暴漲超過百分之八或庫存歸零，就立刻標紅字寫進差異清單，讓你一眼抓出重點。",
+      "visual_title": "跨日CSV驗收自動標紅",
+      "visual_subtitle": "自動跑完別放飛，漲幅破8%或零庫存一眼抓",
+      "badge_text": "漲價 > 8% · 庫存歸零",
+      "nodes": [
+        {
+          "label": "跨日檔案比對",
+          "sub": "自動掃描昨天與今天的報價CSV",
+          "tag": "比對",
+          "metric": "T-1 vs T",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "暴漲紅字預警",
+          "sub": "單價漲幅超過8%立刻標註紅色警訊",
+          "tag": "價格",
+          "metric": "漲幅 > 8%",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "庫存歸零預警",
+          "sub": "任一品項庫存歸零同步拉出提醒",
+          "tag": "斷貨",
+          "metric": "Stock = 0",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "輸出差異清單",
+          "sub": "聚焦真正需要人工決策的異常品項",
+          "tag": "驗收",
+          "metric": "12,815 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "驗收才是靈魂",
+      "callout_body": "自動比對昨日與今日CSV，異常項直接標紅寫進清單",
+      "code_lines": [
+        "diff: yesterday.csv vs today.csv",
+        "flag_red: price_delta > +8% || stock == 0"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "最後一步才是自動填寫內部補貨申請表單",
+        "代理會把確認要補貨的品項",
+        "數量跟最新單價逐欄填進去",
+        "但只停在預覽草稿頁並截一張圖存檔",
+        "同步發摘要通知給你",
+        "你只要花 1 分鐘掃過截圖",
+        "就能決定要不要核准"
+      ],
+      "spoken_clauses": [
+        "最後一步才是自動填寫內部補貨申請表單",
+        "代理會把確認要補貨的品項",
+        "數量跟最新單價逐欄填進去",
+        "但只停在預覽草稿頁並截一張圖存檔",
+        "同步發摘要通知給你",
+        "你只要花一分鐘掃過截圖",
+        "就能決定要不要核准"
+      ],
+      "spoken_paragraph": "最後一步才是自動填寫內部補貨申請表單。代理會把確認要補貨的品項、數量跟最新單價逐欄填進去。但只停在預覽草稿頁並截一張圖存檔，同步發摘要通知給你。你只要花一分鐘掃過截圖，就能決定要不要核准。",
+      "visual_title": "自動填表截圖給真人核准",
+      "visual_subtitle": "逐欄填完停在草稿頁並發通知，1分鐘決定放行",
+      "badge_text": "1 分鐘覆核 · 截圖存證",
+      "nodes": [
+        {
+          "label": "逐欄回填表單",
+          "sub": "自動寫入補貨品項、數量與最新價",
+          "tag": "填單",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "停在預覽草稿",
+          "sub": "嚴守紅線絕不代點最終提交按鈕",
+          "tag": "安全",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "neutral"
+        },
+        {
+          "label": "截圖同步通知",
+          "sub": "保存草稿畫面並推播摘要給你確認",
+          "tag": "存證",
+          "metric": "截圖+摘要",
+          "icon": "slack",
+          "trend": "up"
+        },
+        {
+          "label": "1分鐘速核准",
+          "sub": "人類只需花1分鐘掃過截圖決定放行",
+          "tag": "決策",
+          "metric": "1 分鐘審核",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後一哩把關",
+      "callout_body": "自動填單只停草稿頁並附截圖，1分鐘快審兼顧安全",
+      "code_lines": [
+        "fill_form(sku, qty, price) -> save_draft()",
+        "capture: draft_preview.png -> send_summary()"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "外掛與定時排程自動化",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "question",
+      "clauses": [
+        "做到這一步，你才算真正從手動點網頁",
+        "進化成背景自動化流水線",
+        "不過很多人看到這裡一定會問",
+        "我平常已經在用 Claude Code 跟 Codex 了",
+        "那 Camofox Browser 到底算什麼角色",
+        "下一章直接拆給你看"
+      ],
+      "spoken_clauses": [
+        "做到這一步，你才算真正從手動點網頁",
+        "進化成背景自動化流水線",
+        "不過很多人看到這裡一定會問",
+        "我平常已經在用Claude Code跟Codex了",
+        "那Camofox Browser到底算什麼角色",
+        "下一章直接拆給你看"
+      ],
+      "spoken_paragraph": "做到這一步，你才算真正從手動點網頁進化成背景自動化流水線。不過很多人看到這裡一定會問，我平常已經在用Claude Code跟Codex了，那Camofox Browser到底算什麼角色？下一章直接拆給你看。",
+      "visual_title": "背景流水線與3強定位",
+      "visual_subtitle": "已訂Claude Code與Codex，Camofox擺哪？",
+      "badge_text": "流水線成型 · 定位解析",
+      "nodes": [
+        {
+          "label": "背景流水線成",
+          "sub": "徹底從手動點網頁升級成自動流程",
+          "tag": "里程碑",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "核心工具疑問",
+          "sub": "已有Claude Code與Codex還需裝嗎",
+          "tag": "提問",
+          "metric": "12,815 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "預告3強對比",
+          "sub": "下一章逐一拆解3大工具生態角色",
+          "tag": "下章",
+          "metric": "1,314 Forks",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆解生態分工",
+      "callout_body": "背景自動化落地後，下一章正面拆解3大工具日常分工",
+      "code_lines": [
+        "pipeline: scheduled -> scrape -> diff -> draft",
+        "next: Claude Code vs Codex vs Camofox Browser"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "很多人常私訊問我",
+        "既然已經訂了 Claude Code 或 Codex",
+        "還需要多裝一個 Camofox Browser 嗎",
+        "老實說，這幾個工具根本不是互相取代的關係",
+        "它們在我的日常工作流裡各有各的生態位"
+      ],
+      "spoken_clauses": [
+        "很多人常私訊問我",
+        "既然已經訂了Claude Code或Codex",
+        "還需要多裝一個Camofox Browser嗎",
+        "老實說，這幾個工具根本不是互相取代的關係",
+        "它們在我的日常工作流裡各有各的生態位"
+      ],
+      "spoken_paragraph": "很多人常私訊問我，既然已經訂了Claude Code或Codex，還需要多裝一個Camofox Browser嗎？老實說，這幾個工具根本不是互相取代的關係，它們在我的日常工作流裡各有各的生態位。",
+      "visual_title": "3大工具互補而非取代",
+      "visual_subtitle": "Claude Code、Codex與Camofox各有生態位",
+      "badge_text": "生態位互補 · 3 角協作",
+      "nodes": [
+        {
+          "label": "主力規劃大腦",
+          "sub": "Claude Code專攻架構與任務拆解",
+          "tag": "指揮",
+          "metric": "12,815 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "專職實作工程",
+          "sub": "Codex在獨立沙盒寫腳本跑測試",
+          "tag": "開發",
+          "metric": "Codex",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "實戰網頁瀏覽",
+          "sub": "Camofox負責突破防爬抓取即時網頁",
+          "tag": "瀏覽",
+          "metric": "Camofox",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分工而非取代",
+      "callout_body": "規劃大腦、沙盒實作與隱身瀏覽各自補位，缺一不可",
+      "code_lines": [
+        "Brain:   Claude Code (planning & specs)",
+        "Builder: Codex (scripts & tests)",
+        "Browser: Camofox Browser (real web access)"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "先看 Claude Code",
+        "它是我每天打開頻率最高的主力大腦",
+        "不管是讀懂整個專案結構、撰寫規格文件",
+        "整理 CLAUDE.md 規則",
+        "還是拆解多步驟的採購任務流程",
+        "它的規劃與邏輯判斷力目前最讓我放心"
+      ],
+      "spoken_clauses": [
+        "先看Claude Code",
+        "它是我每天打開頻率最高的主力大腦",
+        "不管是讀懂整個專案結構、撰寫規格文件",
+        "整理Claude點MD規則",
+        "還是拆解多步驟的採購任務流程",
+        "它的規劃與邏輯判斷力目前最讓我放心"
+      ],
+      "spoken_paragraph": "先看Claude Code，它是我每天打開頻率最高的主力大腦。不管是讀懂整個專案結構、撰寫規格文件、整理Claude點MD規則，還是拆解多步驟的採購任務流程，它的規劃與邏輯判斷力目前最讓我放心。",
+      "visual_title": "Claude Code主力大腦",
+      "visual_subtitle": "讀專案、寫規格與拆採購任務，邏輯最放心",
+      "badge_text": "高頻主力 · 架構與規劃",
+      "nodes": [
+        {
+          "label": "讀懂專案結構",
+          "sub": "快速摸清整座程式碼庫與資料流",
+          "tag": "理解",
+          "metric": "1,314 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "撰寫規格文件",
+          "sub": "把模糊採購需求收斂成清晰規格",
+          "tag": "規劃",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "整理規則檔案",
+          "sub": "維護CLAUDE.md守住每條作業鐵律",
+          "tag": "治理",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "拆解多步任務",
+          "sub": "統籌抓價比對填表的邏輯與順序",
+          "tag": "統籌",
+          "metric": "12,815 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "決策規劃首選",
+      "callout_body": "多步驟任務拆解、CLAUDE.md治理與全局理解最讓人放心",
+      "code_lines": [
+        "role: daily_primary_brain",
+        "tasks: repo_audit, specs, CLAUDE.md, workflow_plan"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "再來是 Codex",
+        "我平常會把它當成專職的程式實作工程師",
+        "當我需要針對 12 家批發商的",
+        "不同網頁格式寫解析腳本",
+        "重構資料比對程式或跑背景測試時",
+        "丟給 Codex 在獨立沙盒裡處理特別乾淨俐落"
+      ],
+      "spoken_clauses": [
+        "再來是Codex",
+        "我平常會把它當成專職的程式實作工程師",
+        "當我需要針對十二家批發商的",
+        "不同網頁格式寫解析腳本",
+        "重構資料比對程式或跑背景測試時",
+        "丟給Codex在獨立沙盒裡處理特別乾淨俐落"
+      ],
+      "spoken_paragraph": "再來是Codex，我平常會把它當成專職的程式實作工程師。當我需要針對十二家批發商的不同網頁格式寫解析腳本、重構資料比對程式或跑背景測試時，丟給Codex在獨立沙盒裡處理特別乾淨俐落。",
+      "visual_title": "Codex獨立沙盒實作師",
+      "visual_subtitle": "寫解析腳本、重構比價程式與背景測試超俐落",
+      "badge_text": "獨立沙盒 · 專職寫碼測試",
+      "nodes": [
+        {
+          "label": "撰寫解析腳本",
+          "sub": "針對12家不同網頁格式打造解析器",
+          "tag": "實作",
+          "metric": "12 種格式",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "重構比對程式",
+          "sub": "最佳化跨日CSV價差計算與程式結構",
+          "tag": "重構",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "執行背景測試",
+          "sub": "自動驗證邊界案例確保邏輯無誤",
+          "tag": "驗證",
+          "metric": "12,815 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "獨立沙盒隔離",
+          "sub": "在隔離環境乾淨完稿不幹擾主目錄",
+          "tag": "環境",
+          "metric": "1,314 Forks",
+          "icon": "docker",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專職編碼實作",
+      "callout_body": "多格式解析與背景測試交給Codex沙盒執行，乾淨俐落",
+      "code_lines": [
+        "role: dedicated_implementation_engineer",
+        "sandbox: parse_12_formats + refactor_diff + run_tests"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "那像 Grok Bot 這類工具呢",
+        "它比較偏即時對話查詢跟社群輿情搜尋",
+        "拿來快速問市場趨勢或查新聞很順手",
+        "但如果你要它登入海外批發商後台",
+        "繞過驗證抓庫存表再回填公司表單",
+        "這本來就不是對話機器人的強項"
+      ],
+      "spoken_clauses": [
+        "那像Grok Bot這類工具呢",
+        "它比較偏即時對話查詢跟社群輿情搜尋",
+        "拿來快速問市場趨勢或查新聞很順手",
+        "但如果你要它登入海外批發商後台",
+        "繞過驗證抓庫存表再回填公司表單",
+        "這本來就不是對話機器人的強項"
+      ],
+      "spoken_paragraph": "那像Grok Bot這類工具呢？它比較偏即時對話查詢跟社群輿情搜尋，拿來快速問市場趨勢或查新聞很順手。但如果你要它登入海外批發商後台、繞過驗證抓庫存表再回填公司表單，這本來就不是對話機器人的強項。",
+      "visual_title": "對話機器人的執行邊界",
+      "visual_subtitle": "Grok Bot 擅長輿情查詢但難處理後台操作",
+      "badge_text": "工具定位邊界",
+      "nodes": [
+        {
+          "label": "即時對話查詢",
+          "sub": "快速掌握新聞動態與市場趨勢",
+          "tag": "強項",
+          "metric": "0 Forks",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "海外後台登入",
+          "sub": "需通過驗證關卡並維持登入態",
+          "tag": "痛點",
+          "metric": "12,815 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "抓表單再回填",
+          "sub": "抓取批發庫存並寫入公司表單",
+          "tag": "缺口",
+          "metric": "1,314 Forks",
+          "icon": "globe",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "各司其職最關鍵",
+      "callout_body": "對話工具適合即時查資訊，跨站登入填表需專用瀏覽器。",
+      "code_lines": [
+        "# Grok Bot: 即時對話查詢與社群輿情搜尋",
+        "# 瀏覽器代理: 登入海外批發後台 + 繞過驗證 + 回填表單"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "這正是 Camofox Browser 補上的拼圖",
+        "它在 GitHub 已有 12,815 顆星",
+        "定位很單純，就是專攻難搞網頁執行的開源底座",
+        "讓代理不再一上線就被 Cloudflare 擋在門外"
+      ],
+      "spoken_clauses": [
+        "這正是Camofox Browser補上的拼圖",
+        "它在GitHub已有一萬兩千八百一十五顆星",
+        "定位很單純，就是專攻難搞網頁執行的開源底座",
+        "讓代理不再一上線就被Cloudflare擋在門外"
+      ],
+      "spoken_paragraph": "這正是Camofox Browser補上的拼圖！它在GitHub已有一萬兩千八百一十五顆星，定位很單純，就是專攻難搞網頁執行的開源底座，讓代理不再一上線就被Cloudflare擋在門外。",
+      "visual_title": "Camofox 補齊執行拼圖",
+      "visual_subtitle": "開源瀏覽器底座專攻高防禦網站自動化",
+      "badge_text": "GitHub 12,815 ★",
+      "nodes": [
+        {
+          "label": "開源社群驗證",
+          "sub": "jo-inc/camofox-browser 活躍維護",
+          "tag": "GitHub",
+          "metric": "12,815 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "突破反爬封鎖",
+          "sub": "解決代理一上線就被 Cloudflare 擋下",
+          "tag": "防禦",
+          "metric": "C++ 層偽裝",
+          "icon": "cloudflare",
+          "trend": "up"
+        },
+        {
+          "label": "網頁執行底座",
+          "sub": "直接替換 Playwright 與 Puppeteer",
+          "tag": "定位",
+          "metric": "0 ★",
+          "icon": "playwright",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專攻難搞網頁底座",
+      "callout_body": "底層偽裝指紋通過驗證，讓代理上線不再被擋門外。",
+      "code_lines": [
+        "npm install && npm start",
+        "# jo-inc/camofox-browser (12,815 ★ / 1,314 Forks)"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "聊到大家最在意的成本",
+        "這組搭配其實非常省",
+        "Camofox Browser 完全免費開源",
+        "本機跑就是 $0 月費",
+        "你只需付原本的模型訂閱或 API Token 費用",
+        "實測跑完 12 站通常才幾毛美金"
+      ],
+      "spoken_clauses": [
+        "聊到大家最在意的成本",
+        "這組搭配其實非常省",
+        "Camofox Browser完全免費開源",
+        "本機跑就是零元免費月費",
+        "你只需付原本的模型訂閱或API Token費用",
+        "實測跑完十二站通常才幾毛美金"
+      ],
+      "spoken_paragraph": "聊到大家最在意的成本，這組搭配其實非常省。Camofox Browser完全免費開源，本機跑就是零元免費月費。你只需付原本的模型訂閱或API Token費用，實測跑完十二站通常才幾毛美金。",
+      "visual_title": "實戰成本結構拆解",
+      "visual_subtitle": "開源本機免費跑只需負擔模型推論費用",
+      "badge_text": "本機月費 $0",
+      "nodes": [
+        {
+          "label": "免費開源底座",
+          "sub": "本機部署執行完全免平台月費",
+          "tag": "零月費",
+          "metric": "$0 / 月",
+          "icon": "github",
+          "trend": "down"
+        },
+        {
+          "label": "既有模型額度",
+          "sub": "沿用原本模型訂閱或 API 計費",
+          "tag": "推論費",
+          "metric": "0 ★",
+          "icon": "dollar",
+          "trend": "neutral"
+        },
+        {
+          "label": "跨站實測花費",
+          "sub": "跑完 12 站查價成本僅幾毛美金",
+          "tag": "實證",
+          "metric": "12 站幾毛",
+          "icon": "trending_up",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "極低門檻就能跑",
+      "callout_body": "免付高價平台月費，實測跑完 12 站通常才幾毛美金。",
+      "code_lines": [
+        "npx @askjo/camofox-browser",
+        "# 本機執行月費 $0，僅計原有訂閱或 API Token"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以我自己的日常分工很明確",
+        "先用 Claude Code 寫規格",
+        "排流程跟定驗收標準",
+        "細節腳本交給 Codex 補齊",
+        "最後遇到要真槍實彈跨站查價填表",
+        "就交給 Camofox Browser 上場執行"
+      ],
+      "spoken_clauses": [
+        "所以我自己的日常分工很明確",
+        "先用Claude Code寫規格",
+        "排流程跟定驗收標準",
+        "細節腳本交給Codex補齊",
+        "最後遇到要真槍實彈跨站查價填表",
+        "就交給Camofox Browser上場執行"
+      ],
+      "spoken_paragraph": "所以我自己的日常分工很明確：先用Claude Code寫規格、排流程跟定驗收標準，細節腳本交給Codex補齊。最後遇到要真槍實彈跨站查價填表，就交給Camofox Browser上場執行。",
+      "visual_title": "三工具日常實戰分工",
+      "visual_subtitle": "規格規劃、腳本開發到跨站執行各司其職",
+      "badge_text": "日常協作管線",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "撰寫需求規格、流程與驗收標準",
+          "tag": "規劃",
+          "metric": "步驟 1",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "Codex 腳本",
+          "sub": "接手補齊細節程式與解析工具",
+          "tag": "開發",
+          "metric": "步驟 2",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "Camofox",
+          "sub": "真槍實彈跨站查價並自動填表",
+          "tag": "執行",
+          "metric": "步驟 3",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分工明確穩又快",
+      "callout_body": "把規劃、寫碼與網頁執行拆開，穩定度與效率兼顧。",
+      "code_lines": [
+        "1. Claude Code -> 寫規格、排流程、定驗收標準",
+        "2. Codex       -> 補齊細節與資料解析腳本",
+        "3. Camofox     -> 跨站查價與自動填表執行"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "跟 Claude Code 與 Co",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "把每個工具放回它最擅長的位置",
+        "整套系統才會又穩又省錢",
+        "不用花大錢去買封閉的黑箱自動化平台",
+        "不過工具配好了",
+        "實戰裡還是有幾個新手超容易踩的雷",
+        "下一章我把我自己摔過的 3 個坑一次講清楚"
+      ],
+      "spoken_clauses": [
+        "把每個工具放回它最擅長的位置",
+        "整套系統才會又穩又省錢",
+        "不用花大錢去買封閉的黑箱自動化平台",
+        "不過工具配好了",
+        "實戰裡還是有幾個新手超容易踩的雷",
+        "下一章我把我自己摔過的三個坑一次講清楚"
+      ],
+      "spoken_paragraph": "把每個工具放回它最擅長的位置，整套系統才會又穩又省錢，不用花大錢去買封閉的黑箱自動化平台。不過工具配好了，實戰裡還是有幾個新手超容易踩的雷，下一章我把我自己摔過的三個坑一次講清楚！",
+      "visual_title": "開放組合取代黑箱平台",
+      "visual_subtitle": "工具各就各位又穩又省接著直擊三大避坑點",
+      "badge_text": "系統穩定關鍵",
+      "nodes": [
+        {
+          "label": "擺對工具位置",
+          "sub": "依各工具強項串接不硬套單一方案",
+          "tag": "架構",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "告別封閉黑箱",
+          "sub": "免花大錢買高價平台且全程可控",
+          "tag": "省錢",
+          "metric": "12,815 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "預告三大實戰坑",
+          "sub": "盤點實測上線最容易踩的 3 個雷",
+          "tag": "避坑",
+          "metric": "3 個坑",
+          "icon": "shield",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "上線前必看防雷",
+      "callout_body": "模組化開源組合透明可控，接下來拆解 3 個實戰大坑。",
+      "code_lines": [
+        "# 架構原則: 開放模組組合取代封閉黑箱平台",
+        "# 下章預告: 權限隔離 / Context 精簡 / 人工確認"
+      ],
+      "pipeline_steps": [
+        "Camofox Br",
+        "Camofox Br",
+        "駕馭 Agent 的",
+        "外掛與定時排程自動化",
+        "跟 Claude C"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Camofox Browser, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具跑起來很順的時候",
+        "人最容易鬆懈，我自己剛把這套採購查價流程上線那週",
+        "其實也踩過幾個差點出大事的坑",
+        "下面整理 3 個新手最常犯的致命誤區",
+        "順便給你對應的安全防線",
+        "上線前一定要檢查一遍"
+      ],
+      "spoken_clauses": [
+        "工具跑起來很順的時候",
+        "人最容易鬆懈，我自己剛把這套採購查價流程上線那週",
+        "其實也踩過幾個差點出大事的坑",
+        "下面整理三個新手最常犯的致命誤區",
+        "順便給你對應的安全防線",
+        "上線前一定要檢查一遍"
+      ],
+      "spoken_paragraph": "工具跑起來很順的時候，人最容易鬆懈。我自己剛把這套採購查價流程上線那週，其實也踩過幾個差點出大事的坑！下面整理三個新手最常犯的致命誤區，順便給你對應的安全防線，上線前一定要檢查一遍。",
+      "visual_title": "上線前必檢三大防線",
+      "visual_subtitle": "採購查價實戰踩雷總整理與防護清單",
+      "badge_text": "新手避坑指南",
+      "nodes": [
+        {
+          "label": "瀏覽器權限全開",
+          "sub": "誤掛日常設定檔導致敏感憑證曝險",
+          "tag": "誤區 1",
+          "metric": "12,815 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "整頁塞進模型",
+          "sub": "數萬行原始碼暴衝帳單還讓模型降智",
+          "tag": "誤區 2",
+          "metric": "1,314 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "無覆核直接送出",
+          "sub": "缺少人工確認恐釀成下錯單損失",
+          "tag": "誤區 3",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "越順越要守邊界",
+      "callout_body": "流程自動化前先建好三道安全防線，避免真實損失。",
+      "code_lines": [
+        "[CHECK 1] 獨立工作區與唯讀帳號隔離",
+        "[CHECK 2] 先過濾雜訊再送進 Context",
+        "[CHECK 3] 寫入與送出前強制人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個坑，就是圖方便把瀏覽器權限全開",
+        "很多人會直接掛載自己平常在用的瀏覽器設定檔",
+        "裡面存滿公司後台管理員 Cookie",
+        "信用卡資料跟個人信箱",
+        "這等於把家裡",
+        "所有保險箱鑰匙全交給一個剛報到的實習生"
+      ],
+      "spoken_clauses": [
+        "第一個坑，就是圖方便把瀏覽器權限全開",
+        "很多人會直接掛載自己平常在用的瀏覽器設定檔",
+        "裡面存滿公司後台管理員Cookie",
+        "信用卡資料跟個人信箱",
+        "這等於把家裡",
+        "所有保險箱鑰匙全交給一個剛報到的實習生"
+      ],
+      "spoken_paragraph": "第一個坑，就是圖方便把瀏覽器權限全開！很多人會直接掛載自己平常在用的瀏覽器設定檔，裡面存滿公司後台管理員Cookie、信用卡資料跟個人信箱，這等於把家裡所有保險箱鑰匙全交給一個剛報到的實習生。",
+      "visual_title": "第一坑：瀏覽器權限全開",
+      "visual_subtitle": "共用日常設定檔等於交出全部敏感憑證",
+      "badge_text": "致命誤區 1/3",
+      "nodes": [
+        {
+          "label": "後台 Cookie",
+          "sub": "公司管理員登入態直接外露具高風險",
+          "tag": "高危",
+          "metric": "1,314 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "儲存的信用卡",
+          "sub": "自動填入與金流資訊恐遭腳本誤觸",
+          "tag": "金流",
+          "metric": "0 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "個人工作信箱",
+          "sub": "敏感信件與各站驗證碼全數敞開",
+          "tag": "隱私",
+          "metric": "0 Forks",
+          "icon": "gmail",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "切勿共用個人檔",
+      "callout_body": "掛載日常設定檔會把所有帳號金流直接暴露在風險中。",
+      "code_lines": [
+        "# 危險示範: 直接掛載平常使用的瀏覽器 Profile",
+        "# 曝險資產: 管理員 Cookie / 信用卡 / 個人信箱"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "這題的安全防線很簡單：永遠給",
+        "Camofox Browser 開獨立的空白工作區",
+        "批發商網站只綁定專用的唯讀查價帳號",
+        "絕對不碰結帳金流與管理權限",
+        "就算哪天腳本判斷出錯",
+        "影響範圍也會被死死鎖在安全框裡"
+      ],
+      "spoken_clauses": [
+        "這題的安全防線很簡單：永遠給",
+        "Camofox Browser開獨立的空白工作區",
+        "批發商網站只綁定專用的唯讀查價帳號",
+        "絕對不碰結帳金流與管理權限",
+        "就算哪天腳本判斷出錯",
+        "影響範圍也會被死死鎖在安全框裡"
+      ],
+      "spoken_paragraph": "這題的安全防線很簡單：永遠給Camofox Browser開獨立的空白工作區，批發商網站只綁定專用的唯讀查價帳號，絕對不碰結帳金流與管理權限。就算哪天腳本判斷出錯，影響範圍也會被死死鎖在安全框裡。",
+      "visual_title": "防線一：獨立區與唯讀帳",
+      "visual_subtitle": "把代理鎖在最小權限安全框內絕不越界",
+      "badge_text": "安全防線 1/3",
+      "nodes": [
+        {
+          "label": "獨立空白工作區",
+          "sub": "與個人日常瀏覽器設定檔完全隔離",
+          "tag": "隔離",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "專用唯讀帳號",
+          "sub": "批發商站點只開放查價與讀取權限",
+          "tag": "最小權",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "阻斷金流管理",
+          "sub": "嚴禁接觸結帳金流與後台管理功能",
+          "tag": "紅線",
+          "metric": "12,815 ★",
+          "icon": "lock",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最小權限鎖住風險",
+      "callout_body": "獨立空白工作區配唯讀帳號，出錯也能把影響鎖死。",
+      "code_lines": [
+        "# 安全設定: Camofox Browser 獨立空白工作區",
+        "ACCOUNT_SCOPE=read_only_price_check",
+        "DISABLE_CHECKOUT_AND_ADMIN=true"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261224_183001_gh_camofox_browser/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個坑",
+        "是把整頁雜亂的網頁原始碼全部塞進 Context",
+        "我第一次測 12 家批發商時",
+        "沒過濾就直接把幾萬行 HTML 餵給模型",
+        "結果 Token 帳單暴衝不說",
+        "模型還開始降智",
+        "把運費錯看成單價"
+      ],
+      "spoken_clauses": [
+        "第二個坑",
+        "是把整頁雜亂的網頁原始碼全部塞進Context",
+        "我第一次測十二家批發商時",
+        "沒過濾就直接把幾萬行HTML餵給模型",
+        "結果Token帳單暴衝不說",
+        "模型還開始降智",
+        "把運費錯看成單價"
+      ],
+      "spoken_paragraph": "第二個坑，是把整頁雜亂的網頁原始碼全部塞進Context！我第一次測十二家批發商時，沒過濾就直接把幾萬行HTML餵給模型。結果Token帳單暴衝不說，模型還開始降智，把運費錯看成單價。",
+      "visual_title": "第二坑：原始碼塞爆脈絡",
+      "visual_subtitle": "未過濾數萬行 HTML 導致暴衝又判斷失準",
+      "badge_text": "致命誤區 2/3",
+      "nodes": [
+        {
+          "label": "數萬行 HTML",
+          "sub": "未過濾廣告與雜亂標籤直接餵給模型",
+          "tag": "雜訊",
+          "metric": "12 站實測",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "Token 暴衝",
+          "sub": "無效文字塞爆脈絡窗口讓帳單飆升",
+          "tag": "成本",
+          "metric": "12,815 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "模型降智誤判",
+          "sub": "注意力遭幹擾把運費錯看成商品單價",
+          "tag": "失準",
+          "metric": "1,314 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雜訊太多直接降智",
+      "callout_body": "整頁 HTML 餵進 Context 會燒 Token 還看錯單價。",
+      "code_lines": [
+        "# 錯誤做法: context.push(rawPageHtml) // 數萬行雜訊",
+        "# 實測後果: 12 家批發商帳單暴衝 + 運費錯看成單價"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "避開降智的解法",
+        "就像整理收據只抄品名跟金額",
+        "別把整張背面廣告也影印留存",
+        "先用簡單的解析器把庫存",
+        "運費跟單價抽成乾淨的 JSON 再送進 Context",
+        "不只準確率飆升",
+        "Token 花費還能直接省下 70%"
+      ],
+      "spoken_clauses": [
+        "避開降智的解法",
+        "就像整理收據只抄品名跟金額",
+        "別把整張背面廣告也影印留存",
+        "先用簡單的解析器把庫存",
+        "運費跟單價抽成乾淨的JSON再送進Context",
+        "不只準確率飆升",
+        "Token花費還能直接省下百分之七十"
+      ],
+      "spoken_paragraph": "避開降智的解法，就像整理收據只抄品名跟金額，別把整張背面廣告也影印留存。先用簡單的解析器把庫存、運費跟單價抽成乾淨的JSON再送進Context，不只準確率飆升，Token花費還能直接省下百分之七十！",
+      "visual_title": "防線二：清洗成乾淨 JSON",
+      "visual_subtitle": "只抽核心欄位進 Context 準度升省 70%",
+      "badge_text": "Token 省下 70%",
+      "nodes": [
+        {
+          "label": "解析器去雜訊",
+          "sub": "像抄收據只留重點不留背面無用廣告",
+          "tag": "前處理",
+          "metric": "12,815 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "乾淨 JSON",
+          "sub": "結構化抽取庫存、運費與單價欄位",
+          "tag": "結構化",
+          "metric": "3 核心欄",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "成本省 70%",
+          "sub": "輸入大幅瘦身同時讓判斷準確率飆升",
+          "tag": "實測",
+          "metric": "-70% 費用",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先清洗再給模型",
+      "callout_body": "解析器只抽庫存、運費與單價，準度大升又省 70%。",
+      "code_lines": [
+        "{ sku: 'A102', stock: 48, unit_price: 12.5, shipping: 3.0 }",
+        "# 先過濾雜訊再送進 Context -> Token 成本 -70%"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個最危險的坑",
+        "就是填完補貨表單沒設人工確認",
+        "直接讓代理按下送出鍵",
+        "網頁只要改版或少抓一個小數點",
+        "原本要補 100 件商品",
+        "代理可能幫你下單成 1,000 件",
+        "這種真實損失絕對沒人扛得住"
+      ],
+      "spoken_clauses": [
+        "第三個最危險的坑",
+        "就是填完補貨表單沒設人工確認",
+        "直接讓代理按下送出鍵",
+        "網頁只要改版或少抓一個小數點",
+        "原本要補一百件商品",
+        "代理可能幫你下單成一千件",
+        "這種真實損失絕對沒人扛得住"
+      ],
+      "spoken_paragraph": "第三個最危險的坑，就是填完補貨表單沒設人工確認，直接讓代理按下送出鍵！網頁只要改版或少抓一個小數點，原本要補一百件商品，代理可能幫你下單成一千件，這種真實損失絕對沒人扛得住。",
+      "visual_title": "第三坑：跳過確認直接送出",
+      "visual_subtitle": "網頁微調或漏抓小數點恐釀十倍下單災難",
+      "badge_text": "致命誤區 3/3",
+      "nodes": [
+        {
+          "label": "無確認直接送單",
+          "sub": "代理填完補貨表單直接按下送出鍵",
+          "tag": "高危",
+          "metric": "1,314 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "改版漏小數點",
+          "sub": "頁面結構小幅改版就可能造成錯位",
+          "tag": "誘因",
+          "metric": "0 ★",
+          "icon": "globe",
+          "trend": "down"
+        },
+        {
+          "label": "百件誤下千件",
+          "sub": "100 件補貨變 1,000 件釀真實損失",
+          "tag": "損失",
+          "metric": "10x 誤差",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "切忌全自動送單",
+      "callout_body": "漏抓小數點恐把 100 件下成 1,000 件，風險極高。",
+      "code_lines": [
+        "# 風險情境: 網頁改版或解析漏抓小數點",
+        "# 預期補貨: 100 件 -> 誤送出下單: 1,000 件"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我給自己的鐵律是",
+        "任何涉及寫入資料庫、發信或送出申請單的動作",
+        "必須在最後一步強制煞車",
+        "讓代理填完欄位、存好截圖跟差異清單",
+        "最後那一顆確認鍵永遠留給人眼檢查完再點",
+        "晚上才睡得安穩"
+      ],
+      "spoken_clauses": [
+        "所以我給自己的鐵律是",
+        "任何涉及寫入資料庫、發信或送出申請單的動作",
+        "必須在最後一步強制煞車",
+        "讓代理填完欄位、存好截圖跟差異清單",
+        "最後那一顆確認鍵永遠留給人眼檢查完再點",
+        "晚上才睡得安穩"
+      ],
+      "spoken_paragraph": "所以我給自己的鐵律是：任何涉及寫入資料庫、發信或送出申請單的動作，必須在最後一步強制煞車。讓代理填完欄位、存好截圖跟差異清單，最後那一顆確認鍵永遠留給人眼檢查完再點，晚上才睡得安穩！",
+      "visual_title": "防線三：關鍵動作強制煞車",
+      "visual_subtitle": "代理負責填表存證最後一顆確認鍵留給人眼",
+      "badge_text": "安全防線 3/3",
+      "nodes": [
+        {
+          "label": "高危動作煞車",
+          "sub": "寫入資料庫、發信或送單前強制暫停",
+          "tag": "鐵律",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "存截圖與清單",
+          "sub": "代理填完欄位後留存畫面與差異清單",
+          "tag": "留痕",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "人眼覆核點擊",
+          "sub": "最後確認鍵由真人檢查無誤再點下",
+          "tag": "把關",
+          "metric": "12,815 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最後一鍵人眼把關",
+      "callout_body": "寫入、發信與送單前一律停下，附截圖清單人工核對。",
+      "code_lines": [
+        "# 強制煞車動作: 寫入資料庫 / 發信 / 送出申請單",
+        "before_submit: [save_screenshot, export_diff, wait_human_click]"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手最常踩的三個坑",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "只要確實守住獨立權限",
+        "精簡 Context 跟人工覆核這三道防線",
+        "你就能安心把重複的網頁勞動交給代理",
+        "不用整天提心吊膽",
+        "最後一章，我幫大家整理成一份明天就能照著跑完的",
+        "5 步上手清單"
+      ],
+      "spoken_clauses": [
+        "只要確實守住獨立權限",
+        "精簡Context跟人工覆核這三道防線",
+        "你就能安心把重複的網頁勞動交給代理",
+        "不用整天提心吊膽",
+        "最後一章，我幫大家整理成一份明天就能照著跑完的",
+        "五步上手清單"
+      ],
+      "spoken_paragraph": "只要確實守住獨立權限、精簡Context跟人工覆核這三道防線，你就能安心把重複的網頁勞動交給代理，不用整天提心吊膽。最後一章，我幫大家整理成一份明天就能照著跑完的五步上手清單！",
+      "visual_title": "三道防線穩固自動化底盤",
+      "visual_subtitle": "守住安全邊界就能放心交付重複網頁勞動",
+      "badge_text": "三防線總結",
+      "nodes": [
+        {
+          "label": "獨立權限隔離",
+          "sub": "空白工作區搭配唯讀帳號鎖住範圍",
+          "tag": "防線 1",
+          "metric": "0 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "精簡脈絡輸入",
+          "sub": "抽取結構化資料維持高準度低花費",
+          "tag": "防線 2",
+          "metric": "省 70%",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "人工覆核把關",
+          "sub": "送出前強制煞車附截圖給人眼核對",
+          "tag": "防線 3",
+          "metric": "1,314 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "五步上手清單",
+          "sub": "下一章整理明天就能照跑的完整步驟",
+          "tag": "預告",
+          "metric": "5 步驟",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "安全上線安心交付",
+      "callout_body": "三道防線到位後，接著直接進入 5 步實戰上手清單。",
+      "code_lines": [
+        "[OK] 1. 獨立權限與唯讀帳號隔離",
+        "[OK] 2. 精簡 JSON Context 降噪",
+        "[OK] 3. 關鍵動作強制人工覆核"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "看影片覺得順是一回事",
+        "自己動手跑起來才是你的",
+        "我幫大家把今天整套實戰濃縮成 5 個步驟",
+        "明天只要抽 30 分鐘照著走一遍",
+        "就能把你最討厭的查資料工作交給 AI 處理",
+        "甚至讓它當你的隨身家教"
+      ],
+      "spoken_clauses": [
+        "看影片覺得順是一回事",
+        "自己動手跑起來才是你的",
+        "我幫大家把今天整套實戰濃縮成五個步驟",
+        "明天只要抽三十分鐘照著走一遍",
+        "就能把你最討厭的查資料工作交給AI處理",
+        "甚至讓它當你的隨身家教"
+      ],
+      "spoken_paragraph": "看影片覺得順是一回事，自己動手跑起來才是你的。我幫大家把今天整套實戰濃縮成五個步驟，明天只要抽三十分鐘照著走一遍，就能把你最討厭的查資料工作交給AI處理，甚至讓它當你的隨身家教！",
+      "visual_title": "30 分鐘五步上手清單",
+      "visual_subtitle": "明天照表跑一遍立刻接管重複查資料工作",
+      "badge_text": "預計耗時 30 分鐘",
+      "nodes": [
+        {
+          "label": "濃縮五步流程",
+          "sub": "將完整查價自動化拆解成清晰步驟",
+          "tag": "路線圖",
+          "metric": "5 步驟",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "30 分鐘落地",
+          "sub": "明天抽出半小時即可親自跑過一輪",
+          "tag": "低門檻",
+          "metric": "30 分鐘",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "接管重複查表",
+          "sub": "把每週最枯燥的查資料工作交給 AI",
+          "tag": "省時",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "升級隨身家教",
+          "sub": "透過除錯互動把工具練成個人戰力",
+          "tag": "成長",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "動手跑才算學會",
+      "callout_body": "把整套實戰濃縮成 5 步驟，30 分鐘就能接管雜活。",
+      "code_lines": [
+        "# 5 步落地路線 (預計 30 分鐘)",
+        "# 1.選 3 網址 -> 2.跑實測 -> 3.寫 CLAUDE.md -> 4.接外掛 -> 5.開排程"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先挑一個你每週都要重複查資料的網站",
+        "規模越小越好，先從 3 個網址開始別貪心",
+        "第二步，打開終端機敲下 npx",
+        "@askjo/camofox-browser 跑一次實測",
+        "確認能順利過驗證拿到頁面資料"
+      ],
+      "spoken_clauses": [
+        "第一步，先挑一個你每週都要重複查資料的網站",
+        "規模越小越好，先從三個網址開始別貪心",
+        "第二步，打開終端機敲下NPX",
+        "askjo、camofox browser跑一次實測",
+        "確認能順利過驗證拿到頁面資料"
+      ],
+      "spoken_paragraph": "第一步，先挑一個你每週都要重複查資料的網站，規模越小越好，先從三個網址開始別貪心。第二步，打開終端機敲下NPX askjo、camofox browser跑一次實測，確認能順利過驗證拿到頁面資料。",
+      "visual_title": "步驟一二：小規模啟動實測",
+      "visual_subtitle": "先挑 3 個重複查資料網址用指令驗證抓頁",
+      "badge_text": "步驟 1 & 2",
+      "nodes": [
+        {
+          "label": "挑選三個網址",
+          "sub": "從每週必查的小規模網站起步別貪心",
+          "tag": "步驟 1",
+          "metric": "3 個網址",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "終端機跑實測",
+          "sub": "執行 npx @askjo/camofox-browser",
+          "tag": "步驟 2",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "確認通過驗證",
+          "sub": "驗證能穩定繞過阻擋並抓回頁面資料",
+          "tag": "驗收",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先求跑通不求大",
+      "callout_body": "先從 3 個網址起手，確認能順利過驗證拿到頁面資料。",
+      "code_lines": [
+        "npx @askjo/camofox-browser",
+        "# Step 1: 挑選 3 個每週重複查詢的網址",
+        "# Step 2: 跑一次實測確認順利通過驗證"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，建立獨立的工作資料夾並寫好 CLAUDE.md",
+        "把允許拜訪的網域",
+        "要抓的欄位、CSV 輸出格式寫死",
+        "再補上一條嚴禁自動按送出的安全紅線",
+        "這張紙就能幫你省掉未來 80% 的除錯時間"
+      ],
+      "spoken_clauses": [
+        "第三步，建立獨立的工作資料夾並寫好Claude點MD",
+        "把允許拜訪的網域",
+        "要抓的欄位、CSV輸出格式寫死",
+        "再補上一條嚴禁自動按送出的安全紅線",
+        "這張紙就能幫你省掉未來百分之八十的除錯時間"
+      ],
+      "spoken_paragraph": "第三步，建立獨立的工作資料夾並寫好Claude點MD，把允許拜訪的網域、要抓的欄位、CSV輸出格式寫死，再補上一條嚴禁自動按送出的安全紅線，這張紙就能幫你省掉未來百分之八十的除錯時間。",
+      "visual_title": "步驟三：撰寫 CLAUDE.md",
+      "visual_subtitle": "把網域、欄位、CSV 格式與安全紅線一次寫死",
+      "badge_text": "省下 80% 除錯",
+      "nodes": [
+        {
+          "label": "獨立工作資料夾",
+          "sub": "建立專屬專案目錄隔離檔案與規則",
+          "tag": "步驟 3",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "寫死網域欄位",
+          "sub": "明確列出允許拜訪網域與抓取欄位",
+          "tag": "規格",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "CSV 輸出規格",
+          "sub": "固定輸出格式方便後續對帳與匯入",
+          "tag": "格式",
+          "metric": "12,815 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "嚴禁自動送出",
+          "sub": "補上安全紅線省下未來 80% 除錯時間",
+          "tag": "紅線",
+          "metric": "省 80% 除錯",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規格寫死少踩雷",
+      "callout_body": "獨立資料夾配上清楚規則，省掉未來 80% 除錯時間。",
+      "code_lines": [
+        "# CLAUDE.md 核心規則設定",
+        "- allowed_domains: [supplier-a.com]",
+        "- output_format: CSV (sku, stock, unit_price, shipping)",
+        "- safety_rule: 嚴禁自動點擊任何送出鍵"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，用 openclaw plugins install",
+        "@askjo/camofox-browser 接上外掛",
+        "先手動跑兩輪完整流程",
+        "把產出的差異清單跟真實網頁數字逐欄核對",
+        "確認庫存跟運費都沒抓偏再放行"
+      ],
+      "spoken_clauses": [
+        "第四步，用openclaw plugins install",
+        "askjo、camofox browser接上外掛",
+        "先手動跑兩輪完整流程",
+        "把產出的差異清單跟真實網頁數字逐欄核對",
+        "確認庫存跟運費都沒抓偏再放行"
+      ],
+      "spoken_paragraph": "第四步，用openclaw plugins install askjo、camofox browser接上外掛，先手動跑兩輪完整流程。把產出的差異清單跟真實網頁數字逐欄核對，確認庫存跟運費都沒抓偏再放行。",
+      "visual_title": "步驟四：裝外掛並手動驗收",
+      "visual_subtitle": "接上外掛先跑兩輪逐欄核對庫存與運費數字",
+      "badge_text": "步驟 4 實測驗收",
+      "nodes": [
+        {
+          "label": "安裝外掛串接",
+          "sub": "執行 openclaw 指令掛載瀏覽器外掛",
+          "tag": "步驟 4",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "手動試跑兩輪",
+          "sub": "先以人工監督完整跑完兩次工作流",
+          "tag": "試跑",
+          "metric": "2 輪驗證",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "逐欄核對數據",
+          "sub": "核對差異清單確認庫存運費都沒抓偏",
+          "tag": "對帳",
+          "metric": "1,314 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩輪對帳再放行",
+      "callout_body": "差異清單與真實網頁逐欄核對，沒抓偏再交給排程。",
+      "code_lines": [
+        "openclaw plugins install @askjo/camofox-browser",
+        "# 手動試跑 2 輪 -> 差異清單與真實網頁逐欄核對"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第五步，掛上每天定時排程",
+        "並且養成一個好習慣",
+        "每次遇到網頁改版或抓失敗",
+        "別急著自己硬改",
+        "把錯誤日誌丟給 Claude Code",
+        "請它一步步解釋原因",
+        "讓它從單純幫你跑腿的執行助理",
+        "升級成陪你練功的隨身家教"
+      ],
+      "spoken_clauses": [
+        "第五步，掛上每天定時排程",
+        "並且養成一個好習慣",
+        "每次遇到網頁改版或抓失敗",
+        "別急著自己硬改",
+        "把錯誤日誌丟給Claude Code",
+        "請它一步步解釋原因",
+        "讓它從單純幫你跑腿的執行助理",
+        "升級成陪你練功的隨身家教"
+      ],
+      "spoken_paragraph": "第五步，掛上每天定時排程，並且養成一個好習慣：每次遇到網頁改版或抓失敗，別急著自己硬改，把錯誤日誌丟給Claude Code請它一步步解釋原因，讓它從單純幫你跑腿的執行助理。升級成陪你練功的隨身家教！",
+      "visual_title": "步驟五：排程與家教式除錯",
+      "visual_subtitle": "掛上每日排程並把錯誤日誌交給 AI 教學拆解",
+      "badge_text": "步驟 5 持續進化",
+      "nodes": [
+        {
+          "label": "每日定時排程",
+          "sub": "核對無誤後掛上每天自動定時執行",
+          "tag": "步驟 5",
+          "metric": "12,815 ★",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "錯誤日誌診斷",
+          "sub": "網頁改版失敗別硬改交給 AI 拆解原因",
+          "tag": "除錯",
+          "metric": "1,314 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "升級隨身家教",
+          "sub": "從跑腿執行助理進階為陪你練功導師",
+          "tag": "心法",
+          "metric": "0 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "助理升級隨身家教",
+      "callout_body": "遇改版把日誌丟給 Claude Code 解釋，邊修邊學最划算。",
+      "code_lines": [
+        "# 每日定時排程: 0 9 * * * run-price-check",
+        "# 網頁改版失敗 -> 將 error.log 交給 Claude Code 逐步解析"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "這其實是我這一年高頻率實測",
+        "AI Agent 最深的體會",
+        "工具版本每天都在換",
+        "但只要你學會拆解步驟",
+        "管好邊界跟看懂驗收日誌",
+        "不管下個月出什麼新框架",
+        "你都能在半小時內把它變成自己的戰力"
+      ],
+      "spoken_clauses": [
+        "這其實是我這一年高頻率實測",
+        "AI Agent最深的體會",
+        "工具版本每天都在換",
+        "但只要你學會拆解步驟",
+        "管好邊界跟看懂驗收日誌",
+        "不管下個月出什麼新框架",
+        "你都能在半小時內把它變成自己的戰力"
+      ],
+      "spoken_paragraph": "這其實是我這一年高頻率實測AI Agent最深的體會。工具版本每天都在換，但只要你學會拆解步驟、管好邊界跟看懂驗收日誌，不管下個月出什麼新框架，你都能在半小時內把它變成自己的戰力。",
+      "visual_title": "超越工具改版的核心戰力",
+      "visual_subtitle": "掌握拆解、邊界與驗收三大心法新框架秒上手",
+      "badge_text": "一年實測心法",
+      "nodes": [
+        {
+          "label": "學會拆解步驟",
+          "sub": "把繁瑣工作切成清晰可執行的節點",
+          "tag": "心法 1",
+          "metric": "1,314 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "管好安全邊界",
+          "sub": "落實權限隔離與關鍵動作人工覆核",
+          "tag": "心法 2",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "看懂驗收日誌",
+          "sub": "快速驗證並半小時內消化下個新框架",
+          "tag": "心法 3",
+          "metric": "30 分鐘上手",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "心法比工具更長久",
+      "callout_body": "學會拆解、管邊界與看日誌，任何新框架半小時上手。",
+      "code_lines": [
+        "# 可遷移核心能力 (不隨框架改版過時)",
+        "core_skills = ['拆解步驟', '管理權限邊界', '看懂驗收日誌']"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "最後想問問正在看這支影片的你：平常工作裡",
+        "哪一個最煩人的",
+        "查資料或填表網站老是跳驗證把你卡住",
+        "你第一個最想交給 Camofox Browser",
+        "自動處理的任務又是什麼",
+        "歡迎在下面留言跟我分享",
+        "每則留言我都會看"
+      ],
+      "spoken_clauses": [
+        "最後想問問正在看這支影片的你：平常工作裡",
+        "哪一個最煩人的",
+        "查資料或填表網站老是跳驗證把你卡住",
+        "你第一個最想交給Camofox Browser",
+        "自動處理的任務又是什麼",
+        "歡迎在下面留言跟我分享",
+        "每則留言我都會看"
+      ],
+      "spoken_paragraph": "最後想問問正在看這支影片的你：平常工作裡，哪一個最煩人的查資料或填表網站老是跳驗證把你卡住？你第一個最想交給Camofox Browser自動處理的任務又是什麼？歡迎在下面留言跟我分享，每則留言我都會看！",
+      "visual_title": "留言分享你的第一個任務",
+      "visual_subtitle": "哪個驗證關卡最卡你？歡迎在留言區交流",
+      "badge_text": "留言互動提問",
+      "nodes": [
+        {
+          "label": "最卡驗證網站",
+          "sub": "日常工作裡老是跳驗證擋人的目標站",
+          "tag": "提問 1",
+          "metric": "0 ★",
+          "icon": "cloudflare",
+          "trend": "neutral"
+        },
+        {
+          "label": "首個自動任務",
+          "sub": "第一個最想交給 Camofox 處理的工作",
+          "tag": "提問 2",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "留言區互動交流",
+          "sub": "分享真實場景與卡點，每則留言都會看",
+          "tag": "互動",
+          "metric": "12,815 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "每則留言我都會看",
+      "callout_body": "分享最常卡驗證的網站與你想自動化的第一個任務。",
+      "code_lines": [
+        "# Q1: 哪個查資料或填表網站老是跳驗證卡住你？",
+        "# Q2: 第一個最想交給 Camofox Browser 的任務？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Camofox Browser, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手清單與社群交流",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "想拿這套 CLAUDE.md",
+        "範本或交流自動化實戰心得",
+        "歡迎加入我在 Skool 的 AI 實戰營社群",
+        "連結就在資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "想拿這套Claude點MD",
+        "範本或交流自動化實戰心得",
+        "歡迎加入我在Skool的AI實戰營社群",
+        "連結就在資訊欄",
+        "記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "想拿這套Claude點MD範本或交流自動化實戰心得，歡迎加入我在Skool的AI實戰營社群，連結就在資訊欄。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "領取範本與加入實戰社群",
+      "visual_subtitle": "資訊欄領取 CLAUDE.md 範本歡迎按讚訂閱分享",
+      "badge_text": "Skool AI 實戰營",
+      "nodes": [
+        {
+          "label": "實戰設定範本",
+          "sub": "直接領取完整 CLAUDE.md 規則範本",
+          "tag": "資源",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "AI 實戰營社群",
+          "sub": "在 Skool 交流自動化案例與實測心得",
+          "tag": "社群",
+          "metric": "12,815 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續實測與創作的最大動力",
+          "tag": "支援",
+          "metric": "1,314 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "資訊欄領取範本",
+      "callout_body": "加入 Skool 交流自動化實戰，記得按讚、訂閱加分享。",
+      "code_lines": [
+        "# 資訊欄領取: CLAUDE.md 實戰範本",
+        "# 社群交流: Skool AI 實戰營"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "一行指令啟動 Camofox：讓 AI 自動填表查資料 #Shorts",
+  "short_hook_banner": "一行指令實測",
+  "short_cta_target_title": "Camofox Browser 新手教學：讓 AI 自動填表查資料",
+  "short_description": "快速看懂開源工具 Camofox Browser！從底層繞過 Cloudflare，搭配 Claude Code 自動查 12 家批發商庫存並預填補貨表單，完整設定與避坑教學都在關聯長片。",
+  "short_hashtags": [
+    "#CamofoxBrowser",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#VibeCoding"
+  ],
+  "pinned_comment_question": "你每天最想丟給瀏覽器 AI 幫你自動跑掉的重複網頁雜事是什麼？留言跟我分享看看！",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "hook",
+      "clauses": [
+        "敲一行指令跑 Camofox",
+        "每天省下 2 小時查價填表"
+      ],
+      "spoken_clauses": [
+        "敲一行指令跑Camofox",
+        "每天省下兩小時查價填表"
+      ],
+      "spoken_paragraph": "敲一行指令跑Camofox，每天省下兩小時查價填表！",
+      "headline": "一行指令直接啟動",
+      "sub_caption": "告別每天 2 小時手動查價填表",
+      "highlight_badge": "省時 2 小時",
+      "nodes": [
+        {
+          "label": "npx 快速啟動",
+          "sub": "免裝龐大套件，終端機敲一行就能跑",
+          "tag": "CLI",
+          "metric": "1 行指令",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "繞過 Cloudflare",
+          "sub": "自動處理五秒盾與機器人驗證不卡死",
+          "tag": "防爬",
+          "metric": "1,314 Forks",
+          "icon": "cloudflare",
+          "trend": "up"
+        },
+        {
+          "label": "查價腳本復活",
+          "sub": "原本卡死的自動查資料流程立刻跑通",
+          "tag": "實戰",
+          "metric": "0 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "npx @askjo/camofox-browser",
+        "# 啟動 Camofox 隱身瀏覽器服務",
+        "# Cloudflare 查價腳本直接跑通"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "以前寫腳本抓批發商庫存",
+        "撞到 Cloudflare 就直接卡死"
+      ],
+      "spoken_clauses": [
+        "以前寫腳本抓批發商庫存",
+        "撞到Cloudflare就直接卡死"
+      ],
+      "spoken_paragraph": "以前寫腳本抓批發商庫存，撞到Cloudflare就直接卡死！",
+      "headline": "傳統爬蟲直接被擋",
+      "sub_caption": "Cloudflare 驗證一跳流程全斷",
+      "highlight_badge": "反爬蟲痛點",
+      "nodes": [
+        {
+          "label": "Camofox",
+          "sub": "在動手安裝之前，我們先花 2 分鐘",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Camofox",
+          "sub": "現在我們正式切進跨境選品採購的實",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "駕馭 Agent 的四",
+          "sub": "第 1 個基本功，就是劃清工作資料",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "Part 1: C++ 底層指紋原理拆解",
+        "Part 2: 安裝實測 + 4 個 Agent 基本功",
+        "Part 3: 外掛排程 + Claude Code / Codex 對比"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "舊工具像貼假名牌",
+        "Camofox 從底層換成真住戶感應卡"
+      ],
+      "spoken_clauses": [
+        "舊工具像貼假名牌",
+        "Camofox從底層換成真住戶感應卡"
+      ],
+      "spoken_paragraph": "舊工具像貼假名牌，Camofox從底層換成真住戶感應卡！",
+      "headline": "C++ 底層指紋偽裝",
+      "sub_caption": "掃過門禁不跳警報順利通行",
+      "highlight_badge": "底層突破",
+      "nodes": [
+        {
+          "label": "代理專屬操控層",
+          "sub": "不只給裸機引擎，內建 AI Agent 操作",
+          "tag": "介面",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "相容 Playwright",
+          "sub": "直接接手既有 Playwright 腳本不需重",
+          "tag": "相容",
+          "metric": "0 Forks",
+          "icon": "playwright",
+          "trend": "up"
+        },
+        {
+          "label": "相容 Puppeteer",
+          "sub": "既有 Puppeteer 自動化流程也能快速",
+          "tag": "相容",
+          "metric": "12,815 ★",
+          "icon": "code",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 無需從零重寫既有的自動化腳本",
+        "# Drop-in replacement for:",
+        "# - Playwright"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "我把 12 家海外批發商網址",
+        "CSV 丟給代理，讓它自動跨站抓運費"
+      ],
+      "spoken_clauses": [
+        "我把十二家海外批發商網址",
+        "CSV丟給代理，讓它自動跨站抓運費"
+      ],
+      "spoken_paragraph": "我把十二家海外批發商網址CSV丟給代理，讓它自動跨站抓運費。",
+      "headline": "12 站實戰查價",
+      "sub_caption": "自動彙整最新庫存與運費變動",
+      "highlight_badge": "真實採購流",
+      "nodes": [
+        {
+          "label": "避免一次全掃",
+          "sub": "首測先別丟 12 家全跑，降低除錯封鎖",
+          "tag": "原則",
+          "metric": "1,314 Forks",
+          "icon": "shield",
+          "trend": "neutral"
+        },
+        {
+          "label": "挑選最嚴第 1",
+          "sub": "專挑平常必跳 Cloudflare 5 秒盾的批",
+          "tag": "試刀",
+          "metric": "0 ★",
+          "icon": "cloudflare",
+          "trend": "up"
+        },
+        {
+          "label": "等待通過五秒盾",
+          "sub": "讓代理自動載入頁面並平順通過驗證關",
+          "tag": "過盾",
+          "metric": "5 秒盾",
+          "icon": "play",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Step 1: 只挑第 1 家 (含 Cloudflare 5 秒盾) 試刀",
+        "# Action: 開啟網址 -> 等待過盾 -> 擷取庫存與運費",
+        "# Verify: 人工確認欄位正確後，再跑剩餘 11 家"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "寫好 CLAUDE.md 邊界規則",
+        "代理比對價差完全不亂跑"
+      ],
+      "spoken_clauses": [
+        "寫好Claude點MD邊界規則",
+        "代理比對價差完全不亂跑"
+      ],
+      "spoken_paragraph": "寫好Claude點MD邊界規則，代理比對價差完全不亂跑！",
+      "headline": "立好規則檔邊界",
+      "sub_caption": "鎖定允許網域與差異清單格式",
+      "highlight_badge": "CLAUDE.md",
+      "nodes": [
+        {
+          "label": "釘死網址白名單",
+          "sub": "只准開啟12家批發商與內部表單",
+          "tag": "限制",
+          "metric": "12+1 網址",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "登入狀態隔離",
+          "sub": "為storageState設上限防憑證外溢",
+          "tag": "資安",
+          "metric": "PR #17030",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "表單僅存草稿",
+          "sub": "允許代理自動填表但禁止直接送審",
+          "tag": "規範",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "allowlist: [12_wholesalers, internal_form_url]",
+        "storageState: bounded_session (PR #17030)",
+        "submit_policy: draft_only (human_approval)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "接上外掛開 3 個分頁並行抓資料",
+        "每天早上 7 點在背景自動跑完"
+      ],
+      "spoken_clauses": [
+        "接上外掛開三個分頁並行抓資料",
+        "每天早上七點在背景自動跑完"
+      ],
+      "spoken_paragraph": "接上外掛開三個分頁並行抓資料，每天早上七點在背景自動跑完！",
+      "headline": "並行外掛加定時跑",
+      "sub_caption": "3 分頁同步運作不到 3 分鐘完工",
+      "highlight_badge": "背景排程",
+      "nodes": [
+        {
+          "label": "慢速頁面回報",
+          "sub": "偵測載入過慢主動回傳明確訊號",
+          "tag": "修復",
+          "metric": "PR #17453",
+          "icon": "globe",
+          "trend": "up"
+        },
+        {
+          "label": "狀態邊界控制",
+          "sub": "限制storageState避免單站汙染會話",
+          "tag": "隔離",
+          "metric": "PR #17030",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "標記異常跳過",
+          "sub": "遇第7家超時寫入紀錄並直接換站",
+          "tag": "容錯",
+          "metric": "第 7 家跳過",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "PR #17453: report slow page load cleanly",
+        "PR #17030: bound storageState() per session",
+        "vendor_07: timeout -> mark_warn & skip"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "excited",
+      "clauses": [
+        "它免費開源",
+        "搭 Claude Code 跑本機只花極少 Token"
+      ],
+      "spoken_clauses": [
+        "它免費開源",
+        "搭Claude Code跑本機只花極少Token"
+      ],
+      "spoken_paragraph": "它免費開源，搭Claude Code跑本機只花極少Token！",
+      "headline": "開源 $0 月費分工",
+      "sub_caption": "Claude Code 排程配免費瀏覽器",
+      "highlight_badge": "12,815 顆星",
+      "nodes": [
+        {
+          "label": "撰寫解析腳本",
+          "sub": "針對12家不同網頁格式打造解析器",
+          "tag": "實作",
+          "metric": "12 種格式",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "重構比對程式",
+          "sub": "最佳化跨日CSV價差計算與程式結構",
+          "tag": "重構",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "執行背景測試",
+          "sub": "自動驗證邊界案例確保邏輯無誤",
+          "tag": "驗證",
+          "metric": "12,815 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "role: dedicated_implementation_engineer",
+        "sandbox: parse_12_formats + refactor_diff + run_tests"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "別把整頁原始碼塞進 Context",
+        "先抽重點能省下 70% 花費"
+      ],
+      "spoken_clauses": [
+        "別把整頁原始碼塞進Context",
+        "先抽重點能省下百分之七十花費"
+      ],
+      "spoken_paragraph": "別把整頁原始碼塞進Context，先抽重點能省下百分之七十花費！",
+      "headline": "精簡 Context 避降智",
+      "sub_caption": "只抽單價庫存成 JSON 再給模型",
+      "highlight_badge": "省 70% 費用",
+      "nodes": [
+        {
+          "label": "後台 Cookie",
+          "sub": "公司管理員登入態直接外露具高風險",
+          "tag": "高危",
+          "metric": "1,314 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "儲存的信用卡",
+          "sub": "自動填入與金流資訊恐遭腳本誤觸",
+          "tag": "金流",
+          "metric": "0 ★",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "個人工作信箱",
+          "sub": "敏感信件與各站驗證碼全數敞開",
+          "tag": "隱私",
+          "metric": "0 Forks",
+          "icon": "gmail",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範: 直接掛載平常使用的瀏覽器 Profile",
+        "# 曝險資產: 管理員 Cookie / 信用卡 / 個人信箱"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "warning",
+      "clauses": [
+        "填完補貨表單千萬別自動按送出",
+        "停在預覽截圖留給人工最後確認"
+      ],
+      "spoken_clauses": [
+        "填完補貨表單千萬別自動按送出",
+        "停在預覽截圖留給人工最後確認"
+      ],
+      "spoken_paragraph": "填完補貨表單千萬別自動按送出，停在預覽截圖留給人工最後確認！",
+      "headline": "最後一鍵留給人工",
+      "sub_caption": "預填草稿並截圖避免誤下大單",
+      "highlight_badge": "安全防線",
+      "nodes": [
+        {
+          "label": "濃縮五步流程",
+          "sub": "將完整查價自動化拆解成清晰步驟",
+          "tag": "路線圖",
+          "metric": "5 步驟",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "30 分鐘落地",
+          "sub": "明天抽出半小時即可親自跑過一輪",
+          "tag": "低門檻",
+          "metric": "30 分鐘",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "接管重複查表",
+          "sub": "把每週最枯燥的查資料工作交給 AI",
+          "tag": "省時",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 5 步落地路線 (預計 30 分鐘)",
+        "# 1.選 3 網址 -> 2.跑實測 -> 3.寫 CLAUDE.md -> 4.接外掛 -> 5.開排程"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "點擊左下角關聯影片",
+        "看完整 15 分鐘安裝設定與避坑全拆解"
+      ],
+      "spoken_clauses": [
+        "點擊左下角關聯影片",
+        "看完整十五分鐘安裝設定與避坑全拆解"
+      ],
+      "spoken_paragraph": "點擊左下角關聯影片，看完整十五分鐘安裝設定與避坑全拆解！",
+      "headline": "完整 15 分鐘實測",
+      "sub_caption": "點左下角看 5 步上手與避坑清單",
+      "highlight_badge": "點此看長片",
+      "nodes": [
+        {
+          "label": "實戰設定範本",
+          "sub": "直接領取完整 CLAUDE.md 規則範本",
+          "tag": "資源",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "AI 實戰營社群",
+          "sub": "在 Skool 交流自動化案例與實測心得",
+          "tag": "社群",
+          "metric": "12,815 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續實測與創作的最大動力",
+          "tag": "支援",
+          "metric": "1,314 Forks",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 資訊欄領取: CLAUDE.md 實戰範本",
+        "# 社群交流: Skool AI 實戰營"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Camofox",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
