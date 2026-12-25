@@ -1,0 +1,149 @@
+[
+  {
+    "source_id": "S1",
+    "title": "wrong-nebula/sculta (37,919 ★)",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "domain": "github.com",
+    "published_date": "2026-12-25",
+    "retrieved_at": "2026-12-25T10:30:12Z",
+    "source_type": "github_primary",
+    "relevance_score": 0.99,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_scroll2.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_pulls.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_live.webm",
+    "key_facts": [
+      "GitHub 官方開源儲存庫 wrong-nebula/sculta：37,919 Stars、2,915 Forks（主要語言 Rust）",
+      "官方定位：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "最新正式版本 v0.5.1（發布於 2026-12-25）",
+      "A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server.",
+      "| Metric | Stock Headless Blender 5.3 (bpy) | Sculta | Improvement |",
+      "| Cold-Start Eval + GLB Export | 1,306.8 ms | 15.3 ms 8-model suite (3.9 ms batch flange) | ~77×–89× faster |",
+      "| Completion Tokens (12-model avg) | 294,661 total | 84,551 total | 3.49× fewer (up to 15.5×) |"
+    ],
+    "metrics": [
+      "37,919 ★",
+      "2,915 Forks",
+      "Rust"
+    ],
+    "code_or_commands": [
+      "flange = box(4, 2, 0.4)",
+      "| cut(cyl(0.5, 1))",
+      "section(flange, 0.0)",
+      "git clone https://github.com/wrong-nebula/sculta.git",
+      "cd sculta",
+      "cargo build --release",
+      "flange = box(4, 2, 0.4)",
+      "| cut(cyl(0.5, 1))"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "GitHub 官方開源儲存庫 wrong-nebula/sculta：37,919 Stars、2,915 Forks（主要語言 Rust） | 官方定位：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | 最新正式版本 v0.5.1（發布於 2026-12-25） | A compact pure-Rust headless 3D polyhedral modeling engine built for AI agents — native CLI, ~2.96 MB WASM, and 4-tool MCP server."
+  },
+  {
+    "source_id": "S2",
+    "title": "Anything-That-Works/Sculta-iOS-POC (2 ★)",
+    "url": "https://github.com/Anything-That-Works/Sculta-iOS-POC",
+    "domain": "github.com",
+    "published_date": "2026-12-07",
+    "retrieved_at": "2026-12-25T10:30:13Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_scroll2.png"
+    ],
+    "live_video_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_live.webm",
+    "key_facts": [
+      "生態系開源專案 Anything-That-Works/Sculta-iOS-POC（2 Stars / 0 Forks）",
+      "An experimental SwiftUI app integrating the Sculta[https://github.com/wrong-nebula/sculta] parametric 3D modeling engine, featuring a code e",
+      "Runs Sculta (pure-Rust headless 3D modeling engine) on-device in an iPhone/iPad app.",
+      "Type a Sculta-Pipe script → get a studio render, an interactive 3D view, and the engine's manifold/volume report. Fully offline."
+    ],
+    "metrics": [
+      "2 ★",
+      "0 Forks",
+      "JavaScript"
+    ],
+    "code_or_commands": [
+      "┌────────────── SwiftUI ──────────────┐",
+      "│ TextEditor ─ Run ─ Render │ 3D │ Report │",
+      "└───────────────┬─────────────────────┘",
+      "│ await engine.run(script)",
+      "ScultaEngine.swift  (@MainActor)",
+      "│ WKWebView.callAsyncJavaScript",
+      "┌───────▼────────────── hidden WKWebView ───────────────┐",
+      "│ bridge.mjs → edge.mjs → sculta.wasm (1.4 MB, JIT)     │"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 Anything-That-Works/Sculta-iOS-POC（2 Stars / 0 Forks） | An experimental SwiftUI app integrating the Sculta[https://github.com/wrong-nebula/sculta] parametric 3D modeling engine, featuring a code e | Runs Sculta (pure-Rust headless 3D modeling engine) on-device in an iPhone/iPad app. | Type a Sculta-Pipe script → get a studio render, an interactive 3D view, and the engine's manifold/volume report. Fully offline."
+  },
+  {
+    "source_id": "S3",
+    "title": "richfrem/garden-structure-designer (1 ★)",
+    "url": "https://github.com/richfrem/garden-structure-designer",
+    "domain": "github.com",
+    "published_date": "2026-12-13",
+    "retrieved_at": "2026-12-25T10:30:34Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S3.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S3_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S3_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 richfrem/garden-structure-designer（1 Stars / 0 Forks）",
+      "AI-native 5-hub APM plugin for timber-frame garden structures (gazebos & pergolas): guided intake, deterministic constraint solver, Sculta 3",
+      "1. orchestrating-garden-designs: Interactive interview, intent/topology gates, lessons, triage & dashboard",
+      "5. compiling-construction-packages: Revision-bound cut lists, lumber/budget/assembly docs, package consistency, and PDF compilation"
+    ],
+    "metrics": [
+      "1 ★",
+      "0 Forks",
+      "Python"
+    ],
+    "code_or_commands": [
+      "|---|---|---|---|",
+      "- **Option C Dual-Path 3D Solid Kernel**:"
+    ],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 richfrem/garden-structure-designer（1 Stars / 0 Forks） | AI-native 5-hub APM plugin for timber-frame garden structures (gazebos & pergolas): guided intake, deterministic constraint solver, Sculta 3 | 1. orchestrating-garden-designs: Interactive interview, intent/topology gates, lessons, triage & dashboard | 5. compiling-construction-packages: Revision-bound cut lists, lumber/budget/assembly docs, package consistency, and PDF compilation"
+  },
+  {
+    "source_id": "S4",
+    "title": "I-am-automatic/sculta-studio-source (0 ★)",
+    "url": "https://github.com/I-am-automatic/sculta-studio-source",
+    "domain": "github.com",
+    "published_date": "2026-12-13",
+    "retrieved_at": "2026-12-25T10:30:34Z",
+    "source_type": "github_repo",
+    "relevance_score": 0.8,
+    "screenshot_path": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S4.png",
+    "extra_screenshots": [
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S4_scroll1.png",
+      "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S4_scroll2.png"
+    ],
+    "live_video_path": "",
+    "key_facts": [
+      "生態系開源專案 I-am-automatic/sculta-studio-source（0 Stars / 0 Forks）",
+      "Sculta Studio 1.5.0 - full source: Android WebView app, Sculta engine wrapper, 213-object library generator, Hindi guide"
+    ],
+    "metrics": [
+      "0 ★",
+      "0 Forks",
+      "Python"
+    ],
+    "code_or_commands": [],
+    "pr_or_issue_items": [],
+    "time_series": {},
+    "excerpt": "生態系開源專案 I-am-automatic/sculta-studio-source（0 Stars / 0 Forks） | Sculta Studio 1.5.0 - full source: Android WebView app, Sculta engine wrapper, 213-object library generator, Hindi guide"
+  }
+]
