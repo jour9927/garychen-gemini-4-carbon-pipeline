@@ -1,0 +1,6432 @@
+{
+  "episode_id": "ricky_20261225_183002_gh_sculta",
+  "title": "Sculta 實測：不用 Blender，AI 全自動 3D 建模",
+  "thumbnail_line1": "3.8萬星專案",
+  "thumbnail_line2": "快89倍架構",
+  "category": "ai_agent",
+  "avatar_mode": false,
+  "primary_keyword": "Sculta",
+  "secondary_keywords": [
+    "Sculta 3D",
+    "Sculta Blender",
+    "Sculta AI",
+    "Sculta 3D AI",
+    "Sculta modeling",
+    "Sculta MCP 教學",
+    "Claude Code 3D 建模",
+    "AI Agent 3D 建模",
+    "sculta",
+    "sculta 3d",
+    "sculta modeling",
+    "sculta blender"
+  ],
+  "seo_tags": [
+    "Sculta",
+    "Sculta 教學",
+    "Sculta 實測",
+    "Sculta 怎麼用",
+    "Sculta 入門",
+    "Sculta 3D",
+    "Sculta Blender",
+    "Sculta AI",
+    "Sculta 3D AI",
+    "Sculta modeling",
+    "Sculta MCP 教學",
+    "Claude Code 3D 建模",
+    "AI Agent 3D 建模",
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "MCP",
+    "AIAgent",
+    "3D建模",
+    "RickyHuang",
+    "AI Agent 教學",
+    "Claude Code 教學",
+    "AI 工具",
+    "AI 工具推薦"
+  ],
+  "youtube_description_summary": "用 AI 做 3D 建模常卡在無頭 Blender 冷啟動超慢又常破面，37,919 星的 Sculta 用 1.2 MB 純 Rust 把速度拉快近 89 倍！這集用白話拆解底層架構，實測安裝與 MCP 批次生成法蘭零件並匯出 GLB，最後比較它跟 Claude Code、Codex 與 Grok Bot 的分工與成本。",
+  "hashtags": [
+    "#Sculta",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#3D建模",
+    "#RickyHuang"
+  ],
+  "chapters": [
+    "01 AI 建模的真正瓶頸",
+    "02 Sculta 架構解析",
+    "03 Sculta 安裝實戰",
+    "04 Agent 四大基本功",
+    "05 MCP 批次自動化實戰",
+    "06 Sculta 定位與成本",
+    "07 新手三個踩雷與防線",
+    "08 五步上手與行動清單"
+  ],
+  "beats": [
+    {
+      "beat_id": "beat_01",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人讓 AI 寫 3D 建模一直失敗",
+        "總以為是提示詞不夠細",
+        "錯了，我自己跑完實測才發現",
+        "拖垮 Agent 試錯節奏的根本不是模型智商",
+        "而是底層引擎，無頭 Blender 5.3",
+        "光冷啟動加匯出就耗 1,306.8 ms"
+      ],
+      "spoken_clauses": [
+        "很多人讓AI寫三D建模一直失敗",
+        "總以為是提示詞不夠細",
+        "錯了，我自己跑完實測才發現",
+        "拖垮Agent試錯節奏的根本不是模型智商",
+        "而是底層引擎，無頭Blender五點三",
+        "光冷啟動加匯出就耗一千三百零六點八ms"
+      ],
+      "spoken_paragraph": "很多人讓AI寫三D建模一直失敗，總以為是提示詞不夠細。錯了！我自己跑完實測才發現，拖垮Agent試錯節奏的根本不是模型智商，而是底層引擎。無頭Blender五點三光冷啟動加匯出就耗一千三百零六點八ms！",
+      "visual_title": "AI 3D 建模的真正瓶頸",
+      "visual_subtitle": "不是提示詞不夠細，而是底層無頭引擎拖垮試錯",
+      "badge_text": "Blender 5.3 耗時 1,3",
+      "nodes": [
+        {
+          "label": "Agent 試錯迴圈",
+          "sub": "高頻改尺寸驗證極度吃重執行速度",
+          "tag": "流程",
+          "metric": "37,919 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "無頭 Blender",
+          "sub": "傳統 3D 引擎冷啟動與載入過重",
+          "tag": "舊引擎",
+          "metric": "v5.3 bpy",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "冷啟動加匯出",
+          "sub": "單次評估到轉檔耗時超過一秒鐘",
+          "tag": "瓶頸",
+          "metric": "1,306.8 ms",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "提示詞非主因",
+          "sub": "指令寫再細也救不了底層慢引擎",
+          "tag": "實測",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "瓶頸在底層引擎",
+      "callout_body": "無頭 Blender 冷啟動加匯出要 1,306.8 ms，直接拖垮試錯。",
+      "code_lines": [
+        "blender --background --python build.py",
+        "# Cold-Start Eval + GLB Export: 1,306.8 ms"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_02",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那如果把引擎直接換成純",
+        "Rust 寫的 Sculta 呢",
+        "冷啟動加匯出 8 個模型套件只要 15.3 ms",
+        "批次做法蘭零件更壓到 3.9 ms",
+        "整整快了 77 倍到 89 倍",
+        "這不是微調參數",
+        "是把整個建模底層邏輯翻過來重寫"
+      ],
+      "spoken_clauses": [
+        "那如果把引擎直接換成純",
+        "Rust寫的Sculta呢",
+        "冷啟動加匯出八個模型套件只要十五點三ms",
+        "批次做法蘭零件更壓到三點九ms",
+        "整整快了七十七倍到八十九倍",
+        "這不是微調參數",
+        "是把整個建模底層邏輯翻過來重寫"
+      ],
+      "spoken_paragraph": "那如果把引擎直接換成純Rust寫的Sculta呢？冷啟動加匯出八個模型套件只要十五點三ms，批次做法蘭零件更壓到三點九ms，整整快了七十七倍到八十九倍！這不是微調參數，是把整個建模底層邏輯翻過來重寫。",
+      "visual_title": "純 Rust 引擎實測快 89",
+      "visual_subtitle": "冷啟動加匯出快 77 到 89 倍，徹底重寫建模底層",
+      "badge_text": "實測加速 77×–89×",
+      "nodes": [
+        {
+          "label": "純 Rust 核心",
+          "sub": "捨棄冗餘套件從頭重寫幾何計算",
+          "tag": "架構",
+          "metric": "2,915 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "8 模型測試組",
+          "sub": "冷啟動加 GLB 匯出全數極速完成",
+          "tag": "基準",
+          "metric": "15.3 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "批次法蘭匯出",
+          "sub": "機械法蘭零件批次產出壓進四毫秒",
+          "tag": "實測",
+          "metric": "3.9 ms",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "倍數級效能差",
+          "sub": "對比無頭 Blender 5.3 全面大幅領先",
+          "tag": "加速",
+          "metric": "77×–89×",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "重寫底層才夠快",
+      "callout_body": "Sculta 8 模型套件僅 15.3 ms，批次法蘭壓到 3.9 ms。",
+      "code_lines": [
+        "# Sculta 8-model suite: 15.3 ms",
+        "# Batch flange export: 3.9 ms (~77x-89x faster)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_03",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "question",
+      "clauses": [
+        "你會想，差 1 秒多有這麼嚴重嗎",
+        "對人手點滑鼠還好",
+        "換成 AI Agent 就完全不同了",
+        "Agent 寫 3D 最靠高頻試錯",
+        "改完尺寸馬上驗截面",
+        "每次等 1 秒多，跑 20 輪就拖慢整條管線",
+        "還會把上下文塞爆"
+      ],
+      "spoken_clauses": [
+        "你會想，差一秒多有這麼嚴重嗎",
+        "對人手點滑鼠還好",
+        "換成AI Agent就完全不同了",
+        "Agent寫三D最靠高頻試錯",
+        "改完尺寸馬上驗截面",
+        "每次等一秒多，跑二十輪就拖慢整條管線",
+        "還會把上下文塞爆"
+      ],
+      "spoken_paragraph": "你會想，差一秒多有這麼嚴重嗎？對人手點滑鼠還好，換成AI Agent就完全不同了！Agent寫三D最靠高頻試錯，改完尺寸馬上驗截面，每次等一秒多，跑二十輪就拖慢整條管線，還會把上下文塞爆。",
+      "visual_title": "差 1 秒為何拖垮 Agent",
+      "visual_subtitle": "高頻試錯改尺寸驗截面，累積延遲直接塞爆上下文",
+      "badge_text": "20 輪試錯累積延遲",
+      "nodes": [
+        {
+          "label": "高頻改尺寸",
+          "sub": "Agent 靠反覆微調參數逼近規格",
+          "tag": "步驟 1",
+          "metric": "20 輪迭代",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "即時驗截面",
+          "sub": "每次修改完立刻檢查剖面輪廓",
+          "tag": "步驟 2",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "管線累積延遲",
+          "sub": "單次慢一秒在多輪執行下成倍放大",
+          "tag": "痛點",
+          "metric": "1.3 秒/輪",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "上下文過載",
+          "sub": "冗長重試與日誌快速塞爆視窗額度",
+          "tag": "風險",
+          "metric": "Context 滿載",
+          "icon": "database",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "高頻試錯怕延遲",
+      "callout_body": "每輪等 1 秒多跑 20 輪，管線變慢還會塞爆上下文。",
+      "code_lines": [
+        "# Loop x20: edit params -> eval -> section check",
+        "# 1,306.8 ms x 20 = 26.1s+ wait overhead"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_04",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "app_squircles_strikethrough",
+      "voice_style": "warning",
+      "clauses": [
+        "這也是我看到 Sculta 在",
+        "GitHub 衝上 37,919 顆星",
+        "2,915 個 Fork 就立刻實測的原因",
+        "它最新 v0.5.1 版剛發",
+        "執行檔才 1.2 MB",
+        "卻專為取代無頭 Blender 而生",
+        "輕量到有點離譜"
+      ],
+      "spoken_clauses": [
+        "這也是我看到Sculta在",
+        "GitHub衝上三萬七千九百一十九顆星",
+        "兩千九百一十五個Fork就立刻實測的原因",
+        "它最新零點五點一版剛發",
+        "執行檔才一點二MB",
+        "卻專為取代無頭Blender而生",
+        "輕量到有點離譜"
+      ],
+      "spoken_paragraph": "這也是我看到Sculta在GitHub衝上三萬七千九百一十九顆星、兩千九百一十五個Fork就立刻實測的原因！它最新零點五點一版剛發，執行檔才一點二MB，卻專為取代無頭Blender而生，輕量到有點離譜。",
+      "visual_title": "Sculta 爆紅與輕量體積",
+      "visual_subtitle": "37,919 顆星、執行檔僅 1.2 MB，專為取代無頭 Blender",
+      "badge_text": "v0.5.1 | 37,919 ★",
+      "nodes": [
+        {
+          "label": "GitHub 熱度",
+          "sub": "開源社群高度關注的 Rust 建模新星",
+          "tag": "社群",
+          "metric": "37,919 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "開發者分支",
+          "sub": "衍生大量行動端與自動化實驗專案",
+          "tag": "生態",
+          "metric": "2,915 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "v0.5.1 正式版",
+          "sub": "最新釋出版本原生支援 Agent 管線",
+          "tag": "版本",
+          "metric": "2026-12-25",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "1.2 MB 執行檔",
+          "sub": "純原生二進位檔專為取代肥大引擎",
+          "tag": "體積",
+          "metric": "1.2 MB",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "1.2 MB 輕量替代",
+      "callout_body": "單一 1.2 MB 執行檔直指無頭 Blender，開源熱度極高。",
+      "code_lines": [
+        "# repo: wrong-nebula/sculta (v0.5.1)",
+        "# binary: 1.2 MB | 37,919 Stars | 2,915 Forks"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_05",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "以前我拿 Claude Code 接無頭 Blender",
+        "光搞定 Python 跟 bpy 環境就能耗掉半下午",
+        "好不容易跑起來",
+        "模型卻常破洞或沒封閉",
+        "AI 又沒眼睛看畫面",
+        "最後還是得手動開檔修",
+        "整套自動化直接破功"
+      ],
+      "spoken_clauses": [
+        "以前我拿Claude Code接無頭Blender",
+        "光搞定Python跟bpy環境就能耗掉半下午",
+        "好不容易跑起來",
+        "模型卻常破洞或沒封閉",
+        "AI又沒眼睛看畫面",
+        "最後還是得手動開檔修",
+        "整套自動化直接破功"
+      ],
+      "spoken_paragraph": "以前我拿Claude Code接無頭Blender，光搞定Python跟bpy環境就能耗掉半下午。好不容易跑起來，模型卻常破洞或沒封閉，AI又沒眼睛看畫面。最後還是得手動開檔修，整套自動化直接破功！",
+      "visual_title": "舊版自動化破功 3 痛點",
+      "visual_subtitle": "Python 與 bpy 環境難配，模型破洞還得人工開檔補救",
+      "badge_text": "Claude Code + bpy ",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "負責寫建模腳本卻被底層環境拖累",
+          "tag": "主控",
+          "metric": "1 ★",
+          "icon": "claude",
+          "trend": "neutral"
+        },
+        {
+          "label": "Python 與 bpy",
+          "sub": "版本相依與路徑配置常耗掉半下午",
+          "tag": "卡點 1",
+          "metric": "0 ★",
+          "icon": "python",
+          "trend": "down"
+        },
+        {
+          "label": "模型破洞風險",
+          "sub": "未封閉網格無法直接送進切片列印",
+          "tag": "卡點 2",
+          "metric": "37,919 ★",
+          "icon": "shield",
+          "trend": "down"
+        },
+        {
+          "label": "人工開檔修模",
+          "sub": "AI 沒眼睛看畫面最後還是手動收尾",
+          "tag": "破功",
+          "metric": "2,915 Forks",
+          "icon": "users",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "缺驗收就會破功",
+      "callout_body": "環境設定耗半天，AI 看不見破洞只能手動開檔修。",
+      "code_lines": [
+        "pip install bpy  # heavy Python dependency setup",
+        "# Non-manifold mesh -> manual GUI repair needed"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_06",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "所以我這集不講空泛概念",
+        "直接帶你做一個真實工作案例",
+        "幫客製化 3D 列印工作室打造自動出模流程",
+        "只要客戶輸入尺寸規格",
+        "就讓 Agent 呼叫",
+        "Sculta 批次生成帶孔法蘭零件",
+        "順手驗完截面跟流形再交貨"
+      ],
+      "spoken_clauses": [
+        "所以我這集不講空泛概念",
+        "直接帶你做一個真實工作案例",
+        "幫客製化三D列印工作室打造自動出模流程",
+        "只要客戶輸入尺寸規格",
+        "就讓Agent呼叫",
+        "Sculta批次生成帶孔法蘭零件",
+        "順手驗完截面跟流形再交貨"
+      ],
+      "spoken_paragraph": "所以我這集不講空泛概念，直接帶你做一個真實工作案例：幫客製化三D列印工作室打造自動出模流程。只要客戶輸入尺寸規格，就讓Agent呼叫Sculta批次生成帶孔法蘭零件，順手驗完截面跟流形再交貨！",
+      "visual_title": "實戰：3D 列印自動出模",
+      "visual_subtitle": "客戶給規格，Agent 呼叫 Sculta 生成法蘭並驗收交貨",
+      "badge_text": "客製帶孔法蘭自動管線",
+      "nodes": [
+        {
+          "label": "客戶尺寸規格",
+          "sub": "輸入長寬厚與中心貫穿孔半徑參數",
+          "tag": "輸入",
+          "metric": "0 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "Agent 自動排程",
+          "sub": "讀取規格自動轉寫腳本並呼叫引擎",
+          "tag": "調度",
+          "metric": "37,919 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "批次法蘭建模",
+          "sub": "快速產出帶孔機械法蘭實體模型",
+          "tag": "建模",
+          "metric": "3.9 ms",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "截面流形驗收",
+          "sub": "雙重確認無破洞與貫穿孔再交貨",
+          "tag": "品管",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "規格到交貨一條龍",
+      "callout_body": "輸入尺寸即批次出模，驗完截面與流形直接交付。",
+      "code_lines": [
+        "# Spec: L=4, W=2, T=0.4, Center Hole R=0.5",
+        "# Flow: Spec -> Agent -> Sculta -> Verify -> GLB"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_07",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "等一下先拆解 Sculta 底層架構",
+        "讓你白話看懂它為何這麼快",
+        "接著從零編譯安裝",
+        "手把手產出第 1 個法蘭 GLB",
+        "後面還會講 Agent 的 4 大基本功",
+        "MCP 排程、成本分工",
+        "以及新手常踩的 3 個雷"
+      ],
+      "spoken_clauses": [
+        "等一下先拆解Sculta底層架構",
+        "讓你白話看懂它為何這麼快",
+        "接著從零編譯安裝",
+        "手把手產出第一個法蘭GLB",
+        "後面還會講Agent的四大基本功",
+        "MCP排程、成本分工",
+        "以及新手常踩的三個雷"
+      ],
+      "spoken_paragraph": "等一下先拆解Sculta底層架構，讓你白話看懂它為何這麼快。接著從零編譯安裝，手把手產出第一個法蘭GLB。後面還會講Agent的四大基本功、MCP排程、成本分工，以及新手常踩的三個雷！",
+      "visual_title": "本集全流程實戰路線圖",
+      "visual_subtitle": "從底層架構、編譯出模，到 MCP 排程與避雷指南",
+      "badge_text": "4 大模組完整拆解",
+      "nodes": [
+        {
+          "label": "拆解底層架構",
+          "sub": "白話看懂純 Rust 為何快上幾十倍",
+          "tag": "Part 1",
+          "metric": "37,919 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "編譯出模實戰",
+          "sub": "從零建置並產出第一個法蘭 GLB",
+          "tag": "Part 2",
+          "metric": "2,915 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 自動排程",
+          "sub": "掌握 Agent 四大基本功與工具串接",
+          "tag": "Part 3",
+          "metric": "4 工具串接",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "成本與 3 大雷",
+          "sub": "生態分工對比與新手必避三個坑",
+          "tag": "Part 4",
+          "metric": "0 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從原理到上線全覆蓋",
+      "callout_body": "帶你走完架構、編譯、MCP 串接、成本分工與避雷。",
+      "code_lines": [
+        "1. Architecture   2. Compile & First GLB",
+        "3. Agent + MCP    4. Cost Split & 3 Pitfalls"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_08",
+      "chapter_index": 1,
+      "total_chapters": 8,
+      "chapter_title": "AI 建模的真正瓶頸",
+      "layout_type": "agenda_four_steps",
+      "voice_style": "question",
+      "clauses": [
+        "不管你是做工業打樣、開 3D 列印小工作室",
+        "還是純粹想讓 Claude Code",
+        "跨出寫網頁的舒適圈",
+        "這套無介面建模管線都能幫你省下大把時間",
+        "準備好打開終端機了嗎",
+        "別再跟肥大的 GUI 硬碰硬了",
+        "那我們直接開始"
+      ],
+      "spoken_clauses": [
+        "不管你是做工業打樣、開三D列印小工作室",
+        "還是純粹想讓Claude Code",
+        "跨出寫網頁的舒適圈",
+        "這套無介面建模管線都能幫你省下大把時間",
+        "準備好打開終端機了嗎",
+        "別再跟肥大的GUI硬碰硬了",
+        "那我們直接開始"
+      ],
+      "spoken_paragraph": "不管你是做工業打樣、開三D列印小工作室，還是純粹想讓Claude Code跨出寫網頁的舒適圈，這套無介面建模管線都能幫你省下大把時間。準備好打開終端機了嗎？別再跟肥大的GUI硬碰硬了，那我們直接開始！",
+      "visual_title": "無介面 3D 管線適用對象",
+      "visual_subtitle": "告別肥大 GUI，用終端機幫打樣與列印省下大把時間",
+      "badge_text": "適用 3 大實戰族群",
+      "nodes": [
+        {
+          "label": "Sculta 架構解析",
+          "sub": "先用一個生活比喻講透架構差異。開",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Sculta 安裝實戰",
+          "sub": "裝 Sculta 比你想的簡單！先確認本",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent 四大基本",
+          "sub": "很多人把 Sculta 裝好、接上",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        },
+        {
+          "label": "MCP 批次自動化實",
+          "sub": "上一章我們把資料夾邊界和",
+          "tag": "04",
+          "metric": "04",
+          "icon": "robot",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "終端機取代肥大 GUI",
+      "callout_body": "工業打樣、列印接單或跨界玩 Agent 都能直接上手。",
+      "code_lines": [
+        "# Headless 3D Pipeline: Terminal Only",
+        "$ sculta --version"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_09",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "先用一個生活比喻講透架構差異",
+        "開無頭 Blender 幫 AI 建模",
+        "就像你只不過要裁 1 塊木板",
+        "卻得先跑去配電盤把整座大型工廠的",
+        "總電源全打開",
+        "但 Sculta 就像擺在桌上的精準雷射裁切機",
+        "報出尺寸就瞬間出件"
+      ],
+      "spoken_clauses": [
+        "先用一個生活比喻講透架構差異",
+        "開無頭Blender幫AI建模",
+        "就像你只不過要裁一塊木板",
+        "卻得先跑去配電盤把整座大型工廠的",
+        "總電源全打開",
+        "但Sculta就像擺在桌上的精準雷射裁切機",
+        "報出尺寸就瞬間出件"
+      ],
+      "spoken_paragraph": "先用一個生活比喻講透架構差異。開無頭Blender幫AI建模，就像你只不過要裁一塊木板，卻得先跑去配電盤把整座大型工廠的總電源全打開。但Sculta就像擺在桌上的精準雷射裁切機，報出尺寸就瞬間出件！",
+      "visual_title": "工廠總電 vs 桌上雷射機",
+      "visual_subtitle": "用生活比喻看懂無頭 Blender 與 Sculta 的架構落差",
+      "badge_text": "架構重量級對比",
+      "nodes": [
+        {
+          "label": "無頭 Blender",
+          "sub": "裁塊木板卻要開整座工廠總電源",
+          "tag": "重型",
+          "metric": "1,306.8 ms",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "桌上雷射機",
+          "sub": "Sculta 專注幾何裁切隨叫隨用",
+          "tag": "輕型",
+          "metric": "3.9 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "報尺寸即出件",
+          "sub": "輸入規格參數瞬間產出精準零件",
+          "tag": "優勢",
+          "metric": "1 ★",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "架構輕量化",
+          "sub": "甩開沉重歷史包袱專攻 AI 建模",
+          "tag": "本質",
+          "metric": "1.2 MB",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專機專用才夠快",
+      "callout_body": "不必啟動整座大型工廠，報出尺寸就能瞬間精準出件。",
+      "code_lines": [
+        "# Headless Blender: Boot full factory (1,306.8 ms)",
+        "# Sculta Engine:    Desktop laser cutter (3.9 ms)"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_10",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "question",
+      "clauses": [
+        "為什麼它能做到這麼輕",
+        "因為作者拿純 Rust 從頭寫起",
+        "拿掉所有動畫時間軸、材質貼圖跟渲染介面",
+        "只保留幾何計算核心",
+        "結果原生二進位檔壓到 1.2 MB",
+        "甚至連 WASM 網頁版都只有約 2.96 MB",
+        "完全不吃系統負擔"
+      ],
+      "spoken_clauses": [
+        "為什麼它能做到這麼輕",
+        "因為作者拿純Rust從頭寫起",
+        "拿掉所有動畫時間軸、材質貼圖跟渲染介面",
+        "只保留幾何計算核心",
+        "結果原生二進位檔壓到一點二MB",
+        "甚至連WASM網頁版都只有約兩點九六MB",
+        "完全不吃系統負擔"
+      ],
+      "spoken_paragraph": "為什麼它能做到這麼輕？因為作者拿純Rust從頭寫起，拿掉所有動畫時間軸、材質貼圖跟渲染介面，只保留幾何計算核心。結果原生二進位檔壓到一點二MB，甚至連WASM網頁版都只有約兩點九六MB，完全不吃系統負擔！",
+      "visual_title": "純 Rust 幾何核心極致瘦身",
+      "visual_subtitle": "砍掉動畫貼圖與介面，原生檔 1.2 MB、WASM 僅 2.96 MB",
+      "badge_text": "Native 1.2 MB | WA",
+      "nodes": [
+        {
+          "label": "純 Rust 重寫",
+          "sub": "免除外部執行期直接編譯原生碼",
+          "tag": "語言",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "移除視覺包袱",
+          "sub": "砍掉動畫時間軸材質貼圖與介面",
+          "tag": "瘦身",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "原生執行檔",
+          "sub": "本機命令列工具體積壓到極致小",
+          "tag": "Native",
+          "metric": "1.2 MB",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "WASM 網頁版",
+          "sub": "編譯成網頁模組同樣不吃系統資源",
+          "tag": "Web",
+          "metric": "~2.96 MB",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "只留幾何計算核心",
+      "callout_body": "純 Rust 零肥大介面，原生與網頁版都輕到不吃資源。",
+      "code_lines": [
+        "# Pure Rust: NO timeline, textures, or render GUI",
+        "# Native binary: 1.2 MB | WASM build: ~2.96 MB"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_11",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "這可不是紙上談兵",
+        "GitHub 上已經有人做 Sculta-iOS-POC",
+        "把引擎塞進 iPhone 完全離線算 3D 跟報告",
+        "還有人包進 Android App",
+        "甚至拿來設計木造涼亭",
+        "移植能力強到誇張"
+      ],
+      "spoken_clauses": [
+        "這可不是紙上談兵",
+        "GitHub上已經有人做Sculta iOS POC",
+        "把引擎塞進iPhone完全離線算三D跟報告",
+        "還有人包進Android App",
+        "甚至拿來設計木造涼亭",
+        "移植能力強到誇張"
+      ],
+      "spoken_paragraph": "這可不是紙上談兵！GitHub上已經有人做Sculta iOS POC，把引擎塞進iPhone完全離線算三D跟報告。還有人包進Android App，甚至拿來設計木造涼亭，移植能力強到誇張！",
+      "visual_title": "跨平台實證：手機離線算模",
+      "visual_subtitle": "已有 iOS 離線 App、Android 工具與木造涼亭開源專案",
+      "badge_text": "3 大開源生態實證",
+      "nodes": [
+        {
+          "label": "iOS 離線實作",
+          "sub": "Sculta-iOS-POC 在手機離線算 3D",
+          "tag": "SwiftUI",
+          "metric": "1 ★",
+          "icon": "apple",
+          "trend": "up"
+        },
+        {
+          "label": "Android 工作室",
+          "sub": "Sculta Studio 內建 213 物件庫",
+          "tag": "WebView",
+          "metric": "v1.5.0",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "木造涼亭設計",
+          "sub": "整合約束求解器自動出施工文件",
+          "tag": "應用",
+          "metric": "37,919 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "極高可移植性",
+          "sub": "純 Rust 加 WASM 隨處皆可嵌入",
+          "tag": "優勢",
+          "metric": "2,915 Forks",
+          "icon": "globe",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極強跨端移植力",
+      "callout_body": "從 iPhone、Android 到木造建築設計都能直接嵌入運算。",
+      "code_lines": [
+        "ScultaEngine.swift (@MainActor) -> WKWebView",
+        "await engine.run(script)  # Offline 3D + Report"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_12",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "接著看它最關鍵的 B-rep 建模核心",
+        "傳統遊戲網格像拿幾千片",
+        "三角形紙板去貼出空心模型",
+        "一裁切就容易碎邊",
+        "B-rep 則像精準的實體加工圖紙",
+        "直接記錄每個平面、孔洞跟邊界的數學定義",
+        "拿來做機械件跟 3D 列印準度才夠"
+      ],
+      "spoken_clauses": [
+        "接著看它最關鍵的B-rep建模核心",
+        "傳統遊戲網格像拿幾千片",
+        "三角形紙板去貼出空心模型",
+        "一裁切就容易碎邊",
+        "B-rep則像精準的實體加工圖紙",
+        "直接記錄每個平面、孔洞跟邊界的數學定義",
+        "拿來做機械件跟三D列印準度才夠"
+      ],
+      "spoken_paragraph": "接著看它最關鍵的B-rep建模核心。傳統遊戲網格像拿幾千片三角形紙板去貼出空心模型，一裁切就容易碎邊。B-rep則像精準的實體加工圖紙，直接記錄每個平面、孔洞跟邊界的數學定義，拿來做機械件跟三D列印準度才夠！",
+      "visual_title": "B-rep 實體 vs 遊戲網格",
+      "visual_subtitle": "用數學定義記錄平面與孔洞，裁切不碎邊精度達工業級",
+      "badge_text": "B-rep 精準實體核心",
+      "nodes": [
+        {
+          "label": "傳統遊戲網格",
+          "sub": "幾千片三角形拼貼一裁切就碎邊",
+          "tag": "舊方案",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "B-rep 核心",
+          "sub": "直接記錄平面孔洞與邊界數學式",
+          "tag": "新核心",
+          "metric": "37,919 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "實體加工圖紙",
+          "sub": "布林運算邊界乾淨利落不留碎面",
+          "tag": "比喻",
+          "metric": "2,915 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "機械與 3D 列印",
+          "sub": "滿足真實加工公差與結構緊配需求",
+          "tag": "場景",
+          "metric": "2 ★",
+          "icon": "render",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "機械列印必備 B-rep",
+      "callout_body": "數學邊界定義不怕布林碎邊，做機械件與列印才夠準。",
+      "code_lines": [
+        "# Mesh: triangle paper shells -> brittle cuts",
+        "# B-rep: exact planes, holes & math boundaries"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_13",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "question",
+      "clauses": [
+        "那 AI 怎麼跟這臺雷射裁切機溝通",
+        "靠的就是 Sculta 獨家的管道語法",
+        "它超像工廠輸送帶：你先放 1 塊方塊毛坯進去",
+        "用一條直線符號接上挖孔指令",
+        "下一步直接切剖面驗收",
+        "整段腳本簡短乾淨",
+        "LLM 寫起來幾乎不會拼錯"
+      ],
+      "spoken_clauses": [
+        "那AI怎麼跟這臺雷射裁切機溝通",
+        "靠的就是Sculta獨家的管道語法",
+        "它超像工廠輸送帶：你先放一塊方塊毛坯進去",
+        "用一條直線符號接上挖孔指令",
+        "下一步直接切剖面驗收",
+        "整段腳本簡短乾淨",
+        "LLM寫起來幾乎不會拼錯"
+      ],
+      "spoken_paragraph": "那AI怎麼跟這臺雷射裁切機溝通？靠的就是Sculta獨家的管道語法！它超像工廠輸送帶：你先放一塊方塊毛坯進去，用一條直線符號接上挖孔指令，下一步直接切剖面驗收。整段腳本簡短乾淨，LLM寫起來幾乎不會拼錯！",
+      "visual_title": "輸送帶式 Sculta 管道語法",
+      "visual_subtitle": "放毛坯、接管挖孔、切剖面一氣呵成，LLM 寫起來不翻車",
+      "badge_text": "Sculta-Pipe 精簡語法",
+      "nodes": [
+        {
+          "label": "方塊毛坯起點",
+          "sub": "先放進基礎外框實體當輸送帶起點",
+          "tag": "步驟 1",
+          "metric": "box(4,2,0.4)",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "管道符號串接",
+          "sub": "直線符號直覺串連布林挖孔指令",
+          "tag": "語法",
+          "metric": "2,915 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "剖面即時驗收",
+          "sub": "尾端直接橫切確認孔洞貫穿結果",
+          "tag": "步驟 3",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "對 LLM 極友善",
+          "sub": "腳本簡短乾淨 AI 撰寫幾乎不拼錯",
+          "tag": "優勢",
+          "metric": "0 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "簡短乾淨防 AI 拼錯",
+      "callout_body": "用管道符號串起建模步驟，大幅降低 LLM 語法錯誤。",
+      "code_lines": [
+        "flange = box(4, 2, 0.4)",
+        "  | cut(cyl(0.5, 1))",
+        "section(flange, 0.0)"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_14",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "question",
+      "clauses": [
+        "更棒的是它內建流形跟體積檢查",
+        "什麼是流形，白話講就是你的 3D",
+        "模型得像一隻完全不漏水的保溫瓶",
+        "表面不能有破洞、薄片或自己穿過自己",
+        "如果沒過流形檢查",
+        "切片軟體根本印不出來",
+        "Sculta 跑完會直接吐報告警告"
+      ],
+      "spoken_clauses": [
+        "更棒的是它內建流形跟體積檢查",
+        "什麼是流形，白話講就是你的三D",
+        "模型得像一隻完全不漏水的保溫瓶",
+        "表面不能有破洞、薄片或自己穿過自己",
+        "如果沒過流形檢查",
+        "切片軟體根本印不出來",
+        "Sculta跑完會直接吐報告警告"
+      ],
+      "spoken_paragraph": "更棒的是它內建流形跟體積檢查。什麼是流形？白話講就是你的三D模型得像一隻完全不漏水的保溫瓶，表面不能有破洞、薄片或自己穿過自己。如果沒過流形檢查，切片軟體根本印不出來，Sculta跑完會直接吐報告警告！",
+      "visual_title": "內建流形與體積自動品管",
+      "visual_subtitle": "模型必須像不漏水保溫瓶，破洞穿模立刻吐報告警告",
+      "badge_text": "Manifold / Volume ",
+      "nodes": [
+        {
+          "label": "不漏水保溫瓶",
+          "sub": "表面完全封閉無破洞薄片才算流形",
+          "tag": "比喻",
+          "metric": "2,915 Forks",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "流形破面檢查",
+          "sub": "自動偵測穿模破洞並立刻發出警告",
+          "tag": "品管 1",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "實體體積核算",
+          "sub": "同步回傳準確體積輔助估算耗材量",
+          "tag": "品管 2",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "切片列印保障",
+          "sub": "過關才交貨確保切片軟體順利開印",
+          "tag": "結果",
+          "metric": "1 ★",
+          "icon": "render",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "防破洞自動把關",
+      "callout_body": "不合流形切片軟體就印不出，Sculta 跑完直接給警告。",
+      "code_lines": [
+        "# Sculta Manifold & Volume Report",
+        "# watertight: true | manifold: PASS | errors: 0"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_15",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "question",
+      "clauses": [
+        "那 Agent 怎麼自動讀寫這些資料",
+        "關鍵就在 Sculta 原生附帶的",
+        "4 工具 MCP 伺服器",
+        "你可以把 MCP 想成機檯面板上的 4 顆專用按鈕",
+        "送腳本、查截面、讀流形報告、匯出 GLB",
+        "通通標準化，不用再硬湊命令列"
+      ],
+      "spoken_clauses": [
+        "那Agent怎麼自動讀寫這些資料",
+        "關鍵就在Sculta原生附帶的",
+        "四工具MCP伺服器",
+        "你可以把MCP想成機檯面板上的四顆專用按鈕",
+        "送腳本、查截面、讀流形報告、匯出GLB",
+        "通通標準化，不用再硬湊命令列"
+      ],
+      "spoken_paragraph": "那Agent怎麼自動讀寫這些資料？關鍵就在Sculta原生附帶的四工具MCP伺服器。你可以把MCP想成機檯面板上的四顆專用按鈕：送腳本、查截面、讀流形報告、匯出GLB，通通標準化，不用再硬湊命令列！",
+      "visual_title": "原生 4 工具 MCP 伺服器",
+      "visual_subtitle": "像機檯面板 4 顆專用按鈕，徹底標準化 Agent 建模操作",
+      "badge_text": "原生 4-Tool MCP Serv",
+      "nodes": [
+        {
+          "label": "送出建模腳本",
+          "sub": "把管道語法直接送進幾何引擎執行",
+          "tag": "按鈕 1",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "查詢剖面數據",
+          "sub": "讀取指定高度輪廓確認孔位尺寸",
+          "tag": "按鈕 2",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "讀取流形報告",
+          "sub": "自動回傳封閉狀態與實體體積數值",
+          "tag": "按鈕 3",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "標準匯出 GLB",
+          "sub": "一鍵轉存標準 3D 檔免硬湊命令列",
+          "tag": "按鈕 4",
+          "metric": "Export",
+          "icon": "render",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "標準化免湊指令",
+      "callout_body": "送腳本、查截面、讀報告到匯出 GLB 全走 MCP 介面。",
+      "code_lines": [
+        "# Sculta 4-tool MCP Server:",
+        "# eval_script | section | manifold_report | export_glb"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_16",
+      "chapter_index": 2,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 架構解析",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "explainer",
+      "clauses": [
+        "這 3 塊一拼起來你就懂了",
+        "15.3 ms 極速運算配流形回報",
+        "等於幫 AI 建好自動品管",
+        "模型歪了它自己抓自己修",
+        "完全不用人盯場",
+        "架構看懂了，接下來進終端機",
+        "直接把 Sculta 編譯起來實作"
+      ],
+      "spoken_clauses": [
+        "這三塊一拼起來你就懂了",
+        "十五點三ms極速運算配流形回報",
+        "等於幫AI建好自動品管",
+        "模型歪了它自己抓自己修",
+        "完全不用人盯場",
+        "架構看懂了，接下來進終端機",
+        "直接把Sculta編譯起來實作"
+      ],
+      "spoken_paragraph": "這三塊一拼起來你就懂了：十五點三ms極速運算配流形回報，等於幫AI建好自動品管！模型歪了它自己抓自己修，完全不用人盯場。架構看懂了，接下來進終端機，直接把Sculta編譯起來實作！",
+      "visual_title": "速度加品管：AI 自修閉環",
+      "visual_subtitle": "15.3 ms 極速計算搭流形回報，模型歪了 AI 自己抓自己修",
+      "badge_text": "免人盯場自動閉環",
+      "nodes": [
+        {
+          "label": "15.3 ms 運算",
+          "sub": "極速回饋讓多輪修正幾乎沒有等待",
+          "tag": "拼圖 1",
+          "metric": "快 77×–89×",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "流形自動回報",
+          "sub": "程式化輸出品管結果免靠人眼目測",
+          "tag": "拼圖 2",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "AI 自抓自修",
+          "sub": "模型歪斜或破洞自動發現並修正",
+          "tag": "拼圖 3",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "進入終端實作",
+          "sub": "架構看懂後立刻動手編譯安裝引擎",
+          "tag": "下一步",
+          "metric": "37,919 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打造 AI 自動品管",
+      "callout_body": "極速運算配流形警告，出錯立刻重算，接著進終端機實作。",
+      "code_lines": [
+        "# Closed Loop: Write -> 15.3ms Eval -> Report -> Fix",
+        "# Next step: Build Sculta locally in terminal"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 0,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Sculta, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_17",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "hook",
+      "clauses": [
+        "裝 Sculta 比你想的簡單",
+        "先確認本機有 Rust",
+        "把 wrong-nebula 的",
+        "sculta 儲存庫 git clone 下來",
+        "再輸入 cd sculta 切進資料夾",
+        "連環境設定都不用碰，30 秒就備妥"
+      ],
+      "spoken_clauses": [
+        "裝Sculta比你想的簡單",
+        "先確認本機有Rust",
+        "把wrong nebula的",
+        "sculta儲存庫git clone下來",
+        "再輸入cd sculta切進資料夾",
+        "連環境設定都不用碰，三十秒就備妥"
+      ],
+      "spoken_paragraph": "裝Sculta比你想的簡單！先確認本機有Rust，把wrong nebula的sculta儲存庫git clone下來，再輸入cd sculta切進資料夾，連環境設定都不用碰。三十秒就備妥！",
+      "visual_title": "30 秒拉取 Sculta 原始碼",
+      "visual_subtitle": "只要本機有 Rust，clone 進資料夾免調環境即備妥",
+      "badge_text": "零環境設定 | 30 秒搞定",
+      "nodes": [
+        {
+          "label": "確認 Rust 環境",
+          "sub": "本機備妥 Rust 工具鏈即可開始建置",
+          "tag": "步驟 1",
+          "metric": "1 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "git clone 下載",
+          "sub": "拉取 wrong-nebula 官方開源儲存庫",
+          "tag": "步驟 2",
+          "metric": "0 ★",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "切進專案目錄",
+          "sub": "執行 cd sculta 免碰環境設定即備妥",
+          "tag": "步驟 3",
+          "metric": "30 秒備妥",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三步驟備妥原始碼",
+      "callout_body": "免配 Python 虛擬環境，git clone 切進目錄就能建置。",
+      "code_lines": [
+        "git clone https://github.com/wrong-nebula/sculta.git",
+        "cd sculta"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_18",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "explainer",
+      "clauses": [
+        "接著下 cargo build --release 編譯正式版",
+        "首次建置大概等幾十秒",
+        "跑完去 release 資料夾看",
+        "整顆執行檔真的就 1.2 MB 左右",
+        "沒有複雜相依套件",
+        "不用裝肥大引擎",
+        "這瞬間真的超清爽"
+      ],
+      "spoken_clauses": [
+        "接著下cargo build，release編譯正式版",
+        "首次建置大概等幾十秒",
+        "跑完去release資料夾看",
+        "整顆執行檔真的就一點二MB左右",
+        "沒有複雜相依套件",
+        "不用裝肥大引擎",
+        "這瞬間真的超清爽"
+      ],
+      "spoken_paragraph": "接著下cargo build，release編譯正式版。首次建置大概等幾十秒，跑完去release資料夾看，整顆執行檔真的就一點二MB左右！沒有複雜相依套件，不用裝肥大引擎，這瞬間真的超清爽！",
+      "visual_title": "一鍵編譯 1.2 MB 正式版",
+      "visual_subtitle": "執行 cargo build --release，無複雜相依幾十秒出檔",
+      "badge_text": "Release 單檔 ~1.2 MB",
+      "nodes": [
+        {
+          "label": "編譯正式版本",
+          "sub": "啟用 Release 最佳化建置原生檔",
+          "tag": "指令",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "幾十秒建置完",
+          "sub": "首次編譯快速跑完過程不拖泥帶水",
+          "tag": "耗時",
+          "metric": "37,919 ★",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "1.2 MB 單檔",
+          "sub": "無複雜相依套件也不用裝肥大引擎",
+          "tag": "產出",
+          "metric": "1.2 MB",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "極致清爽單一執行檔",
+      "callout_body": "首次建置等幾十秒，不用裝肥大引擎就能直接開工。",
+      "code_lines": [
+        "cargo build --release",
+        "ls -lh target/release/sculta  # ~1.2 MB"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_19",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "工具裝好了",
+        "馬上進我們這集的客製 3D 列印工作室實戰",
+        "假設今天接到一張客戶急單",
+        "要印一批客製化的帶孔法蘭零件",
+        "外框長 4、寬 2、厚 0.4",
+        "正中央要精準挖出半徑 0.5 的貫穿圓孔",
+        "拿來鎖緊管線接頭"
+      ],
+      "spoken_clauses": [
+        "工具裝好了",
+        "馬上進我們這集的客製三D列印工作室實戰",
+        "假設今天接到一張客戶急單",
+        "要印一批客製化的帶孔法蘭零件",
+        "外框長四、寬兩、厚零點四",
+        "正中央要精準挖出半徑零點五的貫穿圓孔",
+        "拿來鎖緊管線接頭"
+      ],
+      "spoken_paragraph": "工具裝好了，馬上進我們這集的客製三D列印工作室實戰！假設今天接到一張客戶急單，要印一批客製化的帶孔法蘭零件，外框長四、寬兩、厚零點四，正中央要精準挖出半徑零點五的貫穿圓孔，拿來鎖緊管線接頭。",
+      "visual_title": "客戶急單：帶孔法蘭規格",
+      "visual_subtitle": "外框 4 × 2 × 0.4，正中央精準挖出半徑 0.5 貫穿圓孔",
+      "badge_text": "管線接頭法蘭零件急單",
+      "nodes": [
+        {
+          "label": "外框毛坯尺寸",
+          "sub": "法蘭基底長 4、寬 2、厚度 0.4",
+          "tag": "外框",
+          "metric": "4 × 2 × 0.4",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "中心貫穿圓孔",
+          "sub": "正中央精準開出半徑 0.5 貫穿孔",
+          "tag": "開孔",
+          "metric": "R = 0.5",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "管線接頭用途",
+          "sub": "用於鎖緊管線接頭對精度要求極高",
+          "tag": "用途",
+          "metric": "2 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "3D 列印急單",
+          "sub": "客製化工作室批次趕工急需自動出模",
+          "tag": "場景",
+          "metric": "0 Forks",
+          "icon": "render",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "明確量化加工參數",
+      "callout_body": "長 4 寬 2 厚 0.4 配中心孔半徑 0.5，規格一目瞭然。",
+      "code_lines": [
+        "# Order: Custom Pipe Flange",
+        "# Box: 4 x 2 x 0.4 | Center Through-Hole: R=0.5"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_20",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "以前寫 Blender 腳本做布林挖孔少說 20 行",
+        "Sculta 只要 2 行",
+        "先寫 flange = box(4",
+        "2，0.4) 建出毛坯板",
+        "再用管道接 cut(cyl(0.5",
+        "1))，一刀精準挖出中心孔"
+      ],
+      "spoken_clauses": [
+        "以前寫Blender腳本做布林挖孔少說二十行",
+        "Sculta只要兩行",
+        "先寫flange = box四",
+        "兩，零點四建出毛坯板",
+        "再用管道接cut cyl零點五",
+        "一，一刀精準挖出中心孔"
+      ],
+      "spoken_paragraph": "以前寫Blender腳本做布林挖孔少說二十行，Sculta只要兩行！先寫flange = box四兩零點四建出毛坯板，再用管道接cut cyl零點五，一，一刀精準挖出中心孔！",
+      "visual_title": "2 行程式碼搞定布林挖孔",
+      "visual_subtitle": "取代 Blender 20 行冗長腳本，管道串接一刀挖出中心孔",
+      "badge_text": "20 行縮減成 2 行",
+      "nodes": [
+        {
+          "label": "建立毛坯方塊",
+          "sub": "一行建出法蘭外框長寬高實體模型",
+          "tag": "第 1",
+          "metric": "box(4,2,0.4)",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "管道布林裁切",
+          "sub": "用管道符直接串連圓柱體裁切運算",
+          "tag": "第 2",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "圓柱孔洞參數",
+          "sub": "半徑 0.5 高 1 確保徹底貫穿板材",
+          "tag": "參數",
+          "metric": "cyl(0.5, 1)",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "精簡度大躍進",
+          "sub": "告別過去 Blender 二十行繁瑣腳本",
+          "tag": "對比",
+          "metric": "20行 -> 2行",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "兩行寫完精準挖孔",
+      "callout_body": "建出毛坯板直接管道接圓柱裁切，簡潔到幾乎零出錯。",
+      "code_lines": [
+        "flange = box(4, 2, 0.4)",
+        "  | cut(cyl(0.5, 1))"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_21",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "畫完別急著印，怎麼確認孔有貫穿、沒殘留內壁",
+        "只要加 1 行 section(flange",
+        "0.0) 在高度 0.0 橫切剖面",
+        "Sculta 會馬上吐出外框跟內孔輪廓數據",
+        "不用開視窗也能 100% 驗收"
+      ],
+      "spoken_clauses": [
+        "畫完別急著印，怎麼確認孔有貫穿、沒殘留內壁",
+        "只要加一行section flange",
+        "零點零在高度零點零橫切剖面",
+        "Sculta會馬上吐出外框跟內孔輪廓數據",
+        "不用開視窗也能百分之一百驗收"
+      ],
+      "spoken_paragraph": "畫完別急著印，怎麼確認孔有貫穿、沒殘留內壁？只要加一行section flange，零點零在高度零點零橫切剖面！Sculta會馬上吐出外框跟內孔輪廓數據，不用開視窗也能百分之一百驗收。",
+      "visual_title": "免開視窗：1 行剖面驗收",
+      "visual_subtitle": "高度 0.0 橫切讀取外框與內孔輪廓，確認完全貫穿",
+      "badge_text": "section(flange, 0.",
+      "nodes": [
+        {
+          "label": "高度 0.0 橫切",
+          "sub": "在法蘭正中高度橫切取得斷面幾何",
+          "tag": "指令",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "驗證貫穿狀態",
+          "sub": "確認圓孔徹底貫穿且沒有殘留內壁",
+          "tag": "檢查 1",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "輪廓數據回傳",
+          "sub": "立刻吐出外框與內孔精準幾何輪廓",
+          "tag": "檢查 2",
+          "metric": "100% 量化",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "免開預覽視窗",
+          "sub": "不用開圖形介面就能完成百分百驗收",
+          "tag": "優勢",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "數據取代肉眼檢查",
+      "callout_body": "橫切回傳內外輪廓座標，不開預覽視窗也能百分百驗收。",
+      "code_lines": [
+        "section(flange, 0.0)",
+        "# Returns outer box & inner hole contour data"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_22",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "確認截面沒問題後",
+        "直接用 Sculta CLI",
+        "把這個法蘭匯出成標準 GLB 檔",
+        "同時印出流形狀態跟體積數據",
+        "我自己按 Enter 實測那刻真的有嚇到",
+        "眨個眼還沒反應過來",
+        "3.9 ms 檔案就躺在資料夾裡，完全無破面"
+      ],
+      "spoken_clauses": [
+        "確認截面沒問題後",
+        "直接用Sculta CLI",
+        "把這個法蘭匯出成標準GLB檔",
+        "同時印出流形狀態跟體積數據",
+        "我自己按Enter實測那刻真的有嚇到",
+        "眨個眼還沒反應過來",
+        "三點九ms檔案就躺在資料夾裡，完全無破面"
+      ],
+      "spoken_paragraph": "確認截面沒問題後，直接用Sculta CLI把這個法蘭匯出成標準GLB檔，同時印出流形狀態跟體積數據。我自己按Enter實測那刻真的有嚇到，眨個眼還沒反應過來，三點九ms檔案就躺在資料夾裡，完全無破面！",
+      "visual_title": "3.9 ms 匯出無破面 GLB",
+      "visual_subtitle": "CLI 一鍵轉出標準 3D 檔並附流形體積報告，眨眼完工",
+      "badge_text": "實測耗時 3.9 ms | 無破面",
+      "nodes": [
+        {
+          "label": "Sculta CLI",
+          "sub": "終端機按下 Enter 直接跑完並匯出",
+          "tag": "工具",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "標準 GLB 產出",
+          "sub": "通用 3D 模型檔立刻躺在資料夾裡",
+          "tag": "格式",
+          "metric": "1 ★",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "流形體積報告",
+          "sub": "同步印出封閉狀態與體積確認無破面",
+          "tag": "品管",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "3.9 ms 極速",
+          "sub": "眨眼還沒反應過來整批出模就完工",
+          "tag": "實測",
+          "metric": "3.9 ms",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "眨眼完成品管出檔",
+      "callout_body": "按完 Enter 僅 3.9 ms 就生成標準 GLB，流形與體積同步過關。",
+      "code_lines": [
+        "sculta flange.sc --export flange.glb --report",
+        "# Done in 3.9 ms | manifold: OK | file: flange.glb"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_23",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "我還特地把匯出來的 GLB",
+        "丟進 3D 列印切片軟體做交叉驗證",
+        "結果外徑、厚度、中心孔壁全部乾乾淨淨",
+        "體積跟手算完全對得上",
+        "這代表我們已經打通從純文",
+        "字腳本到可列印實體模型的",
+        "最短路徑，完全沒開過任何繪圖視窗"
+      ],
+      "spoken_clauses": [
+        "我還特地把匯出來的GLB",
+        "丟進三D列印切片軟體做交叉驗證",
+        "結果外徑、厚度、中心孔壁全部乾乾淨淨",
+        "體積跟手算完全對得上",
+        "這代表我們已經打通從純文",
+        "字腳本到可列印實體模型的",
+        "最短路徑，完全沒開過任何繪圖視窗"
+      ],
+      "spoken_paragraph": "我還特地把匯出來的GLB丟進三D列印切片軟體做交叉驗證。結果外徑、厚度、中心孔壁全部乾乾淨淨，體積跟手算完全對得上！這代表我們已經打通從純文字腳本到可列印實體模型的最短路徑，完全沒開過任何繪圖視窗。",
+      "visual_title": "切片軟體實測驗證 GLB 實體",
+      "visual_subtitle": "純文字腳本直出可列印模型，零視窗操作",
+      "badge_text": "體積與手算 100% 吻合",
+      "nodes": [
+        {
+          "label": "純文字建模",
+          "sub": "用 Sculta 腳本定義法蘭外框與圓孔",
+          "tag": "腳本",
+          "metric": "3 行指令",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "匯出 GLB",
+          "sub": "CLI 無頭模式直接生成實體 3D 模型",
+          "tag": "匯出",
+          "metric": "0 ★",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "切片軟體實測",
+          "sub": "匯入切片軟體檢查外徑厚度與中心孔壁",
+          "tag": "驗證",
+          "metric": "37,919 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "體積交叉核對",
+          "sub": "引擎回報體積與手算數值完全對得上",
+          "tag": "達標",
+          "metric": "誤差 0%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打通最短出模路徑",
+      "callout_body": "外徑、厚度與中心孔壁乾淨無破面，免開繪圖視窗直出實體。",
+      "code_lines": [
+        "flange = box(4, 2, 0.4) | cut(cyl(0.5, 1))",
+        "section(flange, 0.0)",
+        "sculta export flange.sculta -o flange.glb"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_24",
+      "chapter_index": 3,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 安裝實戰",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "question",
+      "clauses": [
+        "做到這裡你已經能手動跑通單顆法蘭了",
+        "但工作室每天要接幾十張不同尺寸的客製單",
+        "總不可能每張都靠人工改數字吧",
+        "下一章我們就把這套流程正式交給 AI Agent",
+        "看看要穩穩自動出模",
+        "哪 4 個基本功絕對不能省"
+      ],
+      "spoken_clauses": [
+        "做到這裡你已經能手動跑通單顆法蘭了",
+        "但工作室每天要接幾十張不同尺寸的客製單",
+        "總不可能每張都靠人工改數字吧",
+        "下一章我們就把這套流程正式交給AI Agent",
+        "看看要穩穩自動出模",
+        "哪四個基本功絕對不能省"
+      ],
+      "spoken_paragraph": "做到這裡你已經能手動跑通單顆法蘭了。但工作室每天要接幾十張不同尺寸的客製單，總不可能每張都靠人工改數字吧？下一章我們就把這套流程正式交給AI Agent，看看要穩穩自動出模，哪四個基本功絕對不能省！",
+      "visual_title": "從單顆手動邁向 Agent 量產",
+      "visual_subtitle": "每天數十張客製單，告別人工逐筆改數字",
+      "badge_text": "預告：Agent 4 大基本功",
+      "nodes": [
+        {
+          "label": "單顆法蘭過關",
+          "sub": "已能透過終端機手動穩定跑出合格模型",
+          "tag": "起點",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "數十張客製單",
+          "sub": "工作室每日尺寸多變難靠人工逐筆修改",
+          "tag": "瓶頸",
+          "metric": "37,919 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "導入 AI Agent",
+          "sub": "先立好 4 個必備基本功再啟動自動出模",
+          "tag": "升級",
+          "metric": "4 大基本功",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "手動改參數的極限",
+      "callout_body": "單顆法蘭已跑通，面對每天數十張客製單必須交給 Agent。",
+      "code_lines": [
+        "# 單顆法蘭手動流程已驗證通過",
+        "sculta run flange_single.sculta",
+        "# 下一步：建立 4 大基本功移交 AI Agent"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_25",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "hook",
+      "clauses": [
+        "很多人把 Sculta 裝好、接上 Agent",
+        "下一秒就直接叫它幫我生 10 個法蘭零件",
+        "結果檔案塞滿桌面、尺寸全搞混",
+        "老實說，引擎跑得再快",
+        "如果你沒幫 Agent 設好工作規矩",
+        "它只會用 89 倍的速度幫你製造混亂"
+      ],
+      "spoken_clauses": [
+        "很多人把Sculta裝好、接上Agent",
+        "下一秒就直接叫它幫我生十個法蘭零件",
+        "結果檔案塞滿桌面、尺寸全搞混",
+        "老實說，引擎跑得再快",
+        "如果你沒幫Agent設好工作規矩",
+        "它只會用八十九倍的速度幫你製造混亂"
+      ],
+      "spoken_paragraph": "很多人把Sculta裝好、接上Agent，下一秒就直接叫它幫我生十個法蘭零件。結果檔案塞滿桌面、尺寸全搞混！老實說，引擎跑得再快，如果你沒幫Agent設好工作規矩，它只會用八十九倍的速度幫你製造混亂。",
+      "visual_title": "沒設規矩只會加速製造混亂",
+      "visual_subtitle": "直接下令生 10 顆法蘭，檔案與尺寸全亂套",
+      "badge_text": "89x 速度的雙面刃",
+      "nodes": [
+        {
+          "label": "盲目下達指令",
+          "sub": "剛接上 Agent 就直接要求生成 10 顆零",
+          "tag": "誤區",
+          "metric": "10 顆法蘭",
+          "icon": "claude",
+          "trend": "down"
+        },
+        {
+          "label": "檔案塞滿桌面",
+          "sub": "缺乏路徑規範導致檔案散落與尺寸搞混",
+          "tag": "失控",
+          "metric": "2,915 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "89 倍速失控",
+          "sub": "引擎跑得越快沒有護欄就越快放大錯誤",
+          "tag": "警訊",
+          "metric": "89x 混亂",
+          "icon": "zap",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先立規矩再提速",
+      "callout_body": "幾何引擎快 89 倍，若沒設工作規則只會飛快產出混亂廢檔。",
+      "code_lines": [
+        "User: 幫我直接生成 10 個法蘭零件",
+        "Agent: 已輸出 10 檔至 Desktop/ (尺寸單位混亂)",
+        "Warning: 缺少目錄邊界與模型驗證規則"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_26",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 1 個基本功，先劃死資料夾邊界",
+        "這就像幫加工廠畫好收料區、產線區跟出貨區",
+        "我在專案裡硬性切出 specs 放客戶原始單",
+        "scripts 放建模腳本",
+        "exports 放驗證過的 GLB",
+        "絕不讓 Agent 亂寫到別處"
+      ],
+      "spoken_clauses": [
+        "第一個基本功，先劃死資料夾邊界",
+        "這就像幫加工廠畫好收料區、產線區跟出貨區",
+        "我在專案裡硬性切出specs放客戶原始單",
+        "scripts放建模腳本",
+        "exports放驗證過的GLB",
+        "絕不讓Agent亂寫到別處"
+      ],
+      "spoken_paragraph": "第一個基本功，先劃死資料夾邊界！這就像幫加工廠畫好收料區、產線區跟出貨區。我在專案裡硬性切出specs放客戶原始單、scripts放建模腳本、exports放驗證過的GLB，絕不讓Agent亂寫到別處。",
+      "visual_title": "基本功 1：劃死專案資料夾邊界",
+      "visual_subtitle": "比照加工廠分區，嚴禁 Agent 隨意亂寫檔案",
+      "badge_text": "基本功 1 / 4",
+      "nodes": [
+        {
+          "label": "specs 收料",
+          "sub": "集中存放客戶傳來的原始客製規格單",
+          "tag": "收料區",
+          "metric": "2,915 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "建模腳本區",
+          "sub": "獨立存放 Sculta 參數化建模文字腳本",
+          "tag": "產線區",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "GLB 出貨區",
+          "sub": "只放置通過檢驗的可列印 GLB 成品模型",
+          "tag": "出貨區",
+          "metric": "exports/",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "禁止越界寫入",
+          "sub": "明確畫死邊界絕不讓 Agent 亂寫到別處",
+          "tag": "紀律",
+          "metric": "3 區隔離",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "三大產線分區隔離",
+      "callout_body": "硬性切出收料、產線與出貨目錄，杜絕檔案散落或誤覆蓋。",
+      "code_lines": [
+        "flange-studio/",
+        "├── specs/    # 客戶原始規格單 (收料區)",
+        "├── scripts/  # Sculta 建模腳本 (產線區)",
+        "└── exports/  # 驗證通過的 GLB (出貨區)"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_27",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "第 2 個基本功，學會精準餵 Context",
+        "千萬別把客戶一整串往來信件全倒給 AI",
+        "那像把整疊雜亂聊天紀錄丟到師傅工作臺上",
+        "你要整理成乾淨的結構化 JSON 或表格",
+        "只留外徑、厚度、孔徑跟單位",
+        "模型出錯率直接砍半"
+      ],
+      "spoken_clauses": [
+        "第兩個基本功，學會精準餵Context",
+        "千萬別把客戶一整串往來信件全倒給AI",
+        "那像把整疊雜亂聊天紀錄丟到師傅工作臺上",
+        "你要整理成乾淨的結構化JSON或表格",
+        "只留外徑、厚度、孔徑跟單位",
+        "模型出錯率直接砍半"
+      ],
+      "spoken_paragraph": "第兩個基本功，學會精準餵Context！千萬別把客戶一整串往來信件全倒給AI，那像把整疊雜亂聊天紀錄丟到師傅工作臺上。你要整理成乾淨的結構化JSON或表格，只留外徑、厚度、孔徑跟單位，模型出錯率直接砍半！",
+      "visual_title": "基本功 2：結構化精準餵 Context",
+      "visual_subtitle": "剃除雜亂往來信件，只餵核心尺寸欄位",
+      "badge_text": "模型出錯率直接砍半",
+      "nodes": [
+        {
+          "label": "過濾雜亂信件",
+          "sub": "絕不把客戶整串往來信件直接倒給 AI",
+          "tag": "降噪",
+          "metric": "2 ★",
+          "icon": "gmail",
+          "trend": "down"
+        },
+        {
+          "label": "結構化 JSON",
+          "sub": "轉成乾淨的結構化 JSON 或尺寸對照表",
+          "tag": "格式",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "鎖定四大參數",
+          "sub": "只保留外徑、厚度、孔徑與明確單位",
+          "tag": "精準",
+          "metric": "4 項關鍵值",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "出錯率減半",
+          "sub": "減少模型解讀失誤讓出錯機率直接砍半",
+          "tag": "成效",
+          "metric": "錯誤率 -50%",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "乾淨輸入換精準建模",
+      "callout_body": "把需求整理成 JSON 或表格，只留外徑厚度孔徑與單位。",
+      "code_lines": [
+        "order_id: FL-2026-01",
+        "outer_diameter_mm: 120.0",
+        "thickness_mm: 12.0",
+        "bore_diameter_mm: 30.0"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_pulls.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_28",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "餵完規格還不夠",
+        "Sculta 吐回來的驗證輸出也要控管",
+        "每次跑完 section 跟流形檢查",
+        "只讓 Agent 抓關鍵的合格布林值",
+        "體積跟孔徑數字回報",
+        "別把冗長除錯訊息全塞進對話窗",
+        "這樣連續跑 30 顆零件都不會失憶"
+      ],
+      "spoken_clauses": [
+        "餵完規格還不夠",
+        "Sculta吐回來的驗證輸出也要控管",
+        "每次跑完section跟流形檢查",
+        "只讓Agent抓關鍵的合格布林值",
+        "體積跟孔徑數字回報",
+        "別把冗長除錯訊息全塞進對話窗",
+        "這樣連續跑三十顆零件都不會失憶"
+      ],
+      "spoken_paragraph": "餵完規格還不夠，Sculta吐回來的驗證輸出也要控管。每次跑完section跟流形檢查，只讓Agent抓關鍵的合格布林值、體積跟孔徑數字回報，別把冗長除錯訊息全塞進對話窗，這樣連續跑三十顆零件都不會失憶。",
+      "visual_title": "精簡回傳輸出防止對話失憶",
+      "visual_subtitle": "只抓布林值與關鍵數字，連續跑 30 顆不降智",
+      "badge_text": "連跑 30 顆不失憶",
+      "nodes": [
+        {
+          "label": "截面流形檢查",
+          "sub": "每次建模完畢執行 section 與流形驗",
+          "tag": "驗證",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "提取關鍵數值",
+          "sub": "只擷取合格布林值、體積與孔徑數字",
+          "tag": "過濾",
+          "metric": "3 項回報值",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "剔除冗長日誌",
+          "sub": "不讓大段除錯訊息塞滿 Agent 對話視窗",
+          "tag": "減負",
+          "metric": "0 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "連跑 30",
+          "sub": "長時間批次作業依然維持清晰工作記憶",
+          "tag": "續航",
+          "metric": "30 顆不失憶",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "雙向控管 Context",
+      "callout_body": "捨棄冗長除錯訊息，只留合格布林值、體積與孔徑回報。",
+      "code_lines": [
+        "section(flange, 0.0)",
+        "# 只回傳精簡驗證摘要至對話窗",
+        "manifold: true | volume_cm3: 126.4 | bore_mm: 30.0"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_29",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 3 個基本功，嚴格控管寫入權限",
+        "你可以把權限想成工作室的門禁刷卡機",
+        "specs 資料夾只能唯讀",
+        "防止 AI 手滑改到客戶原訂規格",
+        "至於執行刪除指令或覆寫已確認的舊檔",
+        "一定要設定跳出確認",
+        "絕不能一路自動放行"
+      ],
+      "spoken_clauses": [
+        "第三個基本功，嚴格控管寫入權限",
+        "你可以把權限想成工作室的門禁刷卡機",
+        "specs資料夾只能唯讀",
+        "防止AI手滑改到客戶原訂規格",
+        "至於執行刪除指令或覆寫已確認的舊檔",
+        "一定要設定跳出確認",
+        "絕不能一路自動放行"
+      ],
+      "spoken_paragraph": "第三個基本功，嚴格控管寫入權限！你可以把權限想成工作室的門禁刷卡機：specs資料夾只能唯讀，防止AI手滑改到客戶原訂規格。至於執行刪除指令或覆寫已確認的舊檔，一定要設定跳出確認，絕不能一路自動放行！",
+      "visual_title": "基本功 3：設定權限門禁刷卡機",
+      "visual_subtitle": "原檔鎖死唯讀，刪除與覆寫強制人工確認",
+      "badge_text": "基本功 3 / 4",
+      "nodes": [
+        {
+          "label": "specs 唯讀",
+          "sub": "鎖死原始訂單資料夾防止 AI 手滑修改",
+          "tag": "唯讀",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "刪除前跳確認",
+          "sub": "遇到檔案刪除指令必先跳出人工確認窗",
+          "tag": "攔截",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "禁止盲目覆寫",
+          "sub": "保護已確認的歷史成品不被自動覆蓋",
+          "tag": "防護",
+          "metric": "37,919 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "門禁權限控管",
+          "sub": "依目錄風險分級授權絕不一路自動放行",
+          "tag": "門禁",
+          "metric": "2,915 Forks",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "高風險指令強制攔截",
+      "callout_body": "specs 唯讀防誤改，刪除或覆寫已確認舊檔一律跳出確認。",
+      "code_lines": [
+        "# 寫入權限門禁設定",
+        "read_only: [specs/**]",
+        "require_approval: [delete_file, overwrite_exports]"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_30",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "explainer",
+      "clauses": [
+        "第 4 個基本功，也是最省事的護城河",
+        "寫好專案根目錄的 CLAUDE.md",
+        "它就像貼在雷射裁切機旁邊的紅字作業標準書",
+        "每次 Claude Code 一開工就會先讀一遍",
+        "把我們所有堅持的",
+        "建模規範直接刻進它的工作記憶裡"
+      ],
+      "spoken_clauses": [
+        "第四個基本功，也是最省事的護城河",
+        "寫好專案根目錄的Claude點MD",
+        "它就像貼在雷射裁切機旁邊的紅字作業標準書",
+        "每次Claude Code一開工就會先讀一遍",
+        "把我們所有堅持的",
+        "建模規範直接刻進它的工作記憶裡"
+      ],
+      "spoken_paragraph": "第四個基本功，也是最省事的護城河：寫好專案根目錄的Claude點MD！它就像貼在雷射裁切機旁邊的紅字作業標準書，每次Claude Code一開工就會先讀一遍，把我們所有堅持的建模規範直接刻進它的工作記憶裡。",
+      "visual_title": "基本功 4：用 CLAUDE.md 立標準",
+      "visual_subtitle": "貼在機臺旁的作業標準書，開工自動載入記憶",
+      "badge_text": "基本功 4 / 4",
+      "nodes": [
+        {
+          "label": "CLAUDE.md",
+          "sub": "放在專案根目錄的紅字作業標準書檔案",
+          "tag": "標準書",
+          "metric": "0 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "開工自動載入",
+          "sub": "Claude Code 一啟動就會自動先讀一遍",
+          "tag": "自動",
+          "metric": "37,919 ★",
+          "icon": "play",
+          "trend": "up"
+        },
+        {
+          "label": "寫入工作記憶",
+          "sub": "把團隊堅持的建模規範刻進每次任務記",
+          "tag": "護城河",
+          "metric": "2,915 Forks",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "最省事的專案護城河",
+      "callout_body": "把建模紀律寫在根目錄 CLAUDE.md，Claude Code 開工必讀。",
+      "code_lines": [
+        "# ./CLAUDE.md (專案根目錄)",
+        "## 法蘭建模紅字作業標準書",
+        "- Claude Code 每次開工優先讀取並嚴格遵守"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_31",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "像我在這個法蘭專案的",
+        "CLAUDE.md 裡就鎖死 3 條鐵律",
+        "所有尺寸一律以 mm 為基準且公差壓在",
+        "0.05 以內、每個零件必跑 section 檢查",
+        "只要流形驗證不通過就嚴禁匯出 GLB",
+        "必須自動修正重跑直到過關"
+      ],
+      "spoken_clauses": [
+        "像我在這個法蘭專案的",
+        "Claude點MD裡就鎖死三條鐵律",
+        "所有尺寸一律以mm為基準且公差壓在",
+        "零點零五以內、每個零件必跑section檢查",
+        "只要流形驗證不通過就嚴禁匯出GLB",
+        "必須自動修正重跑直到過關"
+      ],
+      "spoken_paragraph": "像我在這個法蘭專案的Claude點MD裡就鎖死三條鐵律：所有尺寸一律以mm為基準且公差壓在零點零五以內、每個零件必跑section檢查、只要流形驗證不通過就嚴禁匯出GLB。必須自動修正重跑直到過關！",
+      "visual_title": "CLAUDE.md 鎖死三大建模鐵律",
+      "visual_subtitle": "公差 0.05 mm、必跑截面與流形未過禁匯出",
+      "badge_text": "公差 <= 0.05 mm",
+      "nodes": [
+        {
+          "label": "單位 mm 基準",
+          "sub": "所有法蘭尺寸統一公制且公差壓在",
+          "tag": "鐵律 1",
+          "metric": "<= 0.05 mm",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "必跑截面檢查",
+          "sub": "每顆模型都強制執行 section 切面檢",
+          "tag": "鐵律 2",
+          "metric": "2,915 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "流形不過禁出",
+          "sub": "只要封閉流形驗證未過就嚴禁匯出 GLB",
+          "tag": "鐵律 3",
+          "metric": "2 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "自動修正重跑",
+          "sub": "驗證失敗即自動修改腳本重算直到過關",
+          "tag": "自癒",
+          "metric": "0 Forks",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不過關就自動修到過",
+      "callout_body": "單位、截面檢查與流形驗證三道鎖死，不合格嚴禁輸出 GLB。",
+      "code_lines": [
+        "1. 尺寸一律以 mm 為基準，公差壓在 0.05 以內",
+        "2. 每個零件必跑 section(flange, 0.0) 檢查",
+        "3. 流形驗證不通過嚴禁匯出 GLB，須自動修正重跑"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_32",
+      "chapter_index": 4,
+      "total_chapters": 8,
+      "chapter_title": "Agent 四大基本功",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "這 4 大基本功打穩之後",
+        "你會發現 Agent 突然變超聽話",
+        "不會再亂生廢檔或交出破洞模型",
+        "規矩立好了，單件測試也過關了",
+        "下一章我們就把 MCP 跟 Skills 串起來",
+        "真正讓客製法蘭進入全自動批次出模"
+      ],
+      "spoken_clauses": [
+        "這四大基本功打穩之後",
+        "你會發現Agent突然變超聽話",
+        "不會再亂生廢檔或交出破洞模型",
+        "規矩立好了，單件測試也過關了",
+        "下一章我們就把MCP跟Skills串起來",
+        "真正讓客製法蘭進入全自動批次出模"
+      ],
+      "spoken_paragraph": "這四大基本功打穩之後，你會發現Agent突然變超聽話，不會再亂生廢檔或交出破洞模型。規矩立好了，單件測試也過關了，下一章我們就把MCP跟Skills串起來，真正讓客製法蘭進入全自動批次出模！",
+      "visual_title": "規矩立穩：邁向全自動批次產線",
+      "visual_subtitle": "杜絕廢檔與破洞模型，串接 MCP 與 Skills",
+      "badge_text": "單件過關 → 批次出模",
+      "nodes": [
+        {
+          "label": "拒絕亂生廢檔",
+          "sub": "資料夾邊界與門禁權限讓專案乾淨俐落",
+          "tag": "整潔",
+          "metric": "2,915 Forks",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "杜絕破洞模型",
+          "sub": "三條鐵律把關不再交出破面或漏水模型",
+          "tag": "品管",
+          "metric": "100% 合格",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "串接 Skills",
+          "sub": "把已驗證流程封裝成可重複執行的指令",
+          "tag": "流程",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "接上 MCP",
+          "sub": "整合 4 工具 MCP 伺服器邁向全自動批",
+          "tag": "量產",
+          "metric": "1 ★",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "準備啟動全自動出模",
+      "callout_body": "四大基本功打穩後 Agent 變超聽話，接著串起 MCP 與 Skills。",
+      "code_lines": [
+        "[OK] 邊界分區 / 結構化 Context / 權限門禁 / CLAUDE.md",
+        "[OK] 單件法蘭穩定測試過關",
+        "Next -> 串接 Skills + Sculta MCP 批次自動化"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 2,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_33",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "swarm_subagents_grid",
+      "voice_style": "question",
+      "clauses": [
+        "上一章我們把資料夾邊界和",
+        "CLAUDE.md 規範都鎖好了",
+        "現在單顆客製化法蘭已經能穩穩出件",
+        "但真實接單哪有這麼輕鬆",
+        "工作室一個下，午可能就進來十幾張不同孔徑的規格單",
+        "總不能每次都在終端機手動敲指令吧"
+      ],
+      "spoken_clauses": [
+        "上一章我們把資料夾邊界和",
+        "Claude點MD規範都鎖好了",
+        "現在單顆客製化法蘭已經能穩穩出件",
+        "但真實接單哪有這麼輕鬆",
+        "工作室一個下，午可能就進來十幾張不同孔徑的規格單",
+        "總不能每次都在終端機手動敲指令吧"
+      ],
+      "spoken_paragraph": "上一章我們把資料夾邊界和Claude點MD規範都鎖好了，現在單顆客製化法蘭已經能穩穩出件。但真實接單哪有這麼輕鬆？工作室一個下午可能就進來十幾張不同孔徑的規格單，總不能每次都在終端機手動敲指令吧！",
+      "visual_title": "下午十幾張急單的自動化挑戰",
+      "visual_subtitle": "不同孔徑規格密集進單，告別手動敲指令",
+      "badge_text": "實戰場景：多單併發",
+      "nodes": [
+        {
+          "label": "單顆穩定出件",
+          "sub": "鎖好目錄邊界與規範後單件已能穩穩過",
+          "tag": "現況",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "十幾張規格單",
+          "sub": "工作室單日下午湧入多張不同孔徑客製",
+          "tag": "挑戰",
+          "metric": "10+ 張急單",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "擺脫手動指令",
+          "sub": "無法每筆都在終端機手動敲參數跑流程",
+          "tag": "目標",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "真實接單需要批次管線",
+      "callout_body": "單顆穩穩出件只是起點，一個下午十幾張急單不能靠手動敲。",
+      "code_lines": [
+        "# specs/ 下午進單佇列 (不同孔徑規格)",
+        "order_01.csv  od=110mm  bore=24mm",
+        "order_02.csv  od=140mm  bore=32mm",
+        "order_12.csv  od=95mm   bore=18mm"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_34",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "explainer",
+      "clauses": [
+        "這時候就要把 Skills 跟定時排程接上來了",
+        "你可以把 Skill 想成工廠裡的標準作業小卡",
+        "上面寫死收到訂單 CSV 後",
+        "先讀欄位、再呼叫 Sculta 建出幾何體",
+        "最後跑截面檢查",
+        "Agent 照卡片走絕不漏步驟"
+      ],
+      "spoken_clauses": [
+        "這時候就要把Skills跟定時排程接上來了",
+        "你可以把Skill想成工廠裡的標準作業小卡",
+        "上面寫死收到訂單CSV後",
+        "先讀欄位、再呼叫Sculta建出幾何體",
+        "最後跑截面檢查",
+        "Agent照卡片走絕不漏步驟"
+      ],
+      "spoken_paragraph": "這時候就要把Skills跟定時排程接上來了。你可以把Skill想成工廠裡的標準作業小卡，上面寫死收到訂單CSV後，先讀欄位、再呼叫Sculta建出幾何體、最後跑截面檢查，Agent照卡片走絕不漏步驟。",
+      "visual_title": "用 Skill 打造標準作業小卡",
+      "visual_subtitle": "讀 CSV、呼叫 Sculta 建模到截面檢查一條龍",
+      "badge_text": "Skill = 工廠作業小卡",
+      "nodes": [
+        {
+          "label": "讀取訂單 CSV",
+          "sub": "收到客戶規格 CSV 後自動解析關鍵欄位",
+          "tag": "步驟 1",
+          "metric": "0 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "Sculta 建模",
+          "sub": "直接呼叫純 Rust 幾何引擎建出精準實",
+          "tag": "步驟 2",
+          "metric": "1 ★",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "強制截面檢查",
+          "sub": "最後一步必跑 section 檢查確保結構",
+          "tag": "步驟 3",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "零漏步 SOP",
+          "sub": "Agent 像照工廠標準小卡操作絕不跳步",
+          "tag": "穩定",
+          "metric": "100% 照表",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "照卡施工絕不漏步驟",
+      "callout_body": "在 Skill 寫死收單、建模與截面檢查步驟，每次執行零遺漏。",
+      "code_lines": [
+        "# Skill: batch-flange-sop",
+        "step_1: 讀取 specs/ 內的訂單 CSV 欄位",
+        "step_2: 呼叫 Sculta 建出 3D 幾何實體",
+        "step_3: 執行 section() 截面檢查確認無誤"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_35",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "explainer",
+      "clauses": [
+        "至於定時排程就像每個整點自動巡邏的值班員",
+        "只要客戶把新的法蘭尺寸表丟進收件資料夾",
+        "系統每 10 分鐘掃描一次",
+        "發現新單就直接喚醒 Claude Code",
+        "透過 4 工具 MCP 伺服器把整個批次管線跑起來"
+      ],
+      "spoken_clauses": [
+        "至於定時排程就像每個整點自動巡邏的值班員",
+        "只要客戶把新的法蘭尺寸表丟進收件資料夾",
+        "系統每十分鐘掃描一次",
+        "發現新單就直接喚醒Claude Code",
+        "透過四工具MCP伺服器把整個批次管線跑起來"
+      ],
+      "spoken_paragraph": "至於定時排程就像每個整點自動巡邏的值班員。只要客戶把新的法蘭尺寸表丟進收件資料夾，系統每十分鐘掃描一次，發現新單就直接喚醒Claude Code，透過四工具MCP伺服器把整個批次管線跑起來。",
+      "visual_title": "定時排程串接 4 工具 MCP 產線",
+      "visual_subtitle": "每 10 分鐘自動巡檢收件夾，喚醒 Agent 批次跑",
+      "badge_text": "每 10 分鐘巡檢 + 4 工具 M",
+      "nodes": [
+        {
+          "label": "每 10 分鐘掃描",
+          "sub": "定時排程化身自動巡邏值班員定時檢查",
+          "tag": "排程",
+          "metric": "10 分鐘週期",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "監控收件目錄",
+          "sub": "客戶將新尺寸表丟進收件夾即觸發流程",
+          "tag": "偵測",
+          "metric": "0 ★",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "喚醒 Claude",
+          "sub": "發現新訂單立即喚醒 Claude Code",
+          "tag": "調度",
+          "metric": "37,919 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "4 工具 MCP",
+          "sub": "經由 Sculta 4 工具 MCP 伺服器跑批次",
+          "tag": "核心",
+          "metric": "4-tool MCP",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "全天候自動巡邏值班員",
+      "callout_body": "新單進收件夾自動喚醒 Claude Code，經 4 工具 MCP 批次出模。",
+      "code_lines": [
+        "*/10 * * * * watch_specs_folder.sh",
+        "# 偵測新尺寸表 -> 喚醒 Claude Code",
+        "# 透過 Sculta 4-tool MCP Server 啟動批次管線"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_36",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "explainer",
+      "clauses": [
+        "實測最讓我驚訝的是它的吞吐速度",
+        "以前用無頭 Blender 跑一批八個法蘭",
+        "光是反覆啟動就得等十幾秒",
+        "現在 Sculta 批次處理單顆法蘭只要 3.9 ms",
+        "跑完一整套 8 個模型也才 15.3 ms",
+        "快到像在寫純文字"
+      ],
+      "spoken_clauses": [
+        "實測最讓我驚訝的是它的吞吐速度",
+        "以前用無頭Blender跑一批八個法蘭",
+        "光是反覆啟動就得等十幾秒",
+        "現在Sculta批次處理單顆法蘭只要三點九ms",
+        "跑完一整套八個模型也才十五點三ms",
+        "快到像在寫純文字"
+      ],
+      "spoken_paragraph": "實測最讓我驚訝的是它的吞吐速度。以前用無頭Blender跑一批八個法蘭，光是反覆啟動就得等十幾秒，現在Sculta批次處理單顆法蘭只要三點九ms，跑完一整套八個模型也才十五點三ms。快到像在寫純文字！",
+      "visual_title": "批次吞吐實測：8 顆模型僅 15.3 ms",
+      "visual_subtitle": "單顆法蘭 3.9 ms，擺脫無頭 Blender 十幾秒等待",
+      "badge_text": "單顆 3.9 ms｜8 顆 15.3",
+      "nodes": [
+        {
+          "label": "無頭 Blender",
+          "sub": "跑一批 8 顆法蘭光反覆啟動就耗十幾秒",
+          "tag": "舊方案",
+          "metric": "0 ★",
+          "icon": "render",
+          "trend": "down"
+        },
+        {
+          "label": "單顆 3.9 ms",
+          "sub": "Sculta 批次處理單顆客製法蘭僅需毫",
+          "tag": "單顆",
+          "metric": "3.9 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "8 顆 15.3 ms",
+          "sub": "跑完整套 8 個模型快到像在寫純文字檔",
+          "tag": "整批",
+          "metric": "15.3 ms",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "快到像在處理純文字",
+      "callout_body": "免去無頭 Blender 反覆冷啟動，整套 8 顆法蘭 15.3 ms 跑完。",
+      "code_lines": [
+        "Headless Blender 5.3 : 反覆冷啟動批次需等十幾秒",
+        "Sculta batch flange  : 3.9 ms / 顆",
+        "Sculta 8-model suite : 15.3 ms (整套 8 個模型)"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S1_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_37",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "而且千萬別只讓它盲目輸出模型",
+        "驗收關卡一定要一起自動化",
+        "我在 Skill 裡規定每生成一顆零件",
+        "必須立刻執行流形檢查與體積核算",
+        "確認沒有破面、沒有自相交",
+        "壁厚也完全符合 3D 列印機的最小公差要求"
+      ],
+      "spoken_clauses": [
+        "而且千萬別只讓它盲目輸出模型",
+        "驗收關卡一定要一起自動化",
+        "我在Skill裡規定每生成一顆零件",
+        "必須立刻執行流形檢查與體積核算",
+        "確認沒有破面、沒有自相交",
+        "壁厚也完全符合三D列印機的最小公差要求"
+      ],
+      "spoken_paragraph": "而且千萬別只讓它盲目輸出模型，驗收關卡一定要一起自動化。我在Skill裡規定每生成一顆零件，必須立刻執行流形檢查與體積核算，確認沒有破面、沒有自相交，壁厚也完全符合三D列印機的最小公差要求。",
+      "visual_title": "自動化品管：生成即刻跑驗收",
+      "visual_subtitle": "流形檢查、體積核算與壁厚公差全寫進 Skill",
+      "badge_text": "無破面・無自相交",
+      "nodes": [
+        {
+          "label": "流形閉合檢查",
+          "sub": "確認每顆零件無破面且無任何自相交幾",
+          "tag": "品管 1",
+          "metric": "37,919 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "即時體積核算",
+          "sub": "生成完畢立即計算並核對實體體積數值",
+          "tag": "品管 2",
+          "metric": "2,915 Forks",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "壁厚公差把關",
+          "sub": "確認壁厚完全符合 3D 列印機最小公差",
+          "tag": "品管 3",
+          "metric": "2 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Skill 綁定驗收",
+          "sub": "將品管寫進 Skill 杜絕盲目匯出瑕疵檔",
+          "tag": "強制",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "產出與驗收同步自動化",
+      "callout_body": "每顆零件出模立即核對流形、體積與列印最小壁厚公差。",
+      "code_lines": [
+        "# Skill 內建強制驗收關卡",
+        "verify_manifold(part)       # 無破面、無自相交",
+        "verify_volume(part)         # 實體體積核算",
+        "verify_min_wall_thickness() # 符合 3D 列印公差"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_38",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "github_pr_blast_radius",
+      "voice_style": "warning",
+      "clauses": [
+        "如果某張訂單的螺絲孔不小心開得太靠近邊緣",
+        "Sculta 回傳的檢查報告會立刻標記異常",
+        "這時 Agent 不會硬著頭皮匯出壞檔",
+        "而是自動把該筆訂單移進待修區",
+        "並在報告裡寫清楚哪個參數超標",
+        "省下肉眼抓錯的時間"
+      ],
+      "spoken_clauses": [
+        "如果某張訂單的螺絲孔不小心開得太靠近邊緣",
+        "Sculta回傳的檢查報告會立刻標記異常",
+        "這時Agent不會硬著頭皮匯出壞檔",
+        "而是自動把該筆訂單移進待修區",
+        "並在報告裡寫清楚哪個參數超標",
+        "省下肉眼抓錯的時間"
+      ],
+      "spoken_paragraph": "如果某張訂單的螺絲孔不小心開得太靠近邊緣，Sculta回傳的檢查報告會立刻標記異常。這時Agent不會硬著頭皮匯出壞檔，而是自動把該筆訂單移進待修區，並在報告裡寫清楚哪個參數超標，省下肉眼抓錯的時間。",
+      "visual_title": "異常件自動隔離與精準報錯",
+      "visual_subtitle": "螺絲孔太靠邊緣立即攔截，省下肉眼抓錯",
+      "badge_text": "壞檔自動進待修區",
+      "nodes": [
+        {
+          "label": "偵測孔位異常",
+          "sub": "螺絲孔過近邊緣時 Sculta 報告立刻標",
+          "tag": "偵錯",
+          "metric": "2,915 Forks",
+          "icon": "zap",
+          "trend": "down"
+        },
+        {
+          "label": "阻斷壞檔匯出",
+          "sub": "Agent 絕不硬著頭皮匯出結構失效的壞",
+          "tag": "防呆",
+          "metric": "2 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "移入待修隔離",
+          "sub": "自動將異常訂單移進待修區與良品分流",
+          "tag": "分流",
+          "metric": "0 Forks",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "標註超標參數",
+          "sub": "報告寫明哪個參數超標省去肉眼抓錯時",
+          "tag": "定位",
+          "metric": "1 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不硬出壞檔的防呆隔離",
+      "callout_body": "異常訂單移至待修區並標註超標參數，徹底省下人工目測。",
+      "code_lines": [
+        "[WARN] order_07: bolt_hole 過近外緣，壁厚不足",
+        "action: 阻斷 GLB 匯出並移入 pending_fix/",
+        "report: 已標記超標參數欄位供快速修正"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_39",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "explainer",
+      "clauses": [
+        "全部驗證通過的零件",
+        "系統會自動匯出輕量化的 GLB 檔",
+        "順手附上一份包含外徑",
+        "孔距與預估耗材體積的尺寸驗收表",
+        "直接打包成以客戶編號命名的壓縮包",
+        "從收單到可列印交付",
+        "整套流程跑完甚至不到半分鐘"
+      ],
+      "spoken_clauses": [
+        "全部驗證通過的零件",
+        "系統會自動匯出輕量化的GLB檔",
+        "順手附上一份包含外徑",
+        "孔距與預估耗材體積的尺寸驗收表",
+        "直接打包成以客戶編號命名的壓縮包",
+        "從收單到可列印交付",
+        "整套流程跑完甚至不到半分鐘"
+      ],
+      "spoken_paragraph": "全部驗證通過的零件，系統會自動匯出輕量化的GLB檔，順手附上一份包含外徑、孔距與預估耗材體積的尺寸驗收表，直接打包成以客戶編號命名的壓縮包。從收單到可列印交付，整套流程跑完甚至不到半分鐘！",
+      "visual_title": "30 秒內完成客戶交付打包",
+      "visual_subtitle": "輕量 GLB 加尺寸驗收表，依客編自動壓縮",
+      "badge_text": "收單到交付 < 30 秒",
+      "nodes": [
+        {
+          "label": "輕量化 GLB",
+          "sub": "全數驗證通過後自動匯出輕量 3D 模型",
+          "tag": "成品",
+          "metric": "2 ★",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "尺寸驗收報表",
+          "sub": "隨附外徑、孔距與預估列印耗材體積明",
+          "tag": "附表",
+          "metric": "3 項驗收值",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "客編自動打包",
+          "sub": "依客戶編號命名歸檔成專屬交付壓縮包",
+          "tag": "歸檔",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "半分鐘內交付",
+          "sub": "從收單建模驗證到可列印打包一氣呵成",
+          "tag": "極速",
+          "metric": "< 30 秒",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "開箱即印的標準交付包",
+      "callout_body": "自動附外徑、孔距與耗材體積表並以客編打包，不到半分鐘。",
+      "code_lines": [
+        "exports/CUST-1042.zip",
+        "├── flange_1042.glb     # 輕量化可列印模型",
+        "└── qc_summary_1042.csv # 外徑、孔距、預估耗材體積"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_40",
+      "chapter_index": 5,
+      "total_chapters": 8,
+      "chapter_title": "MCP 批次自動化實戰",
+      "layout_type": "slash_command_prompt_bar",
+      "voice_style": "excited",
+      "clauses": [
+        "像開源社群裡已經有人把",
+        "Sculta 接進木作涼亭設計工作流",
+        "自動產出裁切清單跟組裝文件包",
+        "這證明只要把幾何引擎跟批次驗收串起來",
+        "AI 就不只是陪你畫草圖",
+        "而是真的能幫工作室扛起穩定出貨的產線"
+      ],
+      "spoken_clauses": [
+        "像開源社群裡已經有人把",
+        "Sculta接進木作涼亭設計工作流",
+        "自動產出裁切清單跟組裝文件包",
+        "這證明只要把幾何引擎跟批次驗收串起來",
+        "AI就不只是陪你畫草圖",
+        "而是真的能幫工作室扛起穩定出貨的產線"
+      ],
+      "spoken_paragraph": "像開源社群裡已經有人把Sculta接進木作涼亭設計工作流，自動產出裁切清單跟組裝文件包。這證明只要把幾何引擎跟批次驗收串起來，AI就不只是陪你畫草圖，而是真的能幫工作室扛起穩定出貨的產線。",
+      "visual_title": "社群實戰：木作涼亭全自動出圖",
+      "visual_subtitle": "Sculta 接進木作設計流，直出裁切與組裝包",
+      "badge_text": "開源實例：garden-struct",
+      "nodes": [
+        {
+          "label": "木作涼亭專案",
+          "sub": "社群將 Sculta 接入庭院木構設計工作",
+          "tag": "實例",
+          "metric": "5-hub 插件",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "自動裁切清單",
+          "sub": "版本綁定自動產出精準木材裁切規格表",
+          "tag": "料單",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "組裝文件打包",
+          "sub": "同步彙整預算清單與完整組裝施工文件",
+          "tag": "文件",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "扛起穩定產線",
+          "sub": "證明 AI 已跨出草圖階段能扛起穩定出",
+          "tag": "落地",
+          "metric": "37,919 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從畫草圖進階真實產線",
+      "callout_body": "開源專案已串接幾何引擎與驗收，幫工作室扛起穩定出貨。",
+      "code_lines": [
+        "# richfrem/garden-structure-designer",
+        "1. 互動訪談 + 確定性約束求解",
+        "2. Sculta 3D 實體核心建構木作涼亭",
+        "3. 自動編譯裁切清單、預算表與組裝 PDF"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 3,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S3"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_41",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "question",
+      "clauses": [
+        "看到這裡很多人一定會問",
+        "既然 Sculta 這麼快",
+        "那是不是代表 Blender 可以直接刪掉了",
+        "先冷靜一下，工具選型最怕非黑即白",
+        "我們得先搞清楚每個角色在整條工作流裡",
+        "的真實定位，才不會把力氣花錯地方"
+      ],
+      "spoken_clauses": [
+        "看到這裡很多人一定會問",
+        "既然Sculta這麼快",
+        "那是不是代表Blender可以直接刪掉了",
+        "先冷靜一下，工具選型最怕非黑即白",
+        "我們得先搞清楚每個角色在整條工作流裡",
+        "的真實定位，才不會把力氣花錯地方"
+      ],
+      "spoken_paragraph": "看到這裡很多人一定會問，既然Sculta這麼快，那是不是代表Blender可以直接刪掉了？先冷靜一下！工具選型最怕非黑即白，我們得先搞清楚每個角色在整條工作流裡的真實定位，才不會把力氣花錯地方。",
+      "visual_title": "Sculta 這麼快，Blender 要刪嗎？",
+      "visual_subtitle": "工具選型別非黑即白，先釐清各自工作流定位",
+      "badge_text": "生態定位與分工原則",
+      "nodes": [
+        {
+          "label": "常見選型迷思",
+          "sub": "誤以為新引擎夠快就能把舊工具全刪掉",
+          "tag": "迷思",
+          "metric": "1 ★",
+          "icon": "sparkles",
+          "trend": "neutral"
+        },
+        {
+          "label": "釐清角色定位",
+          "sub": "盤點整條工作流中每款工具的真實職責",
+          "tag": "拆解",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "力氣花在刀口",
+          "sub": "善用互補分工讓產線效率與成本達平衡",
+          "tag": "策略",
+          "metric": "37,919 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "看清定位才不白費力氣",
+      "callout_body": "工具之間是分工互補，先釐清角色定位再決定何時上場。",
+      "code_lines": [
+        "# 工具選型思考框架",
+        "批次參數化實體產出 -> Sculta",
+        "視覺渲染與動畫美術 -> Blender"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_42",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "Sculta 的定位非常純粹",
+        "它是一個只有 1.2 MB 的純 Rust 幾何引擎",
+        "並不是負責思考的大腦",
+        "它不跟你拼擬真光影渲染",
+        "也不做角色動畫",
+        "唯一任務就是取代笨重的無頭 Blender",
+        "讓 AI 用極低延遲算出精準實體"
+      ],
+      "spoken_clauses": [
+        "Sculta的定位非常純粹",
+        "它是一個只有一點二MB的純Rust幾何引擎",
+        "並不是負責思考的大腦",
+        "它不跟你拼擬真光影渲染",
+        "也不做角色動畫",
+        "唯一任務就是取代笨重的無頭Blender",
+        "讓AI用極低延遲算出精準實體"
+      ],
+      "spoken_paragraph": "Sculta的定位非常純粹，它是一個只有一點二MB的純Rust幾何引擎，並不是負責思考的大腦。它不跟你拼擬真光影渲染，也不做角色動畫，唯一任務就是取代笨重的無頭Blender，讓AI用極低延遲算出精準實體。",
+      "visual_title": "1.2 MB 純 Rust 引擎的純粹定位",
+      "visual_subtitle": "不做光影與動畫，專職取代無頭 Blender 算實體",
+      "badge_text": "僅 1.2 MB｜純 Rust 核心",
+      "nodes": [
+        {
+          "label": "1.2 MB 純 Rust",
+          "sub": "極致輕量無頭幾何引擎並支援 WASM",
+          "tag": "輕量",
+          "metric": "1.2 MB",
+          "icon": "cpu",
+          "trend": "up"
+        },
+        {
+          "label": "專算精準實體",
+          "sub": "定位純粹不取代大腦思考只負責精準運",
+          "tag": "本業",
+          "metric": "37,919 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "不拼光影動畫",
+          "sub": "明確捨棄擬真光影渲染與角色動畫功能",
+          "tag": "取捨",
+          "metric": "2,915 Forks",
+          "icon": "render",
+          "trend": "neutral"
+        },
+        {
+          "label": "取代無頭工具",
+          "sub": "接手笨重無頭 Blender 讓 AI 低延遲出",
+          "tag": "任務",
+          "metric": "2 ★",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "專為 AI 打造的低延遲",
+      "callout_body": "不當思考大腦也不拼擬真渲染，專注以極低延遲算出實體。",
+      "code_lines": [
+        "Binary : Sculta v0.5.1 (1.2 MB pure-Rust)",
+        "Core   : B-rep 建模 + Native CLI + 4-tool MCP",
+        "Skip   : 擬真光影渲染 / 角色綁定動畫"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_43",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "stocks",
+      "clauses": [
+        "拿實測數據對比最有感",
+        "標準無頭 Blender 5.3",
+        "光是冷啟動評估加匯出 GLB 就要 1,306.8 ms",
+        "Sculta 卻能壓到 15.3 ms",
+        "足足快了 77 到 89 倍",
+        "對需要反覆試錯的 Agent 來說",
+        "這就是卡死與流暢的分水嶺"
+      ],
+      "spoken_clauses": [
+        "拿實測數據對比最有感",
+        "標準無頭Blender五點三",
+        "光是冷啟動評估加匯出GLB就要一千三百零六點八ms",
+        "Sculta卻能壓到十五點三ms",
+        "足足快了七十七到八十九倍",
+        "對需要反覆試錯的Agent來說",
+        "這就是卡死與流暢的分水嶺"
+      ],
+      "spoken_paragraph": "拿實測數據對比最有感。標準無頭Blender五點三光是冷啟動評估加匯出GLB就要一千三百零六點八ms，Sculta卻能壓到十五點三ms，足足快了七十七到八十九倍。對需要反覆試錯的Agent來說，這就是卡死與流暢的分水嶺。",
+      "visual_title": "冷啟動實測：快了 77 到 89",
+      "visual_subtitle": "1,306.8 ms 對決 15.3 ms，Agent 流暢分水嶺",
+      "badge_text": "實測提速 77x–89x",
+      "nodes": [
+        {
+          "label": "Blender 5.3",
+          "sub": "標準無頭冷啟動評估加匯出 GLB 耗時過",
+          "tag": "對照",
+          "metric": "1,306.8 ms",
+          "icon": "render",
+          "trend": "down"
+        },
+        {
+          "label": "Sculta 實測",
+          "sub": "8 模型套件冷啟動評估加匯出壓至毫秒",
+          "tag": "實測",
+          "metric": "15.3 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "提速 77-89",
+          "sub": "相較無頭 Blender 呈現將近兩個量級",
+          "tag": "倍數",
+          "metric": "77x–89x",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "反覆試錯流暢",
+          "sub": "對高頻迭代修正的 Agent 跨過卡頓門檻",
+          "tag": "分水嶺",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "卡死與流暢的關鍵分水",
+      "callout_body": "從 1,306.8 ms 壓到 15.3 ms，讓 Agent 反覆試錯不再卡死。",
+      "code_lines": [
+        "Stock Headless Blender 5.3 (bpy) : 1,306.8 ms",
+        "Sculta 8-model suite (eval+GLB)  :    15.3 ms",
+        "Sculta batch flange              :     3.9 ms",
+        "Improvement                      : ~77x-89x faster"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_44",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "stocks",
+      "clauses": [
+        "講到成本更值得算一筆細帳",
+        "Sculta 目前最新 v0.5.1 完全免費開源",
+        "GitHub 上已經累積 37,919",
+        "顆星與 2,915 個 Forks",
+        "引擎本身零月費",
+        "你真正會花到錢的地方",
+        "其實是上面驅動它的模型 Token 費用"
+      ],
+      "spoken_clauses": [
+        "講到成本更值得算一筆細帳",
+        "Sculta目前最新零點五點一版完全免費開源",
+        "GitHub上已經累積三萬七千九百一十九",
+        "顆星與兩千九百一十五個Forks",
+        "引擎本身零月費",
+        "你真正會花到錢的地方",
+        "其實是上面驅動它的模型Token費用"
+      ],
+      "spoken_paragraph": "講到成本更值得算一筆細帳。Sculta目前最新零點五點一版完全免費開源，GitHub上已經累積三萬七千九百一十九顆星與兩千九百一十五個Forks，引擎本身零月費！你真正會花到錢的地方，其實是上面驅動它的模型Token費用。",
+      "visual_title": "Sculta 免費開源成本帳",
+      "visual_subtitle": "引擎零月費，真正花費只在模型 Token",
+      "badge_text": "v0.5.1 · 37,919 ★",
+      "nodes": [
+        {
+          "label": "Sculta 免費版",
+          "sub": "純 Rust 3D 建模引擎 v0.5.1 完全開源",
+          "tag": "開源引擎",
+          "metric": "$0 / 月",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "GitHub 熱度",
+          "sub": "已累積 37,919 顆星與 2,915",
+          "tag": "社群驗證",
+          "metric": "37,919 ★",
+          "icon": "trending_up",
+          "trend": "up"
+        },
+        {
+          "label": "零軟體授權費",
+          "sub": "免綁商業 CAD 訂閱，引擎本身完全零月",
+          "tag": "零月費",
+          "metric": "0 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        },
+        {
+          "label": "模型 Token",
+          "sub": "真正支出在於上層驅動建模的 AI 推論",
+          "tag": "主要支出",
+          "metric": "1 ★",
+          "icon": "cpu",
+          "trend": "neutral"
+        }
+      ],
+      "callout_title": "成本核心真相",
+      "callout_body": "3D 引擎完全開源免授權，預算全花在推論 Token",
+      "code_lines": [
+        "git clone https://github.com/wrong-nebula/sculta.git",
+        "# v0.5.1 免費開源 · 37,919 ★ / 2,915 Forks"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_scroll1.png",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_45",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "而且 Sculta 的管道語法對省 Token 幫助超大",
+        "以前讓模型寫 bpy 腳本",
+        "動輒吐出上百行 Python 還常漏掉場景清理",
+        "現在三行管道語法就能搞定帶孔法蘭",
+        "輸入跟輸出的字數大幅縮水",
+        "長期跑下來帳單很有感"
+      ],
+      "spoken_clauses": [
+        "而且Sculta的管道語法對省Token幫助超大",
+        "以前讓模型寫bpy腳本",
+        "動輒吐出上百行Python還常漏掉場景清理",
+        "現在三行管道語法就能搞定帶孔法蘭",
+        "輸入跟輸出的字數大幅縮水",
+        "長期跑下來帳單很有感"
+      ],
+      "spoken_paragraph": "而且Sculta的管道語法對省Token幫助超大。以前讓模型寫bpy腳本，動輒吐出上百行Python還常漏掉場景清理。現在三行管道語法就能搞定帶孔法蘭，輸入跟輸出的字數大幅縮水，長期跑下來帳單很有感。",
+      "visual_title": "三行管道語法大幅省 Token",
+      "visual_subtitle": "告別上百行 bpy 腳本，長期帳單很有感",
+      "badge_text": "3 行管道 vs 百行 bpy",
+      "nodes": [
+        {
+          "label": "傳統 bpy 腳本",
+          "sub": "動輒吐出上百行 Python 還常漏掉場景",
+          "tag": "高耗能",
+          "metric": "100+ 行",
+          "icon": "python",
+          "trend": "down"
+        },
+        {
+          "label": "三行管道語法",
+          "sub": "三行指令精準完成帶孔法蘭與截面檢查",
+          "tag": "極簡語法",
+          "metric": "3 行搞定",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "API 帳單瘦身",
+          "sub": "輸入與輸出字數大縮水，長期跑下來最",
+          "tag": "省 Token",
+          "metric": "1 ★",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "字數少就是省錢",
+      "callout_body": "精簡管道語法大幅縮減輸入輸出字數與除錯量",
+      "code_lines": [
+        "flange = box(4, 2, 0.4)",
+        "  | cut(cyl(0.5, 1))",
+        "section(flange, 0.0)"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_46",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "stocks",
+      "clauses": [
+        "我自己目前的日常分工很明確",
+        "遇到需要理解複雜客戶需求",
+        "規劃多步驟 MCP 流程的主控任務",
+        "我會交給 Claude Code",
+        "它讀懂 CLAUDE.md 規範和協調工具的能力最穩",
+        "拿來當總指揮最適合"
+      ],
+      "spoken_clauses": [
+        "我自己目前的日常分工很明確",
+        "遇到需要理解複雜客戶需求",
+        "規劃多步驟MCP流程的主控任務",
+        "我會交給Claude Code",
+        "它讀懂Claude點MD規範和協調工具的能力最穩",
+        "拿來當總指揮最適合"
+      ],
+      "spoken_paragraph": "我自己目前的日常分工很明確。遇到需要理解複雜客戶需求、規劃多步驟MCP流程的主控任務，我會交給Claude Code，它讀懂Claude點MD規範和協調工具的能力最穩，拿來當總指揮最適合。",
+      "visual_title": "Claude Code 擔任總指揮",
+      "visual_subtitle": "拆解複雜客戶需求並穩健協調 MCP 流程",
+      "badge_text": "主控大腦 · MCP 協調",
+      "nodes": [
+        {
+          "label": "Claude Code",
+          "sub": "擔任整體 3D 建模工作流總指揮，控場",
+          "tag": "總指揮",
+          "metric": "0 Forks",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "複雜需求拆解",
+          "sub": "理解客戶客製規格並規劃多步驟執行路",
+          "tag": "需求理解",
+          "metric": "1 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "CLAUDE.md 規範",
+          "sub": "穩定遵循專案單位、輸出路徑與驗證紀",
+          "tag": "規範落實",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "MCP 工具編排",
+          "sub": "精準串接 Sculta 建模、驗證與匯出工",
+          "tag": "工具協調",
+          "metric": "4 工具聯動",
+          "icon": "layers",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "主控模型分工",
+      "callout_body": "讀懂規則與協調多步驟工具，交給最穩總指揮",
+      "code_lines": [
+        "claude --mcp-config sculta-mcp.json",
+        "# 讀取 CLAUDE.md 規範並協調多步驟 MCP"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_47",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "stocks",
+      "clauses": [
+        "至於大量重複的規格測試",
+        "批次跑流形驗證腳本跟邊界條件檢查",
+        "我會分派給 Codex 去平行執行",
+        "把最吃算力的雜活拆出去",
+        "偶爾只是要快速查個參數語法或做輕量訂單初篩",
+        "用 Grok Bot 頂上就能省下不少主力額度"
+      ],
+      "spoken_clauses": [
+        "至於大量重複的規格測試",
+        "批次跑流形驗證腳本跟邊界條件檢查",
+        "我會分派給Codex去平行執行",
+        "把最吃算力的雜活拆出去",
+        "偶爾只是要快速查個參數語法或做輕量訂單初篩",
+        "用Grok Bot頂上就能省下不少主力額度"
+      ],
+      "spoken_paragraph": "至於大量重複的規格測試、批次跑流形驗證腳本跟邊界條件檢查，我會分派給Codex去平行執行，把最吃算力的雜活拆出去。偶爾只是要快速查個參數語法或做輕量訂單初篩，用Grok Bot頂上就能省下不少主力額度。",
+      "visual_title": "Codex 與輕量模型混搭分工",
+      "visual_subtitle": "批次驗證外包平行跑，省下主力模型額度",
+      "badge_text": "多模型分流 · 算力極大化",
+      "nodes": [
+        {
+          "label": "Codex 平行跑",
+          "sub": "分派大量重複規格測試與高耗算力批次",
+          "tag": "批次主力",
+          "metric": "1 ★",
+          "icon": "openai",
+          "trend": "up"
+        },
+        {
+          "label": "流形邊界驗證",
+          "sub": "自動批次跑流形檢查腳本與極端尺寸邊",
+          "tag": "自動測試",
+          "metric": "0 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "Grok Bot 初篩",
+          "sub": "快速查詢參數語法或處理輕量訂單初篩",
+          "tag": "輕量分流",
+          "metric": "37,919 ★",
+          "icon": "x",
+          "trend": "up"
+        },
+        {
+          "label": "省下主力額度",
+          "sub": "把主力高價額度留給最關鍵的需求規劃",
+          "tag": "額度最佳化",
+          "metric": "2,915 Forks",
+          "icon": "dollar",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "高性價比混搭",
+      "callout_body": "重複測試交給 Codex 平行跑，輕活交輕量模型",
+      "code_lines": [
+        "codex exec 'batch validate manifold *.sculta'",
+        "# 平行分派規格測試、流形驗證與邊界檢查"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_48",
+      "chapter_index": 6,
+      "total_chapters": 8,
+      "chapter_title": "Sculta 定位與成本",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "stocks",
+      "clauses": [
+        "所以別再糾結誰要取代誰了",
+        "精準參數化零件",
+        "自動化出模與快速驗證交給 Sculta",
+        "最後真需要做電影級材質貼圖或藝術雕刻",
+        "再把匯出的 GLB 丟進 Blender 精修",
+        "這才是最省錢又高產出的組合打法"
+      ],
+      "spoken_clauses": [
+        "所以別再糾結誰要取代誰了",
+        "精準參數化零件",
+        "自動化出模與快速驗證交給Sculta",
+        "最後真需要做電影級材質貼圖或藝術雕刻",
+        "再把匯出的GLB丟進Blender精修",
+        "這才是最省錢又高產出的組合打法"
+      ],
+      "spoken_paragraph": "所以別再糾結誰要取代誰了！精準參數化零件、自動化出模與快速驗證交給Sculta。最後真需要做電影級材質貼圖或藝術雕刻，再把匯出的GLB丟進Blender精修，這才是最省錢又高產出的組合打法。",
+      "visual_title": "Sculta 配 Blender 雙軌組合",
+      "visual_subtitle": "參數出模與藝術精修各司其職不互搶定位",
+      "badge_text": "GLB 無縫接力 · 最佳分工",
+      "nodes": [
+        {
+          "label": "Sculta 建零件",
+          "sub": "專責精準參數化零件、自動化出模與快",
+          "tag": "結構核心",
+          "metric": "15.3 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "自動幾何驗證",
+          "sub": "出模階段即完成水密流形與關鍵體積檢",
+          "tag": "精度把關",
+          "metric": "37,919 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "GLB 檔案接力",
+          "sub": "匯出標準 GLB 格式無縫銜接下游精修工",
+          "tag": "格式橋樑",
+          "metric": "2,915 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "Blender 精修",
+          "sub": "接手電影級材質貼圖、打光與細緻藝術",
+          "tag": "藝術加工",
+          "metric": "2 ★",
+          "icon": "render",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不是取代是互補",
+      "callout_body": "Sculta 負責快準參數出模，Blender 負責視覺精修",
+      "code_lines": [
+        "sculta build flange.sculta -o flange.glb",
+        "# 匯出 GLB 丟進 Blender 做材質貼圖與雕刻"
+      ],
+      "pipeline_steps": [
+        "Sculta 架構解",
+        "Sculta 安裝實",
+        "Agent 四大基本",
+        "MCP 批次自動化實",
+        "Sculta 定位與"
+      ],
+      "active_pipeline_idx": 4,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "minimalist precision balance scale weighing a glowing cyan AI module against dark navy-slate blocks on #090E1A background, conceptual editorial metaphor for Sculta, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_49",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "moat_shield_architecture",
+      "voice_style": "warning",
+      "clauses": [
+        "工具跑得飛快固然很爽",
+        "但老實說，速度越快",
+        "翻車的時候破壞力也越大",
+        "我這幾週把 Sculta 丟進真實客製單裡反覆操練",
+        "整理出新手最容易踩進去的三個大坑",
+        "你上線前一定要先把防線架好"
+      ],
+      "spoken_clauses": [
+        "工具跑得飛快固然很爽",
+        "但老實說，速度越快",
+        "翻車的時候破壞力也越大",
+        "我這幾週把Sculta丟進真實客製單裡反覆操練",
+        "整理出新手最容易踩進去的三個大坑",
+        "你上線前一定要先把防線架好"
+      ],
+      "spoken_paragraph": "工具跑得飛快固然很爽，但老實說，速度越快，翻車的時候破壞力也越大。我這幾週把Sculta丟進真實客製單裡反覆操練，整理出新手最容易踩進去的三個大坑，你上線前一定要先把防線架好！",
+      "visual_title": "上線必看三大踩雷防線",
+      "visual_subtitle": "工具跑越快，翻車時的破壞力就跟著越大",
+      "badge_text": "真實客製單實測避坑",
+      "nodes": [
+        {
+          "label": "權限全開覆蓋",
+          "sub": "開放整個專案寫入權，修新版誤蓋簽核",
+          "tag": "第一大雷",
+          "metric": "37,919 ★",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "Context 降智",
+          "sub": "數千行報錯與網格頂點塞爆上下文害模",
+          "tag": "第二大雷",
+          "metric": "2,915 Forks",
+          "icon": "cpu",
+          "trend": "down"
+        },
+        {
+          "label": "缺少人工確認",
+          "sub": "流形全過卻搞錯單位，成品印出來裝不",
+          "tag": "第三大雷",
+          "metric": "2 ★",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "先架防線再提速",
+      "callout_body": "上線前先封死權限、Context 與人工簽核三破口",
+      "code_lines": [
+        "# Sculta 真實客製單上線前三大防線",
+        "# 1. 權限隔離  2. 報錯過濾  3. 人工確認"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_50",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "claude_chat_dialog",
+      "voice_style": "warning",
+      "clauses": [
+        "第一個雷就是權限全開",
+        "結果把舊檔直接蓋掉",
+        "很多人為了圖方便",
+        "直接讓 Agent 擁有整個專案資料夾的讀寫權",
+        "結果它修第二版法蘭時",
+        "順手把昨天客戶已簽核的 GLB 覆寫掉了",
+        "連要救都來不及"
+      ],
+      "spoken_clauses": [
+        "第一個雷就是權限全開",
+        "結果把舊檔直接蓋掉",
+        "很多人為了圖方便",
+        "直接讓Agent擁有整個專案資料夾的讀寫權",
+        "結果它修第二版法蘭時",
+        "順手把昨天客戶已簽核的GLB覆寫掉了",
+        "連要救都來不及"
+      ],
+      "spoken_paragraph": "第一個雷就是權限全開，結果把舊檔直接蓋掉。很多人為了圖方便，直接讓Agent擁有整個專案資料夾的讀寫權。結果它修第二版法蘭時順手把昨天客戶已簽核的GLB覆寫掉了，連要救都來不及！",
+      "visual_title": "踩雷一：權限全開覆蓋舊檔",
+      "visual_subtitle": "圖方便給全域寫入權，修新版順手毀定案",
+      "badge_text": "避坑 #1 · 檔案覆蓋危機",
+      "nodes": [
+        {
+          "label": "專案權限全開",
+          "sub": "直接交出整個資料夾讀寫權，毫無安全",
+          "tag": "高危操作",
+          "metric": "2,915 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "順手覆寫舊檔",
+          "sub": "修改第二版法蘭時直接蓋掉昨天簽核的",
+          "tag": "災難現場",
+          "metric": "2 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏版本保護",
+          "sub": "同名輸出沒有留存歷史紀錄，一覆寫就",
+          "tag": "無備份",
+          "metric": "0 Forks",
+          "icon": "git",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "全域寫入最危險",
+      "callout_body": "Agent 修第二版法蘭時順手蓋掉客戶已簽核檔案",
+      "code_lines": [
+        "# 危險示範：Agent 直接寫入專案根目錄",
+        "sculta build v2.sculta -o ./approved_flange.glb"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_51",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "browser_ui_live_tour",
+      "voice_style": "warning",
+      "clauses": [
+        "解法其實很簡單",
+        "千萬不要心軟給全域寫入權",
+        "把資料夾切成唯讀的規格輸入區",
+        "暫存產出區跟最終交付區",
+        "規定 Agent 只能寫入暫存區",
+        "而且檔名一律強制加上版本號與時間戳記",
+        "從結構上杜絕覆蓋慘劇"
+      ],
+      "spoken_clauses": [
+        "解法其實很簡單",
+        "千萬不要心軟給全域寫入權",
+        "把資料夾切成唯讀的規格輸入區",
+        "暫存產出區跟最終交付區",
+        "規定Agent只能寫入暫存區",
+        "而且檔名一律強制加上版本號與時間戳記",
+        "從結構上杜絕覆蓋慘劇"
+      ],
+      "spoken_paragraph": "解法其實很簡單，千萬不要心軟給全域寫入權。把資料夾切成唯讀的規格輸入區、暫存產出區跟最終交付區，規定Agent只能寫入暫存區，而且檔名一律強制加上版本號與時間戳記，從結構上杜絕覆蓋慘劇。",
+      "visual_title": "三區隔離加時間戳防覆蓋",
+      "visual_subtitle": "切分資料夾讀寫權與版號命名，杜絕慘劇",
+      "badge_text": "解法 #1 · 權限三層分區",
+      "nodes": [
+        {
+          "label": "唯讀規格輸入",
+          "sub": "鎖定客戶原始規格與圖面為唯讀，絕不",
+          "tag": "唯讀區",
+          "metric": "2 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "暫存產出隔離",
+          "sub": "規定 Agent 只能把新產出寫進專屬暫存",
+          "tag": "暫存區",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "最終交付保護",
+          "sub": "僅存放已簽核定案檔案，與自動流程實",
+          "tag": "交付區",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "版號時間戳記",
+          "sub": "檔名強制加上版本號與時間戳，完全無",
+          "tag": "強制命名",
+          "metric": "0 ★",
+          "icon": "git",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "從結構杜絕覆蓋",
+      "callout_body": "Agent 只能寫進暫存區，並強制附版號與時間戳",
+      "code_lines": [
+        "specs/    # 唯讀規格輸入區 (read-only)",
+        "staging/  # Agent 唯一可寫暫存區 (rw)",
+        "release/  # 最終交付區 (flange_v2_20261225.glb)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_scroll2.png",
+      "live_video_override": "/home/alan-eagle/garychen-gemini4-carbon/repo/outputs/ricky_20261225_183002_gh_sculta/source_screenshots/S2_live.webm",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S2"
+      ],
+      "sfx_cue": "click"
+    },
+    {
+      "beat_id": "beat_52",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warning",
+      "clauses": [
+        "第二個雷是把冗長報錯整坨塞進 Context",
+        "害模型直接降智",
+        "有些新手一遇到幾何布林運算失敗",
+        "就把幾千行的",
+        "除錯紀錄或原始網格頂點全部回傳給 Agent",
+        "結果上下文瞬間爆滿",
+        "模型反而開始亂改原本正確的孔徑"
+      ],
+      "spoken_clauses": [
+        "第二個雷是把冗長報錯整坨塞進Context",
+        "害模型直接降智",
+        "有些新手一遇到幾何布林運算失敗",
+        "就把幾千行的",
+        "除錯紀錄或原始網格頂點全部回傳給Agent",
+        "結果上下文瞬間爆滿",
+        "模型反而開始亂改原本正確的孔徑"
+      ],
+      "spoken_paragraph": "第二個雷是把冗長報錯整坨塞進Context，害模型直接降智。有些新手一遇到幾何布林運算失敗，就把幾千行的除錯紀錄或原始網格頂點全部回傳給Agent。結果上下文瞬間爆滿，模型反而開始亂改原本正確的孔徑！",
+      "visual_title": "踩雷二：報錯洗爆 Context",
+      "visual_subtitle": "千行日誌與網格頂點回傳，模型立刻降智",
+      "badge_text": "避坑 #2 · 上下文汙染",
+      "nodes": [
+        {
+          "label": "幾何運算報錯",
+          "sub": "布林切削失敗瞬間吐出數千行底層除錯",
+          "tag": "錯誤觸發",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "網格日誌灌入",
+          "sub": "把原始網格頂點與整坨報錯直接塞回對",
+          "tag": "上下文爆滿",
+          "metric": "1 ★",
+          "icon": "database",
+          "trend": "down"
+        },
+        {
+          "label": "模型降智亂改",
+          "sub": "有效資訊被淹沒，模型反而亂動原本對",
+          "tag": "連鎖失準",
+          "metric": "0 ★",
+          "icon": "robot",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "雜訊害模型亂改",
+      "callout_body": "整坨除錯紀錄塞爆上下文，正確孔徑反被改壞",
+      "code_lines": [
+        "# 危險示範：整份除錯紀錄與網格頂點回傳給 Agent",
+        "stderr: 4,820 lines dumped -> Context 爆滿誤改孔徑"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_53",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "code_editor_live_preview",
+      "voice_style": "warning",
+      "clauses": [
+        "你可以把 Context 想成桌上有限的作業檯面",
+        "堆滿廢紙就沒地方畫藍圖了",
+        "務必在 MCP 回傳端做過濾",
+        "只把出錯的那一行管道語法",
+        "流形狀態碼跟關鍵體積數值吐回去",
+        "讓 Agent 保持清醒、精準對症下藥"
+      ],
+      "spoken_clauses": [
+        "你可以把Context想成桌上有限的作業檯面",
+        "堆滿廢紙就沒地方畫藍圖了",
+        "務必在MCP回傳端做過濾",
+        "只把出錯的那一行管道語法",
+        "流形狀態碼跟關鍵體積數值吐回去",
+        "讓Agent保持清醒、精準對症下藥"
+      ],
+      "spoken_paragraph": "你可以把Context想成桌上有限的作業檯面，堆滿廢紙就沒地方畫藍圖了。務必在MCP回傳端做過濾，只把出錯的那一行管道語法、流形狀態碼跟關鍵體積數值吐回去，讓Agent保持清醒、精準對症下藥。",
+      "visual_title": "MCP 回傳過濾清出作業檯面",
+      "visual_subtitle": "只回傳錯誤語法行與狀態碼，讓模型清醒",
+      "badge_text": "解法 #2 · 精簡回傳契約",
+      "nodes": [
+        {
+          "label": "作業檯面空間",
+          "sub": "把 Context 當成有限工作桌面，絕不",
+          "tag": "白話心法",
+          "metric": "1 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "出錯管道語法",
+          "sub": "只截取報錯當行管道指令，免看數千行",
+          "tag": "精準截取",
+          "metric": "0 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "流形與體積碼",
+          "sub": "只回傳關鍵流形狀態碼與體積數值大幅",
+          "tag": "關鍵回報",
+          "metric": "37,919 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "對症精準修復",
+          "sub": "Agent 保持清醒狀態，只修錯誤處不碰",
+          "tag": "穩定修正",
+          "metric": "2,915 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "檯面乾淨才畫得準",
+      "callout_body": "MCP 端先過濾雜訊，只吐錯誤行、流形碼與體積",
+      "code_lines": [
+        "mcp_filter: { error_line: '| cut(cyl(0.5, 1))',",
+        "  manifold_status: 'FAIL', volume_mm3: 0 }"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing"
+    },
+    {
+      "beat_id": "beat_54",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warning",
+      "clauses": [
+        "第三個雷最隱蔽",
+        "就是輸出前沒設人工確認防線",
+        "別以為流形檢查全過就萬無一失",
+        "我就遇過模型把法蘭厚度單位搞混",
+        "毫米寫成公分，幾何體完全合規沒報錯",
+        "但實際印出來根本裝不進客戶的機器裡"
+      ],
+      "spoken_clauses": [
+        "第三個雷最隱蔽",
+        "就是輸出前沒設人工確認防線",
+        "別以為流形檢查全過就萬無一失",
+        "我就遇過模型把法蘭厚度單位搞混",
+        "毫米寫成公分，幾何體完全合規沒報錯",
+        "但實際印出來根本裝不進客戶的機器裡"
+      ],
+      "spoken_paragraph": "第三個雷最隱蔽，就是輸出前沒設人工確認防線。別以為流形檢查全過就萬無一失！我就遇過模型把法蘭厚度單位搞混，毫米寫成公分，幾何體完全合規沒報錯。但實際印出來根本裝不進客戶的機器裡。",
+      "visual_title": "踩雷三：合規卻搞錯單位",
+      "visual_subtitle": "流形全過不代表能裝，毫米誤寫公分照印",
+      "badge_text": "避坑 #3 · 隱蔽單位災難",
+      "nodes": [
+        {
+          "label": "流形檢查全過",
+          "sub": "幾何體結構完全封閉合規，系統完全沒",
+          "tag": "假性過關",
+          "metric": "0 報錯",
+          "icon": "check",
+          "trend": "neutral"
+        },
+        {
+          "label": "毫米誤寫公分",
+          "sub": "模型把法蘭厚度單位搞混，實體整整差",
+          "tag": "隱蔽失誤",
+          "metric": "10× 誤差",
+          "icon": "code",
+          "trend": "down"
+        },
+        {
+          "label": "實物裝不進去",
+          "sub": "缺乏人工確認直接列印，成品根本裝不",
+          "tag": "實體報廢",
+          "metric": "2,915 Forks",
+          "icon": "shield",
+          "trend": "down"
+        }
+      ],
+      "callout_title": "合規不等於可用",
+      "callout_body": "引擎驗得出幾何水密，卻抓不出毫米誤寫成公分",
+      "code_lines": [
+        "# 幾何水密完全合規，但法蘭厚度放大 10 倍",
+        "flange = box(40, 20, 40)  # 誤把 4 mm 寫成 4 cm"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_55",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warning",
+      "clauses": [
+        "所以任何要進列印機或交付給客戶的檔案",
+        "最後一哩路一定要卡一道人工審核",
+        "讓系統自動產出正視圖",
+        "剖面圖和關鍵尺寸摘要表",
+        "你花 10 秒掃過一眼按下核准",
+        "再觸發最終打包",
+        "這才是負責任的自動化"
+      ],
+      "spoken_clauses": [
+        "所以任何要進列印機或交付給客戶的檔案",
+        "最後一哩路一定要卡一道人工審核",
+        "讓系統自動產出正視圖",
+        "剖面圖和關鍵尺寸摘要表",
+        "你花十秒掃過一眼按下核准",
+        "再觸發最終打包",
+        "這才是負責任的自動化"
+      ],
+      "spoken_paragraph": "所以任何要進列印機或交付給客戶的檔案，最後一哩路一定要卡一道人工審核。讓系統自動產出正視圖、剖面圖和關鍵尺寸摘要表，你花十秒掃過一眼按下核准，再觸發最終打包，這才是負責任的自動化。",
+      "visual_title": "十秒人工審核守住最後一哩",
+      "visual_subtitle": "系統自動產圖與尺寸表，一眼核准再打包",
+      "badge_text": "解法 #3 · 10 秒人工簽核",
+      "nodes": [
+        {
+          "label": "自動產出視圖",
+          "sub": "同步生成正視圖與剖面圖，外觀比例一",
+          "tag": "視覺檢查",
+          "metric": "37,919 ★",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "關鍵尺寸摘要",
+          "sub": "明確彙整長寬厚、孔徑與單位，直接抓",
+          "tag": "數據核對",
+          "metric": "2,915 Forks",
+          "icon": "database",
+          "trend": "up"
+        },
+        {
+          "label": "10 秒人工核准",
+          "sub": "交付或進列印機前花 10 秒掃過一眼按",
+          "tag": "最後防線",
+          "metric": "10 秒把關",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "觸發最終打包",
+          "sub": "確認無誤才放行最終打包，達成負責任",
+          "tag": "安全放行",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "自動產圖人工拍板",
+      "callout_body": "花 10 秒掃過視圖與關鍵尺寸摘要，核准再交付",
+      "code_lines": [
+        "section(flange, 0.0) # 自動產出正視圖、剖面圖與尺寸表",
+        "# 人類 10 秒審核確認 -> 核准後觸發最終打包"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_56",
+      "chapter_index": 7,
+      "total_chapters": 8,
+      "chapter_title": "新手三個踩雷與防線",
+      "layout_type": "protagonist_app_flow",
+      "voice_style": "warning",
+      "clauses": [
+        "記住一個核心原則：AI 負責把 95%",
+        "的重複建模與驗證體力活壓到幾毫秒內完成",
+        "而我們人類要握緊剩下那",
+        "5% 的權限控管與最終簽核",
+        "防線設對了，自動化才會是你的神隊友",
+        "而不是半夜炸毀產線的未爆彈"
+      ],
+      "spoken_clauses": [
+        "記住一個核心原則：AI負責把百分之九十五",
+        "的重複建模與驗證體力活壓到幾毫秒內完成",
+        "而我們人類要握緊剩下那",
+        "百分之五的權限控管與最終簽核",
+        "防線設對了，自動化才會是你的神隊友",
+        "而不是半夜炸毀產線的未爆彈"
+      ],
+      "spoken_paragraph": "記住一個核心原則：AI負責把百分之九十五的重複建模與驗證體力活壓到幾毫秒內完成，而我們人類要握緊剩下那百分之五的權限控管與最終簽核。防線設對了，自動化才會是你的神隊友，而不是半夜炸毀產線的未爆彈。",
+      "visual_title": "95/5 人機自動化黃金分工",
+      "visual_subtitle": "AI 毫秒扛下體力活，人類緊握權限與簽核",
+      "badge_text": "95% AI 執行 · 5% 人類把",
+      "nodes": [
+        {
+          "label": "95% 重複建模",
+          "sub": "AI 將繁重建模與流形驗證壓縮到幾毫秒",
+          "tag": "極速體力活",
+          "metric": "15.3 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "5% 權限簽核",
+          "sub": "人類握緊寫入邊界與交付前拍板的最後",
+          "tag": "核心護欄",
+          "metric": "2 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "可控穩定產線",
+          "sub": "防線設對自動化就是神隊友，而非半夜",
+          "tag": "安全提效",
+          "metric": "0 Forks",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "防線對了才敢提速",
+      "callout_body": "重複建模交給毫秒引擎，權限與簽核自己抓牢",
+      "code_lines": [
+        "# 95% AI 負責: 重複建模 + 幾何驗證 (幾毫秒完成)",
+        "#  5% 人類負責: 權限控管 + 出貨前最終簽核"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_57",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "stocks_four_pillars",
+      "voice_style": "warm",
+      "clauses": [
+        "聽完這麼多架構跟避坑細節",
+        "如果你明天就想動手把 Sculta",
+        "練成自己的隨身 3D 建模家教",
+        "千萬別急著一次全套上線",
+        "照著我實測整理出來的這五個步驟慢慢疊上去",
+        "一個週末就能跑出穩定可用的工作流"
+      ],
+      "spoken_clauses": [
+        "聽完這麼多架構跟避坑細節",
+        "如果你明天就想動手把Sculta",
+        "練成自己的隨身三D建模家教",
+        "千萬別急著一次全套上線",
+        "照著我實測整理出來的這五個步驟慢慢疊上去",
+        "一個週末就能跑出穩定可用的工作流"
+      ],
+      "spoken_paragraph": "聽完這麼多架構跟避坑細節，如果你明天就想動手把Sculta練成自己的隨身三D建模家教，千萬別急著一次全套上線。照著我實測整理出來的這五個步驟慢慢疊上去，一個週末就能跑出穩定可用的工作流！",
+      "visual_title": "一個週末跑通 Sculta 五步驟",
+      "visual_subtitle": "循序漸進疊出穩定 3D 工作流，別急全上",
+      "badge_text": "週末實戰路線 · 5 步上手",
+      "nodes": [
+        {
+          "label": "本機編譯引擎",
+          "sub": "下載開源碼編譯 1.2 MB 輕量執行檔熱",
+          "tag": "Step 1",
+          "metric": "1.2 MB",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "手寫三行管道",
+          "sub": "親手體驗 box、cut、section 建立參",
+          "tag": "Step 2",
+          "metric": "15.3 ms",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "掛載 MCP 工具",
+          "sub": "接入 Claude Code 用自然語言直出驗",
+          "tag": "Step 3",
+          "metric": "4 工具",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "寫規範包技能",
+          "sub": "固化 CLAUDE.md 防線並將高頻零件包",
+          "tag": "Step 4-5",
+          "metric": "0 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "拆步上線最穩妥",
+      "callout_body": "從本機編譯一路疊到打包 Skill，週末就能上線",
+      "code_lines": [
+        "# 週末 5 步落地順序",
+        "# 1.編譯 -> 2.管道 -> 3.MCP -> 4.CLAUDE.md -> 5.Skill"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh"
+    },
+    {
+      "beat_id": "beat_58",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "animated_growth_curve",
+      "voice_style": "warm",
+      "clauses": [
+        "第一步，先去 GitHub 把 wrong-nebula",
+        "底下的 sculta 專案抓下來",
+        "用 cargo build 加上",
+        "release 參數編譯出執行檔",
+        "整個引擎精簡到只有 1.2 MB",
+        "就算是一般輕薄筆電也能幾分鐘內編完直接開跑"
+      ],
+      "spoken_clauses": [
+        "第一步，先去GitHub把wrong nebula",
+        "底下的sculta專案抓下來",
+        "用cargo build加上",
+        "release參數編譯出執行檔",
+        "整個引擎精簡到只有一點二MB",
+        "就算是一般輕薄筆電也能幾分鐘內編完直接開跑"
+      ],
+      "spoken_paragraph": "第一步，先去GitHub把wrong nebula底下的sculta專案抓下來，用cargo build加上release參數編譯出執行檔。整個引擎精簡到只有一點二MB，就算是一般輕薄筆電也能幾分鐘內編完直接開跑。",
+      "visual_title": "第一步：本機編譯極輕引擎",
+      "visual_subtitle": "從 GitHub 拉專案，輕薄筆電幾分鐘編完",
+      "badge_text": "Step 1 · 1.2 MB 純 ",
+      "nodes": [
+        {
+          "label": "拉取開源專案",
+          "sub": "從 GitHub 把 wrong-nebula/sculta",
+          "tag": "git clone",
+          "metric": "v0.5.1",
+          "icon": "github",
+          "trend": "up"
+        },
+        {
+          "label": "Cargo 編譯建置",
+          "sub": "執行 cargo build --release 編出原",
+          "tag": "Rust 建置",
+          "metric": "1 ★",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "1.2 MB 極輕量",
+          "sub": "整個引擎精簡到 1.2 MB，一般輕薄筆電",
+          "tag": "低門檻",
+          "metric": "1.2 MB",
+          "icon": "cpu",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "輕薄筆電就能跑",
+      "callout_body": "純 Rust 編譯完僅 1.2 MB，免高階硬體直接開跑",
+      "code_lines": [
+        "git clone https://github.com/wrong-nebula/sculta.git",
+        "cd sculta && cargo build --release"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [
+        [
+          "網頁問答",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          48,
+          "反覆返工"
+        ],
+        [
+          "基礎 Agent",
+          76,
+          "單點執行"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動閉環"
+        ]
+      ],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_59",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "second_level_thinking_crowd",
+      "voice_style": "warm",
+      "clauses": [
+        "第二步，先別急著接 Agent",
+        "自己親手寫三行管道語法",
+        "用 box 建主體、cut 挖個圓孔",
+        "再跑一次 section 截面檢查",
+        "親眼感受一下 15.3 ms",
+        "出件跟流形報告長什麼樣子",
+        "後面寫提示詞才會有手感"
+      ],
+      "spoken_clauses": [
+        "第二步，先別急著接Agent",
+        "自己親手寫三行管道語法",
+        "用box建主體、cut挖個圓孔",
+        "再跑一次section截面檢查",
+        "親眼感受一下十五點三ms",
+        "出件跟流形報告長什麼樣子",
+        "後面寫提示詞才會有手感"
+      ],
+      "spoken_paragraph": "第二步，先別急著接Agent，自己親手寫三行管道語法：用box建主體、cut挖個圓孔，再跑一次section截面檢查。親眼感受一下十五點三ms出件跟流形報告長什麼樣子，後面寫提示詞才會有手感。",
+      "visual_title": "第二步：親手跑通三行管道",
+      "visual_subtitle": "先手寫語法看懂流形報告，寫提示詞更有感",
+      "badge_text": "Step 2 · 15.3 ms 實",
+      "nodes": [
+        {
+          "label": "box 建立主體",
+          "sub": "先用一行 box 指令快速建立法蘭基礎幾",
+          "tag": "第 1",
+          "metric": "1 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "cut 挖掘圓孔",
+          "sub": "透過管道接上 cut 與 cyl 精準挖出貫",
+          "tag": "第 2",
+          "metric": "0 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "section 查截面",
+          "sub": "跑一次 section 截面檢查確認內部結",
+          "tag": "第 3",
+          "metric": "37,919 ★",
+          "icon": "check",
+          "trend": "up"
+        },
+        {
+          "label": "毫秒流形報告",
+          "sub": "親眼體驗 15.3 ms 出件與流形報告格式",
+          "tag": "建立直覺",
+          "metric": "15.3 ms",
+          "icon": "zap",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "先懂語法再接 AI",
+      "callout_body": "親眼感受 15.3 ms 出件與截面報告，提示詞才準",
+      "code_lines": [
+        "flange = box(4, 2, 0.4)",
+        "  | cut(cyl(0.5, 1))",
+        "section(flange, 0.0)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_60",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "before_after_workflow_card",
+      "voice_style": "warm",
+      "clauses": [
+        "第三步，把 Sculta 內建的 4 工具 MCP",
+        "伺服器掛進 Claude Code 裡",
+        "測試讓它自己讀懂你的自然語言尺寸需求",
+        "生成腳本並跑完驗證",
+        "光做到這一步",
+        "你就已經甩開每次手動開肥大軟體的痛苦了"
+      ],
+      "spoken_clauses": [
+        "第三步，把Sculta內建的四工具MCP",
+        "伺服器掛進Claude Code裡",
+        "測試讓它自己讀懂你的自然語言尺寸需求",
+        "生成腳本並跑完驗證",
+        "光做到這一步",
+        "你就已經甩開每次手動開肥大軟體的痛苦了"
+      ],
+      "spoken_paragraph": "第三步，把Sculta內建的四工具MCP伺服器掛進Claude Code裡，測試讓它自己讀懂你的自然語言尺寸需求、生成腳本並跑完驗證。光做到這一步，你就已經甩開每次手動開肥大軟體的痛苦了。",
+      "visual_title": "第三步：掛載 4 工具 MCP",
+      "visual_subtitle": "接入 Claude Code，自然語言直出驗證模型",
+      "badge_text": "Step 3 · 4-Tool MC",
+      "nodes": [
+        {
+          "label": "4 工具 MCP",
+          "sub": "直接啟用 Sculta 內建的 4 工具原生",
+          "tag": "標準接入",
+          "metric": "4 工具",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "串接 Claude",
+          "sub": "將 MCP 掛進 Claude Code 讓主控模型",
+          "tag": "Agent 聯動",
+          "metric": "37,919 ★",
+          "icon": "claude",
+          "trend": "up"
+        },
+        {
+          "label": "口語轉管道碼",
+          "sub": "讓模型讀懂自然語言尺寸需求並自動生",
+          "tag": "自然語言",
+          "metric": "2,915 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "自動完成驗證",
+          "sub": "直接跑完幾何驗證，甩開每次開肥大軟",
+          "tag": "一氣呵成",
+          "metric": "2 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "告別肥大建模軟體",
+      "callout_body": "口語講尺寸需求，Agent 自動寫腳本並跑完驗證",
+      "code_lines": [
+        "claude mcp add sculta -- ./target/release/sculta mcp",
+        "# 掛載 Sculta 內建 4 工具 MCP 伺服器"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.58,
+        0.32,
+        1.3
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp"
+    },
+    {
+      "beat_id": "beat_61",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "ecosystem_node_graph",
+      "voice_style": "warm",
+      "clauses": [
+        "第四步，寫一份乾淨的 CLAUDE.md",
+        "把單位固定成毫米",
+        "鎖死暫存輸出資料夾與命名規則",
+        "順便加上流形必檢的硬性條款",
+        "這份規則寫一次就能重複沿用",
+        "從此不用每次對話都像念",
+        "經一樣提醒它別改錯參數"
+      ],
+      "spoken_clauses": [
+        "第四步，寫一份乾淨的Claude點MD",
+        "把單位固定成毫米",
+        "鎖死暫存輸出資料夾與命名規則",
+        "順便加上流形必檢的硬性條款",
+        "這份規則寫一次就能重複沿用",
+        "從此不用每次對話都像念",
+        "經一樣提醒它別改錯參數"
+      ],
+      "spoken_paragraph": "第四步，寫一份乾淨的Claude點MD，把單位固定成毫米、鎖死暫存輸出資料夾與命名規則，順便加上流形必檢的硬性條款。這份規則寫一次就能重複沿用，從此不用每次對話都像念經一樣提醒它別改錯參數。",
+      "visual_title": "第四步：寫好 CLAUDE.md 防線",
+      "visual_subtitle": "一次鎖死單位、路徑與必檢條款，永久沿用",
+      "badge_text": "Step 4 · 規則一次固化",
+      "nodes": [
+        {
+          "label": "鎖死毫米單位",
+          "sub": "明定所有零件尺寸一律以毫米計算，防",
+          "tag": "單位鎖定",
+          "metric": "37,919 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "限定暫存目錄",
+          "sub": "寫死只能輸出到暫存區，杜絕覆寫已簽",
+          "tag": "路徑隔離",
+          "metric": "2,915 Forks",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "強制命名規則",
+          "sub": "要求每次產出皆帶版號與時間戳，確保",
+          "tag": "命名紀律",
+          "metric": "2 ★",
+          "icon": "git",
+          "trend": "up"
+        },
+        {
+          "label": "流形必檢條款",
+          "sub": "納入硬性流形驗證門檻，沒過關絕不往",
+          "tag": "硬性品管",
+          "metric": "100% 必檢",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "不用每輪重複念經",
+      "callout_body": "寫好一次 CLAUDE.md 規則，每次對話自動守規矩",
+      "code_lines": [
+        "# CLAUDE.md 規範範例",
+        "- 所有尺寸單位一律固定為 mm (毫米)",
+        "- 僅可輸出至 staging/ 且檔名必帶版號時間戳",
+        "- 輸出前強制通過流形檢查"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.38,
+        0.3,
+        1.32
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_62",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "stocks_kpi_asymmetric",
+      "voice_style": "warm",
+      "clauses": [
+        "第五步，挑一個你最常重複做的零件",
+        "打包成專屬 Skill 並加上人工預覽確認點",
+        "等單件穩了再接排程跑批次",
+        "甚至還能研究社群用 WASM 做的手機離線預覽",
+        "把整條 3D 產線徹底變成你的個人外掛"
+      ],
+      "spoken_clauses": [
+        "第五步，挑一個你最常重複做的零件",
+        "打包成專屬Skill並加上人工預覽確認點",
+        "等單件穩了再接排程跑批次",
+        "甚至還能研究社群用WASM做的手機離線預覽",
+        "把整條三D產線徹底變成你的個人外掛"
+      ],
+      "spoken_paragraph": "第五步，挑一個你最常重複做的零件，打包成專屬Skill並加上人工預覽確認點。等單件穩了再接排程跑批次，甚至還能研究社群用WASM做的手機離線預覽，把整條三D產線徹底變成你的個人外掛！",
+      "visual_title": "第五步：打包 Skill 擴展產線",
+      "visual_subtitle": "單件練穩再跑批次，延伸手機離線 3D 預覽",
+      "badge_text": "Step 5 · ~2.96 MB ",
+      "nodes": [
+        {
+          "label": "零件包成 Skill",
+          "sub": "挑最常重複做的機構件封裝成專屬可復",
+          "tag": "技能封裝",
+          "metric": "2,915 Forks",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "人工預覽確認",
+          "sub": "在 Skill 流程末端嵌入視圖與尺寸人工",
+          "tag": "品質護欄",
+          "metric": "2 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "排程批次量產",
+          "sub": "單件流程驗證穩定後，再串接排程跑大",
+          "tag": "產能放大",
+          "metric": "0 Forks",
+          "icon": "calendar",
+          "trend": "up"
+        },
+        {
+          "label": "WASM 手機預覽",
+          "sub": "結合社群 ~2.96 MB WASM 在 iPhone",
+          "tag": "行動延伸",
+          "metric": "2.96 MB",
+          "icon": "apple",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "打造個人 3D 產線",
+      "callout_body": "高頻零件包成 Skill 加確認點，再擴展批次與行動",
+      "code_lines": [
+        "# 1. 高頻零件打包成專屬 Skill + 人工預覽點",
+        "# 2. 接排程跑批次 + ~2.96 MB WASM 手機離線預覽"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.54,
+        0.46,
+        1.35
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_63",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "concept_hero_split_3d",
+      "voice_style": "question",
+      "clauses": [
+        "講到這裡也想聽聽你們的想法",
+        "如果你平常有在碰 3D 列印",
+        "機構設計或模型資產",
+        "你最想先丟給 AI Agent",
+        "自動化生成哪一種重複性零件",
+        "或者你之前被 Blender 腳本卡最久的是哪一關",
+        "歡迎在底下留言跟我聊"
+      ],
+      "spoken_clauses": [
+        "講到這裡也想聽聽你們的想法",
+        "如果你平常有在碰三D列印",
+        "機構設計或模型資產",
+        "你最想先丟給AI Agent",
+        "自動化生成哪一種重複性零件",
+        "或者你之前被Blender腳本卡最久的是哪一關",
+        "歡迎在底下留言跟我聊"
+      ],
+      "spoken_paragraph": "講到這裡也想聽聽你們的想法，如果你平常有在碰三D列印、機構設計或模型資產，你最想先丟給AI Agent自動化生成哪一種重複性零件？或者你之前被Blender腳本卡最久的是哪一關？歡迎在底下留言跟我聊！",
+      "visual_title": "留言聊聊你的 3D 自動化清單",
+      "visual_subtitle": "最想交給 AI 的重複零件，或卡最久的關卡",
+      "badge_text": "觀眾互動 · 留言交流",
+      "nodes": [
+        {
+          "label": "3D 列印與機構",
+          "sub": "無論列印、機構設計或資產，歡迎分享",
+          "tag": "實戰情境",
+          "metric": "2 ★",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "重複零件清單",
+          "sub": "法蘭、支架或外殼，哪一種你最想先自",
+          "tag": "互動提問",
+          "metric": "0 Forks",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "Blender 卡關點",
+          "sub": "聊聊過去寫 bpy 腳本最常踩雷或卡最久",
+          "tag": "經驗分享",
+          "metric": "1 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "分享你的實戰痛點",
+      "callout_body": "底下留言最想自動化的零件或卡關點一起討論",
+      "code_lines": [
+        "# 留言區交流話題",
+        "# Q1: 你最想交給 AI Agent 生成哪種重複零件？",
+        "# Q2: 之前被 Blender 腳本卡最久的是哪一關？"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.44,
+        0.58,
+        1.28
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "clean architectural dark glass vault protecting glowing cyan compute cores on #090E1A studio stage, conceptual editorial metaphor for Sculta, strictly no text or letters",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    },
+    {
+      "beat_id": "beat_64",
+      "chapter_index": 8,
+      "total_chapters": 8,
+      "chapter_title": "五步上手與行動清單",
+      "layout_type": "stocks_big_statement",
+      "voice_style": "warm",
+      "clauses": [
+        "如果你想拿這集的 CLAUDE.md",
+        "範本跟法蘭 Skill",
+        "或和同好切磋 AI Agent 實戰",
+        "歡迎加入我的 Skool AI 實戰營社群",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_clauses": [
+        "如果你想拿這集的Claude點MD",
+        "範本跟法蘭Skill",
+        "或和同好切磋AI Agent實戰",
+        "歡迎加入我的Skool AI實戰營社群",
+        "連結在資訊欄，記得幫我按讚、訂閱加分享",
+        "這是我持續創作下去的動力，我們下次見"
+      ],
+      "spoken_paragraph": "如果你想拿這集的Claude點MD範本跟法蘭Skill，或和同好切磋AI Agent實戰，歡迎加入我的Skool AI實戰營社群，連結在資訊欄。記得幫我按讚、訂閱加分享，這是我持續創作下去的動力，我們下次見！",
+      "visual_title": "領取範本與加入 AI 實戰營",
+      "visual_subtitle": "資訊欄領 CLAUDE.md 與法蘭 Skill 一起切磋",
+      "badge_text": "Skool 社群 · 資訊欄領取",
+      "nodes": [
+        {
+          "label": "CLAUDE.md 範本",
+          "sub": "直接拿走本集實測好的單位鎖定與分區",
+          "tag": "實戰範本",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "法蘭實戰 Skill",
+          "sub": "完整打包管道建模、流形驗證與預覽簽",
+          "tag": "範例技能",
+          "metric": "1 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "和同好交流 AI Agent 落地心得，連結",
+          "tag": "同好社群",
+          "metric": "0 ★",
+          "icon": "users",
+          "trend": "up"
+        },
+        {
+          "label": "按讚訂閱分享",
+          "sub": "你的支援是持續深度實測的動力，我們",
+          "tag": "頻道支援",
+          "metric": "37,919 ★",
+          "icon": "youtube",
+          "trend": "up"
+        }
+      ],
+      "callout_title": "按讚訂閱下次見",
+      "callout_body": "加入 Skool 實戰營拿範本，按讚訂閱支援創作",
+      "code_lines": [
+        "# 資訊欄領取本集實戰資源",
+        "# - CLAUDE.md 單位與防覆蓋範本",
+        "# - 帶孔法蘭自動化 Skill (Skool AI 實戰營)"
+      ],
+      "pipeline_steps": [],
+      "active_pipeline_idx": -1,
+      "chart_points": [],
+      "secondary_chart_points": [],
+      "camera_focus": [
+        0.34,
+        0.4,
+        1.34
+      ],
+      "screenshot_override": "",
+      "live_video_override": "",
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock"
+    }
+  ],
+  "short_title": "不用 Blender！Sculta 讓 AI 15ms 全自動 3D 建模 #Shorts",
+  "short_hook_banner": "秒出3D模型",
+  "short_cta_target_title": "Sculta 實測：不用 Blender，AI 全自動 3D 建模",
+  "short_description": "實測純 Rust 開源 3D 引擎 Sculta！擺脫無頭 Blender 1,306.8 ms 冷啟動瓶頸，搭配 Claude Code、MCP 與 Codex 批次生成帶孔法蘭、自動檢查流形並匯出 GLB。",
+  "short_hashtags": [
+    "#Sculta",
+    "#ClaudeCode",
+    "#AIAgent",
+    "#3D建模"
+  ],
+  "pinned_comment_question": "你平常有用 AI 跑過 3D 建模嗎？如果把批次出模交給 Sculta，你最想先自動生成什麼？",
+  "short_beats": [
+    {
+      "beat_id": "sbeat_01",
+      "layout_type": "short_second_level_crowd",
+      "voice_style": "hook",
+      "clauses": [
+        "AI 寫 3D 老失敗，真不是提示詞不夠細",
+        "而是 Blender 冷啟動太慢"
+      ],
+      "spoken_clauses": [
+        "AI寫三D老失敗，真不是提示詞不夠細",
+        "而是Blender冷啟動太慢"
+      ],
+      "spoken_paragraph": "AI寫三D老失敗，真不是提示詞不夠細，而是Blender冷啟動太慢！",
+      "headline": "AI建模真正瓶頸",
+      "sub_caption": "別再盲目狂改提示詞",
+      "highlight_badge": "架構盲點",
+      "nodes": [
+        {
+          "label": "Agent 試錯迴圈",
+          "sub": "高頻改尺寸驗證極度吃重執行速度",
+          "tag": "流程",
+          "metric": "37,919 ★",
+          "icon": "robot",
+          "trend": "up"
+        },
+        {
+          "label": "無頭 Blender",
+          "sub": "傳統 3D 引擎冷啟動與載入過重",
+          "tag": "舊引擎",
+          "metric": "v5.3 bpy",
+          "icon": "layers",
+          "trend": "down"
+        },
+        {
+          "label": "冷啟動加匯出",
+          "sub": "單次評估到轉檔耗時超過一秒鐘",
+          "tag": "瓶頸",
+          "metric": "1,306.8 ms",
+          "icon": "cpu",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "blender --background --python build.py",
+        "# Cold-Start Eval + GLB Export: 1,306.8 ms"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "whoosh",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_02",
+      "layout_type": "short_squircles_hook",
+      "voice_style": "excited",
+      "clauses": [
+        "無頭 Blender 冷啟動耗 1,306.8 ms",
+        "AI 試錯幾次就卡死"
+      ],
+      "spoken_clauses": [
+        "無頭Blender冷啟動耗一千三百零六點八ms",
+        "AI試錯幾次就卡死"
+      ],
+      "spoken_paragraph": "無頭Blender冷啟動耗一千三百零六點八ms，AI試錯幾次就卡死。",
+      "headline": "1,306.8ms冷啟動",
+      "sub_caption": "反覆試錯直接拖垮節奏",
+      "highlight_badge": "實測數據",
+      "nodes": [
+        {
+          "label": "Sculta 架構解析",
+          "sub": "先用一個生活比喻講透架構差異。開",
+          "tag": "01",
+          "metric": "01",
+          "icon": "layers",
+          "trend": "neutral"
+        },
+        {
+          "label": "Sculta 安裝實戰",
+          "sub": "裝 Sculta 比你想的簡單！先確認本",
+          "tag": "02",
+          "metric": "02",
+          "icon": "users",
+          "trend": "neutral"
+        },
+        {
+          "label": "Agent 四大基本",
+          "sub": "很多人把 Sculta 裝好、接上",
+          "tag": "03",
+          "metric": "03",
+          "icon": "terminal",
+          "trend": "neutral"
+        }
+      ],
+      "code_lines": [
+        "# Headless 3D Pipeline: Terminal Only",
+        "$ sculta --version"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_03",
+      "layout_type": "short_browser_zoom_proof",
+      "voice_style": "excited",
+      "clauses": [
+        "純 Rust 引擎 Sculta 僅 1.2 MB",
+        "速度壓到 15.3 ms"
+      ],
+      "spoken_clauses": [
+        "純Rust引擎Sculta僅一點二MB",
+        "速度壓到十五點三ms"
+      ],
+      "spoken_paragraph": "純Rust引擎Sculta僅一點二MB，速度壓到十五點三ms！",
+      "headline": "提速77到89倍",
+      "sub_caption": "1.2 MB純Rust幾何引擎",
+      "highlight_badge": "15.3 ms",
+      "nodes": [
+        {
+          "label": "送出建模腳本",
+          "sub": "把管道語法直接送進幾何引擎執行",
+          "tag": "按鈕 1",
+          "metric": "2 ★",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "查詢剖面數據",
+          "sub": "讀取指定高度輪廓確認孔位尺寸",
+          "tag": "按鈕 2",
+          "metric": "0 Forks",
+          "icon": "layers",
+          "trend": "up"
+        },
+        {
+          "label": "讀取流形報告",
+          "sub": "自動回傳封閉狀態與實體體積數值",
+          "tag": "按鈕 3",
+          "metric": "1 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# Sculta 4-tool MCP Server:",
+        "# eval_script | section | manifold_report | export_glb"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "click",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_04",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "Blender 像裁塊木板先開整座工廠",
+        "Sculta 像桌上雷射裁切機"
+      ],
+      "spoken_clauses": [
+        "Blender像裁塊木板先開整座工廠",
+        "Sculta像桌上雷射裁切機"
+      ],
+      "spoken_paragraph": "Blender像裁塊木板先開整座工廠，Sculta像桌上雷射裁切機！",
+      "headline": "工廠VS桌上雷切機",
+      "sub_caption": "報完尺寸瞬間精準出件",
+      "highlight_badge": "白話拆解",
+      "nodes": [
+        {
+          "label": "Sculta CLI",
+          "sub": "終端機按下 Enter 直接跑完並匯出",
+          "tag": "工具",
+          "metric": "0 Forks",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "標準 GLB 產出",
+          "sub": "通用 3D 模型檔立刻躺在資料夾裡",
+          "tag": "格式",
+          "metric": "1 ★",
+          "icon": "render",
+          "trend": "up"
+        },
+        {
+          "label": "流形體積報告",
+          "sub": "同步印出封閉狀態與體積確認無破面",
+          "tag": "品管",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "sculta flange.sc --export flange.glb --report",
+        "# Done in 3.9 ms | manifold: OK | file: flange.glb"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_05",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "excited",
+      "clauses": [
+        "三行管道語法就能切出帶孔法蘭",
+        "單顆批次生成甚至只要 3.9 ms"
+      ],
+      "spoken_clauses": [
+        "三行管道語法就能切出帶孔法蘭",
+        "單顆批次生成甚至只要三點九ms"
+      ],
+      "spoken_paragraph": "三行管道語法就能切出帶孔法蘭，單顆批次生成甚至只要三點九ms。",
+      "headline": "3行語法出法蘭",
+      "sub_caption": "單顆批次建模僅3.9 ms",
+      "highlight_badge": "管道語法",
+      "nodes": [
+        {
+          "label": "specs 唯讀",
+          "sub": "鎖死原始訂單資料夾防止 AI 手滑修改",
+          "tag": "唯讀",
+          "metric": "1 ★",
+          "icon": "lock",
+          "trend": "up"
+        },
+        {
+          "label": "刪除前跳確認",
+          "sub": "遇到檔案刪除指令必先跳出人工確認窗",
+          "tag": "攔截",
+          "metric": "0 ★",
+          "icon": "shield",
+          "trend": "up"
+        },
+        {
+          "label": "禁止盲目覆寫",
+          "sub": "保護已確認的歷史成品不被自動覆蓋",
+          "tag": "防護",
+          "metric": "37,919 ★",
+          "icon": "check",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 寫入權限門禁設定",
+        "read_only: [specs/**]",
+        "require_approval: [delete_file, overwrite_exports]"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_06",
+      "layout_type": "short_versus_stamp",
+      "voice_style": "excited",
+      "clauses": [
+        "4 工具 MCP 接 Claude Code",
+        "自動讀規格並檢查流形"
+      ],
+      "spoken_clauses": [
+        "四工具MCP接Claude Code",
+        "自動讀規格並檢查流形"
+      ],
+      "spoken_paragraph": "四工具MCP接Claude Code，自動讀規格並檢查流形！",
+      "headline": "4工具MCP直連",
+      "sub_caption": "AI自動建構並抓破面",
+      "highlight_badge": "自動驗收",
+      "nodes": [
+        {
+          "label": "無頭 Blender",
+          "sub": "跑一批 8 顆法蘭光反覆啟動就耗十幾秒",
+          "tag": "舊方案",
+          "metric": "0 ★",
+          "icon": "render",
+          "trend": "down"
+        },
+        {
+          "label": "單顆 3.9 ms",
+          "sub": "Sculta 批次處理單顆客製法蘭僅需毫",
+          "tag": "單顆",
+          "metric": "3.9 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "8 顆 15.3 ms",
+          "sub": "跑完整套 8 個模型快到像在寫純文字檔",
+          "tag": "整批",
+          "metric": "15.3 ms",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Headless Blender 5.3 : 反覆冷啟動批次需等十幾秒",
+        "Sculta batch flange  : 3.9 ms / 顆",
+        "Sculta 8-model suite : 15.3 ms (整套 8 個模型)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "stamp",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_07",
+      "layout_type": "short_growth_curve",
+      "voice_style": "excited",
+      "clauses": [
+        "驗證過關直接匯出 GLB 檔跟體積報告",
+        "客製 3D 列印工作室超省時"
+      ],
+      "spoken_clauses": [
+        "驗證過關直接匯出GLB檔跟體積報告",
+        "客製三D列印工作室超省時"
+      ],
+      "spoken_paragraph": "驗證過關直接匯出GLB檔跟體積報告，客製三D列印工作室超省時。",
+      "headline": "一鍵打包GLB交付",
+      "sub_caption": "尺寸報告與模型同步產出",
+      "highlight_badge": "批次出貨",
+      "nodes": [
+        {
+          "label": "Blender 5.3",
+          "sub": "標準無頭冷啟動評估加匯出 GLB 耗時過",
+          "tag": "對照",
+          "metric": "1,306.8 ms",
+          "icon": "render",
+          "trend": "down"
+        },
+        {
+          "label": "Sculta 實測",
+          "sub": "8 模型套件冷啟動評估加匯出壓至毫秒",
+          "tag": "實測",
+          "metric": "15.3 ms",
+          "icon": "zap",
+          "trend": "up"
+        },
+        {
+          "label": "提速 77-89",
+          "sub": "相較無頭 Blender 呈現將近兩個量級",
+          "tag": "倍數",
+          "metric": "77x–89x",
+          "icon": "trending_up",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "Stock Headless Blender 5.3 (bpy) : 1,306.8 ms",
+        "Sculta 8-model suite (eval+GLB)  :    15.3 ms",
+        "Sculta batch flange              :     3.9 ms"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_08",
+      "layout_type": "short_kpi_stack",
+      "voice_style": "stocks",
+      "clauses": [
+        "開源免費 0 月費",
+        "用 Claude Code 控管、Codex 跑驗證"
+      ],
+      "spoken_clauses": [
+        "開源免費零月費",
+        "用Claude Code控管、Codex跑驗證"
+      ],
+      "spoken_paragraph": "開源免費零月費，用Claude Code控管、Codex跑驗證。",
+      "headline": "開源零月費分工",
+      "sub_caption": "大腦與引擎各司其職",
+      "highlight_badge": "工具搭配",
+      "nodes": [
+        {
+          "label": "專案權限全開",
+          "sub": "直接交出整個資料夾讀寫權，毫無安全",
+          "tag": "高危操作",
+          "metric": "2,915 Forks",
+          "icon": "lock",
+          "trend": "down"
+        },
+        {
+          "label": "順手覆寫舊檔",
+          "sub": "修改第二版法蘭時直接蓋掉昨天簽核的",
+          "tag": "災難現場",
+          "metric": "2 ★",
+          "icon": "terminal",
+          "trend": "down"
+        },
+        {
+          "label": "缺乏版本保護",
+          "sub": "同名輸出沒有留存歷史紀錄，一覆寫就",
+          "tag": "無備份",
+          "metric": "0 Forks",
+          "icon": "git",
+          "trend": "down"
+        }
+      ],
+      "code_lines": [
+        "# 危險示範：Agent 直接寫入專案根目錄",
+        "sculta build v2.sculta -o ./approved_flange.glb"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_09",
+      "layout_type": "short_live_typing_card",
+      "voice_style": "excited",
+      "clauses": [
+        "記得鎖資料夾權限、過濾報錯再人工簽核",
+        "才不會蓋掉舊檔或印錯"
+      ],
+      "spoken_clauses": [
+        "記得鎖資料夾權限、過濾報錯再人工簽核",
+        "才不會蓋掉舊檔或印錯"
+      ],
+      "spoken_paragraph": "記得鎖資料夾權限、過濾報錯再人工簽核，才不會蓋掉舊檔或印錯。",
+      "headline": "必設三道安全防線",
+      "sub_caption": "防覆寫、防降智、防印錯",
+      "highlight_badge": "避坑指南",
+      "nodes": [
+        {
+          "label": "本機編譯引擎",
+          "sub": "下載開源碼編譯 1.2 MB 輕量執行檔熱",
+          "tag": "Step 1",
+          "metric": "1.2 MB",
+          "icon": "terminal",
+          "trend": "up"
+        },
+        {
+          "label": "手寫三行管道",
+          "sub": "親手體驗 box、cut、section 建立參",
+          "tag": "Step 2",
+          "metric": "15.3 ms",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "掛載 MCP 工具",
+          "sub": "接入 Claude Code 用自然語言直出驗",
+          "tag": "Step 3",
+          "metric": "4 工具",
+          "icon": "claude",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 週末 5 步落地順序",
+        "# 1.編譯 -> 2.管道 -> 3.MCP -> 4.CLAUDE.md -> 5.Skill"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "typing",
+      "is_cta": false
+    },
+    {
+      "beat_id": "sbeat_10",
+      "layout_type": "short_funnel_cta",
+      "voice_style": "warm",
+      "clauses": [
+        "想看完整安裝、MCP 配置與避坑清單",
+        "點左下角關聯影片看 15 分鐘拆解"
+      ],
+      "spoken_clauses": [
+        "想看完整安裝、MCP配置與避坑清單",
+        "點左下角關聯影片看十五分鐘拆解"
+      ],
+      "spoken_paragraph": "想看完整安裝、MCP配置與避坑清單，點左下角關聯影片看十五分鐘拆解！",
+      "headline": "看完整15分鐘實測",
+      "sub_caption": "點擊左下角關聯影片",
+      "highlight_badge": "完整教學",
+      "nodes": [
+        {
+          "label": "CLAUDE.md 範本",
+          "sub": "直接拿走本集實測好的單位鎖定與分區",
+          "tag": "實戰範本",
+          "metric": "0 Forks",
+          "icon": "code",
+          "trend": "up"
+        },
+        {
+          "label": "法蘭實戰 Skill",
+          "sub": "完整打包管道建模、流形驗證與預覽簽",
+          "tag": "範例技能",
+          "metric": "1 ★",
+          "icon": "sparkles",
+          "trend": "up"
+        },
+        {
+          "label": "Skool 實戰營",
+          "sub": "和同好交流 AI Agent 落地心得，連結",
+          "tag": "同好社群",
+          "metric": "0 ★",
+          "icon": "users",
+          "trend": "up"
+        }
+      ],
+      "code_lines": [
+        "# 資訊欄領取本集實戰資源",
+        "# - CLAUDE.md 單位與防覆蓋範本",
+        "# - 帶孔法蘭自動化 Skill (Skool AI 實戰營)"
+      ],
+      "chart_points": [
+        [
+          "聊天視窗",
+          22,
+          "手動搬運"
+        ],
+        [
+          "單次指令",
+          55,
+          "反覆修改"
+        ],
+        [
+          "Sculta",
+          96,
+          "自動完成"
+        ]
+      ],
+      "ai_image_prompt": "",
+      "source_ids": [
+        "S1"
+      ],
+      "sfx_cue": "thock",
+      "is_cta": true
+    }
+  ]
+}
