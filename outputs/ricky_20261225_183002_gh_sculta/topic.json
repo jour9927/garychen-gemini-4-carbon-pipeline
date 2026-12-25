@@ -1,0 +1,19 @@
+{
+  "topic_id": "gh_sculta",
+  "title": "Sculta 深度拆解！3.8 萬星開源專案怎麼幫你全自動完成 AI 工作流？",
+  "primary_entity": "Sculta",
+  "category": "ai_agent",
+  "archetype": "agent_guide",
+  "hook_angle": "最近 GitHub 上累積 37,919 顆星的 wrong-nebula/sculta 引起不少討論（A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles）；這支影片我用最白話的方式帶你看懂它的核心架構、實際跑一個真實工作案例，再分析它跟 Claude Code、Codex 各自適合怎麼搭配。",
+  "why_now": "GitHub 突破 37,919 Stars（近期更新 2026-12-25）：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep mod",
+  "score": 86.03,
+  "seed_queries": [
+    "wrong-nebula/sculta",
+    "sculta claude code workflow",
+    "sculta guide"
+  ],
+  "seed_urls": [
+    "https://github.com/wrong-nebula/sculta"
+  ],
+  "tickers": []
+}
